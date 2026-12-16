@@ -271,3 +271,5 @@ DGSE 내부 첩자 후보 다섯 명에게 나무 별칭(Orme, Tilleul, Hêtre, 
 | 13 | Dissolution | 파리 | 조직 해체 | 해체 절차 | 공문 |
 | 14 | Le choix de Clément | 파리 | 클레망의 선택 | 선택의 대가 | 집 |
 | 15 | Méridien | 파리 | 마지막 문장과 메리디언 도장 | 마무리 | 작별 |
+
+> S5~S11 상세본: `EPISODES_DETAIL.md` 참고.
