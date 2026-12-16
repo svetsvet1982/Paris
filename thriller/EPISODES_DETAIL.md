@@ -176,4 +176,4 @@
 
 ## 확인 필요
 - S5~S11의 설정(Garnier, Lemoine, Hélène의 정체, Samir의 진실, 조부 Henri Laporte)은 새로 만든 안이다. 방향이 다르면 0장 복선 지도부터 바꾸면 이후 화가 따라서 바뀐다.
-- S1~S4의 화별 줄거리(`EPISODES.md`)는 아직 한 줄 수준이다. 같은 방식으로 확장할지 알려 달라.
+- S1~S4 상세본은 `EPISODES_DETAIL_S1-S4.md`에 있다.

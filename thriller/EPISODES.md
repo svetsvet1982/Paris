@@ -273,3 +273,5 @@ DGSE 내부 첩자 후보 다섯 명에게 나무 별칭(Orme, Tilleul, Hêtre, 
 | 15 | Méridien | 파리 | 마지막 문장과 메리디언 도장 | 마무리 | 작별 |
 
 > S5~S11 상세본: `EPISODES_DETAIL.md` 참고.
+
+> S1~S4 상세본: `EPISODES_DETAIL_S1-S4.md` 참고.
