@@ -6,7 +6,7 @@
 | 첩보 기술 | 안전한 접촉 장소 선택 |
 | 일상 장면 | 카페 주문 |
 | 난이도 | A2 중심 + B1 (일부 B2) |
-| 분량 | 대사 141턴 · 장면 10개 · 핵심 표현 17개 |
+| 분량 | 대사 140턴 · 장면 10개 · 핵심 표현 17개 |
 
 > 퇴직한 대사 비서관 뤼시앵 바이양이 클레망에게 전화로 만남을 청한다. 클레망은 업무와 무관한 센 강변 카페를 만남 장소로 고르고, 바이양에게서 니제르 광물 계약서에 얽힌 불안한 이야기를 듣는다.
 
@@ -320,7 +320,7 @@
 
 *(Vaillant sort. Clément regarde la rue par la vitre.)*
 
-**Clément** : Un secrétaire discret, une peur bien réelle, et des gens qui se sont connus à l'école. Trop tard : j'en ai déjà parlé à Antoine. Ce n'est sûrement rien.
+*((Clément, pensif) Un secrétaire discret, une peur bien réelle, et des gens qui se sont connus à l'école. Trop tard : j'en ai déjà parlé à Antoine. Ce n'est sûrement rien.)*
 
 ---
 
@@ -656,4 +656,4 @@
 
 *(바이양이 나간다. 클레망은 유리창 너머로 거리를 바라본다.)*
 
-**Clément** : 신중한 비서관, 아주 현실적인 두려움, 그리고 같은 학교에서 만난 사람들. 이미 늦었다: 앙투안에게는 벌써 말했다. 아무것도 아닐 것이다.
+*((클레망, 생각에 잠겨) 신중한 비서관, 아주 현실적인 두려움, 그리고 같은 학교에서 만난 사람들. 이미 늦었다: 앙투안에게는 벌써 말했다. 아무것도 아닐 것이다.)*

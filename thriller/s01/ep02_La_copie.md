@@ -6,7 +6,7 @@
 | 첩보 기술 | 문서 인수 절차 |
 | 일상 장면 | 점심 약속 잡기·식당 주문 |
 | 난이도 | A2 중심 + B1 (일부 B2) |
-| 분량 | 대사 140턴 · 장면 10개 · 핵심 표현 18개 |
+| 분량 | 대사 139턴 · 장면 10개 · 핵심 표현 18개 |
 
 > 일주일 뒤, 바이양은 알리그르 시장 근처 식당으로 클레망을 부른다. 두 사람은 신문을 바꿔 쥐는 방식으로 니제르 광물 계약서 사본을 주고받는다. 원본은 사라졌고, 바이양은 "시간이 없다"며 14조를 읽으라고만 한다.
 
@@ -316,7 +316,7 @@
 
 *(Vaillant paie et sort le premier. Clément serre le journal contre lui.)*
 
-**Clément** : Vingt-quatre pages et un article quatorze. Ce soir, je lirai chez moi, et demain, je déciderai quoi dire à la directrice.
+*((Clément, pensif) Vingt-quatre pages et un article quatorze. Ce soir, je lirai chez moi, et demain, je déciderai quoi dire à la directrice.)*
 
 ---
 
@@ -649,4 +649,4 @@
 
 *(바이양이 계산하고 먼저 나간다. 클레망은 신문을 품에 끌어안는다.)*
 
-**Clément** : 24쪽과 14조. 오늘 저녁 집에서 읽고, 내일 국장님께 무엇을 말할지 정한다.
+*((클레망, 생각에 잠겨) 24쪽과 14조. 오늘 저녁 집에서 읽고, 내일 국장님께 무엇을 말할지 정한다.)*
