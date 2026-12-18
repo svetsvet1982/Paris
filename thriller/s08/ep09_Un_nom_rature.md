@@ -8,7 +8,7 @@
 | 난이도 | B2~C1 |
 | 분량 | 대사 142턴 · 장면 10개 · 핵심 표현 16개 |
 
-> 케이타는 하룻밤만 장부를 빌려 주겠다고 한다. 호텔 방과 아침 카페에서 클레망은 큐레이터 아와의 도움으로, 줄로 지워진 이름의 눌린 자국을 사선광과 연필로 되살린다. 드러난 첫 글자들은 'L, a, p'. 그의 성이다.
+> 케이타는 하룻밤만 장부를 빌려 주겠다고 한다. 호텔 방과 아침 카페에서 클레망은 보존 전문가 아와의 도움으로, 줄로 지워진 이름의 눌린 자국을 사선광과 연필로 되살린다. 드러난 첫 글자들은 'L, a, p'. 그의 성이다.
 
 ---
 
@@ -146,11 +146,11 @@
 
 ### 장면 5. Awa, conservatrice — 카페, 같은 아침
 
-**Awa** : Monsieur Laporte ? Awa Keïta. Mon oncle m'a dit que vous aviez besoin d'une paire d'yeux et d'un peu de discrétion.
+**Awa** : Monsieur Laporte ? Awa Keïta. Mon père m'a dit que vous aviez besoin d'une paire d'yeux et d'un peu de discrétion.
 
 **Clément** : Merci d'être venue si tôt, mademoiselle. On m'a dit que vous travailliez au musée.
 
-**Awa** : Je suis conservatrice des documents sur papier. Les manuscrits, les registres coloniaux, ce genre de choses.
+**Awa** : Mon second diplôme, à Lyon, est en conservation des documents sur papier ; je travaille au musée trois jours par semaine. Les manuscrits, les registres coloniaux, ce genre de choses.
 
 **Clément** : Alors vous savez mieux que moi ce qu'un papier peut garder en mémoire.
 
@@ -208,13 +208,13 @@
 
 ### 장면 7. Qui a barré ? — 카페, 조금 뒤
 
-**Clément** : Mademoiselle Keïta, une question que vous n'êtes pas obligée de comprendre. Votre oncle connaissait-il ce nom ?
+**Clément** : Mademoiselle Keïta, une question que vous n'êtes pas obligée de comprendre. Votre père connaissait-il ce nom ?
 
-**Awa** : Mon oncle connaît tous les noms de ce cahier. C'est lui qui les dictait.
+**Awa** : Mon père connaît tous les noms de ce cahier. C'est lui qui les dictait.
 
 **Clément** : Il les dictait ? Je croyais qu'il ne faisait que le garder.
 
-**Awa** : Il a gardé le cahier pour un ami, un ancien diplomate. Mais les premières pages, c'est la main de mon oncle.
+**Awa** : Il a gardé le cahier pour un ami, un ancien diplomate. Mais les premières pages, c'est la main de mon père.
 
 **Clément** : Vous êtes sûre de ce que vous dites ?
 
@@ -222,11 +222,11 @@
 
 **Clément** : Alors si les premières pages sont de sa main, la rature est de la sienne aussi.
 
-**Awa** : Je n'ai pas dit cela. Je n'accuse jamais mon oncle sans qu'il soit là.
+**Awa** : Je n'ai pas dit cela. Je n'accuse jamais mon père sans qu'il soit là.
 
 **Clément** : C'est la réponse d'une famille bien élevée.
 
-**Awa** : C'est la réponse d'une nièce. Je lui dois mes études, mon poste, jusqu'à ce tailleur.
+**Awa** : C'est la réponse d'une fille. Je lui dois mes études, mon poste, jusqu'à ce tailleur.
 
 **Clément** : Une dette, donc.
 
@@ -254,13 +254,13 @@
 
 **Clément** : Joli. Mais je préfère les politesses qu'on peut refuser.
 
-**Awa** : Voulez-vous que je rapporte le cahier à mon oncle ?
+**Awa** : Voulez-vous que je rapporte le cahier à mon père ?
 
 **Clément** : Non. Il m'a dit « avant midi », et je rendrai moi-même ce que j'ai emprunté.
 
 **Awa** : Les gens qui rendent eux-mêmes sont ceux qui se font arrêter, monsieur Laporte.
 
-**Clément** : Alors dites à votre oncle que j'étais un homme ponctuel.
+**Clément** : Alors dites à votre père que j'étais un homme ponctuel.
 
 **Awa** : Vous avez l'air bien sûr de vous.
 
@@ -487,11 +487,11 @@
 
 ### 장면 5. Awa, conservatrice — 카페, 같은 아침
 
-**Awa** : 라포르트 씨? 아와 케이타입니다. 삼촌께서 눈 한 쌍과 약간의 신중함이 필요하다고 하시던데요.
+**Awa** : 라포르트 씨? 아와 케이타입니다. 아버님께서 눈 한 쌍과 약간의 신중함이 필요하다고 하시던데요.
 
 **Clément** : 이렇게 일찍 와 주셔서 감사합니다, 아가씨. 박물관에서 일하신다고 들었습니다.
 
-**Awa** : 종이 문서 보존 담당입니다. 필사본이나 식민지 시절 대장 같은 것들이죠.
+**Awa** : 리옹에서 딴 두 번째 학위가 종이 문서 보존이에요. 일주일에 사흘은 박물관에서 일합니다. 필사본이나 식민지 시절 대장 같은 것들이죠.
 
 **Clément** : 그럼 종이가 무엇을 기억하는지는 저보다 잘 아시겠군요.
 
@@ -549,25 +549,25 @@
 
 ### 장면 7. Qui a barré ? — 카페, 조금 뒤
 
-**Clément** : 케이타 양, 이해하지 않으셔도 되는 질문을 하겠습니다. 삼촌께서는 이 이름을 알고 계셨을까요?
+**Clément** : 케이타 양, 이해하지 않으셔도 되는 질문을 하겠습니다. 아버님께서는 이 이름을 알고 계셨을까요?
 
-**Awa** : 삼촌은 이 장부의 모든 이름을 알고 계세요. 불러 주신 게 바로 삼촌이니까요.
+**Awa** : 아버지는 이 장부의 모든 이름을 알고 계세요. 불러 주신 게 바로 아버지가니까요.
 
 **Clément** : 불러 주셨다고요? 보관만 하는 줄 알았는데요.
 
-**Awa** : 외교관이던 친구 대신 장부를 보관해 왔죠. 하지만 앞쪽 몇 장은 삼촌의 필적이에요.
+**Awa** : 외교관이던 친구 대신 장부를 보관해 왔죠. 하지만 앞쪽 몇 장은 아버지의 필적이에요.
 
 **Clément** : 확실한가요?
 
-**Awa** : 하루 종일 필적을 읽는 사람이에요. 삼촌의 d 고리는 천 개 중에서도 알아봐요.
+**Awa** : 하루 종일 필적을 읽는 사람이에요. 아버지의 d 고리는 천 개 중에서도 알아봐요.
 
-**Clément** : 앞쪽이 삼촌의 필적이라면 줄을 그은 것도 삼촌이겠군요.
+**Clément** : 앞쪽이 아버지의 필적이라면 줄을 그은 것도 아버지가겠군요.
 
-**Awa** : 그렇게 말하진 않았어요. 삼촌이 안 계신 자리에서 삼촌을 탓하지는 않습니다.
+**Awa** : 그렇게 말하진 않았어요. 아버지가 안 계신 자리에서 아버지를 탓하지는 않습니다.
 
 **Clément** : 교양 있는 집안다운 대답이군요.
 
-**Awa** : 조카다운 대답이에요. 학업도, 일자리도, 이 정장까지도 삼촌 덕이니까요.
+**Awa** : 딸다운 대답이에요. 학업도, 일자리도, 이 정장까지도 아버지 덕이니까요.
 
 **Clément** : 빚이군요.
 
@@ -595,13 +595,13 @@
 
 **Clément** : 멋진 말이군요. 하지만 저는 거절할 수 있는 예의가 더 좋습니다.
 
-**Awa** : 장부를 삼촌께 돌려 드릴까요?
+**Awa** : 장부를 아버님께 돌려 드릴까요?
 
 **Clément** : 아닙니다. "정오 전까지"라고 하셨으니 빌린 건 제가 직접 돌려주겠습니다.
 
 **Awa** : 직접 돌려주는 사람들이 붙잡히는 법이에요, 라포르트 씨.
 
-**Clément** : 그럼 삼촌께 제가 시간을 잘 지키는 사람이었다고 전해 주세요.
+**Clément** : 그럼 아버님께 제가 시간을 잘 지키는 사람이었다고 전해 주세요.
 
 **Awa** : 자신만만해 보이시네요.
 

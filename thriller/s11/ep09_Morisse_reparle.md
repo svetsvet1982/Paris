@@ -60,7 +60,7 @@
 
 **L'infirmière** : Deux, pas davantage, et jamais plus d'une demi-heure. Il se fatigue vite.
 
-**Clément** : Je vois. Le docteur Kessler est-il de garde aujourd'hui ?
+**Clément** : Je vois. Le docteur Lambert est-il de garde aujourd'hui ?
 
 **L'infirmière** : Oui, il termine sa tournée. Souhaitez-vous qu'on le prévienne ?
 
@@ -94,7 +94,7 @@
 
 **Morisse** : Je sais. Tu as ce regard que j'ai appris aux stagiaires, celui qui fait semblant de ne rien demander.
 
-**Clément** : Le docteur Kessler va nous rejoindre. Il restera pendant l'entretien.
+**Clément** : Le docteur Lambert va nous rejoindre. Il restera pendant l'entretien.
 
 **Morisse** : Un témoin en blouse blanche. Tu me prends donc pour un homme qui pourrait se rétracter.
 
@@ -112,9 +112,9 @@
 
 ### 장면 4. Avant Garnier, il y avait Tilleul — 같은 병실
 
-*(Le docteur Kessler entre, salue d'un signe de tête et s'adosse au mur près de la fenêtre.)*
+*(Le docteur Lambert entre, salue d'un signe de tête et s'adosse au mur près de la fenêtre.)*
 
-**Kessler** : Je resterai là, messieurs. Si le patient montre des signes de fatigue, j'interromps.
+**Lambert** : Je resterai là, messieurs. Si le patient montre des signes de fatigue, j'interromps.
 
 **Clément** : C'est entendu, docteur. Monsieur Morisse, je commence par le début, si vous le permettez.
 
@@ -182,13 +182,13 @@
 
 **Clément** : Docteur, je vais demander à monsieur Morisse de confirmer qu'il parle librement.
 
-**Kessler** : Monsieur Morisse, êtes-vous en possession de vos facultés et parlez-vous de votre plein gré ?
+**Lambert** : Monsieur Morisse, êtes-vous en possession de vos facultés et parlez-vous de votre plein gré ?
 
 **Morisse** : Mon cerveau est le dernier organe qui me reste fidèle, docteur. Oui.
 
-**Clément** : Je note la date, l'heure et le lieu, ainsi que la présence du docteur Kessler.
+**Clément** : Je note la date, l'heure et le lieu, ainsi que la présence du docteur Lambert.
 
-**Kessler** : Dix heures quarante, chambre quarante-deux. Je consigne mon avis médical de mon côté.
+**Lambert** : Dix heures quarante, chambre quarante-deux. Je consigne mon avis médical de mon côté.
 
 **Clément** : Monsieur Morisse, je vous relirai vos déclarations par paragraphes, et vous corrigerez ce qui doit l'être.
 
@@ -208,7 +208,7 @@
 
 **Clément** : Je l'écris tel quel. Le docteur et vous signerez en bas de chaque page.
 
-**Kessler** : Je signerai, en précisant que le patient était lucide et qu'il n'a subi aucune pression.
+**Lambert** : Je signerai, en précisant que le patient était lucide et qu'il n'a subi aucune pression.
 
 ### 장면 7. Le poids du consentement — 같은 병실
 
@@ -242,7 +242,7 @@
 
 ### 장면 8. Une phrase de trop — 같은 병실
 
-**Kessler** : Messieurs, vingt minutes. Je vous demande de ne pas dépasser la demi-heure.
+**Lambert** : Messieurs, vingt minutes. Je vous demande de ne pas dépasser la demi-heure.
 
 **Clément** : Encore quelques minutes, docteur. Monsieur Morisse, une dernière question sur le Conseil.
 
@@ -264,7 +264,7 @@
 
 **Morisse** : Alors cherche le document qui n'a jamais été signé. C'est là que les vrais noms se cachent.
 
-**Kessler** : Voilà, c'est assez. Son pouls s'accélère.
+**Lambert** : Voilà, c'est assez. Son pouls s'accélère.
 
 **Morisse** : Docteur, vous coupez toujours aux meilleurs passages.
 
@@ -276,7 +276,7 @@
 
 **Aubry** : Je vous écoute. Soyez bref, je déjeune avec le ministre dans une heure.
 
-**Clément** : Déposition obtenue, signée par Morisse et par le docteur Kessler. Garnier agissait sous contrainte familiale.
+**Clément** : Déposition obtenue, signée par Morisse et par le docteur Lambert. Garnier agissait sous contrainte familiale.
 
 **Aubry** : Quel type de contrainte ? Précisez les termes, car le juge les pèsera.
 
@@ -403,7 +403,7 @@
 
 **L'infirmière** : 두 분까지만, 그리고 삼십 분을 넘기면 안 됩니다. 쉽게 지치시거든요.
 
-**Clément** : 알겠습니다. 오늘 케슬러 선생님이 당직이신가요?
+**Clément** : 알겠습니다. 오늘 랑베르 선생님이 당직이신가요?
 
 **L'infirmière** : 네, 회진을 마치는 중이에요. 알려 드릴까요?
 
@@ -437,7 +437,7 @@
 
 **Morisse** : 알아. 내가 실습생들에게 가르친 그 눈빛이군, 아무것도 묻지 않는 척하는 눈.
 
-**Clément** : 케슬러 선생님이 곧 합류하실 겁니다. 면담 내내 계실 거예요.
+**Clément** : 랑베르 선생님이 곧 합류하실 겁니다. 면담 내내 계실 거예요.
 
 **Morisse** : 흰 가운을 입은 증인이라. 내가 말을 바꿀 수 있는 사람이라고 보는 건가.
 
@@ -455,9 +455,9 @@
 
 ### 장면 4. Avant Garnier, il y avait Tilleul — 같은 병실
 
-*(케슬러 의사가 들어와 고개로 인사하고 창가 벽에 기대어 선다.)*
+*(랑베르 의사가 들어와 고개로 인사하고 창가 벽에 기대어 선다.)*
 
-**Kessler** : 저는 여기 있겠습니다, 두 분. 환자분이 피곤해 보이면 제가 중단시키겠습니다.
+**Lambert** : 저는 여기 있겠습니다, 두 분. 환자분이 피곤해 보이면 제가 중단시키겠습니다.
 
 **Clément** : 알겠습니다, 선생님. 모리스 씨, 괜찮으시다면 처음부터 시작하겠습니다.
 
@@ -525,13 +525,13 @@
 
 **Clément** : 선생님, 모리스 씨께 자유 의사로 말씀하시는지 확인을 부탁드리겠습니다.
 
-**Kessler** : 모리스 씨, 판단력이 온전하시며 자유 의사로 말씀하고 계십니까?
+**Lambert** : 모리스 씨, 판단력이 온전하시며 자유 의사로 말씀하고 계십니까?
 
 **Morisse** : 내 뇌는 나에게 마지막으로 충실한 장기요, 선생. 그렇소.
 
-**Clément** : 날짜와 시각, 장소, 그리고 케슬러 선생님의 입회를 기록합니다.
+**Clément** : 날짜와 시각, 장소, 그리고 랑베르 선생님의 입회를 기록합니다.
 
-**Kessler** : 10시 40분, 42호실입니다. 의학적 소견은 제 쪽에서 따로 기록하겠습니다.
+**Lambert** : 10시 40분, 42호실입니다. 의학적 소견은 제 쪽에서 따로 기록하겠습니다.
 
 **Clément** : 모리스 씨, 진술을 단락별로 다시 읽어 드릴 테니 고칠 부분을 말씀해 주세요.
 
@@ -551,7 +551,7 @@
 
 **Clément** : 그대로 쓰겠습니다. 선생님과 모리스 씨가 각 쪽 하단에 서명하시게 됩니다.
 
-**Kessler** : 서명하겠습니다. 환자가 명료한 상태였고 어떤 압박도 받지 않았다는 점을 명시하고요.
+**Lambert** : 서명하겠습니다. 환자가 명료한 상태였고 어떤 압박도 받지 않았다는 점을 명시하고요.
 
 ### 장면 7. Le poids du consentement — 같은 병실
 
@@ -585,7 +585,7 @@
 
 ### 장면 8. Une phrase de trop — 같은 병실
 
-**Kessler** : 두 분, 20분 지났습니다. 30분은 넘기지 말아 주세요.
+**Lambert** : 두 분, 20분 지났습니다. 30분은 넘기지 말아 주세요.
 
 **Clément** : 몇 분만 더요, 선생님. 모리스 씨, 평의회에 대해 마지막으로 하나만 묻겠습니다.
 
@@ -607,7 +607,7 @@
 
 **Morisse** : 그렇다면 서명된 적 없는 문서를 찾게. 진짜 이름들은 거기에 숨어 있으니까.
 
-**Kessler** : 이제 충분합니다. 맥박이 빨라지고 있어요.
+**Lambert** : 이제 충분합니다. 맥박이 빨라지고 있어요.
 
 **Morisse** : 선생, 당신은 늘 제일 좋은 대목에서 끊는군.
 
@@ -619,7 +619,7 @@
 
 **Aubry** : 듣고 있어요. 짧게 하세요, 한 시간 뒤에 장관과 점심입니다.
 
-**Clément** : 진술 확보했고 모리스와 케슬러 선생이 서명했습니다. 가르니에는 가족 압박 속에서 움직였습니다.
+**Clément** : 진술 확보했고 모리스와 랑베르 선생이 서명했습니다. 가르니에는 가족 압박 속에서 움직였습니다.
 
 **Aubry** : 어떤 종류의 압박이죠? 표현을 정확히 하세요, 판사가 그 말을 저울질할 테니까.
 

@@ -5,7 +5,7 @@
 @skill: 확정 근거 정리 (독립된 증거를 겹쳐 결론 세우기)
 @daily: 퇴근길 대화
 @level: B2~C1
-@summary: 호적 조회에서 Garnier의 출생 기록이 1999년 재작성본임이 드러나고, 기록실 서가에서 1998년 베이루트에서 사망 처리된 Tilleul의 지문 카드가 나온다. 감정 결과 두 지문은 같은 사람의 것이다. 클레망은 증거를 네 겹으로 정리해 오브리에게 올리지만, 그녀는 이 이름을 이미 알고 있었다.
+@summary: 호적 조회에서 Garnier의 출생 기록이 1999년 재작성본임이 드러나고, 기록실 서가에서 1998년 사망 처리된 Tilleul의 지문 카드가 나온다. 감정 결과 두 지문은 같은 사람의 것이다. 클레망은 증거를 네 겹으로 정리해 오브리에게 올리지만, 그녀는 이 이름을 이미 알고 있었다.
 
 ## 1. Le guichet de l'état civil — 법무부 호적 열람실, 오전 9시
 L'employée: Numéro vingt-trois ! Le suivant, s'il vous plaît. || 23번! 다음 분 오세요.
@@ -58,10 +58,10 @@ Clément: Merci. Vous m'avez rendu un grand service. || 감사합니다. 큰 도
 
 ## 4. Le rayon des morts — 본청 기록실 지하, 오후 2시
 L'archiviste: Ce rayon, nous l'appelons « le rayon des morts ». Tous les officiers décédés en service. || 이 서가는 "죽은 자들의 서가"라고 부릅니다. 근무 중 사망한 장교들 전부요.
-Clément: Je cherche un nom : Tilleul. Daniel Tilleul. || 이름 하나를 찾습니다. Tilleul, 다니엘 Tilleul.
+Clément: Je cherche un nom : Tilleul. Daniel Revel, dit Tilleul. || 이름 하나를 찾습니다. Tilleul, 다니엘 르벨(일명 Tilleul).
 L'archiviste: Tilleul ? Pourquoi Tilleul ? || Tilleul이요? 왜 Tilleul이죠?
-Clément: Je préfère ne pas en dire plus. Il est mort à Beyrouth, je crois. || 더 말씀드리고 싶지 않습니다. 베이루트에서 죽었다고 알고 있어요.
-L'archiviste: Voilà. Boîte quarante-deux. Tilleul, Daniel, décédé en mille neuf cent quatre-vingt-dix-huit. || 여기 있습니다. 42번 상자. Tilleul, 다니엘, 1998년 사망.
+Clément: Je préfère ne pas en dire plus. Il est mort à Paris, je crois, après son dernier poste, à Beyrouth. || 더 말씀드리고 싶지 않습니다. 파리에서, 마지막 근무지였던 베이루트 다음에 죽었다고 알고 있어요.
+L'archiviste: Voilà. Boîte quarante-deux. Revel, Daniel, dit Tilleul, décédé en mille neuf cent quatre-vingt-dix-huit. || 여기 있습니다. 42번 상자. 르벨 다니엘, 일명 Tilleul, 1998년 사망.
 Clément: Un accident de voiture, dit le rapport. || 보고서에는 교통사고라고 되어 있군요.
 L'archiviste: Un accident, et un corps non identifié sur place. Fait rare : l'identification a été faite par document. || 사고였고 현장에서 시신은 신원 미확인이었습니다. 드문 경우죠. 서류로 신원을 확인했어요.
 Clément: Par document ? Pas d'empreintes, pas de dents ? || 서류로요? 지문도 치아도 없이요?
@@ -104,7 +104,7 @@ Clément: Ou par le silence de quelqu'un d'autre. || 아니면 다른 누군가�
 
 ## 7. Le rapport à la directrice — 오브리의 집무실, 오후 7시
 Aubry: Je vous écoute. Pas de préambule. || 말씀하세요. 서두는 생략하고요.
-Clément: Antoine Garnier n'existe pas avant mille neuf cent quatre-vingt-dix-neuf. Sa vie d'avant est celle d'un mort, Daniel Tilleul. || 앙투안 Garnier는 1999년 이전엔 존재하지 않습니다. 그 이전의 삶은 죽은 사람 다니엘 Tilleul의 것입니다.
+Clément: Antoine Garnier n'existe pas avant mille neuf cent quatre-vingt-dix-neuf. Sa vie d'avant est celle d'un mort, Daniel Revel, dit Tilleul. || 앙투안 Garnier는 1999년 이전엔 존재하지 않습니다. 그 이전의 삶은 죽은 사람 다니엘 르벨(일명 Tilleul)의 것입니다.
 Aubry: Une identité de substitution. || 대체 신분이군요.
 Clément: Il a vécu sous le nom d'un défunt, puis il a pris un autre nom, plus propre, pour entrer chez nous. || 고인의 이름으로 살다가, 우리 조직에 들어오려고 더 깨끗한 이름을 취했습니다.
 Aubry: Qui a validé son recrutement ? || 누가 그의 채용을 승인했습니까?
@@ -119,7 +119,7 @@ Aubry: Prudent. Trop, peut-être. || 신중하군요. 어쩌면 지나치게.
 Clément: On ne l'est jamais assez dans une maison de verre. || 유리 집에서는 아무리 신중해도 충분하지 않습니다.
 
 ## 8. Le nom connu — 오브리의 집무실, 오후 7시 30분
-Aubry: Daniel Tilleul. Cela fait longtemps que je n'avais pas entendu ce nom. || 다니엘 Tilleul. 오랜만에 듣는 이름이군요.
+Aubry: Daniel Revel, dit Tilleul. Cela fait longtemps que je n'avais pas entendu ce nom. || 다니엘 르벨(일명 Tilleul). 오랜만에 듣는 이름이군요.
 Clément: Vous le connaissiez ? || 아는 사람이었습니까?
 Aubry: Je savais qu'il avait existé. Et qu'il était mort. Ce n'est pas la même chose que le connaître. || 존재했고 죽었다는 건 알았습니다. 안다고 하는 것과는 다르죠.
 Clément: La directrice des opérations de l'époque, c'était vous ? || 당시 작전국장이 당신이셨습니까?
@@ -156,7 +156,7 @@ Clément: Je vous ai réveillé ? || 깨웠나요?
 Morisse: À mon âge, on ne dort plus, on attend. Qu'est-ce que tu cherches, Clément ? || 이 나이엔 자는 게 아니라 기다린다. 뭘 찾고 있니, 클레망?
 Clément: Un homme, qui n'a pas toujours porté le même nom. || 한 사람요. 늘 같은 이름으로 살지는 않았던.
 Morisse: Cela fait beaucoup de monde, dans notre métier. || 우리 직업엔 그런 사람이 많지.
-Clément: Celui-ci est mort une fois, à Beyrouth. || 이 사람은 베이루트에서 한 번 죽었어요.
+Clément: Celui-ci est mort une fois, à Paris, après Beyrouth. || 이 사람은 베이루트 근무 뒤 파리에서 한 번 죽었어요.
 Morisse: ... Je vois. || …그렇구나.
 Clément: Vous avez un souvenir ? || 기억나는 게 있으십니까?
 Morisse: J'ai tant de souvenirs que j'ai appris à ne les montrer à personne. Pas même au téléphone. || 기억이 너무 많아서 아무에게도 보이지 않는 법을 배웠다. 전화로는 더더욱.

@@ -8,7 +8,7 @@
 | 난이도 | B2~C1 |
 | 분량 | 대사 138턴 · 장면 10개 · 핵심 표현 28개 |
 
-> 호적 조회에서 Garnier의 출생 기록이 1999년 재작성본임이 드러나고, 기록실 서가에서 1998년 베이루트에서 사망 처리된 Tilleul의 지문 카드가 나온다. 감정 결과 두 지문은 같은 사람의 것이다. 클레망은 증거를 네 겹으로 정리해 오브리에게 올리지만, 그녀는 이 이름을 이미 알고 있었다.
+> 호적 조회에서 Garnier의 출생 기록이 1999년 재작성본임이 드러나고, 기록실 서가에서 1998년 사망 처리된 Tilleul의 지문 카드가 나온다. 감정 결과 두 지문은 같은 사람의 것이다. 클레망은 증거를 네 겹으로 정리해 오브리에게 올리지만, 그녀는 이 이름을 이미 알고 있었다.
 
 ---
 
@@ -110,13 +110,13 @@
 
 **L'archiviste** : Ce rayon, nous l'appelons « le rayon des morts ». Tous les officiers décédés en service.
 
-**Clément** : Je cherche un nom : Tilleul. Daniel Tilleul.
+**Clément** : Je cherche un nom : Tilleul. Daniel Revel, dit Tilleul.
 
 **L'archiviste** : Tilleul ? Pourquoi Tilleul ?
 
-**Clément** : Je préfère ne pas en dire plus. Il est mort à Beyrouth, je crois.
+**Clément** : Je préfère ne pas en dire plus. Il est mort à Paris, je crois, après son dernier poste, à Beyrouth.
 
-**L'archiviste** : Voilà. Boîte quarante-deux. Tilleul, Daniel, décédé en mille neuf cent quatre-vingt-dix-huit.
+**L'archiviste** : Voilà. Boîte quarante-deux. Revel, Daniel, dit Tilleul, décédé en mille neuf cent quatre-vingt-dix-huit.
 
 **Clément** : Un accident de voiture, dit le rapport.
 
@@ -196,7 +196,7 @@
 
 **Aubry** : Je vous écoute. Pas de préambule.
 
-**Clément** : Antoine Garnier n'existe pas avant mille neuf cent quatre-vingt-dix-neuf. Sa vie d'avant est celle d'un mort, Daniel Tilleul.
+**Clément** : Antoine Garnier n'existe pas avant mille neuf cent quatre-vingt-dix-neuf. Sa vie d'avant est celle d'un mort, Daniel Revel, dit Tilleul.
 
 **Aubry** : Une identité de substitution.
 
@@ -224,7 +224,7 @@
 
 ### 장면 8. Le nom connu — 오브리의 집무실, 오후 7시 30분
 
-**Aubry** : Daniel Tilleul. Cela fait longtemps que je n'avais pas entendu ce nom.
+**Aubry** : Daniel Revel, dit Tilleul. Cela fait longtemps que je n'avais pas entendu ce nom.
 
 **Clément** : Vous le connaissiez ?
 
@@ -294,7 +294,7 @@
 
 **Morisse** : Cela fait beaucoup de monde, dans notre métier.
 
-**Clément** : Celui-ci est mort une fois, à Beyrouth.
+**Clément** : Celui-ci est mort une fois, à Paris, après Beyrouth.
 
 **Morisse** : ... Je vois.
 
@@ -445,13 +445,13 @@
 
 **L'archiviste** : 이 서가는 "죽은 자들의 서가"라고 부릅니다. 근무 중 사망한 장교들 전부요.
 
-**Clément** : 이름 하나를 찾습니다. Tilleul, 다니엘 Tilleul.
+**Clément** : 이름 하나를 찾습니다. Tilleul, 다니엘 르벨(일명 Tilleul).
 
 **L'archiviste** : Tilleul이요? 왜 Tilleul이죠?
 
-**Clément** : 더 말씀드리고 싶지 않습니다. 베이루트에서 죽었다고 알고 있어요.
+**Clément** : 더 말씀드리고 싶지 않습니다. 파리에서, 마지막 근무지였던 베이루트 다음에 죽었다고 알고 있어요.
 
-**L'archiviste** : 여기 있습니다. 42번 상자. Tilleul, 다니엘, 1998년 사망.
+**L'archiviste** : 여기 있습니다. 42번 상자. 르벨 다니엘, 일명 Tilleul, 1998년 사망.
 
 **Clément** : 보고서에는 교통사고라고 되어 있군요.
 
@@ -531,7 +531,7 @@
 
 **Aubry** : 말씀하세요. 서두는 생략하고요.
 
-**Clément** : 앙투안 Garnier는 1999년 이전엔 존재하지 않습니다. 그 이전의 삶은 죽은 사람 다니엘 Tilleul의 것입니다.
+**Clément** : 앙투안 Garnier는 1999년 이전엔 존재하지 않습니다. 그 이전의 삶은 죽은 사람 다니엘 르벨(일명 Tilleul)의 것입니다.
 
 **Aubry** : 대체 신분이군요.
 
@@ -559,7 +559,7 @@
 
 ### 장면 8. Le nom connu — 오브리의 집무실, 오후 7시 30분
 
-**Aubry** : 다니엘 Tilleul. 오랜만에 듣는 이름이군요.
+**Aubry** : 다니엘 르벨(일명 Tilleul). 오랜만에 듣는 이름이군요.
 
 **Clément** : 아는 사람이었습니까?
 
@@ -629,7 +629,7 @@
 
 **Morisse** : 우리 직업엔 그런 사람이 많지.
 
-**Clément** : 이 사람은 베이루트에서 한 번 죽었어요.
+**Clément** : 이 사람은 베이루트 근무 뒤 파리에서 한 번 죽었어요.
 
 **Morisse** : …그렇구나.
 

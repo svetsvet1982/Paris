@@ -256,7 +256,7 @@
 
 ### 장면 9. La question du livre — 서재, 자정 무렵
 
-**Clément** : Monsieur Keïta, on parle beaucoup d'un carnet qui aurait appartenu à Paul Verdier.
+**Clément** : Monsieur Keïta, on parle beaucoup d'un carnet qui aurait appartenu à Paul Vernay.
 
 **Keïta** : On parle beaucoup de choses. Les mots sont gratuits, c'est ce qui les rend dangereux.
 
@@ -588,7 +588,7 @@
 
 ### 장면 9. La question du livre — 서재, 자정 무렵
 
-**Clément** : 케이타 씨, 폴 베르디에의 것이었다는 수첩 이야기가 많이 돕니다.
+**Clément** : 케이타 씨, 폴 베르네의 것이었다는 수첩 이야기가 많이 돕니다.
 
 **Keïta** : 사람들은 많은 걸 이야기하지. 말은 공짜라서 위험한 거야.
 

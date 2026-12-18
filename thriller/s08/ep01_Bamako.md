@@ -8,7 +8,7 @@
 | 난이도 | B2~C1 |
 | 분량 | 대사 144턴 · 장면 10개 · 핵심 표현 20개 |
 
-> Aubry는 퇴직 외교관 Paul Verdier가 남긴 것으로 알려진 인맥 장부를 찾으라고 지시한다. 클레망은 바마코에 도착해 호텔에 투숙하고, 장부가 누구의 손을 거쳐 왔는지부터 거꾸로 캔다. 소문은 넘치지만 실물을 본 사람은 없고, 마지막에 문 밑으로 초대장 한 장이 들어온다.
+> Aubry는 퇴직 외교관 Paul Vernay가 남긴 것으로 알려진 인맥 장부를 찾으라고 지시한다. 클레망은 바마코에 도착해 호텔에 투숙하고, 장부가 누구의 손을 거쳐 왔는지부터 거꾸로 캔다. 소문은 넘치지만 실물을 본 사람은 없고, 마지막에 문 밑으로 초대장 한 장이 들어온다.
 
 ---
 
@@ -20,7 +20,7 @@
 
 **Clément** : Voilà un début qui m'inquiète toujours, madame la directrice.
 
-**Aubry** : Il est fait pour cela. Connaissez-vous le nom de Paul Verdier ?
+**Aubry** : Il est fait pour cela. Connaissez-vous le nom de Paul Vernay ?
 
 **Clément** : Un ancien diplomate, si ma mémoire est bonne. Il a fini sa carrière à Bamako.
 
@@ -120,9 +120,9 @@
 
 **Hélène** : Discret, ou payé pour l'être ?
 
-**Clément** : La nuance m'échappe encore. Parle-moi de Verdier.
+**Clément** : La nuance m'échappe encore. Parle-moi de Vernay.
 
-**Hélène** : Paul Verdier est mort il y a six ans, dans son lit, ce qui est déjà un exploit dans ce métier.
+**Hélène** : Paul Vernay est mort il y a six ans, dans son lit, ce qui est déjà un exploit dans ce métier.
 
 **Clément** : Il avait de la famille là-bas ?
 
@@ -148,7 +148,7 @@
 
 **Dembélé** : Je suis employé local, monsieur. Ma permission n'a pas beaucoup de valeur.
 
-**Clément** : Elle en a pour moi. Où se trouvait Verdier avant sa mort ?
+**Clément** : Elle en a pour moi. Où se trouvait Vernay avant sa mort ?
 
 **Dembélé** : Dans une maison du quartier de Badalabougou. Il recevait tout le monde, le soir, sur sa terrasse.
 
@@ -238,7 +238,7 @@
 
 **La voisine** : Vous cherchez quelqu'un ? Cette maison est vide depuis six ans.
 
-**Clément** : J'ai connu monsieur Verdier autrefois. Je passais lui dire bonjour.
+**Clément** : J'ai connu monsieur Vernay autrefois. Je passais lui dire bonjour.
 
 **La voisine** : Il ne reçoit plus personne, le pauvre. On a même vidé ses étagères.
 
@@ -365,7 +365,7 @@
 
 **Clément** : 그런 시작은 늘 저를 불안하게 합니다, 국장님.
 
-**Aubry** : 그러라고 있는 시작이죠. 폴 베르디에라는 이름을 아십니까?
+**Aubry** : 그러라고 있는 시작이죠. 폴 베르네라는 이름을 아십니까?
 
 **Clément** : 전직 외교관으로 알고 있습니다. 바마코에서 경력을 마쳤죠.
 
@@ -465,9 +465,9 @@
 
 **Hélène** : 말이 적은 거야, 아니면 그러라고 돈을 받은 거야?
 
-**Clément** : 그 차이는 아직 잘 모르겠어. 베르디에 얘기를 해 줘.
+**Clément** : 그 차이는 아직 잘 모르겠어. 베르네 얘기를 해 줘.
 
-**Hélène** : 폴 베르디에는 육 년 전에 침대에서 죽었어. 이 바닥에서는 그것만으로도 대단한 일이지.
+**Hélène** : 폴 베르네는 육 년 전에 침대에서 죽었어. 이 바닥에서는 그것만으로도 대단한 일이지.
 
 **Clément** : 그곳에 가족이 있었어?
 
@@ -493,7 +493,7 @@
 
 **Dembélé** : 저는 현지 직원입니다, 선생님. 제 허락은 별 가치가 없습니다.
 
-**Clément** : 저에게는 있습니다. 베르디에는 죽기 전에 어디에 있었습니까?
+**Clément** : 저에게는 있습니다. 베르네는 죽기 전에 어디에 있었습니까?
 
 **Dembélé** : 바달라부구 구역의 집에 있었습니다. 저녁마다 테라스에서 모두를 맞이했죠.
 
@@ -583,7 +583,7 @@
 
 **La voisine** : 누굴 찾으세요? 그 집은 육 년째 비어 있어요.
 
-**Clément** : 예전에 베르디에 씨를 알았습니다. 인사나 하려고 들렀어요.
+**Clément** : 예전에 베르네 씨를 알았습니다. 인사나 하려고 들렀어요.
 
 **La voisine** : 그 불쌍한 양반은 이제 아무도 안 만나요. 책장까지 싹 비웠죠.
 

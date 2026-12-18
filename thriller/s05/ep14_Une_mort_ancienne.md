@@ -8,7 +8,7 @@
 | 난이도 | B1~B2 |
 | 분량 | 대사 133턴 · 장면 10개 · 핵심 표현 20개 |
 
-> 클레망은 구청 호적 창구에서 Tilleul(질 베르디에)의 1998년 사망 기록을 확인한다. 사망증명서의 양식과 의사 서명은 몇 년 뒤에야 존재한 것이고, 그가 죽었다는 날짜 이후에도 그의 서명이 매달 나온다. 같은 문서를 일주일 전 누군가 먼저 열람했다는 사실까지 드러난다.
+> 클레망은 구청 호적 창구에서 Tilleul(다니엘 르벨)의 1998년 사망 기록을 확인한다. 사망증명서의 양식과 의사 서명은 몇 년 뒤에야 존재한 것이고, 그가 죽었다는 날짜 이후에도 그의 서명이 매달 나온다. 같은 문서를 일주일 전 누군가 먼저 열람했다는 사실까지 드러난다.
 
 ---
 
@@ -24,7 +24,7 @@
 
 **La standardiste** : Dans quel arrondissement le décès a-t-il été enregistré ?
 
-**Clément** : Le douzième. Au nom de Verdier, Gilles.
+**Clément** : Le douzième. Au nom de Revel, Daniel.
 
 **La standardiste** : Vous êtes de la famille, monsieur ?
 
@@ -86,7 +86,7 @@
 
 **L'agente** : Oui. Au nom de qui, l'acte ?
 
-**Clément** : Verdier, Gilles. Décédé le quatorze septembre.
+**Clément** : Revel, Daniel. Décédé le quatorze septembre.
 
 **L'agente** : Un instant, je consulte la table décennale. Je trouve un acte numéro mille cent vingt-sept, déclaré le seize septembre.
 
@@ -112,7 +112,7 @@
 
 **L'agente** : L'acte lui-même, les pièces annexes, et la mention portée en marge.
 
-**Clément** : « Verdier, Gilles Jean, né à Rouen le douze mars mil neuf cent cinquante-deux. »
+**Clément** : « Revel, Daniel Jean, né à Rouen le douze mars mil neuf cent cinquante-deux. »
 
 **L'agente** : Décédé à Paris, domicile, trente et un rue des Plantes. Déclarant : un voisin, monsieur Perrin.
 
@@ -280,7 +280,7 @@
 
 **Aubry** : Laporte, entrez. Vous avez demandé à me voir, sans rendez-vous.
 
-**Clément** : Oui, Madame la directrice. Gilles Verdier, dit Tilleul, a été déclaré mort en mil neuf cent quatre-vingt-dix-huit.
+**Clément** : Oui, Madame la directrice. Daniel Revel, dit Tilleul, a été déclaré mort en mil neuf cent quatre-vingt-dix-huit.
 
 **Aubry** : Cela, je le sais. Je lis aussi les dossiers.
 
@@ -349,7 +349,7 @@
 
 **La standardiste** : 어느 구에서 사망이 등록됐나요?
 
-**Clément** : 12구입니다. 이름은 베르디에, 질입니다.
+**Clément** : 12구입니다. 이름은 르벨, 다니엘입니다.
 
 **La standardiste** : 가족이신가요?
 
@@ -411,7 +411,7 @@
 
 **L'agente** : 네. 증서는 누구 이름으로 되어 있나요?
 
-**Clément** : 베르디에, 질. 9월 14일 사망입니다.
+**Clément** : 르벨, 다니엘. 9월 14일 사망입니다.
 
 **L'agente** : 잠깐만요, 십 년 색인표를 찾아볼게요. 1127번 증서가 있습니다. 9월 16일 신고분이에요.
 
@@ -437,7 +437,7 @@
 
 **L'agente** : 증서 자체, 첨부 서류, 그리고 여백에 적힌 기재 사항이에요.
 
-**Clément** : "베르디에, 질 장, 1952년 3월 12일 루앙 출생."
+**Clément** : "르벨, 다니엘 장, 1952년 3월 12일 루앙 출생."
 
 **L'agente** : 파리 자택 사망, 플랑트 거리 31번지입니다. 신고인은 이웃 페랭 씨고요.
 
@@ -605,7 +605,7 @@
 
 **Aubry** : 라포르트, 들어와요. 약속도 없이 뵙자고 했더군요.
 
-**Clément** : 네, 국장님. 질 베르디에, 일명 틸욀은 1998년에 사망한 것으로 처리됐습니다.
+**Clément** : 네, 국장님. 다니엘 르벨, 일명 틸욀은 1998년에 사망한 것으로 처리됐습니다.
 
 **Aubry** : 그건 압니다. 저도 서류는 읽으니까요.
 

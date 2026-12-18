@@ -54,7 +54,7 @@
 
 **Clément** : Objectif présumé : un second événement filmé, destiné à la presse avant l'ouverture du sommet.
 
-**Inès** : Le premier événement, celui du poste-frontière, a déjà produit ses effets.
+**Salomé** : Le premier événement, celui du poste-frontière, a déjà produit ses effets.
 
 **Clément** : Des déclarations, des mouvements de troupes de part et d'autre, et un ultimatum implicite.
 
@@ -66,7 +66,7 @@
 
 **Clément** : Parce que nous ne sommes pas une armée, et que personne ne nous a donné ce droit.
 
-**Inès** : Autrement dit, on désamorce par la vérité plutôt que par la force.
+**Salomé** : Autrement dit, on désamorce par la vérité plutôt que par la force.
 
 **Clément** : Par une vérité vérifiable, qu'un ambassadeur peut montrer à un général sans rougir.
 
@@ -82,15 +82,15 @@
 
 **Clément** : Premier temps, jeudi, de huit heures à dix-huit heures : établir que le premier événement est monté.
 
-**Inès** : Je commence par la vidéo du poste-frontière. L'ombre du mât projette un angle incompatible avec l'heure annoncée.
+**Salomé** : Je commence par la vidéo du poste-frontière. L'ombre du mât projette un angle incompatible avec l'heure annoncée.
 
 **Clément** : Quelle marge d'erreur ?
 
-**Inès** : Quarante minutes. Insuffisant pour un tribunal, largement suffisant pour douter.
+**Salomé** : Quarante minutes. Insuffisant pour un tribunal, largement suffisant pour douter.
 
 **Clément** : Il faut mieux. Il faut une preuve qu'un technicien pourra refaire, pas seulement croire.
 
-**Inès** : Alors j'ai besoin de la position exacte du mât et d'une image satellite datée.
+**Salomé** : Alors j'ai besoin de la position exacte du mât et d'une image satellite datée.
 
 **Nora** : Je les obtiens avant midi, via un fournisseur commercial. Rien de confidentiel.
 
@@ -104,7 +104,7 @@
 
 **Clément** : Alors le plan de repli : on bascule sur la voie politique, avec une alerte plus faible.
 
-**Inès** : Je préfère ne pas y penser. Une alerte faible, c'est une alerte qui sera ignorée.
+**Salomé** : Je préfère ne pas y penser. Une alerte faible, c'est une alerte qui sera ignorée.
 
 **Clément** : Je sais. C'est pourquoi le premier temps est le plus important.
 
@@ -128,7 +128,7 @@
 
 **Clément** : Exactement. La douane n'a pas à croire notre histoire, seulement à lire ses propres registres.
 
-**Inès** : Et si le transitaire a peur de représailles ?
+**Salomé** : Et si le transitaire a peur de représailles ?
 
 **Clément** : Il aura une raison de ne pas avoir peur : on ne lui demandera rien d'illégal.
 
@@ -144,7 +144,7 @@
 
 **Clément** : Dans cet ordre, et jamais en même temps. L'attaché de défense d'abord, à seize heures.
 
-**Inès** : Pourquoi lui ? Un attaché de défense a plutôt tendance à vouloir une guerre qu'à la refuser.
+**Salomé** : Pourquoi lui ? Un attaché de défense a plutôt tendance à vouloir une guerre qu'à la refuser.
 
 **Clément** : Un attaché de défense sait ce qu'une guerre coûte. Il a vu les listes de noms après coup.
 
@@ -160,7 +160,7 @@
 
 **Clément** : Oui, vingt-deux heures : assez tôt pour être publié, assez tard pour ne pas être dilué.
 
-**Inès** : Vous avez pensé à tout, sauf à ce qu'un général puisse ne pas vouloir de nos preuves.
+**Salomé** : Vous avez pensé à tout, sauf à ce qu'un général puisse ne pas vouloir de nos preuves.
 
 **Clément** : Je n'ai pas pensé à tout, j'ai pensé aux choses que je sais penser.
 
@@ -170,7 +170,7 @@
 
 **Clément** : Elle existe, mais elle est entre les mains de quelqu'un.
 
-**Inès** : Votre ancien contact, c'est ça ? Je commence à saisir.
+**Salomé** : Votre ancien contact, c'est ça ? Je commence à saisir.
 
 **Clément** : Samir Benali a transmis des rapports dont certains détails sont fictifs. Je pense qu'ils sont repris dans le scénario du convoi.
 
@@ -182,7 +182,7 @@
 
 **Clément** : C'est précisément la technique. Mais je ne sais pas si Samir l'a fait volontairement.
 
-**Inès** : Et s'il a menti pour nous nuire ? Alors nos empreintes ne sont que de la poussière.
+**Salomé** : Et s'il a menti pour nous nuire ? Alors nos empreintes ne sont que de la poussière.
 
 **Clément** : Dans ce cas, il le dira lui-même, ou il se taira, ce qui sera un autre aveu.
 
@@ -202,21 +202,21 @@
 
 **Bastien** : Je note, madame la cheffe de projet. En attendant, buvez, ça refroidit.
 
-**Inès** : Ce plan me plaît davantage que je ne le pensais. Il est propre.
+**Salomé** : Ce plan me plaît davantage que je ne le pensais. Il est propre.
 
 **Clément** : Propre, c'est un compliment que je ne reçois pas souvent. Merci.
 
-**Inès** : Vous n'avez prévu aucun geste que la loi réprouve. Cela vous rend presque sympathique.
+**Salomé** : Vous n'avez prévu aucun geste que la loi réprouve. Cela vous rend presque sympathique.
 
 **Clément** : Presque. Je ne suis jamais complètement sympathique avant le coucher du soleil.
 
-**Nora** : Et la lumière du soir, tu en as parlé pour la vidéo, Inès ?
+**Nora** : Et la lumière du soir, tu en as parlé pour la vidéo, Salomé ?
 
-**Inès** : Oui, je dois refaire une série de mesures au même horaire que l'événement, pour la comparaison.
+**Salomé** : Oui, je dois refaire une série de mesures au même horaire que l'événement, pour la comparaison.
 
 **Bastien** : Je vous conduis où vous voulez, à l'heure que vous voulez.
 
-**Inès** : Au bord de la mer, demain à seize heures, avec un mât, une règle et un ciel dégagé.
+**Salomé** : Au bord de la mer, demain à seize heures, avec un mât, une règle et un ciel dégagé.
 
 **Bastien** : Le mât, je m'en charge. Pour le ciel, je n'ai pas de contact.
 
@@ -228,7 +228,7 @@
 
 **Nora** : Sur la fiabilité de la source. Tout repose sur un homme qui nous en veut peut-être.
 
-**Inès** : Sur le délai. Si l'image satellite arrive en retard, mon analyse ne servira à rien.
+**Salomé** : Sur le délai. Si l'image satellite arrive en retard, mon analyse ne servira à rien.
 
 **Bastien** : Sur le transitaire. S'il se rétracte, nous n'avons pas de plan administratif.
 
@@ -240,9 +240,9 @@
 
 **Bastien** : Aïe. J'accepte la remarque avec élégance.
 
-**Clément** : Inès : fournir une version dégradée de l'analyse, utilisable même sans image satellite.
+**Clément** : Salomé : fournir une version dégradée de l'analyse, utilisable même sans image satellite.
 
-**Inès** : Ce sera moins précis, mais lisible. Je peux le faire en six heures.
+**Salomé** : Ce sera moins précis, mais lisible. Je peux le faire en six heures.
 
 **Nora** : Et le risque numéro un, la source ?
 
@@ -288,7 +288,7 @@
 
 **Bastien** : Vendredi, quatorze heures : le convoi doit être immobilisé. Point de contrôle deux.
 
-**Inès** : Vendredi, seize heures, dix-huit heures, vingt-deux heures : l'attaché, la mission, la presse.
+**Salomé** : Vendredi, seize heures, dix-huit heures, vingt-deux heures : l'attaché, la mission, la presse.
 
 **Nora** : Et en parallèle, tu traites la question Samir, sans calendrier fixe.
 
@@ -296,7 +296,7 @@
 
 **Bastien** : Je n'ai jamais travaillé dans une équipe qui disait ouvertement ce qu'elle ignorait.
 
-**Inès** : Cela change la qualité du silence. On ne se tait pas par peur, mais par méthode.
+**Salomé** : Cela change la qualité du silence. On ne se tait pas par peur, mais par méthode.
 
 **Clément** : Un tour de validation : chacun dit « oui », « non » ou « oui, mais ».
 
@@ -304,7 +304,7 @@
 
 **Bastien** : Oui. Sans réserve, pour une fois.
 
-**Inès** : Oui, mais je veux que vous me promettiez de ne pas modifier mes conclusions sous la pression.
+**Salomé** : Oui, mais je veux que vous me promettiez de ne pas modifier mes conclusions sous la pression.
 
 **Clément** : Je le promets. Si nos conclusions sont gênantes, c'est qu'elles sont bonnes.
 
@@ -380,7 +380,7 @@
 
 **Clément** : 추정 목적은 정상회의 개막 전에 언론에 공개할 두 번째 촬영 사건입니다.
 
-**Inès** : 첫 번째 사건, 국경 검문소 건은 이미 효과를 냈죠.
+**Salomé** : 첫 번째 사건, 국경 검문소 건은 이미 효과를 냈죠.
 
 **Clément** : 성명들, 양측의 병력 이동, 그리고 암묵적인 최후통첩입니다.
 
@@ -392,7 +392,7 @@
 
 **Clément** : 우리는 군대가 아니고 누구도 우리에게 그런 권리를 주지 않았으니까요.
 
-**Inès** : 말하자면 힘이 아니라 진실로 뇌관을 제거하는 거네요.
+**Salomé** : 말하자면 힘이 아니라 진실로 뇌관을 제거하는 거네요.
 
 **Clément** : 대사가 장군에게 부끄러움 없이 보여 줄 수 있는, 검증 가능한 진실로요.
 
@@ -408,15 +408,15 @@
 
 **Clément** : 1단계, 목요일 8시부터 18시까지, 첫 번째 사건이 연출이었음을 입증합니다.
 
-**Inès** : 국경 검문소 영상부터 시작할게요. 깃대 그림자 각도가 발표된 시각과 맞지 않아요.
+**Salomé** : 국경 검문소 영상부터 시작할게요. 깃대 그림자 각도가 발표된 시각과 맞지 않아요.
 
 **Clément** : 오차 범위는요?
 
-**Inès** : 40분입니다. 법정에는 부족하지만 의심하기에는 충분하죠.
+**Salomé** : 40분입니다. 법정에는 부족하지만 의심하기에는 충분하죠.
 
 **Clément** : 더 나아야 합니다. 기술자가 믿는 데 그치지 않고 재현할 수 있는 증거여야 해요.
 
-**Inès** : 그럼 깃대의 정확한 위치와 날짜가 찍힌 위성 사진이 필요해요.
+**Salomé** : 그럼 깃대의 정확한 위치와 날짜가 찍힌 위성 사진이 필요해요.
 
 **Nora** : 정오 전에 상용 업체를 통해 구해 올게. 기밀 자료는 없어.
 
@@ -430,7 +430,7 @@
 
 **Clément** : 그럼 대안 계획입니다. 약한 경고로 정치 경로로 전환합니다.
 
-**Inès** : 생각하고 싶지 않네요. 약한 경고는 무시당하는 경고예요.
+**Salomé** : 생각하고 싶지 않네요. 약한 경고는 무시당하는 경고예요.
 
 **Clément** : 압니다. 그래서 1단계가 가장 중요합니다.
 
@@ -454,7 +454,7 @@
 
 **Clément** : 맞아. 세관이 우리 이야기를 믿을 필요는 없고 자기네 장부를 읽기만 하면 돼.
 
-**Inès** : 대행업자가 보복을 두려워하면요?
+**Salomé** : 대행업자가 보복을 두려워하면요?
 
 **Clément** : 두려워하지 않을 이유를 갖게 될 겁니다. 불법적인 일은 아무것도 요구하지 않을 테니까요.
 
@@ -470,7 +470,7 @@
 
 **Clément** : 이 순서로, 절대 동시에는 안 됩니다. 먼저 16시에 국방 무관입니다.
 
-**Inès** : 왜 그분이에요? 국방 무관은 전쟁을 막기보다는 원하는 쪽 아닌가요?
+**Salomé** : 왜 그분이에요? 국방 무관은 전쟁을 막기보다는 원하는 쪽 아닌가요?
 
 **Clément** : 국방 무관은 전쟁의 대가를 알아요. 사후에 명단을 본 사람이니까요.
 
@@ -486,7 +486,7 @@
 
 **Clément** : 네, 22시. 실릴 만큼 이르고 희석되지 않을 만큼 늦은 시각이죠.
 
-**Inès** : 모든 걸 생각하셨네요, 장군이 우리 증거를 원하지 않을 수도 있다는 것만 빼고요.
+**Salomé** : 모든 걸 생각하셨네요, 장군이 우리 증거를 원하지 않을 수도 있다는 것만 빼고요.
 
 **Clément** : 모든 걸 생각한 게 아닙니다. 제가 생각할 수 있는 것들만 생각했어요.
 
@@ -496,7 +496,7 @@
 
 **Clément** : 존재하지만 누군가의 손안에 있어.
 
-**Inès** : 예전 연락책 말이죠? 이제 이해가 돼 가요.
+**Salomé** : 예전 연락책 말이죠? 이제 이해가 돼 가요.
 
 **Clément** : 사미르 베날리는 일부 세부 사항이 허구인 보고서를 전달했습니다. 그게 호송대 시나리오에 그대로 쓰였을 거라고 봐요.
 
@@ -508,7 +508,7 @@
 
 **Clément** : 정확히 그 기법입니다. 하지만 사미르가 의도적으로 했는지는 모릅니다.
 
-**Inès** : 우리를 해치려고 거짓말한 거라면요? 그러면 우리 지문은 먼지일 뿐이에요.
+**Salomé** : 우리를 해치려고 거짓말한 거라면요? 그러면 우리 지문은 먼지일 뿐이에요.
 
 **Clément** : 그렇다면 그가 직접 말하거나 입을 다물겠죠, 그것도 또 다른 자백이고요.
 
@@ -528,21 +528,21 @@
 
 **Bastien** : 적어 둘게요, 프로젝트 팀장님. 일단 드세요, 식고 있어요.
 
-**Inès** : 이 계획은 생각보다 마음에 들어요. 깔끔해요.
+**Salomé** : 이 계획은 생각보다 마음에 들어요. 깔끔해요.
 
 **Clément** : 깔끔하다는 말은 자주 못 듣는 칭찬이네요. 고맙습니다.
 
-**Inès** : 법이 비난할 만한 행동은 하나도 계획하지 않으셨어요. 그래서 거의 호감이 가네요.
+**Salomé** : 법이 비난할 만한 행동은 하나도 계획하지 않으셨어요. 그래서 거의 호감이 가네요.
 
 **Clément** : 거의요. 저는 해가 지기 전에는 완전히 호감형이 되지 못합니다.
 
-**Nora** : 저녁 빛 말인데, 영상 때문에 이네스가 말했었지?
+**Nora** : 저녁 빛 말인데, 영상 때문에 살로메가 말했었지?
 
-**Inès** : 네, 사건과 같은 시각에 측정을 다시 해서 비교해야 해요.
+**Salomé** : 네, 사건과 같은 시각에 측정을 다시 해서 비교해야 해요.
 
 **Bastien** : 원하는 곳으로 원하는 시각에 모셔다 드리겠습니다.
 
-**Inès** : 내일 오후 4시 바닷가로요. 막대 하나, 자 하나, 맑은 하늘이 필요해요.
+**Salomé** : 내일 오후 4시 바닷가로요. 막대 하나, 자 하나, 맑은 하늘이 필요해요.
 
 **Bastien** : 막대는 제가 맡죠. 하늘은 아는 사람이 없네요.
 
@@ -554,7 +554,7 @@
 
 **Nora** : 출처의 신뢰성에서요. 우리에게 감정이 있을지도 모르는 사람 한 명에게 모든 게 달려 있어요.
 
-**Inès** : 시간 지연이요. 위성 사진이 늦게 오면 제 분석은 아무 소용이 없어요.
+**Salomé** : 시간 지연이요. 위성 사진이 늦게 오면 제 분석은 아무 소용이 없어요.
 
 **Bastien** : 통관 대행업자요. 철회하면 행정 계획이 없어집니다.
 
@@ -566,9 +566,9 @@
 
 **Bastien** : 아야. 지적은 우아하게 받아들이죠.
 
-**Clément** : 이네스는 위성 사진 없이도 쓸 수 있는 축소판 분석을 마련해 주세요.
+**Clément** : 살로메는 위성 사진 없이도 쓸 수 있는 축소판 분석을 마련해 주세요.
 
-**Inès** : 덜 정확하겠지만 읽을 수는 있을 거예요. 여섯 시간이면 돼요.
+**Salomé** : 덜 정확하겠지만 읽을 수는 있을 거예요. 여섯 시간이면 돼요.
 
 **Nora** : 그리고 첫 번째 위험, 출처는?
 
@@ -614,7 +614,7 @@
 
 **Bastien** : 금요일 14시, 호송대가 멈춰 있어야 합니다. 두 번째 점검 지점.
 
-**Inès** : 금요일 16시, 18시, 22시. 무관, 감시단, 언론.
+**Salomé** : 금요일 16시, 18시, 22시. 무관, 감시단, 언론.
 
 **Nora** : 그리고 병행해서 사미르 문제를 다루는데, 고정 일정이 없어.
 
@@ -622,7 +622,7 @@
 
 **Bastien** : 자기가 모르는 걸 공개적으로 말하는 팀에서 일해 본 적이 없습니다.
 
-**Inès** : 침묵의 질이 달라지네요. 두려움이 아니라 방법론 때문에 침묵하는 거니까요.
+**Salomé** : 침묵의 질이 달라지네요. 두려움이 아니라 방법론 때문에 침묵하는 거니까요.
 
 **Clément** : 승인 순서를 돌립니다. 각자 "예", "아니오", "예, 그러나" 중 하나를 말해 주세요.
 
@@ -630,7 +630,7 @@
 
 **Bastien** : 예. 이번엔 유보 없이요.
 
-**Inès** : 예, 그러나 제 결론을 압력 때문에 고치지 않겠다고 약속해 주세요.
+**Salomé** : 예, 그러나 제 결론을 압력 때문에 고치지 않겠다고 약속해 주세요.
 
 **Clément** : 약속합니다. 우리 결론이 불편하다면 좋은 결론이라는 뜻이죠.
 

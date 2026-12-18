@@ -226,9 +226,9 @@
 
 **Awa** : Je ne sais pas tout. Je sais que son père a hébergé quelqu'un, il y a longtemps.
 
-**Clément** : Quelqu'un comme Verdier.
+**Clément** : Quelqu'un comme Vernay.
 
-**Awa** : Quelqu'un comme Verdier. Ou quelqu'un comme mon père. Les deux se ressemblent.
+**Awa** : Quelqu'un comme Vernay. Ou quelqu'un comme mon père. Les deux se ressemblent.
 
 **Clément** : Alors la dette est double, dans les deux sens.
 
@@ -302,7 +302,7 @@
 
 **Awa** : Alors récitez. Je vous dirai où vous vous trompez.
 
-**Clément** : Verdier tient les comptes. Votre père se dit débiteur de mon père. Votre tante est créancière d'un futur ministre.
+**Clément** : Vernay tient les comptes. Votre père se dit débiteur de mon père. Votre tante est créancière d'un futur ministre.
 
 **Awa** : Jusque-là, c'est exact. Et Cissé ?
 
@@ -574,9 +574,9 @@
 
 **Awa** : 다 알지는 못해요. 그의 아버지가 오래전 누군가를 재워 줬다는 건 알아요.
 
-**Clément** : 베르디에 같은 사람이요.
+**Clément** : 베르네 같은 사람이요.
 
-**Awa** : 베르디에 같은 사람이요. 아니면 우리 아버지 같은 사람이요. 둘은 닮았죠.
+**Awa** : 베르네 같은 사람이요. 아니면 우리 아버지 같은 사람이요. 둘은 닮았죠.
 
 **Clément** : 그럼 빚은 양방향으로 이중이군요.
 
@@ -650,7 +650,7 @@
 
 **Awa** : 그럼 읊어 보세요. 틀린 곳을 말씀드릴게요.
 
-**Clément** : 베르디에는 장부를 맡았습니다. 아버님은 제 아버지의 채무자를 자처하시고, 이모님은 미래 장관의 채권자입니다.
+**Clément** : 베르네는 장부를 맡았습니다. 아버님은 제 아버지의 채무자를 자처하시고, 이모님은 미래 장관의 채권자입니다.
 
 **Awa** : 거기까진 맞아요. 시세는요?
 

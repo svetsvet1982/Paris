@@ -302,7 +302,7 @@
 
 **Clément** : Il faudra le protéger, lui aussi. Notez-le dans la colonne des dettes.
 
-**Inès** : Mon analyse est prête : trois preuves visuelles, un résumé d'une page, une annexe technique.
+**Salomé** : Mon analyse est prête : trois preuves visuelles, un résumé d'une page, une annexe technique.
 
 **Clément** : Parfait. Il nous manque seulement l'homme qui peut dire d'où viennent les détails.
 
@@ -638,7 +638,7 @@
 
 **Clément** : 그 사람도 보호해야 합니다. 빚 항목에 적어 두세요.
 
-**Inès** : 제 분석 끝났어요. 영상 증거 세 가지, 한 쪽 요약, 기술 부록입니다.
+**Salomé** : 제 분석 끝났어요. 영상 증거 세 가지, 한 쪽 요약, 기술 부록입니다.
 
 **Clément** : 완벽합니다. 세부 사항이 어디서 왔는지 말해 줄 사람만 없네요.
 

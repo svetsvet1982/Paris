@@ -5,7 +5,7 @@
 @skill: 퇴직자 면담 (질문하지 않고 말하게 하기)
 @daily: 정원에서 차 마시기
 @level: B2~C1
-@summary: 현직 장관 시세와의 점심은 의례적인 칭찬과 침묵으로 끝나고, 비서실장은 은퇴한 선임 장관 Anselme Yao를 만나 보라고 귀띔한다. 정원에서 차를 마시며 Yao는 질문받지 않은 것까지 담담히 이야기한다. 그는 베르디에와 케이타와 시세 가문의 빚을 한 줄로 요약하고, 진짜 돈은 가봉의 광산에 있다는 말을 남긴다.
+@summary: 현직 장관 시세와의 점심은 의례적인 칭찬과 침묵으로 끝나고, 비서실장은 은퇴한 선임 장관 Anselme Yao를 만나 보라고 귀띔한다. 정원에서 차를 마시며 Yao는 질문받지 않은 것까지 담담히 이야기한다. 그는 베르네와 케이타와 시세 가문의 빚을 한 줄로 요약하고, 진짜 돈은 가봉의 광산에 있다는 말을 남긴다.
 
 ## 1. Le déjeuner au ministère — 광업부, 오후 한 시
 Cissé: Monsieur Laporte, soyez le bienvenu. On m'a dit que vous aimiez les plats simples. || 라포르트 씨, 어서 오십시오. 소박한 음식을 좋아하신다고 들었습니다.
@@ -19,7 +19,7 @@ Clément: La reconnaissance, pour quelqu'un qui n'a rien fait, me paraît un mot
 Cissé: Vous avez fait beaucoup, par votre seule présence. On parle de vous dans les couloirs. || 존재만으로 많은 일을 하셨습니다. 복도에서 당신 이야기를 합니다.
 Clément: Je n'en doute pas. Et que dit-on ? || 의심하지 않습니다. 뭐라고들 합니까?
 Cissé: Que vous êtes poli. C'est un grand compliment, ici, à votre âge. || 예의 바르다고요. 당신 나이에는 여기서 큰 칭찬입니다.
-Clément: Je tâcherai de ne pas le dilapider. Parlons peu, parlons bien : je cherche un homme, Paul Verdier. || 낭비하지 않도록 하겠습니다. 간단히 말씀드리죠. 폴 베르디에라는 사람을 찾고 있습니다.
+Clément: Je tâcherai de ne pas le dilapider. Parlons peu, parlons bien : je cherche un homme, Paul Vernay. || 낭비하지 않도록 하겠습니다. 간단히 말씀드리죠. 폴 베르네라는 사람을 찾고 있습니다.
 Cissé: Un homme mort ne se laisse pas chercher, monsieur. Il se laisse regretter. || 죽은 사람은 찾아지지 않습니다, 선생님. 그리워질 뿐이죠.
 Clément: Alors je regrette, par métier. || 그럼 직업상 그리워하겠습니다.
 
@@ -72,7 +72,7 @@ Clément: Je vous écoute, monsieur. Je ne poserai pas de questions. || 듣겠�
 Yao: Voilà un homme qui a lu le manuel des interrogatoires polis. || 공손한 심문 교범을 읽은 사람이로군.
 
 ## 5. Nous devons tous — 정원, 이어서
-Yao: Vous cherchez ce que Verdier a noté. Ne protestez pas, c'est écrit sur votre front. || 베르디에가 기록한 것을 찾는군. 부인하지 마시오, 이마에 쓰여 있으니.
+Yao: Vous cherchez ce que Vernay a noté. Ne protestez pas, c'est écrit sur votre front. || 베르네가 기록한 것을 찾는군. 부인하지 마시오, 이마에 쓰여 있으니.
 Clément: Je ne proteste pas. Je me contente de m'asseoir en silence. || 부인하지 않습니다. 말없이 앉아 있을 뿐이죠.
 Yao: Alors je vous dirai quelque chose, sans que vous le demandiez. Nous sommes tous redevables. || 그럼 묻지 않아도 이야기하리다. 우리는 모두 신세를 졌소.
 Clément: Tous, monsieur ? Même vous ? || 모두 말입니까? 어르신도요?
@@ -88,8 +88,8 @@ Yao: Vous tiendrez des gens qui ont dit oui quand on a frappé à leur porte. Ce
 Clément: Cela peut en devenir un, selon l'usage qu'on en fait. || 사용하기에 따라 범죄가 될 수도 있죠.
 Yao: Voilà. Vous avez compris plus vite que mes ministres. || 바로 그거요. 내 장관들보다 빨리 이해하는군.
 
-## 6. Ce que Verdier faisait — 정원, 해 질 녘
-Clément: Monsieur Yao, avez-vous connu Verdier personnellement ? || 야오 어르신, 베르디에를 개인적으로 아셨습니까?
+## 6. Ce que Vernay faisait — 정원, 해 질 녘
+Clément: Monsieur Yao, avez-vous connu Vernay personnellement ? || 야오 어르신, 베르네를 개인적으로 아셨습니까?
 Yao: Nous avons dîné trois cents fois ensemble, sans jamais parler de nous. C'était un grand homme. || 우리는 삼백 번 함께 저녁을 먹었지만 서로에 대해 이야기한 적이 없소. 대단한 사람이었지.
 Clément: Un grand homme ? Beaucoup disent un maître chanteur. || 대단한 사람이라고요? 많은 이들은 협박꾼이라고 합니다.
 Yao: Il n'a jamais menacé personne. Il rappelait. Cela exige davantage de talent. || 누구도 협박한 적이 없소. 상기시켰을 뿐이지. 훨씬 재능이 필요한 일이라오.
@@ -112,7 +112,7 @@ Yao: Je vois que vous avez lu une ligne. Une seule, peut-être. || 한 줄을 �
 Clément: Je ne dirais pas cela. || 그렇게는 말하지 않겠습니다.
 Yao: Vous n'êtes pas obligé. Son père, Ibrahim, m'avait demandé de veiller sur le petit. || 말할 필요 없소. 그의 아버지 이브라힘이 아이를 돌봐 달라고 부탁했지.
 Clément: Et vous avez veillé. || 그리고 돌보셨군요.
-Yao: Je lui ai trouvé un parrain, un Français qui n'avait pas d'enfants. Verdier me l'a présenté. || 프랑스인 후견인을 찾아 줬소, 자식이 없는 사람이었지. 베르디에가 소개했다오.
+Yao: Je lui ai trouvé un parrain, un Français qui n'avait pas d'enfants. Vernay me l'a présenté. || 프랑스인 후견인을 찾아 줬소, 자식이 없는 사람이었지. 베르네가 소개했다오.
 Clément: Quelle signature le jeune Cissé a-t-il donnée en retour ? || 어린 시세는 그 대가로 어떤 서명을 했습니까?
 Yao: Celle d'une concession, des années plus tard, quand il fut conseiller au ministère. || 한참 뒤, 그가 부처 자문역이었을 때의 채굴권 서명이었소.
 Clément: Une concession à qui ? || 누구에게 준 채굴권입니까?

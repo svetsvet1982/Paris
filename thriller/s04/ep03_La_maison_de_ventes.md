@@ -238,23 +238,23 @@
 
 **Clément** : Mesdames, messieurs, une coupe de champagne ? Bienvenue à la Galerie Hanin.
 
-**Madame Kessler** : Merci, jeune homme. Vous êtes nouveau ? Je ne vous ai jamais vu.
+**Madame Lenoir** : Merci, jeune homme. Vous êtes nouveau ? Je ne vous ai jamais vu.
 
 **Clément** : Julien Marchal, madame. Je suis arrivé lundi.
 
-**Madame Kessler** : Moi, c'est Margaux Kessler. J'achète ici depuis vingt ans.
+**Madame Lenoir** : Moi, c'est Margaux Lenoir. J'achète ici depuis vingt ans.
 
 **Clément** : Un honneur, madame. Voulez-vous que je vous présente l'artiste ?
 
-**Madame Kessler** : Elle est danoise, non ? Elle ne parle jamais. J'adore les artistes silencieux.
+**Madame Lenoir** : Elle est danoise, non ? Elle ne parle jamais. J'adore les artistes silencieux.
 
 **Clément** : Je dirais que son œuvre parle pour elle.
 
-**Madame Kessler** : Vous êtes bien formé. Odile vous a appris des formules ?
+**Madame Lenoir** : Vous êtes bien formé. Odile vous a appris des formules ?
 
 **Clément** : Quelques-unes. Mais celle-là est de moi.
 
-**Madame Kessler** : Menteur charmant. Apportez-moi encore une coupe, je vous prie.
+**Madame Lenoir** : Menteur charmant. Apportez-moi encore une coupe, je vous prie.
 
 **Clément** : Bien sûr, madame. À votre santé.
 
@@ -262,7 +262,7 @@
 
 **Odile** : Vous avez bien tenu le plateau. Vous n'avez rien renversé.
 
-**Clément** : Une prouesse. J'ai eu peur pour la robe de madame Kessler.
+**Clément** : Une prouesse. J'ai eu peur pour la robe de madame Lenoir.
 
 **Odile** : Elle en possède vingt autres. Alors, que retenez-vous de cette journée ?
 
@@ -570,23 +570,23 @@
 
 **Clément** : 신사 숙녀 여러분, 샴페인 한 잔 드릴까요? 아냉 화랑에 오신 걸 환영합니다.
 
-**Madame Kessler** : 고마워요, 젊은이. 새로 왔죠? 처음 보는데.
+**Madame Lenoir** : 고마워요, 젊은이. 새로 왔죠? 처음 보는데.
 
 **Clément** : 쥘리앵 마르샬입니다, 부인. 월요일에 왔어요.
 
-**Madame Kessler** : 저는 마르고 케슬레르예요. 여기서 20년째 사 오고 있죠.
+**Madame Lenoir** : 저는 마르고 르누아르예요. 여기서 20년째 사 오고 있죠.
 
 **Clément** : 영광입니다. 작가를 소개해 드릴까요?
 
-**Madame Kessler** : 덴마크 사람이죠? 말을 전혀 안 하던데. 저는 말 없는 작가가 좋아요.
+**Madame Lenoir** : 덴마크 사람이죠? 말을 전혀 안 하던데. 저는 말 없는 작가가 좋아요.
 
 **Clément** : 작품이 대신 말한다고 하겠습니다.
 
-**Madame Kessler** : 교육을 잘 받으셨네. 오달이 문구를 가르쳤어요?
+**Madame Lenoir** : 교육을 잘 받으셨네. 오달이 문구를 가르쳤어요?
 
 **Clément** : 몇 가지요. 하지만 그건 제 말입니다.
 
-**Madame Kessler** : 매력적인 거짓말쟁이네. 한 잔 더 가져다줘요.
+**Madame Lenoir** : 매력적인 거짓말쟁이네. 한 잔 더 가져다줘요.
 
 **Clément** : 물론이죠, 부인. 건강을 위해 건배합니다.
 
@@ -594,7 +594,7 @@
 
 **Odile** : 쟁반 잘 드셨어요. 아무것도 안 쏟았네요.
 
-**Clément** : 대단한 곡예였죠. 케슬레르 부인 드레스가 걱정됐어요.
+**Clément** : 대단한 곡예였죠. 르누아르 부인 드레스가 걱정됐어요.
 
 **Odile** : 같은 옷이 스무 벌은 더 있어요. 자, 오늘 하루에서 뭘 기억하나요?
 

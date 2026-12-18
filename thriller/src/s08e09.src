@@ -5,7 +5,7 @@
 @skill: 지운 흔적 복원
 @daily: 카페 주문·계산
 @level: B2~C1
-@summary: 케이타는 하룻밤만 장부를 빌려 주겠다고 한다. 호텔 방과 아침 카페에서 클레망은 큐레이터 아와의 도움으로, 줄로 지워진 이름의 눌린 자국을 사선광과 연필로 되살린다. 드러난 첫 글자들은 'L, a, p'. 그의 성이다.
+@summary: 케이타는 하룻밤만 장부를 빌려 주겠다고 한다. 호텔 방과 아침 카페에서 클레망은 보존 전문가 아와의 도움으로, 줄로 지워진 이름의 눌린 자국을 사선광과 연필로 되살린다. 드러난 첫 글자들은 'L, a, p'. 그의 성이다.
 
 ## 1. Un prêt d'une nuit — 케이타의 베란다, 해 질 녘
 Keïta: Vous avez lu trois soirs de suite, mon cher Clément. Je commence à croire que ce cahier vous fascine plus que moi. || 사흘 저녁을 내리 읽으셨군요, 친애하는 클레망. 이 장부가 저보다 당신을 더 매혹하는 것 같습니다.
@@ -77,9 +77,9 @@ Clément: Alors je réglerai en partant. || 그럼 나가면서 계산하겠습�
 Serveur: Voici votre dame, je crois. Elle vous cherche des yeux. || 저기 손님 일행분이신가 봐요. 눈으로 찾고 계시네요.
 
 ## 5. Awa, conservatrice — 카페, 같은 아침
-Awa: Monsieur Laporte ? Awa Keïta. Mon oncle m'a dit que vous aviez besoin d'une paire d'yeux et d'un peu de discrétion. || 라포르트 씨? 아와 케이타입니다. 삼촌께서 눈 한 쌍과 약간의 신중함이 필요하다고 하시던데요.
+Awa: Monsieur Laporte ? Awa Keïta. Mon père m'a dit que vous aviez besoin d'une paire d'yeux et d'un peu de discrétion. || 라포르트 씨? 아와 케이타입니다. 아버님께서 눈 한 쌍과 약간의 신중함이 필요하다고 하시던데요.
 Clément: Merci d'être venue si tôt, mademoiselle. On m'a dit que vous travailliez au musée. || 이렇게 일찍 와 주셔서 감사합니다, 아가씨. 박물관에서 일하신다고 들었습니다.
-Awa: Je suis conservatrice des documents sur papier. Les manuscrits, les registres coloniaux, ce genre de choses. || 종이 문서 보존 담당입니다. 필사본이나 식민지 시절 대장 같은 것들이죠.
+Awa: Mon second diplôme, à Lyon, est en conservation des documents sur papier ; je travaille au musée trois jours par semaine. Les manuscrits, les registres coloniaux, ce genre de choses. || 리옹에서 딴 두 번째 학위가 종이 문서 보존이에요. 일주일에 사흘은 박물관에서 일합니다. 필사본이나 식민지 시절 대장 같은 것들이죠.
 Clément: Alors vous savez mieux que moi ce qu'un papier peut garder en mémoire. || 그럼 종이가 무엇을 기억하는지는 저보다 잘 아시겠군요.
 Awa: Plus que ce qu'on voudrait, en général. Montrez-moi la page, sans la sortir de son enveloppe. || 사람들이 바라는 것보다 더 많이 기억하지요. 쪽을 보여 주세요. 봉투에서 꺼내지는 말고요.
 Clément: La voici. Dites-moi ce que vous voyez. || 여기 있습니다. 보이는 걸 말씀해 주세요.
@@ -110,16 +110,16 @@ Clément: Peut-être mon nom. Peut-être le nom de quelqu'un d'autre. Un homme d
 Awa: Vous prenez cela bien, monsieur Laporte. || 잘 받아들이시네요, 라포르트 씨.
 
 ## 7. Qui a barré ? — 카페, 조금 뒤
-Clément: Mademoiselle Keïta, une question que vous n'êtes pas obligée de comprendre. Votre oncle connaissait-il ce nom ? || 케이타 양, 이해하지 않으셔도 되는 질문을 하겠습니다. 삼촌께서는 이 이름을 알고 계셨을까요?
-Awa: Mon oncle connaît tous les noms de ce cahier. C'est lui qui les dictait. || 삼촌은 이 장부의 모든 이름을 알고 계세요. 불러 주신 게 바로 삼촌이니까요.
+Clément: Mademoiselle Keïta, une question que vous n'êtes pas obligée de comprendre. Votre père connaissait-il ce nom ? || 케이타 양, 이해하지 않으셔도 되는 질문을 하겠습니다. 아버님께서는 이 이름을 알고 계셨을까요?
+Awa: Mon père connaît tous les noms de ce cahier. C'est lui qui les dictait. || 아버지는 이 장부의 모든 이름을 알고 계세요. 불러 주신 게 바로 아버지가니까요.
 Clément: Il les dictait ? Je croyais qu'il ne faisait que le garder. || 불러 주셨다고요? 보관만 하는 줄 알았는데요.
-Awa: Il a gardé le cahier pour un ami, un ancien diplomate. Mais les premières pages, c'est la main de mon oncle. || 외교관이던 친구 대신 장부를 보관해 왔죠. 하지만 앞쪽 몇 장은 삼촌의 필적이에요.
+Awa: Il a gardé le cahier pour un ami, un ancien diplomate. Mais les premières pages, c'est la main de mon père. || 외교관이던 친구 대신 장부를 보관해 왔죠. 하지만 앞쪽 몇 장은 아버지의 필적이에요.
 Clément: Vous êtes sûre de ce que vous dites ? || 확실한가요?
-Awa: Je lis des écritures toute la journée. Les boucles de ses d sont reconnaissables entre mille. || 하루 종일 필적을 읽는 사람이에요. 삼촌의 d 고리는 천 개 중에서도 알아봐요.
-Clément: Alors si les premières pages sont de sa main, la rature est de la sienne aussi. || 앞쪽이 삼촌의 필적이라면 줄을 그은 것도 삼촌이겠군요.
-Awa: Je n'ai pas dit cela. Je n'accuse jamais mon oncle sans qu'il soit là. || 그렇게 말하진 않았어요. 삼촌이 안 계신 자리에서 삼촌을 탓하지는 않습니다.
+Awa: Je lis des écritures toute la journée. Les boucles de ses d sont reconnaissables entre mille. || 하루 종일 필적을 읽는 사람이에요. 아버지의 d 고리는 천 개 중에서도 알아봐요.
+Clément: Alors si les premières pages sont de sa main, la rature est de la sienne aussi. || 앞쪽이 아버지의 필적이라면 줄을 그은 것도 아버지가겠군요.
+Awa: Je n'ai pas dit cela. Je n'accuse jamais mon père sans qu'il soit là. || 그렇게 말하진 않았어요. 아버지가 안 계신 자리에서 아버지를 탓하지는 않습니다.
 Clément: C'est la réponse d'une famille bien élevée. || 교양 있는 집안다운 대답이군요.
-Awa: C'est la réponse d'une nièce. Je lui dois mes études, mon poste, jusqu'à ce tailleur. || 조카다운 대답이에요. 학업도, 일자리도, 이 정장까지도 삼촌 덕이니까요.
+Awa: C'est la réponse d'une fille. Je lui dois mes études, mon poste, jusqu'à ce tailleur. || 딸다운 대답이에요. 학업도, 일자리도, 이 정장까지도 아버지 덕이니까요.
 Clément: Une dette, donc. || 빚이군요.
 Awa: Dans cette ville, on appelle cela une famille. La différence est mince. || 이 도시에서는 그걸 가족이라고 부르죠. 차이는 아주 얇습니다.
 Clément: Je sais. J'ai lu tout un cahier là-dessus. || 압니다. 장부 한 권을 통째로 읽었으니까요.
@@ -134,10 +134,10 @@ Awa: Qu'est-ce que vous faites ? || 어떻게 하실 거예요?
 Clément: Rien. Je finis mon café, je pose ma serviette sur ma chaise, et je ne regarde pas mon sac. || 아무것도요. 커피를 마저 마시고, 냅킨을 의자에 놓고, 가방은 쳐다보지 않을 겁니다.
 Awa: On dit qu'à Bamako, la surveillance est une forme de politesse. On veille sur vous, qu'on le veuille ou non. || 바마코에서는 감시가 일종의 예의라고들 해요. 원하든 원치 않든 지켜봐 주니까요.
 Clément: Joli. Mais je préfère les politesses qu'on peut refuser. || 멋진 말이군요. 하지만 저는 거절할 수 있는 예의가 더 좋습니다.
-Awa: Voulez-vous que je rapporte le cahier à mon oncle ? || 장부를 삼촌께 돌려 드릴까요?
+Awa: Voulez-vous que je rapporte le cahier à mon père ? || 장부를 아버님께 돌려 드릴까요?
 Clément: Non. Il m'a dit « avant midi », et je rendrai moi-même ce que j'ai emprunté. || 아닙니다. "정오 전까지"라고 하셨으니 빌린 건 제가 직접 돌려주겠습니다.
 Awa: Les gens qui rendent eux-mêmes sont ceux qui se font arrêter, monsieur Laporte. || 직접 돌려주는 사람들이 붙잡히는 법이에요, 라포르트 씨.
-Clément: Alors dites à votre oncle que j'étais un homme ponctuel. || 그럼 삼촌께 제가 시간을 잘 지키는 사람이었다고 전해 주세요.
+Clément: Alors dites à votre père que j'étais un homme ponctuel. || 그럼 아버님께 제가 시간을 잘 지키는 사람이었다고 전해 주세요.
 Awa: Vous avez l'air bien sûr de vous. || 자신만만해 보이시네요.
 Clément: Mes mains sont fatiguées, voilà tout. Je n'ai pas dormi. || 손은 피곤할 뿐입니다. 잠을 못 잤거든요.
 Awa: Vous plaisantez, mais vos mains ne plaisantent pas. || 농담을 하시지만 손은 농담이 아니네요.

@@ -31,7 +31,7 @@ Clément: Non, un ancien collègue. Il m'a fait inscrire sur sa liste. || 아니
 L'infirmière: Une pièce d'identité, s'il vous plaît. Et le registre, ici, avec l'heure d'arrivée. || 신분증 부탁드립니다. 그리고 여기 방명록에 도착 시각을 적어 주세요.
 Clément: Voilà. Combien de personnes peuvent entrer en même temps ? || 여기요. 동시에 몇 명까지 들어갈 수 있습니까?
 L'infirmière: Deux, pas davantage, et jamais plus d'une demi-heure. Il se fatigue vite. || 두 분까지만, 그리고 삼십 분을 넘기면 안 됩니다. 쉽게 지치시거든요.
-Clément: Je vois. Le docteur Kessler est-il de garde aujourd'hui ? || 알겠습니다. 오늘 케슬러 선생님이 당직이신가요?
+Clément: Je vois. Le docteur Lambert est-il de garde aujourd'hui ? || 알겠습니다. 오늘 랑베르 선생님이 당직이신가요?
 L'infirmière: Oui, il termine sa tournée. Souhaitez-vous qu'on le prévienne ? || 네, 회진을 마치는 중이에요. 알려 드릴까요?
 Clément: S'il vous plaît. J'aurais besoin qu'il assiste à l'entretien. || 부탁드립니다. 면담에 입회해 주셨으면 해서요.
 L'infirmière: C'est inhabituel, mais je lui transmets. Vous avez apporté quelque chose ? || 흔치 않은 일이지만 전달하겠습니다. 뭔가 가져오셨나요?
@@ -49,7 +49,7 @@ Clément: Vous avez bonne mine, pour un homme qui rédige son testament. || 유�
 Morisse: La mine, c'est ce qui reste quand on a tout dit. Et je n'ai pas tout dit. || 안색이란 모든 걸 말하고 나면 남는 것이지. 그런데 난 아직 다 말하지 않았거든.
 Clément: C'est pour cela que je suis venu. || 그래서 제가 왔습니다.
 Morisse: Je sais. Tu as ce regard que j'ai appris aux stagiaires, celui qui fait semblant de ne rien demander. || 알아. 내가 실습생들에게 가르친 그 눈빛이군, 아무것도 묻지 않는 척하는 눈.
-Clément: Le docteur Kessler va nous rejoindre. Il restera pendant l'entretien. || 케슬러 선생님이 곧 합류하실 겁니다. 면담 내내 계실 거예요.
+Clément: Le docteur Lambert va nous rejoindre. Il restera pendant l'entretien. || 랑베르 선생님이 곧 합류하실 겁니다. 면담 내내 계실 거예요.
 Morisse: Un témoin en blouse blanche. Tu me prends donc pour un homme qui pourrait se rétracter. || 흰 가운을 입은 증인이라. 내가 말을 바꿀 수 있는 사람이라고 보는 건가.
 Clément: Je vous prends pour quelqu'un à qui l'on fera dire, plus tard, ce qu'il n'a pas dit. || 나중에 하지 않은 말을 했다고 누군가 몰아세울 사람으로 봅니다.
 Morisse: Voilà qui est lucide. Les morts sont les premiers à être mal cités. || 명석하군. 죽은 사람들이 가장 먼저 잘못 인용되지.
@@ -59,8 +59,8 @@ Clément: Je m'assieds. Vous voulez que j'ouvre la fenêtre ? || 앉겠습니다
 Morisse: Laisse. Ce que j'ai à dire supporte mal les courants d'air. || 그냥 두게. 내가 할 얘기는 바람이 통하면 안 되거든.
 
 ## 4. Avant Garnier, il y avait Tilleul — 같은 병실
-> Le docteur Kessler entre, salue d'un signe de tête et s'adosse au mur près de la fenêtre. || 케슬러 의사가 들어와 고개로 인사하고 창가 벽에 기대어 선다.
-Kessler: Je resterai là, messieurs. Si le patient montre des signes de fatigue, j'interromps. || 저는 여기 있겠습니다, 두 분. 환자분이 피곤해 보이면 제가 중단시키겠습니다.
+> Le docteur Lambert entre, salue d'un signe de tête et s'adosse au mur près de la fenêtre. || 랑베르 의사가 들어와 고개로 인사하고 창가 벽에 기대어 선다.
+Lambert: Je resterai là, messieurs. Si le patient montre des signes de fatigue, j'interromps. || 저는 여기 있겠습니다, 두 분. 환자분이 피곤해 보이면 제가 중단시키겠습니다.
 Clément: C'est entendu, docteur. Monsieur Morisse, je commence par le début, si vous le permettez. || 알겠습니다, 선생님. 모리스 씨, 괜찮으시다면 처음부터 시작하겠습니다.
 Morisse: Le début, c'est mille neuf cent quatre-vingt-dix et quelques. Un garçon nommé Tilleul. || 처음이라면 1990년대 어느 해지. 틸욀이라는 청년이었네.
 Clément: Le vrai Tilleul, celui qui est mort. || 진짜 틸욀, 죽은 사람이요.
@@ -96,10 +96,10 @@ Morisse: Alors ceci te servira : le Conseil ne recrute pas des traîtres, il fab
 
 ## 6. La déposition en règle — 같은 병실
 Clément: Docteur, je vais demander à monsieur Morisse de confirmer qu'il parle librement. || 선생님, 모리스 씨께 자유 의사로 말씀하시는지 확인을 부탁드리겠습니다.
-Kessler: Monsieur Morisse, êtes-vous en possession de vos facultés et parlez-vous de votre plein gré ? || 모리스 씨, 판단력이 온전하시며 자유 의사로 말씀하고 계십니까?
+Lambert: Monsieur Morisse, êtes-vous en possession de vos facultés et parlez-vous de votre plein gré ? || 모리스 씨, 판단력이 온전하시며 자유 의사로 말씀하고 계십니까?
 Morisse: Mon cerveau est le dernier organe qui me reste fidèle, docteur. Oui. || 내 뇌는 나에게 마지막으로 충실한 장기요, 선생. 그렇소.
-Clément: Je note la date, l'heure et le lieu, ainsi que la présence du docteur Kessler. || 날짜와 시각, 장소, 그리고 케슬러 선생님의 입회를 기록합니다.
-Kessler: Dix heures quarante, chambre quarante-deux. Je consigne mon avis médical de mon côté. || 10시 40분, 42호실입니다. 의학적 소견은 제 쪽에서 따로 기록하겠습니다.
+Clément: Je note la date, l'heure et le lieu, ainsi que la présence du docteur Lambert. || 날짜와 시각, 장소, 그리고 랑베르 선생님의 입회를 기록합니다.
+Lambert: Dix heures quarante, chambre quarante-deux. Je consigne mon avis médical de mon côté. || 10시 40분, 42호실입니다. 의학적 소견은 제 쪽에서 따로 기록하겠습니다.
 Clément: Monsieur Morisse, je vous relirai vos déclarations par paragraphes, et vous corrigerez ce qui doit l'être. || 모리스 씨, 진술을 단락별로 다시 읽어 드릴 테니 고칠 부분을 말씀해 주세요.
 Morisse: Un procès-verbal à mon chevet. Mes anciens élèves deviennent des greffiers. || 내 머리맡에서 조서라. 옛 제자들이 서기가 되어 가는군.
 Clément: « Antoine Garnier a agi sous contrainte du Conseil, qui détenait un moyen de pression sur sa famille. » Est-ce exact ? || "앙투안 가르니에는 가족에 대한 압박 수단을 쥔 평의회의 강압 아래 행동했다." 맞습니까?
@@ -109,7 +109,7 @@ Morisse: C'est mieux. Un acte de langage, pas un acte de violence. Les juges ado
 Clément: Souhaitez-vous ajouter que vous aviez connaissance de ces faits dès l'origine ? || 처음부터 이 사실을 알고 계셨다는 점을 추가하시겠습니까?
 Morisse: Oui. Ajoute-le, et ne m'épargne pas. Le mot est « consenti ». || 그래. 추가하게, 날 봐주지 말고. 단어는 "묵인했다"야.
 Clément: Je l'écris tel quel. Le docteur et vous signerez en bas de chaque page. || 그대로 쓰겠습니다. 선생님과 모리스 씨가 각 쪽 하단에 서명하시게 됩니다.
-Kessler: Je signerai, en précisant que le patient était lucide et qu'il n'a subi aucune pression. || 서명하겠습니다. 환자가 명료한 상태였고 어떤 압박도 받지 않았다는 점을 명시하고요.
+Lambert: Je signerai, en précisant que le patient était lucide et qu'il n'a subi aucune pression. || 서명하겠습니다. 환자가 명료한 상태였고 어떤 압박도 받지 않았다는 점을 명시하고요.
 
 ## 7. Le poids du consentement — 같은 병실
 Clément: Pourquoi « consenti », monsieur ? Vous auriez pu laisser entendre que vous ignoriez. || 왜 "묵인했다"고 하십니까, 선생님? 모르셨다고 넌지시 말씀하실 수도 있었는데요.
@@ -128,7 +128,7 @@ Clément: Je dois le dire à Aubry. Elle devra en tenir compte dans ses propres 
 Morisse: Qu'elle en tienne compte, oui. Mais qu'elle ne s'en serve pas pour l'absoudre, ni pour l'accabler. || 참작하라고 해. 하지만 그를 사면하거나 짓누르는 데 이걸 쓰지는 말라고 해.
 
 ## 8. Une phrase de trop — 같은 병실
-Kessler: Messieurs, vingt minutes. Je vous demande de ne pas dépasser la demi-heure. || 두 분, 20분 지났습니다. 30분은 넘기지 말아 주세요.
+Lambert: Messieurs, vingt minutes. Je vous demande de ne pas dépasser la demi-heure. || 두 분, 20분 지났습니다. 30분은 넘기지 말아 주세요.
 Clément: Encore quelques minutes, docteur. Monsieur Morisse, une dernière question sur le Conseil. || 몇 분만 더요, 선생님. 모리스 씨, 평의회에 대해 마지막으로 하나만 묻겠습니다.
 Morisse: Je t'écoute, mais donne-moi de l'eau d'abord. || 듣고 있네. 하지만 물부터 주게.
 Clément: Voici. Qui, au Conseil, a décidé que Garnier serait « le bon outil » ? || 여기 있습니다. 평의회에서 누가 가르니에를 "알맞은 도구"로 정했습니까?
@@ -139,14 +139,14 @@ Clément: Mon grand-père. Henri. || 제 조부, 앙리 말입니까.
 Morisse: Je n'ai pas dit cela. Tu l'as dit, et je ne l'ai pas contredit. Écris-le comme tu voudras. || 난 그렇게 말하지 않았네. 자네가 말했고 나는 반박하지 않았을 뿐이야. 원하는 대로 적게.
 Clément: Je ne peux pas l'écrire sur la foi d'un silence. || 침묵만 믿고 그걸 적을 수는 없습니다.
 Morisse: Alors cherche le document qui n'a jamais été signé. C'est là que les vrais noms se cachent. || 그렇다면 서명된 적 없는 문서를 찾게. 진짜 이름들은 거기에 숨어 있으니까.
-Kessler: Voilà, c'est assez. Son pouls s'accélère. || 이제 충분합니다. 맥박이 빨라지고 있어요.
+Lambert: Voilà, c'est assez. Son pouls s'accélère. || 이제 충분합니다. 맥박이 빨라지고 있어요.
 Morisse: Docteur, vous coupez toujours aux meilleurs passages. || 선생, 당신은 늘 제일 좋은 대목에서 끊는군.
 Clément: Merci, monsieur. Je repasserai demain, avec le texte relu. || 감사합니다, 선생님. 내일 다시 와서 다시 읽은 본문을 가져오겠습니다.
 
 ## 9. Un couloir et une ligne sécurisée — 병원 복도, 정오
 Clément: Madame la directrice, c'est Laporte. Je vous appelle de la clinique, sur la ligne que vous savez. || 국장님, 라포르트입니다. 병원에서 아시는 그 회선으로 전화드립니다.
 Aubry: Je vous écoute. Soyez bref, je déjeune avec le ministre dans une heure. || 듣고 있어요. 짧게 하세요, 한 시간 뒤에 장관과 점심입니다.
-Clément: Déposition obtenue, signée par Morisse et par le docteur Kessler. Garnier agissait sous contrainte familiale. || 진술 확보했고 모리스와 케슬러 선생이 서명했습니다. 가르니에는 가족 압박 속에서 움직였습니다.
+Clément: Déposition obtenue, signée par Morisse et par le docteur Lambert. Garnier agissait sous contrainte familiale. || 진술 확보했고 모리스와 랑베르 선생이 서명했습니다. 가르니에는 가족 압박 속에서 움직였습니다.
 Aubry: Quel type de contrainte ? Précisez les termes, car le juge les pèsera. || 어떤 종류의 압박이죠? 표현을 정확히 하세요, 판사가 그 말을 저울질할 테니까.
 Clément: Aucun écrit explicite, une description détaillée du quotidien de sa fille, et le paiement des frais de sa mère. || 명시적인 문서는 없고, 딸의 일상에 대한 상세한 묘사와 어머니 비용 지불이 있었습니다.
 Aubry: Une pression sans trace. C'est exactement ce que le Conseil sait faire. || 흔적 없는 압박이군요. 평의회가 가장 잘하는 일이죠.

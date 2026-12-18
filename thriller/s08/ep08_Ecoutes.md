@@ -178,7 +178,7 @@
 
 **Hélène** : Ekang ? Je n'ai jamais entendu ce nom. Pourquoi te l'a-t-il recommandé ?
 
-**Clément** : Il garderait des papiers de Verdier dans un coffre. Je le vois après-demain, à dix heures.
+**Clément** : Il garderait des papiers de Vernay dans un coffre. Je le vois après-demain, à dix heures.
 
 **Hélène** : Tu es sûr de toi ? C'est une information bien précise.
 
@@ -508,7 +508,7 @@
 
 **Hélène** : 에캉? 그 이름은 처음 들어. 왜 추천했대?
 
-**Clément** : 베르디에의 서류를 금고에 보관하고 있다더군. 모레 열 시에 만나.
+**Clément** : 베르네의 서류를 금고에 보관하고 있다더군. 모레 열 시에 만나.
 
 **Hélène** : 확신해? 아주 구체적인 정보인데.
 

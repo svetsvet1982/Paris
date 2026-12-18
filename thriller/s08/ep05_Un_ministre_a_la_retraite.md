@@ -8,7 +8,7 @@
 | 난이도 | B2~C1 |
 | 분량 | 대사 142턴 · 장면 10개 · 핵심 표현 21개 |
 
-> 현직 장관 시세와의 점심은 의례적인 칭찬과 침묵으로 끝나고, 비서실장은 은퇴한 선임 장관 Anselme Yao를 만나 보라고 귀띔한다. 정원에서 차를 마시며 Yao는 질문받지 않은 것까지 담담히 이야기한다. 그는 베르디에와 케이타와 시세 가문의 빚을 한 줄로 요약하고, 진짜 돈은 가봉의 광산에 있다는 말을 남긴다.
+> 현직 장관 시세와의 점심은 의례적인 칭찬과 침묵으로 끝나고, 비서실장은 은퇴한 선임 장관 Anselme Yao를 만나 보라고 귀띔한다. 정원에서 차를 마시며 Yao는 질문받지 않은 것까지 담담히 이야기한다. 그는 베르네와 케이타와 시세 가문의 빚을 한 줄로 요약하고, 진짜 돈은 가봉의 광산에 있다는 말을 남긴다.
 
 ---
 
@@ -38,7 +38,7 @@
 
 **Cissé** : Que vous êtes poli. C'est un grand compliment, ici, à votre âge.
 
-**Clément** : Je tâcherai de ne pas le dilapider. Parlons peu, parlons bien : je cherche un homme, Paul Verdier.
+**Clément** : Je tâcherai de ne pas le dilapider. Parlons peu, parlons bien : je cherche un homme, Paul Vernay.
 
 **Cissé** : Un homme mort ne se laisse pas chercher, monsieur. Il se laisse regretter.
 
@@ -136,7 +136,7 @@
 
 ### 장면 5. Nous devons tous — 정원, 이어서
 
-**Yao** : Vous cherchez ce que Verdier a noté. Ne protestez pas, c'est écrit sur votre front.
+**Yao** : Vous cherchez ce que Vernay a noté. Ne protestez pas, c'est écrit sur votre front.
 
 **Clément** : Je ne proteste pas. Je me contente de m'asseoir en silence.
 
@@ -166,9 +166,9 @@
 
 **Yao** : Voilà. Vous avez compris plus vite que mes ministres.
 
-### 장면 6. Ce que Verdier faisait — 정원, 해 질 녘
+### 장면 6. Ce que Vernay faisait — 정원, 해 질 녘
 
-**Clément** : Monsieur Yao, avez-vous connu Verdier personnellement ?
+**Clément** : Monsieur Yao, avez-vous connu Vernay personnellement ?
 
 **Yao** : Nous avons dîné trois cents fois ensemble, sans jamais parler de nous. C'était un grand homme.
 
@@ -212,7 +212,7 @@
 
 **Clément** : Et vous avez veillé.
 
-**Yao** : Je lui ai trouvé un parrain, un Français qui n'avait pas d'enfants. Verdier me l'a présenté.
+**Yao** : Je lui ai trouvé un parrain, un Français qui n'avait pas d'enfants. Vernay me l'a présenté.
 
 **Clément** : Quelle signature le jeune Cissé a-t-il donnée en retour ?
 
@@ -374,7 +374,7 @@
 
 **Cissé** : 예의 바르다고요. 당신 나이에는 여기서 큰 칭찬입니다.
 
-**Clément** : 낭비하지 않도록 하겠습니다. 간단히 말씀드리죠. 폴 베르디에라는 사람을 찾고 있습니다.
+**Clément** : 낭비하지 않도록 하겠습니다. 간단히 말씀드리죠. 폴 베르네라는 사람을 찾고 있습니다.
 
 **Cissé** : 죽은 사람은 찾아지지 않습니다, 선생님. 그리워질 뿐이죠.
 
@@ -472,7 +472,7 @@
 
 ### 장면 5. Nous devons tous — 정원, 이어서
 
-**Yao** : 베르디에가 기록한 것을 찾는군. 부인하지 마시오, 이마에 쓰여 있으니.
+**Yao** : 베르네가 기록한 것을 찾는군. 부인하지 마시오, 이마에 쓰여 있으니.
 
 **Clément** : 부인하지 않습니다. 말없이 앉아 있을 뿐이죠.
 
@@ -502,9 +502,9 @@
 
 **Yao** : 바로 그거요. 내 장관들보다 빨리 이해하는군.
 
-### 장면 6. Ce que Verdier faisait — 정원, 해 질 녘
+### 장면 6. Ce que Vernay faisait — 정원, 해 질 녘
 
-**Clément** : 야오 어르신, 베르디에를 개인적으로 아셨습니까?
+**Clément** : 야오 어르신, 베르네를 개인적으로 아셨습니까?
 
 **Yao** : 우리는 삼백 번 함께 저녁을 먹었지만 서로에 대해 이야기한 적이 없소. 대단한 사람이었지.
 
@@ -548,7 +548,7 @@
 
 **Clément** : 그리고 돌보셨군요.
 
-**Yao** : 프랑스인 후견인을 찾아 줬소, 자식이 없는 사람이었지. 베르디에가 소개했다오.
+**Yao** : 프랑스인 후견인을 찾아 줬소, 자식이 없는 사람이었지. 베르네가 소개했다오.
 
 **Clément** : 어린 시세는 그 대가로 어떤 서명을 했습니까?
 

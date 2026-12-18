@@ -26,7 +26,7 @@
 
 **Aubry** : Et la déposition de Morisse, où la rangez-vous ?
 
-**Clément** : Dans les témoignages, en tête, avec l'avis du docteur Kessler annexé.
+**Clément** : Dans les témoignages, en tête, avec l'avis du docteur Lambert annexé.
 
 **Aubry** : Bien. Chaque pièce devra pouvoir être défendue séparément, sans l'aide des autres.
 
@@ -359,7 +359,7 @@
 
 **Aubry** : 모리스의 진술서는 어디에 넣죠?
 
-**Clément** : 증언 블록의 맨 앞에, 케슬러 선생의 소견서를 첨부해서요.
+**Clément** : 증언 블록의 맨 앞에, 랑베르 선생의 소견서를 첨부해서요.
 
 **Aubry** : 좋아요. 각 증거는 다른 것의 도움 없이 따로 방어할 수 있어야 합니다.
 

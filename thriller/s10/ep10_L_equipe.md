@@ -16,6 +16,8 @@
 
 ### 장면 1. La villa près du port — 지부티, 아침 8시
 
+*(L'équipe de Niamey (Inès, Paul et Moussa) est restée sur place pour la vérification des vidéos ; à Djibouti, Clément monte une seconde équipe.)*
+
 **Bastien** : Monsieur Laporte ? Bastien Roche, logistique. J'ai les clés de la villa et celles de deux voitures.
 
 **Clément** : Enchanté. Vous avez fait vite, nous n'avons eu l'ordre de mission qu'à l'aube.
@@ -78,37 +80,37 @@
 
 **Clément** : Très bien. Deux faiblesses, deux remèdes : Nora dormira quatre heures, Bastien se taira pendant les écoutes.
 
-### 장면 3. Inès et ses conditions — 빌라 마당, 정오
+### 장면 3. Salomé et ses conditions — 빌라 마당, 정오
 
-**Inès** : Je suis Inès Maillard, analyse d'images. Je serai franche : je n'aime pas travailler à l'aveugle.
+**Salomé** : Je suis Salomé Maillard, analyse d'images. Je serai franche : je n'aime pas travailler à l'aveugle.
 
 **Clément** : Que souhaitez-vous savoir, avant de commencer ?
 
-**Inès** : D'où viennent les vidéos, qui les a authentifiées, et pourquoi on me les confie à moi.
+**Salomé** : D'où viennent les vidéos, qui les a authentifiées, et pourquoi on me les confie à moi.
 
 **Clément** : Elles viennent de diffusions publiques et de deux sources privées. Personne ne les a authentifiées.
 
-**Inès** : C'est déjà plus clair que ce qu'on me dit d'habitude. Et la dernière question ?
+**Salomé** : C'est déjà plus clair que ce qu'on me dit d'habitude. Et la dernière question ?
 
 **Clément** : On vous confie ces vidéos parce que vous avez prouvé qu'une ombre mal placée trahit un montage.
 
-**Inès** : Un angle de soleil ne ment pas. C'est l'astronomie qui parle, pas moi.
+**Salomé** : Un angle de soleil ne ment pas. C'est l'astronomie qui parle, pas moi.
 
 **Clément** : Je le sais. C'est pourquoi la vidéo du poste-frontière tient encore debout, et pas pour longtemps.
 
-**Inès** : Dites-moi quelque chose de vrai, monsieur Laporte. Vous croyez que je suis ici pour la mission ?
+**Salomé** : Dites-moi quelque chose de vrai, monsieur Laporte. Vous croyez que je suis ici pour la mission ?
 
 **Clément** : Je crois que vous êtes ici parce qu'on vous a ordonné de venir.
 
-**Inès** : Exactement. Et je travaille mal sous la contrainte, il faut le savoir.
+**Salomé** : Exactement. Et je travaille mal sous la contrainte, il faut le savoir.
 
 **Clément** : Alors je ne vous ordonnerai rien. Je vous demanderai, et vous direz non si c'est non.
 
-**Inès** : Voilà une phrase que je n'ai jamais entendue dans cette maison.
+**Salomé** : Voilà une phrase que je n'ai jamais entendue dans cette maison.
 
 **Clément** : Mon défaut est probablement plus grave que les vôtres. Je vous le dirai ce soir.
 
-**Inès** : Je note la promesse. Je ne l'oublie pas, d'habitude.
+**Salomé** : Je note la promesse. Je ne l'oublie pas, d'habitude.
 
 ### 장면 4. La matrice des rôles — 빌라 거실, 오후 2시
 
@@ -122,9 +124,9 @@
 
 **Nora** : Principe du point de défaillance unique : on n'en tolère aucun.
 
-**Clément** : Voici la répartition. Moi : coordination, doublé par Nora. Nora : analyse, doublée par Inès.
+**Clément** : Voici la répartition. Moi : coordination, doublé par Nora. Nora : analyse, doublée par Salomé.
 
-**Inès** : Moi : image, doublée par vous, Clément ? Je ne suis pas sûre d'aimer ça.
+**Salomé** : Moi : image, doublée par vous, Clément ? Je ne suis pas sûre d'aimer ça.
 
 **Clément** : Je sais lire un histogramme, rien de plus. C'est précisément pourquoi vous m'apprendrez.
 
@@ -136,7 +138,7 @@
 
 **Clément** : C'est le deuxième aveu de la journée : je m'attribue toujours la part la plus lourde.
 
-**Inès** : Ce n'est pas un défaut, c'est une posture. Cela se paie, à la fin.
+**Salomé** : Ce n'est pas un défaut, c'est une posture. Cela se paie, à la fin.
 
 **Clément** : Retenons-le. Passons à la communication : un point toutes les quatre heures, à heures fixes.
 
@@ -154,9 +156,9 @@
 
 **Bastien** : Je vais écrire « bavard ». Ce n'est pas très stratégique.
 
-**Inès** : Écrivez plutôt « verbeux sous l'anxiété ». Ça sonne comme un diagnostic, c'est plus noble.
+**Salomé** : Écrivez plutôt « verbeux sous l'anxiété ». Ça sonne comme un diagnostic, c'est plus noble.
 
-**Bastien** : Merci, Inès, vous venez de sauver ma dignité.
+**Bastien** : Merci, Salomé, vous venez de sauver ma dignité.
 
 **Nora** : Pour moi : « perfectionniste, ne dort pas, surinterprète le silence ».
 
@@ -164,7 +166,7 @@
 
 **Nora** : Et le plus utile, certains jours. On ne peut pas avoir l'un sans l'autre.
 
-**Inès** : Moi : « refuse l'autorité, doute des sources, perd du temps à vérifier ».
+**Salomé** : Moi : « refuse l'autorité, doute des sources, perd du temps à vérifier ».
 
 **Clément** : Ce dernier point m'arrange. Nous avons besoin de gens qui perdent du temps à vérifier.
 
@@ -172,7 +174,7 @@
 
 **Clément** : Ce soir, oui, devant un vrai dîner. Je ne m'avoue jamais coupable à jeun.
 
-**Inès** : C'est une excuse élégante pour gagner quelques heures.
+**Salomé** : C'est une excuse élégante pour gagner quelques heures.
 
 **Clément** : Je n'ai pas d'excuse. J'ai une méthode, et elle a le goût du poisson grillé.
 
@@ -220,7 +222,7 @@
 
 **Serveuse** : C'est exact, madame. Prudence avec les épices, la cuisine ici ne plaisante pas.
 
-**Inès** : Je ne suis pas difficile : un lahoh avec du miel, et un thé à la cardamome.
+**Salomé** : Je ne suis pas difficile : un lahoh avec du miel, et un thé à la cardamome.
 
 **Serveuse** : Et pour monsieur ?
 
@@ -232,7 +234,7 @@
 
 **Bastien** : Une chose me rassure : on ne travaille jamais mal le ventre plein.
 
-**Inès** : Ce n'est pas vrai. Les plus grandes erreurs se font après le déjeuner.
+**Salomé** : Ce n'est pas vrai. Les plus grandes erreurs se font après le déjeuner.
 
 **Nora** : Ni les plus grandes décisions, d'ailleurs. Regardez les sommets diplomatiques.
 
@@ -240,7 +242,7 @@
 
 ### 장면 8. L'aveu de Clément — 식당, 저녁 9시
 
-**Inès** : Alors, Clément, la promesse. Quel est votre défaut ?
+**Salomé** : Alors, Clément, la promesse. Quel est votre défaut ?
 
 **Clément** : Je crois les documents plus volontiers que les gens.
 
@@ -252,7 +254,7 @@
 
 **Clément** : Il m'a déjà coûté un homme. Il pourrait nous en coûter un second.
 
-**Inès** : Vous parlez de la source qui vous a menti ?
+**Salomé** : Vous parlez de la source qui vous a menti ?
 
 **Clément** : Ce n'est pas encore établi qu'il m'a menti. Il m'a transmis des informations fausses, c'est différent.
 
@@ -262,7 +264,7 @@
 
 **Clément** : Un ancien contact. Il vit à Mombasa, il connaît les gens qui ont monté cette affaire.
 
-**Inès** : Vous voulez dire que notre preuve dépend d'un homme que vous ne croyez plus ?
+**Salomé** : Vous voulez dire que notre preuve dépend d'un homme que vous ne croyez plus ?
 
 **Clément** : Je veux dire que nous le saurons dans quelques jours, et que je préfère ne pas conclure d'avance.
 
@@ -276,7 +278,7 @@
 
 **Clément** : Pas de noms d'animaux, pas de personnages de films. Des heures, plutôt.
 
-**Inès** : Des heures ? Expliquez-moi, cela me paraît artificiel.
+**Salomé** : Des heures ? Expliquez-moi, cela me paraît artificiel.
 
 **Clément** : « Huit heures » désigne Nora, « midi » désigne Bastien, « soir » vous. Moi, « minuit ».
 
@@ -288,7 +290,7 @@
 
 **Clément** : Un seul canal, chiffré, et on efface tout après lecture. Rien ne reste sur les téléphones.
 
-**Inès** : Et ce qu'on doit conserver, par exemple mes images ?
+**Salomé** : Et ce qu'on doit conserver, par exemple mes images ?
 
 **Clément** : Un seul disque, dans le coffre de la voiture de Bastien, jamais dans la villa.
 
@@ -300,7 +302,7 @@
 
 **Clément** : Je la signe des deux mains. Un doute partagé vaut mieux qu'une certitude solitaire.
 
-**Inès** : Ce soir, je me couche tôt. Demain, je veux commencer par la vidéo de l'ombre.
+**Salomé** : Ce soir, je me couche tôt. Demain, je veux commencer par la vidéo de l'ombre.
 
 ### 장면 10. Avant de dormir — 빌라 옥상, 밤 11시 30분
 
@@ -355,6 +357,8 @@
 ## 3. 한글 번역
 
 ### 장면 1. La villa près du port — 지부티, 아침 8시
+
+*(니아메 팀(이네스, 폴, 무사)은 영상 검증을 위해 그대로 남았고, 클레망은 지부티에서 두 번째 팀을 꾸린다.)*
 
 **Bastien** : 라포르트 씨? 바스티앵 로슈, 병참입니다. 빌라 열쇠와 차 두 대의 열쇠를 가져왔습니다.
 
@@ -418,37 +422,37 @@
 
 **Clément** : 좋습니다. 약점 둘, 처방 둘. 노라는 네 시간 자고, 바스티앵은 청취 중에는 입을 닫습니다.
 
-### 장면 3. Inès et ses conditions — 빌라 마당, 정오
+### 장면 3. Salomé et ses conditions — 빌라 마당, 정오
 
-**Inès** : 이네스 마야르, 영상 분석입니다. 솔직히 말할게요, 저는 앞이 안 보이는 상태로 일하는 걸 싫어해요.
+**Salomé** : 살로메 마야르, 영상 분석입니다. 솔직히 말할게요, 저는 앞이 안 보이는 상태로 일하는 걸 싫어해요.
 
 **Clément** : 시작하기 전에 무엇을 알고 싶습니까?
 
-**Inès** : 영상이 어디서 왔는지, 누가 진위를 확인했는지, 그리고 왜 저한테 맡기는지요.
+**Salomé** : 영상이 어디서 왔는지, 누가 진위를 확인했는지, 그리고 왜 저한테 맡기는지요.
 
 **Clément** : 공개 방송과 비공개 출처 두 곳에서 왔습니다. 아무도 진위를 확인하지 않았죠.
 
-**Inès** : 평소 듣는 말보다는 이미 분명하네요. 마지막 질문은요?
+**Salomé** : 평소 듣는 말보다는 이미 분명하네요. 마지막 질문은요?
 
 **Clément** : 그림자가 잘못 놓이면 합성이 들통난다는 걸 증명하신 분이라 맡기는 겁니다.
 
-**Inès** : 태양 각도는 거짓말을 안 해요. 말하는 건 천문학이지 제가 아니에요.
+**Salomé** : 태양 각도는 거짓말을 안 해요. 말하는 건 천문학이지 제가 아니에요.
 
 **Clément** : 압니다. 그래서 국경 검문소 영상이 아직은 버티고 있지만 오래가진 못할 겁니다.
 
-**Inès** : 사실 하나만 말해 주세요, 라포르트 씨. 제가 임무 때문에 여기 왔다고 생각하세요?
+**Salomé** : 사실 하나만 말해 주세요, 라포르트 씨. 제가 임무 때문에 여기 왔다고 생각하세요?
 
 **Clément** : 명령을 받았으니 오셨다고 생각합니다.
 
-**Inès** : 맞아요. 그리고 저는 강요 아래서는 일을 못 해요, 알아 두세요.
+**Salomé** : 맞아요. 그리고 저는 강요 아래서는 일을 못 해요, 알아 두세요.
 
 **Clément** : 그럼 명령하지 않겠습니다. 부탁하고, 아니면 아니라고 하세요.
 
-**Inès** : 이 기관에서는 한 번도 들어 본 적 없는 말이네요.
+**Salomé** : 이 기관에서는 한 번도 들어 본 적 없는 말이네요.
 
 **Clément** : 제 약점이 아마 여러분 것보다 더 심각할 겁니다. 오늘 저녁에 말씀드리죠.
 
-**Inès** : 약속은 적어 둘게요. 보통은 잊지 않아요.
+**Salomé** : 약속은 적어 둘게요. 보통은 잊지 않아요.
 
 ### 장면 4. La matrice des rôles — 빌라 거실, 오후 2시
 
@@ -462,11 +466,11 @@
 
 **Nora** : 단일 장애점 원칙이네. 어떤 것도 용인하지 않는다는.
 
-**Clément** : 분담은 이렇습니다. 나는 조정, 대체는 노라. 노라는 분석, 대체는 이네스.
+**Clément** : 분담은 이렇습니다. 나는 조정, 대체는 노라. 노라는 분석, 대체는 살로메.
 
-**Inès** : 저는 영상이고 대체는 클레망이에요? 그건 별로 마음에 안 들어요.
+**Salomé** : 저는 영상이고 대체는 클레망이에요? 그건 별로 마음에 안 들어요.
 
-**Clément** : 저는 히스토그램을 읽을 줄만 압니다. 그러니 이네스가 가르쳐 주셔야죠.
+**Clément** : 저는 히스토그램을 읽을 줄만 압니다. 그러니 살로메가 가르쳐 주셔야죠.
 
 **Bastien** : 그리고 저는 병참인데 대체는 누구입니까?
 
@@ -476,7 +480,7 @@
 
 **Clément** : 오늘 두 번째 고백입니다. 저는 늘 가장 무거운 몫을 제게 돌립니다.
 
-**Inès** : 그건 약점이 아니라 태도죠. 결국 대가를 치르게 되지만요.
+**Salomé** : 그건 약점이 아니라 태도죠. 결국 대가를 치르게 되지만요.
 
 **Clément** : 새겨 두죠. 다음은 연락 방식입니다. 네 시간마다 정해진 시각에 한 번 점검합니다.
 
@@ -494,9 +498,9 @@
 
 **Bastien** : "수다쟁이"라고 쓸게요. 별로 전략적이진 않네요.
 
-**Inès** : 차라리 "불안 시 언어 과다"라고 쓰세요. 진단처럼 들려서 더 품위 있어요.
+**Salomé** : 차라리 "불안 시 언어 과다"라고 쓰세요. 진단처럼 들려서 더 품위 있어요.
 
-**Bastien** : 고마워요, 이네스. 제 체면을 살려 줬네요.
+**Bastien** : 고마워요, 살로메. 제 체면을 살려 줬네요.
 
 **Nora** : 나는 "완벽주의자, 잠을 안 잠, 침묵을 과잉 해석함".
 
@@ -504,7 +508,7 @@
 
 **Nora** : 그리고 어떤 날은 가장 쓸모 있기도 하고. 둘은 떼어 놓을 수 없어.
 
-**Inès** : 저는 "권위를 거부함, 출처를 의심함, 검증하느라 시간을 허비함".
+**Salomé** : 저는 "권위를 거부함, 출처를 의심함, 검증하느라 시간을 허비함".
 
 **Clément** : 마지막 항목은 오히려 좋습니다. 검증하느라 시간을 쓰는 사람들이 필요하니까요.
 
@@ -512,7 +516,7 @@
 
 **Clément** : 오늘 저녁, 제대로 된 식사 자리에서요. 저는 공복에는 절대 죄를 인정하지 않습니다.
 
-**Inès** : 몇 시간 벌기 위한 우아한 핑계네요.
+**Salomé** : 몇 시간 벌기 위한 우아한 핑계네요.
 
 **Clément** : 핑계가 아니라 방법입니다. 그리고 그 맛은 생선구이예요.
 
@@ -560,7 +564,7 @@
 
 **Serveuse** : 맞아요. 향신료는 조심하세요, 여기 요리는 장난이 아니에요.
 
-**Inès** : 저는 까다롭지 않아요. 라호에 꿀, 그리고 카르다몸 차 주세요.
+**Salomé** : 저는 까다롭지 않아요. 라호에 꿀, 그리고 카르다몸 차 주세요.
 
 **Serveuse** : 선생님은요?
 
@@ -572,7 +576,7 @@
 
 **Bastien** : 한 가지는 안심이 돼요. 배부르면 일을 망치지 않잖아요.
 
-**Inès** : 그렇지 않아요. 가장 큰 실수는 점심 뒤에 나와요.
+**Salomé** : 그렇지 않아요. 가장 큰 실수는 점심 뒤에 나와요.
 
 **Nora** : 가장 큰 결정도 그렇죠. 외교 정상회의를 보세요.
 
@@ -580,7 +584,7 @@
 
 ### 장면 8. L'aveu de Clément — 식당, 저녁 9시
 
-**Inès** : 자, 클레망, 약속이요. 당신의 약점은 뭐죠?
+**Salomé** : 자, 클레망, 약속이요. 당신의 약점은 뭐죠?
 
 **Clément** : 저는 사람보다 문서를 더 쉽게 믿습니다.
 
@@ -592,7 +596,7 @@
 
 **Clément** : 이미 사람 하나를 잃게 했습니다. 두 번째가 될 수도 있고요.
 
-**Inès** : 당신에게 거짓말한 정보원 이야기인가요?
+**Salomé** : 당신에게 거짓말한 정보원 이야기인가요?
 
 **Clément** : 그가 거짓말을 했다고 아직 단정할 수 없습니다. 틀린 정보를 전달했을 뿐이고, 그건 다릅니다.
 
@@ -602,7 +606,7 @@
 
 **Clément** : 예전 연락책입니다. 몸바사에 살고, 이 일을 꾸민 사람들을 압니다.
 
-**Inès** : 우리 증거가 당신이 더는 믿지 않는 사람에게 달려 있다는 말인가요?
+**Salomé** : 우리 증거가 당신이 더는 믿지 않는 사람에게 달려 있다는 말인가요?
 
 **Clément** : 며칠 뒤에 알게 될 거라는 뜻이고, 미리 결론 내리고 싶지 않다는 겁니다.
 
@@ -616,9 +620,9 @@
 
 **Clément** : 동물 이름도, 영화 인물도 안 됩니다. 차라리 시각으로 하죠.
 
-**Inès** : 시각이요? 설명해 주세요, 인위적으로 들려요.
+**Salomé** : 시각이요? 설명해 주세요, 인위적으로 들려요.
 
-**Clément** : "8시"는 노라, "정오"는 바스티앵, "저녁"은 이네스입니다. 나는 "자정".
+**Clément** : "8시"는 노라, "정오"는 바스티앵, "저녁"은 살로메입니다. 나는 "자정".
 
 **Nora** : 왜 자정이냐고 누가 물으면?
 
@@ -628,7 +632,7 @@
 
 **Clément** : 암호화된 채널 하나만 쓰고 읽은 뒤에는 모두 지웁니다. 휴대폰에는 아무것도 남기지 않아요.
 
-**Inès** : 보관해야 하는 건요? 예를 들어 제 영상들이요.
+**Salomé** : 보관해야 하는 건요? 예를 들어 제 영상들이요.
 
 **Clément** : 디스크 한 장을 바스티앵 차량 트렁크의 금고에 두고 빌라에는 절대 두지 않습니다.
 
@@ -640,7 +644,7 @@
 
 **Clément** : 두 손으로 서명할게. 나눈 의심이 혼자 가진 확신보다 낫다.
 
-**Inès** : 오늘 밤은 일찍 잘게요. 내일은 그림자 영상부터 시작하고 싶어요.
+**Salomé** : 오늘 밤은 일찍 잘게요. 내일은 그림자 영상부터 시작하고 싶어요.
 
 ### 장면 10. Avant de dormir — 빌라 옥상, 밤 11시 30분
 

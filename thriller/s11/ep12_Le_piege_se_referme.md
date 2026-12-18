@@ -94,7 +94,7 @@
 
 **Rochefort** : Je ne suis tenu de rien, c'est le privilège de mon âge. Le troisième feuillet, madame.
 
-**Hélène** : Troisième feuillet : « Déclaration de Maurice Morisse, recueillie en présence du docteur Kessler. »
+**Hélène** : Troisième feuillet : « Déclaration de Maurice Morisse, recueillie en présence du docteur Lambert. »
 
 **Rochefort** : Je connais cet homme. Il a plus d'honneur dans le petit doigt que la moitié de cette salle.
 
@@ -442,7 +442,7 @@
 
 **Rochefort** : 의무는 없소, 나이의 특권이지. 세 번째 장입니다, 간사님.
 
-**Hélène** : 세 번째 장입니다. "케슬러 선생 입회 하에 청취한 모리스 모리스의 진술."
+**Hélène** : 세 번째 장입니다. "랑베르 선생 입회 하에 청취한 모리스 모리스의 진술."
 
 **Rochefort** : 이 사람을 압니다. 새끼손가락에 이 방 절반보다 더 많은 명예를 갖고 있죠.
 

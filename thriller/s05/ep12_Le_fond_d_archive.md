@@ -104,7 +104,7 @@
 
 ### 장면 4. Le dossier quarante-sept — 7번 서가, 오후 한 시 반
 
-**Clément** : Voilà. DP quarante-sept : « Verdier, Gilles, dit Tilleul ».
+**Clément** : Voilà. DP quarante-sept : « Revel, Daniel, dit Tilleul ».
 
 **Morisse** : Ouvre-le. Sur la table, pas par terre. Les gants d'abord.
 
@@ -437,7 +437,7 @@
 
 ### 장면 4. Le dossier quarante-sept — 7번 서가, 오후 한 시 반
 
-**Clément** : 여기 있습니다. DP 47, "베르디에, 질, 일명 틸욀".
+**Clément** : 여기 있습니다. DP 47, "르벨, 다니엘, 일명 틸욀".
 
 **Morisse** : 열게. 바닥 말고 탁자 위에서. 장갑부터 끼고.
 

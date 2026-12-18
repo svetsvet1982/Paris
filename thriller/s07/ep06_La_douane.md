@@ -100,7 +100,7 @@
 
 **Marchande** : Monsieur Roux ! Le même qu'hier, pour vous ?
 
-**Roux** : Le même, madame Odette. Et pour mon ami, un bouillon d'awara. Il vient de Paris.
+**Roux** : Le même, madame Ginette. Et pour mon ami, un bouillon d'awara. Il vient de Paris.
 
 **Marchande** : De Paris ? Il va être déçu, on n'a pas de baguette.
 
@@ -460,7 +460,7 @@
 
 **Marchande** : 루 씨! 어제와 같은 걸로 드릴까요?
 
-**Roux** : 같은 걸로요, 오데트 부인. 제 친구에게는 아와라 수프를 부탁합니다. 파리에서 왔습니다.
+**Roux** : 같은 걸로요, 지네트 부인. 제 친구에게는 아와라 수프를 부탁합니다. 파리에서 왔습니다.
 
 **Marchande** : 파리에서요? 바게트가 없어서 실망하시겠네요.
 

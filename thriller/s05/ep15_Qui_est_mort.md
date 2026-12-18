@@ -302,7 +302,7 @@
 
 *(Clément referme la porte et lit la dernière page sous la lampe. Sa main se fige sur la signature.)*
 
-*(« Pour validation : G. Verdier, dit Tilleul. » Date de signature : aujourd'hui, quatorze heures dix.)*
+*(« Pour validation : D. Revel, dit Tilleul. » Date de signature : aujourd'hui, quatorze heures dix.)*
 
 *(À cette heure-là, il était à la mairie, devant l'acte de décès. Il appelle la ligne de garde de la Directrice.)*
 
@@ -639,7 +639,7 @@
 
 *(클레망은 문을 닫고 램프 아래서 마지막 장을 읽는다. 서명에서 손이 굳는다.)*
 
-*("승인: G. 베르디에, 일명 틸욀." 서명 날짜는 오늘 열네 시 십 분이다.)*
+*("승인: D. 르벨, 일명 틸욀." 서명 날짜는 오늘 열네 시 십 분이다.)*
 
 *(그 시각 그는 구청에서 사망 증서를 보고 있었다. 그는 국장의 당직 회선에 전화한다.)*
 

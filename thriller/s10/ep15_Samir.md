@@ -80,7 +80,7 @@
 
 ### 장면 3. Les excuses — 회의실, 밤 8시 40분
 
-*(Nora, Inès et Bastien s'asseyent côte à côte, sans un mot. Clément reste debout, les mains vides.)*
+*(Nora, Salomé et Bastien s'asseyent côte à côte, sans un mot. Clément reste debout, les mains vides.)*
 
 **Clément** : Samir, voici ce que j'ai fait. Le douze mars, il y a cinq ans, j'ai écrit un rapport.
 
@@ -110,7 +110,7 @@
 
 **Nora** : Je confirme les faits. J'ai lu le rapport du douze mars : pas une seule question dedans.
 
-**Inès** : « Désolé » est un mot trop court. Ce que vous venez de dire est plus long, et plus vrai.
+**Salomé** : « Désolé » est un mot trop court. Ce que vous venez de dire est plus long, et plus vrai.
 
 **Samir** : Assieds-toi, Clément. Je ne te pardonne pas ce soir, mais je te crois.
 
@@ -134,11 +134,11 @@
 
 **Samir** : Et si je ne sais pas, je dirai « je ne sais pas », sans que l'on m'en fasse grief.
 
-**Inès** : C'est la règle d'un témoin honnête. Je rédige la liste, pour que personne n'oublie ?
+**Salomé** : C'est la règle d'un témoin honnête. Je rédige la liste, pour que personne n'oublie ?
 
 **Samir** : Faites-le. Mais au crayon : une condition qu'on discute doit pouvoir s'effacer.
 
-**Inès** : Au crayon, donc. Une première chez nous.
+**Salomé** : Au crayon, donc. Une première chez nous.
 
 **Nora** : Au passage, qui prévient l'attaché ? Il dort peut-être.
 
@@ -154,11 +154,11 @@
 
 **Samir** : Dans un coffre, chez ma belle-mère. Personne ne soupçonne les belles-mères.
 
-**Inès** : Puis-je l'examiner ? Je veux voir l'encre et le papier, pas seulement le texte.
+**Salomé** : Puis-je l'examiner ? Je veux voir l'encre et le papier, pas seulement le texte.
 
 **Samir** : Prenez-le, mais ne l'ouvrez pas trop. Le dos se détache.
 
-**Inès** : Même encre sur toutes les pages, vieillissement homogène. Rien n'a été ajouté après coup.
+**Salomé** : Même encre sur toutes les pages, vieillissement homogène. Rien n'a été ajouté après coup.
 
 **Nora** : Regarde la page du quatorze avril : « Kel-Aman, dépôt fictif, demande de la directrice. »
 
@@ -172,7 +172,7 @@
 
 **Samir** : Voilà une phrase que je ne t'aurais jamais entendu dire.
 
-**Inès** : Je photographie sous trois éclairages, avec une règle graduée. Une heure de travail.
+**Salomé** : Je photographie sous trois éclairages, avec une règle graduée. Une heure de travail.
 
 **Samir** : Je reste à côté. Un carnet comme celui-là ne voyage pas sans son propriétaire.
 
@@ -192,7 +192,7 @@
 
 **Samir** : « Le quatorze avril, j'ai reçu de ma hiérarchie une instruction orale. » Ça va ?
 
-**Inès** : Précisez « par téléphone » ou « en personne ». Les ambassadeurs aiment la précision.
+**Salomé** : Précisez « par téléphone » ou « en personne ». Les ambassadeurs aiment la précision.
 
 **Samir** : En personne, dans un café de Beyrouth, devant un thé. Cela change quelque chose ?
 
@@ -246,7 +246,7 @@
 
 **Bastien** : Le convoi a fait demi-tour à trois heures vingt, d'après le transitaire.
 
-**Inès** : Et le ministère a retiré son communiqué à quatre heures cinquante, sans explication.
+**Salomé** : Et le ministère a retiré son communiqué à quatre heures cinquante, sans explication.
 
 **Clément** : Sans explication, donc avec une explication que nous connaissons.
 
@@ -256,7 +256,7 @@
 
 **Clément** : On dirait que nous avons gagné. Mais je n'aime pas ce mot, ce matin.
 
-**Inès** : Pourquoi ? Pas de film, pas de prétexte, pas de ligne franchie.
+**Salomé** : Pourquoi ? Pas de film, pas de prétexte, pas de ligne franchie.
 
 **Clément** : Ceux qui ont monté cela reviendront autrement. On a retiré un décor, pas la pièce.
 
@@ -276,9 +276,9 @@
 
 **Serveur** : Il y en a. Pour les boissons ? Café, thé à la cardamome, jus d'orange ?
 
-**Bastien** : Café pour tous, sauf Inès, qui prendra du thé. Elle ne boit pas de café avant midi.
+**Bastien** : Café pour tous, sauf Salomé, qui prendra du thé. Elle ne boit pas de café avant midi.
 
-**Inès** : Vous avez retenu ça ? Je suis touchée, personne ne retient mes habitudes.
+**Salomé** : Vous avez retenu ça ? Je suis touchée, personne ne retient mes habitudes.
 
 **Samir** : Pour moi, des œufs brouillés et du pain grillé, si c'est possible.
 
@@ -431,7 +431,7 @@
 
 ### 장면 3. Les excuses — 회의실, 밤 8시 40분
 
-*(노라, 이네스, 바스티앵이 말없이 나란히 앉는다. 클레망은 빈손으로 서 있다.)*
+*(노라, 살로메, 바스티앵이 말없이 나란히 앉는다. 클레망은 빈손으로 서 있다.)*
 
 **Clément** : 사미르, 내가 한 일은 이거야. 5년 전 3월 12일에 보고서를 썼어.
 
@@ -461,7 +461,7 @@
 
 **Nora** : 사실임을 확인해. 3월 12일자 보고서를 읽었는데 질문이 하나도 없었어.
 
-**Inès** : "미안하다"는 너무 짧은 말이에요. 방금 하신 말은 더 길고 더 진실해요.
+**Salomé** : "미안하다"는 너무 짧은 말이에요. 방금 하신 말은 더 길고 더 진실해요.
 
 **Samir** : 앉아, 클레망. 오늘 밤 용서하진 않아, 하지만 널 믿어.
 
@@ -485,11 +485,11 @@
 
 **Samir** : 모르면 "모릅니다"라고 말할 거고, 그걸로 탓하지 않을 것.
 
-**Inès** : 정직한 증인의 규칙이네요. 아무도 잊지 않게 목록을 작성할까요?
+**Salomé** : 정직한 증인의 규칙이네요. 아무도 잊지 않게 목록을 작성할까요?
 
 **Samir** : 하세요. 하지만 연필로요. 논의되는 조건은 지울 수 있어야 하니까요.
 
-**Inès** : 연필로 하죠. 우리 팀에선 처음이네요.
+**Salomé** : 연필로 하죠. 우리 팀에선 처음이네요.
 
 **Nora** : 그런데 무관에게는 누가 알리지? 자고 있을지도 몰라.
 
@@ -505,11 +505,11 @@
 
 **Samir** : 장모님 댁 금고에. 장모님을 의심하는 사람은 없잖아.
 
-**Inès** : 살펴봐도 될까요? 글만이 아니라 잉크와 종이도 보고 싶어요.
+**Salomé** : 살펴봐도 될까요? 글만이 아니라 잉크와 종이도 보고 싶어요.
 
 **Samir** : 가져가세요, 하지만 너무 펼치진 마세요. 책등이 떨어져요.
 
-**Inès** : 모든 쪽이 같은 잉크, 균일하게 낡았어요. 나중에 덧붙인 건 없어요.
+**Salomé** : 모든 쪽이 같은 잉크, 균일하게 낡았어요. 나중에 덧붙인 건 없어요.
 
 **Nora** : 4월 14일 쪽 봐. "켈아만, 허구의 창고, 국장 요청."
 
@@ -523,7 +523,7 @@
 
 **Samir** : 네 입에서 나올 줄 몰랐던 문장이네.
 
-**Inès** : 조명 세 가지로 눈금자를 두고 촬영할게요. 한 시간 걸려요.
+**Salomé** : 조명 세 가지로 눈금자를 두고 촬영할게요. 한 시간 걸려요.
 
 **Samir** : 옆에 있겠습니다. 이런 수첩은 주인 없이 돌아다니지 않아요.
 
@@ -543,7 +543,7 @@
 
 **Samir** : "4월 14일 저는 상부로부터 구두 지시를 받았습니다." 괜찮아요?
 
-**Inès** : "전화로"인지 "직접"인지 밝혀 주세요. 대사들은 정확성을 좋아해요.
+**Salomé** : "전화로"인지 "직접"인지 밝혀 주세요. 대사들은 정확성을 좋아해요.
 
 **Samir** : 베이루트 카페에서 차를 앞에 놓고 직접이었어요. 달라지나요?
 
@@ -597,7 +597,7 @@
 
 **Bastien** : 호송대는 3시 20분에 회차했습니다, 대행업자 말로는요.
 
-**Inès** : 그리고 정부는 4시 50분에 성명을 철회했어요, 설명도 없이.
+**Salomé** : 그리고 정부는 4시 50분에 성명을 철회했어요, 설명도 없이.
 
 **Clément** : 설명 없이, 그러니까 우리가 아는 설명을 안고서.
 
@@ -607,7 +607,7 @@
 
 **Clément** : 이겼다고 할 수 있겠지. 하지만 오늘 아침엔 그 단어가 싫어.
 
-**Inès** : 왜요? 영상도 명분도 없고 선도 넘지 않았는데.
+**Salomé** : 왜요? 영상도 명분도 없고 선도 넘지 않았는데.
 
 **Clément** : 이걸 꾸민 사람들은 다른 방식으로 돌아올 거야. 무대 장치를 치웠지 연극을 없앤 게 아니야.
 
@@ -627,9 +627,9 @@
 
 **Serveur** : 있습니다. 음료는요? 커피, 카르다몸 차, 오렌지 주스요?
 
-**Bastien** : 이네스 빼고 모두 커피요, 이네스는 차로요. 정오 전엔 커피를 안 마셔요.
+**Bastien** : 살로메 빼고 모두 커피요, 살로메는 차로요. 정오 전엔 커피를 안 마셔요.
 
-**Inès** : 그걸 기억하셨어요? 감동이에요, 제 습관을 기억해 주는 사람이 없었거든요.
+**Salomé** : 그걸 기억하셨어요? 감동이에요, 제 습관을 기억해 주는 사람이 없었거든요.
 
 **Samir** : 저는 가능하면 스크램블에그와 구운 빵으로요.
 

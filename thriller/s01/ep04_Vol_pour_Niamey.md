@@ -48,9 +48,9 @@
 
 ### 장면 2. Le dossier de légende — 사무실 4층, 보안 서류실
 
-**Garnier** : Voici ton nouveau nom : Julien Marchal.
+**Garnier** : Voici ton nouveau nom : Loïc Maurel.
 
-**Clément** : Julien Marchal. Un nom qu'on oublie tout de suite.
+**Clément** : Loïc Maurel. Un nom qu'on oublie tout de suite.
 
 **Garnier** : C'est le but. Né à Lyon, quarante et un ans, comme toi.
 
@@ -86,7 +86,7 @@
 
 **Garnier** : Je t'interroge. Ton nom ?
 
-**Clément** : Julien Marchal.
+**Clément** : Loïc Maurel.
 
 **Garnier** : Ta date de naissance ?
 
@@ -124,7 +124,7 @@
 
 **Clément** : D'accord. Je suis prêt.
 
-**Garnier** : Monsieur Marchal, quel est le but de votre séjour ?
+**Garnier** : Monsieur Maurel, quel est le but de votre séjour ?
 
 **Clément** : Je rencontre des opérateurs miniers pour une étude de marché.
 
@@ -176,7 +176,7 @@
 
 **La mère** : Sois prudent, mon grand. Je t'embrasse aussi.
 
-*(Clément range son vrai passeport dans une enveloppe, puis ouvre celui de Julien Marchal.)*
+*(Clément range son vrai passeport dans une enveloppe, puis ouvre celui de Loïc Maurel.)*
 
 ### 장면 6. Le taxi — 로시 공항으로 가는 길, 목요일 아침
 
@@ -210,7 +210,7 @@
 
 **Clément** : Voici. J'ai fait l'enregistrement en ligne, mais je n'ai pas pu imprimer.
 
-**L'agent** : Pas de problème. Monsieur Marchal, Paris-Niamey, c'est bien cela ?
+**L'agent** : Pas de problème. Monsieur Maurel, Paris-Niamey, c'est bien cela ?
 
 **Clément** : Oui, c'est bien moi. Aller-retour, retour mardi prochain.
 
@@ -234,9 +234,9 @@
 
 **Clément** : Merci beaucoup. Bonne journée.
 
-**L'agent** : Bon voyage, monsieur Marchal.
+**L'agent** : Bon voyage, monsieur Maurel.
 
-*(En entendant « monsieur Marchal », Clément ne tourne pas la tête une seconde de trop.)*
+*(En entendant « monsieur Maurel », Clément ne tourne pas la tête une seconde de trop.)*
 
 ### 장면 8. La police aux frontières — 출국 심사
 
@@ -316,7 +316,7 @@
 
 **Clément** : Le poulet, s'il vous plaît. Et de l'eau sans glaçons.
 
-*(Pendant que la cabine s'endort, Clément répète en silence : « Julien Marchal, Lyon, Delmas Conseil. »)*
+*(Pendant que la cabine s'endort, Clément répète en silence : « Loïc Maurel, Lyon, Delmas Conseil. »)*
 
 ### 장면 11. L'arrivée — 니아메 공항, 오후 5시
 
@@ -324,7 +324,7 @@
 
 **Clément** : Le voici. Il fait chaud, ici !
 
-**Le douanier** : Quarante degrés à l'ombre. Vous êtes en Afrique, monsieur Marchal.
+**Le douanier** : Quarante degrés à l'ombre. Vous êtes en Afrique, monsieur Maurel.
 
 **Clément** : Je m'en rends compte. Je viens pour une étude de marché.
 
@@ -338,7 +338,7 @@
 
 **Le douanier** : Alors tout est en ordre. Bon séjour.
 
-**Le chauffeur** : Monsieur Marchal ? Je suis Moussa, de l'hôtel du Fleuve.
+**Le chauffeur** : Monsieur Maurel ? Je suis Moussa, de l'hôtel du Fleuve.
 
 **Clément** : C'est moi. Enchanté, Moussa.
 
@@ -408,9 +408,9 @@
 
 ### 장면 2. Le dossier de légende — 사무실 4층, 보안 서류실
 
-**Garnier** : 네 새 이름이야. 쥘리앵 마르샬.
+**Garnier** : 네 새 이름이야. 로이크 모렐.
 
-**Clément** : 쥘리앵 마르샬. 금방 잊히는 이름이네.
+**Clément** : 로이크 모렐. 금방 잊히는 이름이네.
 
 **Garnier** : 그게 목적이지. 리옹 출생, 마흔한 살, 너랑 같아.
 
@@ -446,7 +446,7 @@
 
 **Garnier** : 질문할게. 이름은?
 
-**Clément** : 쥘리앵 마르샬.
+**Clément** : 로이크 모렐.
 
 **Garnier** : 생년월일은?
 
@@ -484,7 +484,7 @@
 
 **Clément** : 좋아. 준비됐어.
 
-**Garnier** : 마르샬 씨, 체류 목적이 뭡니까?
+**Garnier** : 모렐 씨, 체류 목적이 뭡니까?
 
 **Clément** : 광산 사업자들을 만나 시장 조사를 합니다.
 
@@ -536,7 +536,7 @@
 
 **La mère** : 조심해라, 우리 아들. 나도 사랑한다.
 
-*(클레망은 진짜 여권을 봉투에 넣고 쥘리앵 마르샬의 여권을 연다.)*
+*(클레망은 진짜 여권을 봉투에 넣고 로이크 모렐의 여권을 연다.)*
 
 ### 장면 6. Le taxi — 로시 공항으로 가는 길, 목요일 아침
 
@@ -570,7 +570,7 @@
 
 **Clément** : 여기요. 온라인 체크인은 했는데 인쇄를 못 했어요.
 
-**L'agent** : 문제없습니다. 마르샬 씨, 파리-니아메 맞으시죠?
+**L'agent** : 문제없습니다. 모렐 씨, 파리-니아메 맞으시죠?
 
 **Clément** : 네, 접니다. 왕복이고 다음 주 화요일에 돌아옵니다.
 
@@ -594,9 +594,9 @@
 
 **Clément** : 정말 감사합니다. 좋은 하루 보내세요.
 
-**L'agent** : 즐거운 여행 되세요, 마르샬 씨.
+**L'agent** : 즐거운 여행 되세요, 모렐 씨.
 
-*("마르샬 씨"라는 말에 클레망은 1초도 지체하지 않고 반응한다.)*
+*("모렐 씨"라는 말에 클레망은 1초도 지체하지 않고 반응한다.)*
 
 ### 장면 8. La police aux frontières — 출국 심사
 
@@ -676,7 +676,7 @@
 
 **Clément** : 닭고기로 부탁합니다. 물은 얼음 없이요.
 
-*(객실이 잠들어 가는 동안 클레망은 속으로 되뇐다. "쥘리앵 마르샬, 리옹, 델마 컨설팅.")*
+*(객실이 잠들어 가는 동안 클레망은 속으로 되뇐다. "로이크 모렐, 리옹, 델마 컨설팅.")*
 
 ### 장면 11. L'arrivée — 니아메 공항, 오후 5시
 
@@ -684,7 +684,7 @@
 
 **Clément** : 여기요. 여기 정말 덥네요!
 
-**Le douanier** : 그늘에서도 40도입니다. 아프리카에 오신 겁니다, 마르샬 씨.
+**Le douanier** : 그늘에서도 40도입니다. 아프리카에 오신 겁니다, 모렐 씨.
 
 **Clément** : 실감하고 있습니다. 시장 조사를 하러 왔습니다.
 
@@ -698,7 +698,7 @@
 
 **Le douanier** : 그럼 다 괜찮습니다. 즐거운 체류 되세요.
 
-**Le chauffeur** : 마르샬 씨? 저는 플뢰브 호텔의 무사입니다.
+**Le chauffeur** : 모렐 씨? 저는 플뢰브 호텔의 무사입니다.
 
 **Clément** : 접니다. 반갑습니다, 무사.
 

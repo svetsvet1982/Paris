@@ -16,7 +16,7 @@
 
 ### 장면 1. La route de l'aéroport — 차 안, 오후 5시 반
 
-**Moussa** : Vous avez fait bon voyage, monsieur Marchal ?
+**Moussa** : Vous avez fait bon voyage, monsieur Maurel ?
 
 **Clément** : Oui, mais je n'ai pas beaucoup dormi dans l'avion.
 
@@ -46,9 +46,9 @@
 
 **Le réceptionniste** : Bonsoir monsieur. Bienvenue à l'hôtel du Fleuve.
 
-**Clément** : Bonsoir. J'ai une réservation au nom de Marchal.
+**Clément** : Bonsoir. J'ai une réservation au nom de Maurel.
 
-**Le réceptionniste** : Marchal, M-A-R-C-H-A-L. Oui, pour cinq nuits.
+**Le réceptionniste** : Maurel, M-A-U-R-E-L. Oui, pour cinq nuits.
 
 **Clément** : C'est exact. Je voudrais une chambre calme, si possible.
 
@@ -94,7 +94,7 @@
 
 **Clément** : Avec la chaleur, il faudra que je parle lentement demain.
 
-**Le réceptionniste** : Allô, monsieur Marchal ? C'est la réception. Le dîner est servi jusqu'à vingt-deux heures.
+**Le réceptionniste** : Allô, monsieur Maurel ? C'est la réception. Le dîner est servi jusqu'à vingt-deux heures.
 
 **Clément** : Merci. Je descends dans dix minutes.
 
@@ -144,9 +144,9 @@
 
 **Clément** : Je vous en prie. La place est libre.
 
-**Aïssata** : Je m'appelle Aïssata. Vous êtes monsieur Marchal ?
+**Aïssata** : Je m'appelle Aïssata. Vous êtes monsieur Maurel ?
 
-**Clément** : Oui. Julien Marchal, consultant. Enchanté.
+**Clément** : Oui. Loïc Maurel, consultant. Enchanté.
 
 **Aïssata** : On m'a dit que vous aimiez le poisson grillé.
 
@@ -258,7 +258,7 @@
 
 **Clément** : Je note que vous ne dites rien.
 
-**Aïssata** : Notez-le dans votre tête, monsieur Marchal. Ici, les papiers parlent.
+**Aïssata** : Notez-le dans votre tête, monsieur Maurel. Ici, les papiers parlent.
 
 **Clément** : Et le contrat lui-même ? Vous avez entendu parler d'un accord minier de ce genre ?
 
@@ -302,11 +302,11 @@
 
 **Clément** : Dans mon métier, la hâte est un défaut professionnel.
 
-**Aïssata** : Au revoir, monsieur Marchal. Allez boire de l'eau.
+**Aïssata** : Au revoir, monsieur Maurel. Allez boire de l'eau.
 
 ### 장면 11. Quelqu'un a demandé — 호텔 프런트, 저녁
 
-**Le réceptionniste** : Monsieur Marchal ! Vous revenez bien tard.
+**Le réceptionniste** : Monsieur Maurel ! Vous revenez bien tard.
 
 **Clément** : J'ai marché toute la journée. Cette ville est belle.
 
@@ -361,7 +361,7 @@
 
 ### 장면 1. La route de l'aéroport — 차 안, 오후 5시 반
 
-**Moussa** : 여행은 편안하셨습니까, 마르샬 씨?
+**Moussa** : 여행은 편안하셨습니까, 모렐 씨?
 
 **Clément** : 네, 하지만 비행기에선 잠을 별로 못 잤어요.
 
@@ -391,9 +391,9 @@
 
 **Le réceptionniste** : 안녕하세요, 손님. 플뢰브 호텔에 오신 것을 환영합니다.
 
-**Clément** : 안녕하세요. 마르샬 이름으로 예약했습니다.
+**Clément** : 안녕하세요. 모렐 이름으로 예약했습니다.
 
-**Le réceptionniste** : 마르샬, M-A-R-C-H-A-L. 네, 닷새 밤이네요.
+**Le réceptionniste** : 모렐, M-A-U-R-E-L. 네, 닷새 밤이네요.
 
 **Clément** : 맞습니다. 가능하면 조용한 방으로 부탁합니다.
 
@@ -439,7 +439,7 @@
 
 **Clément** : 이 더위에는 내일 천천히 말해야겠어.
 
-**Le réceptionniste** : 여보세요, 마르샬 씨? 프런트입니다. 저녁 식사는 22시까지입니다.
+**Le réceptionniste** : 여보세요, 모렐 씨? 프런트입니다. 저녁 식사는 22시까지입니다.
 
 **Clément** : 감사합니다. 10분 뒤에 내려가겠습니다.
 
@@ -489,9 +489,9 @@
 
 **Clément** : 그러세요. 자리 비어 있습니다.
 
-**Aïssata** : 아이사타라고 합니다. 마르샬 씨죠?
+**Aïssata** : 아이사타라고 합니다. 모렐 씨죠?
 
-**Clément** : 네. 쥘리앵 마르샬, 컨설턴트입니다. 반갑습니다.
+**Clément** : 네. 로이크 모렐, 컨설턴트입니다. 반갑습니다.
 
 **Aïssata** : 구운 생선을 좋아하신다고 들었어요.
 
@@ -603,7 +603,7 @@
 
 **Clément** : 아무 말도 안 하신다는 걸 적어 두겠습니다.
 
-**Aïssata** : 머릿속에 적으세요, 마르샬 씨. 여기선 종이가 말을 해요.
+**Aïssata** : 머릿속에 적으세요, 모렐 씨. 여기선 종이가 말을 해요.
 
 **Clément** : 계약 자체는요? 이런 광물 협약 이야기 들어 보셨나요?
 
@@ -647,11 +647,11 @@
 
 **Clément** : 제 직업에서 서두름은 직업상의 결함입니다.
 
-**Aïssata** : 안녕히 가세요, 마르샬 씨. 물 좀 드세요.
+**Aïssata** : 안녕히 가세요, 모렐 씨. 물 좀 드세요.
 
 ### 장면 11. Quelqu'un a demandé — 호텔 프런트, 저녁
 
-**Le réceptionniste** : 마르샬 씨! 꽤 늦게 돌아오시네요.
+**Le réceptionniste** : 모렐 씨! 꽤 늦게 돌아오시네요.
 
 **Clément** : 하루 종일 걸었어요. 이 도시는 아름답군요.
 

@@ -16,7 +16,7 @@
 
 ### 장면 1. Le programme du jour — 호텔 식당, 아침 7시 반
 
-**Moussa** : Bonjour, monsieur Marchal. Vous avez bien dormi ?
+**Moussa** : Bonjour, monsieur Maurel. Vous avez bien dormi ?
 
 **Clément** : Oui, merci. J'ai mis la climatisation plus bas, et j'ai bien dormi.
 
@@ -72,7 +72,7 @@
 
 **L'huissier** : Bonjour monsieur. Vous avez un rendez-vous ?
 
-**Clément** : Oui, avec le directeur des Mines. Julien Marchal, à onze heures.
+**Clément** : Oui, avec le directeur des Mines. Loïc Maurel, à onze heures.
 
 **L'huissier** : Veuillez remplir cette fiche et me laisser votre passeport.
 
@@ -96,7 +96,7 @@
 
 ### 장면 4. L'accueil — 국장 집무실
 
-**Le directeur** : Monsieur Marchal ! Soyez le bienvenu. Entrez, je vous en prie.
+**Le directeur** : Monsieur Maurel ! Soyez le bienvenu. Entrez, je vous en prie.
 
 **Clément** : Monsieur le directeur, merci de me recevoir.
 
@@ -134,7 +134,7 @@
 
 **Clément** : Pour les deux, j'espère. Un contrat instable ne profite à personne.
 
-**Le directeur** : Vous parlez comme un diplomate. Êtes-vous diplomate, monsieur Marchal ?
+**Le directeur** : Vous parlez comme un diplomate. Êtes-vous diplomate, monsieur Maurel ?
 
 **Clément** : Non, simple consultant. Mais je lis beaucoup de contrats.
 
@@ -158,7 +158,7 @@
 
 **Clément** : Avez-vous déjà vu passer un accord minier sans passage en commission ?
 
-**Le directeur** : Les accords passent toujours quelque part, monsieur Marchal.
+**Le directeur** : Les accords passent toujours quelque part, monsieur Maurel.
 
 **Clément** : Je me demande seulement s'il existe des exceptions.
 
@@ -188,7 +188,7 @@
 
 ### 장면 7. La phrase cachée — 같은 방
 
-**Le directeur** : Écoutez, monsieur Marchal, je vais être franc avec vous.
+**Le directeur** : Écoutez, monsieur Maurel, je vais être franc avec vous.
 
 **Clément** : J'apprécie la franchise, monsieur le directeur.
 
@@ -224,7 +224,7 @@
 
 **Clément** : « Jamais délibéré par aucune commission. » Je dois l'écrire dès ce soir.
 
-**Moussa** : Monsieur Marchal ! Vous êtes sorti plus tôt que prévu.
+**Moussa** : Monsieur Maurel ! Vous êtes sorti plus tôt que prévu.
 
 **Clément** : Oui, le directeur était très poli. Trop poli, peut-être.
 
@@ -248,7 +248,7 @@
 
 *(Clément s'arrête chez le libraire, feuillette un livre, puis lève les yeux : le foulard bleu est sur l'épaule gauche.)*
 
-**Aïssata** : Bonsoir, monsieur Marchal. Vous cherchez un livre sur le fleuve ?
+**Aïssata** : Bonsoir, monsieur Maurel. Vous cherchez un livre sur le fleuve ?
 
 **Clément** : Un livre sur les proverbes du pays. Vous en recommandez un ?
 
@@ -306,9 +306,9 @@
 
 **Garnier** : Cabinet Delmas, bonsoir. C'est elle à l'appareil.
 
-**Clément** : Julien Marchal. Je suis à Niamey, tout se passe bien.
+**Clément** : Loïc Maurel. Je suis à Niamey, tout se passe bien.
 
-**Garnier** : Très bien, monsieur Marchal. Souhaitez-vous laisser un message ?
+**Garnier** : Très bien, monsieur Maurel. Souhaitez-vous laisser un message ?
 
 **Clément** : Dites au client que la météo est bonne, mais que le vent change vite.
 
@@ -357,7 +357,7 @@
 
 ### 장면 1. Le programme du jour — 호텔 식당, 아침 7시 반
 
-**Moussa** : 안녕하세요, 마르샬 씨. 잘 주무셨습니까?
+**Moussa** : 안녕하세요, 모렐 씨. 잘 주무셨습니까?
 
 **Clément** : 네, 고맙습니다. 에어컨을 더 낮추고 잘 잤어요.
 
@@ -413,7 +413,7 @@
 
 **L'huissier** : 안녕하십니까. 약속이 있으십니까?
 
-**Clément** : 네, 광업국장님과요. 쥘리앵 마르샬, 11시입니다.
+**Clément** : 네, 광업국장님과요. 로이크 모렐, 11시입니다.
 
 **L'huissier** : 이 카드를 작성하시고 여권을 맡겨 주십시오.
 
@@ -437,7 +437,7 @@
 
 ### 장면 4. L'accueil — 국장 집무실
 
-**Le directeur** : 마르샬 씨! 잘 오셨습니다. 어서 들어오십시오.
+**Le directeur** : 모렐 씨! 잘 오셨습니다. 어서 들어오십시오.
 
 **Clément** : 국장님, 맞아 주셔서 감사합니다.
 
@@ -475,7 +475,7 @@
 
 **Clément** : 둘 다였으면 합니다. 불안정한 계약은 누구에게도 득이 안 됩니다.
 
-**Le directeur** : 외교관처럼 말씀하시네요. 외교관이십니까, 마르샬 씨?
+**Le directeur** : 외교관처럼 말씀하시네요. 외교관이십니까, 모렐 씨?
 
 **Clément** : 아니요, 평범한 컨설턴트입니다. 다만 계약서를 많이 읽습니다.
 
@@ -499,7 +499,7 @@
 
 **Clément** : 위원회를 거치지 않은 광물 협약이 지나가는 걸 보신 적 있습니까?
 
-**Le directeur** : 협약은 늘 어딘가를 거쳐 지나갑니다, 마르샬 씨.
+**Le directeur** : 협약은 늘 어딘가를 거쳐 지나갑니다, 모렐 씨.
 
 **Clément** : 예외가 있는지 궁금할 뿐입니다.
 
@@ -529,7 +529,7 @@
 
 ### 장면 7. La phrase cachée — 같은 방
 
-**Le directeur** : 마르샬 씨, 솔직하게 말씀드리겠습니다.
+**Le directeur** : 모렐 씨, 솔직하게 말씀드리겠습니다.
 
 **Clément** : 솔직함은 고맙게 생각합니다, 국장님.
 
@@ -565,7 +565,7 @@
 
 **Clément** : "어떤 위원회에서도 심의된 적 없음." 오늘 저녁에 적어 둬야겠어.
 
-**Moussa** : 마르샬 씨! 예상보다 일찍 나오셨네요.
+**Moussa** : 모렐 씨! 예상보다 일찍 나오셨네요.
 
 **Clément** : 네, 국장님이 아주 정중하셨어요. 너무 정중했는지도요.
 
@@ -589,7 +589,7 @@
 
 *(클레망은 서점에 들러 책을 넘기다 눈을 든다. 파란 스카프가 왼쪽 어깨에 있다.)*
 
-**Aïssata** : 안녕하세요, 마르샬 씨. 강에 관한 책을 찾으세요?
+**Aïssata** : 안녕하세요, 모렐 씨. 강에 관한 책을 찾으세요?
 
 **Clément** : 이곳 속담에 관한 책이요. 추천하시는 게 있나요?
 
@@ -647,9 +647,9 @@
 
 **Garnier** : 델마 사무소입니다, 안녕하세요. 제가 담당입니다.
 
-**Clément** : 쥘리앵 마르샬입니다. 니아메에 있고, 모든 게 순조롭습니다.
+**Clément** : 로이크 모렐입니다. 니아메에 있고, 모든 게 순조롭습니다.
 
-**Garnier** : 잘됐네요, 마르샬 씨. 메시지를 남기시겠어요?
+**Garnier** : 잘됐네요, 모렐 씨. 메시지를 남기시겠어요?
 
 **Clément** : 고객께 날씨는 좋지만 바람이 빨리 바뀐다고 전해 주세요.
 

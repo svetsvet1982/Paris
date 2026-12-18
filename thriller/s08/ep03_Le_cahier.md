@@ -110,7 +110,7 @@
 
 **Clément** : L'écriture est petite, serrée. Presque sans marges.
 
-**Keïta** : Verdier économisait le papier comme les mots.
+**Keïta** : Vernay économisait le papier comme les mots.
 
 **Clément** : Il y a des dates à gauche, des initiales au milieu, des chiffres à droite.
 
@@ -140,7 +140,7 @@
 
 **Clément** : Ce qui me frappe, c'est la sobriété. Aucune menace écrite.
 
-**Keïta** : Une menace écrite est une preuve. Verdier ne produisait jamais de preuves.
+**Keïta** : Une menace écrite est une preuve. Vernay ne produisait jamais de preuves.
 
 **Clément** : Il produisait de la mémoire.
 
@@ -160,7 +160,7 @@
 
 **Clément** : Alors apprenez-moi à les lire.
 
-**Keïta** : La clef est dans les verbes. Verdier n'écrit jamais « il a donné », mais « il a permis ».
+**Keïta** : La clef est dans les verbes. Vernay n'écrit jamais « il a donné », mais « il a permis ».
 
 **Clément** : Permettre, c'est ne pas empêcher. Donc l'autre avait déjà un pouvoir.
 
@@ -174,7 +174,7 @@
 
 **Clément** : Un trait suivi d'un point, un trait suivi de deux points, parfois un cercle.
 
-**Keïta** : Verdier mesurait le risque que chaque dette faisait courir à celui qui la devait.
+**Keïta** : Vernay mesurait le risque que chaque dette faisait courir à celui qui la devait.
 
 **Clément** : Le point signifie une dette légère, le cercle une dette qu'on ne peut pas rembourser.
 
@@ -270,7 +270,7 @@
 
 **Aubry** : Un C. qui a un fils à Paris. Cela peut désigner beaucoup de monde.
 
-**Clément** : Et pourtant il y a un cercle en marge. Verdier le considérait comme une dette qu'on préfère ne pas rembourser.
+**Clément** : Et pourtant il y a un cercle en marge. Vernay le considérait comme une dette qu'on préfère ne pas rembourser.
 
 **Aubry** : Qui vous l'a expliqué ?
 
@@ -445,7 +445,7 @@
 
 **Clément** : 글씨가 작고 빽빽하군요. 여백이 거의 없습니다.
 
-**Keïta** : 베르디에는 말을 아끼듯 종이도 아꼈지.
+**Keïta** : 베르네는 말을 아끼듯 종이도 아꼈지.
 
 **Clément** : 왼쪽에 날짜, 가운데 머리글자, 오른쪽에 숫자가 있습니다.
 
@@ -475,7 +475,7 @@
 
 **Clément** : 놀라운 건 절제입니다. 협박이 글로 쓰여 있지 않아요.
 
-**Keïta** : 글로 쓴 협박은 증거가 되지. 베르디에는 결코 증거를 만들지 않았다네.
+**Keïta** : 글로 쓴 협박은 증거가 되지. 베르네는 결코 증거를 만들지 않았다네.
 
 **Clément** : 기억을 만들었군요.
 
@@ -495,7 +495,7 @@
 
 **Clément** : 그럼 읽는 법을 가르쳐 주십시오.
 
-**Keïta** : 열쇠는 동사에 있네. 베르디에는 "주었다"라고 쓰지 않고 "허락했다"라고 쓰지.
+**Keïta** : 열쇠는 동사에 있네. 베르네는 "주었다"라고 쓰지 않고 "허락했다"라고 쓰지.
 
 **Clément** : 허락한다는 건 막지 않았다는 뜻이죠. 상대에게 이미 권력이 있었다는 말이고요.
 
@@ -509,7 +509,7 @@
 
 **Clément** : 선 다음에 점, 선 다음에 점 두 개, 가끔은 동그라미.
 
-**Keïta** : 베르디에는 각 빚이 채무자에게 어떤 위험을 안기는지 재었다네.
+**Keïta** : 베르네는 각 빚이 채무자에게 어떤 위험을 안기는지 재었다네.
 
 **Clément** : 점은 가벼운 빚, 동그라미는 갚을 수 없는 빚이라는 뜻이군요.
 
@@ -605,7 +605,7 @@
 
 **Aubry** : 파리에 아들이 있는 C라. 가리킬 사람이 아주 많군요.
 
-**Clément** : 그래도 여백에 동그라미가 있습니다. 베르디에는 갚지 않는 편이 낫다고 여긴 빚으로 쳤어요.
+**Clément** : 그래도 여백에 동그라미가 있습니다. 베르네는 갚지 않는 편이 낫다고 여긴 빚으로 쳤어요.
 
 **Aubry** : 누가 설명해 줬습니까?
 

@@ -202,35 +202,35 @@
 
 ### 장면 7. Le dîner de gala — 호텔 연회장
 
-**Madame Kessler** : Mais c'est mon jeune homme au plateau ! Vous voilà à Bruxelles ?
+**Madame Lenoir** : Mais c'est mon jeune homme au plateau ! Vous voilà à Bruxelles ?
 
-**Clément** : Madame Kessler, quelle bonne surprise. Je vous sers du vin ?
+**Clément** : Madame Lenoir, quelle bonne surprise. Je vous sers du vin ?
 
-**Madame Kessler** : Volontiers. Alors, vous avez fait des progrès avec les adjectifs ?
+**Madame Lenoir** : Volontiers. Alors, vous avez fait des progrès avec les adjectifs ?
 
 **Clément** : Considérablement. Je dirais que ce dîner est d'une élégance feutrée.
 
-**Madame Kessler** : Très bien ! Vous méritez d'être promu. Vous achetez, ou vous vendez ?
+**Madame Lenoir** : Très bien ! Vous méritez d'être promu. Vous achetez, ou vous vendez ?
 
 **Clément** : Je regarde. Je suis ici pour apprendre à reconnaître ceux qui regardent.
 
-**Madame Kessler** : Ah, c'est bien plus difficile que de reconnaître un tableau.
+**Madame Lenoir** : Ah, c'est bien plus difficile que de reconnaître un tableau.
 
 **Clément** : Et vous, madame, qu'est-ce qui vous attire cette année ?
 
-**Madame Kessler** : Les œuvres modestes. Celles dont personne ne parle. Elles sont moins chères et moins bavardes.
+**Madame Lenoir** : Les œuvres modestes. Celles dont personne ne parle. Elles sont moins chères et moins bavardes.
 
 **Clément** : Vous avez entendu parler d'un certain Brandel ?
 
-**Madame Kessler** : Un nom qui sonne bien à voix haute. Mon neveu dit qu'il est « sur toutes les listes ».
+**Madame Lenoir** : Un nom qui sonne bien à voix haute. Mon neveu dit qu'il est « sur toutes les listes ».
 
 **Clément** : Quelles listes ?
 
-**Madame Kessler** : Celles que lisent les gens qui ne regardent jamais un tableau.
+**Madame Lenoir** : Celles que lisent les gens qui ne regardent jamais un tableau.
 
 **Clément** : Je retiens la formule. Merci, madame.
 
-**Madame Kessler** : Notez-la, elle est gratuite. C'est la seule chose gratuite de ce milieu.
+**Madame Lenoir** : Notez-la, elle est gratuite. C'est la seule chose gratuite de ce milieu.
 
 ### 장면 8. Au bar de l'hôtel — 호텔 바, 밤
 
@@ -535,35 +535,35 @@
 
 ### 장면 7. Le dîner de gala — 호텔 연회장
 
-**Madame Kessler** : 어머, 쟁반 든 내 젊은이잖아요! 브뤼셀까지 오셨어요?
+**Madame Lenoir** : 어머, 쟁반 든 내 젊은이잖아요! 브뤼셀까지 오셨어요?
 
-**Clément** : 케슬레르 부인, 반가운 깜짝 만남이네요. 와인 따라 드릴까요?
+**Clément** : 르누아르 부인, 반가운 깜짝 만남이네요. 와인 따라 드릴까요?
 
-**Madame Kessler** : 좋아요. 그래, 형용사는 많이 늘었어요?
+**Madame Lenoir** : 좋아요. 그래, 형용사는 많이 늘었어요?
 
 **Clément** : 많이요. 이 만찬은 은은한 우아함이 깃들었다고 하겠습니다.
 
-**Madame Kessler** : 훌륭해요! 승진할 만하네요. 사러 왔어요, 팔러 왔어요?
+**Madame Lenoir** : 훌륭해요! 승진할 만하네요. 사러 왔어요, 팔러 왔어요?
 
 **Clément** : 보러 왔습니다. 보는 사람을 알아보는 법을 배우러요.
 
-**Madame Kessler** : 아, 그림을 알아보는 것보다 훨씬 어렵죠.
+**Madame Lenoir** : 아, 그림을 알아보는 것보다 훨씬 어렵죠.
 
 **Clément** : 부인은 올해 무엇에 끌리세요?
 
-**Madame Kessler** : 소박한 작품들이요. 아무도 얘기하지 않는 것들. 값도 덜 나가고 덜 수다스럽죠.
+**Madame Lenoir** : 소박한 작품들이요. 아무도 얘기하지 않는 것들. 값도 덜 나가고 덜 수다스럽죠.
 
 **Clément** : 브랑델이라는 사람 들어 보셨어요?
 
-**Madame Kessler** : 소리 내어 말하면 듣기 좋은 이름이에요. 조카가 "모든 리스트에 올랐다"고 하더군요.
+**Madame Lenoir** : 소리 내어 말하면 듣기 좋은 이름이에요. 조카가 "모든 리스트에 올랐다"고 하더군요.
 
 **Clément** : 어떤 리스트요?
 
-**Madame Kessler** : 그림을 절대 안 보는 사람들이 읽는 리스트요.
+**Madame Lenoir** : 그림을 절대 안 보는 사람들이 읽는 리스트요.
 
 **Clément** : 그 표현 기억해 두겠습니다. 감사합니다, 부인.
 
-**Madame Kessler** : 적어 두세요, 공짜예요. 이 바닥에서 유일한 공짜죠.
+**Madame Lenoir** : 적어 두세요, 공짜예요. 이 바닥에서 유일한 공짜죠.
 
 ### 장면 8. Au bar de l'hôtel — 호텔 바, 밤
 

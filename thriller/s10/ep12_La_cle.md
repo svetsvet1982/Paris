@@ -8,7 +8,7 @@
 | 난이도 | B2~C1 |
 | 분량 | 대사 145턴 · 장면 10개 · 핵심 표현 17개 |
 
-> 목요일, 이네스의 그림자 분석과 노라의 문서 대조가 맞물리며 가짜 사건의 성명에 사미르의 허구 보고서에만 있던 세부 사항이 되풀이된다는 사실이 드러난다. 증거를 확정할 열쇠는 사미르뿐이다. 클레망은 문장을 가다듬어 그에게 전화를 걸고, 사미르는 조건 하나를 달아 항구에서 만나자고 한다.
+> 목요일, 살로메의 그림자 분석과 노라의 문서 대조가 맞물리며 가짜 사건의 성명에 사미르의 허구 보고서에만 있던 세부 사항이 되풀이된다는 사실이 드러난다. 증거를 확정할 열쇠는 사미르뿐이다. 클레망은 문장을 가다듬어 그에게 전화를 걸고, 사미르는 조건 하나를 달아 항구에서 만나자고 한다.
 
 ---
 
@@ -16,31 +16,31 @@
 
 ### 장면 1. L'ombre du mât — 빌라 마당, 목요일 아침 9시
 
-**Inès** : J'ai fini la première série de mesures. Venez voir, c'est assez beau, à sa manière.
+**Salomé** : J'ai fini la première série de mesures. Venez voir, c'est assez beau, à sa manière.
 
 **Clément** : Beau ou concluant ? Je ne mélange pas les deux.
 
-**Inès** : Les deux, pour une fois. L'ombre du mât mesure un mètre quatre-vingts à l'heure annoncée. Sur la vidéo, elle en mesure trois.
+**Salomé** : Les deux, pour une fois. L'ombre du mât mesure un mètre quatre-vingts à l'heure annoncée. Sur la vidéo, elle en mesure trois.
 
 **Clément** : Trois mètres, cela correspond à quelle heure ?
 
-**Inès** : Une heure et quart plus tard, ou plus tôt, selon le côté. La vidéo a été tournée en fin de journée.
+**Salomé** : Une heure et quart plus tard, ou plus tôt, selon le côté. La vidéo a été tournée en fin de journée.
 
 **Clément** : Alors l'incident annoncé « en plein midi » s'est déroulé à la tombée du jour.
 
-**Inès** : Ou n'a pas eu lieu du tout, et on l'a reconstitué un autre jour, avec le même décor.
+**Salomé** : Ou n'a pas eu lieu du tout, et on l'a reconstitué un autre jour, avec le même décor.
 
 **Clément** : Avez-vous une preuve pour l'une ou l'autre hypothèse ?
 
-**Inès** : Oui : la direction du vent. Les drapeaux flottent à l'est dans la vidéo, alors que les relevés météo indiquent l'ouest ce jour-là.
+**Salomé** : Oui : la direction du vent. Les drapeaux flottent à l'est dans la vidéo, alors que les relevés météo indiquent l'ouest ce jour-là.
 
 **Clément** : Deux incohérences indépendantes, l'ombre et le vent. Cela commence à ressembler à un dossier.
 
-**Inès** : Je vous préviens, une défense habile dirait que les drapeaux étaient agités par un camion en marche.
+**Salomé** : Je vous préviens, une défense habile dirait que les drapeaux étaient agités par un camion en marche.
 
 **Clément** : Alors je veux aussi la troisième preuve : un détail que personne ne songerait à falsifier.
 
-**Inès** : Je regarderai les ombres sur la vitre du poste, les reflets, les ombres de personnages.
+**Salomé** : Je regarderai les ombres sur la vitre du poste, les reflets, les ombres de personnages.
 
 **Clément** : Prenez le temps, mais pas plus de quatre heures.
 
@@ -86,13 +86,13 @@
 
 *(Les quatre membres de l'équipe se rassemblent autour de la table, chacun avec son carnet.)*
 
-**Clément** : Point de contrôle un. Inès, vos deux incohérences.
+**Clément** : Point de contrôle un. Salomé, vos deux incohérences.
 
-**Inès** : Ombre et vent, plus une troisième : le reflet dans la vitre montre un véhicule absent de l'image principale.
+**Salomé** : Ombre et vent, plus une troisième : le reflet dans la vitre montre un véhicule absent de l'image principale.
 
 **Clément** : Quel véhicule ?
 
-**Inès** : Un camion bâché bleu, garé hors champ, moteur allumé. Les mêmes camions que dans le communiqué.
+**Salomé** : Un camion bâché bleu, garé hors champ, moteur allumé. Les mêmes camions que dans le communiqué.
 
 **Bastien** : De mon côté, la société d'import-export est immatriculée à Mombasa, au nom d'un prête-nom.
 
@@ -104,7 +104,7 @@
 
 **Clément** : Alors deux preuves indépendantes : l'image, et la structure commerciale. Point de contrôle atteint.
 
-**Inès** : Atteint, mais c'est un « atteint » fragile. Les juristes diraient « indices graves et concordants ».
+**Salomé** : Atteint, mais c'est un « atteint » fragile. Les juristes diraient « indices graves et concordants ».
 
 **Clément** : C'est déjà beaucoup. Mais je veux une preuve qui parle, pas seulement des indices.
 
@@ -118,35 +118,35 @@
 
 ### 장면 4. Qui est Samir ? — 마당, 저녁 7시
 
-**Inès** : Je ne connais pas Samir. Qui est-il, au juste, pour que vous ayez peur de l'appeler ?
+**Salomé** : Je ne connais pas Samir. Qui est-il, au juste, pour que vous ayez peur de l'appeler ?
 
 **Clément** : Je n'ai pas peur. J'hésite, ce qui est plus honorable, mais pas beaucoup plus.
 
-**Inès** : Racontez-moi, sans détails inutiles.
+**Salomé** : Racontez-moi, sans détails inutiles.
 
 **Clément** : Samir Benali, trente-huit ans, courtier en fret à Mombasa, ancien contact du service.
 
-**Inès** : Et que vous a-t-il apporté ?
+**Salomé** : Et que vous a-t-il apporté ?
 
 **Clément** : Il m'a fourni des renseignements sur des mouvements de marchandises pendant trois ans.
 
-**Inès** : Et le dossier Colibri, c'était lui ?
+**Salomé** : Et le dossier Colibri, c'était lui ?
 
 **Clément** : Colibri, c'était son nom de code. Les quatre premiers renseignements se sont tous vérifiés.
 
-**Inès** : Et ensuite ?
+**Salomé** : Et ensuite ?
 
 **Clément** : Les suivants étaient faux. J'ai écrit un rapport qui concluait à une trahison ou à un retournement.
 
-**Inès** : Un rapport qui a fini sur le bureau de la directrice.
+**Salomé** : Un rapport qui a fini sur le bureau de la directrice.
 
 **Clément** : Oui. Elle l'a archivé sans commentaire. Samir a été écarté. Il ne l'a jamais compris.
 
-**Inès** : Et vous ne lui avez jamais parlé depuis ?
+**Salomé** : Et vous ne lui avez jamais parlé depuis ?
 
 **Clément** : Une fois, brièvement. Il m'a dit qu'il me pardonnerait quand je le croirais.
 
-**Inès** : « Quand je le croirais » : ce conditionnel est une condition. Et vous le croyez, maintenant ?
+**Salomé** : « Quand je le croirais » : ce conditionnel est une condition. Et vous le croyez, maintenant ?
 
 **Clément** : Je crois qu'il m'a dit la vérité sur ce qu'il savait. C'est autre chose.
 
@@ -236,7 +236,7 @@
 
 **Clément** : Non. S'il m'attend, je saurai qu'il le veut. S'il ne m'attend pas, je saurai tout aussi bien.
 
-**Inès** : C'est une forme de test, que vous lui imposez. Sans le dire.
+**Salomé** : C'est une forme de test, que vous lui imposez. Sans le dire.
 
 **Clément** : Non : une forme de respect. Je ne le force pas à décider avant d'avoir parlé.
 
@@ -364,31 +364,31 @@
 
 ### 장면 1. L'ombre du mât — 빌라 마당, 목요일 아침 9시
 
-**Inès** : 첫 번째 측정을 끝냈어요. 와서 보세요, 나름 아름다워요.
+**Salomé** : 첫 번째 측정을 끝냈어요. 와서 보세요, 나름 아름다워요.
 
 **Clément** : 아름다운 겁니까, 결정적인 겁니까? 저는 둘을 섞지 않습니다.
 
-**Inès** : 이번엔 둘 다예요. 발표된 시각에 깃대 그림자는 1.8미터인데, 영상에서는 3미터예요.
+**Salomé** : 이번엔 둘 다예요. 발표된 시각에 깃대 그림자는 1.8미터인데, 영상에서는 3미터예요.
 
 **Clément** : 3미터면 몇 시에 해당합니까?
 
-**Inès** : 한 시간 십오 분 뒤거나 앞이에요, 방향에 따라. 영상은 해 질 녘에 찍혔어요.
+**Salomé** : 한 시간 십오 분 뒤거나 앞이에요, 방향에 따라. 영상은 해 질 녘에 찍혔어요.
 
 **Clément** : 그러니 "한낮"에 일어났다고 한 사건은 사실 해 질 무렵에 벌어졌군요.
 
-**Inès** : 아니면 아예 안 일어났는데 다른 날 같은 무대에서 재현했거나요.
+**Salomé** : 아니면 아예 안 일어났는데 다른 날 같은 무대에서 재현했거나요.
 
 **Clément** : 어느 쪽이든 증거가 있습니까?
 
-**Inès** : 네, 풍향이요. 영상 속 깃발은 동쪽으로 휘날리는데 그날 기상 기록은 서풍이에요.
+**Salomé** : 네, 풍향이요. 영상 속 깃발은 동쪽으로 휘날리는데 그날 기상 기록은 서풍이에요.
 
 **Clément** : 서로 독립된 불일치 둘, 그림자와 바람이군요. 이제 자료 같아지기 시작합니다.
 
-**Inès** : 미리 말씀드리지만 노련한 변호라면 깃발이 지나가는 트럭 때문에 흔들렸다고 하겠죠.
+**Salomé** : 미리 말씀드리지만 노련한 변호라면 깃발이 지나가는 트럭 때문에 흔들렸다고 하겠죠.
 
 **Clément** : 그럼 세 번째 증거도 원합니다. 아무도 조작할 생각을 못 할 세부 사항으로요.
 
-**Inès** : 초소 유리창의 그림자, 반사광, 인물 그림자를 살펴볼게요.
+**Salomé** : 초소 유리창의 그림자, 반사광, 인물 그림자를 살펴볼게요.
 
 **Clément** : 시간을 들이세요, 다만 네 시간을 넘기진 마세요.
 
@@ -434,13 +434,13 @@
 
 *(팀 네 사람이 각자 수첩을 들고 탁자에 모인다.)*
 
-**Clément** : 첫 번째 점검 지점입니다. 이네스, 불일치 두 가지부터.
+**Clément** : 첫 번째 점검 지점입니다. 살로메, 불일치 두 가지부터.
 
-**Inès** : 그림자와 바람, 그리고 세 번째로 유리창 반사 속에 주 화면에는 없는 차량이 있어요.
+**Salomé** : 그림자와 바람, 그리고 세 번째로 유리창 반사 속에 주 화면에는 없는 차량이 있어요.
 
 **Clément** : 어떤 차량입니까?
 
-**Inès** : 푸른 덮개의 트럭이요, 화면 밖에 세워 둔 채 시동이 켜져 있어요. 성명서에 나온 것과 같은 트럭이죠.
+**Salomé** : 푸른 덮개의 트럭이요, 화면 밖에 세워 둔 채 시동이 켜져 있어요. 성명서에 나온 것과 같은 트럭이죠.
 
 **Bastien** : 제 쪽에서는 수출입 회사가 몸바사에 등록돼 있고 명의는 바지 사장이에요.
 
@@ -452,7 +452,7 @@
 
 **Clément** : 그러면 독립된 증거 둘, 영상과 상업 구조입니다. 점검 지점 달성이에요.
 
-**Inès** : 달성은 했지만 아슬아슬한 달성이에요. 법률가라면 "중대하고 일치하는 정황"이라고 하겠죠.
+**Salomé** : 달성은 했지만 아슬아슬한 달성이에요. 법률가라면 "중대하고 일치하는 정황"이라고 하겠죠.
 
 **Clément** : 그것만으로도 많죠. 하지만 정황만이 아니라 말하는 증거를 원합니다.
 
@@ -466,35 +466,35 @@
 
 ### 장면 4. Qui est Samir ? — 마당, 저녁 7시
 
-**Inès** : 저는 사미르를 몰라요. 정확히 누구기에 전화하기를 두려워하시는 거죠?
+**Salomé** : 저는 사미르를 몰라요. 정확히 누구기에 전화하기를 두려워하시는 거죠?
 
 **Clément** : 두렵지 않습니다. 망설이는 거고, 그게 조금 더 명예로울 뿐 크게 다르진 않죠.
 
-**Inès** : 불필요한 세부는 빼고 말씀해 주세요.
+**Salomé** : 불필요한 세부는 빼고 말씀해 주세요.
 
 **Clément** : 사미르 베날리, 서른여덟, 몸바사의 화물 중개인이고 예전 우리 기관의 연락책입니다.
 
-**Inès** : 그리고 그가 무엇을 가져다줬나요?
+**Salomé** : 그리고 그가 무엇을 가져다줬나요?
 
 **Clément** : 3년 동안 화물 이동에 관한 정보를 제공했습니다.
 
-**Inès** : 콜리브리 파일이 그 사람이었어요?
+**Salomé** : 콜리브리 파일이 그 사람이었어요?
 
 **Clément** : 콜리브리는 그의 암호명이었습니다. 처음 네 가지 정보는 모두 사실로 확인됐죠.
 
-**Inès** : 그다음은요?
+**Salomé** : 그다음은요?
 
 **Clément** : 이후 것들은 틀렸습니다. 저는 배신이나 포섭을 결론으로 하는 보고서를 썼어요.
 
-**Inès** : 그 보고서가 국장님 책상에 올라갔고요.
+**Salomé** : 그 보고서가 국장님 책상에 올라갔고요.
 
 **Clément** : 네. 국장님은 아무 말 없이 보관했고 사미르는 배제됐어요. 그는 영문을 끝내 몰랐습니다.
 
-**Inès** : 그 뒤로 한 번도 말을 안 하셨어요?
+**Salomé** : 그 뒤로 한 번도 말을 안 하셨어요?
 
 **Clément** : 한 번, 짧게요. 제가 자기를 믿을 때 용서하겠다고 했습니다.
 
-**Inès** : "믿을 때"라니, 그 조건법이 곧 조건이네요. 지금은 믿으세요?
+**Salomé** : "믿을 때"라니, 그 조건법이 곧 조건이네요. 지금은 믿으세요?
 
 **Clément** : 자기가 아는 것에 대해서는 진실을 말했다고 믿습니다. 그건 또 다른 문제예요.
 
@@ -584,7 +584,7 @@
 
 **Clément** : 아니. 기다린다면 그가 원한다는 뜻이고, 기다리지 않는다면 그것도 답이야.
 
-**Inès** : 그에게 말없이 시험을 부과하는 거네요.
+**Salomé** : 그에게 말없이 시험을 부과하는 거네요.
 
 **Clément** : 아니, 존중의 일종이에요. 말해 보기도 전에 결정하라고 몰아붙이지 않는 겁니다.
 
