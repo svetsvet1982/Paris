@@ -112,7 +112,7 @@
 
 **Clément** : Je ne sais pas si je dois te croire.
 
-**Garnier** : Voilà la phrase qui me fait le plus de bien depuis trente ans.
+**Garnier** : Voilà la phrase qui me fait le plus de bien depuis des années.
 
 **Clément** : Pourquoi ?
 
@@ -124,7 +124,7 @@
 
 ### 장면 4. La poche de Roy — 문서고, 오후 두 시
 
-**Roy** : Je rends le bordereau, comme vous me l'aviez demandé. Je ne l'ai pas sorti de ma poche.
+**Roy** : Je n'ai pas sorti le bordereau de ma poche, comme vous me l'aviez demandé. Voulez-vous le reprendre ?
 
 **Clément** : Gardez-le encore. Si je le prends, il devient une pièce.
 
@@ -148,7 +148,7 @@
 
 **Clément** : Je m'en souviendrai. Et prenez des vacances. Vous avez une tête de fantôme.
 
-**Roy** : Vous l'avez déjà dit à quelqu'un d'autre. Cela se voit.
+**Roy** : Je prendrai les miennes quand vous prendrez les vôtres. Marché conclu ?
 
 ### 장면 5. Un appel d'Hélène — 복도 창가, 오후 세 시
 
@@ -184,7 +184,7 @@
 
 ### 장면 6. La mission de Niamey — 국장실, 오후 다섯 시
 
-**Aubry** : Vous avez eu une journée longue. J'ajoute une ligne à votre agenda.
+**Aubry** : Vous avez eu une longue journée. J'ajoute une ligne à votre agenda.
 
 **Clément** : Laquelle ?
 
@@ -208,7 +208,7 @@
 
 **Clément** : Je n'aime pas la tournure de cette phrase.
 
-**Aubry** : Moi non plus. Il y a un dossier Niger sur la table du dossier Niamey. Un seul nom y revient : Benali.
+**Aubry** : Moi non plus. Sous le dossier Niamey, il y a un dossier Niger. Un seul nom y revient : Benali.
 
 **Clément** : Samir Benali. Un nom que je croyais rangé.
 
@@ -344,7 +344,7 @@
 
 **Clément** : Je tiendrai.
 
-*(Le rideau tombe sur la fenêtre. Une dernière lumière s'éteint à l'étage.)*
+*(Le rideau tombe sur la fenêtre entrouverte. Une dernière lumière s'éteint à l'étage, mais la voix porte encore jusqu'au jardin.)*
 
 **Morisse** : Maintenant, c'est ton tour.
 
@@ -367,12 +367,12 @@
 | 11 | dans une maison de verre | C1 | 유리 집에서는 (모든 것이 비쳐 보임) | 장면 5 |
 | 12 | un ordre de mission | B2 | 출장 명령서 | 장면 6 |
 | 13 | Aucun nom n'est rangé. Il y en a seulement qui dorment. | C1 | 정리된 이름은 없고 잠든 이름만 있다 | 장면 6 |
-| 14 | poinçonne le billet | B2 | 표에 펀치 구멍을 내다 | 장면 7 |
-| 15 | un couteau d'office | C1 | 과도 | 장면 8 |
+| 14 | On ne descend jamais à la bonne gare du premier coup | C1 | 처음부터 맞는 역에 내리는 사람은 없다 | 장면 7 |
+| 15 | Vous ne m'en voulez pas ? | B2 | 저를 원망하지 않으십니까? | 장면 8 |
 | 16 | Le poulet était un hommage. La soupe est une vérité. | C1 | 닭고기는 경의, 수프는 진실 | 장면 8 |
 | 17 | l'ultime prérogative | C1 | 마지막 특권 | 장면 9 |
 | 18 | De trop d'amitié, certainement. | C1 | 지나친 우정에는 분명히 | 장면 9 |
-| 19 | cachetée de cire | C1 | 밀랍으로 봉인된 | 장면 9 |
+| 19 | Je préfère qu'elle te fasse du mal plus tard | C1 | 나중에 해가 되는 편이 낫다 | 장면 9 |
 | 20 | Maintenant, c'est ton tour. | B2 | 이제 네 차례다 | 장면 10 |
 
 ---
@@ -477,7 +477,7 @@
 
 **Clément** : 널 믿어야 할지 모르겠어.
 
-**Garnier** : 삼십 년 만에 가장 기분 좋은 말이네.
+**Garnier** : 몇 년 만에 가장 기분 좋은 말이네.
 
 **Clément** : 왜?
 
@@ -489,7 +489,7 @@
 
 ### 장면 4. La poche de Roy — 문서고, 오후 두 시
 
-**Roy** : 말씀하신 대로 전표를 돌려드립니다. 제 주머니에서 꺼낸 적 없습니다.
+**Roy** : 말씀하신 대로 전표를 주머니에서 꺼낸 적 없습니다. 가져가시겠습니까?
 
 **Clément** : 계속 갖고 계세요. 제가 받으면 증거물이 됩니다.
 
@@ -513,7 +513,7 @@
 
 **Clément** : 기억하겠습니다. 휴가도 가세요. 유령 같은 얼굴이에요.
 
-**Roy** : 다른 사람에게도 이미 하셨던 말이죠. 티가 납니다.
+**Roy** : 제 휴가는 당신이 쉴 때 가겠습니다. 그렇게 할까요?
 
 ### 장면 5. Un appel d'Hélène — 복도 창가, 오후 세 시
 
@@ -573,7 +573,7 @@
 
 **Clément** : 그 문장의 말투가 마음에 들지 않습니다.
 
-**Aubry** : 니아메 서류 위에 니제르 서류가 놓여 있습니다. 한 이름만 반복해서 나옵니다. 베날리.
+**Aubry** : 니아메 서류 밑에 니제르 서류가 있습니다. 한 이름만 반복해서 나옵니다. 베날리.
 
 **Clément** : 사미르 베날리. 정리됐다고 생각한 이름인데요.
 
@@ -625,7 +625,7 @@
 
 **Morisse** : 오후 다섯 시에 편지를 받았다. 시간을 낭비하지 않더군.
 
-**Clément** : 선생님께 말씀드리러 왔습니다. 그건...
+**Clément** : 말씀드리러 왔습니다, 그러니까...
 
 **Morisse** : 먹으러 온 거다. 앉아라. 말은 수프 다음이다.
 
@@ -647,7 +647,7 @@
 
 *(책장은 거의 비었다. 안락의자 하나, 램프 하나, 열린 가방 하나가 남아 있다.)*
 
-**Clément** : 가르니에가 그 사람은 선생님이 아니라고 하더군요. 알고 계셨습니까?
+**Clément** : 가르니에가 그 사람은 선배님이 아니라고 하더군요. 알고 계셨습니까?
 
 **Morisse** : 그는 늘 나를 감싸 왔다. 그의 결점 중 하나지.
 
@@ -655,11 +655,11 @@
 
 **Morisse** : 답이 네게 해가 될 테니까. 나중에 해가 되는 편이 낫다.
 
-**Clément** : 제가 무엇을 견딜 수 있는지 선생님이 대신 정하시는군요.
+**Clément** : 제가 무엇을 견딜 수 있는지 선배님이 대신 정하시는군요.
 
 **Morisse** : 스승의 마지막 특권이지. 아직 박탈당하지 않았다.
 
-**Clément** : 선생님 없이도 찾을 수 있습니다.
+**Clément** : 선배님 없이도 찾을 수 있습니다.
 
 **Morisse** : 찾게 될 거다. 훨씬 더 괴로울 거고.
 
@@ -673,7 +673,7 @@
 
 **Clément** : 이게 뭡니까?
 
-*(그는 누렇게 바랜 작은 봉투를 그에게 밀어 준다. 밀랍으로 봉해져 있다.)*
+*(그는 누렇게 바랜 작은 봉투를 그에게 밀어 놓는다. 밀랍으로 봉해져 있다.)*
 
 **Morisse** : 필요해지기 전에는 열지 마라. 언제인지는 알게 될 거다.
 
@@ -699,16 +699,16 @@
 
 *(클레망이 두 계단을 내려가 돌아본다. 모리스는 문틀 안에 꼿꼿이 서 있고, 지팡이는 문설주에 기대어 있다.)*
 
-**Clément** : 선생님은 제게 모든 걸 가르치셨지만, 도움받는 법만은 가르치지 않으셨습니다.
+**Clément** : 선배님은 제게 모든 걸 가르치셨지만, 도움받는 법만은 가르치지 않으셨습니다.
 
 **Morisse** : 나 자신도 배우지 못했다. 가르칠 수 없었지.
 
-**Clément** : 안녕히 계십시오, 모리스.
+**Clément** : 안녕히 계십시오, 모리스 선배님.
 
 **Morisse** : 잘 가라, 얘야. 유리는 깨졌다. 이제 더 잘 보이고, 거기에 베이기도 하겠지.
 
 **Clément** : 버티겠습니다.
 
-*(창문에 커튼이 내려온다. 이 층의 마지막 불빛이 꺼진다.)*
+*(반쯤 열린 창문에 커튼이 내려온다. 이 층의 마지막 불빛이 꺼지지만, 목소리는 아직 정원까지 닿는다.)*
 
 **Morisse** : 이제 네 차례다.

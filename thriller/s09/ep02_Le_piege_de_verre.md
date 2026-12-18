@@ -136,9 +136,9 @@
 
 **Clément** : Non, sur du papier ordinaire. Si l'une d'elles est photographiée, on ne doit pas y lire notre en-tête.
 
-**L'analyste** : Autre chose ?
+**L'analyste** : Je les glisse dans le dossier de la valise de demain ?
 
-**Clément** : Et surtout, ne les laissez pas au copieur commun. Il garde les traces.
+**Clément** : Oui. Et surtout, ne les laissez pas au copieur commun. Il garde les traces.
 
 ### 장면 5. Une séance de répétition — 같은 사무실, 오후 5시
 
@@ -220,7 +220,7 @@
 
 **Roy** : Au crépuscule, le matin ? Drôle de logique.
 
-**Clément** : Je vous rapporte ses mots, pas son sens de l'heure.
+**Clément** : Je te rapporte ses mots, pas son sens de l'heure.
 
 **Roy** : Et pourquoi tu m'en parles, à moi ?
 
@@ -478,9 +478,9 @@
 
 **Clément** : 아니요, 일반 용지로요. 하나라도 촬영되면 우리 머리글이 보이면 안 되니까요.
 
-**L'analyste** : 또 있나요?
+**L'analyste** : 내일 행낭 서류에 끼워 넣을까요?
 
-**Clément** : 그리고 절대 공용 복사기에는 두지 마세요. 흔적이 남습니다.
+**Clément** : 네. 그리고 절대 공용 복사기에는 두지 마세요. 흔적이 남습니다.
 
 ### 장면 5. Une séance de répétition — 같은 사무실, 오후 5시
 

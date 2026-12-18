@@ -48,7 +48,7 @@
 
 **Clément** : Une coïncidence, vous l'avez dit vous-même.
 
-**Étienne** : Les coïncidences sont rarement gratuites. Ce nom, je l'ai choisi pour vous.
+**Étienne** : Les coïncidences sont rarement gratuites. Ce nom, Marchand, je l'ai choisi à cause de vous.
 
 **Clément** : Pour moi ? Vous ne me connaissiez pas.
 
@@ -164,7 +164,7 @@
 
 ### 장면 6. Le silence du poisson — 서재, 이어서
 
-**Clément** : Admettons que votre « ami » existe. Que veut-il ?
+**Clément** : Admettons que ces gens existent. Que veulent-ils ?
 
 **Étienne** : Que vous restiez où vous êtes, et que vous regardiez, et que vous rapportiez.
 
@@ -262,13 +262,13 @@
 
 **Clément** : Clément. Je ne te réveille pas ?
 
-**Hélène** : Il est huit heures, Clément. J'ai déjà lu trois dossiers et bu deux cafés.
+**Hélène** : Il est huit heures, Clément, et c'est dimanche. J'ai déjà lu trois dossiers et bu deux cafés.
 
 **Clément** : Tu as encore la photographie de la promotion ? Celle de l'escalier.
 
 **Hélène** : Quelque part, dans un carton. Pourquoi ?
 
-**Clément** : Je cherche un nom. Un garçon du deuxième rang, qui roulait les « r ».
+**Clément** : Je veux vérifier un souvenir. Un garçon du deuxième rang, qui roulait les « r ».
 
 **Hélène** : Étienne ! Étienne Marchetti. Le farceur à l'orange.
 
@@ -278,7 +278,7 @@
 
 **Clément** : Qu'est-il devenu ?
 
-**Hélène** : Pourquoi cette question, un jeudi matin ?
+**Hélène** : Pourquoi cette question, un dimanche matin ?
 
 **Clément** : Un dîner d'hier soir m'a rappelé son visage. Rien de plus.
 
@@ -342,7 +342,7 @@
 | 6 | un silence de poisson | C1 | 물고기 같은 침묵 (아무 반응 없음) | 장면 6 |
 | 7 | à votre disposition | B1 | 말씀만 하십시오 | 장면 7 |
 | 8 | par énigmes | C1 | 수수께끼처럼 | 장면 6 |
-| 9 | change deux fois de trottoir | B1 | 길 반대편으로 건너다 (감시 탐지) | 장면 8 |
+| 9 | j'y compte | B1 | 그럴 거라 기대한다, 믿는다 | 장면 10 |
 | 10 | avouer | B2 | 자백하다, 인정하다 | 장면 4 |
 | 11 | a nettoyé le reste | C1 | 서류를 정리해 흔적을 지우다 | 장면 10 |
 | 12 | la fuite | B2 | 정보 유출, 누설 | 장면 10 |
@@ -390,7 +390,7 @@
 
 **Clément** : 우연이라고 직접 말씀하셨죠.
 
-**Étienne** : 우연은 좀처럼 공짜가 아니라고도 했죠. 이 이름은 당신을 위해 골랐습니다.
+**Étienne** : 우연은 좀처럼 공짜가 아니라고도 했죠. 마르샹이라는 이름은 당신 때문에 골랐습니다.
 
 **Clément** : 저를 위해서요? 저를 모르셨잖습니까.
 
@@ -506,7 +506,7 @@
 
 ### 장면 6. Le silence du poisson — 서재, 이어서
 
-**Clément** : 선생님의 "그 친구"가 있다고 칩시다. 무엇을 원합니까?
+**Clément** : 그런 사람들이 있다고 칩시다. 무엇을 원합니까?
 
 **Étienne** : 지금 있는 자리에 머물며 보고, 보고하는 것을요.
 
@@ -604,13 +604,13 @@
 
 **Clément** : 클레망이야. 깨운 건 아니지?
 
-**Hélène** : 여덟 시야, 클레망. 벌써 서류 세 개 읽고 커피를 두 잔 마셨어.
+**Hélène** : 여덟 시야, 클레망, 그것도 일요일. 벌써 서류 세 개 읽고 커피를 두 잔 마셨어.
 
 **Clément** : 아직 기수 사진 갖고 있어? 계단에서 찍은 거.
 
 **Hélène** : 어딘가 상자에 있을 거야. 왜?
 
-**Clément** : 이름 하나를 찾고 있어. 두 번째 줄에 r을 굴리던 애.
+**Clément** : 기억 하나를 확인하고 싶어. 두 번째 줄에 r을 굴리던 애.
 
 **Hélène** : 에티엔! 에티엔 마르케티. 오렌지 장난치던 애.
 
@@ -620,7 +620,7 @@
 
 **Clément** : 그 애는 어떻게 됐어?
 
-**Hélène** : 목요일 아침에 왜 이런 질문을 해?
+**Hélène** : 일요일 아침에 왜 이런 질문을 해?
 
 **Clément** : 어젯밤 만찬이 그 얼굴을 떠올리게 했어. 그뿐이야.
 

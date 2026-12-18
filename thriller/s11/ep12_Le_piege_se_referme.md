@@ -36,7 +36,7 @@
 
 **Le trésorier** : Une date, un montant. Cela ne prouve rien.
 
-**Clément** : Cela prouve que vous savez de quel montant il s'agit sans avoir regardé votre exemplaire.
+**Clément** : Cela prouve que vous savez de quel montant il s'agit sans avoir baissé les yeux sur la feuille.
 
 *(Le trésorier se tait. Plusieurs fauteuils grincent.)*
 
@@ -56,11 +56,11 @@
 
 **Marchetti** : Je m'abstiens depuis tout à l'heure, monsieur le président. Je veux enfin dire quelque chose.
 
-**Clément** : Vous avez le droit de vous taire, monsieur Marchetti. Personne ne vous y oblige.
+**Clément** : Tu as le droit de te taire, Étienne. Personne ne t'y oblige.
 
 **Marchetti** : Personne ne m'y oblige, justement. Ce serait presque un soulagement qu'on m'y oblige.
 
-**Clément** : Alors dites-nous qui a fixé le taux des commissions.
+**Clément** : Alors dis-nous qui a fixé le taux des commissions.
 
 **Marchetti** : Le taux était donné. Je recevais une note, avec un chiffre, et je l'appliquais.
 
@@ -70,11 +70,11 @@
 
 **Le président** : Cela suffit ! Vous mélangez les impressions et les faits.
 
-**Clément** : Je n'impose rien, je laisse parler. Monsieur Marchetti, ces notes, les avez-vous conservées ?
+**Clément** : Je n'impose rien, je laisse parler. Étienne, ces notes, tu les as conservées ?
 
 **Marchetti** : Dans un coffre à Lausanne. Je m'étais promis de les brûler, et je n'ai pas eu ce courage-là.
 
-**Clément** : Je vous remercie. Je vous demande de les remettre à la justice, de votre plein gré.
+**Clément** : Merci. Je te demande de les remettre à la justice, de ton plein gré.
 
 **Marchetti** : J'y réfléchirai. Enfin, non. Je le ferai. Je suis fatigué de réfléchir.
 
@@ -106,11 +106,11 @@
 
 **Clément** : Je vous ai connu plus généreux avec les vaincus, monsieur.
 
-**Rochefort** : Poursuivons, mademoiselle. Je voudrais entendre le dernier feuillet avant de décider de mon vote.
+**Rochefort** : Poursuivons, madame la secrétaire. Je voudrais entendre le dernier feuillet avant de décider de mon vote.
 
 ### 장면 4. Le quatrième feuillet — 회의실, 오후 7시 10분
 
-**Hélène** : Quatrième feuillet. C'est un contrat de courtage, daté de mille neuf cent soixante-dix-huit.
+**Hélène** : Quatrième feuillet. C'est un contrat de courtage, daté de mille neuf cent quatre-vingt-un.
 
 **Le président** : Un vieux papier. Où est le rapport avec la séance d'aujourd'hui ?
 
@@ -122,7 +122,7 @@
 
 *(Le silence est total. Même la pluie semble s'être arrêtée contre les vitres.)*
 
-**Le président** : Vous versez contre votre propre sang. Quel intérêt y trouvez-vous ?
+**Le président** : Vous produisez une pièce contre votre propre sang. Quel intérêt y trouvez-vous ?
 
 **Clément** : Aucun, monsieur. Et c'est exactement ce qui rend le document recevable.
 
@@ -192,7 +192,7 @@
 
 **Clément** : J'ai eu des alliés inattendus, madame. L'ambassadeur Rochefort, Marchetti.
 
-**Aubry** : Je vois. Monsieur Marchetti, vous aurez à nous suivre pour une audition libre.
+**Aubry** : Des alliés tardifs, mais précieux. Monsieur Marchetti, vous aurez à nous suivre pour une audition libre.
 
 **Marchetti** : J'allais le demander moi-même. Épargnez-moi les menottes, j'ai déjà mon fardeau.
 
@@ -244,7 +244,7 @@
 
 **Hélène** : Ne te lève pas. Tu as l'air d'un homme qui vient de déplacer une montagne avec une cuillère.
 
-**Clément** : La cuillère était la tienne. C'est toi qui as rompu le sceau.
+**Clément** : La cuillère, c'est toi qui me l'as tendue en rompant le cachet.
 
 **Hélène** : J'ai ouvert un pli que tu m'avais confié, rien de plus. Je ne m'en suis pas lavé les mains.
 
@@ -350,8 +350,8 @@
 | 6 | de votre plein gré | C1 | 자유 의사로 | 장면 2 |
 | 7 | le privilège de mon âge | C1 | 나이의 특권 | 장면 3 |
 | 8 | sortir indemne | C1 | 무사히 빠져나오다 | 장면 5 |
-| 9 | s'éclipser | C1 | 슬며시 사라지다 | 장면 9 |
-| 10 | en sourdine | C1 | 낮은 소리로, 조용히 | 장면 7 |
+| 9 | en vertu de | C1 | ~에 근거하여 | 장면 6 |
+| 10 | recevable | C1 | 증거로 받아들일 수 있는 | 장면 4 |
 | 11 | s'en laver les mains | C1 | 손을 씻다, 책임을 회피하다 | 장면 8 |
 | 12 | au même titre que | C1 | ~와 똑같이 | 장면 1 |
 | 13 | en l'occurrence | C1 | 이 경우에, 이번에는 | 장면 9 |
@@ -384,7 +384,7 @@
 
 **Le trésorier** : 날짜와 금액입니다. 아무것도 증명하지 못합니다.
 
-**Clément** : 당신 사본을 보지 않고도 어떤 금액인지 안다는 건 증명하죠.
+**Clément** : 종이를 내려다보지도 않고 어떤 금액인지 안다는 건 증명하죠.
 
 *(재무 담당이 입을 다문다. 여러 의자가 삐걱거린다.)*
 
@@ -404,11 +404,11 @@
 
 **Marchetti** : 아까부터 기권해 왔습니다, 의장님. 이제는 뭔가 말하고 싶습니다.
 
-**Clément** : 침묵할 권리가 있습니다, 마르케티 씨. 아무도 강요하지 않습니다.
+**Clément** : 침묵할 권리가 있어, 에티엔. 아무도 강요하지 않아.
 
 **Marchetti** : 아무도 강요하지 않아서 문제요. 누가 강요해 준다면 차라리 안도했을 텐데.
 
-**Clément** : 그러면 수수료율을 누가 정했는지 말씀해 주십시오.
+**Clément** : 그러면 수수료율을 누가 정했는지 말해 줘.
 
 **Marchetti** : 요율은 주어졌소. 숫자가 적힌 메모를 받으면 그대로 적용했지.
 
@@ -418,11 +418,11 @@
 
 **Le président** : 그만하시오! 인상과 사실을 뒤섞고 있습니다.
 
-**Clément** : 강요하지 않고 말하게 둘 뿐입니다. 마르케티 씨, 그 메모들은 보관하고 계십니까?
+**Clément** : 강요하지 않고 말하게 둘 뿐입니다. 에티엔, 그 메모들은 보관하고 있어?
 
 **Marchetti** : 로잔의 금고에 있소. 태우겠다고 다짐했지만 그럴 용기는 없었지.
 
-**Clément** : 감사합니다. 그것들을 자유 의사로 사법당국에 제출해 주시기 바랍니다.
+**Clément** : 고마워. 그것들을 자유 의사로 사법당국에 제출해 줘.
 
 **Marchetti** : 생각해 보겠소. 아니, 아니야. 제출하겠소. 생각하는 데 지쳤어.
 
@@ -458,7 +458,7 @@
 
 ### 장면 4. Le quatrième feuillet — 회의실, 오후 7시 10분
 
-**Hélène** : 네 번째 장입니다. 1978년 날짜의 중개 계약서입니다.
+**Hélène** : 네 번째 장입니다. 1981년 날짜의 중개 계약서입니다.
 
 **Le président** : 오래된 종이로군. 오늘의 회의와 무슨 관련이 있죠?
 
@@ -470,7 +470,7 @@
 
 *(완전한 침묵. 유리창의 빗소리조차 멈춘 것 같다.)*
 
-**Le président** : 자기 핏줄에게 불리한 증거를 내시는군요. 무슨 이득이 있습니까?
+**Le président** : 자기 핏줄에게 불리한 증거를 내놓으시는군요. 무슨 이득이 있습니까?
 
 **Clément** : 없습니다. 바로 그 점이 이 문서를 증거로 받아들일 만하게 만듭니다.
 
@@ -540,7 +540,7 @@
 
 **Clément** : 예상치 못한 동맹이 있었습니다, 국장님. 로슈포르 대사, 마르케티입니다.
 
-**Aubry** : 그렇군요. 마르케티 씨, 임의 청취를 위해 동행하셔야 합니다.
+**Aubry** : 늦었지만 소중한 동맹이군요. 마르케티 씨, 임의 청취를 위해 동행하셔야 합니다.
 
 **Marchetti** : 제가 요청하려던 참이었습니다. 수갑은 면하게 해 주시오, 이미 짐이 충분하니까.
 
@@ -592,7 +592,7 @@
 
 **Hélène** : 일어나지 마. 숟가락으로 산을 옮긴 사람 같아 보여.
 
-**Clément** : 숟가락은 네 거였어. 봉인을 깬 건 너잖아.
+**Clément** : 숟가락은 네가 봉인을 깨면서 내게 건네줬잖아.
 
 **Hélène** : 네가 맡긴 봉투를 열었을 뿐이야, 그 이상은 아니고. 손을 씻지는 않았어.
 
@@ -606,7 +606,7 @@
 
 **Clément** : 넌 언어와 기억력, 세부에 대한 감각이 있어. 그보다 적은 걸로 경력을 쌓은 사람도 있어.
 
-**Hélène** : 친절하네. 그게 늘 너에 대해 무서웠어.
+**Hélène** : 친절하네. 너의 그런 점이 늘 무서웠어.
 
 **Clément** : 왜 나한테 봉투를 남겼어?
 

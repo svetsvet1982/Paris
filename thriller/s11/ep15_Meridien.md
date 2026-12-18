@@ -1,4 +1,4 @@
-# S11 · Le Conseil · 제15화 — Méridien (메리디앵)
+# S11 · Le Conseil · 제15화 — Méridien (메리디언)
 
 | 항목 | 내용 |
 |---|---|
@@ -40,7 +40,7 @@
 
 **Duval** : Il n'est donc pas en garde à vue ?
 
-**Clément** : Non. Il s'était éclipsé avant l'arrivée des gendarmes, sans courir.
+**Clément** : Non. Il s'était éclipsé avant l'arrivée des policiers, sans courir.
 
 **Duval** : Et vous allez déjeuner avec un homme qui s'est enfui ?
 
@@ -80,11 +80,11 @@
 
 **Brisson** : Ah, mon cher Laporte, vous avez maigri. Asseyez-vous, j'ai commandé pour nous deux.
 
-**Clément** : Vous n'avez pas craint que je vienne avec des gendarmes, monsieur le professeur ?
+**Clément** : Vous n'avez pas craint que je vienne avec des policiers, monsieur le professeur ?
 
 **Brisson** : Si. J'ai donc choisi une table près de la sortie de service. Précaution de vieux renard.
 
-**Clément** : Vous êtes venu en connaissance de cause. Je vous écoute.
+**Clément** : Vous avez pris ce risque en connaissance de cause. Je vous écoute.
 
 **Brisson** : Pas avant le fromage. Il y a des vérités qui supportent mal l'entrée.
 
@@ -114,11 +114,11 @@
 
 **Brisson** : Voici ce que je vous avais promis sans vous le promettre. La dernière page.
 
-**Clément** : Une page de l'acte de transmission. Hélène m'a parlé de six feuillets.
+**Clément** : Une page de l'acte de transmission. Le coffre d'Hélène n'en contenait que six.
 
 **Brisson** : Il y en avait sept. Le septième était celui des dépositaires. Je suis le troisième.
 
-**Clément** : Les dépositaires ne sont donc pas une clause d'école. Ils ont existé.
+**Clément** : Les dépositaires ne sont donc pas une clause d'école. Ils ont existé, même sans signature.
 
 **Brisson** : Tous les trois. Le premier est mort, le deuxième est sénile, le troisième déjeune avec vous.
 
@@ -194,13 +194,13 @@
 
 **Aubry** : Nos archives contiennent bien un Méridien, mais écrit à la française.
 
-**Clément** : Dans les procès-verbaux de ces dernières années. Une fois, au bas d'un paragraphe sur un virement.
+**Clément** : Dans un procès-verbal de conseil d'administration, il y a des années. Chaque résolution y était adoptée « sous réserve de son accord ».
 
 **Aubry** : Nous avons cru à un nom de fonds. C'était un nom de relais.
 
 **Clément** : Un relais vers quoi ?
 
-**Aubry** : Vers une organisation qui ne parle pas français. Cela suffit pour ce soir.
+**Aubry** : Vers une organisation qui ne parle pas français. Cela suffit pour aujourd'hui.
 
 **Clément** : Vous savez quelque chose, madame.
 
@@ -244,7 +244,7 @@
 
 **Clément** : Pourquoi le train et pas l'avion ? Tu as peur de t'envoler ?
 
-**Hélène** : J'ai envie de regarder défiler le paysage. Quand on ne sait plus où l'on va, mieux vaut voir les routes.
+**Hélène** : J'ai envie de regarder défiler le paysage. Quand on ne sait plus où l'on va, mieux vaut voir le chemin.
 
 **Clément** : Tu as ton billet ? Ton passeport ?
 
@@ -345,7 +345,7 @@
 | 7 | absoudre | C1 | 사면하다 | 장면 5 |
 | 8 | l'absolution | C1 | 사면, 용서 | 장면 5 |
 | 9 | tenir lieu de | C1 | ~을 대신하다 | 장면 6 |
-| 10 | mon dernier autographe | C1 | 마지막 서명 (수사) | 장면 4 |
+| 10 | à voix basse | B2 | 낮은 목소리로 | 장면 9 |
 | 11 | un relais | C1 | 중계점, 연결 고리 | 장면 6 |
 | 12 | dépasser mes compétences | B2 | 능력을 넘어서다 | 장면 7 |
 | 13 | une heure indue | C1 | 부적절한 시각 | 장면 9 |
@@ -382,7 +382,7 @@
 
 **Duval** : 그럼 구금된 게 아니었나요?
 
-**Clément** : 아닙니다. 헌병이 도착하기 전에 달리지도 않고 빠져나갔어요.
+**Clément** : 아닙니다. 경찰이 도착하기 전에 달리지도 않고 빠져나갔어요.
 
 **Duval** : 도망친 사람과 점심을 드시겠다고요?
 
@@ -422,11 +422,11 @@
 
 **Brisson** : 아, 라포르트 군, 살이 빠졌구먼. 앉게, 우리 둘 몫을 주문해 뒀어.
 
-**Clément** : 헌병과 함께 오지 않을까 걱정하지 않으셨습니까, 교수님?
+**Clément** : 경찰과 함께 오지 않을까 걱정하지 않으셨습니까, 교수님?
 
 **Brisson** : 걱정했지. 그래서 직원용 출구 근처 자리를 골랐어. 늙은 여우의 신중함이야.
 
-**Clément** : 사정을 알고 오셨군요. 듣겠습니다.
+**Clément** : 알고서 위험을 감수하셨군요. 듣겠습니다.
 
 **Brisson** : 치즈 전에는 안 돼. 어떤 진실은 전채와 함께 있으면 소화가 안 되거든.
 
@@ -456,11 +456,11 @@
 
 **Brisson** : 약속하지 않고 약속했던 것이네. 마지막 장이야.
 
-**Clément** : 승계 문서의 한 장이군요. 엘렌은 여섯 장이라고 했습니다.
+**Clément** : 승계 문서의 한 장이군요. 엘렌의 금고에는 여섯 장뿐이었습니다.
 
 **Brisson** : 일곱 장이었네. 일곱 번째는 보관자들의 것이었어. 내가 세 번째야.
 
-**Clément** : 보관자들이 문서상의 조항만은 아니었군요. 실존했습니다.
+**Clément** : 보관자들이 문서상의 조항만은 아니었군요. 서명 없이도 실존했습니다.
 
 **Brisson** : 세 명 모두. 첫째는 죽었고, 둘째는 노망 들었고, 셋째는 자네와 점심을 먹고 있지.
 
@@ -536,13 +536,13 @@
 
 **Aubry** : 우리 기록에는 Méridien이 있지만 프랑스식 철자죠.
 
-**Clément** : 최근 몇 년간의 의사록에서요. 이체 관련 단락 맨 아래에 한 번 나왔죠.
+**Clément** : 몇 년 전 이사회 회의록에서요. 결의마다 "그의 동의를 조건으로" 채택됐죠.
 
 **Aubry** : 펀드 이름이라고 생각했는데, 중계점의 이름이었군요.
 
 **Clément** : 무엇으로 가는 중계점입니까?
 
-**Aubry** : 프랑스어를 쓰지 않는 조직으로요. 오늘 밤은 이 정도면 됩니다.
+**Aubry** : 프랑스어를 쓰지 않는 조직으로요. 오늘은 이 정도면 됩니다.
 
 **Clément** : 뭔가 알고 계시군요, 국장님.
 

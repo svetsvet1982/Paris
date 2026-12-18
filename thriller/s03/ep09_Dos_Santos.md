@@ -20,7 +20,7 @@
 
 **Clément** : Déjà ce soir ? Nous pensions avoir encore deux jours.
 
-**Lucie** : Les gens importants n'envoient pas une invitation huit jours à l'avance. Ils veulent que vous soyez libre.
+**Lucie** : Les gens importants envoient l'invitation le jour même. Ils veulent voir si vous êtes libre pour eux.
 
 **Clément** : Il y a une mention au dos ?
 
@@ -130,7 +130,7 @@
 
 **Dos Santos** : Ha, les deux, monsieur Dubois. Dans ce pays, c'est presque la même chose.
 
-**Clément** : Je vois. Vos amis sont donc aussi des marins ?
+**Clément** : Vos amis sont donc aussi des marins ?
 
 *(Il leur présente quelques invités, tour à tour, avec un mot aimable pour chacun.)*
 
@@ -204,7 +204,7 @@
 
 *(Quelques rires, un peu trop courts. Le général regarde son assiette.)*
 
-**Général Tavares** : Dans mon temps, on trinquait à la victoire. Maintenant, à la patience.
+**Général Tavares** : De mon temps, on trinquait à la victoire. Maintenant, à la patience.
 
 **Clément** : C'est peut-être la même chose, mon général, sous un autre nom.
 
@@ -212,11 +212,11 @@
 
 **Clément** : Je dois cela à mes professeurs. Ils parlaient beaucoup.
 
-**Dos Santos** : Mangeons ! La soupe ne s'attend pas, elle.
+**Dos Santos** : Mangeons ! La soupe n'attend personne, elle.
 
 ### 장면 7. La conversation à table — 식탁, 밤 9시 30분
 
-**Général Tavares** : Vous mangez de la moamba, monsieur Dubois ? C'est notre plat national.
+**Général Tavares** : Vous avez déjà mangé de la moamba, monsieur Dubois ? C'est notre plat national.
 
 **Clément** : Je n'en ai jamais goûté. Qu'y a-t-il dedans ?
 
@@ -252,7 +252,7 @@
 
 **Almeida** : Aux comptes qui s'équilibrent, comme il se doit.
 
-**Rocha** : Je bois à cela, monsieur le député. Surtout quand ils s'équilibrent à mon avantage.
+**Rocha** : Je bois à ces comptes, monsieur le député. Surtout quand ils s'équilibrent à mon avantage.
 
 *(Deux députés ne lèvent leur verre qu'à moitié, puis regardent ailleurs.)*
 
@@ -276,7 +276,7 @@
 
 ### 장면 9. Le jardin — 저택 정원, 밤 10시 45분
 
-*(Pendant que le café est servi, Clément sort fumer un instant sur la terrasse.)*
+*(Pendant que le café est servi, Clément sort prendre l'air un instant sur la terrasse.)*
 
 **Almeida** : Vous ne fumez pas, monsieur Dubois, mais vous êtes sorti. Je vous ai vu.
 
@@ -342,7 +342,7 @@
 
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
-| 1 | tenue de ville | B1 | 평상복(격식 있는 일상복) | 장면 1 |
+| 1 | tenue de ville | B1 | 단정한 외출복(정장에 준하는 복장) | 장면 1 |
 | 2 | une dizaine de convives | B1 | 손님 열 명쯤 | 장면 1 |
 | 3 | tu es là pour regarder | B1 | 넌 보러 온 것이다 | 장면 1 |
 | 4 | Vous mémorisez, et vous écrivez dans l'heure | B2 | 외웠다가 한 시간 안에 적다 | 장면 2 |
@@ -371,11 +371,11 @@
 
 **Clément** : 벌써 오늘 저녁이라고? 이틀은 더 있을 줄 알았는데.
 
-**Lucie** : 중요한 사람들은 일주일 전에 초대장을 보내지 않아. 상대가 한가한지 보려는 거지.
+**Lucie** : 중요한 사람들은 초대장을 당일에 보내. 자기를 위해 시간을 비워 두는 사람인지 보려는 거지.
 
 **Clément** : 뒷면에 적힌 게 있어?
 
-**Lucie** : 응, "평상복 가능, 넥타이 선택"이래. 그건 넥타이 매라는 뜻이야.
+**Lucie** : 응, "단정한 복장, 넥타이는 선택"이래. 그건 넥타이 매라는 뜻이야.
 
 **Clément** : 여기 관습을 잘 아네.
 
@@ -481,7 +481,7 @@
 
 **Dos Santos** : 하, 둘 다입니다, 뒤부아 씨. 이 나라에서는 거의 같은 말이지요.
 
-**Clément** : 그렇군요. 친구분들도 선원이시고요?
+**Clément** : 그럼 친구분들도 선원이시겠군요?
 
 *(그는 손님 몇 명을 차례로 소개하며 각자에게 다정한 말을 건넨다.)*
 
@@ -555,7 +555,7 @@
 
 *(웃음이 몇 번 터지지만 조금 짧다. 장군은 접시만 내려다본다.)*
 
-**Général Tavares** : 내 젊을 때는 승리를 위해 건배했지. 지금은 인내를 위해서라니.
+**Général Tavares** : 내가 젊을 때는 승리를 위해 건배했지. 지금은 인내를 위해서라니.
 
 **Clément** : 이름만 다른 같은 것일지도 모릅니다, 장군님.
 
@@ -563,7 +563,7 @@
 
 **Clément** : 선생님들 덕입니다. 말씀이 많으셨거든요.
 
-**Dos Santos** : 드십시다! 수프는 기다려 주지 않으니까요.
+**Dos Santos** : 드십시다! 수프는 아무도 기다려 주지 않으니까요.
 
 ### 장면 7. La conversation à table — 식탁, 밤 9시 30분
 
@@ -645,7 +645,7 @@
 
 **Clément** : 일주일, 어쩌면 이 주일이요. 약속에 달려 있습니다.
 
-**Almeida** : 그럼 또 뵙겠군요. 도스 산투스 씨가 두 분께 좋은 구상을 가지고 계십니다.
+**Almeida** : 그럼 또 뵙겠군요. 도스 산투스 씨가 당신께 드릴 좋은 구상을 가지고 계십니다.
 
 **Clément** : 구상이요? 제게는 말씀이 없으셨는데요.
 

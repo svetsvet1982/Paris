@@ -7,10 +7,8 @@
 | **A** | | | |
 | à ce stade | B1 | 이 단계에서 | 15 |
 | à emporter | A2 | 포장해 가는 | 20 |
-| à intervalles réguliers | B1 | 일정한 간격으로 | 2 |
 | À l'appareil | A2 | (전화에서) 전데요 | 15 |
 | à l'arrivée | B1 | 결국엔, 종착지에서 | 19 |
-| à l'heure | A2 | 제때 | 12 |
 | à l'improviste | B2 | 갑자기, 예고 없이 | 7 |
 | à l'ordre du jour | B1 | 의제에 올라 있는 | 14 |
 | à ma charge | B1 | 내 부담으로 | 7 |
@@ -32,6 +30,7 @@
 | un badge visiteur | A2 | 방문증 | 3 |
 | un bagage en soute / en cabine | A2 | 부치는 짐 / 기내 짐 | 11 |
 | une bière locale | A2 | 현지 맥주 | 14 |
+| un blâme | B2 | 견책(경징계) | 1 |
 | un blocage | B1 | 교착, 막힌 상태 | 14 |
 | un bloqueur d'écriture | B2 | 쓰기 방지 장치 | 9 |
 | un bon de commande / de livraison | B1 | 주문서 / 납품서 | 5 |
@@ -63,7 +62,6 @@
 | une circonstance exceptionnelle | B2 | 예외적 상황 | 14 |
 | classer un dossier | B1 | 사건을 종결/분류하다 | 20 |
 | un client qui observe | B1 | 관찰하는 고객 (참관 신분) | 14 |
-| combler le vide | B1 | 빈 곳(침묵)을 메우다 | 1 |
 | une commande spéciale | B1 | 특별 주문 | 6 |
 | comme d'habitude | A2 | 늘 그렇듯 | 7 |
 | faire comme si | B1 | ~인 것처럼 굴다 | 16 |
@@ -91,7 +89,6 @@
 | faire de son mieux | A2 | 최선을 다하다 | 9 |
 | de vous-même | B1 | 스스로, 자발적으로 | 5 |
 | déclarer une approche | B2 | 접근 사실을 신고하다 | 15 |
-| décrocher | B1 | 전화를 받다 | 2 |
 | déjeuner sur le pouce | B1 | 간단히 서서/급히 점심을 먹다 | 17 |
 | se dérégler | B2 | 틀어지다, 이상해지다 | 5 |
 | le dernier maillon | B2 | 마지막 고리 | 10 |
@@ -119,11 +116,13 @@
 | être dur en affaires | B1 | 거래에 엄격하시다 | 15 |
 | être journalisé | B2 | (접속이) 기록되다 | 3 |
 | être pressé | A2 | 서두르다 | 4 |
+| être témoin | B1 | 증인이 되다 | 8 |
 | être trop qualifié | B1 | 자격이 지나치다 | 6 |
 | évaluer (un intermédiaire) | B2 | (중개인을) 평가하다 | 12 |
 | **F** | | | |
 | La fatigue fait signer | B2 | 피로가 서명하게 만든다 | 14 |
 | feu vert | B1 | 승인, 허가 | 18 |
+| feuilleter un dossier | B1 | 서류를 훑어보다 | 13 |
 | fiabilité non évaluable | B2 | 신뢰도를 평가할 수 없음 | 2 |
 | la fiche de traçabilité | B1 | 이력 관리 서식 (증거물 인계 기록) | 8 |
 | fiducie / trust | B2 | 신탁 | 19 |
@@ -170,7 +169,7 @@
 | je préfère vous le dire franchement | B1 | 솔직히 말씀드리는 게 낫다 | 16 |
 | Je suis étourdie | B1 | 제가 덜렁댔어요 | 11 |
 | Je suis ici pour apprendre | A2 | 배우러 왔습니다 | 14 |
-| je suis toute oreille | B2 | 귀 기울이고 있다 | 6 |
+| je suis tout oreilles | B2 | 귀 기울이고 있다 | 6 |
 | je vous l'accorde | B2 | (그 점은) 인정합니다 | 19 |
 | je vous préviens | B1 | 미리 말씀드립니다 | 19 |
 | Journal officiel | B1 | 관보 | 19 |
@@ -178,6 +177,7 @@
 | un justificatif | B2 | 증빙 서류 | 7 |
 | **L** | | | |
 | faire la leçon | B2 | 훈계하다 | 16 |
+| avoir l'air absent | B1 | 멍해 보이다 | 3 |
 | laisser ou effacer des empreintes | B1 | 지문을 남기거나 지우다 | 8 |
 | laisser une trace | B1 | 흔적을 남기다 | 8 |
 | le laissez-passer | B1 | 출입 허가증 | 8 |
@@ -190,6 +190,7 @@
 | le libellé | B2 | (거래의) 적요, 명목 | 10 |
 | se limiter à | B1 | ~로 한정하다 | 1 |
 | faire l'innocent | B2 | 모른 척하다 | 13 |
+| lire entre les lignes | B1 | 행간을 읽다 | 2 |
 | **M** | | | |
 | maillon | B2 | (사슬의) 고리 | 19 |
 | maladresse ou signal | B2 | 실수인가 신호인가 | 9 |
@@ -197,7 +198,6 @@
 | mandataire | B2 | 대리인 | 20 |
 | mécénat | B2 | 기업·재단의 후원 | 19 |
 | un menu du jour | A2 | 오늘의 코스 | 14 |
-| un message anonyme | A2 | 익명 메시지 | 2 |
 | une méthode d'approche | B2 | 접근 수법 | 12 |
 | mettre à l'épreuve | B2 | 시험하다 | 20 |
 | mettre à rude épreuve | B2 | 호되게 시험하다·다루다 | 1 |
@@ -210,6 +210,7 @@
 | le motif du séjour | B1 | 체류 목적 | 11 |
 | **N** | | | |
 | ne pas détailler davantage | B2 | 더 자세히 말하지 않다 | 3 |
+| ne pas être du coin | B1 | 이 동네 사람이 아니다 | 2 |
 | ne pas être indiscret | B1 | 주제넘지 않다, 캐묻지 않다 | 4 |
 | ne pas oser + 동사원형 | A2 | 감히 ~하지 못하다 | 8 |
 | ne pas se laisser faire | B2 | 휘둘리지 않다 | 14 |
@@ -223,20 +224,23 @@
 | une observation passive | B2 | 수동적 관찰 (개입 없는 감시) | 9 |
 | offre trop belle | B1 | 너무 좋은 제안 | 15 |
 | On dirait + 명사 | B1 | ~처럼 보인다 | 4 |
-| on hérite des silences | C1 | 침묵은 물려받는다 | 4 |
+| on hérite des silences | B2 | 침묵은 물려받는다 | 4 |
 | on ne branche pas, on ne copie pas | B1 | 꽂지도, 복사하지도 않는다 (보존 원칙) | 8 |
 | un ordre de mission | B1 | 임무 명령서 | 1 |
 | ordre du jour | B1 | 안건, 회의 일정 | 18 |
 | **P** | | | |
 | panne de courant | B1 | 정전 | 11 |
 | par habitude | A2 | 습관으로 | 4 |
+| par métier | B1 | 직업상, 직업병으로 | 9 |
 | paraître calme | B1 | 침착해 보이다 | 16 |
 | un paraphe | B2 | 이니셜 서명 | 3, 9 |
 | passer l'aspirateur | A2 | 청소기를 돌리다 | 17 |
 | passer sous les yeux | B2 | 눈앞을 지나가다 (본 적이 있다) | 14 |
 | passer un coup de fil | A2 | 전화를 한 통 하다 | 9 |
 | payé d'avance | B1 | 선금으로 지급된 | 15 |
+| payer dans les délais | B1 | 기한 내에 지불하다 | 12 |
 | penser à voix haute | B1 | 소리 내어 생각하다 | 10 |
+| perdre le fil | B1 | 맥락을 잃다 | 10 |
 | Permettez-moi | B1 | 허락해 주시길 (정중) | 15 |
 | peser ses phrases | B2 | 문장을 신중히 재다 | 20 |
 | photographier votre pièce | B1 | 신분증을 촬영하다 | 3 |
@@ -245,7 +249,7 @@
 | se plaire quelque part | B1 | 어떤 곳이 마음에 들다 | 18 |
 | le plat du jour | A2 | 오늘의 요리 | 7 |
 | plat du jour | A2 | 오늘의 요리 | 18 |
-| Plus le silence dure, plus on perd du terrain | B2 | 침묵이 길수록 밀린다 | 14 |
+| Plus le silence dure, plus celui qui parle perd du terrain | B2 | 침묵이 길수록 말하는 쪽이 밀린다 | 14 |
 | un point ne fait pas une ligne | B1 | 점 하나로 선이 되지 않는다 (한 번으로 일반화 불가) | 10 |
 | les points de recoupement | B2 | 교차 확인되는 지점 | 10 |
 | la porte d'embarquement | A2 | 탑승구 | 11 |
@@ -256,6 +260,7 @@
 | pour l'instant | A2 | 지금으로서는 | 1 |
 | pour peu d'argent | A2 | 적은 돈으로 | 7 |
 | un pourboire | A2 | 팁 | 11 |
+| prendre note | A2 | 메모해 두다, 알아듣다 | 2 |
 | prendre soin de soi | A2 | 자기 몸을 돌보다 | 6 |
 | Prenez garde à vos mots | B2 | 말조심하세요 | 16 |
 | presque certain / probable / possible | B1 | 거의 확실 / 개연적 / 가능성 있음 | 13 |
@@ -277,7 +282,7 @@
 | la quote-part | B2 | 지분율 | 13 |
 | **R** | | | |
 | rapport d'activité | B1 | 활동 보고서 | 19 |
-| le rapprochement à trois voies | B2 | 3자 대조 (주문·납품·청구 일치 확인) | 5 |
+| le rapprochement à trois ou quatre voies | B2 | 3~4자 대조 (주문·납품·청구·지급 일치 확인) | 5 |
 | se rattraper | B1 | 만회하다 | 8 |
 | rectifier | B2 | 바로잡다, 정정하다 | 5 |
 | la redevance | B2 | 사용료, 로열티 | 14 |
@@ -285,7 +290,7 @@
 | un réflexe de protection | B2 | 방어 반사 | 7 |
 | regarder qui regarde | B2 | 누가 보고 있는지 살피다 | 11 |
 | un registre | B1 | 대장, 기록부 | 3 |
-| le registre du commerce | B1 | 상업 등기부 | 9 |
+| un registre public | B1 | 공개 등기부 | 9 |
 | une règle d'or | B1 | 황금률, 철칙 | 2 |
 | réitérer un besoin | B2 | 같은 요구를 되풀이하다 | 5 |
 | un relevé bancaire | B1 | 은행 거래 내역서 | 10 |
@@ -294,7 +299,6 @@
 | rendre compte à | B1 | ~에게 보고하다 | 1 |
 | rendre service | B1 | 도와주다 | 13 |
 | rendre un service | B1 | 부탁을 들어주다 | 12 |
-| repasser en esprit | B2 | 머릿속으로 되짚다 | 3 |
 | répondre de manière exacte | B2 | 정확하게 답하다 | 3 |
 | la réservation au nom de | A2 | ~ 이름으로 된 예약 | 11 |
 | Résumez-moi la situation | B1 | 상황을 요약해 보세요 | 9 |
@@ -307,10 +311,8 @@
 | sans facture | B1 | 청구서 없이 | 8 |
 | savoir par cœur | A2 | 외우고 있다 | 11 |
 | un scellé intact | B1 | 훼손되지 않은 봉인 | 9 |
-| sceptique par métier | B1 | 직업적으로 회의적인 | 9 |
 | un schéma de financement | B1 | 자금 조달 구조 | 10 |
 | faire semblant | B1 | ~인 척하다 | 8 |
-| servir de témoin | B1 | 증인이 되다 | 8 |
 | faire signe | B1 | 손짓으로 신호하다, 연락하다 | 7 |
 | une société de négoce | B2 | 무역 중개 회사 | 6 |
 | société écran | B2 | 위장(페이퍼) 회사 | 17 |
@@ -326,7 +328,6 @@
 | sous votre responsabilité | B1 | 당신의 책임하에 | 4 |
 | Soyez le bienvenu | A2 | 환영합니다 | 12 |
 | statuts | B1 | 정관 | 19, 20 |
-| la structure avant le contenu | B1 | 내용보다 구조 | 13 |
 | suffire | B1 | 충분하다 ("ne suffit pas") | 2 |
 | suffisant pour vivre | B1 | 살기에 충분한 | 4 |
 | suivre l'argent | B1 | 돈을 따라가다 | 9 |
@@ -342,7 +343,6 @@
 | ticket simple | A2 | 편도(한 장짜리) 표 | 16 |
 | tiers non déclaré | B2 | 신고되지 않은 제3자 | 20 |
 | tirer une conclusion | B1 | 결론을 내리다 | 8 |
-| les titres d'un tableau : date, montant, source | B1 | 표의 열 이름 | 10 |
 | tout droit | A2 | 곧장 | 20 |
 | une traduction certifiée | B1 | 공증 번역 | 13 |
 | trait en pointillé | B1 | 점선 | 18 |

@@ -11,7 +11,7 @@
 La comptable: Bonjour, monsieur Laporte. Vous avez vos justificatifs de la semaine ? || 안녕하세요, 라포르트 씨. 이번 주 증빙 서류 가져오셨나요?
 Clément: Les voici : un taxi, un déjeuner, et deux tickets de métro. || 여기요. 택시 한 건, 점심 한 건, 지하철 표 두 장입니다.
 La comptable: Un déjeuner à quatre-vingt-douze euros ? Avenue Hoche ? || 점심이 92유로요? 아브뉘 오슈에서요?
-Clément: Mon hôte a insisté pour régler. Ce ticket correspond à mon kir et à ma part du pourboire. || 상대가 계산하겠다고 우겼어요. 이 영수증은 제 키르 값과 팁 몫입니다.
+Clément: Mon hôte a réglé l'addition, mais j'ai gardé le détail de ma part : mon plat, mon kir et le pourboire. || 상대가 계산을 했지만 제 몫의 내역은 챙겨 뒀어요. 제 요리, 키르, 팁입니다.
 La comptable: Il faut un justificatif détaillé, avec la mention « repas de travail ». || 항목별 영수증이 필요하고 "업무 식사"라고 적혀 있어야 합니다.
 Clément: Je peux l'écrire de ma main ? || 제가 손으로 적어도 되나요?
 La comptable: Je préfère le tampon du restaurant. Sinon, j'imprime un état sur l'honneur. || 식당 도장이 있는 게 좋아요. 아니면 서약서 양식을 출력해 드릴게요.
@@ -56,7 +56,7 @@ Clément: Merci, Antoine. Va à la pause sans moi, j'ai de l'arithmétique à fi
 Garnier: Comme tu voudras. Je te rapporte un café, tu n'as rien mangé. || 마음대로. 커피 가져다줄게, 넌 아무것도 안 먹었잖아.
 
 ## 4. Le schéma — 클레망의 사무실, 오전 11시 45분
-Garnier: Tu es revenu ? Je t'ai rapporté ton café. Tu dessines quoi ? || 돌아왔어? 커피 가져왔어. 뭘 그리는 거야?
+Garnier: Me revoilà, avec ton café. Tu dessines quoi ? || 나 왔어, 커피 가져왔어. 뭘 그리는 거야?
 Clément: Une chaîne : Valmont au départ, un compte à l'arrivée, trois relais entre les deux. || 사슬이야. 출발은 발몽, 도착은 계좌, 그 사이에 중계 셋.
 Garnier: Pourquoi trois, quand un seul suffirait ? || 하나로 충분한데 왜 셋이야?
 Clément: Pour brouiller les pistes. Chaque société est dans un pays différent. || 흔적을 흐리려고. 회사마다 나라가 달라.
@@ -65,7 +65,7 @@ Clément: Trois autorités, trois délais, trois secrets. Qui veut reconstituer 
 Garnier: Pendant ce temps, l'argent est déjà ailleurs. || 그동안 돈은 벌써 다른 곳에 가 있겠네.
 Clément: Exactement. Et les petites retenues, tu les vois ? Cinq cent mille, quatre cent mille, trois cent mille. || 바로 그거야. 작은 공제들 보여? 50만, 40만, 30만.
 Garnier: Elles servent à quoi ? || 그건 뭐 하러 남기는 건데?
-Clément: À rendre chaque société « rentable ». Une société qui ne garde rien paraîtrait suspecte. || 회사마다 "수익성 있어" 보이게 하려고. 아무것도 안 남기는 회사는 수상해 보이니까.
+Clément: À rendre chaque société « rentable » : c'est une question de vraisemblance. Une société qui ne garde rien paraîtrait suspecte. || 회사마다 "수익성 있어" 보이게 하려고. 개연성의 문제야. 아무것도 안 남기는 회사는 수상해 보이니까.
 Garnier: Donc une fraude bien faite. || 그러니까 잘 만든 사기네.
 Clément: Pas une fraude maladroite : une construction. Et une construction a un architecte. || 서툰 사기가 아니라 설계된 구조야. 그리고 구조에는 설계자가 있지.
 
@@ -88,12 +88,11 @@ Weil: C'est moi qui vous appellerai. Gardez votre ligne libre. || 제가 걸겠�
 ## 6. Le sandwich — 튈르리 정원 벤치, 오후 1시
 > Clément mange un sandwich, assis sur un banc, les yeux sur un carnet. || 클레망은 벤치에 앉아 샌드위치를 먹으며 수첩에서 눈을 떼지 않는다.
 Le vendeur: Un jambon-beurre, une compote, une eau plate. Dix euros dix. || 햄버터 샌드위치, 콤포트, 생수입니다. 10유로 10센트예요.
-Clément: Tenez. Gardez un ticket pour moi, je dois le faire rembourser. || 여기요. 환급받아야 하니 영수증 한 장 남겨 주세요.
+Clément: Tenez. Gardez-moi un ticket, je dois le faire rembourser. || 여기요. 환급받아야 하니 영수증 한 장 챙겨 주세요.
 Le vendeur: Vous êtes la deuxième personne qui me dit ça aujourd'hui. || 오늘 그 말 하는 분이 두 번째네요.
 Clément: Les contrôles se resserrent partout. Même sur les sandwichs. || 어디서나 감사가 조여지는군요. 샌드위치까지도요.
 Le vendeur: Moi, je ne contrôle rien, je vends du pain. Bon appétit. || 저는 아무것도 통제 안 해요, 빵을 팔 뿐이죠. 맛있게 드세요.
 Clément: Merci, c'est gentil. || 고맙습니다, 친절하시네요.
-> Un enfant fait voler une petite voile blanche sur le bassin. Clément le regarde un moment. || 아이가 연못에서 작은 흰 돛단배를 띄운다. 클레망은 잠시 그것을 바라본다.
 > Un enfant fait voler une petite voile blanche sur le bassin. Clément pense : trois sociétés, trois pavillons, un seul vent qui pousse le bateau, celui qui a fixé le taux à dix-huit pour cent, et qui a dû signer quelque chose, quelque part. || 아이가 연못에서 작은 흰 돛단배를 띄운다. 클레망은 생각한다. 회사 셋, 깃발 셋, 배를 미는 바람은 하나, 요율을 18퍼센트로 정한 사람이다. 그는 어딘가에서 뭔가에 서명했을 것이다.
 Le vendeur: Vous parlez à vos sandwichs ou à moi ? || 샌드위치한테 말하는 겁니까, 저한테 말하는 겁니까?
 Clément: À moi-même. C'est la conversation la plus honnête que je connaisse. || 저 자신한테요. 제가 아는 가장 정직한 대화예요.
@@ -147,7 +146,7 @@ Clément: Je vous raconterai ce que j'aurai trouvé. || 찾은 것을 말씀드�
 Morisse: Ne me raconte rien. Apporte-moi un café, un jour, et tais-toi. || 아무것도 말하지 마. 언제 커피나 한 잔 가져오고 입은 다물어.
 Clément: Un café sans un mot, c'est promis. Bonne nuit, Maurice. || 말 없는 커피 한 잔, 약속합니다. 안녕히 주무세요, 모리스.
 Morisse: Bonne nuit. Éteins la lumière avant de relire, tu verras mieux. || 잘 자. 다시 읽기 전에 불을 꺼, 더 잘 보일 거다.
-Clément: Éteindre pour mieux voir. Il parle comme un vieux livre. || 더 잘 보려고 끈다. 오래된 책처럼 말씀하시네.
+Clément: Éteindre pour mieux voir. Vous parlez comme un vieux livre, Maurice. || 더 잘 보려고 끈다. 오래된 책처럼 말씀하시네요, 모리스.
 
 ## 10. Le pli — 우편물실, 다음 날 아침 8시 40분
 Le préposé: Monsieur Laporte ? Un pli à votre nom, remis en main propre ce matin. || 라포르트 씨? 오늘 아침 직접 전달된 서신이 있습니다.
@@ -177,7 +176,7 @@ un compte numéroté | B2 | 번호 계좌 | 장면 3
 une demande restée sans réponse | B2 | 회신 없이 남은 요청 | 장면 5
 la prescription | C1 | (공소) 시효 | 장면 5
 On ne remarque que ce que l'on nous demande de regarder | C1 | 우리는 보라고 한 것만 알아챈다 | 장면 5
-sous pli | C1 | 봉인한 서신으로 | 장면 7·10
+sous pli | C1 | 봉인한 서신으로 | 장면 7
 précautionneux | B2 | 신중한, 조심스러운 | 장면 7
 se faire pardonner | B2 | 용서를 구하다 | 장면 8
 connaître l'État de l'intérieur | C1 | 국가를 안에서 알다 | 장면 8

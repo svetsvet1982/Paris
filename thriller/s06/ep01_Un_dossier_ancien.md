@@ -66,7 +66,7 @@
 
 ### 장면 3. L'affaire — 국장실, 9시 10분
 
-**Aubry** : Asseyez-vous, Laporte. Vous avez déjeuné ?
+**Aubry** : Asseyez-vous, Laporte. Vous avez pris un petit-déjeuner ?
 
 **Clément** : Un croissant, directrice. C'est suffisant pour entendre une mauvaise nouvelle.
 
@@ -224,7 +224,7 @@
 
 **Garnier** : Alors, plat du jour ou salade ? Moi, je prends le poisson.
 
-**Clément** : Le plat du jour. Le poisson du mardi me semble suspect.
+**Clément** : Le plat du jour. Le poisson du lundi me semble suspect.
 
 **Garnier** : Tu vois des conspirations partout. Sers-toi, je paie les boissons.
 
@@ -280,9 +280,7 @@
 
 ### 장면 10. Le soir — 클레망의 집, 21시
 
-*(Clément pose la baguette sur la table, ouvre son carnet et recopie les trois colonnes.)*
-
-*(Clément recopie les trois colonnes : dix millions huit cent mille euros, une somme assez grosse pour acheter un silence. Le téléphone sonne, c'est Maurice Morisse, l'ancien des archives.)*
+*(Clément pose la baguette sur la table, ouvre son carnet et recopie les trois colonnes : dix millions huit cent mille euros, une somme assez grosse pour acheter un silence. Le téléphone sonne, c'est Maurice Morisse, l'ancien des archives.)*
 
 **Morisse** : Je ne te dérange pas ? J'ai appris que tu rouvrais de vieux cartons.
 
@@ -302,7 +300,7 @@
 
 **Morisse** : Je t'écoute, mais sois bref, mon feuilleton commence.
 
-**Clément** : Le contrat dont je vous parle ne comporte aucune lettre de mission. Cela vous évoque quelque chose ?
+**Clément** : Le contrat dont je vous parle ne comporte aucune lettre de mission. Une telle commission, ça ne tient pas debout. Qu'en pensez-vous ?
 
 **Morisse** : Oui. Que celui qui a payé n'a jamais voulu écrire pourquoi.
 
@@ -548,7 +546,7 @@
 
 **Garnier** : 그래서 오늘의 요리야, 샐러드야? 난 생선으로 할래.
 
-**Clément** : 난 오늘의 요리. 화요일 생선은 수상해.
+**Clément** : 난 오늘의 요리. 월요일 생선은 수상해.
 
 **Garnier** : 넌 어디서나 음모를 보는구나. 먹어, 음료는 내가 낼게.
 
@@ -604,9 +602,7 @@
 
 ### 장면 10. Le soir — 클레망의 집, 21시
 
-*(클레망은 바게트를 식탁에 놓고 수첩을 펴서 세 칸 표를 옮겨 적는다.)*
-
-*(클레망은 세 칸 표를 옮겨 적는다. 1,080만 유로, 침묵 하나를 사기에 충분한 큰돈이다. 전화가 울린다. 기록실의 옛 선배 모리스 모리스다.)*
+*(클레망은 바게트를 식탁에 놓고 수첩을 펴서 세 칸 표를 옮겨 적는다. 1,080만 유로, 침묵 하나를 사기에 충분한 큰돈이다. 전화가 울린다. 기록실의 옛 선배 모리스 모리스다.)*
 
 **Morisse** : 방해되는 건 아니지? 네가 오래된 상자들을 다시 열었다고 들었어.
 
@@ -626,7 +622,7 @@
 
 **Morisse** : 들을게, 하지만 짧게 해. 연속극이 시작하거든.
 
-**Clément** : 제가 말한 계약에는 업무 위임서가 전혀 없어요. 짚이는 게 있으세요?
+**Clément** : 제가 말한 계약에는 업무 위임서가 전혀 없어요. 그런 수수료는 말이 안 되죠. 어떻게 보세요?
 
 **Morisse** : 있지. 돈을 낸 사람이 왜 냈는지 끝내 쓰고 싶어 하지 않았다는 것.
 

@@ -36,13 +36,13 @@
 
 **Clément** : Je vous crois. Je viens au bureau immédiatement.
 
-**Camille** : Prenez le temps de prendre un café, au moins.
+**Camille** : Prenez au moins le temps d'un café.
 
 **Clément** : Je le prendrai en route. Ne montrez ce texte à personne.
 
 **Camille** : Même pas à Garnier ? Il passe souvent à l'étage.
 
-**Clément** : Surtout pas à lui, ni à personne d'autre. Pas aujourd'hui.
+**Clément** : À personne, pas même à lui. Pas aujourd'hui. Ce n'est pas de la méfiance, c'est de la méthode.
 
 **Camille** : D'accord. Je ferme la porte à clé.
 
@@ -70,7 +70,7 @@
 
 **Clément** : Comparaison élégante, mais je ne l'écris pas dans le rapport.
 
-**Camille** : Je sais. Je m'excuse. J'ai un faible pour les métaphores.
+**Camille** : Je sais. Excusez-moi. J'ai un faible pour les métaphores.
 
 **Clément** : Gardez-les pour le café. Ici, nous n'écrivons que ce que nous pouvons prouver.
 
@@ -148,7 +148,7 @@
 
 ### 장면 5. Un déjeuner à emporter — 분석실, 오후 1시
 
-**Camille** : Je descends à la boulangerie. Vous voulez quelque chose ?
+**Camille** : Je descends à la boulangerie chercher un déjeuner à emporter. Vous voulez quelque chose ?
 
 **Clément** : Un sandwich jambon-beurre, s'il vous plaît. Et une bouteille d'eau.
 
@@ -190,21 +190,21 @@
 
 **Camille** : Un doute de quoi, précisément ?
 
-**Clément** : Du moment où le mot « Conseil » est apparu. Il m'a semblé, hier, que la directrice n'était pas surprise.
+**Clément** : Du moment où le mot « Méridien » est apparu. Il m'a semblé que la directrice n'était pas surprise.
 
-**Camille** : Elle ne vous l'a jamais dit, ce nom ?
+**Camille** : Elle ne vous a jamais parlé de ce nom ?
 
-**Clément** : Jamais. Elle l'a prononcé une seule fois, du bout des lèvres.
+**Clément** : Jamais. Mais l'autre soir, j'ai parlé d'un organe de validation, hors de la société. Elle a complété ma phrase, du bout des lèvres.
 
-**Camille** : Quand ?
+**Camille** : Et elle a dit quoi ?
 
-**Clément** : Le jour du tiroir vide. Elle a dit : « Ce n'est pas pour le Conseil. »
+**Clément** : « Un organe qui n'apparaît dans aucun registre. » Je n'avais pas prononcé le mot « registre ».
 
 **Camille** : Alors vous avez tout, sauf la preuve que c'est un lien.
 
 ### 장면 7. L'entretien final — DGSE 국장실, 오후 5시
 
-**Aubry** : Entrez. Camille Roux m'a prévenue que vous aviez un rapport.
+**Aubry** : Entrez. Camille Faure m'a prévenue que vous aviez un rapport.
 
 **Clément** : Oui, directrice. Trois pages. Je commence par les faits.
 
@@ -246,11 +246,11 @@
 
 **Aubry** : Posez-la.
 
-**Clément** : Le jour du tiroir vide, vous avez dit : « Ce n'est pas pour le Conseil. »
+**Clément** : L'autre soir, quand j'ai parlé d'un organe de validation, vous avez dit : « Un organe qui n'apparaît dans aucun registre. »
 
 **Aubry** : Je ne m'en souviens pas.
 
-**Clément** : Moi, si. Je peux vous citer l'heure.
+**Clément** : Moi, si. Je n'avais pas encore prononcé le mot « registre ». Je peux vous citer l'heure.
 
 **Aubry** : Si je l'ai dit, c'était une manière de parler.
 
@@ -290,9 +290,9 @@
 
 **Aubry** : Il sera versé au dossier. Elle sera replacée discrètement, avec un nouveau poste.
 
-**Clément** : Et son frère ?
+**Clément** : Et son père ?
 
-**Aubry** : J'ai obtenu un hôpital. Sous un autre nom.
+**Aubry** : J'ai obtenu une place en clinique de rééducation. Sous un autre nom.
 
 **Clément** : Vous l'aviez refusé. Vous l'avez quand même fait.
 
@@ -386,13 +386,13 @@
 
 **Clément** : 믿어요. 지금 바로 사무실로 가겠습니다.
 
-**Camille** : 적어도 커피는 마시고 오세요.
+**Camille** : 적어도 커피 한 잔 할 시간은 가지세요.
 
 **Clément** : 오는 길에 마실게요. 그 문서는 아무에게도 보여 주지 마세요.
 
 **Camille** : 가르니에에게도요? 자주 이 층에 오시잖아요.
 
-**Clément** : 특히 그에게는 안 돼요, 누구에게도요. 오늘은요.
+**Clément** : 누구에게도요, 그에게도 안 돼요. 오늘은요. 불신이 아니라 방법입니다.
 
 **Camille** : 알겠어요. 문을 잠가 둘게요.
 
@@ -498,7 +498,7 @@
 
 ### 장면 5. Un déjeuner à emporter — 분석실, 오후 1시
 
-**Camille** : 빵집에 내려가요. 필요한 거 있으세요?
+**Camille** : 빵집에 내려가서 포장해 올 점심을 사 올게요. 필요한 거 있으세요?
 
 **Clément** : 햄버터 샌드위치와 물 한 병 부탁해요.
 
@@ -540,21 +540,21 @@
 
 **Camille** : 정확히 무엇에 대한 의심이죠?
 
-**Clément** : "르 콩세유"라는 말이 나온 순간에 대해서요. 어제 국장님이 놀라지 않은 것처럼 보였어요.
+**Clément** : "메리디언"이라는 말이 나온 순간에 대해서요. 국장님이 놀라지 않은 것처럼 보였어요.
 
 **Camille** : 국장님이 그 이름을 말한 적은 없나요?
 
-**Clément** : 한 번도요. 딱 한 번 입술 끝으로 겨우 발음했을 뿐이에요.
+**Clément** : 한 번도요. 하지만 일전에 제가 회사 밖의 승인 기구 얘기를 했을 때 국장님이 입술 끝으로 제 문장을 마저 채우셨어요.
 
-**Camille** : 언제요?
+**Camille** : 뭐라고 하셨는데요?
 
-**Clément** : 서랍이 비었던 날이에요. "르 콩세유 때문이 아닙니다"라고 하셨죠.
+**Clément** : "어떤 등기부에도 나타나지 않는 기구요." 저는 "등기부"라는 말을 한 적이 없었어요.
 
 **Camille** : 그럼 연결이라는 증거만 빼고 다 가지신 거네요.
 
 ### 장면 7. L'entretien final — DGSE 국장실, 오후 5시
 
-**Aubry** : 들어오세요. 카미유 루가 보고서가 있다고 알려 줬어요.
+**Aubry** : 들어오세요. 카미유 포르가 보고서가 있다고 알려 줬어요.
 
 **Clément** : 네, 국장님. 세 쪽입니다. 사실부터 말씀드리겠습니다.
 
@@ -596,11 +596,11 @@
 
 **Aubry** : 하세요.
 
-**Clément** : 서랍이 비었던 날 "르 콩세유 때문이 아닙니다"라고 하셨습니다.
+**Clément** : 일전에 제가 승인 기구 얘기를 했을 때 "어떤 등기부에도 나타나지 않는 기구요"라고 하셨습니다.
 
 **Aubry** : 기억나지 않아요.
 
-**Clément** : 저는 기억합니다. 시간까지 인용할 수 있어요.
+**Clément** : 저는 기억합니다. 저는 아직 "등기부"라는 말을 꺼내지 않았어요. 시간까지 인용할 수 있습니다.
 
 **Aubry** : 제가 그랬다면 그냥 하는 말이었겠죠.
 
@@ -640,9 +640,9 @@
 
 **Aubry** : 기록에 편철됩니다. 그녀는 조용히 새 직책으로 재배치될 겁니다.
 
-**Clément** : 오빠는요?
+**Clément** : 그녀의 아버지는요?
 
-**Aubry** : 병원을 구했어요. 다른 이름으로요.
+**Aubry** : 재활 병원에 자리를 구했어요. 다른 이름으로요.
 
 **Clément** : 거절하셨는데, 결국 해 주셨군요.
 

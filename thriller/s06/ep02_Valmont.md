@@ -56,7 +56,7 @@
 
 **Garnier** : D'accord. Que cherches-tu ?
 
-**Clément** : La structure. Qui doit quoi à qui, et à quel moment.
+**Clément** : L'architecture du contrat : qui doit quoi à qui, et à quel moment.
 
 **Garnier** : L'article premier, c'est l'objet : la fourniture des équipements.
 
@@ -138,9 +138,9 @@
 
 **Clément** : Un peu des deux. Disons un lecteur patient de vieux documents.
 
-**Dufresne** : Un métier d'avenir, c'est ce que l'on dit.
+**Dufresne** : Un métier d'avenir, c'est ce que l'on dit des vieux papiers.
 
-**Clément** : On le dit surtout à ceux qui n'en ont pas.
+**Clément** : On le dit surtout à ceux qui n'ont pas d'autre métier.
 
 **Dufresne** : Vous avez de l'humour. Cela change des études que je reçois.
 
@@ -170,7 +170,7 @@
 
 **Clément** : Je n'ai rien dit de tel. Je parle en général.
 
-**Dufresne** : Je préfère. Valmont n'a jamais eu de contentieux sur ce plan.
+**Dufresne** : Je préfère. Nos contrats ont toujours été conformes : Valmont n'a jamais eu de contentieux.
 
 **Clément** : Je me suis penché sur un contrat de transmission, il y a une douzaine d'années.
 
@@ -178,7 +178,7 @@
 
 **Clément** : Le contrat du quatorze mars, soixante millions.
 
-**Dufresne** : Mmm. Un très beau dossier. Parfaitement régulier.
+**Dufresne** : Mmm. Un très beau dossier. Parfaitement régulier, parfaitement conforme.
 
 **Clément** : Rien d'inhabituel dans sa conclusion ?
 
@@ -190,11 +190,11 @@
 
 **Clément** : J'ai lu l'article neuf avec attention. Il autorise le recours à des intermédiaires.
 
-**Dufresne** : C'est un article banal. Il figure dans la plupart de nos accords.
+**Dufresne** : C'est un article banal et conforme à nos usages. Il figure dans la plupart de nos accords.
 
 **Clément** : Banal, mais bref. Il ne précise ni taux, ni plafond.
 
-**Dufresne** : Ce sont des questions commerciales, qui se règlent à part.
+**Dufresne** : Ce sont des questions commerciales, conformes à la pratique, qui se règlent à part.
 
 **Clément** : À part, dans quel document ?
 
@@ -268,7 +268,7 @@
 
 **Clément** : Justement. On apprend beaucoup de ce qui n'a pas été dit.
 
-**Dufresne** : Prenez garde à ne pas apprendre trop, monsieur Laporte.
+**Dufresne** : Prenez garde à ne pas trop apprendre, monsieur Laporte.
 
 **Clément** : Est-ce un conseil ou une mise en garde ?
 
@@ -320,7 +320,7 @@
 | 8 | sous vos airs de | C1 | ~같은 겉모습 뒤에 | 장면 8 |
 | 9 | à ma connaissance | B2 | 내가 아는 한 | 장면 9 |
 | 10 | à part | B1 | 따로, 별도로 | 장면 7 |
-| 11 | le droit propre, sans reproche | C1 | 흠잡을 데 없는 법 (자기방어 수사) | 장면 5 |
+| 11 | du droit sans reproche | C1 | 흠잡을 데 없는 법 (자기방어 수사) | 장면 5 |
 | 12 | se pencher sur | B2 | ~을 들여다보다·연구하다 | 장면 6 |
 | 13 | conforme aux procédures en vigueur | B2 | 현행 절차에 부합하는 | 장면 6 |
 | 14 | Le silence est un produit de luxe | C1 | 침묵은 사치품이다 (비유) | 장면 7 |
@@ -375,7 +375,7 @@
 
 **Garnier** : 알았어. 뭘 찾는데?
 
-**Clément** : 구조야. 누가 누구에게 무엇을, 언제 줘야 하는지.
+**Clément** : 계약의 구조 말이야. 누가 누구에게 무엇을, 언제 줘야 하는지.
 
 **Garnier** : 제1조는 목적이네. 장비 공급.
 
@@ -457,9 +457,9 @@
 
 **Clément** : 두 가지를 조금씩요. 오래된 문서를 끈기 있게 읽는 독자라고 해 두죠.
 
-**Dufresne** : 미래가 있는 직업이라고들 하죠.
+**Dufresne** : 오래된 문서 읽는 일을 두고 미래가 있는 직업이라고들 하죠.
 
-**Clément** : 직업이 없는 사람들에게 주로 하는 말이지요.
+**Clément** : 달리 직업이 없는 사람들에게 주로 하는 말이지요.
 
 **Dufresne** : 유머가 있으시군요. 제가 받는 연구서들과는 다르네요.
 
@@ -489,7 +489,7 @@
 
 **Clément** : 그런 말은 하지 않았습니다. 일반론입니다.
 
-**Dufresne** : 그게 좋군요. 발몽은 그런 면에서 분쟁이 한 번도 없었습니다.
+**Dufresne** : 그게 좋군요. 우리 계약은 늘 부합했고, 발몽은 분쟁이 한 번도 없었습니다.
 
 **Clément** : 12년쯤 전의 통신 장비 계약을 들여다봤습니다.
 
@@ -497,7 +497,7 @@
 
 **Clément** : 3월 14일자 계약, 6천만 유로짜리입니다.
 
-**Dufresne** : 음. 아주 훌륭한 건입니다. 완전히 정상적이었죠.
+**Dufresne** : 음. 아주 훌륭한 건입니다. 완전히 정상적이고 완전히 부합했죠.
 
 **Clément** : 체결 과정에 특이한 점은 없었습니까?
 
@@ -509,11 +509,11 @@
 
 **Clément** : 제9조를 주의 깊게 읽었습니다. 중개인 이용을 허용하더군요.
 
-**Dufresne** : 평범한 조항입니다. 우리 협정 대부분에 들어 있죠.
+**Dufresne** : 평범하고 관행에 부합하는 조항입니다. 우리 협정 대부분에 들어 있죠.
 
 **Clément** : 평범하지만 짧습니다. 요율도 상한도 명시하지 않아요.
 
-**Dufresne** : 그건 상업적인 문제라서 따로 정리됩니다.
+**Dufresne** : 그건 관행에 부합하는 상업적 문제라서 따로 정리됩니다.
 
 **Clément** : 따로라면, 어떤 문서에서요?
 
@@ -549,7 +549,7 @@
 
 **Dufresne** : 어떤 것들은 맛을 숨긴다는 암시입니까?
 
-**Clément** : 그저 "적법·부합"이라는 말을 처음부터 다섯 번이나 되풀이하신다는 걸 지적할 뿐입니다.
+**Clément** : 그저 "부합한다"는 말을 처음부터 다섯 번이나 되풀이하신다는 걸 지적할 뿐입니다.
 
 **Dufresne** : 세어 보셨습니까?
 
@@ -559,7 +559,7 @@
 
 **Clément** : 아니죠. 하지만 다른 곳을 찾지 말라고 되풀이될 때도 있습니다.
 
-**Dufresne** : 교수 같은 인상 뒤에 불안한 사람을 숨기고 계시군요, 라포르트 씨.
+**Dufresne** : 교수 같은 겉모습 아래, 사람을 불안하게 하는 분이시군요, 라포르트 씨.
 
 **Clément** : 그런 인상을 드렸다면 사과드립니다.
 
@@ -597,7 +597,7 @@
 
 *(뒤프렌은 클레망과 악수하고 검은 승용차에 오른다.)*
 
-*(클레망은 "적법" 다섯 번, 제9조, 제12조를 머릿속에 적는다. 뒤프렌은 "수수료"라는 말을 단 한 번도 하지 않았다.)*
+*(클레망은 "부합" 다섯 번, 제9조, 제12조를 머릿속에 적는다. 뒤프렌은 "수수료"라는 말을 단 한 번도 하지 않았다.)*
 
 *(전화가 진동한다. 가르니에다.)*
 

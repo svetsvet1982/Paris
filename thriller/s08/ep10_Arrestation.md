@@ -174,7 +174,7 @@
 
 ### 장면 6. Un compagnon de cellule — 구금실, 오후 네 시
 
-**Moussa** : Tiens, un blanc. On ne m'avait pas prévenu qu'on m'envoyait de la compagnie.
+**Moussa** : Tiens, un étranger. On ne m'avait pas prévenu qu'on m'envoyait de la compagnie.
 
 **Clément** : Bonjour, monsieur. Je ne veux pas vous déranger.
 
@@ -312,15 +312,15 @@
 
 **Moussa** : Tous les jours. Elle me regarde et elle ne dit rien. Cela vaut tous les consuls du monde.
 
-**Commandant** : Monsieur Laporte, on vous attend dans le bureau du fond.
+**Gardien** : Monsieur Laporte, on vous attend dans le bureau du fond.
 
 **Clément** : Le consulat est-il informé ? Mme Perrin sera-t-elle présente ?
 
-**Commandant** : Demain. Ce soir, il s'agit simplement de faire connaissance.
+**Gardien** : Pas ce soir. Il s'agit simplement de faire connaissance.
 
 **Clément** : Dans ce cas, je préfère attendre mon consul.
 
-**Commandant** : Comme vous voudrez. Le commandant n'est pas pressé. Dormez bien.
+**Gardien** : Comme vous voudrez. Le commandant n'est pas pressé. Dormez bien.
 
 ---
 
@@ -334,7 +334,7 @@
 | 4 | opposer une résistance | C1 | 저항하다 | 장면 3 |
 | 5 | Nous sommes quittes. | B2 | 피장파장이다, 서로 빚진 것 없다 | 장면 3 |
 | 6 | l'inventaire | B2 | 소지품·물품 목록 | 장면 4 |
-| 7 | consigner par écrit | C1 | 서면으로 기록해 두다 | 장면 2·4 |
+| 7 | consigner | C1 | (조서·목록에) 기록해 두다 | 장면 2 |
 | 8 | être de passage | B1 | 잠시 들른 상태이다 | 장면 6 |
 | 9 | Les murs ont des oreilles. | B2 | 벽에도 귀가 있다 (말조심) | 장면 6 |
 | 10 | offrir une version | C1 | (묻지 않은) 설명을 먼저 내놓다 | 장면 8 |
@@ -509,7 +509,7 @@
 
 ### 장면 6. Un compagnon de cellule — 구금실, 오후 네 시
 
-**Moussa** : 어이쿠, 하얀 얼굴이네. 말동무 보낸다는 얘기는 못 들었는데.
+**Moussa** : 어라, 외국분이네. 말동무 보낸다는 얘기는 못 들었는데요.
 
 **Clément** : 안녕하세요. 방해하고 싶지 않습니다.
 
@@ -559,15 +559,15 @@
 
 **Clément** : 시계가 없으면 남는 건 그것뿐이니까요.
 
-**Moussa** : 직업이 뭐요? 은행원? 외교관?
+**Moussa** : 직업이 뭐예요? 은행원? 외교관?
 
 **Clément** : 컨설턴트입니다. 계약서를 읽고 값어치를 말해 주죠.
 
-**Moussa** : 그럼 위험한 사람이군. 계약서는 총보다 확실하게 사람을 죽일 수도 있어요.
+**Moussa** : 그럼 위험한 분이네요. 계약서는 총보다 확실하게 사람을 죽일 수도 있어요.
 
 **Clément** : 누가 서명하느냐에 달렸지요.
 
-**Moussa** : 그리고 누가 읽느냐에도요. 밥 식겠소, 어서 드세요.
+**Moussa** : 그리고 누가 읽느냐에도요. 밥 식어요, 어서 드세요.
 
 ### 장면 8. Ne rien offrir — 구금실, 밤 아홉 시
 
@@ -579,7 +579,7 @@
 
 **Clément** : 저에게는 규칙이 하나 있습니다. 아무도 청하지 않은 설명은 먼저 내놓지 않는다는 것입니다.
 
-**Moussa** : 좋은 규칙이오. 하지만 밤이 되면 누구나 설명을 내놓고 싶어 하지. 침묵이 무겁거든요.
+**Moussa** : 좋은 규칙이에요. 하지만 밤이 되면 누구나 설명을 내놓고 싶어 하죠. 침묵이 무거우니까요.
 
 **Clément** : 그럼 뭔가를 외우겠습니다. 시나 기차역 목록이나 구구단 같은 것을요.
 
@@ -587,7 +587,7 @@
 
 **Clément** : 파리에서 리옹 가는 선의 역들요. 믈룅, 몽트로, 상스, 라로슈, 토네르…
 
-**Moussa** : 별난 사람이네. 나는 시장 가격을 외웁니다. 수수 한 자루, 쌀 한 자루, 소금 한 자루.
+**Moussa** : 별난 분이네요. 저는 시장 가격을 외워요. 수수 한 자루, 쌀 한 자루, 소금 한 자루.
 
 **Clément** : 사람마다 자기 전례가 있는 법이지요.
 
@@ -595,7 +595,7 @@
 
 **Clément** : 모르겠습니다. 그들이 무엇을 알고 싶어 하는지, 무엇을 모르는 척할 수 있는지에 달렸지요.
 
-**Moussa** : 여기선 그게 그거요. 잘 자요, 컨설턴트 양반.
+**Moussa** : 여기선 그게 그거예요. 잘 자요, 컨설턴트 양반.
 
 ### 장면 9. Le parloir — 면회실, 다음 날 아침 아홉 시
 
@@ -629,30 +629,30 @@
 
 **Clément** : 돌아오셨네요, 무사. 오늘 아침 데려가셨는데요.
 
-**Moussa** : 오 분짜리 심리였소. 판사가 수표를 후회하느냐고 묻더군. 이웃이 더 후회된다고 했지.
+**Moussa** : 오 분짜리 심리였어요. 판사가 수표를 후회하느냐고 묻더군요. 이웃이 더 후회된다고 했죠.
 
 **Clément** : 그래서요?
 
-**Moussa** : 코웃음을 치고 다시 여기로 보냈소. 생각해 보겠다는 판사식 표현이지.
+**Moussa** : 코웃음을 치고 다시 여기로 보내더군요. 생각해 보겠다는 판사식 표현이죠.
 
 **Clément** : 인내심이 하나의 예술이군요.
 
-**Moussa** : 아니오, 교양 있게 지친 거지. 당신은 영사님이 왔소? 
+**Moussa** : 아뇨, 교양 있게 지친 거죠. 당신은요, 영사님은 왔어요?
 
 **Clément** : 오늘 아침에 왔습니다. 다시 올 겁니다.
 
-**Moussa** : 운이 좋구려. 내 영사는 누이인데 채소를 팔지.
+**Moussa** : 운이 좋네요. 제 영사는 누이인데, 채소를 팔아요.
 
 **Clément** : 면회를 옵니까?
 
-**Moussa** : 매일 오지. 나를 보고 아무 말도 안 해요. 세상 모든 영사보다 낫지.
+**Moussa** : 매일 와요. 저를 보고 아무 말도 안 하죠. 세상 모든 영사보다 낫습니다.
 
-**Commandant** : 라포르트 씨, 안쪽 사무실에서 기다리십니다.
+**Gardien** : 라포르트 씨, 안쪽 사무실에서 기다리십니다.
 
 **Clément** : 영사관에 통보되었습니까? 페랭 부영사가 입회합니까?
 
-**Commandant** : 내일입니다. 오늘 저녁은 그저 인사를 나누는 자리입니다.
+**Gardien** : 오늘 저녁은 아닙니다. 그저 인사를 나누는 자리입니다.
 
 **Clément** : 그렇다면 영사를 기다리는 쪽을 택하겠습니다.
 
-**Commandant** : 원하는 대로 하십시오. 사령관님은 서두르지 않으십니다. 편히 주무시길.
+**Gardien** : 원하시는 대로 하십시오. 사령관님은 서두르지 않으십니다. 편히 주무시길.

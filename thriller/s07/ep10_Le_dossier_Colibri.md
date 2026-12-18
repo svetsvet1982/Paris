@@ -26,9 +26,9 @@
 
 **Clément** : Merci. Et le courrier de la journée ?
 
-**Gardien** : Trois enveloppes sur votre bureau, et un colis que je n'ai pas signé.
+**Gardien** : Trois enveloppes sur votre bureau, et un colis sans signature.
 
-**Clément** : Un colis non signé ? De qui ?
+**Clément** : Sans signature ? De qui vient-il ?
 
 **Gardien** : Un livreur, sans nom. Je l'ai laissé dans le coffre, par précaution.
 
@@ -48,7 +48,7 @@
 
 ### 장면 2. Le tableau — 클레망의 사무실
 
-**Clément** : Je vous ai fait monter parce que vous avez des yeux neufs. Asseyez-vous.
+**Clément** : Je vous ai fait monter parce qu'il me faut des yeux neufs. Asseyez-vous.
 
 **Analyste** : Merci. Je n'ai pas l'habitude d'être convoquée à dix-neuf heures.
 
@@ -210,7 +210,7 @@
 
 **Samir** : Je savais que je te trouverais ici. La lumière se voit depuis la rue.
 
-**Clément** : Tu rentres tard toi aussi, Samir.
+**Clément** : Tu rentres tard toi aussi, Samir. Tiens, je te tutoie : après ces semaines, le « vous » ne sert plus à rien.
 
 **Samir** : J'avais un rendez-vous avec Colibri, il y a une heure. Un contact bref.
 
@@ -252,7 +252,7 @@
 
 **Samir** : Tu me soupçonnes d'en avoir gardé ?
 
-**Clément** : Je soupçonne seulement qu'un seul canal, c'est un canal de trop.
+**Clément** : Je dis seulement qu'un canal unique, c'est un point faible.
 
 **Samir** : C'est moi qui ai conçu ce canal. Pour te protéger.
 
@@ -300,6 +300,8 @@
 
 **Gardien** : Voilà. Il ne pèse presque rien.
 
+*(Clément déchire l'enveloppe et parcourt la feuille pliée.)*
+
 **Clément** : C'est ce que je craignais : une enveloppe, et un tableau déjà fait.
 
 **Gardien** : Je vous laisse, monsieur. Courage.
@@ -316,15 +318,15 @@
 | 4 | une provenance indépendante | B2 | 출처 | 장면 5 |
 | 5 | ça se gâte | B2 | 상황이 나빠지다 | 장면 2 |
 | 6 | sans encombre | B2 | 문제없이 | 장면 3 |
-| 7 | une rupture nette | C1 | 뚜렷한 단절이지 서서히 어긋난 것이 아니다 | 장면 3 |
+| 7 | une rupture nette | C1 | 뚜렷한 단절 (서서히 어긋난 것이 아님) | 장면 3 |
 | 8 | commande à emporter | A2 | 포장 주문 | 장면 4 |
 | 9 | sans olives, comme d'habitude | A2 | 평소처럼 올리브 빼고 | 장면 4 |
 | 10 | gardez la monnaie | A2 | 잔돈은 가지세요 | 장면 6 |
 | 11 | Je n'y manquerai pas | B2 | 꼭 그러겠습니다 | 장면 6 |
-| 12 | un canal de trop | B2 | 지나치게 많은 (하나뿐인) 통로, 필요 이상 | 장면 8 |
+| 12 | un point faible | B1 | 약점 | 장면 8 |
 | 13 | La confiance se mesure | C1 | 신뢰는 재는 것이지 요구하는 것이 아니다 | 장면 8 |
 | 14 | Je m'en doutais | B1 | 짐작은 했다 | 장면 7 |
-| 15 | rassurer | B2 | 안심시키다 | 장면 7 |
+| 15 | rassurer | B1 | 안심시키다 | 장면 7 |
 
 ---
 
@@ -342,9 +344,9 @@
 
 **Clément** : 고맙습니다. 오늘 우편물은요?
 
-**Gardien** : 책상 위에 봉투 세 통이 있고, 제가 서명하지 않은 소포 하나가 있습니다.
+**Gardien** : 책상 위에 봉투 세 통이 있고, 서명 없는 소포 하나가 있습니다.
 
-**Clément** : 서명하지 않은 소포요? 누구한테서요?
+**Clément** : 서명이 없다고요? 누가 보낸 겁니까?
 
 **Gardien** : 이름 모를 배달원입니다. 조심하느라 금고에 넣어 두었습니다.
 
@@ -364,7 +366,7 @@
 
 ### 장면 2. Le tableau — 클레망의 사무실
 
-**Clément** : 새로운 눈을 가졌다고 생각해서 올라오시라 했습니다. 앉으세요.
+**Clément** : 신선한 눈이 필요해서 올라오시라 했습니다. 앉으세요.
 
 **Analyste** : 고맙습니다. 저녁 7시에 호출받는 데는 익숙하지 않네요.
 
@@ -390,7 +392,7 @@
 
 **Clément** : 네 번째, 검문에서 되돌아가는 운전기사. 확인은요?
 
-**Analyste** : 예고대로 되돌아갔습니다. 넷 중 넷이네요. 거의 너무 좋습니다.
+**Analyste** : 예고대로 되돌아갔습니다. 넷 중 넷이네요. 너무 잘 맞아서 오히려 이상할 정도예요.
 
 **Clément** : 저보다 먼저 말씀하셨군요. 다섯 번째로 넘어가죠, 거기서부터 어긋납니다.
 
@@ -408,7 +410,7 @@
 
 **Clément** : 그날 밤 바다는 비어 있었습니다. 차이: 전면적.
 
-**Analyste** : 8번은 세관 정보원, 9번은 매수된 통관업자입니다.
+**Analyste** : 8번은 세관 정보원, 9번은 매수됐다는 통관업자입니다.
 
 **Clément** : 정보원은 전부 부인하고, 통관업자는 20년 깨끗한 경력에 변호사까지 있습니다.
 
@@ -526,7 +528,7 @@
 
 **Samir** : 여기 있을 줄 알았어. 불빛이 길에서도 보이더군.
 
-**Clément** : 너도 늦게 들어가는구나, 사미르.
+**Clément** : 너도 늦게 들어가는구나, 사미르. 말 놓을게. 이 몇 주를 보내고 나니 존댓말은 더는 쓸모가 없어.
 
 **Samir** : 한 시간 전에 콜리브리와 약속이 있었어. 짧은 접촉이었지.
 
@@ -568,7 +570,7 @@
 
 **Samir** : 내가 일부를 숨겼다고 의심하는 거야?
 
-**Clément** : 통로가 하나뿐이라는 게 너무 위험하다고 의심할 뿐이야.
+**Clément** : 통로가 하나뿐이면 그게 약점이라고 말했을 뿐이야.
 
 **Samir** : 그 통로는 내가 설계했어. 너를 보호하려고.
 
@@ -615,6 +617,8 @@
 **Clément** : 자기 전 마지막 놀라움이죠. 탁자 위에 놓아 주세요.
 
 **Gardien** : 여기 있습니다. 거의 무게가 안 나갑니다.
+
+*(클레망이 봉투를 뜯고 접힌 종이를 훑어본다.)*
 
 **Clément** : 우려한 대로군요. 봉투 하나, 그리고 이미 만들어진 표.
 

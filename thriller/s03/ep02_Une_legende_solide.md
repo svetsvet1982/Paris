@@ -26,21 +26,21 @@
 
 **Mercier** : Par ce qui est vrai. Une légende solide a trois couches.
 
-**Clément** : D'accord.
+**Clément** : Trois couches, comme un mille-feuille ?
 
-**Mercier** : Première couche : l'état civil, c'est-à-dire le nom, la date et le lieu de naissance.
+**Mercier** : Si vous voulez. Première couche : l'état civil, c'est-à-dire le nom, la date et le lieu de naissance.
 
-**Clément** : Et ensuite ?
+**Clément** : Ce qui figure sur un passeport, en somme.
 
 **Mercier** : Deuxième couche : la vie, c'est-à-dire les études, les métiers, la famille.
 
-**Clément** : Précisément ?
+**Clément** : Ce qu'on trouverait dans un dossier d'enquête.
 
 **Mercier** : Troisième couche : les habitudes. C'est elle qui fait tomber les agents.
 
 **Lucie** : Pourquoi les habitudes ? On ne les vérifie pas dans un registre.
 
-**Mercier** : Justement. On les vérifie en vous regardant vivre. Un maçon n'a pas des mains de pianiste.
+**Mercier** : Justement. On les vérifie en vous regardant vivre. Un maçon n'a pas de mains de pianiste.
 
 **Clément** : Donc il faut choisir une vie proche de la sienne.
 
@@ -70,9 +70,9 @@
 
 **Mercier** : Oui, pour que vous vous retourniez quand on vous appelle.
 
-**Clément** : Alors ce sera Julien, Julien Marchand.
+**Clément** : Alors ce sera Hugo, Hugo Carpentier.
 
-**Mercier** : Marchand ? Un nom courant. Bon choix. Quel métier ?
+**Mercier** : Carpentier ? Un nom courant. Bon choix. Quel métier ?
 
 **Clément** : Responsable logistique dans une entreprise de transport, près de Rouen.
 
@@ -90,11 +90,11 @@
 
 **Mercier** : Les binômes. Laporte avec Brandt. Pas de commentaires.
 
-**Lucie** : Ravie de vous retrouver, monsieur Marchand, pardon, bientôt.
+**Lucie** : Ravie de vous retrouver, monsieur Carpentier. Enfin, vous le serez dans une minute.
 
 **Clément** : Vous avez déjà trouvé mon nom ? Vous avez de bons yeux.
 
-**Lucie** : Vous avez écrit sur la fiche, et elle était à l'envers sur la table.
+**Lucie** : Vous avez écrit sur la fiche, et je l'ai lue à l'envers, sur la table.
 
 **Clément** : Première erreur de ma carrière de menteur. Je note.
 
@@ -114,7 +114,7 @@
 
 **Clément** : Je commence ?
 
-**Lucie** : Non, je commence. Asseyez-vous droit, monsieur Marchand.
+**Lucie** : Non, je commence. Asseyez-vous droit, monsieur Carpentier.
 
 **Clément** : À vos ordres, madame Ferrier.
 
@@ -122,7 +122,7 @@
 
 **Lucie** : Votre nom complet, s'il vous plaît.
 
-**Clément** : Julien Marchand, né à Caen, le onze septembre.
+**Clément** : Hugo Carpentier, né à Caen, le onze septembre.
 
 **Lucie** : Et votre âge ?
 
@@ -132,7 +132,7 @@
 
 *(Clément ne répond pas tout de suite. Un silence passe.)*
 
-**Clément** : Et ensuite ?
+**Clément** : Un instant, je fais le calcul.
 
 **Lucie** : Vous avez hésité. Un homme qui a trente-six ans ne compte pas sur ses doigts.
 
@@ -158,13 +158,13 @@
 
 **Lucie** : À Lille, dans le quartier de Wazemmes, au troisième étage.
 
-**Clément** : Au troisième étage ? Vous dites trois, mais en France, le rez-de-chaussée n'est pas le premier.
+**Clément** : Au troisième étage ? Ici, le rez-de-chaussée ne compte pas comme un étage, n'est-ce pas ?
 
-**Lucie** : Je sais. Au troisième, c'est-à-dire quatre étages en comptant le rez-de-chaussée.
+**Lucie** : Exact. Au troisième, donc au quatrième niveau en comptant le rez-de-chaussée.
 
 **Clément** : Bien. Vous prenez les transports pour aller travailler ?
 
-**Lucie** : Le métro, la ligne un, jusqu'à la gare Lille-Flandres.
+**Lucie** : Le métro, la ligne un, depuis la station Wazemmes.
 
 **Clément** : Vous descendez à quelle station, précisément ?
 
@@ -188,17 +188,17 @@
 
 **Mercier** : Je me suis approché de vous deux. Je vous écoute depuis dix minutes.
 
-**Lucie** : Et alors ?
+**Lucie** : Depuis dix minutes ? Je ne vous ai pas vu bouger.
 
-**Mercier** : Marchand, votre mère « travaillait » dans une boulangerie, mais Ferrier a trouvé la faille.
+**Mercier** : Précisément. Carpentier, votre mère « travaillait » dans une boulangerie, mais Ferrier a trouvé la faille.
 
 **Clément** : Une simple faute de temps verbal.
 
 **Mercier** : Il n'y a pas de faute simple. Un enquêteur y verrait une porte ouverte.
 
-**Clément** : Précisément ?
+**Clément** : Une porte ouverte sur quoi ?
 
-**Mercier** : Ferrier, vous avez inventé une sœur nommée Hélène. Pourquoi ?
+**Mercier** : Sur tout le reste : boulangerie fermée, vendue, faillite ? Ferrier, vous avez inventé une sœur nommée Hélène. Pourquoi ?
 
 **Lucie** : Parce qu'il m'a pris au dépourvu. Je n'avais pas prévu cette question.
 
@@ -288,7 +288,7 @@
 
 **Lucie** : C'est encore plus grave. Je ne dois pas suivre. Je dois me tenir.
 
-**Clément** : Dans ma tête, j'ai rattrapé le coup avec la mutation.
+**Clément** : Au moins, j'ai rattrapé le coup avec la mutation.
 
 **Lucie** : Oui. Merci. Mais Mercier le saura.
 
@@ -314,13 +314,13 @@
 
 *(Quelqu'un frappe à la porte de Clément. Il est cinq heures.)*
 
-**Mercier** : Debout, Marchand. Il est cinq heures.
+**Mercier** : Debout, Carpentier. Il est cinq heures.
 
 **Clément** : Pardon ? Je dormais encore...
 
 **Mercier** : Nom, date de naissance, adresse. Maintenant.
 
-**Clément** : Julien Marchand, né le onze septembre 1989 à Caen. J'habite à Mont-Saint-Aignan.
+**Clément** : Hugo Carpentier, né le onze septembre 1989 à Caen. J'habite à Mont-Saint-Aignan.
 
 **Mercier** : Votre mère, la boulangerie ?
 
@@ -328,9 +328,9 @@
 
 **Mercier** : Vous avez corrigé le temps verbal. C'est bien. Votre café préféré ?
 
-**Clément** : Un noir, sans sucre. Je bois mal le thé.
+**Clément** : Un noir, sans sucre. Je n'aime pas le thé.
 
-**Mercier** : Hier, vous avez commandé un vin blanc au restaurant. Et ce matin, c'est du café noir.
+**Mercier** : Hier, au restaurant, on vous a servi un vin blanc. Et ce matin, c'est du café noir.
 
 **Clément** : Le vin était pour le déjeuner. Le café est pour le matin.
 
@@ -385,15 +385,15 @@
 
 **Mercier** : 사실인 것부터요. 탄탄한 가공 신분에는 세 개의 층이 있습니다.
 
-**Clément** : 알겠습니다.
+**Clément** : 세 층이라니, 밀푀유 같군요?
 
 **Mercier** : 첫째 층은 신상 정보, 즉 이름과 생년월일, 출생지입니다.
 
-**Clément** : 그다음은요?
+**Clément** : 여권에 적히는 내용인 셈이군요.
 
 **Mercier** : 둘째 층은 삶입니다. 학업, 직업, 가족이죠.
 
-**Clément** : 정확히요?
+**Clément** : 수사 기록에서 찾을 수 있는 내용이고요.
 
 **Mercier** : 셋째 층은 습관입니다. 요원을 무너뜨리는 건 바로 이 층이죠.
 
@@ -429,9 +429,9 @@
 
 **Mercier** : 네, 누가 부를 때 자연스럽게 돌아볼 수 있도록요.
 
-**Clément** : 그럼 쥘리앵으로 하겠습니다, 쥘리앵 마르샹.
+**Clément** : 그럼 위고로 하겠습니다, 위고 카르팡티에.
 
-**Mercier** : 마르샹? 흔한 성이군요. 좋은 선택입니다. 직업은요?
+**Mercier** : 카르팡티에? 흔한 성이군요. 좋은 선택입니다. 직업은요?
 
 **Clément** : 루앙 근처 운송 회사의 물류 담당자입니다.
 
@@ -449,11 +449,11 @@
 
 **Mercier** : 짝을 발표합니다. 라포르트는 브란트와. 말은 하지 마세요.
 
-**Lucie** : 다시 뵙게 되어 반가워요, 마르샹 씨, 아니, 곧 그렇게 부르겠네요.
+**Lucie** : 다시 뵙게 되어 반가워요, 카르팡티에 씨. 아, 곧 그렇게 되실 거예요.
 
 **Clément** : 벌써 제 가명을 아셨어요? 눈이 좋으시네요.
 
-**Lucie** : 카드에 쓰셨고, 그게 책상 위에 거꾸로 놓여 있었어요.
+**Lucie** : 카드에 쓰셨고, 저는 책상 위에서 그걸 거꾸로 읽었어요.
 
 **Clément** : 거짓말쟁이 경력의 첫 실수군요. 적어 두죠.
 
@@ -473,7 +473,7 @@
 
 **Clément** : 제가 먼저 할까요?
 
-**Lucie** : 아니요, 제가 먼저요. 똑바로 앉으세요, 마르샹 씨.
+**Lucie** : 아니요, 제가 먼저요. 똑바로 앉으세요, 카르팡티에 씨.
 
 **Clément** : 알겠습니다, 페리에 씨.
 
@@ -481,7 +481,7 @@
 
 **Lucie** : 성함 전체를 말씀해 주세요.
 
-**Clément** : 쥘리앵 마르샹, 9월 11일 캉 출생입니다.
+**Clément** : 위고 카르팡티에, 9월 11일 캉 출생입니다.
 
 **Lucie** : 나이는요?
 
@@ -491,7 +491,7 @@
 
 *(클레망이 바로 대답하지 못한다. 잠깐 정적이 흐른다.)*
 
-**Clément** : 그다음은요?
+**Clément** : 잠깐만요, 계산 중입니다.
 
 **Lucie** : 망설이셨네요. 서른여섯 살 남자는 손가락으로 세지 않아요.
 
@@ -515,15 +515,15 @@
 
 **Clément** : 이제 제가 맡겠습니다. 페리에 씨, 정확히 어디 사십니까?
 
-**Lucie** : 릴의 바젬 동네, 4층에 삽니다.
+**Lucie** : 릴의 바젬 동네, 프랑스식 3층(한국식 4층)에 삽니다.
 
-**Clément** : 3층이라고요? 세 번째라고 하시지만, 프랑스에서 1층은 첫 층으로 세지 않죠.
+**Clément** : 프랑스식 3층이라고요? 여기서는 1층(rez-de-chaussée)을 층수로 세지 않죠, 그렇죠?
 
-**Lucie** : 알아요. 3층이라는 건 1층까지 세면 네 개 층이라는 뜻이에요.
+**Lucie** : 맞아요. 프랑스식 3층, 그러니까 1층까지 세면 네 번째 층이에요.
 
 **Clément** : 좋습니다. 출근할 때 대중교통을 이용하나요?
 
-**Lucie** : 지하철 1호선으로 릴 플랑드르 역까지 갑니다.
+**Lucie** : 지하철 1호선을 바젬 역에서 탑니다.
 
 **Clément** : 정확히 어느 역에서 내리십니까?
 
@@ -547,15 +547,15 @@
 
 **Mercier** : 두 분 쪽으로 다가갔습니다. 10분 전부터 듣고 있었어요.
 
-**Lucie** : 그래서요?
+**Lucie** : 10분 전부터요? 움직이시는 걸 못 봤는데요.
 
-**Mercier** : 마르샹, 어머니가 빵집에서 "일하셨다"는 부분은 페리에가 허점을 찾았습니다.
+**Mercier** : 카르팡티에, 어머니가 빵집에서 "일하셨다"는 부분은 페리에가 허점을 찾았습니다.
 
 **Clément** : 단순한 시제 실수입니다.
 
 **Mercier** : 단순한 실수란 없습니다. 조사관은 거기서 열린 문을 보죠.
 
-**Clément** : 정확히요?
+**Clément** : 무엇으로 통하는 열린 문입니까?
 
 **Mercier** : 페리에, 엘렌이라는 언니를 지어냈더군요. 왜입니까?
 
@@ -601,7 +601,7 @@
 
 **Lucie** : 적당히 익혀 주세요, 레몬은 따로 곁들여서요.
 
-**Clément** : 저는 생선 수프, 그다음 안심 스테이크를 레어로 주세요.
+**Clément** : 저는 생선 수프, 그다음 앙트르코트(갈빗살 스테이크)를 레어로 주세요.
 
 **Le serveur** : 알겠습니다. 음료는요?
 
@@ -647,7 +647,7 @@
 
 **Lucie** : 그게 더 나빠요. 따라가면 안 되고 버텨야 해요.
 
-**Clément** : 제 머릿속에서는 전근 얘기로 수습했어요.
+**Clément** : 그래도 전근 얘기로 수습은 했어요.
 
 **Lucie** : 네. 고마워요. 하지만 메르시에는 알게 될 거예요.
 
@@ -673,13 +673,13 @@
 
 *(누군가 클레망의 문을 두드린다. 새벽 5시다.)*
 
-**Mercier** : 일어나세요, 마르샹. 5시입니다.
+**Mercier** : 일어나세요, 카르팡티에. 5시입니다.
 
 **Clément** : 네? 아직 자고 있었는데요...
 
 **Mercier** : 이름, 생년월일, 주소. 지금 당장.
 
-**Clément** : 쥘리앵 마르샹, 1989년 9월 11일 캉 출생입니다. 몽생테냥에 삽니다.
+**Clément** : 위고 카르팡티에, 1989년 9월 11일 캉 출생입니다. 몽생테냥에 삽니다.
 
 **Mercier** : 어머니, 빵집은요?
 
@@ -687,9 +687,9 @@
 
 **Mercier** : 시제를 고쳤군요. 좋습니다. 좋아하는 커피는요?
 
-**Clément** : 블랙으로, 설탕 없이요. 차는 잘 못 마십니다.
+**Clément** : 블랙으로, 설탕 없이요. 차는 좋아하지 않습니다.
 
-**Mercier** : 어제 식당에서는 화이트 와인을 시켰고, 오늘 아침은 블랙커피군요.
+**Mercier** : 어제 식당에서는 화이트 와인을 받으셨고, 오늘 아침은 블랙커피군요.
 
 **Clément** : 와인은 점심용이고, 커피는 아침용입니다.
 

@@ -6,7 +6,7 @@
 | 첩보 기술 | 사망 기록 검증 |
 | 일상 장면 | 행정 창구 |
 | 난이도 | B1~B2 |
-| 분량 | 대사 133턴 · 장면 10개 · 핵심 표현 20개 |
+| 분량 | 대사 131턴 · 장면 10개 · 핵심 표현 20개 |
 
 > 클레망은 구청 호적 창구에서 Tilleul(다니엘 르벨)의 1998년 사망 기록을 확인한다. 사망증명서의 양식과 의사 서명은 몇 년 뒤에야 존재한 것이고, 그가 죽었다는 날짜 이후에도 그의 서명이 매달 나온다. 같은 문서를 일주일 전 누군가 먼저 열람했다는 사실까지 드러난다.
 
@@ -46,9 +46,7 @@
 
 ### 장면 2. Le ticket — 구청 호적 창구 대기 구역, 오전 아홉 시
 
-*(Clément prend un ticket à la borne. Il porte le numéro 47.)*
-
-**Clément** : Quarante-sept. Encore ce chiffre. Je n'aime pas les coïncidences.
+*(Clément prend un ticket à la borne : le numéro 47. Encore ce chiffre. Il n'aime pas les coïncidences.)*
 
 **Une dame** : Excusez-moi, vous attendez pour les passeports ?
 
@@ -114,7 +112,7 @@
 
 **Clément** : « Revel, Daniel Jean, né à Rouen le douze mars mil neuf cent cinquante-deux. »
 
-**L'agente** : Décédé à Paris, domicile, trente et un rue des Plantes. Déclarant : un voisin, monsieur Perrin.
+**L'agente** : Décédé à Paris, domicile, trente et un rue de Charenton. Déclarant : un voisin, monsieur Perrin.
 
 **Clément** : Heure du décès : trois heures vingt. Il y a un témoin supplémentaire ?
 
@@ -188,13 +186,13 @@
 
 **La secrétaire** : Alors je n'ouvre pas de dossier. Bonne journée.
 
-**Clément** : Un docteur qui signe un certificat cinq ans avant de pouvoir exercer. Un seul d'entre eux a pu faire cela : celui qui fabrique des morts.
+*(Un médecin qui signe un certificat cinq ans avant de pouvoir exercer : Clément pense à quelqu'un qui fabrique des morts.)*
 
 ### 장면 7. Les signatures d'un mort — 구청 앞 벤치, 정오
 
-*(Clément s'assoit sur un banc devant la mairie et appelle Fabre aux archives.)*
+*(Clément s'assoit sur un banc devant la mairie et appelle Fabre à la documentation.)*
 
-**Clément** : Madame Fabre, pouvez-vous me lire les signatures de Tilleul dans les bordereaux de paie ?
+**Clément** : Madame Fabre, pouvez-vous me lire, année par année, les signatures de Tilleul dans les bordereaux de paie ?
 
 **Fabre** : Je les ai sous les yeux. Première signature : mille neuf cent quatre-vingt-dix-neuf.
 
@@ -222,11 +220,11 @@
 
 **Fabre** : Faites attention, monsieur Laporte. Les gens qui ont besoin des morts sont patients.
 
-### 장면 8. Le visiteur de la semaine dernière — 호적 창구, 오전 열한 시 사십
+### 장면 8. Le visiteur de la semaine dernière — 호적 창구, 낮 열두 시 십오 분
 
 **Clément** : Une dernière question, madame. Cet acte a-t-il été consulté récemment ?
 
-**L'agente** : Nous tenons un registre des demandes de copie. Je regarde. Il y a eu une demande il y a huit jours, un mardi. Une copie intégrale.
+**L'agente** : Nous tenons un registre des demandes de copie. Je regarde. Il y a eu une demande mardi dernier. Une copie intégrale.
 
 **Clément** : Qui l'a demandée ?
 
@@ -266,7 +264,7 @@
 
 **Morisse** : Perrin. Cherche-le. Un voisin qui déclare le décès d'un homme seul, c'est un peu commode.
 
-**Clément** : Il y a autre chose : une copie de l'acte a été demandée il y a huit jours. Avec une lettre d'un ministère. Morisse ? Vous êtes là ?
+**Clément** : Il y a autre chose : une copie de l'acte a été demandée mardi dernier. Avec une lettre d'un ministère. Morisse ? Vous êtes là ?
 
 *(Il y a un long silence au bout du fil. On entend seulement la respiration de Morisse.)*
 
@@ -371,9 +369,7 @@
 
 ### 장면 2. Le ticket — 구청 호적 창구 대기 구역, 오전 아홉 시
 
-*(클레망은 기계에서 번호표를 뽑는다. 47번이다.)*
-
-**Clément** : 47이라. 또 이 숫자네. 우연은 질색인데.
+*(클레망은 기계에서 번호표를 뽑는다. 47번이다. 또 이 숫자다. 우연은 질색이다.)*
 
 **Une dame** : 실례지만 여권 때문에 기다리세요?
 
@@ -439,7 +435,7 @@
 
 **Clément** : "르벨, 다니엘 장, 1952년 3월 12일 루앙 출생."
 
-**L'agente** : 파리 자택 사망, 플랑트 거리 31번지입니다. 신고인은 이웃 페랭 씨고요.
+**L'agente** : 파리 자택 사망, 샤랑통 거리 31번지입니다. 신고인은 이웃 페랭 씨고요.
 
 **Clément** : 사망 시각은 세 시 이십 분이네요. 증인이 한 명 더 있습니까?
 
@@ -513,13 +509,13 @@
 
 **La secrétaire** : 그럼 건을 열진 않겠습니다. 좋은 하루 되세요.
 
-**Clément** : 개업할 수 있기 오 년 전에 진단서에 서명한 의사. 그런 일을 할 수 있는 건 하나뿐이다, 죽음을 만들어 내는 사람.
+*(진료할 수 있기 오 년 전에 진단서에 서명한 의사. 클레망은 죽음을 만들어 내는 누군가를 떠올린다.)*
 
 ### 장면 7. Les signatures d'un mort — 구청 앞 벤치, 정오
 
-*(클레망은 구청 앞 벤치에 앉아 기록실의 파브르에게 전화한다.)*
+*(클레망은 구청 앞 벤치에 앉아 문서과의 파브르에게 전화한다.)*
 
-**Clément** : 파브르 씨, 급여 명세서에 있는 틸욀의 서명 날짜를 읽어 주시겠어요?
+**Clément** : 파브르 씨, 급여 명세서에 있는 틸욀의 서명을 연도별로 읽어 주시겠어요?
 
 **Fabre** : 눈앞에 있어요. 첫 서명은 1999년입니다.
 
@@ -547,11 +543,11 @@
 
 **Fabre** : 조심하세요, 라포르트 씨. 죽은 이를 필요로 하는 사람들은 참을성이 많아요.
 
-### 장면 8. Le visiteur de la semaine dernière — 호적 창구, 오전 열한 시 사십
+### 장면 8. Le visiteur de la semaine dernière — 호적 창구, 낮 열두 시 십오 분
 
 **Clément** : 마지막 질문입니다. 이 증서가 최근에 열람된 적이 있습니까?
 
-**L'agente** : 사본 신청 대장이 있어요. 확인해 볼게요. 팔 일 전 화요일에 신청이 있었네요. 전체 사본이었어요.
+**L'agente** : 사본 신청 대장이 있어요. 확인해 볼게요. 지난 화요일에 신청이 있었네요. 전체 사본이었어요.
 
 **Clément** : 누가 신청했나요?
 
@@ -591,7 +587,7 @@
 
 **Morisse** : 페랭. 찾아보게. 혼자 사는 사람의 사망을 이웃이 신고하다니 너무 편리하군.
 
-**Clément** : 다른 것도 있어요. 팔 일 전에 한 부처의 공문으로 증서 사본이 신청됐습니다. 모리스? 듣고 계세요?
+**Clément** : 다른 것도 있어요. 지난 화요일에 한 부처의 공문으로 증서 사본이 신청됐습니다. 모리스? 듣고 계세요?
 
 *(전화기 너머로 긴 침묵이 흐른다. 모리스의 숨소리만 들린다.)*
 

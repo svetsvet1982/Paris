@@ -80,7 +80,7 @@
 
 **Clément** : Quelqu'un a pensé au détail.
 
-**Garnier** : Tu dois me rendre tes vraies cartes. Tu laisses ton badge, ta clé et tes papiers.
+**Garnier** : Tu dois me rendre tes vraies cartes de visite. Tu laisses ton badge, ta clé et tes papiers.
 
 ### 장면 3. Apprendre par cœur — 같은 방, 오후
 
@@ -134,7 +134,7 @@
 
 **Garnier** : Vous avez une lettre d'invitation ?
 
-**Clément** : Une confirmation d'hôtel et un rendez-vous au ministère, jeudi prochain.
+**Clément** : Une confirmation d'hôtel et un rendez-vous au ministère, après-demain à onze heures.
 
 **Garnier** : Pas mal. Vous connaissez quelqu'un à Niamey ?
 
@@ -222,7 +222,7 @@
 
 **Clément** : Voilà. Elle fait combien ?
 
-**L'agent** : Dix-huit kilos, c'est très bien. Vous avez le droit à vingt-trois.
+**L'agent** : Dix-huit kilos, c'est très bien. Vous avez droit à vingt-trois.
 
 **Clément** : Je peux avoir une place côté couloir, près de la sortie ?
 
@@ -242,7 +242,7 @@
 
 **Le policier** : Passeport, s'il vous plaît. Retirez vos lunettes de soleil.
 
-**Clément** : Les voici. Je les mets toujours sur la tête.
+**Clément** : Voici mon passeport. Je mets toujours mes lunettes sur la tête.
 
 **Le policier** : Destination Niamey. Raison du déplacement ?
 
@@ -494,7 +494,7 @@
 
 **Garnier** : 초청장 있습니까?
 
-**Clément** : 호텔 예약 확인서와 다음 주 목요일 부처 면담 약속이 있습니다.
+**Clément** : 호텔 예약 확인서와 모레 11시 부처 면담 약속이 있습니다.
 
 **Garnier** : 나쁘지 않네. 니아메에 아는 사람 있습니까?
 
@@ -602,7 +602,7 @@
 
 **Le policier** : 여권 주세요. 선글라스 벗으세요.
 
-**Clément** : 여기요. 늘 머리 위에 올려 놓거든요.
+**Clément** : 여기 여권입니다. 선글라스는 늘 머리 위에 올려 두거든요.
 
 **Le policier** : 목적지는 니아메. 이동 이유는요?
 

@@ -70,7 +70,7 @@
 
 **Clément** : Le marin dit : « Hier matin, à la marée haute. » À Mombasa, c'était vers six heures quarante.
 
-**Nora** : Départ mardi, six heures quarante. Il reste à calculer le trajet.
+**Nora** : Départ lundi, six heures quarante. Il reste à calculer le trajet.
 
 **Clément** : Je n'aime pas les nombres qui se contentent de me rassurer. Ils mentent plus volontiers que les gens.
 
@@ -110,11 +110,11 @@
 
 **Clément** : Tu estimes combien pour un convoi lourd, sur piste, en saison sèche ?
 
-**Nora** : Soixante à soixante-dix heures, haltes comprises, si personne ne tombe en panne.
+**Nora** : Cent dix-huit heures, haltes comprises, d'après mon modèle, si personne ne tombe en panne.
 
-**Clément** : Mardi, six heures quarante, plus soixante-dix heures, cela nous mène à samedi à l'aube.
+**Clément** : Lundi, six heures quarante, plus cent dix-huit heures, cela nous mène à samedi à l'aube.
 
-**Nora** : Samedi, quatre heures et demie du matin, au plus tôt. Et c'est le jour du sommet.
+**Nora** : Samedi, vers quatre heures et demie du matin, au plus tôt. Et c'est le jour du sommet.
 
 ### 장면 4. Ce que le calendrier révèle — 206호, 밤 10시
 
@@ -130,7 +130,7 @@
 
 **Clément** : Alors cherche ce qui l'invalide. Une autre date, un autre lieu, un autre véhicule.
 
-**Nora** : Il y a un détail. Le manifeste du port mentionne une vérification douanière reportée à vendredi.
+**Nora** : Il y a un détail. Le manifeste mentionne une vérification douanière à la frontière, reportée à vendredi.
 
 **Clément** : Reportée par qui, et à la demande de qui ?
 
@@ -154,9 +154,9 @@
 
 **Nora** : Exactement. Une marée haute, c'est un fait vérifiable ; une heure donnée de mémoire, ça se discute.
 
-**Clément** : Je vais demander les tables des marées au port, pour mardi et pour la semaine précédente.
+**Clément** : Je vais demander les tables des marées au port, pour lundi et pour la semaine précédente.
 
-**Nora** : Je les ai déjà. Mardi, marée haute à six heures trente-huit. Tu avais raison à deux minutes près.
+**Nora** : Je les ai déjà. Lundi, marée haute à six heures trente-huit. Tu avais raison à deux minutes près.
 
 **Clément** : Alors son départ est confirmé. Et pour la rotation précédente ?
 
@@ -290,13 +290,13 @@
 
 **Nora** : Vendredi soir, dernière halte du convoi. Vendredi matin, la douane débloque les conteneurs.
 
-**Clément** : Jeudi, les figurants sont déjà en place. Et ce soir, je dois rassembler l'équipe.
+**Clément** : Jeudi, les figurants sont déjà en place. Et aujourd'hui, je dois rassembler l'équipe.
 
-**Nora** : Demain matin, Djibouti. J'ai réservé deux sièges, au cas où Bastien arrive avant nous.
+**Nora** : Ce matin, Djibouti. J'ai réservé deux sièges, au cas où Bastien arrive avant nous.
 
 **Clément** : Il faut être arrivé avant eux, pas après eux. Telle est toute la tactique.
 
-**Nora** : Soixante-dix heures pour trouver une preuve qui tienne devant un ambassadeur.
+**Nora** : Trois jours pour trouver une preuve qui tienne devant un ambassadeur.
 
 **Clément** : Et un homme, Samir, qui détient peut-être la clé et ne me parlera sans doute plus.
 
@@ -308,7 +308,7 @@
 
 **Clément** : J'ai réglé le réveil sur trois heures quarante. Je ne ferme pas le rideau, la fenêtre donne sur un mur.
 
-**Nora** : Soixante-douze heures. Bonne nuit, Clément.
+**Nora** : Soixante-quinze heures, très exactement. Bonne nuit, Clément.
 
 **Clément** : Le temps de changer une histoire, ou de la laisser s'écrire. Bonne nuit.
 
@@ -321,9 +321,9 @@
 | 1 | à pareille heure | B2 | 이런 시각에 | 장면 8 |
 | 2 | à deux minutes près | B2 | 2분 차이로 | 장면 5 |
 | 3 | le rétroplanning | B2 | 역산 일정표(종료일에서 거꾸로 계획) | 장면 3 |
-| 4 | donner une marge d'erreur | B2 | 오차 범위를 제시하다 | 장면 3 |
+| 4 | la marge d'erreur | B2 | 오차 범위 | 장면 3 |
 | 5 | ce qui est plus coûteux | B2 | (비교) 그 편이 더 값비싸다 | 장면 8 |
-| 6 | sans en mesurer la portée | C1 | 그 중대함을 헤아리지 못한 채 | 장면 7 |
+| 6 | sans qu'il en mesure la portée | C1 | 그 중대함을 헤아리지 못한 채(접속법) | 장면 7 |
 | 7 | acheter du temps | B2 | 시간을 벌다 | 장면 4 |
 | 8 | remonter le temps / remonter les paiements | B2 | 거슬러 올라가다·추적하다 | 장면 3·5 |
 | 9 | tomber amoureux de ses hypothèses | C1 | 자기 가설에 애착을 갖다 | 장면 3 |
@@ -395,7 +395,7 @@
 
 **Clément** : 선원 말로는 "어제 아침 만조 때"래. 몸바사에서는 6시 40분쯤이었지.
 
-**Nora** : 화요일 6시 40분 출발. 이제 이동 시간을 계산해야지.
+**Nora** : 월요일 6시 40분 출발. 이제 이동 시간을 계산해야지.
 
 **Clément** : 나를 안심시키기만 하는 숫자는 싫어. 숫자는 사람보다 더 쉽게 거짓말하거든.
 
@@ -415,7 +415,7 @@
 
 **Clément** : 전망 없는 방이야. 내 수첩 옮겨 적는 거 끝냈어?
 
-**Nora** : 받아서 벌써 옮겨 적었어. 정확히 나한테 뭘 바라는 거야?
+**Nora** : 옮겨 적고 분류까지 끝냈어. 정확히 나한테 뭘 바라는 거야?
 
 **Clément** : 역산 일정표. 최종 사건에서 출발해 단계별로 시간을 거슬러 올라가는 거야.
 
@@ -435,11 +435,11 @@
 
 **Clément** : 건기에 비포장도로로 중량 호송대가 가면 얼마나 걸릴 것 같아?
 
-**Nora** : 정차 포함 60~70시간, 아무도 고장 나지 않는다면.
+**Nora** : 내 모델로는 정차 포함 118시간, 아무도 고장 나지 않는다면.
 
-**Clément** : 화요일 6시 40분에 70시간을 더하면 토요일 새벽이 된다.
+**Clément** : 월요일 6시 40분에 118시간을 더하면 토요일 새벽이 돼.
 
-**Nora** : 빠르면 토요일 새벽 4시 반. 그리고 정상회의가 열리는 날이야.
+**Nora** : 빨라야 토요일 새벽 4시 반쯤. 그리고 정상회의가 열리는 날이야.
 
 ### 장면 4. Ce que le calendrier révèle — 206호, 밤 10시
 
@@ -455,7 +455,7 @@
 
 **Clément** : 그럼 그걸 무효로 만드는 걸 찾아 봐. 다른 날짜, 다른 장소, 다른 차량.
 
-**Nora** : 한 가지 단서가 있어. 항구 적하목록에 세관 검사가 금요일로 연기됐다고 되어 있어.
+**Nora** : 한 가지 단서가 있어. 적하목록에 국경 세관 검사가 금요일로 연기됐다고 되어 있어.
 
 **Clément** : 누가 연기했고, 누구의 요청이었지?
 
@@ -479,9 +479,9 @@
 
 **Nora** : 맞아. 만조는 검증 가능한 사실이고, 기억으로 말한 시각은 논란의 여지가 있지.
 
-**Clément** : 항구에 화요일과 그 전주의 조석표를 요청할게.
+**Clément** : 항구에 월요일과 그 전주의 조석표를 요청할게.
 
-**Nora** : 이미 갖고 있어. 화요일 만조는 6시 38분. 네 말이 2분 차이로 맞았네.
+**Nora** : 이미 갖고 있어. 월요일 만조는 6시 38분. 네 말이 2분 차이로 맞았네.
 
 **Clément** : 그럼 출발은 확인된 거네. 이전 운항은?
 
@@ -615,13 +615,13 @@
 
 **Nora** : 금요일 저녁 호송대 마지막 정차. 금요일 아침 세관이 컨테이너를 풀어 줘.
 
-**Clément** : 목요일엔 엑스트라들이 이미 제자리에 있고. 오늘 밤에는 팀을 모아야 해.
+**Clément** : 목요일엔 엑스트라들이 이미 제자리에 있고. 오늘은 팀을 모아야 해.
 
-**Nora** : 내일 아침 지부티야. 바스티앵이 우리보다 먼저 올 경우를 대비해 좌석 두 개 잡았어.
+**Nora** : 오늘 아침 지부티야. 바스티앵이 우리보다 먼저 올 경우를 대비해 좌석 두 개 잡았어.
 
 **Clément** : 그들보다 먼저 도착해야지 뒤가 아니야. 전술은 그게 전부야.
 
-**Nora** : 대사 앞에서 버틸 증거를 찾을 70시간이네.
+**Nora** : 대사 앞에서 버틸 증거를 찾을 시간이 사흘이네.
 
 **Clément** : 그리고 열쇠를 쥐고 있을지 모르지만 이제 나와 말하지 않을 사람, 사미르.
 
@@ -633,6 +633,6 @@
 
 **Clément** : 알람은 3시 40분에 맞췄어. 커튼은 안 닫아, 창이 벽을 향해 있으니까.
 
-**Nora** : 72시간. 잘 자, 클레망.
+**Nora** : 정확히 75시간이야. 잘 자, 클레망.
 
 **Clément** : 이야기를 바꾸기에, 혹은 쓰이도록 두기에 필요한 시간이지. 잘 자.

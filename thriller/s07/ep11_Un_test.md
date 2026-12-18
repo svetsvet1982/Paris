@@ -6,7 +6,7 @@
 | 첩보 기술 | 시험 정보 투입 (카나리아 함정) |
 | 일상 장면 | 브라스리에서 점심 식사 |
 | 난이도 | B2 |
-| 분량 | 대사 136턴 · 장면 9개 · 핵심 표현 16개 |
+| 분량 | 대사 137턴 · 장면 9개 · 핵심 표현 16개 |
 
 > 클레망은 오브리의 동의를 받아 일부러 틀린 정보를 만들어 사미르를 통해 콜리브리에게만 흘리기로 한다. 틀린 정보는 오직 한 경로로만 나가고, 어딘가에서 현실이 되면 누설 경로가 드러난다. 점심 자리에서 사미르는 아무것도 눈치채지 못한 듯 정보를 받아 가고, 클레망은 기다림을 시작한다.
 
@@ -76,11 +76,13 @@
 
 **Analyste** : Si on entend « une heure » ailleurs, on saura d'où ça vient.
 
-**Clément** : Rien dans un fichier. Une feuille, une lecture, un seul destinataire.
+**Clément** : Exactement. Et rien dans un fichier : une feuille, une lecture, un seul destinataire.
 
 **Analyste** : Je vous l'imprime, et je détruis le brouillon devant vous.
 
 ### 장면 3. Les règles du jeu — 클레망의 사무실, 정오
+
+**Clément** : Merci. Maintenant, le plus délicat : la façon de s'en servir.
 
 **Analyste** : Avant de commencer, fixons les règles, comme dans toute expérience.
 
@@ -126,9 +128,9 @@
 
 **Samir** : Moi, une salade niçoise, et un verre de vin blanc.
 
-**Serveur** : Un verre de cassis blanc, monsieur ? Il est excellent.
+**Serveur** : Un blanc de Cassis, monsieur ? Il est excellent.
 
-**Samir** : Va pour le cassis. Merci.
+**Samir** : Va pour le Cassis. Merci.
 
 **Serveur** : Je vous apporte tout cela dans un instant.
 
@@ -180,9 +182,9 @@
 
 ### 장면 6. La réaction — 같은 식탁, 디저트
 
-**Serveur** : Voici votre bouillabaisse, monsieur, et votre salade niçoise.
+**Serveur** : Vous avez terminé, messieurs ? Je vous débarrasse.
 
-**Clément** : Merci. Elle sent merveilleusement bon.
+**Clément** : Oui, merci. C'était excellent.
 
 **Samir** : Tu me fais confiance pour la transmission ?
 
@@ -224,7 +226,9 @@
 
 **Clément** : À demain. Et prends soin de toi.
 
-**Aubry** : Il est parti ? J'ai vu la scène à distance.
+*(Le téléphone vibre : c'est Aubry.)*
+
+**Aubry** : Il est parti ? Le déjeuner s'est passé comme prévu ?
 
 **Clément** : Oui. Il part vers le nord, vers la gare, pas vers le port.
 
@@ -254,7 +258,7 @@
 
 **Hélène** : Tu es à Marseille ? Il fait beau ?
 
-**Clément** : Beau, chaud, et rempli de mistral dans la tête.
+**Clément** : Beau, chaud, et du mistral plein la tête.
 
 **Hélène** : Tu as l'air préoccupé. Un dossier difficile ?
 
@@ -290,7 +294,9 @@
 
 **Samir** : Alors je te laisse. À tout à l'heure, Clément.
 
-**Capitaine** : Capitaine, j'écoute. Que puis-je faire pour vous, monsieur Laporte ?
+*(Clément compose un numéro de Cayenne.)*
+
+**Capitaine** : Capitaine à l'appareil, je vous écoute. Que puis-je faire pour vous, monsieur Laporte ?
 
 **Clément** : Une simple demande d'observation, pour la nuit du vingt-trois.
 
@@ -393,11 +399,13 @@
 
 **Analyste** : 다른 데서 "1시"라는 말이 들리면 어디서 왔는지 알겠군요.
 
-**Clément** : 파일에는 아무것도 남기지 않습니다. 종이 한 장, 한 번의 열람, 단 한 명의 수신자.
+**Clément** : 맞습니다. 그리고 파일에는 아무것도 남기지 않습니다. 종이 한 장, 한 번의 열람, 단 한 명의 수신자.
 
 **Analyste** : 인쇄해 드리고 초안은 앞에서 파기하겠습니다.
 
 ### 장면 3. Les règles du jeu — 클레망의 사무실, 정오
+
+**Clément** : 고맙습니다. 이제 가장 까다로운 부분, 그걸 어떻게 쓰느냐입니다.
 
 **Analyste** : 시작하기 전에 모든 실험처럼 규칙을 정하죠.
 
@@ -443,9 +451,9 @@
 
 **Samir** : 나는 니수아즈 샐러드랑 화이트 와인 한 잔.
 
-**Serveur** : 카시스 화이트 한 잔 드릴까요, 선생님? 아주 좋습니다.
+**Serveur** : 카시스산 화이트 와인으로 드릴까요, 선생님? 아주 좋습니다.
 
-**Samir** : 카시스로 하죠. 고맙습니다.
+**Samir** : 좋아요, 카시스로 하죠. 고맙습니다.
 
 **Serveur** : 곧 모두 가져다 드리겠습니다.
 
@@ -473,7 +481,7 @@
 
 **Samir** : 카옌 정보라고? 뭐 하러?
 
-**Clément** : 그 사람의 조직망을 확인하려고. 교차 확인이 되면 신뢰할 만한 거지.
+**Clément** : 그 사람의 조직망을 확인하려고. 다른 데서 교차 확인이 되면 믿을 만한 거지.
 
 **Samir** : 그 사람? 방금 "그녀"라고 했어.
 
@@ -497,9 +505,9 @@
 
 ### 장면 6. La réaction — 같은 식탁, 디저트
 
-**Serveur** : 부야베스입니다, 선생님. 니수아즈 샐러드도 나왔습니다.
+**Serveur** : 다 드셨습니까, 손님들? 치워 드리겠습니다.
 
-**Clément** : 고맙습니다. 향이 정말 좋군요.
+**Clément** : 네, 고맙습니다. 아주 훌륭했어요.
 
 **Samir** : 전달은 나한테 믿고 맡기는 거야?
 
@@ -541,7 +549,9 @@
 
 **Clément** : 내일 보자. 몸조심하고.
 
-**Aubry** : 갔습니까? 멀리서 장면을 봤습니다.
+*(전화기가 울린다. 오브리다.)*
+
+**Aubry** : 갔습니까? 점심은 예정대로 됐습니까?
 
 **Clément** : 네. 북쪽 역 쪽으로 가고 항구 쪽은 아닙니다.
 
@@ -565,13 +575,13 @@
 
 **Clément** : 여보세요, 엘렌? 방해되지 않아?
 
-**Hélène** : 전혀. 네가 전화하는 일은 드물어서 하나의 사건이야.
+**Hélène** : 전혀. 네가 전화하는 일은 드물어서 큰일이야.
 
 **Clément** : 보고서를 요구하지 않는 목소리가 듣고 싶었어.
 
 **Hélène** : 마르세유에 있어? 날씨 좋아?
 
-**Clément** : 맑고 덥고, 머릿속은 미스트랄로 가득해.
+**Clément** : 맑고 덥고, 머릿속에는 미스트랄이 가득해.
 
 **Hélène** : 걱정스러워 보이네. 어려운 사건이야?
 
@@ -606,6 +616,8 @@
 **Clément** : 아니. 현지 팀에 전화만 하면 돼.
 
 **Samir** : 그럼 방해 안 할게. 이따 보자, 클레망.
+
+*(클레망이 카옌의 번호를 누른다.)*
 
 **Capitaine** : 대위입니다, 말씀하세요. 무엇을 도와 드릴까요, 라포르트 씨?
 

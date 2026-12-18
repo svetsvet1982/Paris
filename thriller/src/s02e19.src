@@ -9,7 +9,7 @@
 
 ## 1. Le train du matin — 파리→그르노블 열차, 오전 7시
 Contrôleur: Contrôle des billets, s'il vous plaît. || 승차권 검사입니다.
-Clément: Voici mon billet. Et mon abonnement de réduction. || 여기 승차권이요. 할인 정기권도 있어요.
+Clément: Voici mon billet. Et ma carte de réduction. || 여기 승차권이요. 할인 카드도 있어요.
 Contrôleur: Merci. Vous descendez à Grenoble ? || 감사합니다. 그르노블에서 내리시죠?
 Clément: Oui, terminus. À quelle heure arrive-t-on ? || 네, 종착역이요. 몇 시에 도착하죠?
 Contrôleur: Dix heures dix, si nous n'avons pas de retard. || 우리가 지연되지 않으면 열 시 십 분이에요.
@@ -23,7 +23,7 @@ Clément: Oui, une visite de routine dans un institut de recherche. Rien de pass
 Voyageuse: Un institut ? Ma fille y travaille peut-être. C'est celui de photonique ? || 연구소요? 제 딸이 거기서 일할지도 몰라요. 광자학 연구소인가요?
 Clément: Oui, l'Institut de Photonique des Alpes. Vous connaissez ? || 네, 알프 광자학 연구소요. 아세요?
 Voyageuse: Seulement de nom. Elle dit que l'argent n'y manque jamais. || 이름만요. 딸 말로는 거기엔 돈이 모자란 적이 없대요.
-Clément: C'est ce que je viens vérifier : d'où vient cet argent. || 제가 확인하러 가는 게 그겁니다. 그 돈이 어디서 오는지요.
+Clément: On dit cela de beaucoup d'instituts. Je viens simplement voir comment celui-ci s'organise. || 많은 연구소가 그렇게들 말하죠. 저는 이곳이 어떻게 운영되는지 보러 갈 뿐입니다.
 Voyageuse: Vous êtes comptable ? Vous posez des questions de comptable. || 회계사세요? 회계사 같은 질문을 하시네요.
 Clément: Un peu. Je pose des questions banales, c'est la méthode la plus efficace. || 조금요. 평범한 질문을 던지는데, 그게 가장 효과적인 방법이거든요.
 Voyageuse: Alors bonne chance. À Grenoble, les gens parlent volontiers. || 그럼 행운을 빌어요. 그르노블 사람들은 기꺼이 말해 줘요.
@@ -41,7 +41,7 @@ Hôtesse: Au fond du couloir, à gauche. Madame Perrin vient vous chercher dans 
 Clément: Parfait. Je patienterai ici. || 좋아요. 여기서 기다리겠습니다.
 Hôtesse: Prenez un café, la machine est gratuite pour les visiteurs. || 커피 드세요, 방문객은 기계가 무료예요.
 Clément: Quelle générosité. Merci, madame. || 인심이 좋네요. 감사합니다.
-Perrin: Monsieur Laporte ? Sylvie Perrin, directrice administrative. Suivez-moi. || 라포르트 씨? 엘렌 페랭, 행정 책임자입니다. 따라오세요.
+Perrin: Monsieur Laporte ? Sylvie Perrin, directrice administrative. Suivez-moi. || 라포르트 씨? 실비 페랭, 행정 책임자입니다. 따라오세요.
 Clément: Enchanté, madame Perrin. Merci de me recevoir. || 만나서 반갑습니다, 페랭 씨. 만나 주셔서 감사합니다.
 Perrin: Je vous préviens : j'ai une heure, pas davantage. || 미리 말씀드리는데 한 시간밖에 못 내요.
 Clément: Une heure suffira. Je n'ai que des questions de gestion. || 한 시간이면 충분합니다. 경영 관련 질문뿐이에요.
@@ -61,7 +61,7 @@ Perrin: Depuis la création de l'Institut, il y a six ans. || 연구소 설립 �
 Clément: Elle donne chaque année la même somme ? || 해마다 같은 금액을 줍니까?
 Perrin: Non, elle ajuste. Selon un barème qu'elle ne nous communique pas. || 아니요, 조정해요. 저희에게 알려 주지 않는 기준표에 따라서요.
 Clément: Elle ne vous communique pas son barème. Intéressant. || 기준표를 알려 주지 않는다. 흥미롭네요.
-Perrin: Elle fait confiance à la direction scientifique. C'est sa devise. || 학술 책임자을 신뢰한다는 게 그쪽 신조예요.
+Perrin: Elle fait confiance à la direction scientifique. C'est sa devise. || 학술 책임자를 신뢰한다는 게 그쪽 신조예요.
 Clément: Une devise très agréable pour un bénéficiaire. || 수혜자에게는 아주 기분 좋은 신조네요.
 Perrin: Vous insinuez quelque chose, monsieur Laporte ? || 뭔가 암시하시는 건가요, 라포르트 씨?
 Clément: Je prends des notes, madame. Rien de plus. || 메모하고 있을 뿐입니다, 부인. 그 이상은 아닙니다.
@@ -113,11 +113,11 @@ Employé: Oui, sur demande écrite. Il faut compter quarante-huit heures. || 네
 Clément: Quarante-huit heures. Et les comptes de la fondation ? || 이틀이요. 재단 결산은요?
 Employé: Elle doit les publier. Regardez sur le site du Journal officiel. || 공시 의무가 있어요. 관보 사이트를 보세요.
 Clément: Je vous remercie. Vous m'avez fait gagner une journée. || 감사합니다. 하루를 벌게 해 주셨어요.
-Employé: C'est le but de ce guichet, en principe. Bonne fin de journée. || 원래 이 창구의 목적이 그거죠. 좋은 저녁 보내세요.
+Employé: C'est le but de ce guichet, en principe. Bonne fin de journée. || 원래 이 창구의 목적이 그거죠. 남은 하루 잘 보내세요.
 > Clément consulte ensuite les comptes publiés : deux millions de dons en six ans, un seul donateur, un trust luxembourgeois. || 클레망은 이어서 공시된 결산을 열람한다. 육 년간 기부 이백만, 기부자는 한 곳, 룩셈부르크 신탁이다.
 
-## 7. Du trust à Halden — 카페, 저녁 6시
-> Clément appelle Camille Roux depuis une cabine, par précaution. || 클레망은 신중을 기해 공중전화로 카미유 루에게 전화한다.
+## 7. Du trust à Halden — 공중전화, 저녁 6시
+> Clément appelle Camille Faure depuis une cabine, par précaution. || 클레망은 신중을 기해 공중전화로 카미유 포르에게 전화한다.
 Camille: Allô ? Qui est à l'appareil ? || 여보세요? 누구세요?
 Clément: Moi. Une question rapide : vous avez un trust luxembourgeois dans votre tableau ? || 접니다. 급한 질문인데, 표에 룩셈부르크 신탁이 있나요?
 Camille: Attendez. Oui : « Fiducie Arcole », enregistrée il y a sept ans. || 잠시만요. 네요: "피뒤시 아르콜", 칠 년 전에 등록됐어요.
@@ -145,11 +145,11 @@ Serveur: Une Roussette, alors. Elle se marie très bien avec les ravioles. || �
 Clément: Parfait. Merci. || 좋습니다. 고맙습니다.
 > Il sort un carnet et dessine une petite chaîne : Institut, Fondation, Fiducie, Halden. || 그는 수첩을 꺼내 작은 사슬을 그린다. 연구소, 재단, 신탁, 할덴.
 Serveur: Vous dessinez, monsieur ? C'est un plan de la ville ? || 그림을 그리세요, 손님? 시내 지도인가요?
-Clément: Non, une chaîne à quatre maillons. Chaque maillon est légal, ou presque. || 아니요, 고리가 넷인 사슬이에요. 고리마다 합법이거나, 거의 그렇죠.
+Clément: Non, une chaîne à quatre maillons, pour mon travail. Rien de passionnant. || 아니요, 일 때문에 그리는 고리 네 개짜리 사슬이에요. 별로 흥미롭진 않습니다.
 Serveur: Une chaîne de quoi ? || 무슨 사슬이요?
-Clément: D'argent. Personne ne commet de faute visible, c'est cela qui est élégant. || 돈의 사슬이요. 눈에 보이는 위법을 저지르는 사람이 없다는 점이 우아하죠.
-Serveur: Et à l'arrivée, qui en profite ? || 그럼 마지막엔 누가 이득을 보죠?
-Clément: À l'arrivée, un laboratoire dépend d'un argent qu'il ne connaît pas. || 마지막엔 연구소가 자신이 모르는 돈에 의존하게 됩니다.
+Clément: Des poupées russes, disons : chaque maillon cache le suivant. || 마트료시카 같은 거죠. 고리마다 다음 고리를 감추고 있어요.
+Serveur: Et à l'arrivée, qu'est-ce qu'on trouve ? || 그럼 끝에는 뭐가 나옵니까?
+Clément: À l'arrivée, en général, quelqu'un qui préfère qu'on ne le trouve pas. || 끝에는 보통 누가 찾아내지 않기를 바라는 사람이 있죠.
 Serveur: Voilà vos ravioles, monsieur. Attention, le plat est très chaud. || 라비올 나왔습니다, 손님. 접시가 아주 뜨거우니 조심하세요.
 Clément: Merci. Je vais les laisser refroidir un peu. || 고마워요. 조금 식히겠습니다.
 Serveur: Bon appétit. || 맛있게 드세요.
@@ -158,11 +158,11 @@ Serveur: Bon appétit. || 맛있게 드세요.
 > Clément appelle Aubry depuis le téléphone de l'hôtel, après avoir vérifié la ligne. || 클레망은 회선을 확인한 뒤 호텔 전화로 Aubry에게 전화한다.
 Clément: Directrice, pardonnez l'heure. Je voulais vérifier un point avant de rentrer. || 국장님, 늦은 시간에 죄송합니다. 돌아가기 전에 한 가지를 확인하고 싶었습니다.
 Aubry: Je vous écoute. Vous avez trouvé quelque chose ? || 듣겠습니다. 뭔가 찾았나요?
-Clément: Je crains d'avoir confondu deux fondations. Il existe une Fondation Alpine pour l'Innovation et une Association Alpine d'Innovation. || 재단 두 곳을 혼동했을까 봐 걱정입니다. 알프 혁신 재단과 알프 혁신 협회가 있거든요.
-Aubry: Même sigle, pays différents. Vous avez comparé ? || 약칭은 같고 나라가 다르군요. 비교해 봤나요?
-Clément: Les dates de création diffèrent de quatre ans, les adresses sont distinctes. || 설립일은 사 년 차이가 나고 주소도 다릅니다.
+Clément: Je crains d'avoir confondu deux structures. Il existe une Fondation Alpine pour l'Innovation et une Association Alpine de l'Innovation. || 두 기관을 혼동했을까 봐 걱정입니다. 알프 혁신 재단과 알프 혁신 협회가 있거든요.
+Aubry: Deux noms presque identiques. Vous avez comparé ? || 이름이 거의 같군요. 비교해 봤나요?
+Clément: Les dates de création diffèrent de quatre ans, les adresses sont distinctes. Les statuts que j'ai lus portent le nom de la fondation. || 설립일은 사 년 차이가 나고 주소도 다릅니다. 제가 읽은 정관에는 재단 이름이 적혀 있어요.
 Aubry: Et les signatures ? || 서명은요?
-Clément: Ce sont celles de la fondation suisse. Pas de confusion possible. || 스위스 재단의 서명입니다. 혼동의 여지가 없습니다.
+Clément: Ce sont celles du conseil de la fondation, présidente genevoise comprise. Pas de confusion possible. || 재단 이사회의 서명이고, 제네바 거주 회장도 포함돼 있습니다. 혼동의 여지가 없습니다.
 Aubry: Bien. Que comptez-vous écrire dans votre rapport ? || 좋아요. 보고서에는 무엇을 쓸 생각이죠?
 Clément: Pas « le Conseil finance le laboratoire ». Plutôt « un fil conduit à Halden ». || "르 콩세유가 연구소에 자금을 댄다"가 아니라 "한 가닥이 할덴으로 이어진다"고요.
 Aubry: Pourquoi cette prudence ? || 왜 그렇게 신중하죠?

@@ -11,7 +11,7 @@
 Barista: Bonjour, monsieur Laporte. Comme d'habitude ? || 안녕하세요, 라포르트 씨. 평소처럼이요?
 Clément: Un double expresso, sans sucre, et un verre d'eau. || 더블 에스프레소에 설탕 없이, 물도 한 잔요.
 Barista: Vous avez une mine terrible, si je peux me permettre. || 외람되지만 안색이 굉장히 안 좋으십니다.
-Clément: Quatre jours sans vraie nuit, et trois cartons de papier. || 나흘 동안 제대로 못 잤고 서류 상자가 세 개입니다.
+Clément: Quatre jours sans vraie nuit, et quatre cartons de papier. || 나흘 동안 제대로 못 잤고 서류 상자가 네 개입니다.
 Barista: Ah, la paperasse. Elle ne dort jamais, elle non plus. || 아, 서류 더미. 그것도 안 자는군요.
 Clément: Elle attend patiemment qu'on la lise. C'est sa seule vertu. || 읽어 줄 때까지 끈기 있게 기다리죠. 그게 유일한 미덕입니다.
 Barista: Voici votre café. Offert par la maison, aujourd'hui. || 커피 나왔습니다. 오늘은 가게에서 대접합니다.
@@ -36,12 +36,13 @@ Clément: C'est bien cela. Arrivée prévue le quatre, à dix heures. || 맞습�
 Archiviste du port: Regardez, dans l'original : arrivée le quatre, mais à quinze heures. || 보세요, 원본에는 4일이지만 15시 입항입니다.
 Clément: Quinze heures ? Ma copie indique dix heures. || 15시요? 제 사본에는 10시로 되어 있습니다.
 Archiviste du port: Il y a peut-être une erreur de recopie. || 옮겨 적다가 생긴 오류일 수도 있습니다.
-Clément: Une erreur, peut-être. Mais une erreur qui arrange la fiche. || 오류일 수도 있죠. 하지만 보고서에 딱 맞게 해 주는 오류입니다.
+Clément: Une erreur, peut-être. Mais une erreur qui arrange la fiche. || 오류일 수도 있죠. 하지만 보고서 내용에 딱 맞춰 주는 오류입니다.
 Archiviste du port: Voulez-vous que je vous fasse une photocopie certifiée ? || 인증된 복사본을 만들어 드릴까요?
 Clément: Oui, des quatre rapports. Avec votre signature. || 네, 네 건 전부요. 서명을 넣어서요.
 Archiviste du port: Cela prendra une demi-heure. || 30분 걸립니다.
 
 ## 3. La comparaison — 같은 방, 오전 10시 30분
+Clément: Déjà ? Vous êtes plus rapide que votre réputation. || 벌써요? 소문보다 빠르시군요.
 Archiviste du port: Voici vos photocopies certifiées. Vous avez trouvé quelque chose ? || 인증 복사본입니다. 뭔가 찾으셨습니까?
 Clément: Le second rapport : un conteneur au quai six. Dans l'original, où était-il ? || 두 번째 보고, 6번 부두의 컨테이너. 원본에서는 어디 있었죠?
 Archiviste du port: Au quai quatre, pas au six. || 6번이 아니라 4번 부두입니다.
@@ -68,7 +69,7 @@ Clément: Aucune confusion possible, alors. || 혼동할 여지가 없다는 거
 Expert: Je ne peux rien certifier sans expertise officielle. Mais mon avis est net. || 공식 감정 없이는 확언할 수 없습니다. 하지만 제 의견은 분명합니다.
 Clément: Qui a retouché les registres ? || 누가 기록부를 고쳤습니까?
 Expert: La personne qui a signé ce bordereau, très probablement. || 이 전표에 서명한 사람일 가능성이 매우 높습니다.
-Clément: Je ne cherche plus s'il est coupable. Je cherche pourquoi. || 이제 그가 유죄인지는 찾지 않습니다. 이유를 찾습니다.
+Clément: Le « qui », je l'ai. Reste le pourquoi. || "누구"는 알았습니다. 남은 건 "왜"입니다.
 Expert: Pour l'argent ? Par idéologie ? Sous la contrainte ? || 돈 때문에요? 이념 때문에요? 강요 때문에요?
 Clément: Je n'ai vu aucun signe de richesse, il ne parlait jamais de politique. || 부유한 흔적은 못 봤고, 정치 얘기는 한 번도 안 했습니다.
 Expert: Alors il reste la contrainte. Il aurait pu vous le dire. || 그럼 강요가 남는군요. 말할 수 있었을 텐데요.
@@ -93,7 +94,7 @@ Clément: Je dormirai quand j'aurai conclu. || 결론을 내리면 잘게.
 Collègue: Tu ne concluras jamais, alors. Salut ! || 그럼 영영 못 자겠네. 안녕!
 
 ## 6. L'analyse — 오브리의 사무실, 오후 3시
-Aubry: Asseyez-vous. J'ai reçu votre note à midi. Je l'ai lue deux fois. || 앉으세요. 정오에 당신의 메모를 받았고 두 번 읽었습니다.
+Aubry: Asseyez-vous. J'ai reçu votre note il y a une heure. Je l'ai lue deux fois. || 앉으세요. 한 시간 전에 당신의 메모를 받았고 두 번 읽었습니다.
 Clément: Elle est brève. Les faits sont brefs, quand ils sont durs. || 짧습니다. 사실이 가혹하면 짧아지는 법이죠.
 Aubry: Résumez-moi, oralement, l'essentiel. || 구두로 핵심을 요약해 주세요.
 Clément: Colibri n'a jamais fourni un renseignement exact. Pas un seul. || 콜리브리는 정확한 정보를 한 건도 제공한 적이 없습니다.
@@ -110,6 +111,7 @@ Clément: Elle me paraît seulement exacte. || 저에게는 그저 정확해 보
 Aubry: Ou bien vous avez besoin qu'elle le soit. Cela arrive. || 아니면 그것이 정확해야만 하는 겁니다. 그런 일은 있습니다.
 
 ## 7. La nuance — 같은 방, 이어서
+Clément: Vous voulez dire que je me trompe ? || 제가 틀렸다는 말씀입니까?
 Aubry: Écoutez-moi bien, Clément. La trahison est une hypothèse, pas un fait. || 잘 들으세요, 클레망. 배신은 가설이지 사실이 아닙니다.
 Clément: Le fait, c'est qu'il a retouché les registres. || 사실은 그가 기록부를 수정했다는 것입니다.
 Aubry: Soit. Mais pourquoi ? Pour qui ? Sous quelle pression ? || 좋습니다. 하지만 왜입니까? 누구를 위해서요? 어떤 압력 아래서요?
@@ -122,7 +124,7 @@ Aubry: Non. Je refuse seulement de le condamner sur une écriture. || 아닙니�
 Clément: Il a quitté son poste. Il a effacé ses traces. || 그는 직무를 버리고 흔적을 지웠습니다.
 Aubry: Et il a laissé un mot : « Ne cherche pas Colibri. » || 그리고 쪽지를 남겼죠. "콜리브리를 찾지 마."
 Clément: Pour m'empêcher d'ouvrir la porte. || 제가 문을 여는 것을 막으려고요.
-Aubry: Ou pour vous empêcher de passer à travers. || 아니면 문을 통과하지 못하게 하려고요.
+Aubry: Ou pour vous empêcher de l'ouvrir trop tôt. || 아니면 너무 일찍 여는 걸 막으려고요.
 Clément: Je vous laisse la nuance. Je garde le dossier. || 뉘앙스는 국장님께 맡기겠습니다. 서류는 제가 갖겠습니다.
 Aubry: Gardez-le. Mais n'écrivez pas encore « trahison » dans la marge. || 가지세요. 하지만 아직 여백에 "배신"이라고 쓰지는 마세요.
 
@@ -177,5 +179,5 @@ une mise à l'écart | B2 | 따돌림, 배제 | 장면 9
 une réaffectation | C1 | 재배치 | 장면 9
 Comme d'habitude | A2 | 평소처럼 | 장면 1
 si je peux me permettre | B2 | 외람되지만 | 장면 1
-dormir sur ses deux oreilles / Je dormirai quand j'aurai conclu | B2 | 결론을 낼 때까지 못 잔다 | 장면 5
+Je dormirai quand j'aurai conclu | B2 | 결론을 낼 때까지 못 잔다 (미래완료) | 장면 5
 a refait surface | B2 | 다시 떠오르다 | 장면 9

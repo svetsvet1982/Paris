@@ -6,7 +6,7 @@
 | 첩보 기술 | 감시 탐지 경로 |
 | 일상 장면 | 트램 |
 | 난이도 | B1 중심 (일부 B2) |
-| 분량 | 대사 133턴 · 장면 10개 · 핵심 표현 18개 |
+| 분량 | 대사 131턴 · 장면 10개 · 핵심 표현 18개 |
 
 > 훈련팀이 클레망을 미행하고, 그는 트램과 골목, 계단을 이용한 탐지 경로로 미행을 확인하고 따돌려야 한다. 길 안내와 방향 어휘, 지리 감각이 핵심이다. 클레망은 같은 옷차림이 두 번 나타난다는 사실로 미행자를 알아낸다.
 
@@ -46,9 +46,9 @@
 
 **Mercier** : Alors vous demanderez votre chemin, comme n'importe qui.
 
-**Clément** : Compris.
+**Clément** : Et si l'un des suiveurs m'adresse la parole ?
 
-**Mercier** : Voici votre itinéraire, sur cette carte. Mémorisez-le, puis je la brûle.
+**Mercier** : Vous répondez poliment, comme à n'importe qui. Voici votre itinéraire, sur cette carte. Mémorisez-le, puis je la brûle.
 
 **Clément** : Je dois être où à midi ?
 
@@ -80,7 +80,7 @@
 
 **Un passant** : Oui, la petite borne grise près de la porte.
 
-**Clément** : Merci beaucoup. Je vous dois un service.
+**Clément** : Merci beaucoup. Vous me sauvez la mise.
 
 **Un passant** : De rien. Bonne journée !
 
@@ -142,9 +142,7 @@
 
 ### 장면 4. Le quai de Noailles — 노아유 정류장
 
-**Clément** : Veste grise est descendu aussi. Il n'est pas maladroit.
-
-*(Clément fait semblant de consulter le plan du quartier.)*
+*(Veste grise est descendu aussi. Il n'est pas maladroit. Clément fait semblant de consulter le plan du quartier.)*
 
 **Un touriste** : Excusez-moi, pardon, vous parlez anglais ? Je cherche le Vieux-Port.
 
@@ -216,7 +214,7 @@
 
 **La vendeuse** : Bonjour monsieur. Je peux vous aider ?
 
-**Clément** : Je cherche une veste, quelque chose de léger. Je n'ai pas pris assez chaud.
+**Clément** : Je cherche une veste, quelque chose de léger. J'ai trop chaud avec celle-ci.
 
 **La vendeuse** : Quelle taille faites-vous ? Du quarante-huit ?
 
@@ -230,7 +228,7 @@
 
 *(Clément se change vite et remet son sac à l'envers pour montrer l'autre côté, de couleur grise.)*
 
-**Clément** : Je vois.
+**Clément** : Alors, qu'en pensez-vous ? Elle me va ?
 
 **La vendeuse** : Elle vous va très bien. C'est quarante-cinq euros.
 
@@ -238,9 +236,9 @@
 
 **La vendeuse** : Bien sûr. Vous voulez un sac ?
 
-**Clément** : Non, je la garde sur moi. Et pouvez-vous mettre mon ancienne veste dans le sac ?
+**Clément** : Non, je garde la nouvelle sur moi. Mais mettez mon ancienne veste dans un sac, s'il vous plaît.
 
-**La vendeuse** : Avec plaisir. Je vous la rends tout de suite.
+**La vendeuse** : Avec plaisir. Voilà, c'est prêt.
 
 *(Dehors, Veste grise passe devant la vitrine sans tourner la tête.)*
 
@@ -258,7 +256,7 @@
 
 **Clément** : Pourquoi me dites-vous ça ?
 
-**La vendeuse** : Parce que je vous vois regarder la rue depuis cinq minutes. Un mari jaloux ?
+**La vendeuse** : Parce que je vous vois regarder la rue depuis cinq minutes. Une femme jalouse ?
 
 **Clément** : Disons une amie très insistante.
 
@@ -284,7 +282,7 @@
 
 ### 장면 8. Un deuxième tram — 구항 근처 정류장, 오전 11시 15분
 
-**Clément** : Encore un ticket. Je recommence l'opération.
+*(Clément pense : « Encore un ticket. Je recommence l'opération. »)*
 
 **Un vendeur de journaux** : Journal, monsieur ? Le quotidien du jour !
 
@@ -332,9 +330,9 @@
 
 *(Lucie pense : « Personne ne m'a suivie depuis la place de la Joliette, j'en suis presque sûre. »)*
 
-**Lucie** : Continuez.
+**Lucie** : Vous avez l'heure exacte, s'il vous plaît ? Ma montre s'est arrêtée.
 
-**Le serveur** : Voici votre café et votre croissant. Quatre euros vingt.
+**Le serveur** : Midi moins dix, tout juste. Voici votre café et votre croissant. Quatre euros vingt.
 
 **Lucie** : Merci. Gardez la monnaie.
 
@@ -344,9 +342,9 @@
 
 *(Clément entre dans le café, essoufflé, avec une veste beige.)*
 
-**Le serveur** : D'accord.
+**Le serveur** : Voilà votre retardataire, je suppose ? Un deuxième café ?
 
-**Lucie** : Vous avez changé de veste. Excellente idée.
+**Lucie** : Volontiers. Vous avez changé de veste, Laporte. Excellente idée.
 
 **Clément** : Et vous, vous avez gagné. Je vous dois un café.
 
@@ -390,7 +388,7 @@
 
 *(Clément regarde le tableau des départs. Un train pour Paris est annoncé à treize heures.)*
 
-**Lucie** : On dirait que la formation touche à sa fin.
+**Lucie** : On dirait que notre séjour marseillais touche à sa fin.
 
 **Clément** : Oui. Mais la vraie leçon commence.
 
@@ -404,18 +402,18 @@
 | 2 | un point de contrôle | B1 | 확인 지점 | 장면 1 |
 | 3 | valider un ticket | A2 | 승차권을 개찰하다 | 장면 2 |
 | 4 | une rame / une borne | B1 | 열차 한 편성 / 단말기 | 장면 2·3 |
-| 5 | s'accrocher à la barre | B1 | 봉을 붙잡다 | 장면 3 |
-| 6 | laisser partir la rame | B1 | 열차를 보내다 | 장면 4 |
+| 5 | je suis de passage | B1 | 잠깐 들른 길이다 | 장면 3 |
+| 6 | rater son tram | B1 | 트램을 놓치다 | 장면 4 |
 | 7 | en pente / raide | B1 | 경사진 / 가파른 | 장면 4·5 |
 | 8 | reprendre son souffle | B1 | 숨을 고르다 | 장면 5 |
 | 9 | quelle taille faites-vous ? | A2 | 사이즈가 어떻게 되세요? | 장면 6 |
 | 10 | en liquide | B1 | 현금으로 | 장면 6 |
 | 11 | l'arrière-cour | B2 | 뒷마당 | 장면 7 |
 | 12 | sauver la journée | B1 | 하루를 구하다 | 장면 7 |
-| 13 | à la dernière seconde | B1 | 마지막 순간에 | 장면 8 |
+| 13 | à cause de | B1 | ~ 때문에 | 장면 8 |
 | 14 | rendre service | B1 | 도움을 주다 | 장면 8 |
-| 15 | un détour | B1 | 우회 | 장면 9 |
-| 16 | Un à zéro pour moi | B1 | 나의 1 대 0이다 (점수 표현) | 장면 8 |
+| 15 | être en retard | A2 | 늦다 | 장면 9 |
+| 16 | Gardez la monnaie | A2 | 거스름돈은 가지세요 | 장면 9 |
 | 17 | un témoin qui devine | B2 | 짐작하는 증인 | 장면 10 |
 | 18 | avoir l'air perdu | A2 | 길을 잃은 것처럼 보이다 | 장면 5 |
 
@@ -455,7 +453,7 @@
 
 **Mercier** : 그럼 아무나처럼 길을 물으세요.
 
-**Clément** : 알겠습니다.
+**Clément** : 미행자 중 한 명이 말을 걸면요?
 
 **Mercier** : 여기 지도에 경로가 있습니다. 외우세요, 그다음 태워 버리겠습니다.
 
@@ -489,7 +487,7 @@
 
 **Un passant** : 네, 문 옆의 작은 회색 단말기요.
 
-**Clément** : 정말 고맙습니다. 신세를 졌네요.
+**Clément** : 정말 고맙습니다. 큰 도움이 됐어요.
 
 **Un passant** : 별것 아니에요. 좋은 하루 보내세요!
 
@@ -551,9 +549,7 @@
 
 ### 장면 4. Le quai de Noailles — 노아유 정류장
 
-**Clément** : 회색 재킷도 내렸다. 서툰 사람은 아니다.
-
-*(클레망이 동네 지도를 보는 척한다.)*
+*(회색 재킷도 내렸다. 서툰 사람은 아니다. 클레망은 동네 지도를 보는 척한다.)*
 
 **Un touriste** : 실례합니다, 영어 하세요? 구항을 찾고 있어요.
 
@@ -625,7 +621,7 @@
 
 **La vendeuse** : 안녕하세요, 손님. 도와드릴까요?
 
-**Clément** : 재킷을 찾고 있어요, 가벼운 걸로요. 너무 얇게 입고 나왔네요.
+**Clément** : 재킷을 찾고 있어요, 가벼운 걸로요. 지금 입은 건 너무 더워서요.
 
 **La vendeuse** : 사이즈가 어떻게 되세요? 48인가요?
 
@@ -639,7 +635,7 @@
 
 *(클레망이 재빨리 갈아입고 가방을 뒤집어 회색 안쪽이 보이게 한다.)*
 
-**Clément** : 그렇군요.
+**Clément** : 어떻습니까? 저한테 어울려요?
 
 **La vendeuse** : 아주 잘 어울려요. 45유로입니다.
 
@@ -647,9 +643,9 @@
 
 **La vendeuse** : 물론이죠. 쇼핑백 필요하세요?
 
-**Clément** : 아니요, 입고 갈게요. 그리고 제 예전 재킷은 쇼핑백에 넣어 주시겠어요?
+**Clément** : 아니요, 새 재킷은 입고 갈게요. 대신 예전 재킷은 쇼핑백에 넣어 주세요.
 
-**La vendeuse** : 기꺼이요. 바로 돌려드릴게요.
+**La vendeuse** : 기꺼이요. 자, 준비됐습니다.
 
 *(밖에서 회색 재킷이 고개를 돌리지 않은 채 진열창 앞을 지나간다.)*
 
@@ -667,7 +663,7 @@
 
 **Clément** : 왜 그런 말씀을 하세요?
 
-**La vendeuse** : 5분째 길을 보고 계셔서요. 질투 많은 남편 때문인가요?
+**La vendeuse** : 5분째 길을 보고 계셔서요. 질투하는 아내 때문인가요?
 
 **Clément** : 아주 끈질긴 친구라고 해 두죠.
 
@@ -693,7 +689,7 @@
 
 ### 장면 8. Un deuxième tram — 구항 근처 정류장, 오전 11시 15분
 
-**Clément** : 승차권을 또 사야지. 다시 시작이다.
+*(클레망은 속으로 생각한다. "승차권을 또 사야지. 다시 시작이다.")*
 
 **Un vendeur de journaux** : 신문 사시겠어요, 손님? 오늘의 일간지입니다!
 
@@ -741,7 +737,7 @@
 
 *(뤼시는 속으로 생각한다. "졸리에트 광장 이후로는 아무도 나를 따라오지 않았다. 거의 확실하다.")*
 
-**Lucie** : 계속하세요.
+**Lucie** : 정확한 시간 좀 알려 주시겠어요? 제 시계가 멈췄어요.
 
 **Le serveur** : 커피와 크루아상 나왔습니다. 4유로 20센트예요.
 
@@ -753,9 +749,9 @@
 
 *(클레망이 숨을 헐떡이며 베이지 재킷을 입고 카페로 들어온다.)*
 
-**Le serveur** : 알겠습니다.
+**Le serveur** : 지각한 친구분이 오셨나 보네요? 커피 한 잔 더 드릴까요?
 
-**Lucie** : 재킷을 바꿨네요. 아주 좋은 생각이에요.
+**Lucie** : 네, 부탁해요. 재킷을 바꿨네요, 라포르트. 아주 좋은 생각이에요.
 
 **Clément** : 그리고 당신이 이겼어요. 커피 사 드릴게요.
 
@@ -799,6 +795,6 @@
 
 *(클레망이 출발 전광판을 본다. 13시 파리행 열차가 안내되어 있다.)*
 
-**Lucie** : 교육이 끝나 가는 것 같네요.
+**Lucie** : 우리 마르세유 체류도 끝나 가는 것 같네요.
 
 **Clément** : 네. 하지만 진짜 수업은 이제 시작이에요.

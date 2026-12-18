@@ -6,7 +6,7 @@
 | 첩보 기술 | 방어적 대화 (암시어, 산책 대화, 미끼 정보로 도청 확인) |
 | 일상 장면 | 호텔 (체크인·방 교체 요청) |
 | 난이도 | B2~C1 |
-| 분량 | 대사 136턴 · 장면 10개 · 핵심 표현 21개 |
+| 분량 | 대사 134턴 · 장면 10개 · 핵심 표현 21개 |
 
 > 아비장의 호텔 전화에서 이상한 잡음이 난다. 클레망은 날씨 이야기로 위장한 암시어로 Aubry와 통화하고, 중요한 말은 아와와 석호를 따라 걸으며 나눈다. 그는 거짓 정보를 한 사람에게만 흘려 누출 경로를 확인하고, 도청의 출처가 호텔 교환대임을 밝혀낸다.
 
@@ -70,7 +70,7 @@
 
 **Clément** : Je prendrai l'air, comme les gens qui font de la marche.
 
-**Aubry** : Excellent. Bonne nuit, Laporte. Je vous embrasse, comme dirait une tante.
+**Aubry** : Excellent. Bonne nuit, Laporte. Couvrez-vous : on attrape froid dans les pays tièdes.
 
 **Clément** : Bonne nuit, madame. Dites à tout le monde que la pluie est tiède.
 
@@ -124,15 +124,11 @@
 
 **Clément** : Et lequel a entendu mon appel à Paris ?
 
-**Awa** : Le dernier. Les deux autres n'ont pas d'oreilles assez fines pour la météo.
+**Awa** : Le dernier. Les deux autres n'ont pas d'oreilles assez fines pour les sous-entendus.
 
-**Clément** : Vous avez apprécié ma météo ?
+**Clément** : Vous êtes bien sûre de vous, pour quelqu'un qui n'a pas entendu ma conversation.
 
-**Awa** : Elle était remarquable. Le sel, le cousin de Lyon, la tante. On aurait cru un poème.
-
-**Clément** : Un poème qui n'a pas fait rire tout le monde, apparemment.
-
-**Awa** : Un poème est toujours lu par des gens qui n'y comprennent rien et qui le recopient.
+**Awa** : Je n'ai pas besoin de l'entendre. Quand on parle de la pluie à Paris, on récite un poème, et un poème est toujours recopié par des gens qui n'y comprennent rien.
 
 ### 장면 5. L'avocat sur le ponton — 부두, 오전 열한 시
 
@@ -148,7 +144,7 @@
 
 **Clément** : Un cabinet ministériel, par exemple ?
 
-**Joël** : Je ne dirais pas cela. Je dis que les cabinets aiment les traces écrites qu'ils peuvent détruire.
+**Joël** : Je n'irais pas jusque-là. Je dis que les cabinets aiment les traces écrites qu'ils peuvent détruire.
 
 **Clément** : Comment savoir si c'est le cabinet ou l'hôtel ?
 
@@ -226,7 +222,7 @@
 
 ### 장면 8. Le balayage — 호텔 복도 비품실, 오후
 
-**Dembélé** : J'ai passé une heure dans votre chambre, monsieur. Prise, lampe, plinthe, dessous de table.
+**Dembélé** : On m'a envoyé de Bamako en urgence. J'ai passé une heure dans votre chambre, monsieur. Prise, lampe, plinthe, dessous de table.
 
 **Clément** : Alors ? Vous avez trouvé un micro dans le téléphone ?
 
@@ -258,7 +254,7 @@
 
 **Awa** : Père a téléphoné ce matin, de Bamako. Il sait pour le boîtier.
 
-**Clément** : Il le savait avant que Dembélé ne l'ait trouvé, je suppose.
+**Clément** : Il le savait avant que je ne le découvre, je suppose.
 
 **Awa** : Il dit que ceux qui écoutent sont des gens qui ne savent pas se faire inviter.
 
@@ -400,7 +396,7 @@
 
 **Clément** : 걷기 하는 사람들처럼 바람을 쐬겠습니다.
 
-**Aubry** : 훌륭합니다. 안녕히 주무세요, 라포르트. 이모들 말처럼 포옹을 보냅니다.
+**Aubry** : 훌륭합니다. 안녕히 주무세요, 라포르트. 옷 잘 챙겨 입으세요. 미지근한 나라에서 오히려 감기에 걸리는 법이니까요.
 
 **Clément** : 안녕히 주무세요, 국장님. 모두에게 비가 미지근하다고 전해 주세요.
 
@@ -414,7 +410,7 @@
 
 **Clément** : 알고 계셨습니까?
 
-**Awa** : 아버지는 당신이 예약하자마자 아셨어요. 저더러 걷게 하라고 하셨고요.
+**Awa** : 아버지는 선생님이 예약하자마자 아셨어요. 저더러 걷게 하라고 하셨고요.
 
 **Clément** : 걷게요? 말 그대로요?
 
@@ -454,15 +450,11 @@
 
 **Clément** : 그중 누가 파리로 건 제 통화를 들었을까요?
 
-**Awa** : 마지막 부류예요. 나머지 둘은 날씨 이야기를 알아들을 만큼 귀가 밝지 않거든요.
+**Awa** : 마지막 부류예요. 나머지 둘은 암시를 알아들을 만큼 귀가 밝지 않거든요.
 
-**Clément** : 제 날씨 이야기가 마음에 드셨나요?
+**Clément** : 제 통화를 듣지도 않은 분치고는 확신이 대단하시군요.
 
-**Awa** : 훌륭했어요. 소금, 리옹의 사촌, 이모. 시 같았어요.
-
-**Clément** : 모두를 웃기진 못한 시였나 보군요.
-
-**Awa** : 시는 늘 이해 못 하는 사람들이 읽고 베껴 적죠.
+**Awa** : 들을 필요 없어요. 파리에 대고 비 이야기를 하면 시를 읊는 거고, 시는 늘 이해 못 하는 사람들이 베껴 적죠.
 
 ### 장면 5. L'avocat sur le ponton — 부두, 오전 열한 시
 
@@ -478,7 +470,7 @@
 
 **Clément** : 예를 들어 장관 사무실이요?
 
-**Joël** : 그렇게는 말하지 않겠습니다. 사무실들은 없앨 수 있는 기록을 좋아한다고 말할 뿐이죠.
+**Joël** : 거기까지는 말하지 않겠습니다. 사무실들은 없앨 수 있는 기록을 좋아한다고 말할 뿐이죠.
 
 **Clément** : 사무실인지 호텔인지 어떻게 알죠?
 
@@ -556,7 +548,7 @@
 
 ### 장면 8. Le balayage — 호텔 복도 비품실, 오후
 
-**Dembélé** : 한 시간 동안 객실을 살펴봤습니다. 콘센트, 전등, 걸레받이, 책상 밑까지요.
+**Dembélé** : 급히 바마코에서 파견됐습니다. 한 시간 동안 객실을 살펴봤습니다. 콘센트, 전등, 걸레받이, 책상 밑까지요.
 
 **Clément** : 그래서요? 전화기에서 마이크를 찾았습니까?
 
@@ -588,7 +580,7 @@
 
 **Awa** : 오늘 아침 아버지가 바마코에서 전화하셨어요. 상자에 대해 아세요.
 
-**Clément** : 뎀벨레가 찾기 전에 이미 아셨겠죠.
+**Clément** : 제가 알아내기 전에 이미 아셨겠죠.
 
 **Awa** : 엿듣는 사람은 초대받을 줄 모르는 사람들이라고 하세요.
 

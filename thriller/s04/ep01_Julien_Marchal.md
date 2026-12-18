@@ -32,7 +32,7 @@
 
 **Clément** : Quel est le lien avec le Sahel ?
 
-**Aubry** : Le retrait de nos troupes a laissé un vide. Quelqu'un a signé un contrat pour le combler, avec des hommes qui ne portent aucun drapeau.
+**Aubry** : Le retrait de nos troupes a laissé un vide. Quelqu'un a signé un contrat pour combler ce vide, avec des hommes qui ne portent aucun drapeau.
 
 **Clément** : Des mercenaires. Et le contrat se paierait en tableaux ?
 
@@ -96,7 +96,7 @@
 
 **Clément** : C'est un beau métier aussi.
 
-**La passagère** : Non, mais c'est honnête. On dit ce qu'on vend.
+**La passagère** : Pas vraiment, mais c'est honnête. On dit ce qu'on vend.
 
 **Clément** : Dans l'art, on dit rarement ce qu'on vend, c'est vrai.
 
@@ -114,13 +114,13 @@
 
 **Odile** : Monsieur Marchal ? Vous êtes en avance, c'est rare dans ce métier.
 
-**Clément** : Madame Hanin. Je préfère attendre devant une porte que courir derrière elle.
+**Clément** : Madame Hanin. Je préfère attendre devant une porte plutôt que de courir derrière elle.
 
 **Odile** : Joli. Entrez. Nous n'ouvrons qu'à onze heures, mais la galerie respire mieux le matin.
 
 **Clément** : C'est une belle lumière. Les murs sont d'un blanc très particulier.
 
-**Odile** : Blanc de Meudon, tiré à la chaux. Les tableaux y paraissent plus chers.
+**Odile** : Blanc de Meudon, passé à la chaux. Les tableaux y paraissent plus chers.
 
 **Clément** : Vous plaisantez, je crois.
 
@@ -144,7 +144,7 @@
 
 ### 장면 5. Le tour du propriétaire — 화랑 내부
 
-**Inès** : Bonjour ! Vous êtes le nouveau ? Je suis Inès, la responsable des ventes.
+**Inès** : Bonjour ! Vous êtes le nouveau ? Je suis Inès, la responsable des ventes. Je vous fais le tour du propriétaire.
 
 **Clément** : Julien Marchal. Enchanté. Madame Hanin m'a dit que vous me montreriez tout.
 
@@ -184,7 +184,7 @@
 
 **Clément** : Un tableau avec une bonne provenance se vend mieux.
 
-**Inès** : Et un tableau sans provenance se vend en silence. Troisième mot : le certificat.
+**Inès** : Et un tableau sans provenance se vend en silence. Troisième mot : le certificat d'authenticité.
 
 **Clément** : Un document signé qui garantit l'authenticité.
 
@@ -308,11 +308,11 @@
 
 **Garnier** : Et ton frère ? Tu es allé au cimetière le mois dernier ?
 
-**Clément** : Pas encore, maman. Je irai le premier dimanche du mois.
+**Clément** : Pas encore, maman. Je irai le premier dimanche du mois prochain.
 
-**Garnier** : Stop. Tu dis « J'irai », pas « Je irai ». Et ta mère ne dit pas « maman » mais « maman » avec un accent breton.
+**Garnier** : Stop. On dit « J'irai », pas « Je irai ». Et souviens-toi : ta mère est bretonne, elle s'inquiète pour tout.
 
-**Clément** : Pardon. Je recommence. J'irai le premier dimanche du mois.
+**Clément** : Pardon. Je recommence. J'irai le premier dimanche du mois prochain.
 
 **Garnier** : Mieux. Ton appartement du onzième, il est à quel étage ?
 
@@ -326,7 +326,7 @@
 
 **Clément** : Je garde. Bonne nuit, maman. Je t'appelle samedi prochain.
 
-**Garnier** : Bonne nuit, mon grand. Et demain, un grand sourire à Odile.
+**Garnier** : Bonne nuit, mon grand. Et lundi, un grand sourire à Odile.
 
 *(Clément raccroche. Julien Marchal a désormais une mère, un frère mort et un loyer.)*
 
@@ -351,10 +351,10 @@
 | 13 | un certificat d'authenticité | B2 | 진품 증명서 | 장면 6 |
 | 14 | la formule du midi | A2 | 점심 세트 메뉴 | 장면 7 |
 | 15 | on sait où on en est | B1 | 어디까지 왔는지 안다 | 장면 7 |
-| 16 | poser une question piège | B1 | 함정 질문을 하다 | 장면 8 |
+| 16 | poser une question piège | B1 | 함정 질문을 하다 | 장면 9 |
 | 17 | Je vous écoute | A2 | 말씀하세요 (듣고 있습니다) | 장면 8 |
 | 18 | laisser un défaut dans une légende | B2 | 위장 신분에 일부러 흠을 남기다 | 장면 9 |
-| 19 | baisser les yeux | B1 | 눈을 내리깔다 | 장면 10 |
+| 19 | avoir de la mémoire | A2 | 기억력이 좋다 | 장면 4 |
 
 ---
 
@@ -400,21 +400,21 @@
 
 **Garnier** : 머릿속에서 "너"는 없어, 클레망. 이제 클레망은 없어. 면접처럼 대답해.
 
-**Clément** : 미안합니다. 낭트에서 태어났습니다. 아버지는 역 근처에서 약국을 하셨어요.
+**Clément** : 미안. 낭트에서 태어났습니다. 아버지는 역 근처에서 약국을 하셨어요.
 
-**Garnier** : 학력은요?
+**Garnier** : 학력은?
 
 **Clément** : 렌에서 미술사 학사, 그다음 유산 관리 석사입니다.
 
-**Garnier** : 첫 직장은요?
+**Garnier** : 첫 직장은?
 
 **Clément** : 보르도의 작은 화랑에서 조수로 3년 일했습니다. 그곳은 2019년에 문을 닫았고요.
 
-**Garnier** : 왜 문을 닫았죠?
+**Garnier** : 왜 문을 닫았지?
 
 **Clément** : 주인이 은퇴했는데 아무도 임대 계약을 이어받으려 하지 않았습니다.
 
-**Garnier** : 좋아. 그다음 2년이 비어 있어. 뭐라고 말하겠어요?
+**Garnier** : 좋아. 그다음 2년이 비어 있어. 뭐라고 말할 거야?
 
 **Clément** : 리스본에서 독립 중개인 밑에서 일했습니다. 포르투갈 현대미술만 자문했고요.
 
@@ -424,7 +424,7 @@
 
 **Garnier** : 직업 위장의 황금률은 이거야. 증명할 수 없는 건 절대 거짓말하지 마.
 
-**Clément** : 그럼 거짓말은 적게 하되 잘하겠습니다.
+**Clément** : 그럼 거짓말은 적게 하고, 대신 잘 하지.
 
 ### 장면 3. La ligne 9 — 지하철, 월요일 아침
 
@@ -442,7 +442,7 @@
 
 **Clément** : 그것도 좋은 직업이죠.
 
-**La passagère** : 아니에요, 하지만 정직하긴 해요. 파는 걸 그대로 말하니까요.
+**La passagère** : 글쎄요, 그래도 정직하긴 해요. 파는 걸 그대로 말하니까요.
 
 **Clément** : 미술에선 파는 걸 그대로 말하는 일이 드물긴 하죠.
 
@@ -490,7 +490,7 @@
 
 ### 장면 5. Le tour du propriétaire — 화랑 내부
 
-**Inès** : 안녕하세요! 새로 오신 분이죠? 판매 담당 이네스예요.
+**Inès** : 안녕하세요! 새로 오신 분이죠? 판매 담당 이네스예요. 제가 안을 한 바퀴 안내해 드릴게요.
 
 **Clément** : 쥘리앵 마르샬입니다. 반갑습니다. 아냉 대표님이 전부 보여 주실 거라고 하셨어요.
 
@@ -530,7 +530,7 @@
 
 **Clément** : 내력이 좋은 그림이 더 잘 팔리죠.
 
-**Inès** : 내력이 없는 그림은 조용히 팔리고요. 세 번째 단어는 증명서예요.
+**Inès** : 내력이 없는 그림은 조용히 팔리고요. 세 번째 단어는 진품 증명서예요.
 
 **Clément** : 진품임을 보증하는 서명 문서군요.
 
@@ -628,7 +628,7 @@
 
 **Garnier** : 진짜로. 치즈를 싫어한다든가 비행기가 무섭다고 해.
 
-**Clément** : 치즈를 싫어하는 걸로 하죠. 애국적 희생이 되겠군요.
+**Clément** : 치즈는 싫어하는 걸로 할게. 애국적 희생이겠군.
 
 **Garnier** : 농담하지 마. 거기선 너 혼자야, 출입증도 없고 현장 팀도 없어.
 
@@ -636,11 +636,11 @@
 
 **Garnier** : 일주일에 한 번, 목요일에, 매번 다른 공중전화나 카페에서 걸어.
 
-**Clément** : 화랑에서 개인 번호를 물으면요?
+**Clément** : 화랑에서 개인 번호를 물으면?
 
 **Garnier** : 쥘리앵의 번호를 줘. 이미 개통돼 있고 음성사서함도 있어.
 
-**Clément** : 누구 목소리로요?
+**Clément** : 누구 목소리로?
 
 **Garnier** : 네 목소리로. 지어낼 수 없는 건 목소리뿐이야.
 
@@ -656,9 +656,9 @@
 
 **Clément** : 아직요, 엄마. 다음 달 첫 일요일에 갈게요.
 
-**Garnier** : 중단. "Je irai"가 아니라 "J'irai"야. 그리고 어머니는 브르타뉴 억양으로 말하셔.
+**Garnier** : 중단. "Je irai"가 아니라 "J'irai"야. 그리고 기억해. 어머니는 브르타뉴 분이고 매사에 걱정이 많으셔.
 
-**Clément** : 미안해. 다시 할게. 다음 달 첫 일요일에 갈게요.
+**Clément** : 미안. 다시 할게요. 다음 달 첫 일요일에 갈게요.
 
 **Garnier** : 좋아. 11구 아파트는 몇 층이지?
 
@@ -672,6 +672,6 @@
 
 **Clément** : 기억할게요. 잘 자요, 엄마. 다음 토요일에 전화할게요.
 
-**Garnier** : 잘 자, 아들. 그리고 내일은 오달에게 환한 미소를 지어.
+**Garnier** : 잘 자, 아들. 그리고 월요일엔 오달에게 환한 미소를 지어.
 
 *(클레망은 전화를 끊는다. 쥘리앵 마르샬에겐 이제 어머니와 죽은 형, 월세가 있다.)*

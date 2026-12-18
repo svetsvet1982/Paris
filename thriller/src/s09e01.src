@@ -8,7 +8,7 @@
 @summary: 다섯 명이던 후보가 기록실 대조 끝에 문서·작전 연락관 Garnier와 브뤼셀 연락관 Roy 둘로 압축된다. 클레망은 접근·동기·기회·행동 네 기준으로 선별 근거를 정리하고, 점심에 만난 모리스에게서 "유리는 숨기지 않고 왜곡할 뿐"이라는 한 문장을 듣는다.
 
 ## 1. Deux noms sur une feuille — 오브리의 집무실, 오전 8시
-Aubry: Asseyez-vous, Laporte. Je n'ai pas beaucoup de temps, mais vous en aurez besoin de plus que moi. || 앉으세요, 라포르트. 내겐 시간이 많지 않지만, 당신에게는 나보다 더 필요할 겁니다.
+Aubry: Asseyez-vous, Laporte. Je n'ai pas beaucoup de temps, mais vous aurez besoin de plus de temps que moi. || 앉으세요, 라포르트. 내겐 시간이 많지 않지만, 당신에게는 나보다 더 필요할 겁니다.
 Clément: Je vous écoute, madame la directrice. || 듣고 있습니다, 국장님.
 Aubry: Vous m'aviez promis une liste réduite avant la fin du mois. Nous y sommes. || 월말 전에 압축된 명단을 주겠다고 하셨죠. 그 시점입니다.
 Clément: Elle l'est, en effet. De cinq noms, il n'en reste que deux. || 그렇습니다. 다섯 명 중에서 둘만 남았습니다.
@@ -54,7 +54,7 @@ Clément: Une vingtaine, c'est beaucoup pour un simple service de liaison. || �
 L'archiviste: Les documents ne dorment pas, monsieur. Ni ceux qui les gardent. || 문서는 잠들지 않습니다, 선생님. 그것을 지키는 사람들도요.
 Clément: Je vais dresser un tableau : accès, motif, occasion, comportement. || 표를 하나 만들겠습니다. 접근, 동기, 기회, 행동.
 L'archiviste: Quatre colonnes pour deux hommes ? Vous êtes méthodique. || 두 사람에 네 개 열이라니, 체계적이시군요.
-Clément: Il vaut mieux être méthodique que injuste. || 불공정한 것보다는 체계적인 편이 낫습니다.
+Clément: Il vaut mieux être méthodique qu'injuste. || 불공정한 것보다는 체계적인 편이 낫습니다.
 
 ## 4. Le déjeuner — 브라스리 르 샤틀렝, 낮 12시 반
 Morisse: Tu es en retard de cinq minutes, ce qui chez toi équivaut à une confession. || 오 분 늦었구나. 너한테는 고백이나 마찬가지지.
@@ -105,8 +105,8 @@ Roy: Moi ? Seulement mes notes de frais. À la semaine prochaine. || 나? 경비
 
 ## 7. La grille — 클레망의 사무실, 오후 4시
 Clément: Premier critère : l'accès. Garnier voit les originaux, Roy ne reçoit que des copies certifiées. || 첫째 기준, 접근. Garnier는 원본을 보고 Roy는 인증 사본만 받는다.
-L'analyste: Je vous suis. Continuez. || 따라가고 있어요. 계속하세요.
-Clément: Deuxième critère : le mobile. Roy a des dettes, Garnier n'en a pas, ce qui est plus troublant. || 둘째 기준, 동기. Roy에겐 빚이 있고 Garnier에겐 없다. 그쪽이 더 수상쩍다.
+L'analyste: Et les copies certifiées, c'est la Direction qui les certifie ? || 인증 사본은 본청이 인증하는 건가요?
+Clément: Oui, ce qui limite Roy. Deuxième critère : le mobile. Roy a des dettes, Garnier n'en a pas, ce qui est plus troublant. || 그렇죠, 그래서 Roy의 폭이 좁아집니다. 둘째 기준, 동기. Roy에겐 빚이 있고 Garnier에겐 없다. 그쪽이 더 수상쩍다.
 L'analyste: Pourquoi plus troublant ? Une absence de dette, ce n'est pas un indice. || 왜 더 수상하죠? 빚이 없다는 건 단서가 아닌데요.
 Clément: Un homme sans besoin d'argent a besoin d'autre chose. Reste à savoir de quoi. || 돈이 필요 없는 사람은 다른 무언가가 필요한 법이죠. 그게 무엇인지가 문제입니다.
 L'analyste: Troisième critère ? || 세 번째 기준은요?
@@ -174,7 +174,7 @@ Raison de plus pour que | C1 | 그만큼 더 ~해야 한다 | 장면 1
 Un alibi n'est qu'une absence | C1 | 알리바이는 부재일 뿐 (관용적 경구) | 장면 1
 une grille de critères | B2 | 평가 기준표 | 장면 1·7
 Tu me flattes | B2 | 과찬이다 | 장면 2
-Tu me dois un café | B1 | 커피 한 잔 빚졌어 | 장면 2·8
+Tu me dois un café | B1 | 커피 한 잔 빚졌어 | 장면 2
 Je consulte sur place | B2 | 현장에서 열람하다 | 장면 3
 les relevés d'accès | B2 | 접근 기록 | 장면 3
 Il vaut mieux être méthodique | B2 | 체계적인 편이 낫다 | 장면 3

@@ -16,7 +16,7 @@
 
 ### 장면 1. Le bureau de la directrice — 파리 본부, 금요일 아침 6시 50분
 
-**Assistant** : Madame la directrice, vous êtes là depuis cinq heures. Je vous apporte un café.
+**Assistant** : Madame la directrice, vous êtes là depuis quatre heures. Je vous apporte un café.
 
 **Aubry** : Posez-le sur le coin du bureau, merci. Quel est mon emploi du temps, ce matin ?
 
@@ -28,7 +28,7 @@
 
 **Aubry** : Une nature personnelle, c'est la seule qui décourage les questions.
 
-**Assistant** : Compris. Vous avez reçu à six heures vingt un message chiffré de Djibouti.
+**Assistant** : Compris. Vous avez reçu à quatre heures dix un message chiffré de Mombasa.
 
 **Aubry** : Je l'ai lu : « Refus. Porte entrouverte. Je rentre. » Quatre mots, et pourtant ils pèsent.
 
@@ -58,7 +58,7 @@
 
 **Aubry** : Bonjour. Vous avez dormi ?
 
-**Clément** : Deux heures dans un avion, quarante minutes sur un muret. Cela fait trois heures de sommeil de qualité discutable.
+**Clément** : Vingt minutes sur un muret, une heure quarante dans un avion, un siège qui ne s'incline pas. Un sommeil de qualité discutable.
 
 **Aubry** : C'est mieux que rien. Je préfère que vous soyez réveillé pour ce que vous allez me dire.
 
@@ -124,7 +124,7 @@
 
 **Clément** : Et cela a fonctionné. Les détails sont réapparus.
 
-**Aubry** : Dans les papiers d'un homme que vous connaissez : Garnier. Puis, plus haut, dans ceux de la Concertation.
+**Aubry** : Dans les papiers d'un homme que vous connaissez : Garnier. Puis, plus haut, dans ceux du Conseil.
 
 **Clément** : Le Conseil. Donc ces détails inventés, c'est lui qui les a transformés en scénario pour le convoi ?
 
@@ -138,7 +138,7 @@
 
 **Clément** : Je figurais sur la liste des lecteurs suspects ?
 
-**Aubry** : Tout le monde y figurait, moi compris. Une liste de suspects n'a jamais de pronoms de confiance.
+**Aubry** : Tout le monde y figurait, moi compris. Une liste de suspects n'a pas de place pour la confiance.
 
 **Clément** : Vous m'avez donc soupçonné pendant cinq ans.
 
@@ -264,11 +264,11 @@
 
 **Aubry** : Un : nommez précisément ce que vous avez fait. Pas « mes erreurs », mais « le rapport du douze mars ».
 
-**Clément** : Deux ?
+**Clément** : Je peux le faire, c'est précis. Et ensuite ?
 
 **Aubry** : Deux : dites ce que cela lui a coûté, avec ses mots à lui, pas les vôtres.
 
-**Clément** : Trois ?
+**Clément** : Ses mots à lui… cela demandera de l'écoute. Et le troisième ?
 
 **Aubry** : Trois : ne demandez rien en échange. Ni pardon, ni coopération, ni même un regard.
 
@@ -312,7 +312,7 @@
 
 **Nora** : Et Samir ?
 
-**Clément** : Il aura sa décharge dans une heure. Bastien, il faut un billet de Mombasa à Djibouti, ce soir.
+**Clément** : Le scan de sa décharge est déjà arrivé, l'original suit par la valise. Bastien, il faut un billet de Mombasa à Djibouti, ce soir.
 
 **Bastien** : Pour qui ? Il n'a pas encore accepté.
 
@@ -352,7 +352,7 @@
 
 ### 장면 1. Le bureau de la directrice — 파리 본부, 금요일 아침 6시 50분
 
-**Assistant** : 국장님, 다섯 시부터 여기 계셨습니다. 커피 가져왔습니다.
+**Assistant** : 국장님, 네 시부터 여기 계셨습니다. 커피 가져왔습니다.
 
 **Aubry** : 책상 모서리에 놓아 주세요, 고마워요. 오늘 아침 제 일정은요?
 
@@ -364,7 +364,7 @@
 
 **Aubry** : 개인 사정이라고 하세요, 질문을 막는 유일한 성질이니까요.
 
-**Assistant** : 알겠습니다. 6시 20분에 지부티에서 암호화된 메시지가 왔습니다.
+**Assistant** : 알겠습니다. 4시 10분에 몸바사에서 암호화된 메시지가 왔습니다.
 
 **Aubry** : 읽었습니다. "거절. 문은 반쯤 열림. 돌아감." 네 마디인데도 무겁군요.
 
@@ -394,7 +394,7 @@
 
 **Aubry** : 안녕하세요. 잤습니까?
 
-**Clément** : 비행기에서 두 시간, 담장에서 사십 분. 질이 의심스러운 세 시간입니다.
+**Clément** : 담장에서 이십 분, 비행기에서 한 시간 사십 분, 젖혀지지 않는 좌석. 질이 의심스러운 잠이었습니다.
 
 **Aubry** : 없는 것보다는 낫죠. 지금 하려는 이야기를 깨어 있는 채로 하길 바랍니다.
 
@@ -430,7 +430,7 @@
 
 **Clément** : 네 번째 정보 이후였죠.
 
-**Aubry** : 네 번째 이후 맞습니다. 앞의 넷은 당신이 믿도록 진짜였어요.
+**Aubry** : 네 번째 이후, 맞습니다. 앞의 넷은 당신이 믿도록 진짜였어요.
 
 **Clément** : 제가 믿도록. 그러니 저는 전달 도구로 이용된 거군요.
 
@@ -460,7 +460,7 @@
 
 **Clément** : 그리고 효과가 있었군요. 세부 사항이 다시 나타났으니까요.
 
-**Aubry** : 당신이 아는 사람의 서류에서요, 가르니에. 그다음에는 더 위, 협의회의 서류에서.
+**Aubry** : 당신이 아는 사람의 서류에서요, 가르니에. 그다음에는 더 위, 르 콩세유의 서류에서.
 
 **Clément** : 르 콩세유. 그러니까 지어낸 세부 사항을 그쪽이 호송대 시나리오로 바꿨다는 거군요?
 
@@ -474,7 +474,7 @@
 
 **Clément** : 제가 의심 대상 독자 명단에 있었습니까?
 
-**Aubry** : 모두 있었습니다, 저 포함해서요. 의심 명단에는 신뢰의 대명사가 없어요.
+**Aubry** : 모두 있었습니다, 저 포함해서요. 의심 명단에는 신뢰가 들어설 자리가 없어요.
 
 **Clément** : 그럼 5년 동안 저를 의심하셨군요.
 
@@ -600,11 +600,11 @@
 
 **Aubry** : 하나, 무엇을 했는지 정확히 부르세요. "제 실수들"이 아니라 "3월 12일자 보고서"라고요.
 
-**Clément** : 둘은요?
+**Clément** : 그건 할 수 있습니다, 구체적이니까요. 그다음은요?
 
 **Aubry** : 둘, 그것이 그에게 무엇을 치르게 했는지 당신 말이 아니라 그의 말로 하세요.
 
-**Clément** : 셋은요?
+**Clément** : 그의 말로… 귀 기울여야겠군요. 셋째는요?
 
 **Aubry** : 셋, 대가로 아무것도 요구하지 마세요. 용서도 협조도 눈길조차도요.
 
@@ -648,7 +648,7 @@
 
 **Nora** : 사미르는?
 
-**Clément** : 한 시간 안에 해제문을 받게 될 거야. 바스티앵, 오늘 밤 몸바사에서 지부티로 오는 표가 필요해요.
+**Clément** : 해제문 스캔본은 이미 왔고 원본은 행낭으로 와. 바스티앵, 오늘 밤 몸바사에서 지부티로 오는 표가 필요해요.
 
 **Bastien** : 누구 이름으로요? 아직 수락하지 않았잖아요.
 

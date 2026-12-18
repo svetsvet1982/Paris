@@ -16,15 +16,15 @@
 
 ### 장면 1. Le départ de l'hôtel — 호텔 프런트, 아침 7시
 
-**Le réceptionniste** : Bonjour monsieur Marchal. Vous nous quittez déjà ?
+**Le réceptionniste** : Bonjour monsieur Maurel. Vous nous quittez déjà ?
 
 **Clément** : Oui, mon vol est à dix heures. Je voudrais régler ma note.
 
-**Le réceptionniste** : Cinq nuits, chambre trois cent douze, avec les petits déjeuners. Voici la facture.
+**Le réceptionniste** : Quatre nuits, chambre trois cent douze, avec les petits déjeuners. Voici la facture.
 
 **Clément** : Il y a une erreur : je n'ai pris le minibar qu'une fois.
 
-**Le réceptionniste** : Vous avez raison, je corrige. Voilà, c'est cent douze mille francs.
+**Le réceptionniste** : Vous avez raison, je corrige. Voilà, c'est quatre-vingt-dix mille francs CFA.
 
 **Clément** : Je paie par carte. Et je voudrais un reçu détaillé, s'il vous plaît.
 
@@ -32,7 +32,7 @@
 
 **Clément** : Oui, Delmas Conseil, avec l'adresse de Paris.
 
-**Le réceptionniste** : Voilà. J'ai gardé votre passeport en sécurité, le voici.
+**Le réceptionniste** : Voilà. Vérifiez bien que vous n'avez rien oublié dans le coffre de la chambre.
 
 **Clément** : Merci pour tout. Le personnel a été très aimable.
 
@@ -48,7 +48,7 @@
 
 **L'agent** : Bonjour. Passeport et billet, s'il vous plaît.
 
-**Clément** : Voici. Marchal, Niamey-Paris. J'ai une valise à enregistrer.
+**Clément** : Voici. Maurel, Niamey-Paris. J'ai une valise à enregistrer.
 
 **L'agent** : Posez-la sur la balance. Dix-neuf kilos. C'est bon.
 
@@ -104,7 +104,7 @@
 
 ### 장면 4. À la porte d'embarquement — 게이트 2
 
-**Clément** : Pardon, mademoiselle, c'est bien la porte pour Paris ?
+**Clément** : Pardon, madame, c'est bien la porte pour Paris ?
 
 **Mme Lefèvre** : Oui, mais l'embarquement est retardé de vingt minutes.
 
@@ -112,7 +112,7 @@
 
 **Mme Lefèvre** : Je vous en prie. Appelez-moi Claire, ce sera plus simple.
 
-**Clément** : Julien. Vous rentrez en France pour longtemps ?
+**Clément** : Loïc. Vous rentrez en France pour longtemps ?
 
 **Mme Lefèvre** : Je pars voir mes petits-enfants à Bordeaux. Je suis professeure retraitée.
 
@@ -144,7 +144,7 @@
 
 **Clément** : Non, merci. Je me retourne un instant. Pardon.
 
-*(Il compte les rangs. L'homme à la veste beige est assis en vingt-deux D, quatre rangées derrière.)*
+*(Il compte les rangs. L'homme à la veste beige est assis en vingt-deux D, huit rangées derrière.)*
 
 **L'hôtesse** : Vous cherchez quelqu'un, monsieur ?
 
@@ -168,21 +168,21 @@
 
 **Le policier** : Passeport, s'il vous plaît. Vous arrivez de Niamey ?
 
-**Clément** : Oui, après cinq jours de voyage d'affaires.
+**Clément** : Oui, après quatre jours de voyage d'affaires.
 
 **Le policier** : Vous n'avez rien à déclarer ?
 
 **Clément** : Un foulard et un tissu, c'est tout.
 
-**Le policier** : Très bien. Bon retour en France, monsieur Marchal.
+**Le policier** : Très bien. Bon retour en France, monsieur Maurel.
 
-**Clément** : Merci. Le passeport est bon pour cette fois, n'est-ce pas ?
+**Clément** : Merci. Tout est en ordre, n'est-ce pas ?
 
 **Le policier** : Pourquoi, il y aurait un problème ? Non, tout est en règle. Passez.
 
 *(Clément sourit : c'est la première fois qu'il répond à un faux nom sans y penser.)*
 
-**Mme Lefèvre** : Au revoir, monsieur Marchal. Faites attention à vos contrats.
+**Mme Lefèvre** : Au revoir, monsieur Maurel. Faites attention à vos contrats.
 
 **Clément** : Au revoir, madame. Embrassez vos petits-enfants.
 
@@ -224,7 +224,7 @@
 
 **Le contrôleur** : Contrôle des titres de transport, messieurs dames !
 
-**Clément** : Voici mon billet. Je descends à Gare du Nord.
+**Clément** : Voici mon billet. Je descends à Châtelet.
 
 **Le contrôleur** : C'est bon. Mais vous êtes monté à l'aéroport, n'est-ce pas ?
 
@@ -327,7 +327,7 @@
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
 | 1 | régler sa note | B1 | 숙박·식사비를 계산하다 | 장면 1 |
-| 2 | une facture détaillée | B1 | 상세 청구서 | 장면 1 |
+| 2 | un reçu détaillé | B1 | 상세 영수증 | 장면 1 |
 | 3 | Pas de souci | A2 | 걱정 마세요 | 장면 1 |
 | 4 | une carte d'embarquement | A2 | 탑승권 | 장면 2 |
 | 5 | près du hublot | A2 | 창가 쪽 | 장면 2 |
@@ -351,15 +351,15 @@
 
 ### 장면 1. Le départ de l'hôtel — 호텔 프런트, 아침 7시
 
-**Le réceptionniste** : 안녕하세요, 마르샬 씨. 벌써 떠나십니까?
+**Le réceptionniste** : 안녕하세요, 모렐 씨. 벌써 떠나십니까?
 
 **Clément** : 네, 비행기가 10시입니다. 숙박비를 계산하고 싶어요.
 
-**Le réceptionniste** : 닷새 밤, 312호, 아침 식사 포함입니다. 청구서 여기 있습니다.
+**Le réceptionniste** : 나흘 밤, 312호, 아침 식사 포함입니다. 청구서 여기 있습니다.
 
 **Clément** : 잘못된 게 있네요. 미니바는 한 번밖에 안 썼어요.
 
-**Le réceptionniste** : 맞습니다, 수정하겠습니다. 자, 11만2천 프랑입니다.
+**Le réceptionniste** : 맞습니다, 수정하겠습니다. 자, 9만 CFA프랑입니다.
 
 **Clément** : 카드로 내겠습니다. 상세 영수증도 부탁합니다.
 
@@ -367,7 +367,7 @@
 
 **Clément** : 네, 델마 컨설팅, 파리 주소로요.
 
-**Le réceptionniste** : 여기 있습니다. 여권은 안전하게 보관했어요, 돌려드립니다.
+**Le réceptionniste** : 여기 있습니다. 방 금고에 두고 가신 물건이 없는지 잘 확인하세요.
 
 **Clément** : 모든 게 고맙습니다. 직원분들이 아주 친절했어요.
 
@@ -383,7 +383,7 @@
 
 **L'agent** : 안녕하세요. 여권과 항공권 부탁드립니다.
 
-**Clément** : 여기요. 마르샬, 니아메-파리. 부칠 가방이 하나 있습니다.
+**Clément** : 여기요. 모렐, 니아메-파리. 부칠 가방이 하나 있습니다.
 
 **L'agent** : 저울에 올려 주세요. 19킬로. 괜찮습니다.
 
@@ -439,7 +439,7 @@
 
 ### 장면 4. À la porte d'embarquement — 게이트 2
 
-**Clément** : 실례합니다, 아가씨. 여기가 파리행 게이트가 맞나요?
+**Clément** : 실례합니다, 부인. 여기가 파리행 게이트가 맞나요?
 
 **Mme Lefèvre** : 네, 그런데 탑승이 20분 지연됐어요.
 
@@ -447,7 +447,7 @@
 
 **Mme Lefèvre** : 앉으세요. 클레르라고 불러 주세요, 그게 더 간단해요.
 
-**Clément** : 쥘리앵입니다. 프랑스에는 오래 계실 건가요?
+**Clément** : 로이크입니다. 프랑스에는 오래 계실 건가요?
 
 **Mme Lefèvre** : 보르도의 손주들을 보러 갑니다. 퇴직 교사예요.
 
@@ -479,7 +479,7 @@
 
 **Clément** : 괜찮습니다. 잠깐 뒤를 돌아볼게요. 실례합니다.
 
-*(그는 열을 센다. 베이지 재킷의 남자는 네 줄 뒤 22D에 앉아 있다.)*
+*(그는 열을 센다. 베이지 재킷의 남자는 여덟 줄 뒤 22D에 앉아 있다.)*
 
 **L'hôtesse** : 누구를 찾으세요, 손님?
 
@@ -503,21 +503,21 @@
 
 **Le policier** : 여권 주세요. 니아메에서 오셨습니까?
 
-**Clément** : 네, 닷새 출장 후입니다.
+**Clément** : 네, 나흘 출장 후입니다.
 
 **Le policier** : 신고할 물품 없습니까?
 
 **Clément** : 스카프 하나와 천 한 장뿐입니다.
 
-**Le policier** : 좋습니다. 프랑스에 돌아오신 걸 환영합니다, 마르샬 씨.
+**Le policier** : 좋습니다. 프랑스에 돌아오신 걸 환영합니다, 모렐 씨.
 
-**Clément** : 감사합니다. 이번엔 여권에 문제없죠?
+**Clément** : 감사합니다. 다 정상이죠?
 
 **Le policier** : 왜요, 문제가 있어야 하나요? 아니요, 다 정상입니다. 지나가세요.
 
 *(클레망은 미소 짓는다. 가짜 이름에 생각 없이 대답한 건 처음이다.)*
 
-**Mme Lefèvre** : 안녕히 가세요, 마르샬 씨. 계약서 조심하세요.
+**Mme Lefèvre** : 안녕히 가세요, 모렐 씨. 계약서 조심하세요.
 
 **Clément** : 안녕히 가세요, 부인. 손주들을 안아 주세요.
 
@@ -559,7 +559,7 @@
 
 **Le contrôleur** : 승차권 검사입니다, 여러분!
 
-**Clément** : 여기 제 표입니다. 북역에서 내립니다.
+**Clément** : 여기 제 표입니다. 샤틀레에서 내립니다.
 
 **Le contrôleur** : 괜찮습니다. 하지만 공항에서 타셨죠?
 
@@ -653,4 +653,4 @@
 
 **Clément** : 네, 엄마, 사무실에서요. 사랑해요. 일요일에 봐요.
 
-*(그는 전화를 내려놓고 문을 이중으로 잠그고 창문을 확인한다. 머리카락은 아직 옷장 위에 있다.)*
+*(그는 전화를 내려놓고 문을 이중으로 잠그고 창문을 확인한다. 문과 벽 사이에 팽팽히 건 흰 실은 그대로다. 아무도 들어오지 않았다.)*

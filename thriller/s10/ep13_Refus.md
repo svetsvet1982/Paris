@@ -8,13 +8,13 @@
 | 난이도 | B2~C1 |
 | 분량 | 대사 142턴 · 장면 10개 · 핵심 표현 17개 |
 
-> 클레망은 한밤의 몸바사 항구에서 사미르를 만난다. 사미르는 한 시간 반을 기다렸지만 협조는 거절한다. 그는 "너는 나를 믿지 않았다"고 말하며, 보고서를 준 사람에게 입을 다물라는 지시를 받았고 아직 풀려나지 않았다고 암시한다. 클레망은 반박하지 않고 거절의 이유를 끝까지 듣는다.
+> 클레망은 한밤의 몸바사 항구에서 사미르를 만난다. 사미르는 두 시간 가까이 기다렸지만 협조는 거절한다. 그는 "너는 나를 믿지 않았다"고 말하며, 보고서를 준 사람에게 입을 다물라는 지시를 받았고 아직 풀려나지 않았다고 암시한다. 클레망은 반박하지 않고 거절의 이유를 끝까지 듣는다.
 
 ---
 
 ## 1. 원어 대사
 
-### 장면 1. Le quai sept — 몸바사 항구, 밤 11시 35분
+### 장면 1. Le quai sept — 몸바사 항구, 새벽 0시 50분
 
 **Gardien** : Halte, monsieur. Le port est fermé aux visiteurs après vingt-deux heures.
 
@@ -32,9 +32,9 @@
 
 **Clément** : Je peux entrer ? J'ai mon passeport.
 
-**Gardien** : Laissez-moi le noter. Vous sortirez avant une heure, sinon je dois prévenir.
+**Gardien** : Laissez-moi le noter. Vous sortirez avant quatre heures, sinon je dois prévenir.
 
-**Clément** : Une heure, c'est généreux. Merci beaucoup.
+**Clément** : Trois heures, c'est généreux. Merci beaucoup.
 
 **Gardien** : Prenez la lampe, il n'y a pas d'éclairage au bout.
 
@@ -44,7 +44,7 @@
 
 **Clément** : Je sais. C'est ce qui me gêne le plus.
 
-### 장면 2. Le thé debout — 7번 부두, 밤 11시 50분
+### 장면 2. Le thé debout — 7번 부두, 새벽 1시
 
 *(Samir est adossé à un conteneur, un gobelet fumant à la main. Il ne se retourne pas.)*
 
@@ -78,7 +78,7 @@
 
 **Samir** : Ma femme cuisine trop bien. Viens, on ne parle pas sans manger.
 
-### 장면 3. Le stand de nuit — 항구 야시장, 밤 자정
+### 장면 3. Le stand de nuit — 항구 야시장, 새벽 1시 10분
 
 **Vendeuse** : Bonsoir, messieurs. Brochettes, beignets, thé au gingembre ? Que désirez-vous ?
 
@@ -90,7 +90,7 @@
 
 **Vendeuse** : Sans piment ! Vous êtes un étranger, ça se voit tout de suite.
 
-**Samir** : Mettez-lui un peu de piment quand même, il se vexera moins que s'il goûte.
+**Samir** : Mettez-lui quand même un peu de piment, il faut bien qu'il apprenne.
 
 **Vendeuse** : D'accord, juste une pincée. Voilà, quinze cents shillings en tout.
 
@@ -108,7 +108,7 @@
 
 **Samir** : Mange. Tu te taisais mieux, autrefois, avec la bouche pleine.
 
-### 장면 4. Les nouvelles — 상자 위에서, 자정 20분
+### 장면 4. Les nouvelles — 상자 위에서, 새벽 1시 30분
 
 **Clément** : Comment va ta famille ? Tu as des enfants, maintenant ?
 
@@ -138,7 +138,7 @@
 
 **Samir** : Cohérent. C'est bien le mot qui te définit : cohérent, même quand tu as tort.
 
-### 장면 5. La question — 상자 위에서, 자정 40분
+### 장면 5. La question — 상자 위에서, 새벽 1시 50분
 
 **Clément** : Samir, je vais te poser la question maintenant, avant que la nuit ne s'épuise.
 
@@ -168,7 +168,7 @@
 
 **Samir** : Voilà ce que je craignais. Mon nom, dans un dossier, devant des inconnus.
 
-### 장면 6. « Tu ne m'as pas cru » — 상자 위에서, 새벽 1시
+### 장면 6. « Tu ne m'as pas cru » — 상자 위에서, 새벽 2시 10분
 
 **Samir** : Je vais te dire pourquoi je refuse, et tu ne m'interrompras pas.
 
@@ -200,7 +200,7 @@
 
 **Samir** : Tu ne m'as pas poussé, c'est vrai. Cela aussi, c'est nouveau.
 
-### 장면 7. L'art d'écouter un refus — 부두, 새벽 1시 20분
+### 장면 7. L'art d'écouter un refus — 부두, 새벽 2시 30분
 
 *(Clément repose son gobelet et s'oblige à ne rien dire pendant presque une minute.)*
 
@@ -232,7 +232,7 @@
 
 **Clément** : Je la garderai quoi qu'il arrive.
 
-### 장면 8. La phrase — 부두, 새벽 1시 40분
+### 장면 8. La phrase — 부두, 새벽 2시 50분
 
 **Samir** : Ne cherche pas la source chez moi. Cherche-la chez ceux à qui tu rends compte.
 
@@ -264,7 +264,7 @@
 
 **Samir** : C'est tout ce que j'avais à donner. Maintenant, laisse-moi finir mon thé.
 
-### 장면 9. Une condition, pas encore — 부두, 새벽 2시
+### 장면 9. Une condition, pas encore — 부두, 새벽 3시 10분
 
 **Samir** : Si un jour je dis oui, ce sera à mes conditions, pas aux tiennes.
 
@@ -296,7 +296,7 @@
 
 **Samir** : Tu n'es pas le seul. Va, il est tard.
 
-### 장면 10. Le retour — 항구 출구, 새벽 2시 30분
+### 장면 10. Le retour — 항구 출구, 새벽 3시 40분
 
 **Gardien** : Vous êtes à l'heure, monsieur. Un peu en avance, même.
 
@@ -314,7 +314,7 @@
 
 *(Clément répond par message : « Refus. Porte entrouverte. Je rentre. »)*
 
-**Gardien** : Votre voiture ne démarrera pas avant six heures, avec le couvre-feu du port.
+**Gardien** : Votre voiture ne démarrera pas avant quatre heures, avec le couvre-feu du port.
 
 **Clément** : Alors j'attendrai sur le muret. J'ai l'habitude des attentes qui servent à quelque chose.
 
@@ -354,7 +354,7 @@
 
 ## 3. 한글 번역
 
-### 장면 1. Le quai sept — 몸바사 항구, 밤 11시 35분
+### 장면 1. Le quai sept — 몸바사 항구, 새벽 0시 50분
 
 **Gardien** : 멈추세요, 선생님. 항구는 22시 이후 방문객 출입 금지입니다.
 
@@ -372,9 +372,9 @@
 
 **Clément** : 들어가도 됩니까? 여권 있습니다.
 
-**Gardien** : 적어 두겠습니다. 1시 전에 나오셔야 합니다, 안 그러면 보고해야 해요.
+**Gardien** : 적어 두겠습니다. 4시 전에 나오셔야 합니다, 안 그러면 보고해야 해요.
 
-**Clément** : 한 시간이면 넉넉하네요. 정말 감사합니다.
+**Clément** : 세 시간이면 넉넉하네요. 정말 감사합니다.
 
 **Gardien** : 손전등 가져가세요, 끝쪽에는 조명이 없어요.
 
@@ -384,7 +384,7 @@
 
 **Clément** : 알아요. 그게 가장 불편합니다.
 
-### 장면 2. Le thé debout — 7번 부두, 밤 11시 50분
+### 장면 2. Le thé debout — 7번 부두, 새벽 1시
 
 *(사미르는 컨테이너에 기대어 김이 나는 컵을 쥐고 있다. 돌아보지 않는다.)*
 
@@ -418,7 +418,7 @@
 
 **Samir** : 아내가 너무 요리를 잘해서. 와, 먹지 않고는 이야기 안 해.
 
-### 장면 3. Le stand de nuit — 항구 야시장, 밤 자정
+### 장면 3. Le stand de nuit — 항구 야시장, 새벽 1시 10분
 
 **Vendeuse** : 안녕하세요, 손님들. 꼬치, 도넛, 생강차 있어요. 뭘 드릴까요?
 
@@ -430,7 +430,7 @@
 
 **Vendeuse** : 고추 없이요! 외국분이시네요, 금방 알겠어요.
 
-**Samir** : 그래도 조금은 넣어 주세요, 직접 맛보는 것보다 덜 기분 상할 테니.
+**Samir** : 그래도 조금은 넣어 주세요, 배워야 하니까요.
 
 **Vendeuse** : 알겠어요, 아주 조금만요. 자, 합쳐서 1,500실링입니다.
 
@@ -448,7 +448,7 @@
 
 **Samir** : 먹어. 예전엔 입에 음식이 들어 있으면 더 조용했는데.
 
-### 장면 4. Les nouvelles — 상자 위에서, 자정 20분
+### 장면 4. Les nouvelles — 상자 위에서, 새벽 1시 30분
 
 **Clément** : 가족은 어때? 이제 아이들이 있지?
 
@@ -478,7 +478,7 @@
 
 **Samir** : 일관적. 바로 널 정의하는 말이네. 틀릴 때조차 일관적이지.
 
-### 장면 5. La question — 상자 위에서, 자정 40분
+### 장면 5. La question — 상자 위에서, 새벽 1시 50분
 
 **Clément** : 사미르, 밤이 다 가기 전에 이제 질문할게.
 
@@ -490,7 +490,7 @@
 
 **Clément** : 일부 세부 사항이 지금 공식 성명에 나오기 때문이야. 존재한 적 없는 창고.
 
-**Samir** : 켈아만. 그래서 알고 있구나.
+**Samir** : 켈아만. 그러니까 알고 있구나.
 
 **Clément** : 응. 그리고 네가 만든 게 아니라고 생각해.
 
@@ -508,7 +508,7 @@
 
 **Samir** : 그게 바로 내가 두려워한 거야. 내 이름이 서류에, 낯선 사람들 앞에.
 
-### 장면 6. « Tu ne m'as pas cru » — 상자 위에서, 새벽 1시
+### 장면 6. « Tu ne m'as pas cru » — 상자 위에서, 새벽 2시 10분
 
 **Samir** : 내가 왜 거절하는지 말해 줄게. 끊지 마.
 
@@ -540,7 +540,7 @@
 
 **Samir** : 밀어붙이지 않았네, 맞아. 그것도 새로워.
 
-### 장면 7. L'art d'écouter un refus — 부두, 새벽 1시 20분
+### 장면 7. L'art d'écouter un refus — 부두, 새벽 2시 30분
 
 *(클레망은 컵을 내려놓고 거의 1분 동안 아무 말도 하지 않으려 애쓴다.)*
 
@@ -572,7 +572,7 @@
 
 **Clément** : 무슨 일이 있어도 간직할게.
 
-### 장면 8. La phrase — 부두, 새벽 1시 40분
+### 장면 8. La phrase — 부두, 새벽 2시 50분
 
 **Samir** : 출처를 내게서 찾지 마. 네가 보고하는 사람들에게서 찾아.
 
@@ -604,7 +604,7 @@
 
 **Samir** : 내가 줄 수 있는 건 이게 전부야. 이제 차나 마저 마시게 해 줘.
 
-### 장면 9. Une condition, pas encore — 부두, 새벽 2시
+### 장면 9. Une condition, pas encore — 부두, 새벽 3시 10분
 
 **Samir** : 언젠가 내가 승낙한다면 네 조건이 아니라 내 조건이야.
 
@@ -636,7 +636,7 @@
 
 **Samir** : 너만이 아니야. 가, 늦었어.
 
-### 장면 10. Le retour — 항구 출구, 새벽 2시 30분
+### 장면 10. Le retour — 항구 출구, 새벽 3시 40분
 
 **Gardien** : 정시에 나오셨네요, 선생님. 약간 일찍이기도 하고요.
 
@@ -654,7 +654,7 @@
 
 *(클레망은 문자로 답한다. "거절. 문은 반쯤 열림. 돌아감.")*
 
-**Gardien** : 항구 통행 제한 때문에 차는 6시 전에는 못 움직입니다.
+**Gardien** : 항구 통행 제한 때문에 차는 4시 전에는 못 움직입니다.
 
 **Clément** : 그럼 담장에서 기다리겠습니다. 쓸모 있는 기다림에는 익숙하니까요.
 

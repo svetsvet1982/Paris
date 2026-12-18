@@ -22,7 +22,7 @@ Réceptionniste: Au coin de la rue, jusqu'à minuit. La cuisine est créole. || 
 Clément: Merci. Je ressortirai tout à l'heure. || 고맙습니다. 이따 다시 나가겠습니다.
 Réceptionniste: Votre ascenseur est à droite, monsieur. Bonne soirée. || 엘리베이터는 오른쪽입니다, 손님. 좋은 저녁 보내세요.
 Clément: Bonne soirée à vous. || 안녕히 계십시오.
-Réceptionniste: Ah, monsieur ! Un message est arrivé pour vous. || 아, 손님! 메시지가 하나 와 있습니다.
+Réceptionniste: Ah, monsieur ! Un capitaine a appelé : il vous rappellera à onze heures. || 아, 손님! 대위라는 분이 전화하셨습니다. 11시에 다시 걸겠다고 하셨어요.
 
 ## 2. Le dispositif — 호텔 방, 밤 11시
 Capitaine: Capitaine à Laporte. Je suis sur place, au poste d'observation. || 대위가 라포르트에게. 관측 초소에 도착했습니다.
@@ -53,11 +53,12 @@ Capitaine: Une petite lumière jaune, intermittente, vers le hangar. || 창고 �
 Clément: Quelqu'un est donc arrivé avant nous. || 그럼 누군가 우리보다 먼저 와 있다는 거군요.
 Capitaine: Peut-être un gardien. Ou quelqu'un qui attend. || 경비일 수도 있고, 기다리는 사람일 수도 있습니다.
 Clément: Surveillez cette lumière, et rien d'autre. || 그 불빛만 감시하세요, 다른 건 말고.
-Capitaine: Elle s'est éteinte. Elle se rallume. Un signal ? || 꺼졌습니다. 다시 켜집니다. 신호일까요?
-Clément: Trois clignotements ? Notez-les. || 세 번 깜빡입니까? 기록해 두세요.
-Capitaine: Trois, oui. Puis une pause longue. || 네, 세 번입니다. 그다음에 긴 휴지.
+Capitaine: Elle s'est éteinte, puis rallumée, et elle clignote. Un signal ? || 꺼졌다가 다시 켜지고, 깜빡입니다. 신호일까요?
+Clément: Combien de clignotements ? Notez-les. || 몇 번 깜빡입니까? 기록해 두세요.
+Capitaine: Trois. Puis une longue pause. || 세 번입니다. 그다음에 긴 휴지가 있습니다.
 Clément: C'est une reconnaissance. Quelqu'un attend une réponse. || 확인 신호입니다. 누군가 응답을 기다립니다.
 Capitaine: Il est une heure moins cinq. || 1시 5분 전입니다.
+Clément: Alors silence radio, sauf pour ce qui bouge. || 그럼 움직이는 것 말고는 무전 침묵입니다.
 
 ## 4. Le chalutier — 항구, 새벽 1시
 Capitaine: Un navire entre dans le chenal. Feux éteints. || 선박이 수로로 들어옵니다. 불을 껐습니다.
@@ -84,8 +85,8 @@ Capitaine: Un chalutier est arrivé à une heure précise, un camion l'attendait
 Clément: Quelqu'un a cru à ma fausse information. Elle n'existait que sur une feuille. || 누군가 제 거짓 정보를 믿었습니다. 그 정보는 종이 한 장에만 있었죠.
 Capitaine: Qui l'avait lue ? || 누가 읽었습니까?
 Clément: Samir, au déjeuner, puis Colibri, à qui il l'a transmise. À partir de là, le chemin est flou. || 점심 때 사미르가, 그리고 그가 전달한 콜리브리가요. 그 뒤부터는 길이 흐립니다.
-Capitaine: Cinq personnes ont dû la relayer pour arriver ici en une semaine. || 일주일 만에 여기 닿으려면 다섯 명은 중계했겠군요.
-Clément: Cinq maillons au moins. Et pourtant le mot « une heure » est intact. || 적어도 다섯 고리입니다. 그런데 "1시"라는 말은 그대로예요.
+Capitaine: Combien de mains cette phrase a-t-elle traversées en deux semaines ? || 이 문장이 2주 동안 몇 사람의 손을 거쳤을까요?
+Clément: Trois maillons, peut-être quatre. Et pourtant le mot « une heure » est intact. || 세 고리, 어쩌면 네 고리입니다. 그런데 "1시"라는 말은 그대로예요.
 Capitaine: Personne ne l'a déformé en route. Étrange pour une rumeur. || 도중에 아무도 변형하지 않았군요. 소문치고는 이상합니다.
 Clément: Une fuite accidentelle déforme. Une transmission volontaire conserve. || 우연한 누설은 변형시키고, 의도적인 전달은 보존합니다.
 Capitaine: Vous accusez donc quelqu'un ? || 그럼 누군가를 지목하시는 겁니까?
@@ -114,12 +115,12 @@ Serveur: Je vous en prie, monsieur. Bon appétit. || 별말씀을요, 손님. �
 ## 7. La visite de Roux — 호텔 로비, 아침 9시
 Roux: Monsieur Laporte ! Quelle agréable surprise de vous trouver ici. || 라포르트 씨! 여기서 뵙다니 반가운 놀라움입니다.
 Clément: Monsieur Roux. Je ne vous attendais pas si tôt. || 루 씨. 이렇게 일찍 오실 줄은 몰랐습니다.
-Roux: J'avais un passage dans le quartier. L'hôtel est sur mon chemin. || 이 동네에 볼일이 있었습니다. 호텔이 가는 길에 있더군요.
+Roux: J'avais à passer dans le quartier. L'hôtel est sur mon chemin. || 이 동네에 볼일이 있었습니다. 호텔이 가는 길에 있더군요.
 Clément: Vous prenez un café avec moi ? || 저와 커피 한 잔 하시겠습니까?
 Roux: Volontiers. Une nuit agitée, au port, vous avez entendu ? || 기꺼이요. 항구에서 밤사이 소란이 있었는데, 들으셨습니까?
 Clément: Non. J'ai dormi comme une pierre. || 아뇨. 돌처럼 잤습니다.
 Roux: Un chalutier est entré à une heure du matin, sans cargaison, paraît-il. || 새벽 1시에 어선 한 척이 들어왔는데 화물이 없었다고 하더군요.
-Clément: Un chalutier sans cargaison ? C'est un peu le principe de la pêche, non ? || 화물 없는 어선이요? 그게 낚시의 원칙 아닙니까?
+Clément: Un chalutier qui rentre bredouille ? Cela arrive aux meilleurs pêcheurs. || 빈손으로 돌아온 어선이요? 최고의 어부에게도 있는 일이죠.
 Roux: Pas à cette heure-là, ni à ce quai. || 그 시각, 그 부두에서는 아니죠.
 Clément: Qui vous l'a dit ? || 누가 그러던가요?
 Roux: Un ami de la police portuaire. On se dit tout, entre amis. || 항만경찰에 있는 친구가요. 친구끼리는 다 말하니까요.
@@ -129,7 +130,7 @@ Clément: Je prends toujours au sérieux les coïncidences. || 저는 우연을 
 Roux: Alors prenez ce café. Il est excellent, offert par la maison. || 그럼 이 커피나 드시죠. 훌륭합니다, 호텔에서 대접하는 거고요.
 
 ## 8. Le cheminement — 호텔 방, 정오
-Capitaine: Voici les photos de la nuit, développées ce matin. Le chalutier, le camion, les hommes. || 어젯밤 사진들입니다, 오늘 아침 현상했습니다. 어선, 트럭, 사람들이요.
+Capitaine: Voici les photos de la nuit, imprimées ce matin. Le chalutier, le camion, les hommes. || 어젯밤 사진들입니다, 오늘 아침 현상했습니다. 어선, 트럭, 사람들이요.
 Clément: Merci. Asseyez-vous, nous allons refaire la liste de ceux qui connaissaient la phrase. || 고맙습니다. 앉으세요, 그 문장을 알았던 사람들 목록을 다시 만들죠.
 Capitaine: Vous d'abord, puisque c'est vous qui l'avez écrite. || 먼저 선생님입니다, 직접 쓰셨으니까요.
 Clément: Par définition, je me raye. Ensuite, la directrice Aubry. || 정의상 저는 제외합니다. 그다음은 오브리 국장입니다.
@@ -152,11 +153,11 @@ Clément: Le chalutier est arrivé à une heure, comme dans ma fausse note. || �
 Aubry: Une heure ? Pas deux, comme dans les autres documents ? || 1시요? 다른 문서들처럼 2시가 아니라요?
 Clément: Une heure. Le mot a voyagé sans une erreur. || 1시입니다. 그 말이 한 글자도 틀리지 않고 이동했습니다.
 Aubry: Donc l'information a bien quitté Samir. || 그러니까 정보는 사미르에게서 확실히 나갔군요.
-Clément: Elle a quitté son bureau, du moins. Pas forcément sa volonté. || 적어도 그의 손에서는요. 반드시 그의 의지로는 아닐 수도 있고요.
+Clément: Elle est sortie de ses mains, du moins. Pas forcément de son plein gré. || 적어도 그의 손에서는 나갔습니다. 반드시 본인 뜻이었다고 할 수는 없지만요.
 Aubry: Soyez précis, Clément. Qu'affirmez-vous ? || 정확히 하세요, 클레망. 무엇을 단언합니까?
 Clément: Que le canal est compromis. Rien de plus, pour l'instant. || 통로가 오염됐다는 것입니다. 지금은 그 이상은 없습니다.
-Aubry: Et Roux ? Il était à l'hôtel ce matin ? || 루는요? 오늘 아침 호텔에 있었습니까?
-Clément: Oui, et il en savait plus que la police portuaire. || 네, 항만경찰보다 더 많이 알고 있었습니다.
+Aubry: Rien d'autre à signaler ? || 그 밖에 보고할 건 없습니까?
+Clément: Roux, de la douane, est passé à l'hôtel ce matin. Il en savait plus que la police portuaire. || 세관의 루가 오늘 아침 호텔에 들렀습니다. 항만경찰보다 더 많이 알고 있더군요.
 Aubry: Ce n'est pas un crime d'être bien informé. || 정보에 밝은 것은 범죄가 아니죠.
 Clément: Non. C'est une compétence, qu'il faut parfois justifier. || 아닙니다. 가끔은 설명해야 하는 능력일 뿐이죠.
 Aubry: Revenez à Marseille. Nous parlerons de Samir en personne. || 마르세유로 돌아오세요. 사미르 이야기는 직접 만나서 합시다.
@@ -166,7 +167,7 @@ Aubry: Bon retour. Et ne parlez de rien à personne. || 잘 돌아오세요. 누
 @expressions
 le dispositif | B2 | 관측 체제 | 장면 2
 à froid | B2 | 냉정하게, 감정이 가라앉은 상태에서 | 장면 5
-Cinq maillons | B2 | (사슬의) 고리 | 장면 5
+Trois maillons | B2 | (사슬의) 고리, 중계 단계 | 장면 5
 une fuite accidentelle | B2 | 우연한 누설 | 장면 5
 après coup | B2 | 사후에, 뒤늦게 | 장면 8
 raye | B2 | 지우다, 제외하다 (rayer) | 장면 8
@@ -175,7 +176,7 @@ le canal est compromis | B2 | 오염된 통로 | 장면 9
 dormi comme une pierre | B2 | 돌처럼 깊이 자다 | 장면 7
 sur mon chemin | B1 | 가는 길에 있는 | 장면 7
 Je vous en prie | A2 | 별말씀을요 | 장면 6
-donne sur la cour | B1 | 안뜰 쪽으로 향하다 | 장면 1
+donne sur la cour | B1 | 안뜰 쪽으로 향하다 | 장면 6
 pile | B1 | 정각, 딱 | 장면 4
 rien à signaler | B1 | 특이 사항 없음 | 장면 3
 bonne veille | B2 | 근무 잘 서세요 | 장면 2

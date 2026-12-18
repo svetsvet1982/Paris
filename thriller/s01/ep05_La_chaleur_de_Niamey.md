@@ -6,7 +6,7 @@
 | 첩보 기술 | 접선 신호 |
 | 일상 장면 | 호텔 숙박 |
 | 난이도 | A2 중심 + B1 (일부 B2) |
-| 분량 | 대사 144턴 · 장면 11개 · 핵심 표현 18개 |
+| 분량 | 대사 143턴 · 장면 11개 · 핵심 표현 18개 |
 
 > 니아메에 도착한 클레망은 호텔에 체크인하고, 다음 날 아침 약속된 신호 문답으로 현지 연락책 아이사타를 만난다. 그는 사본 없이 기억으로 그린 서명 스케치만 보여 주고, 아이사타는 그중 하나를 알아본다. 저녁 호텔에서는 누군가 그를 찾았다는 말을 듣는다.
 
@@ -90,9 +90,7 @@
 
 **Le groom** : Merci beaucoup, monsieur. Si vous avez besoin, composez le neuf.
 
-*(Seul, Clément pose un cheveu sur la poignée du placard, puis vérifie la fenêtre.)*
-
-**Clément** : Avec la chaleur, il faudra que je parle lentement demain.
+*(Seul, Clément pose un cheveu sur la poignée du placard, puis vérifie la fenêtre. Le téléphone sonne.)*
 
 **Le réceptionniste** : Allô, monsieur Maurel ? C'est la réception. Le dîner est servi jusqu'à vingt-deux heures.
 
@@ -200,7 +198,7 @@
 
 **Clément** : Merci, pas aujourd'hui. Combien pour ce chapeau ?
 
-**Le marchand** : Pour vous, trois mille francs. Un prix d'ami.
+**Le marchand** : Pour vous, trois mille francs CFA. Un prix d'ami.
 
 **Clément** : Deux mille, et je le prends.
 
@@ -210,7 +208,7 @@
 
 **Aïssata** : Très bien. Vous venez de vous acheter une raison d'être là.
 
-**Clément** : Le marché m'a l'air de nous servir de décor.
+**Clément** : Ce marché nous sert de décor, on dirait.
 
 **Aïssata** : Entrons dans cette allée, derrière les fruits. Personne n'écoute un marchand de mangues.
 
@@ -435,9 +433,7 @@
 
 **Le groom** : 정말 감사합니다. 필요하시면 9번을 누르세요.
 
-*(혼자 남은 클레망은 옷장 손잡이에 머리카락 한 올을 놓고 창문을 확인한다.)*
-
-**Clément** : 이 더위에는 내일 천천히 말해야겠어.
+*(혼자 남은 클레망은 옷장 손잡이에 머리카락 한 올을 놓고 창문을 확인한다. 전화가 울린다.)*
 
 **Le réceptionniste** : 여보세요, 모렐 씨? 프런트입니다. 저녁 식사는 22시까지입니다.
 
@@ -545,7 +541,7 @@
 
 **Clément** : 감사합니다, 오늘은 아닙니다. 이 모자는 얼마죠?
 
-**Le marchand** : 손님께는 3천 프랑입니다. 친구 가격이에요.
+**Le marchand** : 손님께는 3천 CFA프랑입니다. 친구 가격이에요.
 
 **Clément** : 2천이면 사겠습니다.
 
@@ -555,7 +551,7 @@
 
 **Aïssata** : 잘하셨어요. 여기 있을 이유를 하나 산 거예요.
 
-**Clément** : 시장이 우리 배경이 되어 주는 것 같군요.
+**Clément** : 이 시장이 우리 무대 장치가 되어 주는 것 같군요.
 
 **Aïssata** : 이 골목으로 들어가요, 과일 가게 뒤쪽. 망고 장수 얘기를 엿듣는 사람은 없어요.
 

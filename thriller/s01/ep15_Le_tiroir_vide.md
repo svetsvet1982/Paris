@@ -78,7 +78,7 @@
 
 **Clément** : Merci. Je viens consulter le tiroir sept, scellé deux cent quatorze.
 
-**L'agent de la salle** : Je vous accompagne. Votre clef, s'il vous plaît.
+**L'agent de la salle** : Je vous accompagne. Vous avez votre clef ?
 
 *(Ils traversent un couloir sombre. L'agent ouvre une grille, puis une porte métallique.)*
 
@@ -162,7 +162,7 @@
 
 **Clément** : Et ensuite ? Il y a combien de lignes depuis le dépôt ?
 
-**L'agent de la salle** : Quatre en tout. La troisième : « Mercredi, dix-neuf heures douze. Laporte, contrôle de présence. »
+**L'agent de la salle** : Quatre en tout. La troisième : « Mercredi, dix-neuf heures. Laporte, contrôle de présence. »
 
 **Clément** : C'est moi, le soir de la mort de monsieur Vaillant. Et la dernière ?
 
@@ -222,7 +222,7 @@
 
 **Clément** : Un registre ne dit pas qui est coupable. Il dit qui était présent.
 
-**L'agent de la salle** : Il n'est pas récrit, monsieur. Trois écritures, des dates qui se suivent.
+**L'agent de la salle** : Il n'a pas été réécrit, monsieur. Trois écritures, des dates qui se suivent.
 
 **Clément** : Alors le problème n'est pas dans le registre. Il est dans les noms.
 
@@ -254,9 +254,9 @@
 
 **Garnier** : Je regarde les numéros, pas les tiroirs. Le tien était fermé, comme les autres.
 
-**Clément** : Je vois.
+**Clément** : Fermé. Et personne d'autre dans le secteur ?
 
-**Garnier** : Tu as une drôle de voix. Tu veux que je t'accompagne à la cantine ?
+**Garnier** : Personne. Tu as une drôle de voix. Tu veux que je t'accompagne à la cantine ?
 
 **Clément** : Non, merci. Je vais prendre l'air.
 
@@ -300,7 +300,7 @@
 
 **Clément** : Pas du tout. Je fais cuire des pâtes. Un dîner de célibataire.
 
-**Hélène** : Tu avais promis un déjeuner à ton retour de Bruxelles. Tu te souviens ?
+**Hélène** : Notre déjeuner n'a toujours pas eu lieu. Tu te souviens ?
 
 **Clément** : Je m'en souviens. Je suis désolé, j'ai eu une semaine difficile.
 
@@ -308,7 +308,7 @@
 
 **Clément** : Un homme que je connaissais à peine. Je te raconterai un jour.
 
-**Hélène** : On se retrouve jeudi, alors ? Même restaurant que d'habitude.
+**Hélène** : On se retrouve jeudi, alors ? Je choisis, tu réserves.
 
 **Clément** : Jeudi, d'accord. Merci d'avoir appelé, Hélène.
 
@@ -422,7 +422,7 @@
 
 **Clément** : 감사합니다. 7번 서랍, 봉인 214호를 열람하러 왔습니다.
 
-**L'agent de la salle** : 안내해 드리겠습니다. 열쇠를 주십시오.
+**L'agent de la salle** : 안내해 드리겠습니다. 열쇠는 가지고 계십니까?
 
 *(둘은 어두운 복도를 지난다. 요원이 철창을, 이어서 금속 문을 연다.)*
 
@@ -506,7 +506,7 @@
 
 **Clément** : 그다음은요? 입고 이후 몇 줄이 있습니까?
 
-**L'agent de la salle** : 모두 네 줄입니다. 세 번째 줄은 이렇습니다. "수요일 19시 12분. 라포르트, 존재 확인."
+**L'agent de la salle** : 모두 네 줄입니다. 세 번째 줄은 이렇습니다. "수요일 19시. 라포르트, 존재 확인."
 
 **Clément** : 바이양 씨가 사망한 날 저녁의 저예요. 마지막 줄은요?
 
@@ -598,9 +598,9 @@
 
 **Garnier** : 번호만 보지 서랍은 안 봐. 네 것도 다른 것들처럼 닫혀 있었어.
 
-**Clément** : 그렇구나.
+**Clément** : 닫혀 있었다고. 구역에 다른 사람은 없었고?
 
-**Garnier** : 목소리가 이상한데. 구내식당까지 같이 갈까?
+**Garnier** : 아무도. 목소리가 이상한데. 구내식당까지 같이 갈까?
 
 **Clément** : 아니, 고마워. 바람 좀 쐬고 올게.
 
@@ -622,7 +622,7 @@
 
 *(클레망은 그녀를 바라본다. 그녀는 눈을 피하지 않지만 깜박이지도 않는다.)*
 
-**Clément** : 아무 것도 없습니다, 국장님. 서랍들이 잘 관리되는지 궁금했을 뿐입니다.
+**Clément** : 아무것도 없습니다, 국장님. 서랍들이 잘 관리되는지 궁금했을 뿐입니다.
 
 **Aubry** : 그렇습니다. 나에게 할 말이 있습니까, 클레망?
 
@@ -644,7 +644,7 @@
 
 **Clément** : 전혀. 파스타를 삶는 중이야. 독신자의 저녁이지.
 
-**Hélène** : 브뤼셀에서 돌아오면 점심 사 준다고 했잖아. 기억나?
+**Hélène** : 우리 점심 약속, 아직도 못 했잖아. 기억나?
 
 **Clément** : 기억해. 미안, 힘든 한 주였어.
 
@@ -652,7 +652,7 @@
 
 **Clément** : 거의 몰랐던 분이야. 언젠가 얘기해 줄게.
 
-**Hélène** : 그럼 목요일에 볼까? 늘 가던 식당에서.
+**Hélène** : 그럼 목요일에 볼까? 내가 고르고 네가 예약하는 거야.
 
 **Clément** : 목요일, 좋아. 전화해 줘서 고마워, 엘렌.
 

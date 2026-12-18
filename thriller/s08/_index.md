@@ -20,6 +20,7 @@
 | aller droit au but | B2 | 곧장 본론으로 가다 | 12 |
 | une analyse suffisante | C1 | 충분한 분석 (반어) | 6 |
 | un appât | C1 | 미끼 | 8 |
+| apprendre sa leçon | B2 | (증인이) 대사를 외우다, 시킨 대로 배우다 | 1 |
 | l'arbre à palabres | C1 | 마을 회의가 열리는 정자나무 | 6 |
 | arracher une phrase à qqn | C1 | ~에게서 말 한마디를 끌어내다 | 11 |
 | arriver à bon port | B2 | 무사히 도착하다 | 1 |
@@ -29,14 +30,12 @@
 | **B** | | | |
 | une baguette de tradition | A2 | 전통 방식 바게트 | 15 |
 | un bailleur de fonds | B2 | 자금 제공자 | 6 |
-| un bassin de décantation | C1 | 침전지 | 7 |
 | Bonne route | A2 | 안녕히 가세요 (여행길) | 12 |
 | **C** | | | |
 | ça se calcule au regard | C1 | 눈빛으로 계산된다 | 4 |
 | Ce n'est pas de la ponctualité, c'est de la crainte | C1 | 시간 엄수가 아니라 불안이다 | 3 |
 | ce qui a vieilli avec soi | C1 | 함께 늙은 것 (팔지 않는다, 의리의 표현) | 2 |
 | un cercle qui grossit | B2 | 불어나는 동그라미 (본문 비유) | 14 |
-| c'est la même chose | B2 | 같은 얘기다 | 4 |
 | C'est la sortie qui coûte cher | C1 | 비싼 것은 나가는 쪽이다 (환대의 대가) | 1 |
 | Ceux qui écoutent ne savent pas se faire inviter | C1 | 엿듣는 이는 초대받을 줄 모른다 | 8 |
 | chagriner | C1 | 서운하게 하다 | 6 |
@@ -50,7 +49,7 @@
 | un compte rendu | B2 | 보고(서) | 13 |
 | faire connaissance | B1 | 서로 알게 되다, 인사를 나누다 | 10 |
 | un conseil intéressé / prudent | C1 | 사심 있는 / 신중한 조언 | 5 |
-| consigner par écrit | C1 | 서면으로 기록해 두다 | 10 |
+| consigner | C1 | (조서·목록에) 기록해 두다 | 10 |
 | une contrepartie | B2 | 대가, 반대급부 | 12 |
 | contresigner | C1 | 부서하다, 연서하다 | 12 |
 | Un contretemps | B2 | 예기치 못한 사정 | 8 |
@@ -70,8 +69,8 @@
 | de son plein gré | B2 | 자진해서 | 9 |
 | de vive voix | B2 | 직접 만나서, 구두로 | 12 |
 | de vous-même | B2 | 스스로, 자발적으로 | 5 |
+| décanter | C1 | (불순물을) 가라앉히다, 침전시키다 | 7 |
 | un départ volontaire | B2 | 자발적 출국 | 12 |
-| avoir des oreilles | B2 | (비유) 엿듣는 귀가 있다 | 9 |
 | un détenu | B2 | 피구금자 | 10 |
 | une dette à échéance indéterminée | C1 | 만기가 정해지지 않은 빚 | 11 |
 | Une dette bien conduite n'a pas de fin | C1 | 잘 운용된 빚에는 끝이 없다 | 5 |
@@ -88,7 +87,6 @@
 | un empêchement | B2 | (부득이한) 사정 | 7 |
 | s'en accommoder | B2 | ~에 적응하다, 감수하다 | 1 |
 | en dehors du tableau | B2 | 도표 밖의 | 14 |
-| en noter le prix | B2 | 그 대가를 적어 두다 | 2 |
 | en remboursement / en intérêts | C1 | 상환으로 / 이자로 | 2 |
 | en rendre compte | B2 | 보고하다 | 3 |
 | en savoir plus long que | C1 | ~보다 훨씬 많이 알다 | 7 |
@@ -108,10 +106,12 @@
 | s'excuser d'avance | B2 | 미리 사과하다 | 15 |
 | **F** | | | |
 | une facilité | C1 | 편의 (거래를 완곡하게 부르는 말) | 11 |
+| se faire attendre | B2 | 기다리게 하다 | 3 |
 | La fatigue est le meilleur déguisement de l'expertise | C1 | 피로는 전문성의 가장 좋은 변장이다 | 7 |
 | Faut-il que je fasse quelque chose ? | C1 | 제가 뭔가 해야 합니까? (접속법 도치) | 3 |
 | Une faveur seule est un cadeau, dix faveurs sont une créance | C1 | 호의 하나는 선물, 열 개는 채권 | 2 |
 | filez ! | B1 | 어서 가세요! (재촉) | 9 |
+| flatter quelqu'un | B2 | ~의 비위를 맞추다 | 4 |
 | La franchise est le luxe des gens qui ont déjà tout | C1 | 솔직함은 이미 다 가진 자의 사치다 | 2 |
 | un frottage | B2 | 프로타주 (연필로 문질러 요철을 드러내기) | 9 |
 | fructueux / vénéneux | C1 | 열매 맺는 / 독이 있는 | 5 |
@@ -121,7 +121,7 @@
 | garder la monnaie | A2 | 거스름돈은 가지다 | 9 |
 | le greffe (du commerce) | B2 | 상업 등기소 | 6 |
 | **H** | | | |
-| une histoire propre a été lavée | C1 | 깨끗한 이야기는 세탁된 것이다 (비유) | 1 |
+| une histoire propre a presque toujours été lavée | C1 | 깨끗한 이야기는 세탁된 것이다 (비유) | 1 |
 | Les histoires, ça se paie en kilomètres | C1 | 이야기는 킬로미터로 갚는다 | 6 |
 | hors de ma juridiction | C1 | 제 관할 밖이다 | 6 |
 | hors du périmètre | C1 | 구역 밖 | 7 |
@@ -136,13 +136,13 @@
 | **J** | | | |
 | je constate que | B2 | ~임을 확인한다 (판단은 보류) | 4 |
 | Je constate seulement que | B2 | 다만 ~임을 확인한다 | 14 |
-| Je crains que cela ne me donne aucun mérite | C1 | 그게 제게 아무 공도 안 될까 걱정이다 (접속법) | 2 |
+| Je crains que cela ne m'enlève tout mérite | C1 | 그 때문에 제 공이 모두 사라질까 걱정이다 (접속법) | 2 |
 | je dirais malheureux | B2 | 불행한 쪽이라고 하겠다 (완곡한 단정) | 4 |
 | Je m'en garderai bien | C1 | 절대 그러지 않을 것이다 | 8 |
 | Je m'exécute | C1 | 기꺼이 따르다 (격식) | 4 |
 | Je n'ai rien dit, j'ai arrosé un manguier | C1 | 아무 말도 안 했다, 망고나무에 물을 줬다 | 5 |
 | Je ne dirais pas cela | B2 | 그렇게는 말하지 않겠다 (완곡한 거절) | 1 |
-| Je ne l'ai jamais mentionné | B2 | 언급한 적이 없다 | 7 |
+| Je ne l'ai jamais mentionné | B1 | 언급한 적이 없다 | 7 |
 | Je ne le jurerais pas | C1 | 장담은 못 하겠다 | 9 |
 | Je ne pense pas, je crains. | C1 | 생각하는 게 아니라 두려워한다 | 11 |
 | Je ne perds pas le contrôle, je perds le sommeil | C1 | 통제가 아니라 잠을 잃는다 | 3 |
@@ -150,7 +150,6 @@
 | je ne retiens pas ce qui pourrait me gêner | C1 | 곤란해질 일은 기억하지 않는다 | 1 |
 | Je ne te suis pas | B1 | 무슨 말인지 모르겠어 | 15 |
 | Je ne vous cache pas que | B2 | ~라는 걸 숨기지 않겠다 | 6 |
-| Je soupçonne tout le monde | B2 | 모두를 의심한다 | 3 |
 | je vous en serai reconnaissant | B2 | 감사하겠습니다 | 7 |
 | Je vous le revaudrai | C1 | 이 신세는 갚겠습니다 | 7 |
 | Je vous prie d'excuser | B2 | ~를 용서해 주시길 청합니다 (격식) | 2 |
@@ -176,10 +175,11 @@
 | mettre en relation | B2 | 연결해 주다 | 8 |
 | mettre le couvert | A2 | 상을 차리다 | 15 |
 | mettre trop de morale | C1 | 도덕을 과하게 얹다 | 5 |
-| mieux vaut tard que jamais | B2 | 아예 안 하는 것보다 늦게라도 낫다 | 5 |
+| mieux vaut A que B | B2 | A가 B보다 낫다 | 5 |
 | une monnaie d'échange | C1 | 교환의 수단·협상 카드 | 12 |
 | monter les enchères | B2 | 값을 올리다 | 2 |
 | un murmure de couloir | C1 | 복도의 속삭임 (소문) | 8 |
+| les murs ont des oreilles | B1 | 벽에도 귀가 있다 (엿듣는 사람이 있다) | 9 |
 | Les murs ont des oreilles. | B2 | 벽에도 귀가 있다 (말조심) | 10 |
 | **N** | | | |
 | n'avoir pas de numéro de dossier | B2 | 공식 기록이 없다 (비공식 임무) | 1 |
@@ -187,6 +187,7 @@
 | ne pas laisser indifférent | B2 | 무심할 수 없게 하다 | 11 |
 | Ne remboursez jamais une faveur trop vite | C1 | 호의를 너무 빨리 갚지 마라 | 5 |
 | Ne vous en faites pas | B2 | 걱정하지 마세요 | 5 |
+| noter le prix | B2 | 그 값(대가)을 적어 두다 | 2 |
 | Nous sommes quittes. | B2 | 피장파장이다, 서로 빚진 것 없다 | 10 |
 | la nuance m'échappe | C1 | 그 차이를 파악하지 못하겠다 | 1 |
 | un nœud | B2 | 결절점, 매듭 | 14 |
@@ -207,7 +208,8 @@
 | passer inaperçu | B2 | 눈에 띄지 않다 | 4 |
 | un passeur | C1 | 중개인, 길잡이 | 15 |
 | penser à voix haute | B2 | 생각을 소리 내어 말하다 | 15 |
-| perdre le calendrier | B2 | 날짜 감각을 잃다 | 11 |
+| perdre la notion des jours | B2 | 날짜 감각을 잃다 | 11 |
+| perdre le compte | B2 | 셈을 잊다, 헷갈리다 | 2 |
 | Permettre, c'est ne pas empêcher | C1 | 허락한다는 것은 막지 않았다는 것이다 | 3 |
 | faire peur à qqn | A2 | ~를 무섭게 하다 | 15 |
 | la peur est un actif | C1 | 두려움은 자산이다 (정치적 비유) | 1 |
@@ -222,6 +224,7 @@
 | prendre sur soi de + 동사원형 | B2 | 주도적으로 ~하다, 떠맡다 | 4 |
 | prétendre + 부정사 | B2 | ~라고 주장하다 (사실이 아님을 암시) | 9 |
 | se prévaloir de ses droits | C1 | 자신의 권리를 내세우다 | 11 |
+| prier qqn de patienter | B1 | ~에게 잠시 기다려 달라고 청하다 | 12 |
 | principe d'hygiène | C1 | (비유) 기본 수칙, 위생 원칙 | 13 |
 | procéder dans les formes | C1 | 절차에 맞게 진행하다 | 13 |
 | le procès-verbal | B2 | 회의록, 조서 | 6, 10 |
@@ -240,10 +243,8 @@
 | Réclamer, c'est vendre sa dette | C1 | 청구하는 것은 빚을 파는 것이다 | 4 |
 | les reflets dans la vitre | B2 | 유리에 비친 상 (미행 확인) | 8 |
 | refuser un plat est un reproche | C1 | 음식을 사양하는 것은 책망이다 | 7 |
-| régler la sortie d'un dossier | B2 | 서류 처리를 마무리하다 | 12 |
 | un reliquat | C1 | 잔액, 남은 앙금 | 4 |
 | remettre comme on a trouvé | B2 | 찾은 대로 원위치하다 | 8 |
-| remonter la chaîne | B2 | 출처의 사슬을 거슬러 올라가다 | 1 |
 | Les rentes finissent, les mémoires héritent | C1 | 연금은 끝나지만 기억은 상속된다 | 2 |
 | un renvoi | C1 | 참조 표시 | 14 |
 | répondre à ce qu'on vous demande, pas davantage | B2 | 질문받은 것에만 답하다 | 11 |
@@ -278,7 +279,6 @@
 | tenir bon | B2 | 버티다 | 10 |
 | se tenir comme si on l'était | B2 | ~인 것처럼 처신하다 | 3 |
 | tenir la comptabilité de | B2 | ~의 회계를 맡다 (여기서는 신세의 장부) | 1 |
-| tenir le compte | B2 | 셈을 맡아 두다, 장부를 관리하다 | 2 |
 | tomber au bon endroit | B2 | 제대로 찾아오다 | 1 |
 | se transmettre les dettes | B2 | 빚을 물려받다 | 14 |
 | la trêve | B2 | 휴전 | 5 |

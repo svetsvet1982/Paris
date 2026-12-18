@@ -30,7 +30,7 @@
 
 **Serveur** : Vous êtes ici pour affaires ?
 
-**Clément** : Oui, pour du conseil. Je regarde un marché.
+**Clément** : Oui, pour acheter du matériel. Je regarde un marché.
 
 **Serveur** : Alors vous avez de la chance. Le marché est bon en ce moment.
 
@@ -50,7 +50,7 @@
 
 ### 장면 2. Une présentation aimable — 호텔 식당, 7시 45분
 
-**Kessler** : Monsieur Laporte ? Pardonnez-moi de vous déranger si tôt.
+**Kessler** : Monsieur Duret ? Pardonnez-moi de vous déranger si tôt.
 
 **Clément** : Je vous en prie. Asseyez-vous. Vous prenez un café ?
 
@@ -98,7 +98,7 @@
 
 **Réceptionniste** : Non, jamais entendu. Mais l'adresse est à Genève, je vois.
 
-**Clément** : Oui, un papier épais, une carte propre, un numéro à l'étranger.
+**Clément** : Oui. Et regardez : un papier épais, une carte trop propre, un numéro à l'étranger.
 
 **Réceptionniste** : Ça fait sérieux, en effet. Vous voulez que je la garde au coffre ?
 
@@ -186,9 +186,9 @@
 
 ### 장면 6. Le deuxième appel — 호텔 로비, 정오
 
-**Clément** : Monsieur Kessler ? Laporte à l'appareil.
+**Clément** : Monsieur Kessler ? Duret à l'appareil.
 
-**Kessler** : Ah, monsieur Laporte ! J'espérais votre appel.
+**Kessler** : Ah, monsieur Duret ! J'espérais votre appel.
 
 **Clément** : Je suis libre ce soir, vers dix-neuf heures.
 
@@ -210,7 +210,7 @@
 
 **Kessler** : C'est déjà beaucoup. À tout à l'heure.
 
-**Clément** : À tout à l'heure.
+**Clément** : Venez seul, monsieur Kessler. Je viendrai seul aussi.
 
 ### 장면 7. L'offre — 광장의 카페, 저녁 7시
 
@@ -274,7 +274,7 @@
 
 **Kessler** : Parce que votre temps vaut cher.
 
-**Clément** : Mon temps ne vaut pas autant. Ce qui vaut cher, c'est ma signature.
+**Clément** : Mon temps ne vaut pas autant. Ce qui vaut cher, c'est ce que je pourrais vous dire.
 
 **Kessler** : Vous êtes direct. Je préfère cela.
 
@@ -288,11 +288,11 @@
 
 *(Clément téléphone à Garnier par la ligne sécurisée, un brouillon sous les yeux.)*
 
-**Garnier** : Tu m'appelles bien tard. Ton télégramme est arrivé, je l'ai lu.
+**Garnier** : Tu m'appelles bien tard. Ton message est arrivé, je l'ai lu.
 
 **Clément** : Je rédige le compte rendu ce soir, je te dicte les points. Un : l'approche date de ce matin, 7 h 45.
 
-**Garnier** : Je note. Deux ?
+**Garnier** : Je note. Et l'offre elle-même ?
 
 **Clément** : L'offre est de dix mille euros par mois, plus cinq mille d'avance.
 
@@ -304,13 +304,13 @@
 
 **Clément** : Il connaît mon nom de couverture et l'hôtel. Un homme à chemise bleue m'a aussi suivi au marché.
 
-**Garnier** : Ça fait beaucoup pour une seule matinée. Que faut-il faire avec ce genre d'offre, d'après toi ?
+**Garnier** : Ça fait beaucoup pour une seule matinée. Tu vas la refuser, cette offre ?
 
-**Clément** : Règle numéro un : on déclare toute approche, même refusée.
+**Clément** : Je n'ai pas encore décidé. Mais je la déclare dans tous les cas : on déclare toute approche, même refusée.
 
-**Garnier** : Et la règle numéro deux ?
+**Garnier** : Et la carte de visite, tu l'as encore ?
 
-**Clément** : On ne détruit jamais la carte de visite : c'est une preuve. Je l'ai gardée, sans la toucher à mains nues.
+**Clément** : Oui, dans une enveloppe, sans l'avoir touchée à mains nues. On ne détruit jamais une preuve.
 
 **Garnier** : Bien. Tu progresses. La direction te répondra demain.
 
@@ -335,7 +335,7 @@
 | 9 | en liquide | B1 | 현금으로 | 장면 7 |
 | 10 | Permettez-moi | B1 | 허락해 주시길 (정중) | 장면 8 |
 | 11 | Je ne promets rien | B1 | 아무것도 약속하지 않는다 | 장면 8 |
-| 12 | nom de couverture | B1 | 위장 이름 | 장면 3 |
+| 12 | nom de couverture | B1 | 위장 이름 | 장면 9 |
 | 13 | rédiger un compte rendu | B1 | 보고서를 작성하다 | 장면 9 |
 | 14 | déclarer une approche | B2 | 접근 사실을 신고하다 | 장면 9 |
 
@@ -359,7 +359,7 @@
 
 **Serveur** : 업무로 오신 건가요?
 
-**Clément** : 네, 컨설팅입니다. 시장 하나를 살펴보고 있어요.
+**Clément** : 네, 장비를 사러 왔습니다. 시장 하나를 살펴보고 있어요.
 
 **Serveur** : 그럼 운이 좋으시네요. 요즘 시장이 좋거든요.
 
@@ -379,7 +379,7 @@
 
 ### 장면 2. Une présentation aimable — 호텔 식당, 7시 45분
 
-**Kessler** : 라포르트 씨? 이렇게 이른 시간에 방해해서 죄송합니다.
+**Kessler** : 뒤레 씨? 이렇게 이른 시간에 방해해서 죄송합니다.
 
 **Clément** : 괜찮습니다. 앉으세요. 커피 하시겠어요?
 
@@ -427,7 +427,7 @@
 
 **Réceptionniste** : 아니요, 들어 본 적 없어요. 그런데 주소가 제네바네요.
 
-**Clément** : 네, 두꺼운 종이에 깨끗한 명함, 해외 번호예요.
+**Clément** : 네. 그리고 보세요. 두꺼운 종이, 너무 깨끗한 명함, 해외 번호예요.
 
 **Réceptionniste** : 정말 그럴듯해 보이네요. 금고에 보관해 드릴까요?
 
@@ -515,9 +515,9 @@
 
 ### 장면 6. Le deuxième appel — 호텔 로비, 정오
 
-**Clément** : 케슬레르 씨? 라포르트입니다.
+**Clément** : 케슬레르 씨? 뒤레입니다.
 
-**Kessler** : 아, 라포르트 씨! 전화를 기다리고 있었습니다.
+**Kessler** : 아, 뒤레 씨! 전화를 기다리고 있었습니다.
 
 **Clément** : 오늘 저녁 일곱 시쯤 시간이 됩니다.
 
@@ -539,7 +539,7 @@
 
 **Kessler** : 그것만으로도 큰 거죠. 이따 뵙겠습니다.
 
-**Clément** : 이따 뵙겠습니다.
+**Clément** : 혼자 오세요, 케슬레르 씨. 저도 혼자 가겠습니다.
 
 ### 장면 7. L'offre — 광장의 카페, 저녁 7시
 
@@ -603,7 +603,7 @@
 
 **Kessler** : 당신의 시간은 값지니까요.
 
-**Clément** : 제 시간은 그 정도가 아닙니다. 값이 나가는 건 제 서명이지요.
+**Clément** : 제 시간은 그 정도가 아닙니다. 값이 나가는 건 제가 당신에게 말해 줄 수 있는 것이지요.
 
 **Kessler** : 직설적이시군요. 그쪽이 더 좋습니다.
 
@@ -617,11 +617,11 @@
 
 *(클레망은 초안을 앞에 두고 보안 회선으로 가르니에에게 전화한다.)*
 
-**Garnier** : 꽤 늦게 전화하네. 네 전문은 도착해서 읽었어.
+**Garnier** : 꽤 늦게 전화하네. 네 메시지는 도착해서 읽었어.
 
 **Clément** : 오늘 밤 보고서를 쓰는데 요점을 불러 줄게. 하나, 접근은 오늘 아침 7시 45분이야.
 
-**Garnier** : 적을게. 둘은?
+**Garnier** : 적을게. 제안 자체는?
 
 **Clément** : 제안은 월 만 유로에 선금 오천 유로야.
 
@@ -633,13 +633,13 @@
 
 **Clément** : 그는 내 위장 이름과 호텔을 알아. 그리고 파란 셔츠 남자가 시장에서 나를 따라왔어.
 
-**Garnier** : 아침 하나치고는 많네. 이런 제안은 어떻게 처리해야 한다고 생각해?
+**Garnier** : 아침 하나치고는 많네. 이 제안, 거절할 거야?
 
-**Clément** : 첫 번째 규칙, 접근은 거절했더라도 모두 신고한다.
+**Clément** : 아직 정하지 않았어. 어쨌든 신고는 해. 접근은 거절했더라도 모두 신고하니까.
 
-**Garnier** : 두 번째 규칙은?
+**Garnier** : 명함은 아직 갖고 있어?
 
-**Clément** : 명함은 절대 없애지 않는다, 증거니까. 맨손으로 만지지 않고 보관했어.
+**Clément** : 응, 봉투에 넣어서 맨손으로 만지지 않았어. 증거는 절대 없애지 않아.
 
 **Garnier** : 좋아. 많이 늘었네. 지도부가 내일 답할 거야.
 

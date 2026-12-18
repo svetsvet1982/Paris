@@ -28,7 +28,7 @@
 | agréé | C1 | 공인된 | 7 |
 | l'appel d'offres | B2 | 입찰 공고 | 6 |
 | apprendre par cœur | B1 | 외우다 | 8 |
-| appuyer sur un fait | C1 | 사실에 근거하다 | 3 |
+| appuyer sur des faits | C1 | 사실에 근거를 두다 | 3 |
 | après coup | B2 | 사후에, 나중에 | 15 |
 | assez remarquable | B2 | 꽤 눈에 띄는 | 7 |
 | au cas où | B2 | 만약을 대비해 | 9 |
@@ -54,6 +54,7 @@
 | la chaleur résiduelle | C1 | 잔열 | 1 |
 | la chancellerie | C1 | 대사관 사무국 | 2 |
 | le chariot élévateur | C1 | 지게차 | 5 |
+| cinq minutes de répit | C1 | 숨 돌릴 틈, 휴식 | 15 |
 | classé mais pas fermé | C1 | 분류되었으나 종결되지 않은 | 6 |
 | cohérent | C1 | 일관된(맞는다는 뜻은 아님) | 13 |
 | la confiance moyenne / faible | C1 | 중간 / 낮은 신뢰도 | 1 |
@@ -64,7 +65,7 @@
 | un constat | B2 | 확인된 사실, 확인 | 2 |
 | un constat technique | C1 | 기술적 사실 확인 | 11 |
 | le conteneur plombé | C1 | 봉인된 컨테이너 | 5 |
-| contre mon silence | C1 | 제 침묵과 교환으로 | 3 |
+| contre + 명사 (en échange de) | B2 | ~와 교환으로 | 3 |
 | se contredire | B2 | 서로 모순되다 | 2 |
 | un contretemps | B2 | 차질, 뜻밖의 지연 | 14 |
 | un contrôle documentaire | C1 | 서류 검사 | 11 |
@@ -92,13 +93,12 @@
 | destiné à être + p.p. | B2 | ~되도록 의도된 | 2 |
 | la diction | C1 | 발음·말투 | 2 |
 | diluer | C1 | 희석하다 | 11 |
-| dire non, je comprendrai | B2 | 거절해도 이해하겠다(자유를 주는 말) | 12 |
 | dispenser de réfléchir | C1 | 생각할 필요를 면제하다 | 9 |
 | diverger | C1 | 갈라지다, 벌어지다 | 4 |
+| avoir dix minutes d'avance | B1 | 10분 일찍 도착하다 | 12 |
 | un document tardif est une excuse déguisée | C1 | 늦은 서류는 변장한 변명이다 | 15 |
 | documenté | C1 | 근거 자료가 갖춰진 | 1 |
 | donner signe de vie | B2 | 생존·연락 소식을 알리다 | 3 |
-| donner une marge d'erreur | B2 | 오차 범위를 제시하다 | 9 |
 | le donneur d'ordre | C1 | 발주자 | 6 |
 | une doublure | B2 | 대체 인력, 대역 | 10 |
 | un doute partagé vaut mieux qu'une certitude solitaire | C1 | 나눈 의심이 혼자의 확신보다 낫다 | 10 |
@@ -106,7 +106,7 @@
 | **E** | | | |
 | une économie de moyens | C1 | 절제된 표현·수단 | 2 |
 | égarer une page | B2 | 서류 한 장을 분실하다 | 6 |
-| l'élévation du soleil | C1 | 태양 고도 | 4 |
+| une élévation de X degrés | C1 | (각도) 고도 | 4 |
 | s'emparer de | B2 | (언론이) 달려들다, 점유하다 | 3 |
 | en avance, même | B2 | 오히려 일찍 | 13 |
 | en faire trop | B2 | 과하게 하다 | 6 |
@@ -119,7 +119,6 @@
 | l'équilibrisme | C1 | 줄타기(식의 모호한 태도) | 3 |
 | être au courant de | B2 | ~을 알고 있다 | 6 |
 | être de première fraîcheur | B2 | (식품이) 아주 신선하다 | 1 |
-| être en avance | A2 | 일찍 도착하다 | 12 |
 | être en cours de + 명사 | B2 | ~ 중이다 | 5 |
 | être en retard d'une heure cinquante | B2 | 한 시간 오십 분 늦다 | 13 |
 | être envoyé par quelqu'un | B2 | ~의 부탁(파견)으로 오다 | 15 |
@@ -175,13 +174,13 @@
 | le maillon faible | B2 | 약한 고리 | 11 |
 | le manifeste de chargement | C1 | 적하 목록 | 5 |
 | marché conclu | B2 | 거래 성사 | 3 |
+| la marge d'erreur | B2 | 오차 범위 | 9 |
 | un marquage | C1 | 표지 심기(문서 추적용 표식) | 14 |
 | marque de fabrique | C1 | 트레이드마크, 특징 | 7 |
 | me réconcilier avec | B2 | ~와 화해하다 | 4 |
 | mettre en forme | B2 | 형식을 갖추어 정리하다 | 6 |
 | mettre en route | B2 | 가동하다 | 8 |
 | la minuterie | C1 | 타이머 조명 | 8 |
-| un moment de répit | C1 | 숨 돌릴 틈, 휴식 | 15 |
 | mon nom n'apparaît dans aucun rapport | B2 | 내 이름은 어떤 보고서에도 오르지 않는다 | 13 |
 | un montage | B2 | 합성, 편집 | 4 |
 | mot pour mot | B2 | 한 글자도 틀리지 않고 | 3, 12 |
@@ -210,7 +209,7 @@
 | passer inaperçu | B2 | 눈에 띄지 않고 지나가다 | 1 |
 | pencher pour | B2 | ~ 쪽으로 기울다 | 5 |
 | percevoir une part | C1 | 몫을 받다 | 6 |
-| un piège à lecteur | C1 | (가짜 문장으로 베낀 이를 찾는) 독자 함정, 카나리아 함정 | 11 |
+| un piège à canari | C1 | (가짜 문장으로 유출자를 찾는) 카나리아 함정 | 11 |
 | plaindre est une paresse | C1 | 동정은 게으름이다 | 14 |
 | le plan de repli | B2 | 철수·대피 계획 | 10 |
 | un plan de repli | B2 | 대안·철수 계획 | 11 |
@@ -226,7 +225,7 @@
 | pour ordre | C1 | (서명) 대리, 지시에 따라 | 6 |
 | pour pas cher | B1 | 싸게 | 5 |
 | précieusement | B2 | 소중히 | 8 |
-| préférer avoir prévenu pour rien que rien prévenu | C1 | 괜히 경고하는 편이 아무 경고도 안 하는 것보다 낫다 | 11 |
+| préférer avoir prévenu pour rien que n'avoir prévenu personne | C1 | 괜히 경고하는 편이 아무도 안 말리는 것보다 낫다 | 11 |
 | préférer un récit cohérent à un homme réel | C1 | 실제 인간보다 일관된 서사를 택하다 | 15 |
 | prête sa mémoire | C1 | 기억을 빌려주다 | 7 |
 | un prête-nom | C1 | 명의 대여자, 바지 사장 | 12 |
@@ -260,8 +259,8 @@
 | sans aucune preuve | B2 | 아무 증거 없이 | 13 |
 | sans conditionnel | C1 | 조건법 없이(단정적으로) | 14 |
 | sans détour | B2 | 돌려 말하지 않고 | 14 |
-| sans en mesurer la portée | C1 | 그 중대함을 헤아리지 못한 채 | 9 |
 | sans histoire | B2 | 별 탈 없이 | 2 |
+| sans qu'il en mesure la portée | C1 | 그 중대함을 헤아리지 못한 채(접속법) | 9 |
 | un scellé | C1 | 봉인 | 4 |
 | selon une source sécuritaire | B2 | 보안 소식통에 따르면 (기사체) | 3 |
 | semer | B2 | 뿌리다, 흩뿌리다 | 4 |
@@ -274,7 +273,7 @@
 | une source indépendante | B2 | 독립 출처 | 3 |
 | sous condition | B2 | 조건부로 | 13 |
 | sous conditions | B2 | 조건부로 | 15 |
-| sous la pression | B2 | 압력 아래서 | 11 |
+| sous la pression | B1 | 압력 아래서 | 11 |
 | sous-traiter | B2 | 하청을 주다 | 6 |
 | un steak-frites | A2 | 스테이크 감자튀김 | 6 |
 | sur le même palier | B2 | 같은 층에 | 2 |
@@ -294,6 +293,7 @@
 | travailler à l'aveugle | B2 | 눈을 가린 채(정보 없이) 일하다 | 10 |
 | un travers | C1 | (버릇처럼 되풀이되는) 오류, 결점 | 12 |
 | un treuil | C1 | 윈치, 권양기 | 8 |
+| tu peux dire non, je comprendrai | B2 | 거절해도 이해하겠다(자유를 주는 말) | 12 |
 | **V** | | | |
 | va pour + 명사 | B2 | ~로 합시다 | 5 |
 | vérifier la vérification | C1 | 검증을 다시 검증하다 | 4 |

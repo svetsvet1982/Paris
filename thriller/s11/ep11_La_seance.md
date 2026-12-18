@@ -32,7 +32,7 @@
 
 **Clément** : Je garderai le visage d'un homme qui s'ennuie. Je le fais très bien.
 
-**Hélène** : Téléphone, montre, tout dans cette corbeille. On vous rendra le tout en sortant.
+**Hélène** : Téléphone, montre, tout dans cette corbeille. On te rendra le tout en sortant.
 
 **Clément** : Même la montre ? On craint que je mesure le temps ?
 
@@ -40,9 +40,9 @@
 
 **Clément** : Je la dépose, alors. Je ne suis venu que pour écouter.
 
-**Hélène** : C'est toi qui l'as dit, et nous sommes cinquante à l'avoir entendu. Entre.
+**Hélène** : C'est toi qui l'as dit, et nous serons quarante-six à l'avoir entendu. Entre.
 
-**Clément** : Cinquante témoins pour une phrase. C'est ce que j'appelle une bonne séance.
+**Clément** : Quarante-six témoins pour une phrase. C'est ce que j'appelle une bonne séance.
 
 ### 장면 2. Le salon d'attente — 대기 살롱, 오후 3시 20분
 
@@ -58,7 +58,7 @@
 
 **Marchetti** : Clément, mon vieux. Tu as pris un coup de vieux, mais tu as gardé ta tête de séminariste.
 
-**Clément** : Marchetti. Comment va Sablier ? Je lisais que vous aviez changé d'actionnaires.
+**Clément** : Marchetti. Comment va Sablier ? J'ai lu que vous aviez changé d'actionnaires.
 
 **Marchetti** : Les actionnaires changent, les clients restent. C'est la seule loi de l'économie.
 
@@ -180,29 +180,29 @@
 
 **Marchetti** : Il n'y a que du lait d'avoine. Les gens d'ici se sont rendus au progrès.
 
-**Clément** : Ça m'ira. Alors, Sablier, vraiment ? Vous n'avez jamais eu de doute sur vos clients ?
+**Clément** : Ça m'ira. Alors, Sablier, vraiment ? Tu n'as jamais eu de doute sur tes clients ?
 
 **Marchetti** : Un doute n'a jamais payé un salaire, mon cher. Le doute est pour ceux qui ont des économies.
 
-**Clément** : Je note la sentence. Vous la répétez souvent ?
+**Clément** : Je note la sentence. Tu la répètes souvent ?
 
 **Marchetti** : Chaque fois que je m'endors mal. Autant dire souvent.
 
-**Clément** : Et vous dormez mieux depuis que vous vous êtes abstenu ?
+**Clément** : Et tu dors mieux depuis que tu t'es abstenu ?
 
 **Marchetti** : Pas du tout. L'abstention, c'est le coussin du lâche, mais il est trop mou.
 
 **Hélène** : Messieurs, la reprise dans dix minutes. Clément, j'aimerais un mot en particulier.
 
-**Clément** : Je te suis. Merci pour le café, Marchetti.
+**Clément** : Je te suis. Merci pour le café, Étienne.
 
-**Marchetti** : Mon conseil : ne dis rien dans le couloir, il y a des murs qui ont des oreilles.
+**Marchetti** : Mon conseil : ne dis rien dans le couloir, les murs ont des oreilles.
 
 **Clément** : Les murs, c'est une tradition de la maison.
 
 ### 장면 7. Dans le couloir — 복도 창가, 오후 5시 25분
 
-**Hélène** : Tu as failli, tout à l'heure. Je l'ai senti, tu étais à une phrase de tout dire.
+**Hélène** : Tu as failli tout dire, tout à l'heure. Je l'ai senti, tu étais à une phrase de le faire.
 
 **Clément** : Je t'assure que non. J'avais simplement envie de voir leurs visages.
 
@@ -368,7 +368,7 @@
 
 **Clément** : 지루해하는 사람의 얼굴을 유지할게. 아주 잘하는 일이야.
 
-**Hélène** : 휴대폰, 시계 전부 이 바구니에. 나갈 때 돌려 드립니다.
+**Hélène** : 휴대폰, 시계 전부 이 바구니에. 나갈 때 돌려줄 거야.
 
 **Clément** : 시계까지? 내가 시간을 잴까 봐 걱정하는 건가?
 
@@ -376,9 +376,9 @@
 
 **Clément** : 그럼 맡길게. 나는 듣기만 하러 왔어.
 
-**Hélène** : 네가 한 말이고, 쉰 명이 그걸 들었어. 들어가.
+**Hélène** : 네가 한 말이고, 마흔여섯 명이 그걸 듣게 될 거야. 들어가.
 
-**Clément** : 문장 하나에 증인이 쉰 명이라. 이게 좋은 회의라는 거지.
+**Clément** : 문장 하나에 증인이 마흔여섯 명이라. 이게 좋은 회의라는 거지.
 
 ### 장면 2. Le salon d'attente — 대기 살롱, 오후 3시 20분
 
@@ -394,7 +394,7 @@
 
 **Marchetti** : 클레망, 이 친구야. 확 늙었는데도 신학생 같은 얼굴은 여전하네.
 
-**Clément** : 마르케티. 사블리에는 어떻습니까? 주주가 바뀌었다고 읽었는데요.
+**Clément** : 마르케티. 사블리에는 어때? 주주가 바뀌었다고 읽었는데.
 
 **Marchetti** : 주주는 바뀌어도 고객은 남아. 경제의 유일한 법칙이지.
 
@@ -516,21 +516,21 @@
 
 **Marchetti** : 귀리 우유뿐이야. 여기 사람들은 진보에 항복했거든.
 
-**Clément** : 괜찮아요. 그래서 사블리에는요, 정말로? 고객에 대해 의심한 적 없습니까?
+**Clément** : 괜찮아. 그래서 사블리에는, 정말로? 고객에 대해 의심한 적 없어?
 
 **Marchetti** : 의심은 월급을 준 적이 없어, 이 친구야. 의심은 저축이 있는 사람 몫이지.
 
-**Clément** : 그 격언 적어 두겠습니다. 자주 되풀이하십니까?
+**Clément** : 그 격언 적어 둘게. 자주 되풀이해?
 
 **Marchetti** : 잠을 못 잘 때마다지. 자주라는 얘기야.
 
-**Clément** : 기권한 뒤로는 더 잘 주무십니까?
+**Clément** : 기권한 뒤로는 더 잘 자?
 
 **Marchetti** : 전혀. 기권은 겁쟁이의 베개인데 너무 푹신해.
 
 **Hélène** : 여러분, 10분 뒤 속개합니다. 클레망, 따로 한마디 하고 싶어.
 
-**Clément** : 따라갈게. 커피 고마웠어요, 마르케티.
+**Clément** : 따라갈게. 커피 고마워, 에티엔.
 
 **Marchetti** : 충고 하나. 복도에선 아무 말도 하지 마, 귀 달린 벽이 있으니까.
 

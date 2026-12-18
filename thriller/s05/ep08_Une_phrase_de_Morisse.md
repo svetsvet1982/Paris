@@ -170,7 +170,7 @@
 
 **Clément** : Et vous refusez de m'en dire plus.
 
-**Morisse** : Une phrase suffit. Je vous l'avais promis : jamais deux.
+**Morisse** : Une phrase suffit. Je vous l'ai dit : c'est une phrase, pas un cours.
 
 ### 장면 6. La route du retour — 공원 출구 앞, 낮 12시 30분
 
@@ -190,7 +190,7 @@
 
 **Marchande** : Les jeunes sont tous pareils, monsieur Morisse.
 
-**Clément** : Je tâche de l'être, madame. Merci.
+**Clément** : Je tâche de faire exception, madame. Merci.
 
 **Morisse** : Vous ne rentrez pas tout de suite ?
 
@@ -218,7 +218,7 @@
 
 **Clément** : Comment le savez-vous ?
 
-**Aubry** : Il en a une par enquête, jamais plus. Dites-la-moi.
+**Aubry** : Il en laisse une à chaque étape, jamais deux d'un coup. Dites-la-moi.
 
 **Clément** : « Ne cherchez pas le coupable, cherchez celui qui a respecté la procédure. »
 
@@ -240,7 +240,7 @@
 
 **Aubry** : Alors ne dormez pas, mais ne bougez pas non plus. Bonne nuit.
 
-### 장면 8. Les fautes de chacun — 사무실 복도, 이튿날 오전 9시
+### 장면 8. Les fautes de chacun — 가르니에의 사무실, 이튿날 오전 9시
 
 *(Garnier ouvre un tiroir et en sort plusieurs chemises, d'un geste machinal.)*
 
@@ -276,7 +276,7 @@
 
 **Clément** : Quand elle sera finie. Et si elle sert à quelque chose.
 
-### 장면 9. Le fil tendu — 센 강변 카페, 오후 1시
+### 장면 9. Le fil tendu — 뫼동 역 앞 카페, 오후 1시
 
 *(Clément retrouve Morisse à la terrasse d'un café, près de la gare. Il n'a rien commandé.)*
 
@@ -350,7 +350,7 @@
 
 **Clément** : 첫차를 탔습니다. 춥지 않으세요?
 
-**Morisse** : 육십 때부터 춥습니다. 익숙해지죠. 걸읍시다.
+**Morisse** : 예순 살 때부터 춥습니다. 익숙해지죠. 걸읍시다.
 
 **Clément** : 왜 댁이 아니라 여기입니까?
 
@@ -498,7 +498,7 @@
 
 **Clément** : 그런데 더는 말씀해 주지 않으시겠군요.
 
-**Morisse** : 한 문장이면 충분합니다. 약속했잖습니까. 두 번은 없다고.
+**Morisse** : 한 문장이면 충분합니다. 말씀드렸죠. 문장이지 강의가 아니라고.
 
 ### 장면 6. La route du retour — 공원 출구 앞, 낮 12시 30분
 
@@ -518,7 +518,7 @@
 
 **Marchande** : 젊은 사람들은 다 똑같아요, 모리스 씨.
 
-**Clément** : 그러려고 노력합니다. 감사합니다.
+**Clément** : 예외가 되려고 노력합니다, 부인. 감사합니다.
 
 **Morisse** : 곧장 돌아가지 않으십니까?
 
@@ -546,7 +546,7 @@
 
 **Clément** : 어떻게 아십니까?
 
-**Aubry** : 수사마다 하나씩 남기죠, 두 개는 절대 안 하고요. 말해 보세요.
+**Aubry** : 단계마다 하나씩 남기죠, 한꺼번에 두 개는 절대 안 하고요. 말해 보세요.
 
 **Clément** : "범인을 찾지 말고 절차를 지킨 사람을 찾아라."
 
@@ -568,7 +568,7 @@
 
 **Aubry** : 그럼 자지 말되 움직이지도 마세요. 안녕히.
 
-### 장면 8. Les fautes de chacun — 사무실 복도, 이튿날 오전 9시
+### 장면 8. Les fautes de chacun — 가르니에의 사무실, 이튿날 오전 9시
 
 *(가르니에가 서랍을 열고 기계적인 손놀림으로 서류철 몇 개를 꺼낸다.)*
 
@@ -604,7 +604,7 @@
 
 **Clément** : 끝나면. 그리고 쓸모가 있다면.
 
-### 장면 9. Le fil tendu — 센 강변 카페, 오후 1시
+### 장면 9. Le fil tendu — 뫼동 역 앞 카페, 오후 1시
 
 *(클레망이 역 근처 카페 테라스에서 모리스를 만난다. 아무것도 주문하지 않았다.)*
 

@@ -102,11 +102,11 @@
 
 ### 장면 4. Dans le train — 객실, 다음 날 아침
 
-**La voisine** : Pardon monsieur, c'est bien la place douze ?
+**La voisine** : Pardon monsieur, c'est bien la place treize ?
 
-**Clément** : Oui, mais la mienne est celle-là. Vous pouvez vous asseoir ici.
+**Clément** : Oui, côté fenêtre. Moi, je suis à la douze, côté couloir.
 
-**La voisine** : Merci, c'est gentil. Vous allez à Bruxelles pour le travail ?
+**La voisine** : Merci. Nous voilà voisins ! Vous allez à Bruxelles pour le travail ?
 
 **Clément** : Oui, je vais passer deux jours dans une bibliothèque.
 
@@ -182,7 +182,7 @@
 
 **Clément** : Je note aussi les pages ?
 
-**La documentaliste** : Toujours. Dans un mois, vous ne vous souviendrez plus de rien.
+**La documentaliste** : Toujours. Dans un mois, vous ne vous souviendrez de rien.
 
 **Clément** : Même moi, qui ai bonne mémoire ?
 
@@ -196,9 +196,9 @@
 
 **Clément** : Pardon, madame. Regardez cette ligne, dans le compte rendu d'une réunion de travail.
 
-**La documentaliste** : « Comité de Concertation, point à l'ordre du jour : minerais ». Oui ?
+**La documentaliste** : « Comité de Concertation, point à l'ordre du jour : minerais ». Une ligne parmi mille.
 
-**Clément** : C'est la première fois. Et voici une deuxième mention, dans un rapport de dépenses.
+**Clément** : C'est la première mention. Et voici une deuxième mention, dans un rapport de dépenses.
 
 **La documentaliste** : « Frais du Comité de Concertation. » Il n'y a pas de budget indiqué.
 
@@ -328,7 +328,7 @@
 | 14 | sur le pouce | B2 | 서서 급히 (간단히 먹는) | 장면 8 |
 | 15 | Je suis une tombe | B2 | 입이 무겁다, 비밀을 지킨다 (관용구) | 장면 9 |
 | 16 | des faits, pas des impressions | B1 | 인상이 아닌 사실 | 장면 1 |
-| 17 | ça ne me dit rien | B1 | 아무 짚이는 것이 없다 | 장면 10 |
+| 17 | ça ne me dit rien | B1 | 아무 짚이는 것이 없다 | 장면 9·10 |
 
 ---
 
@@ -422,11 +422,11 @@
 
 ### 장면 4. Dans le train — 객실, 다음 날 아침
 
-**La voisine** : 실례합니다, 여기 12번 좌석 맞나요?
+**La voisine** : 실례합니다, 여기 13번 좌석 맞나요?
 
-**Clément** : 네, 하지만 제 자리는 저쪽입니다. 여기 앉으셔도 됩니다.
+**Clément** : 네, 창가 쪽입니다. 저는 12번, 복도 쪽이고요.
 
-**La voisine** : 고맙습니다, 친절하시네요. 일 때문에 브뤼셀에 가시나요?
+**La voisine** : 고마워요. 이웃이 됐네요! 일 때문에 브뤼셀에 가시나요?
 
 **Clément** : 네, 도서관에서 이틀 보낼 겁니다.
 
@@ -516,7 +516,7 @@
 
 **Clément** : 실례합니다. 업무 회의록의 이 줄을 봐 주세요.
 
-**La documentaliste** : "협의 위원회, 안건: 광물." 그런데요?
+**La documentaliste** : "협의 위원회, 안건: 광물." 천 개 중 한 줄이네요.
 
 **Clément** : 첫 번째입니다. 그리고 두 번째 언급이 지출 보고서에 있습니다.
 

@@ -62,9 +62,9 @@
 
 **Mercier** : Vous avez le droit de faire parler. Ce n'est pas la même chose.
 
-**Lucie** : Oui ?
+**Lucie** : Et comment fait-on parler quelqu'un sans l'interroger ?
 
-**Mercier** : Voici les trois temps. Le prétexte, l'accroche, le fil.
+**Mercier** : Par trois temps. Le prétexte, l'accroche, le fil.
 
 **Clément** : Le prétexte, c'est la raison qu'on donne pour s'approcher.
 
@@ -186,7 +186,7 @@
 
 **L'homme en costume** : Vous êtes généreux. Vous avez un métier qui paie bien ?
 
-**Clément** : Pas vraiment. Je dis ça comme ça, par politesse.
+**Clément** : Pas vraiment. Mais on ne refuse pas une bonne conversation pour le prix d'un café.
 
 ### 장면 6. Dix minutes de trop — 같은 카페, 오후 2시
 
@@ -218,7 +218,7 @@
 
 **L'homme en costume** : Je dois partir, mon rendez-vous est arrivé. Merci pour le café.
 
-**Clément** : Mais... il n'y a personne qui arrive. Il s'en va !
+**Clément** : Mais... personne n'arrive. Il s'en va !
 
 ### 장면 7. Le chronomètre de Mercier — 부두, 오후 2시 20분
 
@@ -316,7 +316,7 @@
 
 ### 장면 10. Le bilan du soir — 파니에 호텔 옥상, 저녁
 
-**Mercier** : Un quart d'heure et trente secondes. Bon, Laporte. C'est mieux.
+**Mercier** : Quinze minutes et trente secondes. Bien, Laporte. C'est mieux.
 
 **Clément** : Merci. J'ai compris la différence entre faire parler et interroger.
 
@@ -359,7 +359,7 @@
 | 3 | ni plus, ni moins | B1 | 더도 덜도 아니게 | 장면 2 |
 | 4 | faire parler | B1 | 말하게 만들다 | 장면 2 |
 | 5 | tirer un fil | B2 | 실을 당기다 (화제를 이어 가다) | 장면 2 |
-| 6 | ouvrir le bal | B2 | 먼저 시작하다 | 장면 3 |
+| 6 | on ne peut rien y faire | B1 | 어쩔 수 없다 | 장면 3 |
 | 7 | une belle fidélité | B1 | 훌륭한 의리 | 장면 3 |
 | 8 | à grignoter | B1 | 가볍게 집어 먹을 것 | 장면 5 |
 | 9 | ça ne vous engage à rien | B1 | 부담 없어요 | 장면 5 |
@@ -425,7 +425,7 @@
 
 **Mercier** : 말하게 만들 권리는 있습니다. 질문하는 것과는 다르죠.
 
-**Lucie** : 네?
+**Lucie** : 그럼 심문하지 않고 어떻게 말하게 합니까?
 
 **Mercier** : 세 박자가 있습니다. 구실, 계기, 이어 가기입니다.
 
@@ -549,7 +549,7 @@
 
 **L'homme en costume** : 후하시군요. 보수가 좋은 직업이신가요?
 
-**Clément** : 그렇진 않아요. 예의상 하는 말이죠.
+**Clément** : 그렇진 않아요. 하지만 커피 한 잔 값에 좋은 대화를 마다할 수는 없죠.
 
 ### 장면 6. Dix minutes de trop — 같은 카페, 오후 2시
 
@@ -581,7 +581,7 @@
 
 **L'homme en costume** : 가 봐야겠네요, 약속한 사람이 왔어요. 커피 고마웠습니다.
 
-**Clément** : 그런데... 오는 사람이 아무도 없는데. 가 버리는군.
+**Clément** : 그런데... 아무도 안 오는데요. 가 버리는군요!
 
 ### 장면 7. Le chronomètre de Mercier — 부두, 오후 2시 20분
 

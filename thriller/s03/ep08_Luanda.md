@@ -180,7 +180,7 @@
 
 **Le conseiller** : Le cercle officiel : ministères, élus, chambre de commerce. Il est visible, donc peu fiable.
 
-**Clément** : Le deuxième ?
+**Clément** : Et celui d'après ?
 
 **Le conseiller** : Le cercle des affaires : banquiers, cadres, avocats. Ils parlent, mais pour se vendre.
 
@@ -256,11 +256,11 @@
 
 ### 장면 9. Le cocktail de la chambre de commerce — 상공회의소 리셉션, 저녁 8시
 
-**Madame Pinto** : Bonsoir. Vous êtes nouveaux ici ? Je ne vous ai jamais vus.
+**Une dame** : Bonsoir. Vous êtes nouveaux ici ? Je ne vous ai jamais vus.
 
 **Lucie** : Oui, nous sommes arrivés avant-hier. Lucie Moreau, et voici mon associé, Clément Dubois.
 
-**La secrétaire** : Madame Pinto, du cabinet de monsieur Dos Santos. Enchantée.
+**Madame Pinto** : Je m'appelle Pinto, je suis du cabinet de monsieur Dos Santos. Enchantée.
 
 **Clément** : Enchanté. Nous avons beaucoup entendu parler de votre député.
 
@@ -511,7 +511,7 @@
 
 **Le conseiller** : 공식의 원입니다. 부처, 의원, 상공회의소죠. 눈에 띄니 믿을 만하진 않습니다.
 
-**Clément** : 두 번째는요?
+**Clément** : 그다음 것은요?
 
 **Le conseiller** : 업계의 원입니다. 은행가, 임원, 변호사요. 말은 하지만 자기를 팔기 위해서죠.
 
@@ -587,11 +587,11 @@
 
 ### 장면 9. Le cocktail de la chambre de commerce — 상공회의소 리셉션, 저녁 8시
 
-**Madame Pinto** : 안녕하세요. 이곳이 처음이신가요? 뵌 적이 없는데요.
+**Une dame** : 안녕하세요. 이곳이 처음이신가요? 뵌 적이 없는데요.
 
 **Lucie** : 네, 그저께 도착했어요. 뤼시 모로예요, 이쪽은 동업자 클레망 뒤부아입니다.
 
-**La secrétaire** : 도스 산투스 의원실의 핀투입니다. 반갑습니다.
+**Madame Pinto** : 도스 산투스 의원실의 핀투입니다. 반갑습니다.
 
 **Clément** : 반갑습니다. 의원님 이야기를 많이 들었습니다.
 

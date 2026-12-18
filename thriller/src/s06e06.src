@@ -14,7 +14,7 @@ Clément: Le dernier train de la soirée, ou l'avant-dernier si possible. || 저
 Le guichetier: Dix-huit heures quarante-sept, c'est bon pour vous ? || 18시 47분이면 괜찮으십니까?
 Clément: Parfait. Place côté fenêtre, dans le sens de la marche. || 좋습니다. 진행 방향 창가 자리로요.
 Le guichetier: Voiture quatre, place trente-deux. Quatre-vingt-quatre euros. || 4호 차 32번 좌석입니다. 84유로예요.
-Clément: Je paie par carte. Il me faut une facture, s'il vous plaît. || 카드로 계산하겠습니다. 영수증 청구서가 필요합니다.
+Clément: Je paie par carte. Il me faut une facture, s'il vous plaît. || 카드로 계산하겠습니다. 청구서 형식의 영수증이 필요합니다.
 Le guichetier: Je vous l'imprime. Au nom de qui ? || 출력해 드릴게요. 누구 이름으로 할까요?
 Clément: Au nom de la société, je vous donne les coordonnées. || 회사 이름으로요. 정보를 드리겠습니다.
 Le guichetier: Voilà. Le quai s'affichera vingt minutes avant le départ. || 여기 있습니다. 승강장은 출발 20분 전에 표시됩니다.
@@ -91,7 +91,7 @@ Clément: Je comprends. || 알겠습니다.
 > Clément pose ses couverts et attend, sans poser de nouvelle question. || 클레망은 수저를 내려놓고 새 질문 없이 기다린다.
 Bastide: Vous ne dites rien ? || 아무 말도 안 하십니까?
 Clément: Je vous écoute. Vous avez dit que tout avait été signé. || 듣고 있습니다. 전부 서명됐다고 하셨죠.
-Bastide: Oui. Tout. C'est ce que j'ai dit à l'époque. Et ce que je dirai aujourd'hui. || 네, 전부요. 그때도 그렇게 말했고 오늘도 그렇게 말할 겁니다.
+Bastide: Oui. Tout a été signé. C'est ce que j'ai dit à l'époque. Et ce que je dirai aujourd'hui. || 네, 전부 서명됐습니다. 그때도 그렇게 말했고 오늘도 그렇게 말할 겁니다.
 Clément: À l'époque, à qui l'avez-vous dit ? || 그때는 누구에게 말했습니까?
 Bastide: À un monsieur très poli, qui posait beaucoup de questions. Comme vous. || 질문을 아주 많이 하던 아주 공손한 신사에게요. 당신처럼.
 Clément: Il venait de la part de qui ? || 누구의 이름으로 왔습니까?
@@ -135,7 +135,7 @@ Bastide: La même chose, et un petit marc pour faire passer. || 같은 걸로, �
 ## 9. L'addition — 브라스리, 오후 3시
 Le patron: Voilà les deux cafés, la tarte praline. Je vous apporte l'addition ? || 커피 두 잔과 프랄린 타르트입니다. 계산서 가져다 드릴까요?
 Clément: Oui, s'il vous plaît. C'est moi qui invite. || 네, 부탁합니다. 제가 대접하겠습니다.
-Bastide: Je n'ai pas l'habitude. Les inviteurs, d'ordinaire, me demandent quelque chose. || 저는 익숙하지 않아요. 대접하는 사람들은 보통 뭔가를 요구하더군요.
+Bastide: Je n'ai pas l'habitude. Ceux qui invitent, d'ordinaire, me demandent quelque chose. || 저는 익숙하지 않아요. 대접하는 사람들은 보통 뭔가를 요구하더군요.
 Clément: Je vous demande seulement la permission de revenir un jour, sans carnet. || 다음에 수첩 없이 다시 와도 되는지만 여쭙겠습니다.
 Bastide: Sans carnet. Vous me plaisez, jeune homme. Mais ne revenez pas trop vite. || 수첩 없이라. 마음에 드는군. 하지만 너무 빨리 오지는 마세요.
 Clément: Je reviendrai quand vous le souhaiterez. Vous avez mon numéro, sur la lettre. || 원하실 때 오겠습니다. 편지에 제 번호가 있습니다.
@@ -150,11 +150,12 @@ Bastide: Un hôte qui n'a rien dit. Le meilleur, selon mon ancien directeur. || 
 Clément: Alors il avait raison sur ce point. Au revoir, monsieur. || 그럼 그 점에서는 국장님이 옳았군요. 안녕히 계세요.
 
 ## 10. Le retour — 리옹 페라슈 역 승강장, 오후 6시 20분
-> Clément s'assoit sur un banc, sort son carnet et note la phrase de Bastide. || 클레망은 벤치에 앉아 수첩을 꺼내 바스티드의 문장을 적는다.
-> Clément note la phrase de Bastide, répétée cinq fois au mot près : « Tout a été signé. » Jamais « par moi », une phrase sans sujet, qui protège quelqu'un. Et il a dit « fin de mois », avant de le nier aussitôt : le déni est un aveu à demi. || 클레망은 바스티드의 문장을 적는다. 다섯 번, 한 단어도 다르지 않게 "전부 서명됐다." "내가"는 한 번도 없었다. 누군가를 지켜 주는 주어 없는 문장이다. 그리고 "월말"이라고 말했다가 곧바로 부인했다. 부인은 절반의 자백이다.
+> Clément s'assoit sur un banc, sort son carnet et note la phrase de Bastide, répétée quatre fois au mot près : « Tout a été signé. » Jamais « par moi », une phrase sans sujet, qui protège quelqu'un. Et il a dit « fin de mois », avant de le nier aussitôt : le déni est un aveu à demi. || 클레망은 벤치에 앉아 수첩을 꺼내 바스티드의 문장을 적는다. 네 번, 한 단어도 다르지 않게 "전부 서명됐다." "내가"는 한 번도 없었다. 누군가를 지켜 주는 주어 없는 문장이다. 그리고 "월말"이라고 말했다가 곧바로 부인했다. 부인은 절반의 자백이다.
 > Le téléphone vibre : un message de la directrice. || 전화가 진동한다. 국장의 메시지다.
 Aubry: Alors, Laporte ? Il a parlé ? || 어땠습니까, 라포르트? 말했습니까?
-Clément: Il a répété. C'est une autre manière de parler. || 되풀이했습니다. 그것도 말하는 한 방식입니다.
+Clément: Il a répété une phrase sans sujet : « Tout a été signé ». C'est une autre manière de parler. || 주어 없는 문장 하나를 되풀이했습니다. "전부 서명됐다." 그것도 말하는 한 방식입니다.
+Aubry: Répété, ou appris par cœur ? || 되풀이한 겁니까, 외운 겁니까?
+Clément: Les deux. Et il a nié avoir dit « fin de mois » : le déni est un aveu à demi. || 둘 다입니다. 그리고 "월말"이라고 말해 놓고 부인했습니다. 부인은 절반의 자백이죠.
 Aubry: Vous reviendrez demain ? || 내일 돌아옵니까?
 Clément: Ce soir. Mais je repars à Lyon dans quelques jours, pour entendre la suite. || 오늘 밤에요. 하지만 며칠 뒤 이야기의 후속을 들으러 리옹에 다시 갑니다.
 Aubry: Bien. Dormez dans le train, Laporte. Vous en aurez besoin. || 좋습니다. 기차에서 주무세요, 라포르트. 필요할 겁니다.

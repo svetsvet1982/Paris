@@ -6,7 +6,7 @@
 | 첩보 기술 | 빈칸 읽기 |
 | 일상 장면 | 병원 대기실(어머니 간병) |
 | 난이도 | B1~B2 |
-| 분량 | 대사 136턴 · 장면 10개 · 핵심 표현 20개 |
+| 분량 | 대사 139턴 · 장면 10개 · 핵심 표현 20개 |
 
 > 열람 대장을 다시 읽던 클레망은 번호가 빠진 줄과 잉크가 바뀐 줄을 발견하고, 대장을 직접 정리하는 문서과 직원 Fabre가 틈의 한가운데 있음을 알게 된다. 어머니가 입원한 병원 대기실에서 그녀는 누군가에게 협박당하고 있다고 털어놓는다. 그녀가 몰래 보관한 지워지기 전의 열람 기록 사본이 다음 단서가 된다.
 
@@ -72,7 +72,7 @@
 
 **Clément** : Presque toujours le jeudi, après dix-huit heures. Quand il ne reste que l'archiviste de permanence.
 
-**Morisse** : Et cette archiviste de permanence, c'est ?
+**Morisse** : Et qui est-ce, cet archiviste de permanence ?
 
 **Clément** : Irène Fabre. Frêne.
 
@@ -102,7 +102,7 @@
 
 **Fabre** : Une soupe, le soir, quand j'y pense.
 
-**Clément** : Quel service est-ce, dans quel hôpital ? Si je peux vous aider...
+**Clément** : Dans quel hôpital, quel service ? Si je peux vous aider...
 
 **Fabre** : Pourquoi me demandez-vous cela ? Vous êtes drôle, aujourd'hui.
 
@@ -168,15 +168,23 @@
 
 *(Le téléphone de Fabre vibre sur la table. L'écran affiche « numéro masqué ».)*
 
-**Fabre** : Excusez-moi. Je dois répondre. Ne bougez pas. Allô ? Oui, c'est moi. Je suis à l'hôpital. Oui, comme tous les soirs. Non, je n'ai pas oublié. Jeudi prochain. Je vous l'ai dit.
+**Fabre** : Excusez-moi. Je dois répondre. Ne bougez pas. Allô ?
 
-*(Elle murmure dans l'appareil : « S'il vous plaît, laissez ma mère en dehors de cela. »)*
+*(Dans l'appareil, une voix d'homme, très polie, qu'on entend à peine.)*
+
+**La voix** : Bonsoir, Irène. Toujours à l'hôpital, chambre quatre cent douze ?
+
+**Fabre** : Oui, comme tous les soirs. Non, je n'ai pas oublié : jeudi prochain, je vous l'ai dit.
+
+**La voix** : Parfait. Embrassez votre maman de ma part.
+
+**Fabre** : S'il vous plaît, laissez ma mère en dehors de cela.
 
 *(Elle raccroche, les mains tremblantes, et pose le téléphone face contre la table.)*
 
 **Clément** : Qui est-ce ?
 
-**Fabre** : Je ne sais pas son nom. Une voix d'homme, très polie. Il connaît le numéro de chambre.
+**Fabre** : Je ne sais pas son nom. Vous avez entendu : très poli, et il connaît le numéro de chambre.
 
 **Clément** : Depuis quand ?
 
@@ -262,7 +270,7 @@
 
 **Clément** : Dix-huit, pas quatorze ?
 
-**Fabre** : Quatre ont été rétablies après coup. J'en ai refait des copies exactes.
+**Fabre** : J'en ai rétabli quatre après coup, de ma main. Il en manque donc quatorze dans le registre.
 
 **Clément** : Vous avez écrit à la main ?
 
@@ -270,7 +278,7 @@
 
 **Clément** : Un nom revient : « Tilleul, dossier personnel, cote DP quarante-sept ».
 
-**Fabre** : Trois fois. Toujours le jeudi. Toujours pas la même personne qui demande.
+**Fabre** : Trois fois. Toujours le jeudi. Jamais la même personne qui demande.
 
 **Clément** : Qui a demandé ?
 
@@ -288,7 +296,7 @@
 
 ### 장면 10. L'ombre sur la page — 별관, 저녁, 퇴근 무렵
 
-**Clément** : Je relis la dernière page du registre. Ma propre ligne, hier. « Laporte, C., consultation du registre, quinze heures dix. »
+*(Clément relit la dernière page du registre : sa propre ligne de l'autre jour, « Laporte, C., consultation du registre, dix heures dix ».)*
 
 **Fabre** : Qu'avez-vous trouvé, monsieur Laporte ?
 
@@ -405,7 +413,7 @@
 
 **Clément** : 거의 매번 목요일, 열여덟 시 이후예요. 당직 기록원만 남아 있을 때요.
 
-**Morisse** : 그 당직 기록원이 누군가?
+**Morisse** : 그 당직 기록원이 누구지?
 
 **Clément** : 이렌 파브르요. 물푸레나무.
 
@@ -501,15 +509,23 @@
 
 *(파브르의 휴대폰이 탁자에서 진동한다. 화면에 "번호 비공개"가 뜬다.)*
 
-**Fabre** : 실례합니다. 받아야 해요. 움직이지 마세요. 여보세요? 네, 접니다. 병원이에요. 네, 매일 저녁처럼요. 아니요, 잊지 않았어요. 다음 주 목요일이요. 말씀드렸잖아요.
+**Fabre** : 실례합니다. 받아야 해요. 움직이지 마세요. 여보세요?
 
-*(그녀는 수화기에 속삭인다. "제발 어머니는 건드리지 마세요.")*
+*(수화기에서 아주 정중한 남자 목소리가 희미하게 새어 나온다.)*
+
+**La voix** : 안녕하세요, 이렌. 여전히 병원이시죠, 412호실에?
+
+**Fabre** : 네, 매일 저녁처럼요. 아니요, 잊지 않았어요. 다음 주 목요일이라고 말씀드렸잖아요.
+
+**La voix** : 좋습니다. 어머님께 제 안부 전해 주세요.
+
+**Fabre** : 제발 어머니는 건드리지 마세요.
 
 *(그녀는 떨리는 손으로 전화를 끊고 화면을 아래로 해서 내려놓는다.)*
 
 **Clément** : 누구입니까?
 
-**Fabre** : 이름은 몰라요. 아주 정중한 남자 목소리인데, 병실 번호를 알아요.
+**Fabre** : 이름은 몰라요. 들으셨죠, 아주 정중한데 병실 번호를 알아요.
 
 **Clément** : 언제부터죠?
 
@@ -595,7 +611,7 @@
 
 **Clément** : 열여덟 줄입니다, 열네 줄이 아니라?
 
-**Fabre** : 네 줄은 나중에 되살렸어요. 똑같이 사본을 만들어 놨죠.
+**Fabre** : 네 줄은 나중에 제 손으로 되살렸어요. 그래서 대장에는 열네 줄이 비는 거예요.
 
 **Clément** : 손으로 쓰셨습니까?
 
@@ -621,7 +637,7 @@
 
 ### 장면 10. L'ombre sur la page — 별관, 저녁, 퇴근 무렵
 
-**Clément** : 대장 마지막 페이지를 다시 본다. 어제 내가 쓴 줄이다. "라포르트 C., 대장 열람, 열다섯 시 십 분."
+*(클레망은 대장 마지막 페이지를 다시 읽는다. 며칠 전 자신이 쓴 줄이다. "라포르트 C., 대장 열람, 열 시 십 분.")*
 
 **Fabre** : 뭘 찾으셨어요, 라포르트 씨?
 

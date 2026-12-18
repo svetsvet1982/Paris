@@ -16,7 +16,7 @@
 
 ### 장면 1. La sonnerie — 클레망의 아파트, 04시 47분
 
-**Aubry** : Clément, c'est moi. Je m'excuse de vous tirer du lit à cette heure.
+**Aubry** : Clément, c'est moi. Excusez-moi de vous tirer du lit à cette heure.
 
 **Clément** : Ne vous excusez pas, directrice. À cette heure-ci, ce n'est jamais pour une bonne nouvelle.
 
@@ -72,7 +72,7 @@
 
 **Clément** : Plus qu'on ne croit. Combien je vous dois ?
 
-**Le patron** : Trois euros quarante. Gardez le reste pour le prochain café.
+**Le patron** : Trois euros quarante. Le croissant, je vous le fais au prix d'hier.
 
 **Clément** : Merci, monsieur Henri. Bonne journée, et à bientôt.
 
@@ -112,7 +112,7 @@
 
 **Inès** : Trois fois. Et j'en ai tiré une première cotation : source B, information 3.
 
-**Clément** : Expliquez-moi, par pure pédagogie, pourquoi deux lettres et chiffres séparés.
+**Clément** : Expliquez-moi, par pure pédagogie, pourquoi on note séparément une lettre et un chiffre.
 
 **Inès** : Parce qu'une source fiable peut rapporter une rumeur, et une source douteuse peut dire vrai.
 
@@ -136,7 +136,7 @@
 
 **Clément** : Allô, Paul ? Clément Laporte. Vous êtes encore chez vous ?
 
-**Paul** : À moitié. Je prends ma douche en écoutant votre voix grave, ce qui est inquiétant.
+**Paul** : À moitié. Vous m'attrapez entre la douche et le café, et votre voix grave est inquiétante.
 
 **Clément** : Je vous veux au service avant neuf heures, avec votre matériel d'analyse d'images.
 
@@ -146,11 +146,11 @@
 
 **Paul** : Reçu. Il me faut une demi-heure pour que mon chat n'ait pas faim en mon absence.
 
-**Clément** : Je vous accorde quarante minutes, mais ni plus, ni moins.
+**Clément** : Je vous accorde quarante minutes, pas une de plus.
 
 **Paul** : Vous êtes généreux avec les chats des autres. À tout de suite.
 
-**Clément** : Inès, il nous faut un troisième : quelqu'un qui connaisse la langue de la région.
+**Clément** : Inès, il nous faut quelqu'un de plus : quelqu'un qui connaisse la langue de la région.
 
 **Inès** : Je pense à un traducteur contractuel, mais il est à Lyon cette semaine.
 
@@ -290,7 +290,7 @@
 
 **Clément** : Je vous apprendrai les trois façons de froncer un sourcil.
 
-*(Le téléphone de Clément vibre : un message de la directrice, deux mots seulement.)*
+*(Le téléphone de Clément vibre : un message de la directrice.)*
 
 **Aubry** : Le satellite a repassé : la colonne s'est arrêtée à vingt kilomètres de la frontière.
 
@@ -388,7 +388,7 @@
 
 **Clément** : 생각보다 많죠. 얼마를 드리면 됩니까?
 
-**Le patron** : 3유로 40센트요. 나머지는 다음 커피 값으로 두세요.
+**Le patron** : 3유로 40센트요. 크루아상은 어제 가격으로 해 드릴게요.
 
 **Clément** : 감사합니다, 앙리 씨. 좋은 하루 보내세요, 곧 또 뵙겠습니다.
 
@@ -452,7 +452,7 @@
 
 **Clément** : 여보세요, 폴? 클레망 라포르트입니다. 아직 집에 계십니까?
 
-**Paul** : 반쯤요. 당신의 낮은 목소리를 들으면서 샤워 중이라니, 불안하군요.
+**Paul** : 반쯤요. 샤워와 커피 사이에 잡으셨는데, 낮은 목소리가 불안하군요.
 
 **Clément** : 아홉 시 전에 부서로 와 주세요. 영상 분석 장비를 들고요.
 
@@ -462,11 +462,11 @@
 
 **Paul** : 알겠습니다. 제가 없는 동안 고양이가 굶지 않게 하려면 삼십 분이 필요하군요.
 
-**Clément** : 사십 분 드리죠. 그 이상도 이하도 안 됩니다.
+**Clément** : 사십 분 드리죠. 일 분도 더는 안 됩니다.
 
 **Paul** : 남의 고양이한테 후하시네요. 곧 뵙겠습니다.
 
-**Clément** : 이네스, 세 번째 인원이 필요해요. 그 지역 언어를 아는 사람으로요.
+**Clément** : 이네스, 한 명이 더 필요해요. 그 지역 언어를 아는 사람으로요.
 
 **Inès** : 계약직 통역사가 생각나는데, 이번 주는 리옹에 있어요.
 
@@ -606,7 +606,7 @@
 
 **Clément** : 눈썹을 찌푸리는 세 가지 방법을 알려 드리죠.
 
-*(클레망의 전화가 울린다. 국장의 메시지, 단 두 마디뿐이다.)*
+*(클레망의 전화가 울린다. 국장의 메시지다.)*
 
 **Aubry** : 위성이 다시 지나갔어요. 행렬이 국경 이십 킬로미터 앞에서 멈췄습니다.
 

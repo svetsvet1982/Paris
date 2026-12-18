@@ -118,7 +118,7 @@
 
 **Hélène** : Nous étions si sûrs de tout, à cet âge-là.
 
-**Clément** : Oui, et plus de choses nous étaient simples. Aujourd'hui, tout demande des notes en bas de page.
+**Clément** : Oui, et beaucoup de choses nous semblaient simples. Aujourd'hui, tout demande des notes en bas de page.
 
 **Hélène** : Les notes en bas de page, c'est le luxe de ceux qui ont le temps de douter.
 
@@ -132,7 +132,7 @@
 
 **Hélène** : Merci. Tu veux du pain ? Ils le font eux-mêmes.
 
-**Clément** : Volontiers. Tu sais, ce n'est pas un hasard si je te demande de me voir maintenant.
+**Clément** : Volontiers. Tu sais, ce n'est pas un hasard si je t'ai demandé de me voir maintenant.
 
 **Hélène** : Je m'en doute. Les déjeuners sans raison sont rares dans notre milieu.
 
@@ -170,9 +170,9 @@
 
 **Hélène** : Je vais t'expliquer, parce que tu le mérites. Première raison : la procédure.
 
-**Clément** : Je t'écoute.
+**Clément** : La procédure, je la connais. Elle sert surtout à gagner du temps.
 
-**Hélène** : Toute demande de communication passe par le secrétariat général, avec un motif écrit.
+**Hélène** : Elle protège tout le monde, toi compris. Toute demande de communication passe par le secrétariat général, avec un motif écrit.
 
 **Clément** : Je peux écrire un motif. Un motif d'inspection interne, par exemple.
 
@@ -278,7 +278,7 @@
 
 **La serveuse** : Voilà, cela fait trente-huit euros quarante, tout compris.
 
-**Clément** : Gardez la monnaie, mademoiselle. Et merci pour le noisette.
+**Clément** : Gardez la monnaie, madame. Et merci pour le noisette.
 
 **Hélène** : Fais attention à toi, Clément. Je le dis sincèrement.
 
@@ -292,7 +292,7 @@
 
 ### 장면 10. Le compte rendu — 센 강변, 오후 4시
 
-*(Clément marche le long du fleuve et note sur son carnet, sans s'arrêter.)*
+*(Clément marche le long du fleuve et note sur son carnet, sans s'arrêter. Son téléphone vibre : Aubry.)*
 
 *(Elle n'a jamais demandé qui, pourquoi, combien. Elle avait ses trois raisons, rangées dans l'ordre.)*
 
@@ -359,7 +359,7 @@
 
 **Hélène** : 클레망! 아니, 차 안이야. 일요일 저녁 같은 목소리네.
 
-**Clément** : 그럴 만도 해. 널 보고 싶어서. 오래는 아니고 삼십 분만.
+**Clément** : 조금 그래. 널 좀 보고 싶어서. 오래는 아니고 삼십 분만.
 
 **Hélène** : 무슨 얘기를 하려고? 옛날 얘기, 아니면 다른 거?
 
@@ -457,7 +457,7 @@
 
 **Hélène** : 그 나이엔 모든 것을 그렇게 확신했지.
 
-**Clément** : 맞아, 그땐 많은 게 단순했어. 지금은 전부 각주가 필요하지.
+**Clément** : 맞아, 그땐 많은 게 단순해 보였지. 지금은 전부 각주가 필요하고.
 
 **Hélène** : 각주는 의심할 시간이 있는 사람들의 사치야.
 
@@ -509,9 +509,9 @@
 
 **Hélène** : 설명해 줄게, 넌 그럴 자격이 있으니까. 첫 번째 이유는 절차야.
 
-**Clément** : 듣고 있어.
+**Clément** : 절차라면 나도 알아. 주로 시간을 버는 데 쓰이지.
 
-**Hélène** : 모든 열람 요청은 서면 사유를 달아 사무총장실을 거쳐야 해.
+**Hélène** : 절차는 너를 포함해 모두를 보호해. 모든 열람 요청은 서면 사유를 달아 사무총장실을 거쳐야 해.
 
 **Clément** : 사유는 쓸 수 있어. 내부 감사 같은 걸로.
 
@@ -631,7 +631,7 @@
 
 ### 장면 10. Le compte rendu — 센 강변, 오후 4시
 
-*(클레망은 강변을 걸으며 멈추지 않고 수첩에 적는다.)*
+*(클레망은 강변을 걸으며 멈추지 않고 수첩에 적는다. 휴대전화가 울린다. 오브리다.)*
 
 *(그녀는 누가, 왜, 얼마냐고 한 번도 묻지 않았다. 세 가지 이유를 순서대로 정리해 두고 있었다.)*
 

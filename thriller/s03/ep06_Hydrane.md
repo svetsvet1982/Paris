@@ -24,7 +24,7 @@
 
 **Lucie** : Il sait que nous sommes en formation ?
 
-**Mercier** : Non. Pour lui, Laporte est Julien Marchand, un consultant en logistique.
+**Mercier** : Non. Pour lui, Laporte est Hugo Carpentier, un consultant en logistique.
 
 **Clément** : Pourquoi accepterait-il de déjeuner avec un consultant ?
 
@@ -50,7 +50,7 @@
 
 **La maîtresse d'hôtel** : Bonjour monsieur. Vous avez réservé ?
 
-**Clément** : Oui, au nom de Marchand, pour deux personnes, à treize heures.
+**Clément** : Oui, au nom de Carpentier, pour deux personnes, à treize heures.
 
 **La maîtresse d'hôtel** : Vous êtes en avance. Votre invité n'est pas encore arrivé.
 
@@ -70,7 +70,7 @@
 
 *(Rolland entre, costume sombre, cravate sobre, une serviette sous le bras.)*
 
-**Rolland** : Monsieur Marchand ? Gérard Rolland. Je suis navré, la circulation était affreuse.
+**Rolland** : Monsieur Carpentier ? Gérard Rolland. Je suis navré, la circulation était affreuse.
 
 **Clément** : Pas du tout, je suis arrivé en avance. Enchanté, monsieur.
 
@@ -90,7 +90,7 @@
 
 **Le serveur** : Très bien. Je vous laisse la carte.
 
-**Rolland** : Vous êtes de Marseille ? Votre accent est du Nord.
+**Rolland** : Vous n'êtes pas de Marseille, n'est-ce pas ? Votre accent est du Nord.
 
 **Clément** : Normand. Mais je viens souvent dans le Sud pour le travail.
 
@@ -106,13 +106,13 @@
 
 *(Clément compte jusqu'à trois en silence. Rolland remue son verre.)*
 
-**Clément** : Oui ?
+**Clément** : Un chantier qui ne finit pas.
 
 **Rolland** : Enfin. Ce n'est pas pour vous parler de mes malheurs que nous sommes ici.
 
 **Clément** : Ça ne me dérange pas du tout.
 
-**Rolland** : Vous êtes quelqu'un de patient, monsieur Marchand. Ça se sent.
+**Rolland** : Vous êtes quelqu'un de patient, monsieur Carpentier. Ça se sent.
 
 ### 장면 4. La commande — 같은 식당, 13시 15분
 
@@ -122,7 +122,7 @@
 
 **Le serveur** : Bien sûr, monsieur. C'est un plat pour deux personnes minimum.
 
-**Rolland** : Alors nous la partagerons. Qu'en pensez-vous, monsieur Marchand ?
+**Rolland** : Alors nous la partagerons. Qu'en pensez-vous, monsieur Carpentier ?
 
 **Clément** : Avec plaisir. Je n'en ai jamais mangé de vraie.
 
@@ -132,7 +132,7 @@
 
 **Rolland** : Des poivrons, merci. Je n'ai pas le cœur à manger des oursins aujourd'hui.
 
-**Clément** : Pour moi, la même chose. Et une bouteille de vin blanc, si vous avez un cassis.
+**Clément** : Pour moi, la même chose. Et une bouteille de vin blanc, si vous avez un vin de Cassis.
 
 **Le serveur** : Nous avons un cassis de la propriété voisine, très minéral.
 
@@ -162,7 +162,7 @@
 
 *(Clément ne dit rien. Il boit une gorgée de vin.)*
 
-**Clément** : Je vois.
+**Clément** : Même à trois mille mètres sous l'eau ?
 
 **Rolland** : Mes équipes travaillent douze heures par jour, deux semaines de suite.
 
@@ -210,7 +210,7 @@
 
 **Clément** : Luanda.
 
-**Rolland** : Un chantier long. Il a pris du retard. On a décalé deux inspections.
+**Rolland** : C'est un long chantier. Il a pris du retard. On a décalé deux inspections.
 
 ### 장면 7. Les inspections décalées — 같은 식당, 14시 20분
 
@@ -236,7 +236,7 @@
 
 *(Clément se tait. Le serveur remplit les verres. Rolland regarde la mer par la baie vitrée.)*
 
-**Clément** : Continuez.
+**Clément** : Un rapport pédagogique, mais qui vous laisse un goût amer.
 
 **Rolland** : Ce qui me gêne, ce n'est pas le retard. C'est qui a demandé de le repousser.
 
@@ -280,7 +280,7 @@
 
 ### 장면 9. Sur le trottoir — 식당 앞, 15시
 
-**Rolland** : Merci pour ce déjeuner, monsieur Marchand. J'ai passé un bon moment.
+**Rolland** : Merci pour ce déjeuner, monsieur Carpentier. J'ai passé un bon moment.
 
 **Clément** : C'est moi qui vous remercie. Vous m'avez beaucoup appris sur votre métier.
 
@@ -288,7 +288,7 @@
 
 **Clément** : Alors je bénis le cassis. Voici ma carte de visite.
 
-**Rolland** : Marchand Conseil, Rouen. Je vous appellerai la semaine prochaine.
+**Rolland** : Carpentier Conseil, Rouen. Je vous appellerai la semaine prochaine.
 
 **Clément** : Je serai joignable tous les matins. À bientôt, monsieur.
 
@@ -300,15 +300,15 @@
 
 *(Rolland remonte la rue d'un pas rapide et disparaît.)*
 
-**Clément** : « Vous êtes un vrai professionnel. » Je ne sais pas si c'est un compliment.
-
-**Rolland** : D'accord.
-
-**Clément** : Un homme qui s'en doute dit toujours quelque chose comme ça avant de se taire.
-
 *(Lucie traverse la rue, son livre sous le bras, et s'approche de lui.)*
 
-**Lucie** : Pas mal, Marchand. J'ai noté onze phrases importantes.
+**Lucie** : Pas mal, Carpentier. J'ai noté onze phrases importantes.
+
+**Clément** : « Un vrai professionnel », vous avez entendu ? Je ne sais pas si c'est un compliment.
+
+**Lucie** : Moi, j'y ai plutôt entendu un avertissement.
+
+**Clément** : Un homme qui s'en doute dit toujours quelque chose comme ça avant de se taire.
 
 ### 장면 10. Le bilan de Mercier — 호텔 회의실, 저녁
 
@@ -326,7 +326,7 @@
 
 **Mercier** : Probablement. Peut-être aussi quelqu'un de l'extérieur, un client, un ministre.
 
-**Clément** : Il a mentionné Luanda deux fois. Et les inspections repoussées.
+**Clément** : Il a mentionné Luanda, un chantier en retard et deux inspections repoussées.
 
 **Mercier** : Écrivez-le dans votre compte rendu. Une phrase, sans interprétation.
 
@@ -381,7 +381,7 @@
 
 **Lucie** : 우리가 교육 중이라는 걸 압니까?
 
-**Mercier** : 아니요. 그에게 라포르트는 물류 컨설턴트 쥘리앵 마르샹입니다.
+**Mercier** : 아니요. 그에게 라포르트는 물류 컨설턴트 위고 카르팡티에입니다.
 
 **Clément** : 왜 컨설턴트와 점심을 하겠다고 했습니까?
 
@@ -407,7 +407,7 @@
 
 **La maîtresse d'hôtel** : 안녕하세요, 손님. 예약하셨나요?
 
-**Clément** : 네, 마르샹 이름으로 13시에 두 명입니다.
+**Clément** : 네, 카르팡티에 이름으로 13시에 두 명입니다.
 
 **La maîtresse d'hôtel** : 일찍 오셨네요. 손님은 아직 안 오셨습니다.
 
@@ -427,7 +427,7 @@
 
 *(롤랑이 짙은 정장에 단정한 넥타이를 매고 서류 가방을 팔에 끼고 들어온다.)*
 
-**Rolland** : 마르샹 씨? 제라르 롤랑입니다. 죄송합니다, 길이 끔찍하게 막혔어요.
+**Rolland** : 카르팡티에 씨? 제라르 롤랑입니다. 죄송합니다, 길이 끔찍하게 막혔어요.
 
 **Clément** : 전혀요, 제가 일찍 왔습니다. 반갑습니다.
 
@@ -447,7 +447,7 @@
 
 **Le serveur** : 알겠습니다. 메뉴판 두고 가겠습니다.
 
-**Rolland** : 마르세유 분이신가요? 억양이 북쪽 같은데요.
+**Rolland** : 마르세유 분은 아니시죠? 억양이 북쪽 같은데요.
 
 **Clément** : 노르망디 출신입니다. 하지만 일 때문에 남부에 자주 옵니다.
 
@@ -463,13 +463,13 @@
 
 *(클레망이 속으로 셋을 센다. 롤랑이 잔을 흔든다.)*
 
-**Clément** : 네?
+**Clément** : 끝나지 않는 공사라.
 
 **Rolland** : 아무튼. 제 불행 얘기를 하려고 모인 건 아니죠.
 
 **Clément** : 전혀 상관없습니다.
 
-**Rolland** : 인내심이 있는 분이시군요, 마르샹 씨. 느껴집니다.
+**Rolland** : 인내심이 있는 분이시군요, 카르팡티에 씨. 느껴집니다.
 
 ### 장면 4. La commande — 같은 식당, 13시 15분
 
@@ -479,7 +479,7 @@
 
 **Le serveur** : 물론입니다. 최소 두 분용 요리입니다.
 
-**Rolland** : 그럼 같이 나눠 먹죠. 어떻게 생각하세요, 마르샹 씨?
+**Rolland** : 그럼 같이 나눠 먹죠. 어떻게 생각하세요, 카르팡티에 씨?
 
 **Clément** : 기꺼이요. 진짜는 한 번도 먹어 본 적 없습니다.
 
@@ -519,7 +519,7 @@
 
 *(클레망은 말없이 와인을 한 모금 마신다.)*
 
-**Clément** : 그렇군요.
+**Clément** : 바닷속 3천 미터에서도요?
 
 **Rolland** : 제 팀원들은 하루 12시간씩 2주를 연속으로 일합니다.
 
@@ -593,7 +593,7 @@
 
 *(클레망이 입을 다문다. 서버가 잔을 채운다. 롤랑이 통유리창으로 바다를 본다.)*
 
-**Clément** : 계속하세요.
+**Clément** : 교육적인 보고서지만 뒷맛이 씁쓸하시군요.
 
 **Rolland** : 거슬리는 건 지연이 아닙니다. 누가 연기를 요구했느냐죠.
 
@@ -637,7 +637,7 @@
 
 ### 장면 9. Sur le trottoir — 식당 앞, 15시
 
-**Rolland** : 점심 감사합니다, 마르샹 씨. 즐거웠습니다.
+**Rolland** : 점심 감사합니다, 카르팡티에 씨. 즐거웠습니다.
 
 **Clément** : 제가 감사드립니다. 직업에 대해 많이 배웠습니다.
 
@@ -645,7 +645,7 @@
 
 **Clément** : 그럼 카시스에 감사해야겠네요. 제 명함입니다.
 
-**Rolland** : 마르샹 컨설팅, 루앙. 다음 주에 전화하겠습니다.
+**Rolland** : 카르팡티에 컨설팅, 루앙. 다음 주에 전화하겠습니다.
 
 **Clément** : 매일 아침 연락 가능합니다. 곧 뵙겠습니다.
 
@@ -657,15 +657,15 @@
 
 *(롤랑이 빠른 걸음으로 거리를 올라가 사라진다.)*
 
-**Clément** : "진짜 프로시네요." 칭찬인지 아닌지 모르겠다.
-
-**Rolland** : 알겠습니다.
-
-**Clément** : 눈치챈 사람은 입을 다물기 전에 꼭 저런 말을 한다.
-
 *(뤼시가 책을 겨드랑이에 끼고 길을 건너 그에게 다가온다.)*
 
-**Lucie** : 나쁘지 않아요, 마르샹. 중요한 문장을 열한 개 적었어요.
+**Lucie** : 나쁘지 않아요, 카르팡티에. 중요한 문장을 열한 개 적었어요.
+
+**Clément** : "진짜 프로"라고 하는 거 들으셨죠? 칭찬인지 아닌지 모르겠어요.
+
+**Lucie** : 저는 오히려 경고로 들렸어요.
+
+**Clément** : 눈치챈 사람은 입을 다물기 전에 꼭 저런 말을 하죠.
 
 ### 장면 10. Le bilan de Mercier — 호텔 회의실, 저녁
 
@@ -683,7 +683,7 @@
 
 **Mercier** : 아마도요. 외부 사람일 수도 있죠. 고객이나 장관 같은.
 
-**Clément** : 루안다를 두 번 언급했습니다. 그리고 미뤄진 점검도요.
+**Clément** : 루안다, 지연된 공사, 그리고 미뤄진 점검 두 건을 언급했습니다.
 
 **Mercier** : 보고서에 적으세요. 한 문장, 해석 없이.
 

@@ -42,7 +42,7 @@
 
 **Perrin** : Elle est lourde. Ce n'est pas une facture, en tout cas.
 
-**Clément** : Rarement les factures vous attendent avec une voiture dont le moteur tourne.
+**Clément** : Les factures n'attendent guère devant la porte, moteur allumé.
 
 ### 장면 2. Le papier et l'encre — 식탁, 7시 15분
 
@@ -322,7 +322,7 @@
 | 2 | tracer à la plume | B2 | 펜으로 (정성 들여) 쓰다 | 장면 2 |
 | 3 | papier vergé / filigrane | C1 | 격자무늬 종이 / 워터마크 | 장면 2 |
 | 4 | ce qu'on suppose connu | C1 | 이미 안다고 여겨지는 것 (전제의 화법) | 장면 2 |
-| 5 | c'est la solution la plus confortable, donc la plus suspecte | C1 | 가장 편한 가설이라 가장 의심스럽다 | 장면 3 |
+| 5 | l'hypothèse la plus confortable, donc la plus suspecte | C1 | 가장 편한 가설이라 가장 의심스럽다 | 장면 3 |
 | 6 | à défaut | C1 | 그것이 안 되면, 부재 시 | 장면 1 |
 | 7 | en main propre | B2 | 본인에게 직접 (전달하다) | 장면 1 |
 | 8 | ne pas s'attarder | B2 | 오래 머물지 않다 | 장면 1 |
@@ -354,9 +354,9 @@
 
 **Perrin** : 하나도요. "라포르트 씨 본인에게, 안 되면 관리인에게"라고만 했어요.
 
-**Clément** : 부인께서는 원래 궁금한 걸 못 참는 분이 아니시던가요?
+**Clément** : 부인은 원래 호기심이 없는 분이시죠?
 
-**Perrin** : 아니, 바로 그래서 선생님 커피가 식기 전에 올라온 거예요.
+**Perrin** : 있고말고요. 그래서 선생님 커피가 식기 전에 올라온 거예요.
 
 **Clément** : 들어오세요. 커피 한 잔은 남아 있고 빵도 아직 따뜻합니다.
 
@@ -370,7 +370,7 @@
 
 **Perrin** : 묵직하네요. 어쨌든 고지서는 아니에요.
 
-**Clément** : 고지서가 시동 켜 놓은 차를 타고 선생님을 기다리는 일은 드물지요.
+**Clément** : 고지서가 시동 켜 놓은 차를 대고 문 앞에서 기다리는 일은 드물지요.
 
 ### 장면 2. Le papier et l'encre — 식탁, 7시 15분
 
@@ -516,7 +516,7 @@
 
 **Clément** : 기억해 두겠습니다. 다시 오기 전에 알아 둘 게 있을까요?
 
-**Delmas** : 잉크가 철·몰식자 잉크라서 시중에서는 더 구하기 힘들다는 점입니다. 누군가 직접 만들고 있어요.
+**Delmas** : 철·몰식자 잉크라서 이제는 시중에서 구할 수 없다는 점입니다. 누군가 직접 만들고 있어요.
 
 **Clément** : 그러니 옛것에 집착하면서 그럴 여력이 있는 사람이군요.
 

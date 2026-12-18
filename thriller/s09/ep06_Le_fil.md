@@ -42,7 +42,7 @@
 
 **Crane** : J'ai été prévenu de l'annulation. Une note supplémentaire vient d'arriver pour vous.
 
-**Clément** : Je ne prends pas le train, alors.
+**Clément** : Une note, sur un quai, devant tout le monde ? Allons plutôt à l'ambassade.
 
 ### 장면 2. Les antennes — 프랑스 대사관 기술실, 오후 6시
 
@@ -104,7 +104,7 @@
 
 **Aubry** : Prenez le suivant, et dormez. Une enquête mal reposée ressemble à une confession.
 
-### 장면 4. Le tableau de la chaîne — 대사관 회의실, 오후 8시
+### 장면 4. Le tableau de la chaîne — 대사관 회의실, 보안 화상 연결, 오후 8시
 
 **Clément** : Je reconstitue la chaîne, maillon par maillon. Premier maillon : la rédaction.
 
@@ -152,7 +152,7 @@
 
 **La guichetière** : Voiture trois, place douze. Vous avez des bagages à enregistrer ?
 
-**Clément** : Seulement un sac à main. Je voyage léger.
+**Clément** : Seulement un sac de voyage. Je voyage léger.
 
 **La guichetière** : Parfait. Le supplément est de vingt livres. Vous payez comment ?
 
@@ -218,7 +218,7 @@
 
 **Le serveur** : Tenez, prenez le mien. Il est fatigué, mais il écrit.
 
-**Clément** : Merci. Je vous le rends à Gare du Nord.
+**Clément** : Merci. Je vous le rends à la gare du Nord.
 
 **Le serveur** : Gardez-le. J'en ai un autre dans chaque poche.
 
@@ -226,7 +226,7 @@
 
 **Le serveur** : Je préfère servir le thé, monsieur. C'est plus sûr.
 
-### 장면 8. L'aveu de la méthode — 유로스타 객차, 터널 안, 오전 10시 40분
+### 장면 8. L'aveu de la méthode — 유로스타 객차, 터널 진입 직전, 오전 10시 40분
 
 *(Clément écrit sur une serviette en papier, puis se tait.)*
 
@@ -238,11 +238,11 @@
 
 **Clément** : Contre ma propre porte dérobée : j'ai conçu un piège et j'y ai laissé la clef.
 
-**L'analyste** : Je vous rappelle à la sortie ?
+**L'analyste** : La ligne va couper dans le tunnel, non ? Je cherche pendant ce temps ?
 
 **Clément** : Oui. Cherchez ceci : qui, ce jour-là, a signé le bordereau ?
 
-**L'analyste** : Je regarde dans mes notes. Je vous écris dès que je capte.
+**L'analyste** : Je regarde dans mes notes. Rappelez-moi dès que vous aurez du réseau.
 
 **Clément** : Et cherchez aussi qui a demandé ce jour-là la version du courrier de Bruxelles.
 
@@ -268,13 +268,13 @@
 
 **Clément** : Il peut avoir menti sur son agenda.
 
-**L'analyste** : Oui, mais il aurait fallu qu'il traverse la Belgique en train, dans la soirée. Et les billets sont nominatifs.
+**L'analyste** : Oui, mais il aurait fallu qu'il vienne de Bruxelles en train, dans la soirée. Et les billets sont nominatifs.
 
 **Clément** : Vous avez vérifié ?
 
 **L'analyste** : Pas encore. Je vous le dirai demain. Mais je sens que ce n'est pas lui.
 
-**Clément** : Les sentiments ne sont pas des preuves.
+**Clément** : Une intuition n'est pas une preuve.
 
 **L'analyste** : Non, mais ce sont des hypothèses. Et vous savez ce que Morisse dit des hypothèses.
 
@@ -342,7 +342,7 @@
 | 18 | Un nuage de lait | B2 | 우유 조금 | 장면 7 |
 | 19 | On ne peut plus rien reprocher à personne | C1 | 아무도 책망할 수 없다 | 장면 7 |
 | 20 | à contre-jour | C1 | 역광으로 | 장면 9 |
-| 21 | Les sentiments ne sont pas des preuves | B2 | 느낌은 증거가 아니다 | 장면 9 |
+| 21 | Une intuition n'est pas une preuve | B2 | 직감은 증거가 아니다 | 장면 9 |
 | 22 | de vive voix | B2 | 구두로 | 장면 10 |
 | 23 | Vous le reconnaissez ? | B2 | 인정하십니까? | 장면 10 |
 | 24 | Je ne dirais pas cela | C1 | 저라면 그렇게 말하지 않겠다 | 장면 10 |
@@ -379,7 +379,7 @@
 
 **Crane** : 취소 소식을 들었습니다. 당신 앞으로 추가 메모가 방금 도착했습니다.
 
-**Clément** : 그럼 열차는 타지 않겠군요.
+**Clément** : 승강장에서, 사람들 앞에서요? 차라리 대사관으로 가죠.
 
 ### 장면 2. Les antennes — 프랑스 대사관 기술실, 오후 6시
 
@@ -441,7 +441,7 @@
 
 **Aubry** : 다음 걸 타고 주무세요. 쉬지 못한 수사는 고백을 닮습니다.
 
-### 장면 4. Le tableau de la chaîne — 대사관 회의실, 오후 8시
+### 장면 4. Le tableau de la chaîne — 대사관 회의실, 보안 화상 연결, 오후 8시
 
 **Clément** : 사슬을 고리 하나씩 복원하겠습니다. 첫째 고리, 작성입니다.
 
@@ -471,7 +471,7 @@
 
 **L'analyste** : 하지만 내용까지는 못 읽었죠. 읽지 않았으니까요.
 
-**Clément** : 봉투가 덜 붙어 있지 않았다면요. 더 나쁜 일도 있었으니까요.
+**Clément** : 봉투가 제대로 붙어 있지 않았다면 모르죠. 더 나쁜 일도 있었으니까요.
 
 ### 장면 5. Le guichet — 세인트판크라스 역 창구, 오후 9시
 
@@ -489,7 +489,7 @@
 
 **La guichetière** : 3호차 12번 좌석입니다. 부칠 짐이 있나요?
 
-**Clément** : 핸드백 하나뿐입니다. 가볍게 다닙니다.
+**Clément** : 여행 가방 하나뿐입니다. 가볍게 다닙니다.
 
 **La guichetière** : 좋습니다. 추가 요금은 20파운드입니다. 어떻게 결제하시죠?
 
@@ -559,11 +559,11 @@
 
 **Le serveur** : 가지세요. 주머니마다 하나씩 더 있습니다.
 
-**Clément** : 대비성이 있으시네요. 좋은 요원이 되셨을 겁니다.
+**Clément** : 대비가 철저하시네요. 좋은 요원이 되셨을 겁니다.
 
 **Le serveur** : 저는 차를 내는 쪽이 낫습니다, 손님. 더 안전하니까요.
 
-### 장면 8. L'aveu de la méthode — 유로스타 객차, 터널 안, 오전 10시 40분
+### 장면 8. L'aveu de la méthode — 유로스타 객차, 터널 진입 직전, 오전 10시 40분
 
 *(클레망은 종이 냅킨에 무언가를 적다가 입을 다문다.)*
 
@@ -575,11 +575,11 @@
 
 **Clément** : 제 비밀 통로에 대해서요. 함정을 만들어 놓고 열쇠를 꽂아 뒀습니다.
 
-**L'analyste** : 터널을 나가면 다시 걸까요?
+**L'analyste** : 터널에서 통화가 끊기겠죠? 그동안 제가 찾아볼까요?
 
 **Clément** : 네. 이걸 찾아보세요. 그날 송장에 누가 서명했습니까?
 
-**L'analyste** : 제 기록을 보겠습니다. 신호가 잡히면 바로 쓰겠습니다.
+**L'analyste** : 제 기록을 보겠습니다. 통화가 되면 바로 전화 주세요.
 
 **Clément** : 그리고 그날 브뤼셀 우편 건 판본을 누가 요청했는지도요.
 
@@ -605,13 +605,13 @@
 
 **Clément** : 일정표에 대해 거짓말했을 수도 있죠.
 
-**L'analyste** : 네, 하지만 저녁에 기차로 벨기에를 가로질러야 하는데, 표는 실명제입니다.
+**L'analyste** : 네, 하지만 저녁에 브뤼셀에서 기차로 와야 하는데, 표는 실명제입니다.
 
 **Clément** : 확인하셨어요?
 
 **L'analyste** : 아직요. 내일 말씀드리죠. 하지만 그가 아닌 것 같은 느낌이에요.
 
-**Clément** : 느낌은 증거가 아닙니다.
+**Clément** : 직감은 증거가 아닙니다.
 
 **L'analyste** : 아니지만 가설은 되죠. 모리스가 가설에 대해 뭐라 했는지 아시잖아요.
 

@@ -34,7 +34,7 @@
 
 **Le serveur** : Elle sera libre. Je la garderai pour vous, même si le patron grogne.
 
-**Clément** : Je vous en suis reconnaissant. Pouvez-vous éviter de mettre de la musique, ce jour-là ?
+**Clément** : Je vous en suis reconnaissant. Pouvez-vous éviter de mettre de la musique à midi ?
 
 **Le serveur** : Pour vous, monsieur, je coupe même le percolateur, si vous le demandez.
 
@@ -56,7 +56,7 @@
 
 **Clément** : Je veux la convaincre de rompre avec le Conseil. Mais je ne sais pas si cela se peut.
 
-**Morisse** : Vous ne la convaincrez pas. On ne convainc personne de ce qu'on a soi-même cru.
+**Morisse** : Vous ne la convaincrez pas. On ne détourne personne de ce qu'il a lui-même cru.
 
 **Clément** : Que dois-je faire, alors ?
 
@@ -72,7 +72,7 @@
 
 **Clément** : Je m'en souviendrai. Voulez-vous que je vous resserve du thé ?
 
-**Morisse** : Oui. Et resservez-moi aussi cette idée que vous avez peur de la perdre. C'est votre meilleure carte.
+**Morisse** : Oui. Et resservez-moi aussi ce que vous n'avez pas dit : vous avez peur de la perdre. C'est votre meilleure carte.
 
 ### 장면 3. Elle est en retard — 카페, 12시 10분
 
@@ -90,7 +90,7 @@
 
 **Hélène** : Pardonne mon retard. Un conseil s'est prolongé, et le métro était en grève.
 
-**Clément** : Tu as pris un taxi, naturellement. Je vois la portière, dehors.
+**Clément** : Tu es venue en voiture, naturellement. Je vois ton chauffeur, dehors.
 
 **Hélène** : Naturellement. La grève des autres est un luxe que je ne peux pas m'offrir.
 
@@ -170,7 +170,7 @@
 
 ### 장면 6. La porte de sortie — 카페, 13시 5분
 
-**Hélène** : Tu es en train de m'offrir une porte. Je reconnais le bois.
+**Hélène** : Tu es en train de m'offrir une porte de sortie. Je reconnais le bois.
 
 **Clément** : Je n'offre rien que je ne puisse garantir. Je ne garantis rien.
 
@@ -216,9 +216,9 @@
 
 **Hélène** : On ne sait pas ce qu'on utilise avant de l'avoir utilisé. Tu le sais mieux que moi.
 
-**Clément** : Je t'ai donné ma parole. Je ne la donne pas souvent.
+**Clément** : Je ne t'ai rien promis, je te l'ai dit. Mais je ne triche pas.
 
-**Hélène** : Et si ta parole ne suffisait pas, face à ta directrice ?
+**Hélène** : Et si ta franchise ne suffisait pas, face à ta directrice ?
 
 **Clément** : Elle suffira dans mon rapport, pas ailleurs. Je suis honnête sur la limite.
 
@@ -260,7 +260,7 @@
 
 **Hélène** : Je vous remercie, j'ai ma voiture. Clément, une dernière remarque, de pure forme.
 
-**Clément** : Je t'écoute.
+**Clément** : De pure forme, vraiment ? Avec toi, c'est rarement le cas.
 
 **Hélène** : Si tu veux comprendre ce que le Conseil est, ne regarde pas les dîners. Regarde où dort l'argent.
 
@@ -320,7 +320,7 @@
 | 2 | du bruit couvre les confidences | C1 | 소음이 속삭임을 덮는다 (대화 장소 선택의 원리) | 장면 1 |
 | 3 | tenir à ses silences | C1 | 자신의 침묵을 아끼다 | 장면 1 |
 | 4 | faire l'effet de | B2 | ~라는 인상을 주다 | 장면 2 |
-| 5 | on ne convainc personne de ce qu'on a soi-même cru | C1 | 자기가 믿었던 것을 두고 남을 설득할 수는 없다 | 장면 2 |
+| 5 | on ne détourne personne de ce qu'il a lui-même cru | C1 | 스스로 믿어 온 것에서 남을 돌려세울 수는 없다 | 장면 2 |
 | 6 | mettre quelqu'un en état de + 동사 | C1 | ~할 수 있는 상태에 놓다 | 장면 2 |
 | 7 | le silence est un loyer | C1 | 침묵은 집세다 (결국 상대가 낸다) | 장면 2 |
 | 8 | c'est touchant, et calculé | C1 | 감동적이면서도 계산된 것 | 장면 3 |
@@ -362,7 +362,7 @@
 
 **Le serveur** : 비워 둘게요. 사장님이 투덜대도 손님 몫으로 지켜 놓겠습니다.
 
-**Clément** : 고맙습니다. 그날은 음악을 틀지 말아 주실 수 있나요?
+**Clément** : 고맙습니다. 정오에는 음악을 틀지 말아 주실 수 있나요?
 
 **Le serveur** : 손님이 원하시면 커피 머신도 끄겠습니다.
 
@@ -384,7 +384,7 @@
 
 **Clément** : 그녀를 설득해 평의회와 결별하게 하고 싶습니다. 가능한 일인지는 모르겠고요.
 
-**Morisse** : 설득하진 못할 걸세. 스스로 믿었던 것을 두고 누군가를 설득할 수는 없지.
+**Morisse** : 설득하진 못할 걸세. 스스로 믿어 온 것에서 남을 돌려세울 수는 없지.
 
 **Clément** : 그럼 어떻게 해야 합니까?
 
@@ -400,7 +400,7 @@
 
 **Clément** : 기억하겠습니다. 차 더 따라 드릴까요?
 
-**Morisse** : 그러게. 그리고 그녀를 잃을까 두렵다는 그 생각도 다시 내게 따라 주게. 그게 자네의 가장 좋은 패라네.
+**Morisse** : 그러게. 그리고 자네가 말하지 않은 것도 다시 내게 따라 주게. 그녀를 잃을까 두렵다는 것 말일세. 그게 자네의 가장 좋은 패라네.
 
 ### 장면 3. Elle est en retard — 카페, 12시 10분
 
@@ -418,7 +418,7 @@
 
 **Hélène** : 늦어서 미안해. 회의가 길어졌고 지하철은 파업이었어.
 
-**Clément** : 택시를 탔겠지, 당연히. 밖에 문이 보여.
+**Clément** : 차로 왔겠지, 당연히. 밖에 네 기사가 보여.
 
 **Hélène** : 당연하지. 남들의 파업을 겪는 건 내가 누릴 수 있는 사치가 아니야.
 
@@ -498,7 +498,7 @@
 
 ### 장면 6. La porte de sortie — 카페, 13시 5분
 
-**Hélène** : 지금 나한테 문을 열어 주고 있네. 나무 질감이 눈에 익어.
+**Hélène** : 지금 나한테 빠져나갈 문을 열어 주고 있네. 나무 질감이 눈에 익어.
 
 **Clément** : 보장할 수 없는 건 제안하지 않아. 아무것도 보장하지 않아.
 
@@ -544,9 +544,9 @@
 
 **Hélène** : 쓰기 전에는 뭘 쓰는지 알 수 없어. 너는 나보다 더 잘 알잖아.
 
-**Clément** : 약속했잖아. 난 약속을 자주 하지 않아.
+**Clément** : 아무것도 약속하지 않았다고 말했지. 하지만 속임수는 쓰지 않아.
 
-**Hélène** : 네 국장 앞에서 네 약속이 충분하지 않다면?
+**Hélène** : 네 국장 앞에서 네 솔직함이 충분하지 않다면?
 
 **Clément** : 내 보고서에서는 충분할 거야, 다른 곳에서는 아니고. 한계에 대해서는 솔직해.
 
@@ -588,7 +588,7 @@
 
 **Hélène** : 고맙지만 차가 있어요. 클레망, 마지막으로 형식적인 말 하나.
 
-**Clément** : 듣고 있어.
+**Clément** : 정말 형식적이라고? 너한테서는 드문 일인데.
 
 **Hélène** : 평의회가 무엇인지 알고 싶으면 만찬을 보지 마. 돈이 어디서 자는지를 봐.
 

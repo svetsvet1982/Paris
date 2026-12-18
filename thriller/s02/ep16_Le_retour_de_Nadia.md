@@ -40,13 +40,13 @@
 
 **Clément** : Je comprends. Vous avez parlé à quelqu'un d'autre ?
 
-**Nadia** : À personne. Même pas à mon frère.
+**Nadia** : À personne. Même pas à mon père.
 
 **Clément** : Très bien. Ne l'appelez pas avant que nous nous voyions.
 
 **Nadia** : Où voulez-vous qu'on se retrouve ?
 
-**Clément** : Prenez le métro, ligne 6, direction Nation. Je vous rappelle dans dix minutes pour le reste.
+**Clément** : Prenez le métro jusqu'à Bercy, ligne 6, direction Nation. Je vous rappelle dans dix minutes pour le reste.
 
 ### 장면 2. Acheter un ticket — 메트로 역 매표기, 오전 8시
 
@@ -80,7 +80,7 @@
 
 ### 장면 3. Dans la rame — 6호선 객차, 오전 8시 20분
 
-*(Clément monte dans la voiture suivante et rejoint Nadia à l'arrêt Bercy, sans se retourner.)*
+*(Clément monte dans la voiture suivante, puis rejoint Nadia à la première station, sans se retourner.)*
 
 **Clément** : Ne me regardez pas, Nadia. Faites comme si nous étions deux inconnus.
 
@@ -92,11 +92,11 @@
 
 **Clément** : J'ai regardé. Je n'ai vu personne de suspect.
 
-**Nadia** : Et vous, vous avez eu un bon voyage ? Vous êtes revenu d'Afrique ?
+**Nadia** : Et vous, vous avez eu un bon voyage ? Vous êtes revenu de voyage, non ?
 
-**Clément** : Comment savez-vous que j'étais en Afrique ?
+**Clément** : Comment savez-vous que j'étais en voyage ?
 
-**Nadia** : Vous aviez un bronzage tout neuf, la dernière fois. Et vous parliez de chaleur.
+**Nadia** : Vous avez un bronzage tout neuf. À Paris, en cette saison, c'est rare.
 
 **Clément** : Vous observez bien. C'est un talent de chercheuse.
 
@@ -136,7 +136,7 @@
 
 **Clément** : Je ne choisis pas seul. Je vais demander l'accord de ma directrice.
 
-**Nadia** : Et ma famille ? Mon frère est malade, il a besoin de moi.
+**Nadia** : Et ma famille ? Mon père est malade, il a besoin de moi. Il récupère à peine.
 
 **Clément** : Nous ne pouvons pas protéger tout le monde en même temps. Je préfère vous le dire franchement.
 
@@ -216,15 +216,15 @@
 
 **Aubry** : Un logement pour trois semaines, une ligne, un garde. Rien pour sa famille.
 
-**Clément** : Son frère est malade. Elle est venue à cause de lui.
+**Clément** : Son père est malade. Elle est venue à cause de lui.
 
 **Aubry** : Justement. C'est un levier. Nous ne pouvons pas nous permettre ce genre d'attachement.
 
 **Clément** : Un levier pour qui ? Pour ceux qui l'ont déjà utilisé ?
 
-**Aubry** : Pour tout adversaire. Si elle parle, ils la trouveront par son frère.
+**Aubry** : Pour tout adversaire. Si elle parle, ils la trouveront par son père.
 
-**Clément** : Alors protégeons aussi son frère. Un hôpital, un nom différent.
+**Clément** : Alors protégeons aussi son père. Un hôpital, un nom différent.
 
 **Aubry** : Nous n'avons ni les moyens ni le droit de le faire.
 
@@ -236,7 +236,7 @@
 
 **Aubry** : Vous pouvez lui dire ce qui est vrai, sans lui promettre ce qui est faux.
 
-**Clément** : Alors je lui dirai que le service ne protégera pas son frère.
+**Clément** : Alors je lui dirai que le service ne protégera pas son père.
 
 **Aubry** : Vous le lui direz avec tact. Et vous resterez son seul interlocuteur.
 
@@ -258,7 +258,7 @@
 
 **Nadia** : Je ne pourrai plus parler à personne ?
 
-**Clément** : Vous pourrez appeler votre frère une fois par semaine, depuis cette ligne.
+**Clément** : Vous pourrez appeler votre père une fois par semaine, depuis cette ligne.
 
 **Nadia** : Une fois par semaine. C'est peu.
 
@@ -268,9 +268,9 @@
 
 **Clément** : Un peu. Mais elle a raison sur certains points.
 
-**Nadia** : Et sur mon frère, elle a raison ?
+**Nadia** : Et sur mon père, elle a raison ?
 
-**Clément** : Non. Mais je ne peux pas la forcer à changer d'avis aujourd'hui.
+**Clément** : Non. Et je dois vous le dire : le service ne protégera pas votre père. Je ne peux pas la forcer à changer d'avis aujourd'hui.
 
 **Nadia** : Merci de me le dire sans détour.
 
@@ -358,13 +358,13 @@
 
 **Clément** : 이해합니다. 다른 누구에게 말했나요?
 
-**Nadia** : 아무에게도요. 오빠에게도 말 안 했어요.
+**Nadia** : 아무에게도요. 아버지에게도 말 안 했어요.
 
 **Clément** : 좋습니다. 우리가 만나기 전에는 연락하지 마세요.
 
 **Nadia** : 어디서 만날까요?
 
-**Clément** : 지하철 6호선 나시옹 방면을 타세요. 나머지는 십 분 뒤에 다시 전화드릴게요.
+**Clément** : 베르시까지 지하철 6호선 나시옹 방면을 타세요. 나머지는 십 분 뒤에 다시 전화드릴게요.
 
 ### 장면 2. Acheter un ticket — 메트로 역 매표기, 오전 8시
 
@@ -398,7 +398,7 @@
 
 ### 장면 3. Dans la rame — 6호선 객차, 오전 8시 20분
 
-*(클레망은 다음 칸에 타고 베르시 정거장에서 뒤돌아보지 않은 채 나디아와 합류한다.)*
+*(클레망은 다음 칸에 탔다가 첫 정거장에서 뒤돌아보지 않은 채 나디아와 합류한다.)*
 
 **Clément** : 저를 보지 마세요, 나디아. 서로 모르는 사람인 척하세요.
 
@@ -410,11 +410,11 @@
 
 **Clément** : 살펴봤습니다. 수상한 사람은 못 봤어요.
 
-**Nadia** : 그쪽은 여행 잘 다녀오셨어요? 아프리카에서 돌아오셨죠?
+**Nadia** : 그쪽은 여행 잘 다녀오셨어요? 여행에서 돌아오셨죠?
 
-**Clément** : 제가 아프리카에 있었던 걸 어떻게 아세요?
+**Clément** : 제가 여행 중이었던 걸 어떻게 아세요?
 
-**Nadia** : 지난번에 막 탄 피부였고 더위 얘기를 하셨잖아요.
+**Nadia** : 피부가 막 탄 모습이잖아요. 이 계절 파리에서는 드문 일이죠.
 
 **Clément** : 관찰력이 좋으시네요. 연구자의 재능입니다.
 
@@ -454,11 +454,11 @@
 
 **Clément** : 저 혼자 정하는 게 아닙니다. 국장님의 동의를 구하겠습니다.
 
-**Nadia** : 가족은요? 오빠가 아픈데 제가 필요해요.
+**Nadia** : 가족은요? 아버지가 아픈데 제가 필요해요. 겨우 회복 중이세요.
 
 **Clément** : 모든 사람을 동시에 보호할 수는 없습니다. 솔직히 말씀드리는 게 낫겠어요.
 
-**Nadia** : 그럼 오빠와 진실 중에서 골라야 한다는 건가요?
+**Nadia** : 그럼 아버지와 진실 중에서 골라야 한다는 건가요?
 
 **Clément** : 아니요. 선택하지 않아도 되는 방법을 찾아보겠습니다.
 
@@ -534,15 +534,15 @@
 
 **Aubry** : 삼 주간의 거처, 회선 하나, 경호 한 명. 가족에 대한 건 없습니다.
 
-**Clément** : 오빠가 아픕니다. 그녀가 온 것도 그 때문이에요.
+**Clément** : 아버지가 아프십니다. 그녀가 온 것도 그 때문이에요.
 
 **Aubry** : 바로 그래서 지렛대가 됩니다. 이런 유대를 우리가 허용할 수는 없어요.
 
 **Clément** : 누구에게 지렛대죠? 이미 그것을 이용한 자들에게요?
 
-**Aubry** : 모든 적에게요. 그녀가 말하면 그들은 오빠를 통해 찾아낼 겁니다.
+**Aubry** : 모든 적에게요. 그녀가 말하면 그들은 아버지를 통해 찾아낼 겁니다.
 
-**Clément** : 그럼 오빠도 보호하죠. 병원과 다른 이름으로요.
+**Clément** : 그럼 아버지도 보호하죠. 병원과 다른 이름으로요.
 
 **Aubry** : 우리에겐 그럴 수단도 권한도 없습니다.
 
@@ -554,7 +554,7 @@
 
 **Aubry** : 거짓을 약속하지 않고 사실만 말할 수는 있습니다.
 
-**Clément** : 그럼 조직이 오빠를 보호하지 않을 거라고 말하겠습니다.
+**Clément** : 그럼 조직이 아버지를 보호하지 않을 거라고 말하겠습니다.
 
 **Aubry** : 요령 있게 전하세요. 그리고 당신이 유일한 담당자로 남을 겁니다.
 
@@ -576,7 +576,7 @@
 
 **Nadia** : 이제 누구와도 통화할 수 없나요?
 
-**Clément** : 일주일에 한 번, 이 회선으로 오빠에게 전화하실 수 있습니다.
+**Clément** : 일주일에 한 번, 이 회선으로 아버지께 전화하실 수 있습니다.
 
 **Nadia** : 일주일에 한 번이라니. 너무 적어요.
 
@@ -586,9 +586,9 @@
 
 **Clément** : 조금요. 하지만 몇 가지는 국장님 말씀이 옳습니다.
 
-**Nadia** : 오빠에 대해서도 옳은가요?
+**Nadia** : 아버지에 대해서도 옳은가요?
 
-**Clément** : 아니요. 하지만 오늘 당장 생각을 바꾸게 할 순 없어요.
+**Clément** : 아니요. 그리고 말씀드려야 해요. 조직은 아버님을 보호하지 않을 겁니다. 오늘 당장 국장님 생각을 바꾸게 할 순 없어요.
 
 **Nadia** : 돌려 말하지 않아 줘서 고마워요.
 

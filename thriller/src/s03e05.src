@@ -23,8 +23,8 @@ Clément: Combien de temps avons-nous ? || 시간은 얼마나 있습니까?
 Mercier: Jusqu'à midi. Pas une minute de plus. || 정오까지입니다. 1분도 더 안 줍니다.
 Lucie: Et si on se perd ? || 길을 잃으면요?
 Mercier: Alors vous demanderez votre chemin, comme n'importe qui. || 그럼 아무나처럼 길을 물으세요.
-Clément: Compris. || 알겠습니다.
-Mercier: Voici votre itinéraire, sur cette carte. Mémorisez-le, puis je la brûle. || 여기 지도에 경로가 있습니다. 외우세요, 그다음 태워 버리겠습니다.
+Clément: Et si l'un des suiveurs m'adresse la parole ? || 미행자 중 한 명이 말을 걸면요?
+Mercier: Vous répondez poliment, comme à n'importe qui. Voici votre itinéraire, sur cette carte. Mémorisez-le, puis je la brûle. || 여기 지도에 경로가 있습니다. 외우세요, 그다음 태워 버리겠습니다.
 Clément: Je dois être où à midi ? || 정오에는 어디에 있어야 합니까?
 Mercier: À la gare Saint-Charles, devant le tableau des départs. Si vous y arrivez sans équipe, vous avez gagné. || 생샤를 역 출발 전광판 앞입니다. 미행 없이 도착하면 이기는 겁니다.
 Lucie: Et si nous arrivons avec des suiveurs ? || 미행자를 달고 도착하면요?
@@ -41,7 +41,7 @@ Clément: Je ne reste pas longtemps. Un seul ticket me suffit. || 오래 있지 
 Un passant: Alors n'oubliez pas de le valider dans la rame. Les contrôleurs sont stricts. || 그럼 열차 안에서 꼭 개찰하세요. 검표원이 엄격해요.
 Clément: Je valide où ? À l'entrée ? || 어디서 개찰하죠? 입구에서요?
 Un passant: Oui, la petite borne grise près de la porte. || 네, 문 옆의 작은 회색 단말기요.
-Clément: Merci beaucoup. Je vous dois un service. || 정말 고맙습니다. 신세를 졌네요.
+Clément: Merci beaucoup. Vous me sauvez la mise. || 정말 고맙습니다. 큰 도움이 됐어요.
 Un passant: De rien. Bonne journée ! || 별것 아니에요. 좋은 하루 보내세요!
 Clément: Dernière question : le tram passe souvent ? || 마지막 질문인데요, 트램은 자주 다니나요?
 Un passant: Toutes les six minutes, sauf aux heures creuses. || 6분마다요, 한가한 시간대는 빼고요.
@@ -74,8 +74,7 @@ La voix: Prochain arrêt, Noailles. Correspondance avec le métro. || 다음 정
 > Les portes s'ouvrent. Clément descend sans se presser. || 문이 열린다. 클레망이 서두르지 않고 내린다.
 
 ## 4. Le quai de Noailles — 노아유 정류장
-Clément: Veste grise est descendu aussi. Il n'est pas maladroit. || 회색 재킷도 내렸다. 서툰 사람은 아니다.
-> Clément fait semblant de consulter le plan du quartier. || 클레망이 동네 지도를 보는 척한다.
+> Veste grise est descendu aussi. Il n'est pas maladroit. Clément fait semblant de consulter le plan du quartier. || 회색 재킷도 내렸다. 서툰 사람은 아니다. 클레망은 동네 지도를 보는 척한다.
 Un touriste: Excusez-moi, pardon, vous parlez anglais ? Je cherche le Vieux-Port. || 실례합니다, 영어 하세요? 구항을 찾고 있어요.
 Clément: Un peu. Le Vieux-Port is... en bas de la rue, à gauche, puis tout droit. || 조금요. 구항은... 길 아래로 내려가서 왼쪽, 그다음 곧장 가시면 돼요.
 Un touriste: Merci. How far? Combien de minutes ? || 고마워요. 얼마나 멀죠? 몇 분 걸려요?
@@ -113,19 +112,19 @@ Clément: Je m'en souviendrai. Au revoir. || 기억하겠습니다. 안녕히 �
 ## 6. Le changement d'apparence — 소품 가게, 오전 10시 30분
 > Clément entre dans une petite boutique de vêtements d'occasion. || 클레망이 작은 중고 옷가게에 들어간다.
 La vendeuse: Bonjour monsieur. Je peux vous aider ? || 안녕하세요, 손님. 도와드릴까요?
-Clément: Je cherche une veste, quelque chose de léger. Je n'ai pas pris assez chaud. || 재킷을 찾고 있어요, 가벼운 걸로요. 너무 얇게 입고 나왔네요.
+Clément: Je cherche une veste, quelque chose de léger. J'ai trop chaud avec celle-ci. || 재킷을 찾고 있어요, 가벼운 걸로요. 지금 입은 건 너무 더워서요.
 La vendeuse: Quelle taille faites-vous ? Du quarante-huit ? || 사이즈가 어떻게 되세요? 48인가요?
 Clément: Oui, quarante-huit. Et plutôt une couleur claire. || 네, 48이에요. 밝은 색이 좋겠어요.
 La vendeuse: Celle-ci, en lin beige, est très à la mode. Elle vous plaît ? || 이 베이지색 린넨 재킷이 유행이에요. 마음에 드세요?
 Clément: Je peux l'essayer ? Et ma veste actuelle, je peux la laisser ici ? || 입어 봐도 될까요? 지금 입은 재킷은 여기 맡겨도 되나요?
 La vendeuse: Vous pouvez la laisser à la cabine. La cabine est au fond, à gauche. || 탈의실에 두셔도 돼요. 탈의실은 안쪽 왼편이에요.
 > Clément se change vite et remet son sac à l'envers pour montrer l'autre côté, de couleur grise. || 클레망이 재빨리 갈아입고 가방을 뒤집어 회색 안쪽이 보이게 한다.
-Clément: Je vois. || 그렇군요.
+Clément: Alors, qu'en pensez-vous ? Elle me va ? || 어떻습니까? 저한테 어울려요?
 La vendeuse: Elle vous va très bien. C'est quarante-cinq euros. || 아주 잘 어울려요. 45유로입니다.
 Clément: Je la prends. Je peux payer en liquide ? || 살게요. 현금으로 내도 되나요?
 La vendeuse: Bien sûr. Vous voulez un sac ? || 물론이죠. 쇼핑백 필요하세요?
-Clément: Non, je la garde sur moi. Et pouvez-vous mettre mon ancienne veste dans le sac ? || 아니요, 입고 갈게요. 그리고 제 예전 재킷은 쇼핑백에 넣어 주시겠어요?
-La vendeuse: Avec plaisir. Je vous la rends tout de suite. || 기꺼이요. 바로 돌려드릴게요.
+Clément: Non, je garde la nouvelle sur moi. Mais mettez mon ancienne veste dans un sac, s'il vous plaît. || 아니요, 새 재킷은 입고 갈게요. 대신 예전 재킷은 쇼핑백에 넣어 주세요.
+La vendeuse: Avec plaisir. Voilà, c'est prêt. || 기꺼이요. 자, 준비됐습니다.
 > Dehors, Veste grise passe devant la vitrine sans tourner la tête. || 밖에서 회색 재킷이 고개를 돌리지 않은 채 진열창 앞을 지나간다.
 
 ## 7. La suite de la filature — 같은 가게 앞, 몇 분 뒤
@@ -135,7 +134,7 @@ La vendeuse: Avec plaisir. Je vous la rends tout de suite. || 기꺼이요. 바�
 > Clément pense : « Elle regarde sa montre. Elle attend que je sorte pour me reprendre. » || 클레망은 속으로 생각한다. "시계를 본다. 내가 나오기를 기다렸다가 다시 따라붙으려는 거다."
 La vendeuse: Il y a une porte de derrière, monsieur, si vous voulez sortir par l'arrière-cour. || 뒷문이 있어요, 손님. 뒷마당으로 나가고 싶으시면요.
 Clément: Pourquoi me dites-vous ça ? || 왜 그런 말씀을 하세요?
-La vendeuse: Parce que je vous vois regarder la rue depuis cinq minutes. Un mari jaloux ? || 5분째 길을 보고 계셔서요. 질투 많은 남편 때문인가요?
+La vendeuse: Parce que je vous vois regarder la rue depuis cinq minutes. Une femme jalouse ? || 5분째 길을 보고 계셔서요. 질투하는 아내 때문인가요?
 Clément: Disons une amie très insistante. || 아주 끈질긴 친구라고 해 두죠.
 La vendeuse: Elle vous cherche depuis tout à l'heure, la jeune femme au sac rouge. Elle est passée deux fois devant la vitrine. || 빨간 가방의 젊은 여자가 아까부터 손님을 찾고 있어요. 진열창 앞을 두 번 지나갔죠.
 Clément: Vous l'avez remarquée ? Vous avez l'œil. || 그 사람을 눈여겨보셨어요? 눈썰미가 좋으시네요.
@@ -149,7 +148,7 @@ La vendeuse: N'oubliez pas de revenir acheter une chemise. || 셔츠도 사러 �
 > Clément pense : « Pas de course. Je marche comme un habitant qui a du temps. » || 클레망은 속으로 생각한다. "뛰지 않는다. 시간 많은 주민처럼 걷는다."
 
 ## 8. Un deuxième tram — 구항 근처 정류장, 오전 11시 15분
-Clément: Encore un ticket. Je recommence l'opération. || 승차권을 또 사야지. 다시 시작이다.
+> Clément pense : « Encore un ticket. Je recommence l'opération. » || 클레망은 속으로 생각한다. "승차권을 또 사야지. 다시 시작이다."
 Un vendeur de journaux: Journal, monsieur ? Le quotidien du jour ! || 신문 사시겠어요, 손님? 오늘의 일간지입니다!
 Clément: Oui, un exemplaire, s'il vous plaît. Combien ? || 네, 한 부 주세요. 얼마죠?
 Un vendeur de journaux: Deux euros trente. Vous voulez le supplément ? || 2유로 30센트입니다. 부록도 드릴까요?
@@ -174,14 +173,14 @@ Le serveur: Bien sûr. Installez-vous. || 물론이죠. 앉으세요.
 > Lucie pense : « Il est midi moins dix. Laporte n'est pas encore là. » || 뤼시는 속으로 생각한다. "12시 10분 전이다. 라포르트는 아직 안 왔다."
 > Lucie pense : « Moi, j'ai pris deux détours et trois changements de ligne. » || 뤼시는 속으로 생각한다. "나는 우회를 두 번, 환승을 세 번 했다."
 > Lucie pense : « Personne ne m'a suivie depuis la place de la Joliette, j'en suis presque sûre. » || 뤼시는 속으로 생각한다. "졸리에트 광장 이후로는 아무도 나를 따라오지 않았다. 거의 확실하다."
-Lucie: Continuez. || 계속하세요.
-Le serveur: Voici votre café et votre croissant. Quatre euros vingt. || 커피와 크루아상 나왔습니다. 4유로 20센트예요.
+Lucie: Vous avez l'heure exacte, s'il vous plaît ? Ma montre s'est arrêtée. || 정확한 시간 좀 알려 주시겠어요? 제 시계가 멈췄어요.
+Le serveur: Midi moins dix, tout juste. Voici votre café et votre croissant. Quatre euros vingt. || 커피와 크루아상 나왔습니다. 4유로 20센트예요.
 Lucie: Merci. Gardez la monnaie. || 감사합니다. 거스름돈은 가지세요.
 Le serveur: Vous attendez quelqu'un ? || 누구 기다리세요?
 Lucie: Un ami qui est toujours en retard. C'est son défaut préféré. || 늘 늦는 친구요. 그 사람이 제일 좋아하는 결점이죠.
 > Clément entre dans le café, essoufflé, avec une veste beige. || 클레망이 숨을 헐떡이며 베이지 재킷을 입고 카페로 들어온다.
-Le serveur: D'accord. || 알겠습니다.
-Lucie: Vous avez changé de veste. Excellente idée. || 재킷을 바꿨네요. 아주 좋은 생각이에요.
+Le serveur: Voilà votre retardataire, je suppose ? Un deuxième café ? || 지각한 친구분이 오셨나 보네요? 커피 한 잔 더 드릴까요?
+Lucie: Volontiers. Vous avez changé de veste, Laporte. Excellente idée. || 네, 부탁해요. 재킷을 바꿨네요, 라포르트. 아주 좋은 생각이에요.
 Clément: Et vous, vous avez gagné. Je vous dois un café. || 그리고 당신이 이겼어요. 커피 사 드릴게요.
 Lucie: Pas encore. Mercier doit valider. Regardez, il est à la table du fond. || 아직은 아니에요. 메르시에가 인정해야죠. 보세요, 안쪽 테이블에 있어요.
 
@@ -204,7 +203,7 @@ Mercier: Demain, vous déjeunez avec un cadre de l'industrie du gaz. Il ne sait 
 Lucie: Un vrai cadre ? Avec une vraie société ? || 진짜 임원이요? 진짜 회사의 사람이에요?
 Mercier: Presque. Hydrane est une société réelle, et son directeur adjoint existe. Le reste, vous le découvrirez. || 거의요. 하이드란은 실제 회사이고 그 부사장도 실존합니다. 나머지는 직접 알아내세요.
 > Clément regarde le tableau des départs. Un train pour Paris est annoncé à treize heures. || 클레망이 출발 전광판을 본다. 13시 파리행 열차가 안내되어 있다.
-Lucie: On dirait que la formation touche à sa fin. || 교육이 끝나 가는 것 같네요.
+Lucie: On dirait que notre séjour marseillais touche à sa fin. || 우리 마르세유 체류도 끝나 가는 것 같네요.
 Clément: Oui. Mais la vraie leçon commence. || 네. 하지만 진짜 수업은 이제 시작이에요.
 
 @expressions
@@ -212,17 +211,17 @@ semer (quelqu'un) | B2 | 따돌리다 | 장면 1
 un point de contrôle | B1 | 확인 지점 | 장면 1
 valider un ticket | A2 | 승차권을 개찰하다 | 장면 2
 une rame / une borne | B1 | 열차 한 편성 / 단말기 | 장면 2·3
-s'accrocher à la barre | B1 | 봉을 붙잡다 | 장면 3
-laisser partir la rame | B1 | 열차를 보내다 | 장면 4
+je suis de passage | B1 | 잠깐 들른 길이다 | 장면 3
+rater son tram | B1 | 트램을 놓치다 | 장면 4
 en pente / raide | B1 | 경사진 / 가파른 | 장면 4·5
 reprendre son souffle | B1 | 숨을 고르다 | 장면 5
 quelle taille faites-vous ? | A2 | 사이즈가 어떻게 되세요? | 장면 6
 en liquide | B1 | 현금으로 | 장면 6
 l'arrière-cour | B2 | 뒷마당 | 장면 7
 sauver la journée | B1 | 하루를 구하다 | 장면 7
-à la dernière seconde | B1 | 마지막 순간에 | 장면 8
+à cause de | B1 | ~ 때문에 | 장면 8
 rendre service | B1 | 도움을 주다 | 장면 8
-un détour | B1 | 우회 | 장면 9
-Un à zéro pour moi | B1 | 나의 1 대 0이다 (점수 표현) | 장면 8
+être en retard | A2 | 늦다 | 장면 9
+Gardez la monnaie | A2 | 거스름돈은 가지세요 | 장면 9
 un témoin qui devine | B2 | 짐작하는 증인 | 장면 10
 avoir l'air perdu | A2 | 길을 잃은 것처럼 보이다 | 장면 5

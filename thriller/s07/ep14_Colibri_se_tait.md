@@ -6,7 +6,7 @@
 | 첩보 기술 | 연락 두절 대응 (절차 위반 단계와 복구 순서) |
 | 일상 장면 | 전화 통화 (사무실 안내, 이웃 관리인) |
 | 난이도 | B2 |
-| 분량 | 대사 136턴 · 장면 9개 · 핵심 표현 17개 |
+| 분량 | 대사 135턴 · 장면 9개 · 핵심 표현 17개 |
 
 > 약속한 닷새가 지나기 전에 콜리브리와의 정기 연락이 끊기고, 사미르는 출근하지 않는다. 클레망은 두절 대응 절차를 단계별로 밟으며 전화, 접선 장소, 사미르의 아파트를 차례로 확인한다. 아파트는 정돈되어 있고 단서는 하나도 없으며, 남은 것은 정리된 침묵과 사미르가 설계한 규칙뿐이다.
 
@@ -18,7 +18,7 @@
 
 **Clément** : Quel jour sommes-nous exactement ?
 
-**Standardiste** : Le jeudi vingt-neuf, monsieur. Je viens d'arriver.
+**Standardiste** : Le jeudi trente, monsieur. Je viens d'arriver.
 
 **Clément** : Y a-t-il un message de monsieur Benali ?
 
@@ -50,7 +50,7 @@
 
 ### 장면 2. La procédure — 클레망의 사무실, 오전 8시 30분
 
-**Standardiste** : Voici le classeur, monsieur. Le café est sur la table.
+*(La standardiste revient avec le classeur et pose le café sur la table.)*
 
 **Clément** : Merci. Restez, j'ai besoin d'un témoin. Page un : définition de la rupture.
 
@@ -76,9 +76,9 @@
 
 **Standardiste** : Un procédé parfait ne prévoit pas le départ de son auteur, alors ?
 
-**Clément** : Voilà. Appelez le téléphone de Samir, je vais laisser un message neutre.
+**Clément** : Voilà. Appelez le téléphone de Samir, je veux l'entendre moi-même.
 
-**Standardiste** : Boîte vocale, monsieur. Je vous passe l'enregistrement.
+**Standardiste** : Ça ne sonne même pas, monsieur. Seulement une tonalité d'erreur.
 
 ### 장면 3. La boîte morte — 졸리에트 다리 아래, 오전 10시
 
@@ -144,7 +144,7 @@
 
 **Clément** : Bonne journée à vous aussi.
 
-### 장면 5. Le point de repli — 파로 정원, 오후 2시
+### 장면 5. Le point de repli — 파로 정원, 오후 2시 40분
 
 **Collègue** : Je suis sur la terrasse du café, en face. Je vous vois sur le banc.
 
@@ -226,9 +226,9 @@
 
 **Gardienne** : Il m'avait dit : « Quelqu'un viendra, donnez-la-lui. »
 
-**Clément** : Pourquoi ne pas me l'avoir dit hier au téléphone ?
+**Clément** : Pourquoi ne pas me l'avoir dit tout à l'heure, au téléphone ?
 
-**Gardienne** : Je n'ouvre pas le courrier des autres, monsieur. Ouvrez-la.
+**Gardienne** : Je voulais d'abord voir votre carte, monsieur. Ouvrez-la.
 
 **Clément** : Une seule ligne : « Ne cherche pas Colibri. »
 
@@ -246,11 +246,11 @@
 
 **Aubry** : Et Samir ?
 
-**Clément** : Son téléphone est suspendu depuis hier soir. Son appartement est vidé avec soin.
+**Clément** : Son téléphone est suspendu depuis hier soir. Son appartement est rangé avec soin.
 
-**Aubry** : Vidé ? Il a emporté des objets ?
+**Aubry** : Rangé ? Il n'a rien emporté ?
 
-**Clément** : Non. Il n'en a presque pas laissé. Il a effacé ses traces.
+**Clément** : Une valise, pas plus, d'après la gardienne. Il a effacé ses traces.
 
 **Aubry** : Vous avez trouvé un mot ?
 
@@ -260,7 +260,7 @@
 
 **Clément** : Je n'en sais rien. Les deux, peut-être.
 
-**Aubry** : Il vous avait demandé une semaine. Il ne vous en a laissé que trois jours.
+**Aubry** : Vous lui aviez donné cinq jours. Il n'a même pas attendu la fin du délai.
 
 **Clément** : Ou il a décidé que le délai ne servait plus à rien.
 
@@ -286,13 +286,13 @@
 
 **Archiviste** : Il faut signer le registre de sortie. Date, heure, motif.
 
-**Clément** : Motif : « analyse rétrospective ». J'ajoute la date d'hier.
+**Clément** : Motif : « analyse rétrospective ». Et à la ligne « urgence », que mettre ?
 
-**Archiviste** : Hier ? Vous êtes sûr ?
+**Archiviste** : Rien. Personne n'est jamais pressé, ici.
 
-**Clément** : Non. Je plaisante, la date du jour suffira.
+**Clément** : Alors je serai le premier.
 
-**Archiviste** : Vous êtes le premier à plaisanter ici depuis deux ans.
+**Archiviste** : Et le premier à plaisanter depuis deux ans.
 
 **Clément** : C'est que je n'ai plus grand-chose d'autre à faire de ma soirée.
 
@@ -336,7 +336,7 @@
 
 **Clément** : 오늘이 정확히 며칠입니까?
 
-**Standardiste** : 29일 목요일입니다, 선생님. 방금 출근했습니다.
+**Standardiste** : 30일 목요일입니다, 선생님. 방금 출근했습니다.
 
 **Clément** : 베날리 씨에게서 온 메시지가 있습니까?
 
@@ -368,7 +368,7 @@
 
 ### 장면 2. La procédure — 클레망의 사무실, 오전 8시 30분
 
-**Standardiste** : 바인더 여기 있습니다, 선생님. 커피는 탁자 위에 있어요.
+*(안내 직원이 바인더를 가져오고 커피를 탁자에 놓는다.)*
 
 **Clément** : 고맙습니다. 증인이 필요하니 계세요. 1쪽, 두절의 정의.
 
@@ -394,9 +394,9 @@
 
 **Standardiste** : 그럼 완벽한 절차는 설계자의 이탈을 예상하지 않는다는 건가요?
 
-**Clément** : 그렇습니다. 사미르 전화를 연결해 주세요, 중립적인 메시지를 남기겠습니다.
+**Clément** : 그렇습니다. 사미르 전화를 걸어 주세요, 제가 직접 들어 보겠습니다.
 
-**Standardiste** : 음성사서함입니다, 선생님. 녹음으로 연결합니다.
+**Standardiste** : 신호음도 가지 않습니다, 선생님. 오류음만 나옵니다.
 
 ### 장면 3. La boîte morte — 졸리에트 다리 아래, 오전 10시
 
@@ -462,7 +462,7 @@
 
 **Clément** : 당신도 좋은 하루 되세요.
 
-### 장면 5. Le point de repli — 파로 정원, 오후 2시
+### 장면 5. Le point de repli — 파로 정원, 오후 2시 40분
 
 **Collègue** : 맞은편 카페 테라스에 있습니다. 벤치에 앉은 모습이 보입니다.
 
@@ -544,9 +544,9 @@
 
 **Gardienne** : 이렇게 말했어요. "누가 올 거예요, 그 사람에게 주세요."
 
-**Clément** : 어제 전화로 왜 말씀 안 하셨습니까?
+**Clément** : 아까 전화로 왜 말씀 안 하셨습니까?
 
-**Gardienne** : 남의 우편물은 열지 않습니다, 선생님. 열어 보세요.
+**Gardienne** : 먼저 신분증을 보고 싶었습니다, 선생님. 열어 보세요.
 
 **Clément** : 한 줄뿐입니다. "콜리브리를 찾지 마."
 
@@ -564,11 +564,11 @@
 
 **Aubry** : 사미르는요?
 
-**Clément** : 전화는 어제 저녁부터 정지됐고, 아파트는 말끔히 비워졌습니다.
+**Clément** : 전화는 어제 저녁부터 정지됐고, 아파트는 꼼꼼히 정리돼 있습니다.
 
-**Aubry** : 비워졌다고요? 물건을 가져갔습니까?
+**Aubry** : 정리돼 있다고요? 아무것도 안 가져갔습니까?
 
-**Clément** : 아뇨. 거의 남겨 두지 않았습니다. 흔적을 지웠습니다.
+**Clément** : 관리인 말로는 가방 하나뿐입니다. 흔적을 지웠습니다.
 
 **Aubry** : 쪽지를 찾았습니까?
 
@@ -578,7 +578,7 @@
 
 **Clément** : 모르겠습니다. 어쩌면 둘 다.
 
-**Aubry** : 그가 일주일을 요청했는데, 사흘밖에 안 남겼군요.
+**Aubry** : 닷새를 주셨는데, 그는 기한이 끝나기도 전에 떠났군요.
 
 **Clément** : 아니면 기한이 더는 쓸모없다고 판단했거나요.
 
@@ -604,13 +604,13 @@
 
 **Archiviste** : 반출 장부에 서명하셔야 합니다. 날짜, 시각, 사유요.
 
-**Clément** : 사유는 "회고적 분석"입니다. 날짜는 어제로 적어 두죠.
+**Clément** : 사유는 "회고적 분석"입니다. 그리고 "긴급" 칸에는 뭘 적죠?
 
-**Archiviste** : 어제요? 확실하십니까?
+**Archiviste** : 아무것도요. 여기서는 아무도 서두르지 않으니까요.
 
-**Clément** : 아뇨, 농담입니다. 오늘 날짜면 됩니다.
+**Clément** : 그럼 제가 처음이 되겠군요.
 
-**Archiviste** : 여기서 농담하신 분은 2년 만에 처음입니다.
+**Archiviste** : 그리고 2년 만에 처음 농담하는 분이기도 하고요.
 
 **Clément** : 오늘 밤 달리 할 일이 없는 탓이겠죠.
 

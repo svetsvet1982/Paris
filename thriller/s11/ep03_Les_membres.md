@@ -22,9 +22,9 @@
 
 **La réceptionniste** : Laporte... voilà, chambre cinq cent douze, avec vue sur la cour.
 
-**Clément** : Auriez-vous une chambre plus calme, côté rue ? Je dors mal près des ascenseurs.
+**Clément** : Auriez-vous une chambre loin des ascenseurs ? Je dors mal quand il y a du bruit.
 
-**La réceptionniste** : Le côté rue est plus bruyant, monsieur, à cause du tram. Mais la cinq cent douze est à l'écart.
+**La réceptionniste** : La cinq cent douze est à l'écart, monsieur, au bout du couloir. Le côté rue est plus bruyant, à cause du tram.
 
 **Clément** : À l'écart me convient très bien. Une table assez grande, je suppose ?
 
@@ -50,7 +50,7 @@
 
 **Le serveur** : Comme vous voudrez. Monsieur prépare un jeu, on dirait. Des cartes partout !
 
-**Clément** : Une sorte de patience, oui. On apprend à l'économie politique en rangeant des noms.
+**Clément** : Une sorte de patience, oui. On apprend l'économie politique en rangeant des noms.
 
 **Le serveur** : Je n'y comprends rien, mais mon grand-père disait que le désordre est la politesse des génies.
 
@@ -58,7 +58,7 @@
 
 **Le serveur** : Je vous en apporte tout de suite. Il manque aussi du poivre ?
 
-**Clément** : Non, mais je prendrai volontiers un second verre. Vous pouvez signer le bon ici.
+**Clément** : Non, mais je prendrai volontiers un second verre. Où dois-je signer le bon ?
 
 **Le serveur** : Pas besoin de le signer, monsieur, c'est inscrit à la chambre.
 
@@ -68,7 +68,7 @@
 
 **Clément** : C'est plus modeste. C'est un plan de table.
 
-**Le serveur** : Bon appétit, monsieur. Le poivre, je le monte avec la moutarde.
+**Le serveur** : Bon appétit, monsieur. La moutarde et le verre arrivent dans cinq minutes.
 
 ### 장면 3. Une voix fatiguée — 객실 전화, 밤 9시
 
@@ -142,7 +142,7 @@
 
 **Clément** : Et vous, qui vous a coopté ?
 
-**Brisson** : Quelqu'un que j'ai enseigné. Voilà ce qui est amusant, et à peine désagréable.
+**Brisson** : Quelqu'un à qui j'ai enseigné. Voilà ce qui est amusant, et à peine désagréable.
 
 **Clément** : Un élève, qui devient le parrain de son maître.
 
@@ -164,7 +164,7 @@
 
 **Le libraire** : Entrez, entrez, monsieur. Ne vous fiez pas à la poussière : tout est classé, quoique personne ne s'y retrouve.
 
-**Clément** : Je cherche des annuaires, de préférence anciens. Anciens élèves des grandes écoles, Who's Who.
+**Clément** : Je cherche des annuaires, de préférence anciens. Anciens élèves des grandes écoles, annuaires biographiques.
 
 **Le libraire** : Vous tombez bien. J'ai tout de quatre-vingt-dix à deux mille dix. Il manque deux années.
 
@@ -176,11 +176,11 @@
 
 **Le libraire** : Il y a une semaine. Il avait une gabardine. Je ne vous le décris pas, tous les gens de cette espèce se ressemblent.
 
-**Clément** : Je prendrai ce que vous avez. Mettez-les de côté, je reviendrai les chercher.
+**Clément** : Je prendrai tout ce que vous avez. Emballez-les, je les emporte.
 
 **Le libraire** : Vous les feuilleterez à l'hôtel ? Soyez prudent, le papier sent le renfermé.
 
-**Clément** : J'aime cette odeur. Elle vous dit qu'on n'a pas menti à temps.
+**Clément** : J'aime cette odeur. Elle vous dit que personne n'a retouché l'histoire.
 
 **Le libraire** : Belle formule, pour quelqu'un qui n'est pas libraire. Cela fait cent trente-quatre euros.
 
@@ -190,19 +190,19 @@
 
 **Clément** : Ils ont plus de temps que moi.
 
-### 장면 7. Les recoupements — 512호, 오후 3시
+### 장면 7. Les recoupements — 512호, 오후 3시 (전화)
 
 **Clément** : Brisson, promotion soixante-dix-neuf. Marchetti, quatre-vingt-quatorze, même école que moi.
 
 **Aubry** : Je vous entends mal, la ligne est chargée. Parlez comme si je ne devais pas vous comprendre.
 
-**Clément** : Un oncle et deux neveux, donc. L'oncle est à la retraite, les neveux travaillent pour des fondations.
+**Clément** : Un maître et deux élèves, donc. Le maître est à la retraite, les élèves travaillent pour des fondations.
 
-**Aubry** : Combien de ces neveux se recoupent avec des dossiers déjà ouverts chez nous ?
+**Aubry** : Combien de ces élèves se recoupent avec des dossiers déjà ouverts chez nous ?
 
 **Clément** : Quatre, au moins. Sablier, bien sûr. Puis deux fonds d'investissement en Belgique et une fondation à Genève.
 
-**Aubry** : Genève. Il faudra l'écrire quelque part, mais pas sur du papier.
+**Aubry** : Genève. Ne l'écrivez nulle part en toutes lettres.
 
 **Clément** : Je procède par couleurs. Les crayons sont de couleurs différentes, et je ne note que des initiales.
 
@@ -248,13 +248,13 @@
 
 ### 장면 9. L'enveloppe de la réception — 호텔 로비, 저녁 8시
 
-**Le concierge** : Monsieur Laporte, une enveloppe vous attend depuis cet après-midi. On l'a déposée sans me dire par qui.
+**Le concierge** : Monsieur Laporte, une enveloppe vous attend depuis cet après-midi. On l'a déposée sans me laisser de nom.
 
 **Clément** : Une description du porteur, au moins ?
 
 **Le concierge** : Une dame de bonne tenue, un chapeau, des gants. Elle a dit : « Il comprendra. »
 
-**Clément** : Merci. Vous n'avez pas de colis plus lourd, j'espère ?
+**Clément** : Merci. Rien d'autre qu'une enveloppe, j'espère ?
 
 **Le concierge** : Non, monsieur, une simple carte. Il me semble qu'elle est signée d'une initiale.
 
@@ -284,7 +284,7 @@
 
 **Le barman** : Je lis tout ce qu'on lit par-dessus mon comptoir. Je n'ai pas dit que je le comprenais.
 
-**Clément** : Vous avez raison. Donnez-moi l'allumette, et un cendrier.
+**Clément** : Vous avez raison. Donnez-moi des allumettes, et un cendrier.
 
 **Le barman** : Voilà. Une dernière chose : la dame au chapeau est repartie à pied, vers la Grand-Place.
 
@@ -323,10 +323,10 @@
 | 13 | le goût de l'équivoque | C1 | 모호함을 좋아하는 취향 | 장면 5 |
 | 14 | se fier à | B2 | ~을 믿다, 신뢰하다 | 장면 6 |
 | 15 | payer comptant | B2 | 현금으로 지불하다 | 장면 6 |
-| 16 | il sent le renfermé | B2 | 곰팡내·퀴퀴한 냄새가 난다 | 장면 6 |
+| 16 | sentir le renfermé | B2 | 곰팡내·퀴퀴한 냄새가 난다 | 장면 6 |
 | 17 | se recouper | C1 | (정보·증거가) 서로 겹치다, 교차 확인되다 | 장면 7 |
 | 18 | tirer un fil / voir le nœud | C1 | 실을 당기다 / 매듭을 보다 | 장면 7 |
-| 19 | être de bonne tenue | B2 | 단정하다, 품위 있다 | 장면 9 |
+| 19 | de bonne tenue | B2 | 단정하다, 품위 있다 | 장면 9 |
 
 ---
 
@@ -340,9 +340,9 @@
 
 **La réceptionniste** : 라포르트... 있네요, 512호, 안뜰 쪽입니다.
 
-**Clément** : 거리 쪽으로 더 조용한 방은 없을까요? 승강기 근처에서는 잠을 잘 못 자서요.
+**Clément** : 승강기에서 먼 방은 없을까요? 소음이 있으면 잠을 잘 못 자서요.
 
-**La réceptionniste** : 거리 쪽이 전차 때문에 더 시끄럽습니다, 손님. 하지만 512호는 외진 곳에 있어요.
+**La réceptionniste** : 512호가 복도 끝 외진 곳에 있습니다, 손님. 거리 쪽은 전차 때문에 더 시끄럽거든요.
 
 **Clément** : 외진 곳이면 좋습니다. 탁자는 꽤 클 테죠?
 
@@ -376,7 +376,7 @@
 
 **Le serveur** : 바로 가져다 드리겠습니다. 후추도 없나요?
 
-**Clément** : 아니요, 하지만 잔 하나 더 있으면 좋겠네요. 여기에 영수증에 서명하시면 됩니다.
+**Clément** : 아니요, 하지만 잔 하나 더 있으면 좋겠네요. 영수증은 어디에 서명하면 되죠?
 
 **Le serveur** : 서명은 필요 없어요, 손님. 객실 요금에 올라갑니다.
 
@@ -386,7 +386,7 @@
 
 **Clément** : 그보다 소박합니다. 좌석표예요.
 
-**Le serveur** : 맛있게 드세요, 손님. 후추도 겨자소스와 같이 올려 드리겠습니다.
+**Le serveur** : 맛있게 드세요, 손님. 겨자소스와 잔은 오 분 안에 올려 드리겠습니다.
 
 ### 장면 3. Une voix fatiguée — 객실 전화, 밤 9시
 
@@ -408,7 +408,7 @@
 
 **Clément** : 천천히 하세요. 저는 움직이지 않습니다.
 
-**Morisse** : 전화로는 그 얘기를 하지 않겠네. 하지만 삼십 년 전에 광어 요리가 나온 점심이 기억나는군.
+**Morisse** : 전화로는 그 얘기를 하지 않겠네. 하지만 삼십 년 전에 대문짝넙치 요리가 나온 점심이 기억나는군.
 
 **Clément** : 점심이요? 누구와요?
 
@@ -446,7 +446,7 @@
 
 **Clément** : 듣고 있습니다, 교수님.
 
-**Brisson** : 나중에 찾을 수 있는 것은 아무것도 그리지 말게. 그곳에서 기억은 서랍이 아니라 가구라네.
+**Brisson** : 누가 찾아낼 수 있는 것은 아무것도 그리지 말게. 그곳에서 기억은 서랍이 아니라 가구라네.
 
 ### 장면 5. La cooptation — 호텔 식당, 8시 25분
 
@@ -482,7 +482,7 @@
 
 **Le libraire** : 들어오세요, 손님. 먼지에 속지 마세요. 전부 분류돼 있지만 아무도 찾아내지 못할 뿐이죠.
 
-**Clément** : 연감을 찾고 있어요, 오래된 것이면 더 좋고요. 그랑제콜 동문 명부나 인명록 같은 것요.
+**Clément** : 연감을 찾고 있어요, 오래된 것이면 더 좋고요. 그랑제콜 동문 명부나 인물 연감 같은 것요.
 
 **Le libraire** : 잘 오셨습니다. 90년부터 2010년까지 다 있어요. 두 해가 빠져 있고요.
 
@@ -494,11 +494,11 @@
 
 **Le libraire** : 일주일 전입니다. 개버딘 코트였죠. 묘사는 안 하겠어요, 그런 부류는 다 비슷하거든요.
 
-**Clément** : 있는 건 전부 사겠습니다. 따로 빼 두세요, 찾으러 다시 오겠습니다.
+**Clément** : 있는 건 전부 사겠습니다. 포장해 주세요, 가져가겠습니다.
 
 **Le libraire** : 호텔에서 넘겨 보시게요? 조심하세요, 종이에서 곰팡내가 납니다.
 
-**Clément** : 그 냄새가 좋아요. 제때 거짓말하지 않았다는 걸 말해 주거든요.
+**Clément** : 그 냄새가 좋아요. 아무도 역사를 고쳐 쓰지 않았다는 걸 말해 주거든요.
 
 **Le libraire** : 책방 주인이 아닌 분치고는 멋진 표현이네요. 134유로입니다.
 
@@ -508,19 +508,19 @@
 
 **Clément** : 그분들은 저보다 시간이 많아서요.
 
-### 장면 7. Les recoupements — 512호, 오후 3시
+### 장면 7. Les recoupements — 512호, 오후 3시 (전화)
 
-**Clément** : 브리송, 79학번 졸업. 마르케티, 94학번, 나와 같은 학교.
+**Clément** : 브리송, 79년 졸업반. 마르케티, 94년 졸업반, 나와 같은 학교.
 
 **Aubry** : 소리가 잘 안 들려요, 회선이 붐비네요. 내가 못 알아듣는다고 가정하고 말해요.
 
-**Clément** : 그럼 삼촌 하나에 조카 둘입니다. 삼촌은 퇴직했고, 조카들은 재단에서 일합니다.
+**Clément** : 그럼 스승 하나에 제자 둘입니다. 스승은 퇴직했고, 제자들은 재단에서 일합니다.
 
-**Aubry** : 그 조카들 중 우리가 이미 연 사건 서류와 겹치는 이는 몇이죠?
+**Aubry** : 그 제자들 중 우리가 이미 연 사건 서류와 겹치는 이는 몇이죠?
 
 **Clément** : 적어도 넷입니다. 물론 사블리에, 그리고 벨기에 투자 펀드 둘과 제네바의 재단 하나요.
 
-**Aubry** : 제네바군요. 어딘가에 적어야겠지만 종이는 안 됩니다.
+**Aubry** : 제네바라. 어디에도 풀네임으로 적지 마세요.
 
 **Clément** : 색깔로 합니다. 연필 색을 달리하고 머리글자만 적어요.
 
@@ -566,13 +566,13 @@
 
 ### 장면 9. L'enveloppe de la réception — 호텔 로비, 저녁 8시
 
-**Le concierge** : 라포르트 씨, 오늘 오후부터 봉투 하나가 기다리고 있습니다. 누가 놓고 갔는지는 말하지 않았습니다.
+**Le concierge** : 라포르트 씨, 오늘 오후부터 봉투 하나가 기다리고 있습니다. 이름은 남기지 않았습니다.
 
 **Clément** : 가져온 사람 인상착의라도요?
 
 **Le concierge** : 단정한 부인이셨어요. 모자에 장갑을 끼고요. "알아볼 겁니다"라고 하셨습니다.
 
-**Clément** : 감사합니다. 더 무거운 소포는 없겠죠?
+**Clément** : 감사합니다. 봉투 말고 다른 건 없겠죠?
 
 **Le concierge** : 아니요, 손님, 그냥 카드 한 장입니다. 머리글자 하나가 서명으로 있는 것 같더군요.
 

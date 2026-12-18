@@ -318,7 +318,7 @@
 
 *(Clément s'éloigne dans la rue en pente. Il se retourne une fois : le vieil homme a déjà fermé la porte.)*
 
-*(« Un dossier ne ment pas ; c'est celui qui l'a rangé. » Je ne sais pas encore ce que cela veut dire.)*
+*(« Un dossier ne ment pas. Ce qui ment, c'est celui qui l'a rangé. » Je ne sais pas encore ce que cela veut dire.)*
 
 *(Mais je sais déjà que cette phrase me suivra jusqu'au bout.)*
 
@@ -372,9 +372,9 @@
 
 **Contrôleur** : 아, 죄송합니다. 그럼 더 나쁘네요. 화요일엔 누구도 누구를 기다리지 않아요.
 
-*(클레망은 미소 짓는다. 오브리가 주소를 적어 준 쪽지를 꺼내 읽고는 주머니 속에서 구긴다.)*
+*(클레망은 미소 짓는다. 오브리가 주소를 적어 준 쪽지를 꺼내 주머니 속에서 구긴다.)*
 
-**Clément** : 비뉴 거리 8번지. 다시 읽을 필요 없다.
+**Clément** : 비뉴 거리 8번지. 다시 읽을 필요는 없습니다.
 
 **Contrôleur** : 뫼동, 다음 역입니다. 조심해서 내리세요.
 

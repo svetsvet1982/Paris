@@ -15,7 +15,7 @@ Contrôleur: Voiture cinq, c'est au milieu du train. Vous avez de la chance. || 
 Clément: Pourquoi ? C'est mieux ? || 왜요? 더 좋은 곳인가요?
 Contrôleur: Il y a moins de bruit et le wagon-bar est à côté. || 소음이 덜하고 카페 칸이 옆에 있어요.
 Clément: Le train a du retard aujourd'hui ? || 오늘 기차가 지연되나요?
-Contrôleur: Aucun retard annoncé. Mais je ne promets rien, c'est la SNCF. || 지연 예고는 없습니다. 그래도 장담은 못 해요, 철도니까요.
+Contrôleur: Aucun retard annoncé. Mais je ne promets rien, c'est le rail. || 지연 예고는 없습니다. 그래도 장담은 못 해요, 철도가 그렇죠.
 Clément: Je m'en doutais. Merci beaucoup. || 그럴 줄 알았습니다. 감사합니다.
 Contrôleur: Bon voyage, monsieur. || 즐거운 여행 되세요.
 Clément: Merci. Vous travaillez sur cette ligne tous les jours ? || 감사합니다. 매일 이 노선에서 일하십니까?
@@ -110,7 +110,7 @@ Clément: À vous aussi, madame. || 부인도요.
 > Il choisit le tramway : plus lent, mais sans nom de chauffeur ni trajet enregistré. || 그는 트램을 택한다. 더 느리지만 기사 이름도 기록된 경로도 남지 않는다.
 > Prudence ordinaire. Ça ne coûte rien. || 평범한 신중함이다. 돈 드는 것도 아니고.
 
-## 7. Le tramway — 그르노블 트램 A선, 오후 1시
+## 7. Le tramway — 그르노블 트램 정류장과 B선, 오후 1시
 Clément: Pardon, quelle ligne va vers l'Esplanade ? || 실례합니다, 에스플라나드 쪽은 어느 노선이죠?
 Une étudiante: C'est la ligne B, là-bas. Celle-ci va dans l'autre sens. || B선이에요, 저쪽이요. 이건 반대 방향이에요.
 Clément: Merci. Je ne suis pas d'ici. || 고마워요. 이 지역 사람이 아니라서요.
@@ -123,11 +123,11 @@ Clément: Je note, il faut changer de cravate. || 넥타이를 바꿔야겠네�
 Une étudiante: Descendez à « Les Fontaines ». Ensuite, c'est cinq minutes à pied. || "레 퐁텐"에서 내리세요. 그다음엔 걸어서 5분이에요.
 Clément: Vous êtes aimable. Bon courage pour vos examens. || 친절하시네요. 시험 잘 보세요.
 Une étudiante: Merci, j'en aurai besoin ! || 고마워요, 그래야 해요!
-> Clément sourit. Une inconnue vient de lui apprendre que l'institut est connu de toute la ville, et que sa tenue le trahit. || 클레망은 미소 짓는다. 낯선 학생 덕에 연구소가 도시의 중심 같은 곳이고 그의 복장이 눈에 띈다는 걸 알았다.
+> Clément sourit. Une inconnue vient de lui apprendre que l'institut est connu de toute la ville, et que sa tenue le trahit. || 클레망은 미소 짓는다. 낯선 학생 덕에 연구소를 온 도시가 알고 있고 그의 옷차림이 그를 드러낸다는 걸 알았다.
 
 ## 8. Le premier regard — 연구소 부근, 오후 2시
 > L'institut est un bâtiment de verre clair, entouré d'une grille basse. À l'entrée, un portique et une caméra. || 연구소는 밝은 유리 건물이고 낮은 철책이 둘러싸고 있다. 입구에는 보안 게이트와 카메라가 있다.
-Clément: Un seul accès pour les piétons, un portail pour les voitures, deux caméras visibles. || 보행자 출입구 하나, 차량 출입문 하나, 눈에 띄는 카메라 둘.
+> Il compte : un seul accès pour les piétons, un portail pour les voitures, deux caméras visibles. || 그는 센다. 보행자 출입구 하나, 차량 출입문 하나, 눈에 띄는 카메라 둘.
 > Il s'assoit sur un banc en face, avec un journal, et note à intervalles réguliers les entrées et sorties. || 그는 맞은편 벤치에 신문을 들고 앉아 일정한 간격으로 드나드는 사람들을 기록한다.
 > Quatorze heures cinq, un groupe de six personnes sort. Dix minutes de pause tabac. || 14시 5분, 여섯 명이 나온다. 10분 흡연 휴식.
 > Quatorze heures quinze, une femme en blouse vient seule, téléphone à l'oreille, elle marche beaucoup. || 14시 15분, 흰 가운 입은 여자가 혼자 나와 전화를 귀에 대고 많이 걷는다.
@@ -139,9 +139,9 @@ Le vigile: C'est un banc public, vous avez le droit. Mais ça fait une heure que
 Clément: Il fait beau, je profite du soleil. Je pars bientôt. || 날씨가 좋아서 햇볕 쬐는 겁니다. 곧 가겠습니다.
 Le vigile: Vous n'êtes pas du coin, n'est-ce pas ? || 이 동네 분 아니시죠?
 Clément: Non, je viens de Paris. Je visite la ville. || 아니요, 파리에서 왔습니다. 도시를 구경하는 중이에요.
-Le vigile: Alors visitez les remparts, pas notre trottoir. || 그럼 성벽을 구경하세요, 우리 보도 말고요.
+Le vigile: Alors visitez la Bastille, pas notre trottoir. || 그럼 바스티유를 구경하세요, 우리 보도 말고요.
 Clément: Je prends note. Où se trouve un café, par ici ? || 알겠습니다. 이 근처에 카페가 어디 있죠?
-Le vigile: Au coin de la rue. Mais il est fermé le lundi. || 모퉁이에 있어요. 월요일은 쉬지만요.
+Le vigile: Au coin de la rue. Mais il ferme tôt, vers seize heures. || 모퉁이에 있어요. 하지만 일찍, 네 시쯤 닫아요.
 Clément: Je tenterai ma chance. Merci. || 운을 시험해 보죠. 감사합니다.
 Le vigile: Bien. Bonne fin de journée. || 알겠습니다. 즐거운 하루 되십시오.
 > Clément se lève calmement. Première leçon : un observateur qui reste plus d'une heure est lui-même observé. || 클레망은 침착하게 일어난다. 첫 교훈: 한 시간 넘게 머무는 관찰자는 스스로 관찰당한다.
@@ -174,8 +174,8 @@ Clément: Cotation provisoire : F trois. Source inconnue, information probable. 
 Aubry: Pourquoi trois et pas deux ? || 왜 2가 아니라 3입니까?
 Clément: Un nom exact ne suffit pas. Il faut que le plan sorte vraiment. || 정확한 이름만으로는 부족합니다. 도면이 정말 유출되어야 하니까요.
 Aubry: Bien raisonné. Demain, vous commencez par le badge. Pas avant. || 잘 따졌어요. 내일은 방문증부터 시작하세요. 그 전에는 안 됩니다.
-Clément: Compris. Bonne nuit, madame la directrice. || 알겠습니다. 안녕히 주무십시오, 국장님.
-Aubry: Dormez. Vous aurez besoin de vos réflexes. || 자요. 반사 신경이 필요할 겁니다.
+Clément: Compris. Je vais d'abord dormir un peu, madame la directrice. || 알겠습니다. 우선 눈 좀 붙이겠습니다, 국장님.
+Aubry: Faites-le. Vous aurez besoin de vos réflexes. || 그러세요. 반사 신경이 필요할 겁니다.
 Clément: Une question : le message dit « une preuve sous dix jours ». Dois-je attendre ? || 질문 하나 있습니다. 메시지는 "열흘 안에 증거"라고 하는데, 기다려야 합니까?
 Aubry: Non. Dans dix jours, on sera déjà à l'intérieur ou on aura perdu. || 아니요. 열흘 뒤엔 우리가 이미 안에 들어가 있거나, 졌을 겁니다.
 Clément: Je note la cotation et l'heure dans mon rapport écrit. || 보고서에 평가 등급과 시간을 적어 두겠습니다.
@@ -190,16 +190,16 @@ Clément: Entendu. || 알겠습니다.
 avoir du retard | A2 | 지연되다 | 장면 1
 se tromper de siège | A2 | 좌석을 착각하다 | 장면 2
 porte-bagages | A2 | (기차의) 짐 선반 | 장면 2
-sous dix jours | B1 | 열흘 이내에 | 장면 3
-un message anonyme | A2 | 익명 메시지 | 장면 3
+sous dix jours | B1 | 열흘 이내에 | 장면 10
+lire entre les lignes | B1 | 행간을 읽다 | 장면 3
 la cotation d'un renseignement | B1 | 정보 평가 등급 | 장면 4
 fiabilité non évaluable | B2 | 신뢰도를 평가할 수 없음 | 장면 4
 une règle d'or | B1 | 황금률, 철칙 | 장면 4
 provisoirement | B1 | 잠정적으로 | 장면 5
 prouver | B1 | 증명하다 ("ne prouve pas un plan volé") | 장면 5
 ça se voit | A2 | 티가 난다, 보면 안다 | 장면 7
-à intervalles réguliers | B1 | 일정한 간격으로 | 장면 8
+ne pas être du coin | B1 | 이 동네 사람이 아니다 | 장면 8
 avoir une réservation | A2 | 예약이 있다 | 장면 9
 une habitude de voyageur | B1 | 여행자의 습관 | 장면 9
-décrocher | B1 | 전화를 받다 | 장면 10
+prendre note | A2 | 메모해 두다, 알아듣다 | 장면 8
 suffire | B1 | 충분하다 ("ne suffit pas") | 장면 10

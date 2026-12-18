@@ -20,7 +20,7 @@
 
 **Clément** : Je cherchais plutôt un chauffeur en costume gris. Vous êtes venue seule ?
 
-**Awa** : Ahmed m'a déposée à l'entrée. Il n'aime pas Abidjan, il trouve la circulation trop honnête.
+**Awa** : Ahmed est resté à Bamako. Il trouve la circulation d'Abidjan trop honnête.
 
 **Clément** : Honnête ? Voilà un adjectif que je n'attendais pas.
 
@@ -90,7 +90,7 @@
 
 **Fanta** : Peu importe. Les compliments, on les attribue toujours à quelqu'un d'absent.
 
-**Awa** : Ma tante, voici monsieur Clément. Il écoute plus qu'il ne parle.
+**Awa** : Ma tante, voici monsieur Laporte. Il écoute plus qu'il ne parle.
 
 **Fanta** : Les hommes qui écoutent sont dangereux ou malheureux. Lequel es-tu ?
 
@@ -274,7 +274,7 @@
 
 **Clément** : Cissé. Ministre des Mines, ivoirien. Père notable, mort. Fils à Paris en 1989.
 
-**Hélène** : Je me souviens de lui. Il était à l'École des mines, il dînait à la cantine du Quai.
+**Hélène** : Je connais son parcours. L'École des mines, puis des années de dîners au Quai d'Orsay.
 
 **Clément** : Qui était son parrain, à Paris ?
 
@@ -290,7 +290,7 @@
 
 **Clément** : Deux sens de flèche, encore.
 
-**Hélène** : Tu apprends vite. Dors un peu. Demain, ne mange pas trop.
+**Hélène** : Tu apprends vite. Dors un peu. Et la prochaine fois, ne mange pas trop.
 
 **Clément** : C'est le deuxième conseil de ce genre aujourd'hui. Il y a une conspiration contre mon appétit.
 
@@ -339,7 +339,7 @@
 | 1 | prendre sur soi de + 동사원형 | B2 | 주도적으로 ~하다, 떠맡다 | 장면 1 |
 | 2 | à titre de | B2 | ~의 자격으로 | 장면 1 |
 | 3 | faire semblant | B1 | ~인 척하다 | 장면 1 |
-| 4 | c'est la même chose | B2 | 같은 얘기다 | 장면 2 |
+| 4 | flatter quelqu'un | B2 | ~의 비위를 맞추다 | 장면 2 |
 | 5 | ça se calcule au regard | C1 | 눈빛으로 계산된다 | 장면 2 |
 | 6 | Les organigrammes mentent plus que les cartes | C1 | 조직도가 지도보다 더 거짓말한다 | 장면 2 |
 | 7 | je dirais malheureux | B2 | 불행한 쪽이라고 하겠다 (완곡한 단정) | 장면 3 |
@@ -368,7 +368,7 @@
 
 **Clément** : 회색 양복 입은 운전사를 찾고 있었습니다. 혼자 오셨나요?
 
-**Awa** : 아흐메드가 입구에 내려 줬어요. 그는 아비장 교통이 너무 정직하다고 싫어해요.
+**Awa** : 아흐메드는 바마코에 남았어요. 아비장 교통이 너무 정직하다고 싫어하거든요.
 
 **Clément** : 정직하다고요? 예상 못 한 형용사군요.
 
@@ -388,7 +388,7 @@
 
 **Clément** : 그럼 저를 어디로 데려가십니까?
 
-**Awa** : 코코디의 팡타 이모 댁으로요. 도시에서 제일 맛있는 소스 그렌을 만드세요.
+**Awa** : 코코디의 팡타 이모 댁으로요. 도시에서 제일 맛있는 팜넛 소스(소스 그렌)를 만드세요.
 
 **Clément** : 가족 점심입니까? 거기에 맞게 입지 않았는데요.
 
@@ -438,7 +438,7 @@
 
 **Fanta** : 상관없어요. 칭찬은 늘 자리에 없는 사람에게 돌리는 법이니까.
 
-**Awa** : 이모, 이분은 클레망 씨예요. 말보다 듣는 편이시죠.
+**Awa** : 이모, 이분은 라포르트 씨예요. 말보다 듣는 편이시죠.
 
 **Fanta** : 잘 듣는 남자는 위험하거나 불행하죠. 자네는 어느 쪽인가?
 
@@ -498,7 +498,7 @@
 
 **Clément** : 장관이 부인께 빚을 졌었다고요? 무엇을, 여쭤도 된다면요?
 
-**Fanta** : 방 한 칸, 하루 한 끼, 그리고 장래 아내를 꼬시는 법에 대한 조언이요.
+**Fanta** : 방 한 칸, 하루 한 끼, 그리고 장래 아내를 마음을 얻는 법에 대한 조언이요.
 
 **Clément** : 그리고 도자기로 감사를 표했군요.
 
@@ -546,7 +546,7 @@
 
 **Clément** : 방법을 기억하겠습니다. 중요한 건 금액이 아니라 화살표의 방향이군요.
 
-**Awa** : 그렇죠. 이제 당신을 불안하게 하는 잔에 이름을 붙여 봐요.
+**Awa** : 그렇죠. 이제 라포르트 씨를 불안하게 하는 잔에 이름을 붙여 봐요.
 
 **Clément** : 1989년에 파리로 간 아들이 있는 "C."입니다.
 
@@ -554,7 +554,7 @@
 
 **Awa** : 아버지 댁에서 그 줄을 읽으셨군요. 그러니 막지 않으셨던 거네요.
 
-**Clément** : 그가 고른 줄입니다. 당신 댁에서 이해하라고 읽게 한 것 같기도 합니다.
+**Clément** : 그가 고른 줄입니다. 여기 와서 이해하라고 읽게 한 것 같기도 합니다.
 
 **Awa** : 아버지는 우연히 고르시는 법이 없어요. 선량함으로 고르시는 일은 더더욱 없고요.
 
@@ -586,7 +586,7 @@
 
 **Clément** : 그럼 무슨 자격입니까?
 
-**Joël** : 당신을 너무 빨리 마음에 들어 하는 젊은 여성의 사촌으로서요.
+**Joël** : 선생님을 너무 빨리 마음에 들어 하는 젊은 여성의 사촌으로서요.
 
 **Clément** : 그분께 해가 될 일은 하지 않을 겁니다, 확신하셔도 좋습니다.
 
@@ -622,7 +622,7 @@
 
 **Clément** : 시세. 코트디부아르 광업부 장관. 아버지는 유지였고 사망. 아들은 1989년 파리에.
 
-**Hélène** : 기억나. 광산학교에 다녔고 외무부 구내식당에서 식사했지.
+**Hélène** : 그의 이력은 알아. 광산학교, 그리고 외무부에서 이어진 숱한 만찬.
 
 **Clément** : 파리에서 그의 후견인은 누구였어?
 
@@ -638,7 +638,7 @@
 
 **Clément** : 또 양방향 화살표네.
 
-**Hélène** : 빨리 배우네. 눈 좀 붙여. 내일은 너무 많이 먹지 마.
+**Hélène** : 빨리 배우네. 눈 좀 붙여. 그리고 다음엔 너무 많이 먹지 마.
 
 **Clément** : 오늘 같은 조언을 두 번째로 듣네. 내 식욕에 대한 음모가 있나 봐.
 

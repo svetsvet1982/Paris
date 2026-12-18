@@ -6,7 +6,7 @@
 | 첩보 기술 | 접근 권한 대조 |
 | 일상 장면 | 구내식당 점심 |
 | 난이도 | B1~B2 |
-| 분량 | 대사 131턴 · 장면 10개 · 핵심 표현 15개 |
+| 분량 | 대사 132턴 · 장면 10개 · 핵심 표현 15개 |
 
 > 클레망은 세 건의 작전에서 열람 권한을 공통으로 가진 사람들을 모리스의 부엌에서 대조한다. 남는 이름은 다섯. 모두 클레망이 아는 사람이고, 그중 둘은 Hélène의 동기다. 구내식당에서 그들을 마주친 클레망은 아는 사람을 숫자로 만들어야 하는 불편함을 처음으로 느낀다.
 
@@ -166,7 +166,7 @@
 
 **Clément** : Presque. Je suis fonctionnaire, ce qui revient au même.
 
-*(La rame ralentit. Les portes s'ouvrent sur un flot de visages indifférents. Quatre amis et un inconnu : ce n'est pas une liste, c'est un annuaire.)*
+*(La rame ralentit. Les portes s'ouvrent sur un flot de visages indifférents. Cinq connaissances et pas un inconnu : ce n'est pas une liste, c'est un annuaire.)*
 
 **Voyageuse** : Bonne journée, monsieur. Ne vous perdez pas !
 
@@ -188,7 +188,7 @@
 
 **Serveuse** : Un dessert ? Il reste de la tarte aux pommes.
 
-**Clément** : Oui, une part de tarte. Je paie avec la carte.
+**Clément** : Oui, une part de tarte. Je paie par carte.
 
 **Serveuse** : Tenez, votre plateau. Bon appétit !
 
@@ -216,13 +216,13 @@
 
 *(Clément s'assoit seul dans un coin. Il observe sans en avoir l'air.)*
 
-**Clément** : Salles est là, au fond, avec trois collègues. Il rit déjà, alors qu'il n'a pas encore mangé.
+*(Salles est là, au fond, avec trois collègues. Il rit déjà, alors qu'il n'a pas encore mangé.)*
 
 *(Salles lève son verre dans sa direction avec un large sourire.)*
 
 **Salles** : Laporte ! Toujours aussi sérieux, à ce que je vois. On te sert un café ?
 
-**Clément** : Merci, mais je viens d'en prendre un. À quelle heure repars-tu pour Dakar ?
+**Clément** : Merci, mais je viens d'en prendre un. Quand repars-tu pour Dakar ?
 
 **Salles** : Lundi matin.
 
@@ -232,13 +232,13 @@
 
 **Clément** : Tu dis cela, mais tu aimes ces missions.
 
-**Salles** : Je les aime parce que personne ne m'y attend à la maison.
+**Salles** : Je les aime parce qu'à la maison, personne ne m'attend.
 
 *(Il rit encore, mais son regard se détourne un instant.)*
 
 **Clément** : Personne ne t'attend à la maison ? Je ne le savais pas.
 
-**Salles** : Allez, ne reste pas planté là. On se dit à la réunion de promo ?
+**Salles** : Allez, ne reste pas planté là. On se retrouve à la réunion de promo ?
 
 **Clément** : C'est dit. À bientôt, Bruno.
 
@@ -253,6 +253,12 @@
 **Fabre** : Un simple décompte de frais. Je vous le dépose cet après-midi.
 
 **Clément** : Merci, madame Fabre. C'est aimable.
+
+**Fabre** : Ne me remerciez pas, c'est mon travail. Je note seulement que vous ne déjeunez pas à votre heure habituelle.
+
+**Clément** : Vous notez les heures de repas, maintenant ?
+
+**Fabre** : Je note tout, monsieur. C'est ce qu'on attend de nous.
 
 ### 장면 8. Hélène au téléphone — 사무실 밖 공중전화, 오후 2시 반
 
@@ -286,7 +292,7 @@
 
 *(Clément étale le cahier de Morisse, qu'il a recopié de mémoire sur une feuille volante.)*
 
-**Clément** : Cinq noms. Deux sont des camarades de promotion d'Hélène, et donc, à peu de choses près, des miens.
+*(Cinq noms. Deux sont des camarades de promotion d'Hélène, et donc, à peu de choses près, des miens.)*
 
 *(Un des cinq est vacataire, un autre est un petit fonctionnaire dévoué, une troisième est à Bruxelles.)*
 
@@ -330,7 +336,7 @@
 
 **Clément** : Allô ?
 
-**Garnier** : C'est moi. Tu as l'air fatigué, ce soir. Je ne te dérange pas ?
+**Garnier** : C'est moi. Tu as la voix fatiguée, ce soir. Je ne te dérange pas ?
 
 **Clément** : Non. Je lisais. Il y a un problème au bureau ?
 
@@ -359,7 +365,7 @@
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
 | 1 | feuilles de présence | B2 | 서명(출석) 대장 | 장면 1 |
-| 2 | à peu de choses près | B2 | 거의, 약간의 차이를 빼고 | 장면 9 |
+| 2 | avoir l'air de | B1 | ~처럼 보이다 | 장면 5 |
 | 3 | figurer sur la liste | B1 | 명단에 올라 있다 | 장면 4 |
 | 4 | à voix haute | B1 | 소리 내어 | 장면 2 |
 | 5 | hors liste | B2 | 명단 밖이다 | 장면 4 |
@@ -530,7 +536,7 @@
 
 **Clément** : 거의요. 공무원인데 비슷한 거죠.
 
-*(열차가 속도를 줄인다. 문이 열리며 무심한 얼굴들이 쏟아진다. 친구 넷과 낯선 이 하나, 이건 목록이 아니라 명부다.)*
+*(열차가 속도를 줄인다. 문이 열리며 무심한 얼굴들이 쏟아진다. 아는 사람 다섯에 낯선 이는 하나도 없다. 이건 목록이 아니라 명부다.)*
 
 **Voyageuse** : 좋은 하루 보내세요. 길 잃지 마시고요!
 
@@ -580,7 +586,7 @@
 
 *(클레망은 구석에 혼자 앉아 티 나지 않게 관찰한다.)*
 
-**Clément** : 살이 안쪽에서 동료 셋과 있다. 아직 먹지도 않았는데 벌써 웃는다.
+*(살이 안쪽에서 동료 셋과 있다. 아직 먹지도 않았는데 벌써 웃는다.)*
 
 *(살이 환한 미소와 함께 클레망 쪽으로 잔을 든다.)*
 
@@ -610,13 +616,19 @@
 
 *(저만치서 파브르가 서류를 끼고 식당을 가로지르다 탁자 앞에서 멈춘다.)*
 
-**Fabre** : 라포르트 씨, 잠깐 시간 되세요? 선생님 이름이 적힌 서류가 반납되었어요.
+**Fabre** : 라포르트 씨, 잠깐 시간 되세요? 라포르트 씨 이름이 적힌 서류가 반납되었어요.
 
 **Clément** : 제 이름의 서류요? 무슨 내용입니까?
 
 **Fabre** : 단순한 경비 정산입니다. 오후에 갖다 드릴게요.
 
 **Clément** : 고맙습니다, 파브르 씨. 친절하시네요.
+
+**Fabre** : 감사하지 마세요, 제 일인걸요. 다만 평소 점심시간에 드시지 않는다는 걸 적어 둡니다.
+
+**Clément** : 이제 식사 시간까지 기록하십니까?
+
+**Fabre** : 전부 적습니다, 선생님. 그게 우리에게 기대되는 일이니까요.
 
 ### 장면 8. Hélène au téléphone — 사무실 밖 공중전화, 오후 2시 반
 
@@ -650,7 +662,7 @@
 
 *(클레망이 모리스의 공책 내용을 기억에 의지해 낱장에 다시 적어 펼친다.)*
 
-**Clément** : 이름 다섯. 둘은 엘렌의 동기이고, 그러니 거의 내 동기이기도 하다.
+*(이름 다섯. 둘은 엘렌의 동기이고, 그러니 거의 내 동기이기도 하다.)*
 
 *(하나는 시간제 직원, 또 하나는 헌신적인 하급 공무원, 셋째는 브뤼셀에 있다.)*
 
@@ -694,7 +706,7 @@
 
 **Clément** : 여보세요?
 
-**Garnier** : 나야. 오늘 밤은 피곤해 보이네. 방해 안 돼?
+**Garnier** : 나야. 오늘 밤은 목소리가 피곤하네. 방해 안 돼?
 
 **Clément** : 아니. 책 읽고 있었어. 사무실에 문제 있어?
 

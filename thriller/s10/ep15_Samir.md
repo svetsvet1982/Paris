@@ -52,15 +52,15 @@
 
 **Clément** : Merci d'être venu. Tu n'étais pas obligé.
 
-**Samir** : J'ai lu la décharge de la directrice. Bastien me l'a donnée à Mombasa.
+**Samir** : J'ai lu la décharge de la directrice. Un coursier du consulat me l'a remise à Mombasa.
 
 **Clément** : Qu'en penses-tu ?
 
 **Samir** : Un beau papier. Signé, daté, cacheté. Je l'ai lu quatre fois.
 
-**Clément** : Et ?
+**Clément** : Tu le trouves sincère ?
 
-**Samir** : Et je crois que je préférais mon silence. Lui, au moins, ne changeait pas de signature.
+**Samir** : Sincère, peut-être. Mais je crois que je préférais mon silence. Lui, au moins, ne changeait pas de signature.
 
 **Clément** : Tu doutes de la signature ?
 
@@ -116,7 +116,7 @@
 
 ### 장면 4. Les conditions — 회의실, 밤 9시
 
-**Samir** : Je coopère, sous conditions. Vous les avez entendues à Mombasa.
+**Samir** : Je coopère, sous conditions. Tu les as entendues à Mombasa.
 
 **Clément** : Ton nom nulle part, ta famille déjà partie, une seule parole à quelqu'un d'autre que moi.
 
@@ -160,7 +160,7 @@
 
 **Salomé** : Même encre sur toutes les pages, vieillissement homogène. Rien n'a été ajouté après coup.
 
-**Nora** : Regarde la page du quatorze avril : « Kel-Aman, dépôt fictif, demande de la directrice. »
+**Nora** : Regarde la page du quatorze janvier : « Kel-Aman, dépôt fictif, demande de la directrice. »
 
 **Clément** : Écrit de sa main, cinq ans avant le communiqué. Voilà notre preuve qui parle.
 
@@ -190,7 +190,7 @@
 
 **Clément** : Dans l'ordre chronologique. Les faits d'abord, jamais les jugements.
 
-**Samir** : « Le quatorze avril, j'ai reçu de ma hiérarchie une instruction orale. » Ça va ?
+**Samir** : « Le quatorze janvier, j'ai reçu de ma hiérarchie une instruction orale. » Ça va ?
 
 **Salomé** : Précisez « par téléphone » ou « en personne ». Les ambassadeurs aiment la précision.
 
@@ -355,7 +355,7 @@
 | 11 | je constate, je ne déduis rien | C1 | 확인할 뿐 추론하지 않는다 | 장면 7 |
 | 12 | ma parole d'officier | C1 | 장교로서의 약속 | 장면 7 |
 | 13 | on a retiré un décor, pas la pièce | C1 | 무대 장치를 치웠을 뿐 연극은 아니다 | 장면 8 |
-| 14 | un moment de répit | C1 | 숨 돌릴 틈, 휴식 | 장면 8 |
+| 14 | cinq minutes de répit | C1 | 숨 돌릴 틈, 휴식 | 장면 8 |
 | 15 | une addition commune ou séparée | B2 | 함께 계산인지 따로인지 | 장면 9 |
 | 16 | c'est moi qui invite | A2 | 제가 대접하겠습니다 | 장면 9 |
 | 17 | une convocation | B2 | 소환·소집 통지 | 장면 10 |
@@ -403,15 +403,15 @@
 
 **Clément** : 와 줘서 고마워. 올 의무는 없었잖아.
 
-**Samir** : 국장의 해제문을 읽었어. 바스티앵이 몸바사에서 줬지.
+**Samir** : 국장의 해제문을 읽었어. 영사관 배달원이 몸바사에서 전해 줬지.
 
 **Clément** : 어떻게 생각해?
 
 **Samir** : 훌륭한 서류야. 서명, 날짜, 봉인까지. 네 번 읽었어.
 
-**Clément** : 그래서?
+**Clément** : 진심이 담겼다고 봐?
 
-**Samir** : 내 침묵이 더 나았던 것 같아. 적어도 침묵은 서명을 바꾸지 않았으니까.
+**Samir** : 그럴지도. 하지만 내 침묵이 더 나았던 것 같아. 적어도 침묵은 서명을 바꾸지 않았으니까.
 
 **Clément** : 서명이 의심스러워?
 
@@ -511,7 +511,7 @@
 
 **Salomé** : 모든 쪽이 같은 잉크, 균일하게 낡았어요. 나중에 덧붙인 건 없어요.
 
-**Nora** : 4월 14일 쪽 봐. "켈아만, 허구의 창고, 국장 요청."
+**Nora** : 1월 14일 쪽 봐. "켈아만, 허구의 창고, 국장 요청."
 
 **Clément** : 그의 필체로, 성명보다 5년 앞서. 말하는 증거야.
 
@@ -541,7 +541,7 @@
 
 **Clément** : 시간순으로. 사실 먼저, 판단은 절대 안 돼.
 
-**Samir** : "4월 14일 저는 상부로부터 구두 지시를 받았습니다." 괜찮아요?
+**Samir** : "1월 14일 저는 상부로부터 구두 지시를 받았습니다." 괜찮아요?
 
 **Salomé** : "전화로"인지 "직접"인지 밝혀 주세요. 대사들은 정확성을 좋아해요.
 

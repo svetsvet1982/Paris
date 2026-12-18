@@ -28,17 +28,17 @@
 
 **Clément** : Exactement. Et un témoin poli est un témoin dangereux.
 
-**Inès** : Deuxième principe ?
+**Inès** : Et s'il se tait ? Vous comblez les silences pour l'aider ?
 
-**Clément** : Ne jamais prononcer un mot qu'il n'a pas prononcé avant moi. Pas de « caisse », pas de « signal ».
+**Clément** : Surtout pas. Deuxième principe : ne jamais prononcer un mot qu'il n'a pas prononcé avant moi. Pas de « caisse », pas de « signal ».
 
 **Inès** : Sinon vous lui soufflez la réponse.
 
 **Clément** : Oui. Il pourrait me la rendre sincèrement, et pourtant faussée.
 
-**Inès** : Et le troisième principe ?
+**Inès** : Et pour les heures ? Les témoins se trompent toujours d'horaire.
 
-**Clément** : Un repère de temps. On n'interroge pas sur l'heure, on part d'un souvenir précis.
+**Clément** : C'est le troisième principe : un repère de temps. On n'interroge pas sur l'heure, on part d'un souvenir précis.
 
 **Inès** : Comme un repas. Il est cuisinier, donc il se souvient des heures de service.
 
@@ -96,7 +96,7 @@
 
 **Clément** : Cela me convient parfaitement. Je ne vous demanderai que vos journées.
 
-**Samuel** : Mes journées sont simples. Petit-déjeuner à six heures, déjeuner à midi, dîner à dix-neuf heures.
+**Samuel** : Mes journées sont simples. Petit-déjeuner vers sept heures, déjeuner à midi, dîner à dix-neuf heures.
 
 **Clément** : C'est précisément ce qui m'intéresse. Une journée réglée comme une horloge.
 
@@ -134,9 +134,9 @@
 
 ### 장면 5. Le premier repère — 니알리 길 카페, 12시 50분
 
-**Clément** : Reprenons au premier jour du voyage. Que faisiez-vous ce matin-là ?
+**Clément** : Choisissez un jour du voyage dont vous vous souvenez bien. Que faisiez-vous ce matin-là ?
 
-**Samuel** : Le petit-déjeuner pour dix-sept hommes. Du pain, des œufs, du thé. Sept heures dix, servi.
+**Samuel** : Le douzième jour. Le petit-déjeuner pour dix-sept hommes. Du pain, des œufs, du thé. Sept heures dix, servi.
 
 **Clément** : Et après le petit-déjeuner ?
 
@@ -202,7 +202,7 @@
 
 **Samuel** : Vous êtes sûr ? Cela fait cher pour un cuisinier.
 
-**Clément** : Je ne le sais pas encore, mais ce que vous me donnez vaut davantage.
+**Clément** : C'est moi qui vous invite : ce que vous me donnez vaut bien davantage.
 
 **Samuel** : Les gens disent toujours cela, juste avant de partir sans payer.
 
@@ -214,7 +214,7 @@
 
 **Samuel** : Si je ne remonte pas, ils sauront que j'ai parlé. Si je remonte, ils croiront que j'ai bu.
 
-**Clément** : C'est un raisonnement de cuisinier : une cuisson lente.
+**Clément** : C'est un raisonnement de cuisinier : on ne sort jamais le plat ni trop tôt, ni trop tard.
 
 **Samuel** : Il y a un ancien proverbe chez nous : « Qui parle trop se brûle ; qui se tait trop brûle les autres. »
 
@@ -254,7 +254,7 @@
 
 **Clément** : Je vous écoute. Prenez le temps qu'il vous faut.
 
-**Samuel** : Le dernier matin, un des hommes secs a parlé au capitaine devant la cuisine. J'épluchais des pommes de terre.
+**Samuel** : Ce matin, avant que je descende, un des hommes secs a parlé au capitaine devant la cuisine. J'épluchais des pommes de terre.
 
 **Clément** : Dans quelle langue parlait-il ?
 
@@ -268,11 +268,11 @@
 
 **Samuel** : Il a dit seulement : « Pas sur mon bateau. » L'homme a répondu : « Alors à terre. »
 
-**Clément** : Trois jours, depuis ce matin-là, cela fait combien de jours aujourd'hui ?
+**Clément** : Trois jours à partir de ce matin. Dans votre décompte du voyage, nous sommes à quel jour ?
 
-**Samuel** : Il y a eu seize jours de mer. Aujourd'hui, c'est le dix-huitième. J'ai compté sur les assiettes.
+**Samuel** : Aujourd'hui, c'est le dix-huitième jour depuis Djibouti. J'ai compté sur les assiettes.
 
-**Clément** : Vous m'avez donné un décompte précis. Je ne vous remercierai jamais assez.
+**Clément** : Le dix-huitième plus trois : le vingt et unième jour. Vous m'avez donné un décompte précis. Je ne vous remercierai jamais assez.
 
 **Samuel** : Ne me remerciez pas. Faites seulement que le sablier ne se retourne pas.
 
@@ -356,17 +356,17 @@
 
 **Clément** : 정확히 그렇습니다. 예의 바른 증인은 위험한 증인이죠.
 
-**Inès** : 둘째 원칙은요?
+**Inès** : 그가 입을 다물면요? 도와주려고 침묵을 메우시나요?
 
-**Clément** : 그가 먼저 말하지 않은 단어는 절대 쓰지 않습니다. "상자"도 "신호"도 안 됩니다.
+**Clément** : 절대 안 됩니다. 둘째 원칙은 그가 먼저 말하지 않은 단어는 쓰지 않는 겁니다. "상자"도 "신호"도 안 됩니다.
 
 **Inès** : 그러면 답을 불러 주는 셈이니까요.
 
 **Clément** : 맞습니다. 진심으로 돌려줄 수 있겠지만 왜곡된 답이 되죠.
 
-**Inès** : 세 번째 원칙은요?
+**Inès** : 시각은요? 증인들은 늘 시간을 착각하잖아요.
 
-**Clément** : 시간의 기준점입니다. 시각을 묻지 않고 구체적 기억에서 출발합니다.
+**Clément** : 그게 셋째 원칙, 시간의 기준점입니다. 시각을 묻지 않고 구체적 기억에서 출발합니다.
 
 **Inès** : 식사처럼요. 요리사니까 배식 시간을 기억하겠네요.
 
@@ -416,7 +416,7 @@
 
 **Clément** : 요리도 가르쳐 주셨습니까?
 
-**Samuel** : 요리하기 전에 듣는 법을 가르쳤어요. "말이 많으면 요리가 망친다"고 하셨죠.
+**Samuel** : 요리하기 전에 듣는 법을 가르쳤어요. "말이 많으면 요리를 망친다"고 하셨죠.
 
 **Clément** : 현명한 철학이군요. 다른 직업에도 통합니다.
 
@@ -424,7 +424,7 @@
 
 **Clément** : 저로서는 아주 좋습니다. 당신의 하루하루만 묻겠습니다.
 
-**Samuel** : 제 하루는 단순해요. 여섯 시 아침, 열두 시 점심, 열아홉 시 저녁.
+**Samuel** : 제 하루는 단순해요. 일곱 시경 아침, 열두 시 점심, 열아홉 시 저녁.
 
 **Clément** : 바로 제가 관심 있는 부분입니다. 시계처럼 정해진 하루요.
 
@@ -462,9 +462,9 @@
 
 ### 장면 5. Le premier repère — 니알리 길 카페, 12시 50분
 
-**Clément** : 항해 첫날로 돌아가죠. 그날 아침 무엇을 하고 계셨습니까?
+**Clément** : 항해 중 잘 기억나는 날을 하나 고르세요. 그날 아침 무엇을 하고 계셨습니까?
 
-**Samuel** : 열일곱 명 아침이었어요. 빵, 달걀, 차. 일곱 시 십 분에 배식했습니다.
+**Samuel** : 열두째 날이요. 열일곱 명 아침이었어요. 빵, 달걀, 차. 일곱 시 십 분에 배식했습니다.
 
 **Clément** : 아침 식사 후에는요?
 
@@ -530,7 +530,7 @@
 
 **Samuel** : 괜찮으세요? 요리사에게는 비싸게 느껴져요.
 
-**Clément** : 아직 모르겠지만, 당신이 주시는 것이 더 값지죠.
+**Clément** : 제가 대접하는 겁니다. 당신이 주시는 것이 훨씬 더 값지니까요.
 
 **Samuel** : 사람들은 늘 그렇게 말하고 돈을 안 내고 떠나죠.
 
@@ -542,7 +542,7 @@
 
 **Samuel** : 안 오르면 제가 말했다는 걸 알 겁니다. 오르면 제가 술 마시러 갔다고 생각하겠죠.
 
-**Clément** : 요리사다운 추론이군요. 약한 불의 느린 조리 같은.
+**Clément** : 요리사다운 추론이군요. 요리는 너무 일찍도, 너무 늦게도 꺼내지 않으니까요.
 
 **Samuel** : 우리 쪽 옛 속담이 있어요. "너무 말하는 이는 데이고, 너무 침묵하는 이는 남을 태운다."
 
@@ -582,7 +582,7 @@
 
 **Clément** : 듣겠습니다. 필요한 만큼 시간을 쓰세요.
 
-**Samuel** : 마지막 아침, 마른 옷의 남자 하나가 주방 앞에서 선장에게 말했습니다. 저는 감자를 깎고 있었고요.
+**Samuel** : 오늘 아침 제가 내리기 전에, 마른 옷의 남자 하나가 주방 앞에서 선장에게 말했습니다. 저는 감자를 깎고 있었고요.
 
 **Clément** : 어떤 언어로 말했습니까?
 
@@ -596,11 +596,11 @@
 
 **Samuel** : 이렇게만 말했어요. "내 배에서는 안 돼." 남자는 "그럼 육지에서"라고 답했죠.
 
-**Clément** : 그 아침으로부터 사흘이면 오늘이 며칠째입니까?
+**Clément** : 오늘 아침부터 사흘이군요. 항해 일수로 오늘은 며칠째입니까?
 
-**Samuel** : 항해는 십육 일이었고 오늘이 십팔 일째예요. 접시 수로 세었습니다.
+**Samuel** : 오늘이 지부티 출항 후 십팔 일째예요. 접시 수로 세었습니다.
 
-**Clément** : 정확한 셈을 주셨군요. 아무리 감사해도 모자랍니다.
+**Clément** : 십팔 일에 사흘을 더하면 이십일 일째군요. 정확한 셈을 주셨습니다. 아무리 감사해도 모자랍니다.
 
 **Samuel** : 감사하지 마세요. 모래시계가 뒤집히지 않게만 해 주세요.
 

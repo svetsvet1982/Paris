@@ -5,7 +5,7 @@
 @skill: 자금 흐름 읽기
 @daily: 은행 창구
 @level: A2~B1
-@summary: 들로름의 회사로 들어온 돈이 룩셈부르크 자매 회사를 거쳐 우라늄 개발 회사 오렐리스로 흘러간다. 클레망은 금액, 날짜, 계좌 명목, 국가를 표로 읽는 법을 쓰며 반도체와 우라늄이 한 줄이라는 것을 확인한다. 아우브리는 니아메 출장을 승인한다.
+@summary: 들로름의 회사로 들어온 돈이 룩셈부르크 자매 회사를 거쳐 우라늄 개발 회사 오렐리스로 흘러간다. 클레망은 금액, 날짜, 계좌 명목, 국가를 표로 읽는 법을 쓰며 반도체와 우라늄이 한 줄이라는 것을 확인한다. 오브리는 니아메 출장을 승인한다.
 
 ## 1. Une semaine sans rien — 사무실, 아침 9시
 Garnier: Rapport d'observation, semaine un. Je te résume. || 감시 보고, 1주차. 요약해 줄게.
@@ -26,7 +26,7 @@ Garnier: Au deuxième sous-sol, avec le café qui ne vaut rien. || 지하 2층. 
 
 ## 2. Au guichet — 은행 지점, 오전 11시
 La conseillère: Bonjour monsieur. Que puis-je faire pour vous ? || 안녕하세요. 무엇을 도와드릴까요?
-Clément: Bonjour. J'ai un déplacement à l'étranger la semaine prochaine. Je voudrais des francs CFA. || 안녕하세요. 다음 주에 해외 출장이 있습니다. 세파프랑이 필요합니다.
+Clément: Bonjour. J'ai peut-être un déplacement à l'étranger la semaine prochaine. Je voudrais des francs CFA. || 안녕하세요. 다음 주에 해외 출장이 있을지도 모릅니다. 세파프랑이 필요합니다.
 La conseillère: Pour quelle somme ? Nous devons déclarer au-delà d'un certain montant. || 얼마나요? 일정 금액을 넘으면 신고해야 합니다.
 Clément: Environ cinq cents euros. Pas davantage. || 500유로쯤입니다. 그 이상은 아니에요.
 La conseillère: Cinq cents euros, c'est tout à fait possible. Vous avez une pièce d'identité ? || 500유로면 전혀 문제없습니다. 신분증 있으세요?
@@ -54,11 +54,11 @@ Clément: Regardons ce que fait la société de Delorme. || 들로름의 회사�
 L'analyste: Elle reçoit, en trois fois, un million deux cent mille euros. || 세 번에 걸쳐 120만 유로를 받습니다.
 Clément: De qui ? || 누구에게서요?
 L'analyste: D'une société enregistrée à Chypre. Libellé : « fourniture de composants ». || 키프로스에 등록된 회사요. 적요는 "부품 공급"입니다.
-Clément: Pour des composants que le laboratoire n'a jamais commandés. || 연구소가 한 번도 주문한 적 없는 부품에 대해서요.
+Clément: Pour des composants dont je n'ai vu aucun bon de livraison. || 납품서를 한 장도 본 적 없는 부품에 대해서요.
 L'analyste: Je note la remarque, mais je ne la mets pas dans le rapport. || 말씀은 적어 두지만 보고서에는 넣지 않겠습니다.
 
 ## 4. La première étape — 지하 2층 열람실, 오후 1시 반
-L'analyste: Maintenant, la sortie. Dans les quarante-huit heures, Delorme verse tout à sa société sœur. || 이제 출금입니다. 48시간 안에 들로름이 전액을 자매 회사로 보냅니다.
+L'analyste: Maintenant, la sortie. Dans les quarante-huit heures, Delorme verse presque tout à sa société sœur. || 이제 출금입니다. 48시간 안에 들로름이 거의 전부를 자매 회사로 보냅니다.
 Clément: Au Luxembourg ? || 룩셈부르크로요?
 L'analyste: Oui. Libellé : « prestations de conseil ». Montant exact : un million cent mille euros. || 네. 적요는 "자문 용역". 정확한 금액은 110만 유로입니다.
 Clément: Il manque cent mille euros. || 10만 유로가 모자라네요.
@@ -84,8 +84,8 @@ L'analyste: Un petit virement en dollars, trente mille, de la société d'Orelys
 Clément: Un cabinet de quoi ? || 무슨 사무소입니까?
 L'analyste: « Conseil et médiation ». Je n'ai pas le nom du dirigeant, seulement l'adresse. || "자문 및 중개". 대표 이름은 모르고 주소만 있습니다.
 Clément: Donnez-moi l'adresse, ce sera mon fil conducteur. || 주소를 주세요. 그게 제 실마리가 될 겁니다.
-L'analyste: Rue des Banques, troisième étage. Ça ne s'invente pas. || 방크 거리 3층입니다. 지어낼 수 없는 이름이죠.
-Clément: Je l'invente peut-être, mais je le vérifierai. || 어쩌면 지어낸 걸 수도 있지만, 확인은 해 보겠습니다.
+L'analyste: Rue des Banques, troisième étage, porte de droite. || 방크 거리 3층, 오른쪽 문입니다.
+Clément: Une adresse précise vaut mieux qu'un nom : je la vérifierai. || 정확한 주소가 이름보다 낫죠. 확인해 보겠습니다.
 L'analyste: Faites. Je vous envoie une version propre ce soir. || 그러세요. 오늘 밤 깔끔한 버전을 보내 드리겠습니다.
 
 ## 6. Un doute — 사무실 복도, 오후 4시
@@ -186,12 +186,12 @@ honoraires de conseil | B1 | 자문 수수료 | 장면 3
 verser à | B1 | ~에게 지급하다·송금하다 | 장면 4
 société sœur | B1 | 자매 회사 | 장면 4
 une commission de dix pour cent | B1 | 10퍼센트 수수료 | 장면 4
-les titres d'un tableau : date, montant, source | B1 | 표의 열 이름 | 장면 5
+perdre le fil | B1 | 맥락을 잃다 | 장면 5
 Un tableau sans source, c'est un roman | B2 | 출처 없는 표는 소설이다 | 장면 5
 le fil conducteur | B2 | 실마리, 일관된 맥락 | 장면 5
 un café allongé | A2 | 길게 뽑은 커피 (롱 블랙) | 장면 6
 penser à voix haute | B1 | 소리 내어 생각하다 | 장면 7
 les points de recoupement | B2 | 교차 확인되는 지점 | 장면 7
-un schéma de financement | B1 | 자금 조달 구조 | 장면 7·9
+un schéma de financement | B1 | 자금 조달 구조 | 장면 7
 le dernier maillon | B2 | 마지막 고리 | 장면 9
 sous couverture | B1 | 위장 신분으로 | 장면 9

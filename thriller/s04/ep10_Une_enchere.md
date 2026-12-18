@@ -30,7 +30,7 @@
 
 **Odile** : Aujourd'hui, nous sommes des spectateurs payés pour avoir l'air indifférents.
 
-*(Une hôtesse leur remet à chacun une raquette portant un numéro.)*
+*(Une hôtesse leur remet à chacun une palette portant un numéro.)*
 
 **L'hôtesse** : Voici vos numéros d'enchérisseur. Vous avez rempli le formulaire d'inscription ?
 
@@ -114,7 +114,7 @@
 
 **Clément** : Pourquoi dit-il « je vois dix mille » alors que personne n'a bougé ?
 
-**Odile** : Il a pris une enchère sur le chandelier. Il invente des offres, mais seulement jusqu'au prix de réserve.
+**Odile** : Il prend des enchères fictives. Il invente des offres, mais seulement jusqu'au prix de réserve.
 
 **Clément** : C'est légal ?
 
@@ -168,7 +168,7 @@
 
 ### 장면 6. Le marteau — 경매장 홀, 이어서
 
-**Le commissaire** : Deux cent cinquante mille, dans la salle. Je vous écoute, madame.
+**Le commissaire** : Deux cent cinquante mille, dans la salle. Je vous écoute, monsieur.
 
 **Clément** : Le courtier a levé la main, mais il n'a même pas regardé le lot.
 
@@ -248,11 +248,11 @@
 
 **Clément** : Vous en avez vu qui revenaient souvent ?
 
-**Le serveur** : Un monsieur en gris, oui. Il s'est assis là, pendant la vente. Il est parti à quatre heures.
+**Le serveur** : Un monsieur en gris, oui. Il est arrivé juste après la vente et s'est assis là. Il est reparti à quatre heures vingt.
 
-**Clément** : Pendant la vente ? Il n'était donc pas dans le salon ?
+**Clément** : Juste après le coup de marteau ? Il avait donc hâte de rendre compte à quelqu'un.
 
-**Le serveur** : Je ne sais pas. Il téléphonait beaucoup, c'est tout ce que j'ai remarqué.
+**Le serveur** : Je ne sais pas. Il téléphonait sans arrêt, c'est tout ce que j'ai remarqué.
 
 *(Clément laisse une pièce de deux euros sur la soucoupe.)*
 
@@ -271,8 +271,6 @@
 *(Quatrième : la ligne numéro six répond toujours à ce signal, mais jamais en même temps.)*
 
 *(Il referme le carnet et le glisse dans sa poche intérieure. Le téléphone vibre.)*
-
-*(Il note aussi, pour lui seul, que la ligne six répond toujours après l'autre.)*
 
 **Aubry** : Dites-moi que vous avez vu quelque chose.
 
@@ -310,7 +308,7 @@
 
 *(On frappe à la porte. Une voisine tient un saladier.)*
 
-**La voisine** : Bonsoir, monsieur Marchal. Je fais trop de ratatouille, j'en ai pensé à vous.
+**La voisine** : Bonsoir, monsieur Marchal. Je fais trop de ratatouille, j'ai pensé à vous.
 
 **Clément** : C'est très aimable, madame. Je vous rends le saladier demain.
 
@@ -350,7 +348,7 @@
 | 4 | enchérisseur | B2 | 입찰자 | 장면 1 |
 | 5 | enchères par téléphone | B2 | 전화 입찰 | 장면 3 |
 | 6 | fait monter les prix | B1 | 가격을 올리다 | 장면 3 |
-| 7 | une enchère sur le chandelier | C1 | 가공 입찰(경매사가 허공에서 받는 입찰) | 장면 4 |
+| 7 | enchères fictives | B2 | 가공 입찰(경매사가 허공에서 받는 입찰) | 장면 4 |
 | 8 | adjugé | B2 | 낙찰되었습니다 | 장면 4 |
 | 9 | du moment qu' | B2 | ~하는 한, ~라면 | 장면 4 |
 | 10 | qui dit mieux | B2 | 더 높은 값 부르실 분 | 장면 5 |
@@ -459,13 +457,13 @@
 
 **Clément** : 경매사가 시작합니다. 말이 빠르군요.
 
-**Odile** : 그래야죠. 침묵 1초마다 경매사 측은 돈을 잃어요.
+**Odile** : 그래야죠. 침묵 1초마다 경매 회사는 돈을 잃어요.
 
 **Le commissaire** : 신사 숙녀 여러분, 39번 로트, 청동 조각으로 다시 시작하겠습니다.
 
 **Clément** : 아무도 움직이지 않았는데 왜 "만 유로 받았습니다"라고 하죠?
 
-**Odile** : 샹들리에 입찰을 받은 겁니다. 최저 낙찰가까지는 있지도 않은 입찰을 만들어 내죠.
+**Odile** : 가공의 입찰을 받는 거예요. 최저 낙찰가까지는 있지도 않은 입찰을 만들어 내죠.
 
 **Clément** : 합법입니까?
 
@@ -479,7 +477,7 @@
 
 **Clément** : 눈 깜박임까지요?
 
-**Odile** : 그것도요. 틀리면 그의 경매사가 책임집니다.
+**Odile** : 그것도요. 틀리면 경매 회사가 책임집니다.
 
 **Le commissaire** : 낙찰, 2만 2천 유로, 장내 입찰자에게!
 
@@ -519,7 +517,7 @@
 
 ### 장면 6. Le marteau — 경매장 홀, 이어서
 
-**Le commissaire** : 25만, 장내. 말씀하세요, 부인.
+**Le commissaire** : 25만, 장내. 말씀하세요, 선생님.
 
 **Clément** : 중개인이 손을 들었는데 작품은 쳐다보지도 않았습니다.
 
@@ -599,9 +597,9 @@
 
 **Clément** : 자주 오는 분들도 보셨나요?
 
-**Le serveur** : 회색 정장 신사가 있었죠. 경매 중에 저기 앉았다가 4시에 나갔어요.
+**Le serveur** : 회색 정장 신사가 있었죠. 경매 끝나자마자 와서 저기 앉았다가 4시 20분에 나갔어요.
 
-**Clément** : 경매 중에요? 그럼 홀 안에 없었다는 건가요?
+**Clément** : 망치 소리 직후에요? 그럼 누군가에게 보고하려고 서둘렀나 보군요.
 
 **Le serveur** : 모르겠어요. 전화를 많이 했다는 것만 눈에 띄었죠.
 
@@ -622,8 +620,6 @@
 *(넷째, 6번 회선은 항상 그 신호에 응답하되 절대 동시에는 아니다.)*
 
 *(그는 수첩을 닫고 안주머니에 넣는다. 전화가 진동한다.)*
-
-*(그는 6번 회선이 늘 상대 뒤에 응답한다는 점도 속으로만 적어 둔다.)*
 
 **Aubry** : 뭔가 봤다고 말해 줘요.
 

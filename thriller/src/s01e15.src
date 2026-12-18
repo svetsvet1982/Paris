@@ -41,7 +41,7 @@ Clément: Un peu. Je déteste laisser une chose inachevée. || 조금. 일을 �
 ## 3. Le tiroir — 지하 보관실, 오전 10시
 L'agent de la salle: Bonjour, monsieur Laporte. Votre autorisation est signée. || 안녕하십니까, 라포르트 씨. 허가서에 서명이 되어 있습니다.
 Clément: Merci. Je viens consulter le tiroir sept, scellé deux cent quatorze. || 감사합니다. 7번 서랍, 봉인 214호를 열람하러 왔습니다.
-L'agent de la salle: Je vous accompagne. Votre clef, s'il vous plaît. || 안내해 드리겠습니다. 열쇠를 주십시오.
+L'agent de la salle: Je vous accompagne. Vous avez votre clef ? || 안내해 드리겠습니다. 열쇠는 가지고 계십니까?
 > Ils traversent un couloir sombre. L'agent ouvre une grille, puis une porte métallique. || 둘은 어두운 복도를 지난다. 요원이 철창을, 이어서 금속 문을 연다.
 Clément: Il faut un badge pour chaque porte ? || 문마다 출입증이 필요합니까?
 L'agent de la salle: Un seul suffit. Voici la rangée. Le sept est en bas, à gauche. || 이 줄입니다. 7번은 아래 왼쪽입니다.
@@ -85,7 +85,7 @@ L'agent de la salle: « Mardi, dix-huit heures vingt. Aubry, contrôle de la dir
 Clément: Contrôle de la direction. C'est une visite habituelle ? || 국장 점검이라. 통상적인 방문입니까?
 L'agent de la salle: Une ou deux fois par an. Elle ne touche jamais aux tiroirs eux-mêmes. || 일 년에 한두 번입니다. 서랍 자체는 절대 만지지 않으십니다.
 Clément: Et ensuite ? Il y a combien de lignes depuis le dépôt ? || 그다음은요? 입고 이후 몇 줄이 있습니까?
-L'agent de la salle: Quatre en tout. La troisième : « Mercredi, dix-neuf heures douze. Laporte, contrôle de présence. » || 모두 네 줄입니다. 세 번째 줄은 이렇습니다. "수요일 19시 12분. 라포르트, 존재 확인."
+L'agent de la salle: Quatre en tout. La troisième : « Mercredi, dix-neuf heures. Laporte, contrôle de présence. » || 모두 네 줄입니다. 세 번째 줄은 이렇습니다. "수요일 19시. 라포르트, 존재 확인."
 Clément: C'est moi, le soir de la mort de monsieur Vaillant. Et la dernière ? || 바이양 씨가 사망한 날 저녁의 저예요. 마지막 줄은요?
 L'agent de la salle: Ici. Jeudi, dix-neuf heures cinquante. || 여기 있습니다. 목요일 19시 50분.
 
@@ -117,7 +117,7 @@ L'agent de la salle: La directrice, trente minutes. Monsieur Garnier, quarante. 
 Clément: Une inspection de trente minutes, c'est long, non ? || 30분짜리 점검이면 긴 편이죠, 아닙니까?
 L'agent de la salle: Pas forcément. Et un inventaire de quarante minutes passe inaperçu. || 꼭 그렇진 않습니다. 40분짜리 재고 조사는 눈에 띄지 않고요.
 Clément: Un registre ne dit pas qui est coupable. Il dit qui était présent. || 대장은 누가 범인인지 말해 주지 않습니다. 누가 있었는지만 말해 주죠.
-L'agent de la salle: Il n'est pas récrit, monsieur. Trois écritures, des dates qui se suivent. || 다시 쓰이지는 않았습니다. 필체는 셋이고 날짜는 이어집니다.
+L'agent de la salle: Il n'a pas été réécrit, monsieur. Trois écritures, des dates qui se suivent. || 다시 쓰이지는 않았습니다. 필체는 셋이고 날짜는 이어집니다.
 Clément: Alors le problème n'est pas dans le registre. Il est dans les noms. || 그럼 문제는 대장에 있지 않군요. 이름들에 있습니다.
 L'agent de la salle: Je signe ici ? Et vous, juste en dessous. || 여기에 제가 서명합니까? 당신은 바로 아래에 해 주십시오.
 Clément: Donnez-moi votre stylo. Merci pour votre sérieux. || 펜을 주십시오. 성실하게 일해 주셔서 감사합니다.
@@ -134,8 +134,8 @@ Clément: Les tiroirs sont en ordre. Le registre aussi. || 서랍은 정돈돼 �
 Garnier: Tant mieux. Moi, jeudi, j'ai passé quarante minutes là-bas à faire l'inventaire. Quel ennui ! || 다행이네. 나는 목요일에 거기서 40분 동안 재고 조사를 했어. 얼마나 지루하던지!
 Clément: Tu as vu le tiroir sept ? || 7번 서랍은 봤어?
 Garnier: Je regarde les numéros, pas les tiroirs. Le tien était fermé, comme les autres. || 번호만 보지 서랍은 안 봐. 네 것도 다른 것들처럼 닫혀 있었어.
-Clément: Je vois. || 그렇구나.
-Garnier: Tu as une drôle de voix. Tu veux que je t'accompagne à la cantine ? || 목소리가 이상한데. 구내식당까지 같이 갈까?
+Clément: Fermé. Et personne d'autre dans le secteur ? || 닫혀 있었다고. 구역에 다른 사람은 없었고?
+Garnier: Personne. Tu as une drôle de voix. Tu veux que je t'accompagne à la cantine ? || 아무도. 목소리가 이상한데. 구내식당까지 같이 갈까?
 Clément: Non, merci. Je vais prendre l'air. || 아니, 고마워. 바람 좀 쐬고 올게.
 
 ## 9. Chez la directrice — 오브리 국장실, 오후 5시
@@ -147,7 +147,7 @@ Aubry: Deux fois par an. Pourquoi ? || 일 년에 두 번입니다. 왜요?
 Clément: Pour comprendre la procédure. Votre dernier contrôle, c'était récemment ? || 절차를 이해하려고요. 가장 최근 점검은 최근이었습니까?
 Aubry: Mardi dernier. Rien à signaler. Où voulez-vous en venir ? || 지난 화요일입니다. 특이 사항은 없었습니다. 무슨 말씀이 하고 싶은 겁니까?
 > Clément la regarde. Elle ne détourne pas les yeux, mais elle ne cligne pas. || 클레망은 그녀를 바라본다. 그녀는 눈을 피하지 않지만 깜박이지도 않는다.
-Clément: À rien, madame. Je me demandais si les tiroirs étaient bien surveillés. || 아무 것도 없습니다, 국장님. 서랍들이 잘 관리되는지 궁금했을 뿐입니다.
+Clément: À rien, madame. Je me demandais si les tiroirs étaient bien surveillés. || 아무것도 없습니다, 국장님. 서랍들이 잘 관리되는지 궁금했을 뿐입니다.
 Aubry: Ils le sont. Vous avez quelque chose à me dire, Clément ? || 그렇습니다. 나에게 할 말이 있습니까, 클레망?
 > Le silence s'installe. Clément pense à Vaillant : « Pas ici. Pas encore. » || 침묵이 자리 잡는다. 클레망은 바이양의 말을 떠올린다. "여기서는 안 됩니다. 아직은요."
 Clément: Non, madame. Rien pour l'instant. || 아닙니다, 국장님. 지금은 없습니다.
@@ -159,11 +159,11 @@ Aubry: Bonsoir, Clément. Mangez quelque chose de chaud, vous êtes pâle. || �
 > Clément fait cuire des pâtes dans une casserole. Son téléphone sonne. || 클레망이 냄비에 파스타를 삶는다. 전화가 울린다.
 Hélène: Clément, c'est Hélène. Je te dérange pendant le dîner ? || 클레망, 나 엘렌이야. 저녁 먹는 중에 방해돼?
 Clément: Pas du tout. Je fais cuire des pâtes. Un dîner de célibataire. || 전혀. 파스타를 삶는 중이야. 독신자의 저녁이지.
-Hélène: Tu avais promis un déjeuner à ton retour de Bruxelles. Tu te souviens ? || 브뤼셀에서 돌아오면 점심 사 준다고 했잖아. 기억나?
+Hélène: Notre déjeuner n'a toujours pas eu lieu. Tu te souviens ? || 우리 점심 약속, 아직도 못 했잖아. 기억나?
 Clément: Je m'en souviens. Je suis désolé, j'ai eu une semaine difficile. || 기억해. 미안, 힘든 한 주였어.
 Hélène: Quelqu'un est mort, c'est ça ? Tu as la voix de quelqu'un qui revient d'un enterrement. || 누가 죽었구나, 그렇지? 장례식에서 돌아온 사람 목소리야.
 Clément: Un homme que je connaissais à peine. Je te raconterai un jour. || 거의 몰랐던 분이야. 언젠가 얘기해 줄게.
-Hélène: On se retrouve jeudi, alors ? Même restaurant que d'habitude. || 그럼 목요일에 볼까? 늘 가던 식당에서.
+Hélène: On se retrouve jeudi, alors ? Je choisis, tu réserves. || 그럼 목요일에 볼까? 내가 고르고 네가 예약하는 거야.
 Clément: Jeudi, d'accord. Merci d'avoir appelé, Hélène. || 목요일, 좋아. 전화해 줘서 고마워, 엘렌.
 Hélène: Mange quelque chose de bon. Pas seulement des pâtes ! || 맛있는 거 먹어. 파스타만 말고!
 Clément: Promis. J'ajoute du fromage. || 약속할게. 치즈를 곁들일게.

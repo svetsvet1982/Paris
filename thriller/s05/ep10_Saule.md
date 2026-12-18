@@ -68,11 +68,11 @@
 
 **Clément** : Alors j'accepte, avec plaisir. À quelle heure ?
 
-**Salles** : Vingt heures. Le septième étage, sans ascenseur en panne, rassurez-vous.
+**Salles** : Vingt heures. Septième étage, mais l'ascenseur marche, rassurez-vous.
 
 **Clément** : J'apporterai quelque chose. Du vin ?
 
-**Salles** : Surtout pas de rouge. Mon médecin m'a mis au régime d'eau gazeuse.
+**Salles** : Surtout pas de vin. Mon médecin m'a mis à l'eau gazeuse.
 
 **Clément** : Alors des fleurs, peut-être.
 
@@ -102,7 +102,7 @@
 
 **La fleuriste** : Quarante-deux euros, monsieur.
 
-**Clément** : Voici. Pourriez-vous me faire un paquet, qu'il ne se voie pas de loin ?
+**Clément** : Voici. Pourriez-vous l'emballer de façon discrète ?
 
 **La fleuriste** : Vous préférez la discrétion ? Je vous mets du papier brun.
 
@@ -170,11 +170,11 @@
 
 **Clément** : Ah bon ? Je ne m'en étais pas rendu compte.
 
-**Salles** : Les gens de notre maison mangent vite. Moi, depuis Claire, je mange lentement.
+**Salles** : Les gens de notre maison mangent vite. Moi, depuis qu'elle est partie, je mange lentement.
 
 **Clément** : Pour que le repas dure ?
 
-**Salles** : Pour que la soirée dure, surtout. Les soirées sont longues.
+**Salles** : Pour que la soirée passe, surtout. Les soirées sont longues.
 
 ### 장면 6. Le couvert de trop — 거실, 밤 아홉 시 반
 
@@ -210,17 +210,17 @@
 
 ### 장면 7. La sonnerie de vingt-deux heures — 거실, 밤 열 시
 
-*(Le téléphone sonne sur le buffet. Salles regarde l'écran, puis hésite.)*
+*(Sur le buffet, l'écran du téléphone affiche vingt-deux heures. Salles le prend, puis hésite.)*
 
-**Salles** : Excusez-moi, je dois répondre. Un instant.
+**Salles** : Excusez-moi, je dois passer un coup de fil. Un instant.
 
 **Clément** : Je vous en prie. Je débarrasse la table, si vous permettez.
 
 **Salles** : Non, laissez... Bon, comme vous voulez. Je reviens tout de suite.
 
-*(Salles passe dans la chambre et ferme la porte à moitié. Clément entend une voix de femme, enregistrée, très douce.)*
+**Clément** : Prenez votre temps. Je ne bouge pas d'ici.
 
-**Clément** : Je ne devrais pas écouter. Je ne devrais surtout pas comprendre. Ce n'est pas un contact. C'est un répondeur.
+*(Salles passe dans la chambre et ferme la porte à moitié. Clément entend à travers la porte une voix de femme, enregistrée, très douce. Il ne devrait pas écouter, ni surtout comprendre : ce n'est pas un contact.)*
 
 *(La voix répète : « Bonsoir, vous êtes bien chez Claire et Bruno. Laissez-nous un message. »)*
 
@@ -234,7 +234,7 @@
 
 **Clément** : Ce numéro, c'est...
 
-**Salles** : C'est son ancien portable. Je paie l'abonnement pour garder sa voix.
+**Salles** : C'est son ancien portable, avec son répondeur. Je paie l'abonnement pour garder sa voix.
 
 ### 장면 8. Les huit cents euros — 거실, 밤 열 시 반
 
@@ -266,7 +266,7 @@
 
 **Clément** : Non. Je ne le ferai pas.
 
-**Salles** : Merci. La confiance est la seule chose qui me reste de plus que l'argent.
+**Salles** : Merci. La confiance est la seule chose qui me reste, et elle vaut plus que l'argent.
 
 ### 장면 9. Une question en retour — 현관, 밤 열한 시
 
@@ -284,9 +284,9 @@
 
 **Salles** : Que vous étiez poli, ponctuel, et que je ne vous avais jamais invité.
 
-**Clément** : Alors vous avez menti pour moi.
+**Clément** : Alors c'était exact, la semaine dernière.
 
-**Salles** : Je ne mens pas. J'ai simplement anticipé le vendredi.
+**Salles** : Oui. Mais s'il revient, je ne sais pas ce que je répondrai.
 
 **Clément** : Je vous dois une explication.
 
@@ -358,7 +358,7 @@
 | 14 | un geste fidèle | B2 | 충실한 몸짓 | 장면 6 |
 | 15 | un suspect | B1 | 용의자 | 장면 10 |
 | 16 | en payer le prix | B1 | 대가를 치르다 | 장면 10 |
-| 17 | anticiper | B2 | 앞당기다, 미리 예상하다 | 장면 9 |
+| 17 | faire regretter | B1 | 후회하게 만들다 | 장면 9 |
 | 18 | je ne le ferai pas | A2 | 그러지 않겠습니다 | 장면 8 |
 
 ---
@@ -389,7 +389,7 @@
 
 **Morisse** : 그 사람 눈을 보고 왜 그렇게 했는지 설명할 수 있겠나?
 
-**Clément** : 셋째 질문의 답이 아니라면요?
+**Clément** : 셋째 질문의 답이 '아니오'라면요?
 
 **Morisse** : 그럼 이미 선을 넘은 거야. 아무도 보지 않더라도.
 
@@ -419,11 +419,11 @@
 
 **Clément** : 그럼 기꺼이 받아들이겠습니다. 몇 시에 갈까요?
 
-**Salles** : 여덟 시요. 칠 층인데 엘리베이터는 고장 나지 않았으니 걱정 마세요.
+**Salles** : 여덟 시요. 칠 층이지만 엘리베이터는 작동하니 걱정 마세요.
 
 **Clément** : 뭘 좀 가져가겠습니다. 와인이 좋을까요?
 
-**Salles** : 빨간 건 절대 안 됩니다. 의사가 제게 탄산수 식이를 시켰거든요.
+**Salles** : 와인은 절대 안 됩니다. 의사가 탄산수만 마시라고 하더군요.
 
 **Clément** : 그럼 꽃으로 할까요.
 
@@ -453,7 +453,7 @@
 
 **La fleuriste** : 사십이 유로입니다.
 
-**Clément** : 여기 있습니다. 멀리서는 눈에 안 띄게 포장해 주실 수 있나요?
+**Clément** : 여기 있습니다. 눈에 띄지 않게 포장해 주실 수 있나요?
 
 **La fleuriste** : 조용한 게 좋으시군요. 갈색 종이로 싸 드릴게요.
 
@@ -521,11 +521,11 @@
 
 **Clément** : 그런가요? 저는 몰랐어요.
 
-**Salles** : 우리 사람들은 빨리 먹죠. 저는 클레르가 떠난 뒤로 천천히 먹어요.
+**Salles** : 우리 사람들은 빨리 먹죠. 저는 아내가 떠난 뒤로 천천히 먹어요.
 
 **Clément** : 식사가 길어지게요?
 
-**Salles** : 저녁이 길어지게요, 사실은. 저녁이 길거든요.
+**Salles** : 저녁이 흘러가게요, 사실은. 저녁은 기니까요.
 
 ### 장면 6. Le couvert de trop — 거실, 밤 아홉 시 반
 
@@ -561,17 +561,17 @@
 
 ### 장면 7. La sonnerie de vingt-deux heures — 거실, 밤 열 시
 
-*(찬장 위 전화기가 울린다. 살은 화면을 보고 머뭇거린다.)*
+*(찬장 위 전화기 화면에 열 시가 뜬다. 살은 전화기를 집어 들고 머뭇거린다.)*
 
-**Salles** : 실례합니다, 받아야 해서요. 잠깐만요.
+**Salles** : 실례합니다, 전화를 한 통 걸어야 해서요. 잠깐만요.
 
 **Clément** : 그러세요. 괜찮으시면 제가 식탁을 치우겠습니다.
 
 **Salles** : 아니, 그냥 두세요... 그럼 뜻대로 하시죠. 곧 오겠습니다.
 
-*(살은 침실로 들어가 문을 반쯤 닫는다. 클레망은 부드러운 여성의 녹음된 목소리를 듣는다.)*
+**Clément** : 천천히 하세요. 여기서 꼼짝 않겠습니다.
 
-**Clément** : 들으면 안 돼. 이해하려 해서는 더더욱 안 되고. 접선 상대가 아니야. 자동응답기야.
+*(살은 침실로 들어가 문을 반쯤 닫는다. 클레망은 문 너머로 부드러운 여성의 녹음된 목소리를 듣는다. 들어서도, 이해해서도 안 된다. 이건 접선 상대가 아니다.)*
 
 *(목소리가 되풀이한다. "안녕하세요, 클레르와 브뤼노의 집입니다. 메시지를 남겨 주세요.")*
 
@@ -585,7 +585,7 @@
 
 **Clément** : 그 번호는...
 
-**Salles** : 아내의 옛 휴대폰입니다. 목소리를 간직하려고 요금을 계속 내고 있어요.
+**Salles** : 아내의 옛 휴대폰이에요, 자동응답기가 아직 살아 있죠. 목소리를 간직하려고 요금을 계속 내고 있습니다.
 
 ### 장면 8. Les huit cents euros — 거실, 밤 열 시 반
 
@@ -617,7 +617,7 @@
 
 **Clément** : 아니요. 그러지 않겠습니다.
 
-**Salles** : 고맙습니다. 믿음은 제게 남은 것 중 돈보다 값진 유일한 것이에요.
+**Salles** : 고맙습니다. 믿음이 제게 남은 유일한 것이고, 그건 돈보다 값지니까요.
 
 ### 장면 9. Une question en retour — 현관, 밤 열한 시
 
@@ -635,9 +635,9 @@
 
 **Salles** : 예의 바르고 시간을 잘 지킨다고, 그리고 초대한 적은 없다고 했죠.
 
-**Clément** : 저를 위해 거짓말을 해 주셨군요.
+**Clément** : 그럼 지난주에는 사실이었네요.
 
-**Salles** : 거짓말은 아닙니다. 금요일을 앞당겨 말했을 뿐이에요.
+**Salles** : 네. 하지만 그가 다시 오면 뭐라고 답할지 모르겠습니다.
 
 **Clément** : 설명을 드려야겠네요.
 

@@ -5,7 +5,7 @@
 @skill: 계좌 연결
 @daily: 집 청소
 @level: A2~B1
-@summary: 일요일 아침 집을 치우던 클레망은 서류 더미에서 두 개의 자금 흐름을 다시 떠올린다. 월요일, 분석관 Camille Roux와 함께 반도체 대금과 우라늄 지불금을 추적해 둘이 같은 역외 계좌에 모인다는 사실을 확인한다. 연결의 근거와 한계를 구분해 Aubry에게 보고한다.
+@summary: 일요일 아침 집을 치우던 클레망은 서류 더미에서 두 개의 자금 흐름을 다시 떠올린다. 월요일, 분석관 Camille Faure와 함께 반도체 대금과 우라늄 지불금을 추적해 둘이 같은 역외 계좌에 모인다는 사실을 확인한다. 연결의 근거와 한계를 구분해 Aubry에게 보고한다.
 
 ## 1. Le ménage du dimanche — 파리, 클레망의 아파트, 일요일 아침
 > Clément ouvre les fenêtres, remplit un seau d'eau et attrape un balai. || 클레망은 창문을 열고 양동이에 물을 채운 뒤 빗자루를 잡는다.
@@ -20,7 +20,7 @@ Clément: Je vais travailler plus doucement, je vous le promets. || 더 조용�
 Voisine: Merci. Vous avez de la chance d'avoir du temps libre. || 고마워요. 쉬는 시간이 있다니 운이 좋으시네요.
 Clément: Très peu, croyez-moi. Cette semaine a été longue. || 정말 얼마 안 돼요. 이번 주는 길었어요.
 Voisine: Vous voyagez beaucoup, je crois. Vous n'êtes jamais là. || 여행을 많이 다니시는 것 같던데요. 늘 안 계시고요.
-Clément: Pour le travail, oui. Je suis revenu d'Afrique la semaine dernière. || 일 때문에요, 네. 지난주에 아프리카에서 돌아왔어요.
+Clément: Pour le travail, oui. Je suis rentré de voyage la semaine dernière. || 일 때문에요, 네. 지난주에 여행에서 돌아왔어요.
 Voisine: Alors reposez-vous. Et jetez ces journaux, ça sent le papier vieux. || 그럼 쉬세요. 그리고 이 신문들은 버리세요, 오래된 종이 냄새가 나요.
 Clément: Vous avez raison. Je les descends tout à l'heure. || 맞아요. 이따가 내려다 놓겠습니다.
 Voisine: Bon dimanche, monsieur Laporte. || 좋은 일요일 보내세요, 라포르트 씨.
@@ -41,7 +41,7 @@ Clément: Merci. Je retourne à la cuisine : je lave la vaisselle et je sors la 
 Camille: Vous avez tout un programme. Moi, je me repose. || 할 일이 많으시네요. 저는 쉴게요.
 Clément: Bien mérité. Je ne comprends pas pourquoi le désordre me rassure, d'ailleurs. || 그럴 만하죠. 그런데 어질러진 게 왜 안심이 되는지 모르겠어요.
 Camille: Parce qu'on sait où tout se trouve ! À demain, Clément. || 어디에 뭐가 있는지 아니까요! 내일 봐요, 클레망.
-Clément: À demain, Camille. || 내일 봐요, 카미유.
+Clément: À demain, Camille. Apportez de quoi noter, j'apporte les croissants. || 내일 봐요, 카미유. 메모할 거리를 챙겨 오세요, 크루아상은 제가 가져갈게요.
 
 ## 3. Lundi matin — DGSE 분석실, 아침 9시
 Camille: Bonjour Clément. Un bon week-end ? || 안녕하세요, 클레망. 주말 잘 보내셨어요?
@@ -129,7 +129,7 @@ Camille: Il sort de l'imprimante. Trois pages, recto verso. || 프린터에서 �
 
 ## 8. Chez la directrice — DGSE 국장실, 오후 5시
 Aubry: Vous avez demandé à me voir avant dix-huit heures. J'ai dix minutes. || 열여덟 시 전에 보자고 했죠. 십 분 드리겠습니다.
-Clément: Directrice, voici le tableau d'une analyse croisée avec Camille Roux. || 국장님, 카미유 루와 한 교차 분석 표입니다.
+Clément: Directrice, voici le tableau d'une analyse croisée avec Camille Faure. || 국장님, 카미유 포르와 한 교차 분석 표입니다.
 Aubry: Résumez. || 요약하세요.
 Clément: Deux flux d'argent, l'un lié à la fuite du laboratoire, l'autre à Orelys. || 자금 흐름이 둘입니다. 하나는 연구소 유출, 다른 하나는 오렐리스와 관련돼 있어요.
 Aubry: Et alors ? || 그래서요?
@@ -157,7 +157,7 @@ Clément: Non. Je cherche seulement à comprendre comment on défait un nœud. |
 Bouquiniste: On tire sur le bon bout, voilà tout. || 올바른 끝을 잡아당기면 돼요, 그게 다예요.
 Clément: Le bon bout. C'est justement toute la difficulté. || 올바른 끝이라. 그게 바로 어려운 점이죠.
 Bouquiniste: Alors bon courage, monsieur. Revenez me dire si vous l'avez défait ! || 풀고 나면 와서 말해 주세요!
-Clément: Je n'y manquerai pas. Merci, bonne soirée à vous aussi. || 고맙습니다, 좋은 저녁 보내세요.
+Clément: Je n'y manquerai pas. Merci, bonne soirée. || 고맙습니다, 좋은 저녁 되세요.
 
 @expressions
 faire le ménage | A2 | 청소하다 | 장면 1

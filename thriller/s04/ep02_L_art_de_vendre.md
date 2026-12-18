@@ -156,7 +156,7 @@
 
 **Rouvière** : Gardez-le. Au revoir, Odile. À la prochaine vente.
 
-*(La porte se referme. Clément écrit mentalement : société luxembourgeoise, nom Aurélia Holding.)*
+*(La porte se referme. Clément écrit mentalement : société luxembourgeoise, au nom d'Aurélia Holding.)*
 
 **Odile** : Eh bien, voilà notre journée faite. Sourire, monsieur Marchal.
 
@@ -262,13 +262,13 @@
 
 ### 장면 9. Le tutoiement — 화랑, 다음 날 아침
 
-**Odile** : Julien, je peux vous appeler Julien ? Entre nous, on peut se détendre.
+**Odile** : Monsieur Marchal, je peux vous appeler Julien ? Entre nous, on peut se détendre.
 
 **Clément** : Avec plaisir. Mais je continuerai à vous dire « vous », par habitude.
 
 **Odile** : Comme vous voulez. Le mélange de familiarité et de distance, c'est très français.
 
-**Clément** : Je l'ai remarqué : on dit « vous » aux gens qu'on aime, et « tu » à ceux qu'on veut manipuler.
+**Clément** : Je l'ai remarqué : on dit « vous » à ceux qu'on respecte, et « tu » à ceux qu'on veut amadouer.
 
 **Odile** : Vous êtes cynique, Julien. Cela me plaît.
 
@@ -344,7 +344,7 @@
 | 16 | des enchères truquées | B2 | 조작된 경매 | 장면 8 |
 | 17 | Gardez la monnaie | A2 | 잔돈은 가지세요 | 장면 8 |
 | 18 | dire « vous » / « tu » | B1 | 존대/반말을 쓰다 | 장면 9 |
-| 19 | l'accrochage / accrocher au mur | B2 | (작품) 전시 걸기, 벽에 걸다 | 장면 10 |
+| 19 | accrocher au mur | B1 | 벽에 걸리다/걸다 | 장면 10 |
 
 ---
 
@@ -534,35 +534,35 @@
 
 **Garnier** : 맞아, 너지? 약속한 단어를 말해 봐.
 
-**Clément** : 작약. 생라자르역 근처 공중전화에서 걸고 있어요.
+**Clément** : 작약. 생라자르역 근처 공중전화에서 거는 중이야.
 
 **Garnier** : 좋아. 짧게. 뭘 알아냈어?
 
-**Clément** : 룩셈부르크 고객 루비에르가 오렐리아 홀딩이라는 회사 이름으로 대형 그림 두 점을 샀어요.
+**Clément** : 룩셈부르크 고객 루비에르가 오렐리아 홀딩이라는 회사 이름으로 대형 그림 두 점을 샀어.
 
 **Garnier** : 가격을 흥정했어?
 
-**Clément** : 한 순간도요. 묻지도 않았어요.
+**Clément** : 한순간도. 묻지도 않았어.
 
 **Garnier** : 그건 신호야. 가격을 묻지 않는 구매자라면 가격이 문제가 아니라는 거지.
 
-**Clément** : 저도 같은 결론에 이르렀어요. 그 회사의 등록 정보를 찾고 있어요.
+**Clément** : 나도 같은 결론이야. 그 회사의 등록 정보를 찾고 있어.
 
 **Garnier** : 화랑 말고 공용 컴퓨터에서 해.
 
-**Clément** : 물론이죠. 추적될 만한 건 아무것도 건드리지 않아요.
+**Clément** : 당연하지. 추적될 만한 건 아무것도 건드리지 않아.
 
 **Garnier** : 하나 더. 오브리 국장님이 운송업체 이름을 적어 두라셔.
 
-**Clément** : 배송 전표를 보겠습니다. 이네스를 통해 오게 될 거예요.
+**Clément** : 배송 전표를 볼게. 이네스를 거쳐서 올 거야.
 
 **Garnier** : 독단은 안 돼. 듣고, 기억하고, 보고해.
 
-**Clément** : 알아요. 듣는 게 더 드물죠.
+**Clément** : 알아. 듣는 게 더 드물다더군.
 
 **Garnier** : 누가 그러던가?
 
-**Clément** : 자기가 하는 말을 아주 잘 아는 화랑 대표예요.
+**Clément** : 자기가 하는 말을 아주 잘 아는 화랑 대표.
 
 ### 장면 8. Une soirée au rayon des livres — 서점, 저녁
 
@@ -598,13 +598,13 @@
 
 ### 장면 9. Le tutoiement — 화랑, 다음 날 아침
 
-**Odile** : 쥘리앵, 이름으로 불러도 될까요? 우리끼리는 좀 편해져도 되잖아요.
+**Odile** : 마르샬 씨, 쥘리앵이라고 불러도 될까요? 우리끼리는 좀 편해져도 되잖아요.
 
 **Clément** : 기꺼이요. 하지만 습관상 계속 존댓말을 쓰겠습니다.
 
 **Odile** : 좋을 대로요. 친근함과 거리를 섞는 건 아주 프랑스적이죠.
 
-**Clément** : 알아챘습니다. 좋아하는 사람에게는 "당신", 조종하려는 사람에게는 "너"라고 하더군요.
+**Clément** : 알아챘습니다. 존중하는 사람에게는 "당신", 구슬리려는 사람에게는 "너"라고 하더군요.
 
 **Odile** : 냉소적이시네요, 쥘리앵. 마음에 들어요.
 

@@ -21,7 +21,7 @@ Clément: Très aimable. Je file au guichet. || 친절하시네요. 창구로 �
 Crane: Pardon, monsieur Laporte. Ne bougez pas, je vous prie. || 실례합니다, 라포르트 씨. 움직이지 마세요.
 Clément: Alistair ? Vous m'avez suivi jusqu'ici ? || Alistair? 여기까지 따라오셨습니까?
 Crane: J'ai été prévenu de l'annulation. Une note supplémentaire vient d'arriver pour vous. || 취소 소식을 들었습니다. 당신 앞으로 추가 메모가 방금 도착했습니다.
-Clément: Je ne prends pas le train, alors. || 그럼 열차는 타지 않겠군요.
+Clément: Une note, sur un quai, devant tout le monde ? Allons plutôt à l'ambassade. || 승강장에서, 사람들 앞에서요? 차라리 대사관으로 가죠.
 
 ## 2. Les antennes — 프랑스 대사관 기술실, 오후 6시
 Le technicien: Voici ce que nous avons. Deux téléphones prépayés, deux séries de connexions aux antennes. || 이게 저희가 가진 것입니다. 선불 전화 두 대, 기지국 접속 기록 두 건이죠.
@@ -55,7 +55,7 @@ Aubry: Remontez le fil. Ne revenez pas avant d'en tenir le bout. || 실을 거�
 Clément: Je prends le train de dix-neuf heures cinquante. || 19시 50분 열차를 탑니다.
 Aubry: Prenez le suivant, et dormez. Une enquête mal reposée ressemble à une confession. || 다음 걸 타고 주무세요. 쉬지 못한 수사는 고백을 닮습니다.
 
-## 4. Le tableau de la chaîne — 대사관 회의실, 오후 8시
+## 4. Le tableau de la chaîne — 대사관 회의실, 보안 화상 연결, 오후 8시
 Clément: Je reconstitue la chaîne, maillon par maillon. Premier maillon : la rédaction. || 사슬을 고리 하나씩 복원하겠습니다. 첫째 고리, 작성입니다.
 L'analyste: C'est moi, avec vous, dans le bureau fermé. Personne d'autre. || 저와 당신이 닫힌 사무실에서 했죠. 다른 사람은 없었습니다.
 Clément: Deuxième maillon : l'impression. || 둘째 고리, 인쇄입니다.
@@ -70,7 +70,7 @@ Clément: Il signe un bordereau avec le contenu ? || 내용물을 적은 송장�
 L'analyste: Avec la description. Pas le contenu, mais le poids, le format, et le nom du destinataire. || 설명을 적죠. 내용물은 아니고 무게, 규격, 수신인 이름입니다.
 Clément: Le poids, le format. Trois enveloppes : on devine qu'il y a trois versions. || 무게와 규격이라. 봉투 셋이면 판본이 셋이라는 걸 짐작하겠군요.
 L'analyste: Mais pas les contenus. Il ne les a pas lus. || 하지만 내용까지는 못 읽었죠. 읽지 않았으니까요.
-Clément: Pas les contenus, sauf si une enveloppe est mal collée. On a vu pire. || 봉투가 덜 붙어 있지 않았다면요. 더 나쁜 일도 있었으니까요.
+Clément: Pas les contenus, sauf si une enveloppe est mal collée. On a vu pire. || 봉투가 제대로 붙어 있지 않았다면 모르죠. 더 나쁜 일도 있었으니까요.
 
 ## 5. Le guichet — 세인트판크라스 역 창구, 오후 9시
 La guichetière: Bonsoir. Je peux vous aider ? || 안녕하세요. 도와드릴까요?
@@ -80,7 +80,7 @@ Clément: Oui, ou le suivant s'il est complet. || 네, 만석이면 그다음 �
 La guichetière: Il reste des places. Voulez-vous un siège côté couloir ou côté fenêtre ? || 자리 남았습니다. 통로 쪽으로 할까요, 창가 쪽으로 할까요?
 Clément: Côté fenêtre, dans le sens de la marche, si possible. || 창가 쪽, 가능하면 진행 방향으로요.
 La guichetière: Voiture trois, place douze. Vous avez des bagages à enregistrer ? || 3호차 12번 좌석입니다. 부칠 짐이 있나요?
-Clément: Seulement un sac à main. Je voyage léger. || 핸드백 하나뿐입니다. 가볍게 다닙니다.
+Clément: Seulement un sac de voyage. Je voyage léger. || 여행 가방 하나뿐입니다. 가볍게 다닙니다.
 La guichetière: Parfait. Le supplément est de vingt livres. Vous payez comment ? || 좋습니다. 추가 요금은 20파운드입니다. 어떻게 결제하시죠?
 Clément: Par carte. Pouvez-vous me donner un reçu ? || 카드로요. 영수증 주실 수 있나요?
 La guichetière: Voilà. Vous le gardez, il vous servira au contrôle. || 여기 있습니다. 보관하세요, 검표 때 필요합니다.
@@ -115,20 +115,20 @@ Clément: C'est le meilleur moment du voyage. On ne peut plus rien reprocher à 
 Le serveur: Vous êtes philosophe ? || 철학자세요?
 Clément: Disons que je suis un homme qui compte des maillons. Vous avez un stylo ? || 고리를 세는 사람이라고 해 두죠. 펜 있으세요?
 Le serveur: Tenez, prenez le mien. Il est fatigué, mais il écrit. || 제 걸 쓰세요. 지쳤지만 쓰이긴 합니다.
-Clément: Merci. Je vous le rends à Gare du Nord. || 감사합니다. 북역에서 돌려 드리겠습니다.
+Clément: Merci. Je vous le rends à la gare du Nord. || 감사합니다. 북역에서 돌려 드리겠습니다.
 Le serveur: Gardez-le. J'en ai un autre dans chaque poche. || 가지세요. 주머니마다 하나씩 더 있습니다.
-Clément: Un homme prévoyant. Vous auriez fait un bon agent. || 대비성이 있으시네요. 좋은 요원이 되셨을 겁니다.
+Clément: Un homme prévoyant. Vous auriez fait un bon agent. || 대비가 철저하시네요. 좋은 요원이 되셨을 겁니다.
 Le serveur: Je préfère servir le thé, monsieur. C'est plus sûr. || 저는 차를 내는 쪽이 낫습니다, 손님. 더 안전하니까요.
 
-## 8. L'aveu de la méthode — 유로스타 객차, 터널 안, 오전 10시 40분
+## 8. L'aveu de la méthode — 유로스타 객차, 터널 진입 직전, 오전 10시 40분
 > Clément écrit sur une serviette en papier, puis se tait. || 클레망은 종이 냅킨에 무언가를 적다가 입을 다문다.
 L'analyste: Vous êtes toujours là ? Vous ne dites plus rien. || 아직 계세요? 말씀이 없으시네요.
 Clément: Je note que le bordereau est un passage obligé. Je n'ai prévu aucune parade. || 송장이 반드시 거치는 통로라고 적는 중입니다. 저는 어떤 대비도 하지 않았어요.
 L'analyste: Une parade contre quoi ? || 무엇에 대한 대비요?
 Clément: Contre ma propre porte dérobée : j'ai conçu un piège et j'y ai laissé la clef. || 제 비밀 통로에 대해서요. 함정을 만들어 놓고 열쇠를 꽂아 뒀습니다.
-L'analyste: Je vous rappelle à la sortie ? || 터널을 나가면 다시 걸까요?
+L'analyste: La ligne va couper dans le tunnel, non ? Je cherche pendant ce temps ? || 터널에서 통화가 끊기겠죠? 그동안 제가 찾아볼까요?
 Clément: Oui. Cherchez ceci : qui, ce jour-là, a signé le bordereau ? || 네. 이걸 찾아보세요. 그날 송장에 누가 서명했습니까?
-L'analyste: Je regarde dans mes notes. Je vous écris dès que je capte. || 제 기록을 보겠습니다. 신호가 잡히면 바로 쓰겠습니다.
+L'analyste: Je regarde dans mes notes. Rappelez-moi dès que vous aurez du réseau. || 제 기록을 보겠습니다. 통화가 되면 바로 전화 주세요.
 Clément: Et cherchez aussi qui a demandé ce jour-là la version du courrier de Bruxelles. || 그리고 그날 브뤼셀 우편 건 판본을 누가 요청했는지도요.
 L'analyste: Roy ? Pourquoi Roy ? || Roy요? 왜 Roy죠?
 Clément: Parce qu'un second chemin existe peut-être. Je veux savoir si je les ai séparés ou réunis. || 두 번째 경로가 있을지도 몰라서요. 두 사람을 갈라놨는지 합쳐놨는지 알고 싶습니다.
@@ -142,10 +142,10 @@ L'analyste: Il pouvait aussi les regarder à contre-jour. Le papier de cette mar
 Clément: Et pour Roy ? || Roy는요?
 L'analyste: Roy n'a rien demandé. Il se trouvait à Bruxelles, d'après son agenda. || Roy는 아무것도 요청하지 않았습니다. 일정표상 브뤼셀에 있었어요.
 Clément: Il peut avoir menti sur son agenda. || 일정표에 대해 거짓말했을 수도 있죠.
-L'analyste: Oui, mais il aurait fallu qu'il traverse la Belgique en train, dans la soirée. Et les billets sont nominatifs. || 네, 하지만 저녁에 기차로 벨기에를 가로질러야 하는데, 표는 실명제입니다.
+L'analyste: Oui, mais il aurait fallu qu'il vienne de Bruxelles en train, dans la soirée. Et les billets sont nominatifs. || 네, 하지만 저녁에 브뤼셀에서 기차로 와야 하는데, 표는 실명제입니다.
 Clément: Vous avez vérifié ? || 확인하셨어요?
 L'analyste: Pas encore. Je vous le dirai demain. Mais je sens que ce n'est pas lui. || 아직요. 내일 말씀드리죠. 하지만 그가 아닌 것 같은 느낌이에요.
-Clément: Les sentiments ne sont pas des preuves. || 느낌은 증거가 아닙니다.
+Clément: Une intuition n'est pas une preuve. || 직감은 증거가 아닙니다.
 L'analyste: Non, mais ce sont des hypothèses. Et vous savez ce que Morisse dit des hypothèses. || 아니지만 가설은 되죠. 모리스가 가설에 대해 뭐라 했는지 아시잖아요.
 Clément: Que ce sont des invités qu'il faut nourrir sans leur donner la clef. || 열쇠는 주지 말고 먹이기만 해야 하는 손님이라고요.
 L'analyste: Vous l'avez cité de mémoire. Il vous manque, n'est-ce pas ? || 외워서 인용하시네요. 그분이 그리우시죠?
@@ -189,7 +189,7 @@ côté fenêtre, dans le sens de la marche | B1 | 창가 쪽, 진행 방향으�
 Un nuage de lait | B2 | 우유 조금 | 장면 7
 On ne peut plus rien reprocher à personne | C1 | 아무도 책망할 수 없다 | 장면 7
 à contre-jour | C1 | 역광으로 | 장면 9
-Les sentiments ne sont pas des preuves | B2 | 느낌은 증거가 아니다 | 장면 9
+Une intuition n'est pas une preuve | B2 | 직감은 증거가 아니다 | 장면 9
 de vive voix | B2 | 구두로 | 장면 10
 Vous le reconnaissez ? | B2 | 인정하십니까? | 장면 10
 Je ne dirais pas cela | C1 | 저라면 그렇게 말하지 않겠다 | 장면 10

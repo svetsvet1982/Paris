@@ -1,16 +1,15 @@
 # S4 · Les Architectes — A–Z 색인
 
-핵심 표현 254개 (화 번호는 등장 화)
+핵심 표현 253개 (화 번호는 등장 화)
 
 | 표현 | 레벨 | 뜻 | 화 |
 |---|---|---|---|
 | **A** | | | |
 | à moitié | B1 | 반쯤 | 1 |
 | a nettoyé le reste | C1 | 서류를 정리해 흔적을 지우다 | 15 |
-| à part | B2 | 방백으로 말하다 (à part) | 14 |
 | a rendu l'âme | C1 | (물건이) 수명을 다하다, 고장 나다 | 13 |
 | à votre disposition | B1 | 말씀만 하십시오, 마음대로 쓰십시오 | 14, 15 |
-| l'accrochage / accrocher au mur | B2 | (작품) 전시 걸기, 벽에 걸다 | 2 |
+| accrocher au mur | B1 | 벽에 걸리다/걸다 | 2 |
 | adjugé | B2 | 낙찰되었습니다 | 10 |
 | Adjugé ! | B1 | 낙찰! | 3 |
 | admettons que | B2 | ~라고 해 봅시다 | 15 |
@@ -24,7 +23,6 @@
 | avance sur prestation | C1 | 용역 선급금 | 11 |
 | avouer | B2 | 자백하다, 인정하다 | 15 |
 | **B** | | | |
-| baisser les yeux | B1 | 눈을 내리깔다 | 1 |
 | bavard | B1 | 수다스러운 | 7 |
 | le bénéficiaire effectif | C1 | 실질 수익자 | 5 |
 | le bon de commande | B1 | 주문서 | 2 |
@@ -43,7 +41,6 @@
 | un certificat d'authenticité | B2 | 진품 증명서 | 1 |
 | c'est ma tournée | B1 | 이번엔 제가 낼게요(한 턱) | 2 |
 | c'est-à-dire | A2 | 즉 | 2 |
-| change deux fois de trottoir | B1 | 길 반대편으로 건너다 (감시 탐지) | 15 |
 | chemins de traverse | C1 | 지름길, 샛길 | 14 |
 | cherchez qui paie les factures | B2 | 청구서를 누가 내는지 찾으라 | 9 |
 | la cimaise | C1 | (전시용) 가벽, 벽면 | 7 |
@@ -68,28 +65,29 @@
 | dans la mesure du possible | B2 | 가능한 한도 내에서 | 3 |
 | dans le vide | B1 | 허공에, 아무 응답 없이 | 4 |
 | date d'opération | B2 | 거래일 | 11 |
+| avoir de la mémoire | A2 | 기억력이 좋다 | 1 |
 | de ma part | B1 | 제 쪽에서는, 저로부터는 | 15 |
 | de mèche | C1 | 짜고, 공모하여 | 10 |
+| décanter | B2 | (와인을) 디캔팅하다 | 14 |
 | déduction faite des frais | C1 | 비용을 공제한 후 | 11 |
 | défaire | B1 | (넥타이 등을) 풀다 | 13 |
 | délai d'encaissement | B2 | 수표 등의 입금 처리 기간 | 11 |
 | demande de devis | B1 | 견적 요청 | 12 |
 | une demi-fatigue | C1 | 반쯤 덜어진 피로 (재치 있는 표현) | 11 |
 | une demi-vérité | B2 | 반쪽 진실 | 5 |
+| faire des recoupements | B2 | 정보를 교차 확인하다 | 4 |
 | détenue à quatre-vingt-dix pour cent | B2 | 지분 90퍼센트를 보유한 | 9 |
 | Dieu est dans les détails | B2 | 신은 디테일에 있다 | 8 |
 | dire « vous » / « tu » | B1 | 존대/반말을 쓰다 | 2 |
 | la discrétion d'usage | C1 | 관례상의 신중함 | 7 |
 | domiciliée à | B2 | ~에 주소를 둔 | 9 |
 | donneur d'ordre | B2 | 발주자, 지시를 내리는 자 | 9 |
-| dresser l'inventaire | B2 | 재고 목록을 작성하다 | 6 |
-| du bout des doigts | B2 | 손끝으로만, 마지못해 | 14 |
 | du moment qu' | B2 | ~하는 한, ~라면 | 10 |
 | **E** | | | |
 | les effectifs | C1 | 병력, 인원 | 8 |
 | une élégance feutrée | C1 | 은은한 우아함 | 7 |
 | en nature | B2 | 현물로 | 8 |
-| une enchère sur le chandelier | C1 | 가공 입찰(경매사가 허공에서 받는 입찰) | 10 |
+| enchères fictives | B2 | 가공 입찰(경매사가 허공에서 받는 입찰) | 10 |
 | enchères par téléphone | B2 | 전화 입찰 | 10 |
 | des enchères truquées | B2 | 조작된 경매 | 2 |
 | enchérisseur | B2 | 입찰자 | 10 |
@@ -103,7 +101,6 @@
 | **F** | | | |
 | se faire manger | B2 | (비유) 잡아먹히다 | 6 |
 | Fais court | B1 | 짧게 해 | 2 |
-| fais le tour du pâté de maisons | B2 | 한 구역을 돌다 | 14 |
 | fait monter les prix | B1 | 가격을 올리다 | 10 |
 | une faute de goût | B2 | 취향상의 실수 | 13 |
 | un faux départ | B2 | 잘못된 출발 | 4 |
@@ -146,17 +143,20 @@
 | Je vous rends trente-six euros | A2 | 36유로 거슬러 드립니다 | 8 |
 | jusqu'à ce que vous en soyez malade | B2 | 질릴 때까지 (접속법) | 1 |
 | un justificatif bancaire | B2 | 은행 증빙 서류 | 5 |
+| j'y compte | B1 | 그럴 거라 기대한다, 믿는다 | 15 |
 | **L** | | | |
 | laisser un défaut dans une légende | B2 | 위장 신분에 일부러 흠을 남기다 | 1 |
 | faire le coup de | B2 | (비꼼) ~하는 수법을 쓰다 | 8 |
 | une légende professionnelle | B2 | 직업 위장(가공 이력) | 1 |
 | faire l'honneur de | B2 | 영광스럽게도 ~해 주다 | 13 |
 | libellé | B2 | 이체 적요, 명목 | 11 |
+| faire l'inventaire | B1 | 재고 목록을 작성하다 | 6 |
 | lire le verso | B1 | 뒷면을 읽다 | 8 |
 | une loi sans tribunal | C1 | 법원 없는 법(암묵적 규범) | 7 |
 | lumière rasante | C1 | 비스듬히 비추는 빛 | 8 |
 | **M** | | | |
 | m'a fait l'honneur de | B2 | 영광스럽게도 ~해 주다 | 14 |
+| un mandataire | B2 | 대리인 | 5 |
 | marchander | B1 | 흥정하다 | 7 |
 | Marché conclu | B1 | 합의 완료, 좋아요 | 2 |
 | mécène | B2 | 후원자 | 13 |
@@ -173,7 +173,7 @@
 | ne durent pas | B1 | 오래 가지 못한다 | 7 |
 | ne jamais s'en remettre | B2 | (충격·상실에서) 회복하지 못하다 | 6 |
 | Ne me faites pas regretter | B1 | 후회하게 하지 마세요 | 8 |
-| ne s'épluchent pas | B2 | (양파처럼) 껍질이 벗겨지다 | 9 |
+| ne s'épluchent pas plus vite | B2 | (양파는) 더 빨리 까지지 않는다 — 재촉해도 일이 빨라지지 않는다는 뜻 | 9 |
 | ne tenez pas compte de moi | B1 | 저는 신경 쓰지 마세요 | 2 |
 | nous sommes quittes | B2 | 피장파장이다, 서로 빚이 없다 | 15 |
 | le numéro de palette | B2 | (경매) 응찰 패들 번호 | 5 |
@@ -195,7 +195,6 @@
 | place assise, sens de la marche | B1 | 진행 방향 좌석 | 8 |
 | placer une œuvre | B2 | 작품을 (장기 보유할) 고객에게 넘기다 | 2 |
 | une poignée de main | B1 | 악수 | 7 |
-| un point d'appui | C1 | 받침점, 의지할 곳 | 5 |
 | ponctuel | B1 | 시간을 잘 지키는 | 6 |
 | porte cochère | C1 | 마차가 드나드는 큰 출입문 | 14 |
 | poser une question piège | B1 | 함정 질문을 하다 | 1 |
@@ -210,7 +209,7 @@
 | le prix au marteau | B2 | 망치 가격(낙찰가) | 3 |
 | le prix de réserve | B2 | 최저 낙찰 보장가 | 3 |
 | prix de réserve | B2 | 최저 낙찰가 | 10 |
-| Un prix est un récit | C1 | 가격은 하나의 서사다 | 3 |
+| Un prix est un récit | B2 | 가격은 하나의 서사다 | 3 |
 | un prix n'est pas une valeur | B2 | 가격은 가치가 아니다 | 10 |
 | un problème de géographie | B2 | 지리의 문제(돈이 지나는 경로가 바뀐 상황을 비유) | 1 |
 | promotion | B1 | (학교의) 기수, 동기 | 15 |
@@ -221,8 +220,7 @@
 | le rapport d'état | B2 | 상태 보고서 | 3 |
 | rarement gratuit | B2 | 좀처럼 공짜가 아닌 | 14 |
 | se recoupent | C1 | (정보·증언이) 서로 맞물려 일치하다 | 12 |
-| se recouper | C1 | (정보가) 서로 맞아떨어지다 | 4 |
-| référence de contrat | B1 | 참조 번호를 제시하다 | 9 |
+| référence de contrat | B1 | 계약 참조 번호 | 9 |
 | le registre du commerce | B2 | 상업 등기부 | 5 |
 | régler sous trente jours | B1 | 30일 이내 결제하다 | 2 |
 | répréhensible | C1 | 나무랄 만한, 비난받을 | 4 |
@@ -258,6 +256,7 @@
 | sursaut | B2 | 움찔함, 깜짝 놀람 | 15 |
 | **T** | | | |
 | une tâche à part entière | B2 | 독립된 하나의 업무 | 3 |
+| tâcher de | B2 | ~하도록 애쓰다 | 14 |
 | tarifs dégressifs | B2 | 대량 구매 시 단가가 내려가는 요율 | 9 |
 | un taux de change | B2 | 환율 | 8 |
 | témoin indirect | C1 | 간접 증인 | 12 |
@@ -268,7 +267,7 @@
 | tient à rester discrète | B2 | 신중함을 유지하길 원하다 | 12 |
 | tomber entre de mauvaises mains | B2 | 나쁜 손에 들어가다 | 7 |
 | le tour du propriétaire | B2 | 구석구석 안내 | 1 |
-| Tout un programme | B2 | 대단한 계획이네(반어) | 5 |
+| Tout un programme | B2 | 대단한 일정이다(기대·부담) | 5 |
 | transitaire | B2 | 통관·운송 대행업자 | 12 |
 | trop poli pour être inoffensif | C1 | 해롭지 않다고 하기엔 너무 정중한 | 7 |
 | tu écoutes, tu retiens, tu rapportes | B1 | 듣고 기억하고 보고한다 | 2 |

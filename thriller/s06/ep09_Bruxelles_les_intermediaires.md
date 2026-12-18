@@ -42,7 +42,7 @@
 
 **Le serveur** : À l'arrêt, ou à bord avec une carte sans contact. Bonne journée, monsieur.
 
-**Clément** : Vous aussi. Et le café, plutôt bien serré finalement.
+**Clément** : Vous aussi. Et merci pour le café, il est très bon.
 
 ### 장면 2. Le point téléphonique — 거리, 오전 9시
 
@@ -128,9 +128,9 @@
 
 **Clément** : Et vous vous souvenez de son accent ?
 
-**La patronne** : Français, mais pas de Paris. Il disait « septante », comme chez nous.
+**La patronne** : Un Français, ça s'entendait : il disait « soixante-dix » là où nous disons « septante ».
 
-**Clément** : Septante. Voilà un détail précieux, merci. Je vous dois combien ?
+**Clément** : Donc pas un Belge. Voilà un détail précieux, merci. Je vous dois combien ?
 
 **La patronne** : Deux euros quatre-vingts. Et vous reviendrez me dire si ce monsieur existe !
 
@@ -200,7 +200,7 @@
 
 ### 장면 7. Le carnet — 호텔 방, 저녁 6시
 
-*(Clément ouvre un carnet d'une autre époque et le pose à côté de la copie du registre.)*
+*(Clément pose la photocopie du carnet de Roy à côté de la copie du registre.)*
 
 **Clément** : Brabant Courtage, cent quatorze, avenue de Tervueren. J'ai déjà vu cette adresse.
 
@@ -262,7 +262,7 @@
 
 **Le barman** : Et celui-ci ? Je vous apporte votre eau, avec un peu de citron ?
 
-**Clément** : Volontiers. Celui-ci sert à ne rien faire apparaître. Un citron pour l'inventaire des preuves.
+**Clément** : Volontiers. Celui-ci sert surtout à ne rien faire apparaître. Le citron, au moins, se voit.
 
 **Le barman** : Vous avez un humour de comptable, si vous me permettez.
 
@@ -288,7 +288,7 @@
 
 **Clément** : Le carnet de Roy mentionne « B.C., 4e ». Je n'ai pas besoin d'un dessin.
 
-**Aubry** : Vous avez gardé son carnet ? Il n'était pas censé quitter le dossier.
+**Aubry** : Vous avez copié son carnet ? Il n'était pas censé quitter le dossier.
 
 **Clément** : J'en avais fait une photocopie, comme le règlement le prévoit pour les pièces fragiles.
 
@@ -300,7 +300,7 @@
 
 **Clément** : Un aller simple pour Paris, mais le train de ce soir, deuxième classe, côté couloir.
 
-**Le guichetier** : Départ à vingt heures douze. Vous avez des bagages à enregistrer ?
+**Le guichetier** : Départ à vingt heures douze. Vous avez des bagages ?
 
 **Clément** : Seulement une sacoche. Elle ne me quitte pas.
 
@@ -311,8 +311,6 @@
 **Le guichetier** : Pour les billets imprimés, c'est toujours obligatoire. Une habitude difficile à perdre.
 
 **Clément** : Comme beaucoup d'habitudes. Merci, monsieur.
-
-*(Il prend son carnet et ajoute une ligne : « Brabant Courtage : à comparer avec l'autre adresse de Roy ».)*
 
 *(Il prend son carnet et ajoute une ligne : « Brabant Courtage : à comparer avec l'autre adresse de Roy ».)*
 
@@ -338,14 +336,14 @@
 | 2 | avoir la journée devant soi | B2 | 하루가 온통 남아 있다, 오늘 할 일이 많다 | 장면 1 |
 | 3 | sans phrases en trop | B2 | 군더더기 없이 | 장면 9 |
 | 4 | à moins de cinq cents mètres | B1 | 500미터 이내에서 | 장면 9 |
-| 5 | société boîte aux lettres | B2 | 페이퍼컴퍼니, 우편함 회사 | 장면 3·6 |
+| 5 | relever le courrier | B1 | 우편물을 수거하다 | 장면 3·9 |
 | 6 | le secret professionnel | B2 | 직업상 비밀 유지 | 장면 6 |
 | 7 | Je ne vous ai rien dit. | B2 | (말했지만) 나는 아무것도 말하지 않았다 — 책임 회피 | 장면 3·6 |
 | 8 | poser des questions | B1 | 질문하다 | 장면 4 |
-| 9 | le greffe | B2 | (상업) 등기소 | 장면 5 |
+| 9 | société à responsabilité limitée | B2 | 유한책임회사 | 장면 5 |
 | 10 | la personne morale | B2 | 법인 | 장면 5 |
 | 11 | le chiffre d'affaires | B1 | 매출액 | 장면 5 |
-| 12 | la domiciliation | B2 | 사업장 주소 대행 (본점 소재지 등록) | 장면 6 |
+| 12 | la réexpédition du courrier | B2 | 우편물 전달 서비스 | 장면 6 |
 | 13 | loueur de boîtes aux lettres | B2 | 우편함 대여업자 | 장면 6 |
 | 14 | tantôt... tantôt... | B2 | 어떤 때는 ~, 어떤 때는 ~ | 장면 5 |
 | 15 | à la première heure | B1 | 아침 일찍, 제일 먼저 | 장면 7 |
@@ -354,7 +352,7 @@
 | 18 | servir à quelque chose | B1 | 쓸모가 있다 | 장면 8 |
 | 19 | suivre l'argent | B2 | 돈의 흐름을 따라가다 | 장면 9 |
 | 20 | composter un billet | B1 | 승차권을 개찰하다 | 장면 10 |
-| 21 | prendre soin de ne rien laisser derrière soi | B2 | 아무 흔적도 남기지 않으려 신경 쓰다 | 장면 10 |
+| 21 | effacer ses traces | B1 | 흔적을 지우다 | 장면 10 |
 
 ---
 
@@ -388,7 +386,7 @@
 
 **Le serveur** : 정류장에서 사거나, 차 안에서 비접촉 카드로 결제하시면 됩니다. 좋은 하루 되세요.
 
-**Clément** : 그쪽도요. 그리고 커피는 좀 진하게 부탁드릴게요.
+**Clément** : 그쪽도요. 그리고 커피 고맙습니다, 아주 맛있네요.
 
 ### 장면 2. Le point téléphonique — 거리, 오전 9시
 
@@ -474,9 +472,9 @@
 
 **Clément** : 그 사람 억양은 기억나세요?
 
-**La patronne** : 프랑스 사람인데 파리 사람은 아니었어요. 우리처럼 "septante"라고 하더라고요.
+**La patronne** : 프랑스 사람인 건 바로 알겠더라고요. 우리가 "septante"라고 하는 데서 "soixante-dix"라고 했거든요.
 
-**Clément** : 'septante'라니, 귀한 정보네요. 감사합니다. 얼마죠?
+**Clément** : 그럼 벨기에 사람이 아니군요. 귀한 정보네요, 감사합니다. 얼마죠?
 
 **La patronne** : 2유로 80센트요. 그리고 그 신사가 실제로 있는 사람인지 와서 알려 주세요!
 
@@ -546,7 +544,7 @@
 
 ### 장면 7. Le carnet — 호텔 방, 저녁 6시
 
-*(클레망은 예전 수첩을 펼쳐 등기 사본 옆에 놓는다.)*
+*(클레망은 루아 수첩의 복사본을 등기 사본 옆에 놓는다.)*
 
 **Clément** : 브라반트 쿠르타주, 테르뷔렌 대로 114번지. 이 주소를 본 적이 있다.
 
@@ -608,7 +606,7 @@
 
 **Le barman** : 이 회사는요? 물 가져다 드릴 때 레몬 조금 넣을까요?
 
-**Clément** : 좋죠. 이 회사는 아무것도 드러나지 않게 하는 데 쓸모가 있습니다. 증거 목록을 위한 레몬이로군요.
+**Clément** : 좋죠. 이 회사는 무엇보다 아무것도 드러나지 않게 하는 데 쓰입니다. 그래도 레몬은 눈에 보이니까요.
 
 **Le barman** : 실례지만 회계사 같은 유머를 쓰시네요.
 
@@ -634,7 +632,7 @@
 
 **Clément** : 루아의 수첩에는 "B.C., 4층"이라고 적혀 있습니다. 설명이 더 필요 없죠.
 
-**Aubry** : 그의 수첩을 보관하고 있었습니까? 서류철 밖으로 나가면 안 되는 거였는데요.
+**Aubry** : 그의 수첩을 복사했습니까? 서류철 밖으로 나가면 안 되는 거였는데요.
 
 **Clément** : 복사본을 만들어 뒀습니다. 훼손되기 쉬운 자료에 대해 규정이 허용하는 대로요.
 
@@ -646,7 +644,7 @@
 
 **Clément** : 파리행 편도인데 오늘 저녁 열차로, 2등석, 복도 쪽으로 주세요.
 
-**Le guichetier** : 20시 12분 출발입니다. 맡기실 짐은 있으세요?
+**Le guichetier** : 20시 12분 출발입니다. 짐은 있으세요?
 
 **Clément** : 가방 하나뿐입니다. 몸에서 떼어 놓지 않아요.
 
@@ -657,8 +655,6 @@
 **Le guichetier** : 인쇄된 표는 아직도 의무입니다. 버리기 힘든 습관이죠.
 
 **Clément** : 많은 습관이 그렇죠. 감사합니다.
-
-*(그는 수첩을 꺼내 한 줄을 덧붙인다. "브라반트 쿠르타주: 루아의 다른 주소와 비교할 것".)*
 
 *(그는 수첩을 꺼내 한 줄을 덧붙인다. "브라반트 쿠르타주: 루아의 다른 주소와 비교할 것".)*
 

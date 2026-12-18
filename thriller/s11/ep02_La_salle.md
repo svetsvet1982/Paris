@@ -102,7 +102,7 @@
 
 **Marchetti** : Laporte ! Quel plaisir ! La dernière fois, c'était à l'enterrement de Dumas, non ?
 
-**Clément** : Il me semble que oui. Vous avez maigri, Étienne.
+**Clément** : Il me semble que oui. Tu as maigri, Étienne.
 
 **Marchetti** : Les affaires, mon cher, les affaires. On court partout, on ne dîne plus nulle part.
 
@@ -156,9 +156,9 @@
 
 ### 장면 6. Le plan de table — 식당, 8시 40분
 
-**Clément** : Je suis à la table trois, place sept. Voici ma voisine.
+**Clément** : Je suis à la table trois, place sept. Vous devez être ma voisine.
 
-**La voisine** : Madame, enchantée. Je ne vous ai jamais rencontré, n'est-ce pas ?
+**La voisine** : Enchantée. Je ne crois pas vous avoir déjà rencontré, n'est-ce pas ?
 
 **Clément** : Pas à ma connaissance. Mais je crois savoir que nous avons des amis communs.
 
@@ -198,7 +198,7 @@
 
 **La voisine** : « Qui a décidé de me faire venir ? » Personne ici ne l'a jamais posée.
 
-**Marchetti** : Mes amis, ne bloquez pas la salle : le sommelier nous attend, et le meursault n'a pas de patience.
+**Marchetti** : Mes amis, ne retardez pas le service : le sommelier nous attend, et le meursault n'a pas de patience.
 
 **Brisson** : Étienne a toujours eu le sens de l'à-propos. Il vend du vin comme d'autres vendent des armes.
 
@@ -222,7 +222,7 @@
 
 **Hélène** : Je n'y suis presque jamais, justement. Je circule, je veille, je m'assure que tout se passe sans accroc.
 
-**Clément** : Tu es donc attachée à l'organisation de la soirée.
+**Clément** : Tu es donc chargée de l'organisation de la soirée.
 
 **Hélène** : Disons que je prête mon temps à des amis. Nous en reparlerons. Pas ce soir.
 
@@ -234,13 +234,13 @@
 
 **Hélène** : Alors regarde les miennes : elles ne tremblent pas. Cela devrait te rassurer ou t'alarmer.
 
-**Clément** : Les deux, vraisemblablement. Tu m'en voudras de te demander ce que c'est, tout ceci ?
+**Clément** : Les deux, vraisemblablement. Tu m'en voudras si je te demande ce que c'est, tout ceci ?
 
 **Hélène** : Je ne t'en voudrai pas, mais je ne répondrai pas. Une chose à la fois, mon vieux.
 
-**Clément** : D'accord. Je suis patient.
+**Clément** : Soit. Mais dis-moi au moins si je suis ici en invité ou en suspect.
 
-**Hélène** : Je sais. C'est pourquoi tu es ici et pas ailleurs. Retourne à ta table, on remarque les absences.
+**Hélène** : Ni l'un ni l'autre. Tu es ici parce que tu sais attendre, et ceux-là sont rares. Retourne à ta table, on remarque les absences.
 
 ### 장면 9. Le toast — 식당, 10시 30분
 
@@ -292,7 +292,7 @@
 
 **Aubry** : Une formule qui veut dire : je tiens les registres, mais je ne les ouvrirai pas devant vous.
 
-**Clément** : Personne n'a prononcé un seul nom, directrice. Pas un. Et pourtant, tout le monde savait qui était qui.
+**Clément** : Personne n'a prononcé un seul nom de famille, directrice. Pas un. Et pourtant, tout le monde savait qui était qui.
 
 **Aubry** : C'est cela, la force d'un cercle : l'absence de présentation. Qu'avez-vous retenu de la salle ?
 
@@ -326,7 +326,7 @@
 | 16 | se retirer avec ce qu'on a apporté | C1 | 가져온 것을 안고 물러나다 | 장면 9 |
 | 17 | sans accroc | B2 | 아무 문제 없이 | 장면 8 |
 | 18 | cesser d'être utile | C1 | 쓸모를 다하다 | 장면 9 |
-| 19 | au plus grand des hasards | C1 | 순전한 우연으로 (반어) | 장면 10 |
+| 19 | par le plus grand des hasards | C1 | 순전한 우연으로 (반어) | 장면 10 |
 
 ---
 
@@ -398,7 +398,7 @@
 
 **Clément** : 교수님이 이 모임 분이신 줄은 몰랐습니다.
 
-**Brisson** : "우리 쪽"이라고 했군. 벌써 인칭대명사를 정했네.
+**Brisson** : "우리 쪽"이라고 했군. 벌써 대명사를 골랐군.
 
 **Clément** : 말실수일 뿐입니다. 아무것도 짐작하지 않으려 애쓰고 있어요.
 
@@ -420,11 +420,11 @@
 
 **Marchetti** : 라포르트! 반갑군! 마지막으로 본 게 뒤마 장례식이었지?
 
-**Clément** : 그랬던 것 같네. 살이 빠졌구나, 에티엔.
+**Clément** : 그랬던 것 같아. 살이 빠졌구나, 에티엔.
 
 **Marchetti** : 사업이지, 친구. 어디나 뛰어다니느라 어디서도 느긋하게 먹질 못해.
 
-**Clément** : 사블리에는 잘 돌아간다고 하더군.
+**Clément** : 사블리에는 잘 돌아간다고 하던데.
 
 **Marchetti** : 말은 많지, 그중 절반은 맞고. 민간 기업치고는 괜찮은 비율이야.
 
@@ -474,9 +474,9 @@
 
 ### 장면 6. Le plan de table — 식당, 8시 40분
 
-**Clément** : 저는 3번 테이블 7번 자리입니다. 이쪽이 옆자리 분이군요.
+**Clément** : 저는 3번 테이블 7번 자리입니다. 옆자리 분이시겠군요.
 
-**La voisine** : 부인입니다, 반갑습니다. 우리가 만난 적은 없죠?
+**La voisine** : 반갑습니다. 우리가 만난 적은 없는 것 같은데요?
 
 **Clément** : 제가 아는 한 없습니다. 하지만 공통의 지인이 있는 것 같네요.
 
@@ -516,7 +516,7 @@
 
 **La voisine** : "누가 나를 오게 하기로 정했습니까?" 여기서는 아무도 그 질문을 한 적이 없어요.
 
-**Marchetti** : 여러분, 분위기 막지 마세요. 소믈리에가 기다리고 있고 뫼르소 와인은 참을성이 없습니다.
+**Marchetti** : 여러분, 서빙을 늦추지 마세요. 소믈리에가 기다리고 있고 뫼르소 와인은 참을성이 없습니다.
 
 **Brisson** : 에티엔은 늘 때를 아는 사람이지. 다른 이들이 무기를 팔듯 포도주를 판다네.
 
@@ -556,9 +556,9 @@
 
 **Hélène** : 화내진 않겠지만 대답은 안 할 거야. 한 번에 하나씩이야, 친구.
 
-**Clément** : 알았어. 난 참을성이 있으니까.
+**Clément** : 좋아. 하지만 내가 여기 손님으로 온 건지 용의자로 온 건지는 말해 줘.
 
-**Hélène** : 알아. 그래서 네가 다른 곳이 아니라 여기 있는 거야. 자리로 돌아가, 비운 자리는 티가 나니까.
+**Hélène** : 둘 다 아니야. 넌 기다릴 줄 알아서 여기 있는 거고, 그런 사람은 드물거든. 자리로 돌아가, 비운 자리는 티가 나니까.
 
 ### 장면 9. Le toast — 식당, 10시 30분
 
@@ -610,7 +610,7 @@
 
 **Aubry** : 장부는 내가 쥐고 있지만 당신 앞에서는 열지 않겠다는 뜻의 문구군요.
 
-**Clément** : 단 한 명도 이름을 말하지 않았습니다, 국장님. 하나도요. 그런데도 모두가 누가 누구인지 알고 있었어요.
+**Clément** : 성(姓)을 입에 올린 사람은 단 한 명도 없었습니다, 국장님. 하나도요. 그런데도 모두가 누가 누구인지 알고 있었어요.
 
 **Aubry** : 그게 서클의 힘이죠, 소개가 없다는 것. 그 방에서 무엇을 기억했나요?
 

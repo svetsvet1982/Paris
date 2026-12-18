@@ -6,7 +6,7 @@
 | 첩보 기술 | 스쳐가기 교환 |
 | 일상 장면 | 시장 |
 | 난이도 | B1 중심 (일부 B2) |
-| 분량 | 대사 144턴 · 장면 10개 · 핵심 표현 17개 |
+| 분량 | 대사 143턴 · 장면 10개 · 핵심 표현 17개 |
 
 > 마르세유의 시장에서 훈련단은 스쳐 지나가며 물건을 주고받는 연습을 한다. 클레망은 첫 시도에서 물건을 떨어뜨리고, 메르시에는 눈을 마주치지 말고 사소한 동작 속에 교환을 숨기라고 가르친다. 시장 상인들과의 흥정과 장보기가 그대로 위장이 된다.
 
@@ -70,7 +70,7 @@
 
 **Mercier** : Alors on ne le fait pas. Le brossage manqué vaut mieux qu'un brossage vu.
 
-**Lucie** : Oui ?
+**Lucie** : Quelles sont les règles, alors ?
 
 **Mercier** : Règle numéro un : ne regardez jamais l'autre dans les yeux.
 
@@ -78,7 +78,7 @@
 
 **Mercier** : Même. Un regard échangé, c'est un lien. Et un lien, c'est un témoin.
 
-**Clément** : Je vois.
+**Clément** : Donc pas de regard, pas de visage à décrire plus tard.
 
 **Mercier** : Règle numéro deux : le geste doit appartenir à un mouvement normal.
 
@@ -86,7 +86,7 @@
 
 ### 장면 3. Les objets de l'exercice — 시장 안쪽, 오전 9시 30분
 
-**Mercier** : Voici les objets. Un petit paquet pour chacun, avec du papier à l'intérieur.
+**Mercier** : Voici les objets. Un petit paquet pour chacun, enveloppé de papier.
 
 **Clément** : Il est lourd. Qu'y a-t-il dedans ?
 
@@ -144,11 +144,11 @@
 
 *(Il glisse le paquet de savon dans le sac vert, sous le basilic.)*
 
-**Clément** : Il est neuf heures quarante. Cinq minutes avant le signal.
+**Clément** : Il est neuf heures quarante, il faut que je file. Bonne journée !
 
-**Le marchand** : Continuez.
+**Le marchand** : À vous aussi ! N'oubliez pas votre basilic, il est tout au fond du sac.
 
-**Clément** : Je prends l'allée des épices. Brandt doit arriver de l'autre côté.
+*(Clément prend l'allée des épices. Brandt doit arriver de l'autre côté, cinq minutes avant le signal.)*
 
 ### 장면 5. Premier échec — 향신료 가판대 앞
 
@@ -200,13 +200,13 @@
 
 **Mercier** : Préparez le geste à l'avance. L'objet est déjà dans votre main, cachée dans votre manche ou un sac.
 
-**Clément** : D'accord.
+**Clément** : Cachée dans la manche, sans que ça se voie ?
 
-**Mercier** : Marchez à la même vitesse que les autres. Ni plus vite, ni plus lentement.
+**Mercier** : Avec de l'entraînement. Marchez à la même vitesse que les autres. Ni plus vite, ni plus lentement.
 
 **Lucie** : Et quand les deux sacs se croisent, on ouvre le sien et on lâche l'objet.
 
-**Mercier** : Voilà. Le sac de l'autre est ouvert, car il y a cherché son portefeuille. Un demi-pas, un coup de main.
+**Mercier** : Voilà. Le sac de l'autre est déjà ouvert, parce qu'il y cherche son portefeuille. Un demi-pas, un coup de main.
 
 **Clément** : Je dois donc faire croire que je cherche mon portefeuille aussi.
 
@@ -234,9 +234,9 @@
 
 **La fromagère** : Sept euros quatre-vingts. Vous payez par carte ?
 
-**Clément** : Plutôt en espèces. Vous n'aimez pas les cartes, non ?
+**Clément** : Plutôt en espèces. Ça vous arrange, non ?
 
-**La fromagère** : Je les accepte, mais les petits montants, ça me coûte des frais.
+**La fromagère** : Les deux me vont, mais pour les petits montants, la carte me coûte des frais.
 
 **Clément** : Je comprends. Tenez, huit euros. Gardez la monnaie pour le café.
 
@@ -300,7 +300,7 @@
 
 **Clément** : Qui d'autre aurait pu nous regarder ?
 
-**Mercier** : Je vous l'ai dit : un inconnu qui fait trop attention à son chewing-gum, par exemple.
+**Mercier** : Par exemple, un inconnu qui fait trop attention à son chewing-gum.
 
 **Lucie** : Ah, le jeune homme près du fromager ? Il mâchait de façon étrange.
 
@@ -326,7 +326,7 @@
 
 **Clément** : Vous avez déjà fait un stage dans ce genre de métier ?
 
-**Lucie** : Dans une agence de traduction, chez des diplomates. Pas très différent, finalement.
+**Lucie** : Dans une agence de traduction, pour des diplomates. Pas très différent, finalement.
 
 **Clément** : Qu'est-ce qui est pareil ?
 
@@ -352,14 +352,14 @@
 
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
-| 1 | à perte de vue | B1 | 시야가 닿는 데까지, 끝없이 | 장면 2 |
+| 1 | quoi que ce soit | B2 | 무엇이든 | 장면 2 |
 | 2 | le brossage / brosser | B2 | 스쳐 가며 물건을 주고받기 | 장면 1 |
 | 3 | valoir mieux que | B1 | ~보다 낫다 | 장면 2 |
 | 4 | faire un geste | B1 | (가격을) 깎아 주다, 성의를 보이다 | 장면 4 |
 | 5 | marchander | B1 | 흥정하다 | 장면 4 |
 | 6 | Vous avez la monnaie ? | A2 | 거스름돈 있으세요? | 장면 4 |
 | 7 | une erreur de débutant | B1 | 초보자의 실수 | 장면 5 |
-| 8 | ramasser | A2 | 줍다 | 장면 5 |
+| 8 | ramasser | A2 | 줍다 | 장면 2 |
 | 9 | avoir sa part de responsabilité | B2 | 각자 책임이 있다 | 장면 6 |
 | 10 | un demi-pas / un coup de main | B1 | 반 걸음 / 재빠른 손동작 | 장면 6 |
 | 11 | Qu'est-ce qui vous ferait plaisir ? | B1 | 무엇을 드릴까요? | 장면 7 |
@@ -430,7 +430,7 @@
 
 **Mercier** : 그럼 하지 않습니다. 실패한 스쳐 가기가 들킨 스쳐 가기보다 낫습니다.
 
-**Lucie** : 네?
+**Lucie** : 그럼 규칙은 무엇입니까?
 
 **Mercier** : 첫째 규칙, 상대의 눈을 절대 보지 마세요.
 
@@ -438,7 +438,7 @@
 
 **Mercier** : 그렇습니다. 눈을 마주치면 관계가 생기고, 관계는 곧 목격자입니다.
 
-**Clément** : 그렇군요.
+**Clément** : 시선이 없으면 나중에 묘사할 얼굴도 없다는 거군요.
 
 **Mercier** : 둘째 규칙, 동작은 평범한 움직임의 일부여야 합니다.
 
@@ -446,7 +446,7 @@
 
 ### 장면 3. Les objets de l'exercice — 시장 안쪽, 오전 9시 30분
 
-**Mercier** : 연습용 물건입니다. 각자 안에 종이가 든 작은 꾸러미를 가집니다.
+**Mercier** : 연습용 물건입니다. 각자 종이로 싼 작은 꾸러미를 가집니다.
 
 **Clément** : 무겁네요. 안에 뭐가 들었습니까?
 
@@ -504,11 +504,11 @@
 
 *(그는 비누 꾸러미를 초록 가방의 바질 아래에 밀어 넣는다.)*
 
-**Clément** : 9시 40분. 신호 5분 전이다.
+**Clément** : 9시 40분이라 서둘러 가야겠어요. 좋은 하루 보내세요!
 
-**Le marchand** : 계속하세요.
+**Le marchand** : 손님도요! 바질 잊지 마세요, 가방 맨 밑에 있어요.
 
-**Clément** : 향신료 통로로 간다. 브란트는 반대편에서 올 것이다.
+*(클레망은 향신료 통로로 향한다. 브란트는 반대편에서 올 것이다. 신호 5분 전이다.)*
 
 ### 장면 5. Premier échec — 향신료 가판대 앞
 
@@ -560,13 +560,13 @@
 
 **Mercier** : 동작을 미리 준비하세요. 물건은 이미 손에, 소매나 가방 안에 숨겨져 있어야 합니다.
 
-**Clément** : 알겠습니다.
+**Clément** : 소매 속에 눈에 띄지 않게요?
 
 **Mercier** : 다른 사람들과 같은 속도로 걸으세요. 더 빠르지도 느리지도 않게요.
 
 **Lucie** : 두 가방이 스칠 때 자기 가방을 열고 물건을 놓는 거네요.
 
-**Mercier** : 그렇죠. 상대의 가방은 지갑을 찾느라 열려 있습니다. 반 걸음, 손 한 번입니다.
+**Mercier** : 그렇죠. 상대의 가방은 지갑을 찾느라 이미 열려 있습니다. 반 걸음, 손 한 번입니다.
 
 **Clément** : 저도 지갑을 찾는 것처럼 보이게 해야겠군요.
 
@@ -594,9 +594,9 @@
 
 **La fromagère** : 7유로 80센트입니다. 카드로 하시나요?
 
-**Clément** : 현금으로 할게요. 카드는 싫어하시죠, 아니에요?
+**Clément** : 현금으로 할게요. 그편이 낫죠, 아니에요?
 
-**La fromagère** : 받긴 하지만 소액은 수수료가 들어서요.
+**La fromagère** : 둘 다 괜찮아요, 그래도 소액은 카드 수수료가 들어서요.
 
 **Clément** : 이해합니다. 8유로입니다. 거스름돈으로 커피나 드세요.
 
@@ -630,7 +630,7 @@
 
 *(두 사람은 뒤돌아보지 않고 서로 반대쪽으로 멀어진다.)*
 
-**Clément** : 2초. 어쩌면 그보다 덜. 감히 세어 보지 못했다.
+**Clément** : 2초. 어쩌면 그보다 덜. 감히 세어 보지 못했어요.
 
 **Mercier** : 아주 좋습니다. 하지만 너무 길게 말했어요. 스쳐 가기에 다섯 문장은 많습니다.
 
@@ -660,7 +660,7 @@
 
 **Clément** : 또 누가 우리를 지켜볼 수 있었습니까?
 
-**Mercier** : 말씀드렸죠. 이를테면 껌에 지나치게 신경 쓰는 낯선 사람 같은 거요.
+**Mercier** : 이를테면 껌에 지나치게 신경 쓰는 낯선 사람 같은 거요.
 
 **Lucie** : 아, 치즈 가게 근처의 젊은 남자요? 이상하게 씹고 있더라고요.
 
@@ -686,7 +686,7 @@
 
 **Clément** : 이런 직업으로 인턴을 하신 적이 있어요?
 
-**Lucie** : 외교관들을 상대하는 번역 회사에서요. 결국 별로 다르지 않아요.
+**Lucie** : 외교관들을 위해 일하는 번역 회사에서요. 결국 별로 다르지 않아요.
 
 **Clément** : 뭐가 같은데요?
 

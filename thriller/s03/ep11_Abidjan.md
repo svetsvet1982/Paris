@@ -44,7 +44,7 @@
 
 **Lucie** : Mercier a vécu partout, ou alors il l'invente.
 
-**Clément** : Dors un peu. L'hôtesse annonce déjà la descente dans trois heures.
+**Clément** : Dors un peu. L'hôtesse a dit qu'on atterrit dans trois heures.
 
 **Lucie** : Trois heures, c'est long. Réveille-moi à l'atterrissage, pas avant.
 
@@ -78,7 +78,7 @@
 
 **Lucie** : Le pont qui traverse la lagune, c'est bien celui-là ?
 
-**Le chauffeur** : Oui, madame. C'est le pont Houphouët. Si vous voulez de l'air, regardez à gauche.
+**Le chauffeur** : Oui, madame. C'est le grand pont de la lagune. Si vous voulez de l'air, regardez à gauche.
 
 **Clément** : Merci. On descendra à la fin du pont, devant le feu.
 
@@ -118,17 +118,17 @@
 
 *(Maître Kouamé pose sur la table un classeur gris, épais comme une bible.)*
 
-**Kouamé** : Voici l'exemplaire de la banque. Et voici le vôtre, que vous avez apporté de Luanda ?
+**Kouamé** : Voici l'exemplaire de la banque. Vous n'avez pas apporté le vôtre, je suppose ?
 
-**Clément** : Nous l'avons lu, mais nous ne l'avons pas apporté. Il est resté là-bas.
+**Clément** : Nous l'avons lu à Luanda, mais nous ne l'avons pas emporté. Il y est resté.
 
 **Kouamé** : Alors vous comparerez de mémoire. Courageux.
 
-**Lucie** : Clément a un système. Il m'explique ?
+**Lucie** : Clément a un système, maître. Vas-y, explique.
 
 **Clément** : Pour comparer deux versions, on procède dans l'ordre : le nombre de pages, d'abord.
 
-**Kouamé** : Je vous écoute avec intérêt.
+**Kouamé** : Mes stagiaires commencent toujours par les clauses. Ils y perdent des heures.
 
 **Clément** : Ensuite les en-têtes et les pieds de page : date, numéro de version, nom du cabinet.
 
@@ -174,7 +174,7 @@
 
 **Clément** : Il manque lequel ? Réfléchis, ne regarde pas encore.
 
-**Lucie** : L'article dix-cinq : « Dispositif de sécurité et d'inspection indépendante ».
+**Lucie** : L'article quinze : « Dispositif de sécurité et d'inspection indépendante ».
 
 **Clément** : Regarde bien. Il est absent, ou renuméroté ?
 
@@ -208,7 +208,7 @@
 
 **Lucie** : Vers où ?
 
-**Clément** : Je dois chercher. Les trois millions ont peut-être rejoint la ligne « divers ».
+**Clément** : Je ne sais pas encore. Les trois millions ont peut-être rejoint la ligne « divers ».
 
 **Lucie** : « Divers », avec une augmentation de trois millions ?
 
@@ -332,11 +332,11 @@
 
 **Lucie** : Le réceptionniste m'a donné un petit mot : une inspectrice veut nous rencontrer.
 
-**Clément** : Qui lui a donné notre adresse ? Nous n'avons parlé à personne.
+**Clément** : Qui lui a dit où nous logeons ? Nous n'avons parlé à personne.
 
 **Lucie** : Peut-être Aubry. Ou peut-être Kouamé.
 
-**Clément** : Je préfère savoir. Tu veux bien monter les marches avec moi ?
+**Clément** : Je préfère savoir qui. Tu veux bien venir interroger le réceptionniste avec moi ?
 
 **Lucie** : Pour une fois, tu me demandes quelque chose. Je viens.
 
@@ -389,7 +389,7 @@
 
 **Lucie** : 아침마다 이렇게 낙천적이야?
 
-**Clément** : 커피를 못 마신 날만. 너는 무섭니?
+**Clément** : 커피를 못 마신 날만. 너는 무서워?
 
 **Lucie** : 조금. 거리의 언어를 모르는 나라에서 일해 본 적이 없어.
 
@@ -405,7 +405,7 @@
 
 **Lucie** : 메르시에는 안 살아 본 데가 없거나, 지어내는 거거나겠지.
 
-**Clément** : 좀 자. 승무원이 벌써 세 시간 뒤 하강한다고 안내하네.
+**Clément** : 좀 자. 승무원이 세 시간 뒤 착륙한다고 했어.
 
 **Lucie** : 세 시간이면 길어. 착륙할 때 깨워, 그 전엔 말고.
 
@@ -439,7 +439,7 @@
 
 **Lucie** : 석호를 건너는 다리가 저거 맞죠?
 
-**Le chauffeur** : 맞습니다, 부인. 우푸에 다리예요. 바람을 쐬고 싶으면 왼쪽을 보세요.
+**Le chauffeur** : 맞습니다, 부인. 라군 대교예요. 바람을 쐬고 싶으면 왼쪽을 보세요.
 
 **Clément** : 감사합니다. 다리 끝 신호등 앞에서 내릴게요.
 
@@ -479,17 +479,17 @@
 
 *(쿠아메 변호사가 성경책만큼 두꺼운 회색 바인더를 탁자에 올려놓는다.)*
 
-**Kouamé** : 이게 은행용 사본입니다. 그럼 루안다에서 가져오신 건 이쪽이죠?
+**Kouamé** : 이게 은행용 사본입니다. 가져오신 사본은 없으시겠지요?
 
-**Clément** : 읽었지만 가져오지는 않았습니다. 거기에 남겨 뒀습니다.
+**Clément** : 루안다에서 읽었지만 가져오지는 않았습니다. 거기에 남겨 뒀습니다.
 
 **Kouamé** : 그럼 기억에 의지해 대조하시겠군요. 용감하십니다.
 
-**Lucie** : 클레망에게 방법이 있어요. 설명해 줄래?
+**Lucie** : 클레망에게 방법이 있어요, 변호사님. 어서 설명해 봐.
 
 **Clément** : 두 판본을 비교할 때는 순서대로 합니다. 먼저 쪽수입니다.
 
-**Kouamé** : 흥미롭게 듣고 있습니다.
+**Kouamé** : 제 수습 변호사들은 늘 조항부터 시작합니다. 거기서 몇 시간씩 허비하지요.
 
 **Clément** : 다음으로 머리글과 바닥글입니다. 날짜, 판본 번호, 사무소 이름.
 
@@ -569,7 +569,7 @@
 
 **Lucie** : 어디로?
 
-**Clément** : 찾아봐야지. 300만이 "기타" 항목으로 합쳐졌을지도 몰라.
+**Clément** : 아직 몰라. 300만이 "기타" 항목으로 합쳐졌을지도 몰라.
 
 **Lucie** : "기타" 항목이 300만 늘었다고?
 
@@ -693,11 +693,11 @@
 
 **Lucie** : 접수 직원이 쪽지를 줬어. 점검관 한 분이 우리를 만나고 싶대.
 
-**Clément** : 누가 우리 주소를 알려 줬지? 아무에게도 말하지 않았는데.
+**Clément** : 누가 우리 숙소를 알려 줬지? 아무에게도 말하지 않았는데.
 
 **Lucie** : 국장님일지도, 쿠아메일지도 몰라.
 
-**Clément** : 알아봐야겠어. 계단 같이 올라가 줄래?
+**Clément** : 누군지 알아야겠어. 접수 직원한테 같이 물어봐 줄래?
 
 **Lucie** : 웬일로 네가 부탁을 다 하네. 갈게.
 

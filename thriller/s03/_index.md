@@ -1,6 +1,6 @@
 # S3 · Pétrole bleu — A–Z 색인
 
-핵심 표현 280개 (화 번호는 등장 화)
+핵심 표현 279개 (화 번호는 등장 화)
 
 | 표현 | 레벨 | 뜻 | 화 |
 |---|---|---|---|
@@ -8,16 +8,13 @@
 | « Je ne crois pas » n'est pas une réponse. | B2 | "아닌 것 같다"는 대답이 아니다 | 12 |
 | « Permis » n'est pas « provoqué ». | C1 | "용인"은 "유발"이 아니다 | 15 |
 | **A** | | | |
+| à cause de | B1 | ~ 때문에 | 5 |
 | À condition que je choisisse ma chaise. | B2 | 내가 내 의자를 고른다는 조건으로 | 12 |
 | à emporter | A2 | 포장해 가는 | 7 |
 | à grignoter | B1 | 가볍게 집어 먹을 것 | 3 |
-| à la dernière seconde | B1 | 마지막 순간에 | 5 |
 | à l'écart du bruit | B1 | 소음에서 떨어져 | 6 |
-| à perte de vue | B1 | 시야가 닿는 데까지, 끝없이 | 4 |
 | à point / saignante | B1 | 적당히 익힌 / 레어 (고기·생선 굽기) | 2 |
 | à trois milles | B2 | 3마일 거리에서 | 14 |
-| Un à zéro pour moi | B1 | 나의 1 대 0이다 (점수 표현) | 5 |
-| s'accrocher à la barre | B1 | 봉을 붙잡다 | 5 |
 | un agent démasqué | B2 | 정체가 드러난 요원 | 4 |
 | Une anomalie est déjà un début. | B2 | 이상 징후 자체가 이미 출발점이다 | 10 |
 | après coup | B2 | 사후에, 뒤늦게 | 13 |
@@ -34,7 +31,7 @@
 | les bavardages | B2 | 수다, 잡담 | 9 |
 | une belle fidélité | B1 | 훌륭한 의리 | 3 |
 | bien placé | B2 | 영향력 있는 위치에 있는 | 8 |
-| un bon fond | B2 | 심성이 좋음 | 12 |
+| avoir bon fond | B2 | 심성이 좋다 | 12 |
 | le brossage / brosser | B2 | 스쳐 가며 물건을 주고받기 | 4 |
 | **C** | | | |
 | Ça ira. | A2 | 그걸로 충분해요. | 6 |
@@ -74,12 +71,10 @@
 | de profil | B1 | 옆모습으로 | 4 |
 | décaler une inspection | B1 | 점검을 미루다 | 6 |
 | une déformation professionnelle | B2 | 직업병 | 3 |
-| un déjeuner sur le pouce | B1 | 간단히 때우는 점심 | 7 |
 | Un délai très court | B1 | 아주 짧은 기간 | 13 |
 | un demi-aveu | C1 | 반쯤의 시인(自認) | 15 |
 | un demi-pas / un coup de main | B1 | 반 걸음 / 재빠른 손동작 | 4 |
 | le dernier maillon de la chaîne | B2 | 사슬의 마지막 고리 | 13 |
-| un détour | B1 | 우회 | 5 |
 | Deux sur cinq | B1 | 다섯 중 둘 | 9 |
 | un dîner à part | B1 | 특별한(따로 떼어 놓은) 만찬 | 9 |
 | Dis « quelqu'un a donné l'ordre » | C1 | "누군가 명령을 내렸다"고 해라 | 14 |
@@ -104,6 +99,7 @@
 | être à l'aise | A2 | 편안하다 | 1 |
 | être du cabinet de | B2 | ~의 비서실 소속이다 | 8 |
 | être en apprentissage | B1 | 배우는 중이다 | 3 |
+| être en retard | A2 | 늦다 | 5 |
 | être rattaché à l'ambassade | B2 | 대사관 소속이다 | 7 |
 | Évitez de conclure. | B2 | 결론짓는 것은 피하십시오 | 10 |
 | **F** | | | |
@@ -114,7 +110,7 @@
 | une fourchette | B2 | (수치의) 범위, 폭 | 10 |
 | **G** | | | |
 | gagner du temps | B1 | 시간을 벌다 | 1 |
-| Gardez la monnaie | A2 | 거스름돈은 가지세요 | 2 |
+| Gardez la monnaie | A2 | 거스름돈은 가지세요 | 2, 5 |
 | Gardez la monnaie. | A2 | 거스름돈은 가지세요 | 10 |
 | **H** | | | |
 | Heure, lieu, faits, victimes, mesures, besoins | B2 | 시각, 장소, 사실, 피해, 조치, 필요 사항 | 14 |
@@ -155,12 +151,12 @@
 | Je retiens la phrase. | B2 | 그 말을 기억해 두겠습니다 | 13 |
 | Je serai bref | B1 | 짧게 말하겠습니다 | 8 |
 | Je serai joignable | B2 | 연락 가능할 겁니다 | 6 |
+| je suis de passage | B1 | 잠깐 들른 길이다 | 5 |
 | Je tente la goyave | B1 | 구아바를 시도해 봅니다 | 8 |
 | Je vous préviens quand... | B1 | ~할 때 알려 드리겠습니다 | 11 |
 | J'écris d'abord, dans l'heure | B1 | 먼저 한 시간 안에 적는다 | 9 |
 | **L** | | | |
 | avoir l'air perdu | A2 | 길을 잃은 것처럼 보이다 | 5 |
-| laisser partir la rame | B1 | 열차를 보내다 | 5 |
 | laisser une trace | B1 | 흔적을 남기다 | 3 |
 | Les larmes, ça vient après. | B2 | 눈물은 나중에 온다 | 14 |
 | avoir le mérite d'être + 형용사 | B2 | ~하다는 장점이 있다 | 1 |
@@ -172,6 +168,7 @@
 | **M** | | | |
 | le maillon est faible | B2 | 고리가 약하다 | 15 |
 | malgré des alertes | B2 | 경고에도 불구하고 | 15 |
+| manger sur place | A2 | 매장에서 먹다 | 7 |
 | maquiller un chiffre | B2 | 숫자를 분칠하다·조작하다 | 7 |
 | marchander | B1 | 흥정하다 | 4 |
 | Mayday | B1 | 메이데이(조난 신호) | 14 |
@@ -195,13 +192,13 @@
 | **O** | | | |
 | l'obligation | B2 | 의무, 구속력 | 11 |
 | On mesure l'exposition | C1 | 노출 범위를 따져 보다 | 12 |
+| on ne peut rien y faire | B1 | 어쩔 수 없다 | 3 |
 | On n'enlève pas un maillon faible | C1 | 약한 고리를 빼지 않는다 | 15 |
 | on procède dans l'ordre | B2 | 순서대로 진행한다 | 11 |
 | un ordre de mission | B2 | 임무 명령서 | 13 |
 | l'ordre du jour | B1 | 안건 | 13 |
 | un oubli trop commode | B2 | 지나치게 편리한 망각 | 2 |
-| un ouvrage technique | B1 | 기술 서적 | 7 |
-| ouvrir le bal | B2 | 먼저 시작하다 | 3 |
+| un ouvrage sur | B1 | ~에 관한 책 | 7 |
 | **P** | | | |
 | un papier cadeau | A2 | 선물 포장지 | 7 |
 | par paliers | C1 | 단계적으로 | 14 |
@@ -233,13 +230,15 @@
 | Qu'est-ce qui vous ferait plaisir ? | B1 | 무엇을 드릴까요? | 4 |
 | Qu'est-ce qu'il comprend ? | A2 | 무엇이 포함되어 있나요? | 2 |
 | une question de trop | B1 | 지나친 질문 하나 | 1 |
+| quinze jours d'écart | B1 | 보름 차이 | 7 |
+| quoi que ce soit | B2 | 무엇이든 | 4 |
 | qu'on le lise de travers | B2 | 잘못 읽다, 곡해하다 | 10 |
 | **R** | | | |
 | Raison de plus pour | B2 | ~해야 할 더 큰 이유다 | 6 |
 | ramasser | A2 | 줍다 | 4 |
 | une rame / une borne | B1 | 열차 한 편성 / 단말기 | 5 |
+| rater son tram | B1 | 트램을 놓치다 | 5 |
 | rattraper le coup | B2 | 사태를 수습하다 | 2 |
-| reconstituer / une signature qui se cache | B2 | 서명이 몸을 숨기다 (비유) | 7 |
 | le recouvrement des coûts | B2 | 비용 회수 | 10 |
 | Regarde ce qui manque. | B2 | 없는 것을 봐라 | 13 |
 | un registre des rescapés | C1 | 생존자 명부 | 14 |
@@ -278,7 +277,7 @@
 | un témoin qui devine | B2 | 짐작하는 증인 | 5 |
 | se tenir | B1 | 버티다, 몸가짐을 지키다 | 2 |
 | tenir (sur un homme fatigué) | B2 | (신분 등이) 유지되다 | 2 |
-| tenue de ville | B1 | 평상복(격식 있는 일상복) | 9 |
+| tenue de ville | B1 | 단정한 외출복(정장에 준하는 복장) | 9 |
 | le terrain | B1 | 현장 | 7 |
 | tirer un fil | B2 | 실을 당기다 (화제를 이어 가다) | 3 |
 | faire tomber (un agent) | B2 | 무너뜨리다, 낙마시키다 | 2 |

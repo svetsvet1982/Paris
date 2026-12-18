@@ -118,11 +118,11 @@
 
 **Clément** : C'est entendu, docteur. Monsieur Morisse, je commence par le début, si vous le permettez.
 
-**Morisse** : Le début, c'est mille neuf cent quatre-vingt-dix et quelques. Un garçon nommé Tilleul.
+**Morisse** : Le début, c'est mille neuf cent quatre-vingt-dix-huit. Un homme nommé Daniel Revel, dit Tilleul.
 
-**Clément** : Le vrai Tilleul, celui qui est mort.
+**Clément** : Le vrai Tilleul, celui dont l'acte de décès est au douzième arrondissement.
 
-**Morisse** : Mort à vingt-six ans, d'une bêtise de montagne. Personne ne l'a pleuré, il n'avait qu'une tante.
+**Morisse** : Mort après Beyrouth, sans bruit. Personne ne l'a pleuré, il n'avait qu'une tante.
 
 **Clément** : Et vous avez gardé son état civil.
 
@@ -220,9 +220,9 @@
 
 **Morisse** : J'ai fait une chose : j'ai gardé Garnier près de moi, pour qu'il ait au moins un ami dans la maison.
 
-**Clément** : Un ami qui vous observait vous laisser faire.
+**Clément** : Un ami qui vous regardait laisser faire.
 
-**Morisse** : Ne sois pas cruel, tu ne l'es pas assez bien pour que ça te réussisse.
+**Morisse** : Ne sois pas cruel, tu n'y es pas assez doué pour que cela te réussisse.
 
 **Clément** : Pardon. Je suis en colère contre lui, et contre vous, et ça ne se déguise pas très bien.
 
@@ -276,7 +276,7 @@
 
 **Aubry** : Je vous écoute. Soyez bref, je déjeune avec le ministre dans une heure.
 
-**Clément** : Déposition obtenue, signée par Morisse et par le docteur Lambert. Garnier agissait sous contrainte familiale.
+**Clément** : Déposition obtenue, signée par Morisse et par le docteur Lambert. Garnier agissait sous la contrainte, par peur pour sa famille.
 
 **Aubry** : Quel type de contrainte ? Précisez les termes, car le juge les pèsera.
 
@@ -290,7 +290,7 @@
 
 **Clément** : Vous craignez un testament arrangé ?
 
-**Aubry** : Je crains les confessions qui arrivent au moment où elles nous arrangent. Gardez le document sous scellé.
+**Aubry** : Je crains les confessions qui arrivent au moment où elles nous arrangent. Placez le document sous scellés.
 
 **Clément** : Je le fais déposer au coffre de la Direction avant ce soir.
 
@@ -345,7 +345,7 @@
 | 5 | tenir compte de | B2 | ~을 참작하다, 고려하다 | 장면 7 |
 | 6 | se rétracter | C1 | 진술을 철회하다, 말을 바꾸다 | 장면 3 |
 | 7 | procès-verbal | C1 | 조서, 공식 기록 | 장면 6 |
-| 8 | mettre sous scellé | C1 | 봉인하다 | 장면 9 |
+| 8 | sous scellés | C1 | 봉인된 상태로, 봉인하여 | 장면 9 |
 | 9 | un geôlier plus patient que la peur | C1 | 공포보다 참을성 있는 간수 (관용적 수사) | 장면 5 |
 | 10 | se faire payer en promesses | C1 | 약속으로 값을 치르게 하다 | 장면 1 |
 | 11 | sur la foi de | C1 | ~만 믿고, ~을 근거로 | 장면 8 |
@@ -461,11 +461,11 @@
 
 **Clément** : 알겠습니다, 선생님. 모리스 씨, 괜찮으시다면 처음부터 시작하겠습니다.
 
-**Morisse** : 처음이라면 1990년대 어느 해지. 틸욀이라는 청년이었네.
+**Morisse** : 처음이라면 1998년이지. 다니엘 르벨, 일명 틸욀이라는 사람이었네.
 
-**Clément** : 진짜 틸욀, 죽은 사람이요.
+**Clément** : 진짜 틸욀이군요, 사망 신고가 12구에 되어 있는 사람.
 
-**Morisse** : 스물여섯에 산에서 어이없이 죽었지. 이모 한 분 말고는 아무도 울지 않았어.
+**Morisse** : 베이루트 이후에 조용히 죽었지. 이모 한 분 말고는 아무도 울지 않았어.
 
 **Clément** : 그리고 선생님이 그의 호적을 보관하셨군요.
 

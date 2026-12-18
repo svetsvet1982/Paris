@@ -20,7 +20,7 @@
 
 **Morisse** : Vous êtes en retard de deux minutes. Je les ai passées avec Balzac.
 
-**Clément** : Le métro a eu un problème de signalisation. Je m'excuse.
+**Clément** : Le métro a eu un problème de signalisation. Excusez-moi.
 
 **Morisse** : Ne vous excusez pas. Un retard s'observe, il ne se reproche pas. Tenez, regardez ceci.
 
@@ -98,7 +98,7 @@
 
 **Morisse** : Je vous l'ai dit : vous êtes un homme de méthode. C'est une faiblesse, mais on s'en servira.
 
-**Clément** : Il reste Roy, la liaison de Bruxelles. Elle sera le hêtre.
+**Clément** : Il reste Roy, l'officier de liaison de Bruxelles. Elle sera le hêtre.
 
 **Morisse** : Pourquoi le hêtre ?
 
@@ -168,9 +168,9 @@
 
 **Clément** : Le saule a lu trois dossiers lundi.
 
-**Morisse** : Vous voyez ? Vous n'avez plus ri.
+**Morisse** : Vous voyez ? Plus de rire, plus de visage. Il ne reste qu'une lecture.
 
-**Clément** : Je n'avais pas ri non plus tout à l'heure. Mais oui, c'est plus léger à dire. Et plus lourd à porter.
+**Clément** : Oui, c'est plus léger à dire. Et plus lourd à porter.
 
 ### 장면 6. Une personne devient un fait — 같은 열람석, 낮 12시 50분
 
@@ -356,7 +356,7 @@
 
 *(모리스가 먼저 와서 헌책 진열대 위로 몸을 숙이고 있다. 돌아보지 않는다.)*
 
-**Morisse** : 이 분 늦으셨네요. 저는 발자크와 그 시간을 보냈습니다.
+**Morisse** : 2분 늦으셨네요. 저는 발자크와 그 시간을 보냈습니다.
 
 **Clément** : 지하철 신호 문제가 있었습니다. 죄송합니다.
 
@@ -506,9 +506,9 @@
 
 **Clément** : 버드나무는 월요일에 서류 세 건을 읽었다.
 
-**Morisse** : 보세요? 이제 웃지 않으셨어요.
+**Morisse** : 보세요? 웃음도 얼굴도 없습니다. 판독만 남죠.
 
-**Clément** : 아까도 웃지 않았어요. 하지만 맞아요, 말하긴 더 가볍고 짊어지긴 더 무겁군요.
+**Clément** : 네, 말하긴 더 가볍고 짊어지긴 더 무겁군요.
 
 ### 장면 6. Une personne devient un fait — 같은 열람석, 낮 12시 50분
 

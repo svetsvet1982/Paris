@@ -14,7 +14,7 @@
 
 ## 1. 원어 대사
 
-### 장면 1. L'embarquement — 비리디 부두, 새벽 5시
+### 장면 1. L'embarquement — 아비장 부두, 새벽 5시
 
 *(La nuit n'est pas finie. Le navire de ravitaillement attend, moteurs au ralenti.)*
 
@@ -24,7 +24,7 @@
 
 **Le second** : Très bien. Vous avez vos gilets de sauvetage ?
 
-**Lucie** : Nous les avons reçus hier à la base. Ils sont dans le sac.
+**Lucie** : Nous les avons reçus jeudi à la base. Ils sont dans le sac.
 
 **Le second** : Mettez-les maintenant. Le commandant ne tolère personne sans gilet après le quai.
 
@@ -40,7 +40,7 @@
 
 **Le second** : Je ne décide pas du planning, mademoiselle. Je fais embarquer.
 
-**Diallo** : Quelle heure, pour l'appareillage ?
+**Diallo** : À quelle heure part le navire de ravitaillement ?
 
 **Le second** : Cinq heures vingt, dès que le dernier passager est à bord.
 
@@ -72,7 +72,7 @@
 
 **Clément** : Combien dans la salle blindée ?
 
-**Le commandant** : Je ne le sais pas. Je transporte, je ne compte pas ceux qui travaillent.
+**Le commandant** : Je ne sais pas. Je transporte, je ne compte pas ceux qui travaillent.
 
 *(Lucie regarde l'horizon et serre contre elle son gilet orange.)*
 
@@ -98,9 +98,9 @@
 
 **Voix radio** : Poste deux, bien reçu. Les vannes sont fermées.
 
-**Clément** : C'est le début de l'essai ?
+**Clément** : Jusqu'où montent-ils ?
 
-**L'opérateur** : Oui. On monte à deux cents, puis à trois cents, par paliers.
+**L'opérateur** : Jusqu'à trois cents bars, par paliers. Chaque palier est contrôlé.
 
 **Voix radio** : Pression à cent cinquante. Aucune fuite détectée.
 
@@ -238,9 +238,9 @@
 
 **Clément** : Heure : huit heures cinquante-quatre. Lieu : plateforme, zone de contrôle.
 
-**Aubry** : Continuez.
+**Aubry** : Combien de personnes travaillaient dans cette zone ?
 
-**Clément** : Faits : pendant l'essai, le capteur quatre a dévié de huit à douze pour cent. L'ordre de continuer est venu d'un bureau, par téléphone.
+**Clément** : Inconnu, le registre nous le dira. Faits : pendant l'essai, le capteur quatre a dévié de huit à douze pour cent. L'ordre de continuer est venu d'un bureau, par téléphone.
 
 **Aubry** : Qui a transmis l'ordre ?
 
@@ -394,7 +394,7 @@
 
 ## 3. 한글 번역
 
-### 장면 1. L'embarquement — 비리디 부두, 새벽 5시
+### 장면 1. L'embarquement — 아비장 부두, 새벽 5시
 
 *(밤은 아직 끝나지 않았다. 보급선이 엔진을 공회전시키며 기다린다.)*
 
@@ -404,7 +404,7 @@
 
 **Le second** : 좋습니다. 구명조끼는 가지고 계십니까?
 
-**Lucie** : 어제 기지에서 받았어요. 가방에 있습니다.
+**Lucie** : 목요일에 기지에서 받았어요. 가방에 있습니다.
 
 **Le second** : 지금 입으세요. 선장님은 부두를 벗어나면 조끼 없는 사람을 허용하지 않으십니다.
 
@@ -420,7 +420,7 @@
 
 **Le second** : 일정은 제가 정하지 않습니다, 아가씨. 저는 태우기만 합니다.
 
-**Diallo** : 출항은 몇 시입니까?
+**Diallo** : 보급선은 몇 시에 출항합니까?
 
 **Le second** : 5시 20분, 마지막 승객이 타는 대로입니다.
 
@@ -456,7 +456,7 @@
 
 *(뤼시가 수평선을 바라보며 주황색 조끼를 몸에 바싹 끌어안는다.)*
 
-**Lucie** : 이 세 시간이 오래 가겠지?
+**Lucie** : 이 세 시간, 오래 걸리겠지?
 
 **Clément** : 다른 시간들보다 오래 가진 않아. 주방에 가서 커피 마셔.
 
@@ -478,9 +478,9 @@
 
 **Voix radio** : 2번 부서, 수신 양호. 밸브 닫힘.
 
-**Clément** : 시험 시작입니까?
+**Clément** : 어디까지 올립니까?
 
-**L'opérateur** : 네. 200바까지, 그다음 300바까지 단계적으로 올립니다.
+**L'opérateur** : 300바까지 단계적으로 올립니다. 단계마다 확인하고요.
 
 **Voix radio** : 압력 150. 누출 감지 없음.
 
@@ -618,9 +618,9 @@
 
 **Clément** : 시각, 8시 54분. 장소, 플랫폼 통제 구역.
 
-**Aubry** : 계속하십시오.
+**Aubry** : 그 구역에서 몇 명이 일하고 있었습니까?
 
-**Clément** : 사실. 시험 중 4번 센서가 8퍼센트에서 12퍼센트까지 벗어났습니다. 계속하라는 명령은 사무실에서 전화로 내려왔습니다.
+**Clément** : 미확인입니다, 명부로 알게 될 겁니다. 사실. 시험 중 4번 센서가 8퍼센트에서 12퍼센트까지 벗어났습니다. 계속하라는 명령은 사무실에서 전화로 내려왔습니다.
 
 **Aubry** : 누가 명령을 전달했습니까?
 
@@ -684,7 +684,7 @@
 
 *(식당에서 담요를 두른 생존자들이 말없이 차를 마신다.)*
 
-**Diallo** : 명부에 서른두 명이 있어요. 아직 많이 빕니다.
+**Diallo** : 명부에 서른두 명이 있어요. 아직 많이 빠져 있어요.
 
 **Clément** : 디아요 씨, 이름마다 옆에 날짜와 시간을 적으셔야 합니다.
 

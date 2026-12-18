@@ -6,7 +6,7 @@
 | 첩보 기술 | 중개인 평가 |
 | 일상 장면 | 시장 |
 | 난이도 | A2~B1 |
-| 분량 | 대사 144턴 · 장면 10개 · 핵심 표현 21개 |
+| 분량 | 대사 143턴 · 장면 10개 · 핵심 표현 21개 |
 
 > 클레망은 마르크 뒤레로서 중개인 이드리사 마이가를 만난다. 마이가는 프랑스어와 현지어를 오가며 상대에 따라 다른 이야기를 한다. 클레망은 시장에서의 흥정과 점심, 두 개의 서로 다른 이야기를 비교해 이 중개인의 신뢰도와 동기를 평가한다.
 
@@ -58,7 +58,7 @@
 
 **Clément** : Merci de me recevoir, monsieur Maïga. On m'a beaucoup parlé de vous.
 
-**Maïga** : On parle toujours de moi, c'est mon métier d'être parlé. Asseyez-vous.
+**Maïga** : On parle toujours de moi, je vis de ce qu'on dit de moi. Asseyez-vous.
 
 **Clément** : J'ai besoin de contacts pour acheter des pompes et du matériel d'irrigation.
 
@@ -132,7 +132,7 @@
 
 **Clément** : Donc de bons clients pour moi.
 
-**Maïga** : Excellents. Des gens sérieux, avec de gros moyens, qui paient à l'heure.
+**Maïga** : Excellents. Des gens sérieux, avec de gros moyens, qui paient dans les délais.
 
 **Clément** : Et vous travaillez pour eux ?
 
@@ -158,7 +158,7 @@
 
 **Le fonctionnaire** : Orelys ? Ces gens-là ne m'ont rien envoyé. Un petit dossier, très léger.
 
-**Maïga** : Justement, c'est pourquoi je suis là pour les aider. Ils sont discrets, mais pas riches.
+**Maïga** : C'est justement pour ça que je les aide. Ils sont discrets, mais pas riches.
 
 **Clément** : Pas riches ? Je croyais qu'ils avaient de gros moyens.
 
@@ -168,7 +168,7 @@
 
 **Maïga** : À bientôt, cher ami. Mes salutations à votre épouse.
 
-**Clément** : Une heure plus tôt, des gens sérieux, riches. Maintenant, discrets, pas riches.
+*(Clément pense : une heure plus tôt, des gens sérieux et riches ; maintenant, des gens discrets et pas riches.)*
 
 ### 장면 6. L'explication — 강변 식당, 오후 2시
 
@@ -226,7 +226,7 @@
 
 **Garnier** : Et il t'a testé ?
 
-**Clément** : Il m'a demandé qui payait mon billet, puis il a prononcé « Orelys » le premier.
+**Clément** : Il m'a demandé qui payait mon billet, puis c'est lui qui a parlé d'Orelys le premier.
 
 **Garnier** : Pourquoi, d'après toi ?
 
@@ -294,7 +294,7 @@
 
 **Clément** : Et si je refuse ?
 
-**Maïga** : Nous resterons amis, et vous aurez toujours votre pompe.
+**Maïga** : Nous resterons amis, et vous aurez quand même vos pompes.
 
 **Clément** : Alors je vous donnerai ma réponse demain, avant le déjeuner.
 
@@ -304,19 +304,19 @@
 
 **L'officier** : Permanence de nuit, j'écoute. Vous avez une note à transmettre ?
 
-**Clément** : Oui, une note chiffrée sur l'intermédiaire I. M. Je vous la dicte les points principaux.
+**Clément** : Oui, une note chiffrée sur l'intermédiaire I. M. Je vous en dicte les points principaux.
 
 **L'officier** : Allez-y, je note.
 
 **Clément** : Accès : B. Fiabilité : C. Motivation : financière et familiale.
 
-**L'officier** : Autre chose ?
+**L'officier** : Et sa façon de travailler ?
 
 **Clément** : Il adapte son discours à son interlocuteur, mais sans mensonge pur. Deux versions sur Orelys, aucune appuyée par un document.
 
 **L'officier** : Vous le jugez dangereux ?
 
-**Clément** : Pas par lui-même. Il m'a testé, puis demandé un service : c'est une méthode d'approche classique.
+**Clément** : Pas par lui-même. Il m'a testé, puis il m'a demandé un service : c'est une méthode d'approche classique.
 
 **L'officier** : Recommandation ?
 
@@ -345,9 +345,9 @@
 | 5 | Soyez le bienvenu | A2 | 환영합니다 | 장면 2 |
 | 6 | s'adapter à son interlocuteur | B1 | 대화 상대에 맞추다 | 장면 3 |
 | 7 | Pour être honnête, il faut d'abord être vivant | B2 | 정직하려면 먼저 살아 있어야 한다 | 장면 3 |
-| 8 | à l'heure | A2 | 제때 | 장면 4 |
+| 8 | payer dans les délais | B1 | 기한 내에 지불하다 | 장면 4 |
 | 9 | du bissap | B1 | 비삽(히비스커스) 음료 | 장면 4 |
-| 10 | un courtier | B1 | 중개인 | 장면 4·6 |
+| 10 | un courtier | B1 | 중개인 | 장면 4 |
 | 11 | Chacun voit ce qu'il veut voir | B1 | 누구나 보고 싶은 것을 본다 | 장면 5 |
 | 12 | inspirer confiance | B1 | 신뢰감을 주다 | 장면 6 |
 | 13 | la vérité est entre les deux | B1 | 진실은 그 둘 사이에 있다 | 장면 6 |
@@ -408,7 +408,7 @@
 
 **Clément** : 만나 주셔서 감사합니다, 마이가 씨. 말씀 많이 들었어요.
 
-**Maïga** : 사람들은 늘 제 얘기를 합니다. 말 오르내리는 게 제 직업이죠. 앉으세요.
+**Maïga** : 사람들은 늘 제 얘기를 하죠. 저는 그 말들로 먹고삽니다. 앉으세요.
 
 **Clément** : 펌프와 관개 설비를 구입할 거래처가 필요합니다.
 
@@ -482,7 +482,7 @@
 
 **Clément** : 그럼 저한테는 좋은 고객이겠군요.
 
-**Maïga** : 최고죠. 진지하고, 자금력이 크고, 제때 지불하는 사람들입니다.
+**Maïga** : 최고죠. 진지하고, 자금력이 크고, 기한 내에 지불하는 사람들입니다.
 
 **Clément** : 그들을 위해 일하시나요?
 
@@ -508,7 +508,7 @@
 
 **Le fonctionnaire** : 오렐리스요? 그쪽에서는 제게 보낸 게 없습니다. 아주 가벼운 서류 하나뿐이에요.
 
-**Maïga** : 그래서 제가 돕고 있는 거죠. 조용하긴 하지만 부자는 아니에요.
+**Maïga** : 그래서 제가 돕고 있는 겁니다. 조용하긴 하지만 부자는 아니에요.
 
 **Clément** : 부자가 아니라고요? 자금력이 크다고 들었는데요.
 
@@ -518,7 +518,7 @@
 
 **Maïga** : 곧 뵙죠, 친구여. 부인께 안부 전해 주세요.
 
-**Clément** : 한 시간 전에는 진지하고 부유한 사람들. 지금은 조용하고 부유하지 않은 사람들.
+*(클레망은 생각한다. 한 시간 전에는 진지하고 부유한 사람들, 지금은 조용하고 부유하지 않은 사람들.)*
 
 ### 장면 6. L'explication — 강변 식당, 오후 2시
 
@@ -576,7 +576,7 @@
 
 **Garnier** : 그리고 널 시험했어?
 
-**Clément** : 누가 비행기 값을 내는지 묻더니 "오렐리스"를 먼저 꺼냈어.
+**Clément** : 누가 비행기 값을 내는지 묻더니, 오렐리스 얘기를 먼저 꺼낸 건 그쪽이야.
 
 **Garnier** : 네 생각엔 왜?
 
@@ -644,7 +644,7 @@
 
 **Clément** : 제가 거절하면요?
 
-**Maïga** : 우리는 친구로 남고, 당신은 여전히 펌프를 얻게 될 겁니다.
+**Maïga** : 우리는 친구로 남고, 당신은 그래도 펌프를 구하게 될 겁니다.
 
 **Clément** : 그럼 내일 점심 전에 답을 드리겠습니다.
 
@@ -660,7 +660,7 @@
 
 **Clément** : 접근성 B. 신뢰도 C. 동기는 금전적이고 가족적입니다.
 
-**L'officier** : 다른 건요?
+**L'officier** : 일하는 방식은요?
 
 **Clément** : 상대에 맞춰 말을 바꾸지만 순수한 거짓말은 아닙니다. 오렐리스에 대해 두 버전이 있고, 어느 쪽도 문서 근거가 없습니다.
 

@@ -158,13 +158,13 @@
 
 **Hélène** : Disons : jusqu'à présent. Tu es content, tu as ta nuance.
 
-**Clément** : Je ne cherche pas des nuances. Je cherche à comprendre pourquoi toi.
+**Clément** : Je ne cherche pas de nuances. Je cherche à comprendre pourquoi toi.
 
 ### 장면 6. La raison d'Hélène — 같은 테이블, 2시 20분
 
 **Hélène** : Tu veux la raison ? Elle est bête. Quand j'avais vingt-neuf ans, mon père s'est ruiné.
 
-**Clément** : Je m'en souviens. Tu ne l'as dit à personne.
+**Clément** : Cette année-là, tu es devenue silencieuse. Tu n'as rien dit à personne.
 
 **Hélène** : Quelqu'un m'a retrouvée à la sortie du ministère. Il m'a dit : « Nous pouvons arranger cela. »
 
@@ -204,11 +204,11 @@
 
 **Clément** : Mais tu sais qui.
 
-**Hélène** : Je sais qui l'a écrite. Je ne sais pas encore pourquoi elle ressemble à l'écriture de ton aïeul.
+**Hélène** : Je sais qui l'a écrite. Je ne sais pas encore pourquoi elle ressemble à l'écriture de ton grand-père.
 
-**Clément** : Vous avez donc au moins un point d'ombre. Voilà qui me rassure.
+**Clément** : Je ne t'ai jamais parlé de cette ressemblance. Vous m'avez donc regardé de près avant de m'inviter.
 
-**Hélène** : Tout organisme en a. Les meilleurs se reconnaissent à la façon dont ils s'en accommodent.
+**Hélène** : On regarde toujours de près. Mais nous aussi, nous avons un point d'ombre, et c'est celui-là. Tout organisme en a ; les meilleurs se reconnaissent à la façon dont ils s'en accommodent.
 
 **Clément** : Que me demandes-tu, Hélène ? Qu'attends-tu de moi ?
 
@@ -230,7 +230,7 @@
 
 **Hélène** : Je l'ai gardée. Je n'y vais plus. Une maison qu'on ne visite plus devient un reproche.
 
-**Clément** : Je connais cela. J'ai le coffre de mon grand-père dans ma chambre, depuis hier.
+**Clément** : Je connais cela. J'ai le coffre de mon grand-père chez moi, et je n'ose pas tout lire.
 
 **Hélène** : Alors tu sais déjà qu'on n'ouvre pas les coffres sans y laisser quelque chose.
 
@@ -252,9 +252,9 @@
 
 **Hélène** : Ton tour de quoi ? Je t'ai invité, donc c'est ma table.
 
-**Le patron** : Mesdames et messieurs, ne vous disputez pas. Voici la note, cent quarante et un euros.
+**Le patron** : Madame, monsieur, ne vous disputez pas. Voici la note, cent quarante et un euros.
 
-**Clément** : Partageons alors. Soixante-dix chacun, et trente centimes d'honneur.
+**Clément** : Partageons alors. Soixante-dix chacun, et l'euro restant pour l'honneur.
 
 **Hélène** : Tu fais toujours des comptes ronds quand il s'agit d'éviter une dette.
 
@@ -288,7 +288,7 @@
 
 **Hélène** : Tu as vu des listes de victimes que je n'ai pas vues. Montre-les-moi, un jour.
 
-**Clément** : Un jour, peut-être. Je te raccompagne à Paris ? Tu y retournes demain ?
+**Clément** : Un jour, peut-être. On se revoit à Paris ? Tu y retournes demain ?
 
 **Hélène** : Demain soir. Appelle-moi. Pas avant d'avoir envie de te disputer vraiment.
 
@@ -313,7 +313,7 @@
 | 5 | la régisseuse | C1 | (무대) 감독, 진행 총괄 (여성형) | 장면 4 |
 | 6 | brusquer | C1 | 거칠게 다루다, 서두르다 | 장면 4 |
 | 7 | avenant | C1 | (계약의) 부속 합의서 | 장면 4 |
-| 8 | ce n'est pas de la morale, c'est de l'administration | C1 | 도덕이 아니라 관리의 문제 (냉소적 정당화) | 장면 4 |
+| 8 | je ne parle pas de morale, je parle d'administration | C1 | 도덕이 아니라 관리의 문제 (냉소적 정당화) | 장면 4 |
 | 9 | on mange pour consentir | C1 | 동의하기 위해 먹는다 (식탁의 암묵적 합의) | 장면 5 |
 | 10 | s'abstenir de | C1 | ~을 삼가다 | 장면 5 |
 | 11 | rendre la pareille | B2 | 같은 방식으로 갚다 | 장면 6 |
@@ -480,7 +480,7 @@
 
 **Hélène** : 이유가 궁금해? 시시해. 내가 스물아홉일 때 아버지가 파산하셨어.
 
-**Clément** : 기억나. 넌 아무에게도 말하지 않았지.
+**Clément** : 그해에 넌 말수가 없어졌지. 아무에게도 말하지 않았고.
 
 **Hélène** : 어떤 사람이 부처 앞에서 나를 찾아왔어. "우리가 해결해 줄 수 있습니다"라고 했지.
 
@@ -520,11 +520,11 @@
 
 **Clément** : 하지만 누군지는 알지.
 
-**Hélène** : 누가 썼는지는 알아. 왜 네 조상의 필체와 닮았는지는 아직 몰라.
+**Hélène** : 누가 썼는지는 알아. 왜 네 할아버지의 필체와 닮았는지는 아직 몰라.
 
-**Clément** : 그럼 너희한테도 어두운 지점이 하나는 있다는 거네. 안심되는군.
+**Clément** : 나는 그 닮은 점을 네게 말한 적 없어. 그러니 초대하기 전에 나를 꼼꼼히 살폈다는 거네.
 
-**Hélène** : 모든 조직이 그래. 훌륭한 조직은 그걸 어떻게 감당하는지로 알아볼 수 있어.
+**Hélène** : 원래 꼼꼼히 보는 법이야. 하지만 우리에게도 석연치 않은 지점이 있어, 바로 그거야. 어떤 조직이든 그렇고, 훌륭한 조직은 그걸 어떻게 감당하는지로 알아볼 수 있어.
 
 **Clément** : 나한테 뭘 요구하는 거야, 엘렌? 나한테 뭘 바라지?
 
@@ -546,7 +546,7 @@
 
 **Hélène** : 갖고는 있어. 더는 안 가. 찾지 않는 집은 책망이 되어 버려.
 
-**Clément** : 알아. 나도 어제부터 할아버지 상자를 방에 두고 있거든.
+**Clément** : 알아. 나도 할아버지 상자를 집에 두고 있는데, 다 읽을 엄두가 안 나.
 
 **Hélène** : 그럼 이미 알겠네, 상자를 열면 뭔가를 두고 나오게 된다는 걸.
 
@@ -570,7 +570,7 @@
 
 **Le patron** : 두 분, 다투지 마십시오. 계산서입니다, 141유로예요.
 
-**Clément** : 그럼 나눠서 내자. 각자 70유로에, 30센트는 명예 값으로.
+**Clément** : 그럼 나눠서 내자. 각자 70유로, 남는 1유로는 명예 값으로.
 
 **Hélène** : 넌 빚을 피하려 할 때마다 딱 떨어지는 계산을 하더라.
 
@@ -604,7 +604,7 @@
 
 **Hélène** : 내가 보지 못한 희생자 명단을 봤나 보네. 언젠가 보여 줘.
 
-**Clément** : 언젠가는. 파리까지 같이 갈까? 내일 돌아가지?
+**Clément** : 언젠가는. 파리에서 다시 볼까? 내일 돌아가지?
 
 **Hélène** : 내일 저녁에. 전화해. 진짜로 다투고 싶어질 때까지는 하지 말고.
 

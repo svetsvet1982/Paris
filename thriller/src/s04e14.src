@@ -9,13 +9,13 @@
 
 ## 1. La rue de Varenne — 저택 앞, 저녁 7시 55분
 > Clément arrive à pied, un paquet noir à la main. Il s'arrête devant une porte cochère. || 클레망은 검은 포장지에 싼 와인을 들고 걸어서 도착해 마차 출입문 앞에 선다.
-Clément: Numéro vingt-sept. Cinq minutes d'avance. Je fais le tour du pâté de maisons. || 27번지. 5분 일러. 이 구역을 한 바퀴 돌고 오자.
+> Numéro vingt-sept. Cinq minutes d'avance : il fait le tour du pâté de maisons. || 27번지. 5분 일러서 그는 이 구역을 한 바퀴 돈다.
 > Il longe le mur, repère deux caméras discrètes et une voiture sombre garée, moteur éteint. || 그는 담을 따라 걸으며 눈에 띄지 않는 카메라 두 대와 시동이 꺼진 채 주차된 어두운 차를 확인한다.
 > Une berline, deux hommes à l'avant, qui ne parlent pas. Ce n'est pas la nôtre. || 세단, 앞좌석에 두 남자, 말이 없다. 우리 쪽 차는 아니야.
 > Il revient devant la porte à vingt heures pile et sonne. Un interphone grésille. || 그는 정각 8시에 문 앞으로 돌아와 초인종을 누른다. 인터폰이 지직거린다.
 Une voix: Oui ? Qui est-ce ? || 네? 누구십니까?
 Clément: Julien Marchal. Monsieur Marchand m'a fait l'honneur de m'inviter. || 쥘리앵 마르샬입니다. 마르샹 씨께서 초대해 주셨습니다.
-Une voix: Entrez, monsieur. Traversez la cour, c'est la porte de gauche. || 들어오세요. 안뜰을 지나서 왼쪽 문입니다.
+Une voix: Entrez, monsieur. Franchissez la porte cochère, traversez la cour, c'est la porte de gauche. || 들어오세요. 대문을 지나 안뜰을 가로질러 왼쪽 문입니다.
 > La grille s'ouvre dans un léger bourdonnement. Clément traverse une cour pavée. || 철문이 가볍게 윙 소리를 내며 열린다. 클레망은 포석이 깔린 안뜰을 건넌다.
 Le majordome: Bonsoir, monsieur Marchal. Permettez-moi de prendre votre manteau et ce paquet. || 안녕하십니까, 마르샬 선생님. 외투와 그 꾸러미를 받아 두겠습니다.
 Clément: Merci. C'est une bouteille de bourgogne, pour la table. || 감사합니다. 식탁에 올릴 부르고뉴 와인입니다.
@@ -23,6 +23,8 @@ Le majordome: Monsieur sera très sensible à l'attention. Il vous attend au sal
 Clément: Je vous suis. || 따라가겠습니다.
 Le majordome: Les autres invités sont déjà arrivés. Vous êtes le dernier, mais pas en retard. || 다른 손님들은 이미 도착하셨습니다. 마지막이시지만 늦으신 건 아닙니다.
 Clément: J'espère ne pas avoir fait attendre quelqu'un. || 누구도 기다리게 하지 않았기를 바랍니다.
+Le majordome: Monsieur déteste les retards, mais il a plus horreur encore des excuses. || 주인께서는 지각을 싫어하시지만 변명은 더 싫어하십니다.
+Clément: Alors je n'en ferai aucune. || 그럼 변명은 하지 않겠습니다.
 
 ## 2. Le salon — 응접실, 저녁 8시 05분
 > Quatre fauteuils sont disposés autour d'une cheminée. Trois personnes se retournent. || 벽난로 둘레에 안락의자 네 개가 놓여 있다. 세 사람이 돌아본다.
@@ -36,7 +38,7 @@ Madame Bréval: Enchantée, monsieur Marchal. Odile m'a beaucoup parlé de vous.
 Clément: Elle est trop aimable. Elle m'apprend un métier que je croyais connaître. || 너무 친절하신 분이죠. 제가 안다고 생각했던 일을 가르쳐 주고 계십니다.
 Étienne: Et maître Vidal, avocat. Il lit les contrats avant moi, pour que je les signe sans les lire. || 그리고 비달 변호사입니다. 제가 읽지 않고 서명할 수 있도록 계약서를 먼저 읽어 주는 분이죠.
 Maître Vidal: Il exagère. Je les lis à voix haute, parfois. || 과장이에요. 가끔은 소리 내어 읽어 드립니다.
-Clément: Enchanté, maître. Je m'interdis de parler droit devant un avocat. || 반갑습니다, 변호사님. 변호사 앞에서는 법 이야기를 삼가기로 하고 있어요.
+Clément: Enchanté, maître. Je m'interdis de parler de droit devant un avocat. || 반갑습니다, 변호사님. 변호사 앞에서는 법 이야기를 삼가기로 하고 있어요.
 Étienne: Très sage. Un apéritif ? Un porto blanc, un whisky, ou quelque chose de plus pétillant ? || 현명하시군요. 아페리티프는 어떠세요? 화이트 포트, 위스키, 아니면 발포성으로?
 Clément: Un porto blanc, merci, avec des glaçons. || 화이트 포트로, 얼음 넣어서 부탁드립니다.
 
@@ -53,7 +55,8 @@ Clément: Qu'est-ce que vous comptez, monsieur ? || 무엇을 계산하십니까
 Madame Bréval: Il compte même les bouchées de ses invités, ne vous y trompez pas. || 손님이 삼키는 한 입까지 센다니까요, 착각하지 마세요.
 Étienne: Ne l'écoutez pas, madame exagère toujours quand elle a bu mon porto. || 믿지 마세요, 부인은 제 포트와인을 마시면 늘 과장하십니다.
 > La voix de l'hôte est grave, légèrement nasale, avec un « r » roulé qu'il ne contrôle pas. || 주인의 목소리는 낮고 약간 코맹맹이이며, 본인도 어쩌지 못하는 굴리는 r 발음이 있다.
-Clément: Pardon, monsieur Marchand. Vous avez de l'accent ? Je n'arrive pas à le placer. || (방백) 이 목소리. 예전보다 낮아졌지만 r 발음은 그대로야. 실례합니다, 마르샹 선생님. 억양이 있으신가요? 어디 말씨인지 짚이지 않네요.
+> Cette voix. Plus grave qu'avant, mais le « r » est resté. || 이 목소리. 예전보다 낮아졌지만 r 발음은 그대로야.
+Clément: Pardon, monsieur Marchand. Vous avez un accent ? Je n'arrive pas à le situer. || 실례합니다, 마르샹 선생님. 억양이 있으신가요? 어디 말씨인지 짚이지 않네요.
 Étienne: J'ai vécu à Lyon, à Genève, à Dakar. Mes consonnes se sont perdues en route. || 리옹, 제네바, 다카르에서 살았죠. 자음들이 가는 길에 흩어졌습니다.
 
 ## 4. À table — 식당, 저녁 8시 45분
@@ -68,7 +71,7 @@ Le majordome: En entrée, un velouté de potimarron aux châtaignes. || 첫 코�
 Clément: Il est délicieux. La châtaigne apporte un petit goût de sous-bois. || 맛있군요. 밤이 숲 속 바닥 같은 은은한 향을 더해 주네요.
 Étienne: Ma cuisinière vient d'Auvergne. Elle déteste les adjectifs, mais elle sait ce qu'ils décrivent. || 요리사가 오베르뉴 출신입니다. 형용사는 질색하지만 그것이 묘사하는 것은 알고 있죠.
 Maître Vidal: Une qualité rare, de nos jours. || 요즘엔 드문 장점이죠.
-Clément: Julien Marchal, vous avez dit ? Il y a un « Marchand » et un « Marchal » à la même table. || 쥘리앵 마르샬. 같은 식탁에 "마르샹"과 "마르샬"이 앉아 있네요.
+Clément: Je remarque qu'il y a un « Marchand » et un « Marchal » à la même table. || 같은 식탁에 "마르샹"과 "마르샬"이 앉아 있다는 걸 알겠네요.
 Étienne: Une coïncidence amusante. Elle me ravit. Les coïncidences sont rarement gratuites. || 재미있는 우연입니다. 기쁘군요. 우연은 좀처럼 공짜가 아니거든요.
 Clément: Vous croyez qu'elles servent à quelque chose ? || 우연이 어딘가에 쓰인다고 보십니까?
 Étienne: Je crois qu'elles servent à ceux qui savent les lire. || 읽을 줄 아는 사람에게 쓰인다고 믿습니다.
@@ -93,14 +96,14 @@ Clément: Une école de commerce, sans éclat. Rien qui mérite d'être cité. |
 Clément: Un ruban parfait. Il y a un secret ? || 완벽한 리본이네요. 비결이 있나요?
 Étienne: De la patience. Et ne jamais regarder la peau, seulement la lame. || 인내심이요. 그리고 껍질이 아니라 칼날만 보는 것.
 > La spirale s'enroule en un petit escalier sur l'assiette. Clément a déjà vu cette scène, quelque part, dans un réfectoire. || 나선이 접시 위에서 작은 계단처럼 감긴다. 클레망은 이 장면을 어딘가의 구내식당에서 본 적이 있다.
-> Une cantine, des plateaux, et un garçon qui déroulait les oranges pour impressionner une fille. || (방백) 구내식당, 식판들, 그리고 한 여학생을 감탄시키려고 오렌지 껍질을 돌려 벗기던 남학생.
+> Une cantine, des plateaux, et un garçon qui déroulait les oranges pour impressionner une fille. || 구내식당, 식판들, 그리고 한 여학생을 감탄시키려고 오렌지 껍질을 돌려 벗기던 남학생.
 Clément: Vous avez appris cela où ? Dans une cantine ? || 그건 어디서 배우셨어요? 구내식당에서요?
 Étienne: Dans une cantine, justement. J'avais un public exigeant. || 바로 구내식당에서요. 까다로운 관객이 있었죠.
 Madame Bréval: Il fait le coup à chaque dîner. On finit par applaudir. || 저녁 식사 때마다 그러세요. 결국 박수를 치게 되죠.
 Étienne: Madame Bréval aime les numéros de prestidigitation. Et vous, monsieur Marchal, vous aimez quoi ? || 브레발 부인은 마술 같은 묘기를 좋아하세요. 마르샬 씨는 무엇을 좋아하십니까?
 Clément: Les chemins de traverse. Les sentiers que les cartes ne mentionnent pas. || 지름길이요. 지도에 나오지 않는 오솔길들이죠.
 Étienne: Vous êtes un marcheur. Cela se voit à vos chaussures. Elles ont vécu. || 걷는 사람이군요. 구두를 보면 알아요. 살아 있는 구두입니다.
-Clément: Elles ont eu droit à un bon cirage cet après-midi. Il paraît que vous regardez les chaussures. || 오늘 오후 정성껏 닦았어요. 선생님이 구두를 본다고 들었습니다.
+Clément: Elles ont eu droit à un bon cirage ce matin. Il paraît que vous regardez les chaussures. || 오늘 아침 정성껏 닦았어요. 선생님이 구두를 본다고 들었습니다.
 Étienne: On vous a renseigné. Je suis flatté qu'on parle de moi à la galerie. || 정보를 들으셨군요. 화랑에서 제 이야기가 오가다니 영광입니다.
 Clément: On en parle avec admiration, jamais avec indiscrétion. || 감탄해서 말하지, 무례하게 들추지는 않습니다.
 Étienne: C'est le plus beau compliment qu'on puisse faire à un homme dans mon genre. || 저 같은 사람에게 할 수 있는 가장 아름다운 찬사군요.
@@ -125,7 +128,7 @@ Clément: Puis je chercherais pourquoi. Le mensonge est rarement gratuit, comme 
 > Après le fromage et un dessert aux poires, Madame Bréval se lève la première. || 치즈와 배 디저트를 마친 뒤 브레발 부인이 가장 먼저 일어난다.
 Madame Bréval: Étienne, je vous remercie. Un dîner comme je les aime : sans conclusion. || 에티엔, 감사해요. 제가 좋아하는 식사였어요. 결론이 없는.
 Étienne: Vous avez la grâce de ne pas en réclamer. Mon chauffeur vous raccompagne. || 그것을 요구하지 않는 품위가 있으시죠. 제 운전기사가 모셔다 드릴 겁니다.
-Madame Bréval: Monsieur Marchal, venez me voir à la galerie, un jour. Pas pour acheter. Pour bavarder. || 마르샬 씨, 언제 화랑으로 한번 찾아와요. 사러 오라는 게 아니라 수다 떨러요.
+Madame Bréval: Monsieur Marchal, venez me voir chez moi, un jour. Pas pour acheter. Pour bavarder. || 마르샬 씨, 언제 저희 집에 한번 찾아와요. 사러 오라는 게 아니라 수다 떨러요.
 Clément: Avec plaisir, madame. À très bientôt. || 기꺼이요, 부인. 곧 뵙겠습니다.
 > Maître Vidal enfile son manteau avec le geste las de ceux qui rentrent trop tard. || 비달 변호사는 너무 늦게 귀가하는 사람의 지친 몸짓으로 외투를 입는다.
 Maître Vidal: Monsieur Marchand, demain, dix heures, comme convenu. Je vous laisse. || 마르샹 선생님, 내일 10시, 약속대로요. 먼저 들어가겠습니다.
@@ -141,7 +144,7 @@ Clément: Une œuvre ? || 작품입니까?
 > Le majordome conduit Clément par un long couloir tapissé de gravures. || 집사가 클레망을 판화로 장식된 긴 복도로 안내한다.
 Le majordome: Si monsieur le désire, je puis lui apporter un café. || 원하시면 커피를 가져다 드리겠습니다.
 Clément: Un verre d'eau, plutôt. Je crois que j'ai la gorge sèche. || 차라리 물 한 잔 부탁드립니다. 목이 좀 마르네요.
-> Il tousse deux fois, légèrement. Le majordome ne bronche pas. || 그는 가볍게 두 번 기침한다. 집사는 눈도 깜박하지 않는다.
+> Le majordome incline la tête, sans un mot de trop. || 집사는 군말 없이 고개를 숙인다.
 Le majordome: Tout de suite, monsieur. Monsieur Marchand vous attend dans son cabinet. || 곧 가져오겠습니다. 마르샹 선생님께서 서재에서 기다리십니다.
 Clément: Vous travaillez ici depuis longtemps ? || 여기서 일하신 지 오래되셨나요?
 Le majordome: Onze ans, monsieur. Avant, j'étais à Genève avec monsieur. || 11년입니다, 선생님. 그전에는 선생님과 함께 제네바에 있었죠.
@@ -171,10 +174,10 @@ Clément: Au fait que tout, dans cette maison, ressemble à un souvenir. || 이 
 Clément: Un cadre bien petit pour contenir tant de monde. || 그렇게 많은 사람을 담기엔 액자가 작군요.
 Étienne: Approchez. Il y a des visages sur cette image que vous connaissez mieux que vous ne l'avouez. || 가까이 오십시오. 이 사진에는 당신이 인정하는 것보다 더 잘 아는 얼굴들이 있습니다.
 Clément: Monsieur, je crois que je devine. Mais je préfère que vous le disiez. || 선생님, 짐작이 갑니다. 그래도 직접 말씀해 주시길 바랍니다.
-Étienne: Alors regardez bien l'image, et dites-moi qui vous voyez à ma droite. || 그럼 사진을 잘 보시고, 제 오른쪽에 누가 있는지 말씀해 보세요.
+Étienne: Alors regardez bien l'image. Au deuxième rang, qui voyez-vous ? || 그럼 사진을 잘 보세요. 두 번째 줄에 누가 보입니까?
 Clément: Un garçon maigre, avec un sourire de travers. Il tient une orange. || 마른 소년이 비뚤어진 미소를 짓고 있습니다. 오렌지를 들고 있네요.
-Étienne: Et à ma gauche ? || 제 왼쪽은요?
-Clément: Un garçon qui regarde l'objectif comme s'il craignait d'y laisser sa vérité. || 진실을 남길까 두려운 듯 렌즈를 쳐다보는 소년이네요.
+Étienne: Et à sa droite ? || 그 오른쪽은요?
+Clément: Un garçon qui regarde ailleurs, comme s'il craignait que l'objectif ne lise sa vérité. || 렌즈가 자기 진실을 읽을까 두려운 듯 다른 곳을 보는 소년이네요.
 Étienne: Vous le connaissez ? || 아는 사람입니까?
 Clément: Je commence à le reconnaître. Mais je voudrais vous l'entendre dire d'abord. || 알아보기 시작합니다. 그래도 먼저 선생님 입에서 듣고 싶습니다.
 Étienne: Le temps nous dira les noms. Asseyez-vous, nous avons de quoi parler. || 이름은 시간이 알려 주겠죠. 앉으십시오, 이야기할 게 많습니다.
@@ -183,7 +186,7 @@ Clément: Je préfère rester debout, si vous le permettez. || 괜찮으시면 �
 @expressions
 porte cochère | C1 | 마차가 드나드는 큰 출입문 | 장면 1
 m'a fait l'honneur de | B2 | 영광스럽게도 ~해 주다 | 장면 1
-du bout des doigts | B2 | 손끝으로만, 마지못해 | 장면 2
+tâcher de | B2 | ~하도록 애쓰다 | 장면 4
 sensible à | B2 | ~을 고맙게 여기는, ~에 민감한 | 장면 1
 perdu de vue | B1 | 연락이 끊기다, 시야에서 놓치다 | 장면 3
 se révèle | B2 | 본모습을 드러내다 | 장면 4
@@ -194,6 +197,5 @@ rarement gratuit | B2 | 좀처럼 공짜가 아닌 | 장면 7
 sans conclusion | B2 | 결론 없이 | 장면 8
 prendre congé | B2 | 작별 인사를 하고 물러나다 | 장면 8
 à votre disposition | B1 | 말씀만 하십시오, 마음대로 쓰십시오 | 장면 8
-fais le tour du pâté de maisons | B2 | 한 구역을 돌다 | 장면 1
-à part | B2 | 방백으로 말하다 (à part) | 장면 3
+décanter | B2 | (와인을) 디캔팅하다 | 장면 7
 n'ayez pas peur | B1 | 두려워하지 마세요 | 장면 10

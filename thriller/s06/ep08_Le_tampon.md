@@ -50,7 +50,7 @@
 
 **Clément** : Les deux exemplaires ? Celui du courrier, et celui du secrétariat du cabinet ?
 
-**Garnier** : Oui. Ils portent chacun un tampon « Reçu le quatorze avril », avec l'heure.
+**Garnier** : Oui. Ils portent chacun un tampon « Reçu le premier avril », avec l'heure.
 
 **Clément** : À quelle heure ?
 
@@ -82,15 +82,15 @@
 
 **Garnier** : Oui. Identiques, au millimètre près.
 
-**Clément** : Deuxième : l'usure. Dans le tampon du courrier, le « R » de « Reçu » est ébréché en haut à gauche.
+**Clément** : Deuxième : l'usure. Les deux bureaux ont le même modèle de tampon. Dans celui du courrier, le « R » de « Reçu » est ébréché en haut à gauche.
 
 **Garnier** : Et dans celui du cabinet ?
 
 **Clément** : Le « R » est parfait. Pas la moindre ébréchure.
 
-**Garnier** : Un même tampon ne change pas de lettre, donc ce sont deux tampons différents.
+**Garnier** : Même modèle, mais l'un est usé et l'autre intact : celui du cabinet a beaucoup moins servi.
 
-**Clément** : Deux tampons, d'accord. Troisième vérification : l'ordre des encres.
+**Clément** : Moins servi, d'accord. Troisième vérification : l'ordre des encres.
 
 **Garnier** : L'ordre des encres ?
 
@@ -140,23 +140,23 @@
 
 **Monsieur Pichon** : Voici avril. Chaque ligne : un numéro, une date, une description, un paraphe.
 
-**Clément** : Je cherche les numéros du quatorze. Zéro quatre un sept ?
+**Clément** : Je cherche les numéros du premier avril. Autour de zéro zéro un zéro ?
 
-**Monsieur Pichon** : Zéro quatre un sept, c'est le courrier du matin. Nous sommes bien le quatorze.
+**Monsieur Pichon** : Zéro zéro un zéro, c'est le courrier du matin. Nous sommes bien le premier avril.
 
 **Clément** : L'avenant numéro trois porte quel numéro ?
 
-**Monsieur Pichon** : Zéro quatre un neuf. Il a été enregistré à dix heures vingt.
+**Monsieur Pichon** : Zéro zéro un deux. Il a été enregistré à dix heures vingt.
 
-**Clément** : Le tampon du cabinet, lui, porte le numéro zéro quatre cinq deux.
+**Clément** : Le tampon du cabinet, lui, porte le numéro zéro zéro quatre huit.
 
-**Monsieur Pichon** : Zéro quatre cinq deux ? Ce ne peut pas être le même jour. Cinquante numéros plus tard !
+**Monsieur Pichon** : Zéro zéro quatre huit ? Ce ne peut pas être le même jour. Trente-six numéros plus tard !
 
 **Clément** : À quel rythme arrivent les pièces, en période calme ?
 
-**Monsieur Pichon** : Une douzaine par jour. Le dix-huit, probablement, pour atteindre cinquante.
+**Monsieur Pichon** : Une douzaine par jour. Le quatre, probablement, pour atteindre quarante-huit.
 
-**Clément** : Donc la date du tampon du cabinet est fausse de quatre jours.
+**Clément** : Donc la date du tampon du cabinet est fausse de trois jours.
 
 **Monsieur Pichon** : À moins que le dateur ait été mal réglé. Ça arrive.
 
@@ -176,21 +176,21 @@
 
 **Garnier** : Qu'est-ce qui s'y oppose ?
 
-**Clément** : L'ébréchure du R manque dans l'un, et l'ordre des encres est inversé.
+**Clément** : Le « R » du cabinet est trop intact pour sa date, et l'ordre des encres est inversé.
 
 **Garnier** : Falsifié, alors ? Un faux tampon fabriqué pour l'occasion ?
 
-**Clément** : Un faussaire aurait copié aussi l'ébréchure, s'il avait le modèle sous les yeux.
+**Clément** : Un faussaire aurait fabriqué un tampon neuf. Or le cadre est exact au millimètre : c'est le vrai tampon du cabinet.
 
 **Garnier** : Il reste postdaté. Un vrai tampon, posé plus tard ?
 
-**Clément** : Oui. Le numéro zéro quatre cinq deux appartient au dix-huit, pas au quatorze.
+**Clément** : Oui. Le numéro zéro zéro quatre huit appartient au quatre avril, pas au premier.
 
-**Garnier** : Quelqu'un avec la clé du coffre, le dix-huit avril, aurait posé une date du quatorze.
+**Garnier** : Quelqu'un avec la clé du coffre, le quatre avril, aurait posé une date du premier.
 
 **Clément** : Voilà. Et je me demande pourquoi.
 
-**Garnier** : Pour que l'avenant paraisse reçu avant la signature du contrat principal ?
+**Garnier** : Pour que l'avenant paraisse reçu avant le premier paiement, celui du trois avril ?
 
 **Clément** : Tu viens de le dire mieux que moi. Garde ça pour toi, veux-tu ?
 
@@ -252,7 +252,7 @@
 
 **Morisse** : Ne cherche pas trop vite. Ceux qui ne voient rien ont mauvaise mémoire, mais bon cœur.
 
-**Clément** : Je vous apporterai un café, demain, pour vous remercier.
+**Clément** : Je vous apporterai un café, un de ces jours, pour vous remercier.
 
 **Morisse** : Sans un mot, comme convenu. Bonne nuit, mon garçon.
 
@@ -373,9 +373,9 @@
 
 **Garnier** : 말한 두 문서 찾았어. 부속 합의서 3호야.
 
-**Clément** : 두 부 다? 우편과 쪽 보관본과 비서실 쪽 보관본?
+**Clément** : 두 부 다? 우편과 것과 비서실 것?
 
-**Garnier** : 응. 각각 "4월 14일 접수" 도장이 찍혀 있고 시각도 있어.
+**Garnier** : 응. 각각 "4월 1일 접수" 도장이 찍혀 있고 시각도 있어.
 
 **Clément** : 몇 시에?
 
@@ -397,7 +397,7 @@
 
 **Garnier** : 그럼 차로. 하지만 나도 같이 볼래, 궁금해.
 
-**Clément** : 있어. 내가 너무 오래 보는 걸 너는 더 잘 보게 될 거야.
+**Clément** : 있어. 내가 너무 오래 들여다보는 걸 너는 나보다 잘 보게 될 거야.
 
 ### 장면 3. L'examen — 클레망의 사무실, 오전 10시 45분
 
@@ -407,15 +407,15 @@
 
 **Garnier** : 응. 1밀리미터 단위까지 똑같아.
 
-**Clément** : 두 번째는 마모. 우편과 도장에서는 "Reçu"의 R이 왼쪽 위가 깨져 있어.
+**Clément** : 두 번째는 마모. 두 부서의 도장은 같은 모델이야. 우편과 도장에서는 "Reçu"의 R이 왼쪽 위가 깨져 있어.
 
 **Garnier** : 비서실 거는?
 
 **Clément** : R이 완벽해. 깨진 데가 전혀 없어.
 
-**Garnier** : 같은 도장이 글자를 바꾸진 않으니 도장이 서로 다른 거네.
+**Garnier** : 같은 모델인데 하나는 닳고 하나는 멀쩡하네. 비서실 도장은 훨씬 덜 쓰였다는 거지.
 
-**Clément** : 도장이 둘인 건 인정하자. 세 번째는 잉크 순서야.
+**Clément** : 덜 쓰였다는 건 인정하자. 세 번째는 잉크 순서야.
 
 **Garnier** : 잉크 순서?
 
@@ -465,23 +465,23 @@
 
 **Monsieur Pichon** : 4월분입니다. 줄마다 번호, 날짜, 내용, 약식 서명이 있어요.
 
-**Clément** : 14일 번호를 찾습니다. 0417인가요?
+**Clément** : 4월 1일 번호를 찾습니다. 0010 언저리인가요?
 
-**Monsieur Pichon** : 0417은 오전 우편입니다. 분명히 14일이죠.
+**Monsieur Pichon** : 0010은 오전 우편입니다. 분명히 4월 1일이죠.
 
 **Clément** : 부속 합의서 3호는 어떤 번호입니까?
 
-**Monsieur Pichon** : 0419입니다. 10시 20분에 등록됐어요.
+**Monsieur Pichon** : 0012입니다. 10시 20분에 등록됐어요.
 
-**Clément** : 비서실 도장에는 0452라는 번호가 있습니다.
+**Clément** : 비서실 도장에는 0048이라는 번호가 있습니다.
 
-**Monsieur Pichon** : 0452요? 같은 날일 수 없어요. 50개 번호 뒤라고요!
+**Monsieur Pichon** : 0048이요? 같은 날일 수 없어요. 36개 번호 뒤라고요!
 
 **Clément** : 한가한 때에는 서류가 어떤 속도로 들어옵니까?
 
-**Monsieur Pichon** : 하루 열두 건쯤이에요. 50번에 이르려면 아마 18일쯤일 겁니다.
+**Monsieur Pichon** : 하루 열두 건쯤이에요. 48번에 이르려면 아마 4일쯤일 겁니다.
 
-**Clément** : 그러니 비서실 도장 날짜는 나흘 틀렸군요.
+**Clément** : 그러니 비서실 도장 날짜는 사흘 틀렸군요.
 
 **Monsieur Pichon** : 날짜 도장이 잘못 맞춰졌다면 모르죠. 그런 일도 있어요.
 
@@ -501,21 +501,21 @@
 
 **Garnier** : 뭐가 걸리는데?
 
-**Clément** : 한쪽에 R의 깨진 흔적이 없고 잉크 순서가 뒤바뀌어 있어.
+**Clément** : 비서실 도장의 R이 그 날짜치고는 너무 멀쩡하고, 잉크 순서가 뒤바뀌어 있어.
 
 **Garnier** : 그럼 위조? 이번 일을 위해 만든 가짜 도장?
 
-**Clément** : 위조범이 견본을 눈앞에 뒀다면 깨진 흔적도 복제했을 거야.
+**Clément** : 위조범이라면 새 도장을 만들었을 거야. 그런데 테두리가 1밀리미터까지 정확해. 비서실의 진짜 도장이야.
 
 **Garnier** : 소급이 남네. 진짜 도장을 나중에 찍은 거?
 
-**Clément** : 맞아. 0452는 14일이 아니라 18일 번호야.
+**Clément** : 맞아. 0048은 1일이 아니라 4월 4일 번호야.
 
-**Garnier** : 4월 18일에 금고 열쇠를 가진 누군가가 14일 날짜를 찍었다는 거네.
+**Garnier** : 4월 4일에 금고 열쇠를 가진 누군가가 1일 날짜를 찍었다는 거네.
 
 **Clément** : 그래. 그런데 왜 그랬는지가 궁금해.
 
-**Garnier** : 부속 합의서가 본 계약 서명 이전에 접수된 것처럼 보이게?
+**Garnier** : 부속 합의서가 4월 3일의 첫 지급보다 먼저 접수된 것처럼 보이게?
 
 **Clément** : 나보다 잘 말했네. 이건 너만 알고 있어 줄래?
 
@@ -559,7 +559,7 @@
 
 **Clément** : 모리스, 우리 부서보다 소식이 빠르시네요.
 
-**Morisse** : 어렵지 않아. 도장은 관료들의 시야.
+**Morisse** : 어렵지 않아. 도장은 관료들의 시(詩)지.
 
 **Clément** : 전문가 질문입니다. 날짜를 소급하는 사람은 혼자 합니까?
 
@@ -577,7 +577,7 @@
 
 **Morisse** : 너무 서두르지 마. 보지 않은 사람들은 기억력은 나쁘지만 마음은 좋아.
 
-**Clément** : 감사의 뜻으로 내일 커피를 가져다드릴게요.
+**Clément** : 감사의 뜻으로 조만간 커피를 가져다드릴게요.
 
 **Morisse** : 말 없이, 약속대로. 잘 자, 젊은이.
 

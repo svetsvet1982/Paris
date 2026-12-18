@@ -154,9 +154,9 @@
 
 **Clément** : De l'eau plate pour moi. Et du pain, s'il vous plaît.
 
-**Le serveur** : Tout de suite. Vous voulez que j'apporte un peu de moutarde pour le jambon ?
+**Le serveur** : Tout de suite. Avec les frites, mayonnaise ou moutarde ?
 
-**Madame Peeters** : Pas de jambon aujourd'hui. Mais merci de proposer.
+**Madame Peeters** : Mayonnaise, bien sûr. Nous ne sommes pas à Paris ici.
 
 **Clément** : Vous ne m'avez rien demandé sur ce que je cherche. C'est rare.
 
@@ -178,7 +178,7 @@
 
 **Madame Peeters** : Et le paraphe commence par une boucle, en haut, avant le « W ».
 
-**Clément** : Maintenant la dixième, sept ans plus tard. Qu'est-ce que vous voyez ?
+**Clément** : Maintenant la dixième, six ans plus tard. Qu'est-ce que vous voyez ?
 
 **Madame Peeters** : La boucle a disparu. Elle est remplacée par un petit trait horizontal.
 
@@ -190,9 +190,9 @@
 
 **Madame Peeters** : Mais ne soyons pas trop sûrs. Il peut avoir vieilli, ou s'être blessé la main.
 
-**Clément** : Possible. Alors regardons la dix-septième, la dix-neuvième, la vingt-deuxième.
+**Clément** : Possible. Alors regardons la quatorzième, la dix-septième, la vingtième.
 
-**Madame Peeters** : Elles ressemblent à la dixième. Mais la vingt et unième revient à la boucle !
+**Madame Peeters** : Elles ressemblent à la dixième. Mais la vingt et unième change encore : le paraphe finit par un crochet !
 
 **Clément** : Oui. Comme si deux personnes se relayaient sous le même nom.
 
@@ -210,7 +210,7 @@
 
 **Madame Peeters** : Et le douzième, c'est Wauters ?
 
-**Clément** : Wauters, oui. Trois périodes : une première jusqu'à la neuvième assemblée, une seconde, une troisième.
+**Clément** : Wauters, oui. Trois périodes : jusqu'à la neuvième assemblée, puis de la dixième à la vingtième, puis la vingt et unième.
 
 **Madame Peeters** : Et comment expliquez-vous ces trois périodes ?
 
@@ -226,9 +226,9 @@
 
 **Madame Peeters** : Pour les assemblées de cet ordre, la feuille de présence est jointe au procès-verbal.
 
-**Clément** : Alors regardons la vingt-deuxième : la feuille de présence est datée du douze mars.
+**Clément** : Alors regardons la vingt-deuxième : la feuille de présence est datée du dix-huit novembre.
 
-**Madame Peeters** : Et le procès-verbal est daté du onze.
+**Madame Peeters** : Et le procès-verbal est daté du dix-sept.
 
 **Clément** : Un jour d'écart. Le procès-verbal a été signé avant que les présents n'arrivent.
 
@@ -244,9 +244,9 @@
 
 **Clément** : Parfait. Le registre parisien contient-il une signature de Wauters ?
 
-**Garnier** : Il y en a deux, l'une il y a cinq ans, l'autre il y a trois ans.
+**Garnier** : Il y en a deux, l'une il y a sept ans, l'autre il y a six ans.
 
-**Clément** : Cinq ans. C'est donc juste avant la rupture. Tu me les envoies tout de suite ?
+**Clément** : Six ans. C'est donc juste avant la rupture. Tu me les envoies tout de suite ?
 
 **Garnier** : Je les ai envoyées il y a dix minutes. Tu ne regardes pas ta messagerie ?
 
@@ -268,11 +268,11 @@
 
 **Aubry** : Vous avez les douze noms, Laporte. Qu'avez-vous de plus ?
 
-**Clément** : Un douzième dont la signature change deux fois, à sept ans d'intervalle.
+**Clément** : Un douzième dont la signature change deux fois, à quatre ans d'intervalle.
 
 **Aubry** : Un homme qui change d'écriture. Cela arrive, vous savez.
 
-**Clément** : Cela arrive, oui. Mais pas en revenant exactement à une boucle qu'il avait abandonnée.
+**Clément** : Cela arrive, oui. Mais pas deux fois en quatre ans, sans raison apparente.
 
 **Aubry** : Vous pensez à deux scripteurs. Qui, d'après vous ?
 
@@ -288,7 +288,7 @@
 
 **Aubry** : Les copies certifiées suffiront pour une première opinion. Je m'en occupe.
 
-**Clément** : Il y a autre chose. Le procès-verbal de la dernière assemblée est daté d'un jour avant la feuille de présence.
+**Clément** : Il y a autre chose. Le procès-verbal de la vingt-deuxième assemblée est daté d'un jour avant la feuille de présence.
 
 **Aubry** : Une erreur de plume, peut-être. Les gens sont négligents.
 
@@ -312,7 +312,7 @@
 
 **Le contrôleur** : Votre sacoche, monsieur. Elle ne contient jamais autre chose, chez les gens comme vous.
 
-**Clément** : Vous avez l'œil. Moi, je ne peux pas en dire autant : douze signatures, onze sages, une qui ment peut-être.
+**Clément** : Vous avez l'œil. J'ai passé la journée sur douze signatures : onze sages, une qui ment peut-être.
 
 *(Il sort un petit étui de plastique et vérifie, une dernière fois, les trois photocopies tamponnées.)*
 
@@ -347,7 +347,7 @@
 | 15 | un scripteur | C1 | (필적 감정 용어) 글을 쓴 사람 | 장면 9 |
 | 16 | un expert assermenté | B2 | 선서한(공식 등록된) 감정인 | 장면 9 |
 | 17 | une copie certifiée | B2 | 인증 사본 | 장면 9 |
-| 18 | Je constate, c'est tout | B2 | 확인할 뿐입니다 | 장면 9 |
+| 18 | je constate | B2 | (추측이 아니라) 확인한다 | 장면 9 |
 | 19 | une erreur de plume | C1 | 기재상의 실수, 오기 | 장면 9 |
 | 20 | dire plus que | B2 | ~보다 더 많은 것을 말해 주다 | 장면 10 |
 
@@ -473,7 +473,7 @@
 
 **Madame Peeters** : 다섯 번째는요?
 
-**Clément** : 환경입니다. 같은 종이에 한 같은 서명도 탁자나 피로, 날짜에 따라 달라질 수 있어요.
+**Clément** : 환경입니다. 같은 종이에 쓴 같은 서명도 탁자나 피로, 날짜에 따라 달라질 수 있어요.
 
 **Madame Peeters** : 그러니 차이가 있다고 언제나 부정을 뜻하진 않네요.
 
@@ -495,9 +495,9 @@
 
 **Clément** : 저는 일반 물로요. 그리고 빵도 부탁합니다.
 
-**Le serveur** : 바로 가져오겠습니다. 햄에 곁들일 머스터드도 드릴까요?
+**Le serveur** : 바로 가져오겠습니다. 감자튀김에는 마요네즈로 드릴까요, 머스터드로 드릴까요?
 
-**Madame Peeters** : 오늘은 햄 안 먹어요. 그래도 권해 줘서 고마워요.
+**Madame Peeters** : 마요네즈로요, 물론이죠. 여기는 파리가 아니니까요.
 
 **Clément** : 제가 뭘 찾는지 한 번도 안 물으셨네요. 드문 일입니다.
 
@@ -519,7 +519,7 @@
 
 **Madame Peeters** : 그리고 서명 꼬리는 "W" 앞쪽, 위에서 고리로 시작하고요.
 
-**Clément** : 이제 7년 뒤의 열 번째 서명입니다. 뭐가 보이시나요?
+**Clément** : 이제 6년 뒤의 열 번째 서명입니다. 뭐가 보이시나요?
 
 **Madame Peeters** : 고리가 사라졌어요. 작은 가로선으로 대체됐네요.
 
@@ -531,9 +531,9 @@
 
 **Madame Peeters** : 하지만 너무 확신하진 말죠. 나이를 먹었거나 손을 다쳤을 수도 있어요.
 
-**Clément** : 가능한 얘기죠. 그럼 17번째, 19번째, 22번째를 봅시다.
+**Clément** : 가능한 얘기죠. 그럼 14번째, 17번째, 20번째를 봅시다.
 
-**Madame Peeters** : 열 번째와 비슷해요. 그런데 21번째는 고리로 돌아갔네요!
+**Madame Peeters** : 열 번째와 비슷해요. 그런데 21번째는 또 달라요. 서명 꼬리가 갈고리로 끝나네요!
 
 **Clément** : 그렇습니다. 두 사람이 같은 이름으로 번갈아 서명하는 것처럼요.
 
@@ -551,7 +551,7 @@
 
 **Madame Peeters** : 열두 번째는 바우터스인가요?
 
-**Clément** : 바우터스, 맞습니다. 세 시기로 나뉩니다. 9번째 총회까지, 그 뒤, 그리고 마지막이죠.
+**Clément** : 바우터스, 맞습니다. 세 시기로 나뉩니다. 9번째 총회까지, 10번째부터 20번째까지, 그리고 21번째죠.
 
 **Madame Peeters** : 이 세 시기를 어떻게 설명하시겠어요?
 
@@ -567,9 +567,9 @@
 
 **Madame Peeters** : 이런 총회는 출석표가 의사록에 첨부돼 있어요.
 
-**Clément** : 그럼 22번째를 봅시다. 출석표 날짜는 3월 12일입니다.
+**Clément** : 그럼 22번째를 봅시다. 출석표 날짜는 11월 18일입니다.
 
-**Madame Peeters** : 그런데 의사록은 11일자예요.
+**Madame Peeters** : 그런데 의사록은 17일자예요.
 
 **Clément** : 하루 차이입니다. 의사록은 참석자들이 도착하기도 전에 서명된 거죠.
 
@@ -585,9 +585,9 @@
 
 **Clément** : 완벽하네. 파리 장부에 바우터스의 서명이 있어?
 
-**Garnier** : 두 개 있어. 하나는 5년 전, 다른 하나는 3년 전 거야.
+**Garnier** : 두 개 있어. 하나는 7년 전, 다른 하나는 6년 전 거야.
 
-**Clément** : 5년 전이면 단절 직전이로군. 지금 바로 보내 줄래?
+**Clément** : 6년 전이면 단절 직전이로군. 지금 바로 보내 줄래?
 
 **Garnier** : 십 분 전에 보냈어. 메일 안 보고 있었어?
 
@@ -609,11 +609,11 @@
 
 **Aubry** : 열두 명의 이름은 확보했군요, 라포르트. 그 이상은요?
 
-**Clément** : 7년 간격으로 서명이 두 번 바뀌는 열두 번째 인물이 있습니다.
+**Clément** : 4년 간격으로 서명이 두 번 바뀌는 열두 번째 인물이 있습니다.
 
 **Aubry** : 필체가 바뀌는 사람이 있죠. 흔한 일이에요.
 
-**Clément** : 그렇죠. 하지만 포기했던 고리 모양으로 정확히 되돌아가진 않습니다.
+**Clément** : 그렇죠. 하지만 4년 사이에 이유 없이 두 번이나 바뀌지는 않습니다.
 
 **Aubry** : 서명을 쓴 사람이 둘이라고 보시는군요. 누구라고 생각합니까?
 
@@ -629,7 +629,7 @@
 
 **Aubry** : 첫 소견을 위해서는 인증 사본이면 충분합니다. 제가 처리하죠.
 
-**Clément** : 한 가지 더 있습니다. 마지막 총회 의사록 날짜가 출석표보다 하루 빠릅니다.
+**Clément** : 한 가지 더 있습니다. 22번째 총회 의사록 날짜가 출석표보다 하루 빠릅니다.
 
 **Aubry** : 단순 기재 실수일 수도 있죠. 사람들은 부주의하니까요.
 
@@ -653,7 +653,7 @@
 
 **Le contrôleur** : 가방이요, 손님. 손님 같은 분들 가방엔 늘 그것뿐이거든요.
 
-**Clément** : 눈썰미가 있으시군요. 저는 그렇지 못해서요. 서명 열둘 중 열하나는 얌전하고, 하나는 어쩌면 거짓말을 하고 있어요.
+**Clément** : 눈썰미가 있으시군요. 저는 하루 종일 서명 열둘을 들여다봤어요. 열하나는 얌전하고, 하나는 어쩌면 거짓말을 하고 있죠.
 
 *(그는 작은 비닐 케이스를 꺼내 직인이 찍힌 복사본 세 장을 마지막으로 확인한다.)*
 

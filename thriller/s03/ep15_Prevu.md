@@ -16,7 +16,7 @@
 
 ### 장면 1. Le petit-déjeuner — 클레망의 아파트 부엌, 아침 7시
 
-*(Un matin pluvieux à Paris. Sur la table, du pain, du beurre, deux tasses. Lucie a les cheveux encore mouillés.)*
+*(Un matin pluvieux à Paris. Sur la table, du pain, du beurre, deux tasses. Lucie arrive de l'aéroport, les cheveux encore mouillés de pluie.)*
 
 **Clément** : Tu veux du café ou du thé ? J'ai les deux, mais le thé est vieux.
 
@@ -90,7 +90,7 @@
 
 **Clément** : Oui. Fait numéro deux : elle a été avancée de trois semaines, par une note interne.
 
-**Lucie** : Signée « Direction des opérations », sans nom, datée de deux jours avant l'essai.
+**Lucie** : Signée « Direction des opérations », sans nom, datée de quatre jours avant l'essai.
 
 **Clément** : Qui a vu cette note ? Qui l'a gardée ?
 
@@ -130,7 +130,7 @@
 
 **Lucie** : Et celui qui disait « Je propose de suspendre » ?
 
-**Clément** : Pereira. Il l'a répété trois fois, il me l'a dit sur le bateau.
+**Clément** : Pereira. Il dit l'avoir répété trois fois, il l'a dit à Diallo sur le bateau.
 
 **Lucie** : Pour la chaîne, cet enregistrement vaut quoi ?
 
@@ -202,7 +202,7 @@
 
 **Lucie** : Dans les annexes de la version B, il y a une clause d'assurance tous risques de l'installation.
 
-**Aubry** : Et ?
+**Aubry** : Une assurance tous risques, c'est banal. Qu'est-ce qui vous frappe ?
 
 **Lucie** : Le montant a été relevé de quarante pour cent, trois semaines avant l'inspection.
 
@@ -224,19 +224,19 @@
 
 **Clément** : Voici. Un : la date avancée de trois semaines. Deux : la liste cochée d'avance.
 
-**Aubry** : Poursuivez.
+**Aubry** : Ces deux-là, un avocat les attaquera. Quels sont les suivants ?
 
 **Clément** : Trois : l'ordre de continuer malgré trois alertes, enregistré en trois exemplaires.
 
-**Aubry** : Quatre ?
+**Aubry** : Et le mobile qui vous manquait ?
 
 **Clément** : L'assurance relevée de quarante pour cent, au profit d'une société à Maurice.
 
-**Aubry** : Cinq ?
+**Aubry** : Et la ligne vue à Luanda ?
 
 **Clément** : La ligne « sécurité » devenue « divers », donc plus d'obligation de dépenser.
 
-**Aubry** : Six ?
+**Aubry** : Il manque encore quelque chose, non ?
 
 **Clément** : Une seule version est signée, et nous ne l'avons pas vue. C'est le maillon manquant.
 
@@ -248,7 +248,7 @@
 
 **Clément** : Pour moi aussi. C'est pourquoi je l'écris à droite, avec un point d'interrogation.
 
-**Lucie** : Et le toast d'Almeida, à Luanda ? « À ceux qui savent récompenser la patience. »
+**Lucie** : Et le toast d'Almeida, à Luanda ? « À la patience, et à ceux qui savent la récompenser. »
 
 **Aubry** : Une phrase de table n'est pas une pièce. Mais notez-la, à droite.
 
@@ -385,7 +385,7 @@
 
 ### 장면 1. Le petit-déjeuner — 클레망의 아파트 부엌, 아침 7시
 
-*(비 오는 파리의 아침. 탁자 위에 빵, 버터, 잔 두 개. 뤼시는 아직 젖은 머리다.)*
+*(비 오는 파리의 아침. 탁자 위에 빵, 버터, 잔 두 개. 공항에서 막 온 뤼시는 아직 비에 젖은 머리다.)*
 
 **Clément** : 커피 마실래, 차 마실래? 둘 다 있는데 차는 오래됐어.
 
@@ -459,7 +459,7 @@
 
 **Clément** : 응. 사실 2. 내부 공문으로 3주 앞당겨졌다.
 
-**Lucie** : "운영 본부" 서명에 이름은 없고 시험 이틀 전 날짜야.
+**Lucie** : "운영 본부" 서명에 이름은 없고 시험 나흘 전 날짜야.
 
 **Clément** : 그 공문을 누가 봤지? 누가 보관했지?
 
@@ -499,7 +499,7 @@
 
 **Lucie** : 그리고 "중단을 제안합니다"라고 한 사람은?
 
-**Clément** : 페레이라야. 세 번 반복했다고 배 위에서 내게 말했어.
+**Clément** : 페레이라야. 세 번 반복했다고 배 위에서 디아요에게 말했대.
 
 **Lucie** : 사슬에서 이 녹음은 어느 정도 가치야?
 
@@ -571,7 +571,7 @@
 
 **Lucie** : B판 부록에 설비 전위험 보험 조항이 있습니다.
 
-**Aubry** : 그래서요?
+**Aubry** : 전위험 보험은 흔합니다. 무엇이 눈에 띕니까?
 
 **Lucie** : 점검 3주 전에 금액이 40퍼센트 상향됐습니다.
 
@@ -593,19 +593,19 @@
 
 **Clément** : 이렇습니다. 하나, 3주 앞당겨진 날짜. 둘, 미리 표시된 점검표.
 
-**Aubry** : 계속하세요.
+**Aubry** : 그 둘은 변호사가 공격할 겁니다. 다음은 무엇입니까?
 
 **Clément** : 셋, 경고가 세 번 있었는데도 계속하라는 명령, 사본 세 개로 녹음됨.
 
-**Aubry** : 넷은요?
+**Aubry** : 그리고 부족하다던 동기는요?
 
 **Clément** : 모리셔스 회사를 수익자로 한 40퍼센트 증액 보험.
 
-**Aubry** : 다섯은요?
+**Aubry** : 루안다에서 본 항목은요?
 
 **Clément** : "안전" 항목이 "기타"가 되어 지출 의무가 없어진 것.
 
-**Aubry** : 여섯은요?
+**Aubry** : 아직 빠진 게 있지 않습니까?
 
 **Clément** : 서명본은 하나뿐인데 우리는 못 봤습니다. 빠진 고리입니다.
 
@@ -617,7 +617,7 @@
 
 **Clément** : 저에게도요. 그래서 오른쪽에 물음표를 붙여 적습니다.
 
-**Lucie** : 루안다에서 알메이다의 건배사는요? "인내에 보답할 줄 아는 이들에게."
+**Lucie** : 루안다에서 알메이다의 건배사는요? "인내를 위해, 그리고 그것에 보답할 줄 아는 이들을 위해."
 
 **Aubry** : 식탁의 문장은 증거가 아닙니다. 하지만 오른쪽에 적어 두세요.
 
@@ -679,7 +679,7 @@
 
 **Clément** : 있는 그대로 받겠습니다. 반쯤의 시인이거나 반쯤의 보호로.
 
-**Aubry** : 후자를 택하십시오. 잠을 자게 될 겁니다.
+**Aubry** : 후자를 택하십시오. 잠을 잘 수 있을 겁니다.
 
 **Lucie** : 저희가 자지 않기를 택하면요?
 
@@ -705,7 +705,7 @@
 
 **Clément** : 그럼 또 직업을 바꿔야 합니까?
 
-**Aubry** : 6개월 동안 한 화랑의 직원이 됩니다. 이름은 줄리앙 마르샬입니다.
+**Aubry** : 6개월 동안 한 화랑의 직원이 됩니다. 이름은 쥘리앵 마르샬입니다.
 
 **Lucie** : 저는요, 국장님?
 

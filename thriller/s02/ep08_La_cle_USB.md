@@ -16,7 +16,7 @@
 
 ### 장면 1. Un message avant le petit déjeuner — 호텔 방, 아침 7시
 
-**Clément** : Allô, Nadia ? Il est à peine sept heures. Tout va bien ?
+**Clément** : Allô, Nadia ? J'ai eu votre message. Il est à peine sept heures, tout va bien ?
 
 **Nadia** : Excusez-moi, monsieur Laporte. Je n'ai pas dormi de la nuit.
 
@@ -280,7 +280,7 @@
 
 **Clément** : Non. Je fais semblant, c'est un métier.
 
-**Nadia** : Ma mère m'a téléphoné cet après-midi. Elle a un nouveau rendez-vous à l'hôpital.
+**Nadia** : Ma mère m'a téléphoné cet après-midi. Mon père doit repasser des examens à l'hôpital.
 
 **Clément** : Je suis désolé. Vous voulez en parler ?
 
@@ -296,7 +296,7 @@
 
 *(Clément lit le document chiffré, puis rédige une note courte.)*
 
-**Garnier** : Laporte ? J'ai le colis pour demain, six heures, gare de Grenoble.
+**Garnier** : Laporte ? Je viens récupérer le colis demain, à six heures, gare de Grenoble.
 
 **Clément** : Parfait. Je serai sur le quai, avec le sachet et la fiche.
 
@@ -338,13 +338,13 @@
 | 8 | le laissez-passer | B1 | 출입 허가증 | 장면 4 |
 | 9 | sans expliquer pourquoi | B1 | 이유를 설명하지 않고 | 장면 4 |
 | 10 | Je préfère être prudent aujourd'hui que pressé demain | B2 | 내일 서두르느니 오늘 신중하겠다 | 장면 4 |
-| 11 | servir de témoin | B1 | 증인이 되다 | 장면 5 |
+| 11 | être témoin | B1 | 증인이 되다 | 장면 5 |
 | 12 | laisser ou effacer des empreintes | B1 | 지문을 남기거나 지우다 | 장면 5 |
 | 13 | une pince | A2 | 집게 | 장면 5 |
 | 14 | un transport sécurisé | B1 | 보안 운송 | 장면 6 |
 | 15 | la fiche de traçabilité | B1 | 이력 관리 서식 (증거물 인계 기록) | 장면 6·7 |
 | 16 | se rattraper | B1 | 만회하다 | 장면 6 |
-| 17 | le numéro de série | B1 | 제조(일련) 번호 | 장면 7·8 |
+| 17 | le numéro de série | B1 | 제조(일련) 번호 | 장면 8 |
 | 18 | une preuve mal documentée | B2 | 기록이 부실한 증거 | 장면 7 |
 | 19 | tirer une conclusion | B1 | 결론을 내리다 | 장면 8 |
 | 20 | sans facture | B1 | 청구서 없이 | 장면 8 |
@@ -357,7 +357,7 @@
 
 ### 장면 1. Un message avant le petit déjeuner — 호텔 방, 아침 7시
 
-**Clément** : 여보세요, 나디아? 아직 일곱 시도 안 됐는데요. 별일 없죠?
+**Clément** : 여보세요, 나디아? 메시지 받았습니다. 아직 일곱 시도 안 됐는데, 별일 없죠?
 
 **Nadia** : 죄송합니다, 라포르트 씨. 밤새 한숨도 못 잤어요.
 
@@ -621,7 +621,7 @@
 
 **Clément** : 아니요. 침착한 척하는 겁니다. 그게 일이에요.
 
-**Nadia** : 오늘 오후에 어머니가 전화하셨어요. 병원에 새로 예약이 잡혔대요.
+**Nadia** : 오늘 오후에 어머니가 전화하셨어요. 아버지가 병원에서 검사를 다시 받아야 한대요.
 
 **Clément** : 안됐군요. 이야기하고 싶으세요?
 
@@ -637,7 +637,7 @@
 
 *(클레망은 암호화된 문서를 읽은 뒤 짧은 메모를 작성한다.)*
 
-**Garnier** : 라포르트? 내일 아침 6시, 그르노블역에서 물건을 받기로 했어.
+**Garnier** : 라포르트? 내일 아침 6시에 그르노블역에서 물건을 받으러 가.
 
 **Clément** : 좋아. 승강장에서 봉투와 서식을 들고 기다릴게.
 

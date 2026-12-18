@@ -8,7 +8,7 @@
 | 난이도 | B2~C1 |
 | 분량 | 대사 134턴 · 장면 10개 · 핵심 표현 20개 |
 
-> 팀은 새벽 니아메에 도착해 호텔에 짐을 풀고 대사관으로 향한다. 델마 대사, 국방무관 루 대령, 현지 통신사 정보가 서로 어긋난다. 클레망은 사실, 평가, 공백을 분리한 상황 보고서를 한 장으로 쓰고, 통역사 합류와 함께 첫 하루를 마감한다.
+> 팀은 새벽 니아메에 도착해 호텔에 짐을 풀고 대사관으로 향한다. 델마 대사, 국방무관 루 대령, 정무 참사관의 말이 서로 어긋난다. 클레망은 사실, 평가, 공백을 분리한 상황 보고서를 한 장으로 쓰고, 통역사 합류와 함께 첫 하루를 마감한다.
 
 ---
 
@@ -48,13 +48,13 @@
 
 **La réceptionniste** : Bonjour. Vous avez une réservation au nom de l'ambassade ?
 
-**Clément** : Oui, trois chambres, à partir d'aujourd'hui, pour quatre nuits peut-être plus.
+**Clément** : Oui, trois chambres, à partir d'aujourd'hui, pour quatre nuits, peut-être plus.
 
-**La réceptionniste** : Je vois deux chambres au deuxième étage et une au quatrième. Cela vous convient ?
+**La réceptionniste** : Je vois une chambre au deuxième étage et deux au quatrième. Cela vous convient ?
 
 **Clément** : Nous préférerions être sur le même palier, si cela ne pose pas de difficulté.
 
-**La réceptionniste** : Le deuxième est complet jusqu'à demain. Je peux vous proposer un échange à midi.
+**La réceptionniste** : Les autres chambres du deuxième sont occupées jusqu'à midi. Je pourrai alors vous proposer un échange.
 
 **Clément** : Alors gardons ce qui est disponible, et nous changerons à midi.
 
@@ -68,7 +68,7 @@
 
 **La réceptionniste** : Non, mais l'ambassade a un réseau fermé. Beaucoup de clients de passage l'utilisent.
 
-**Clément** : Nous n'avons pas l'intention de la déranger. Voici nos pièces d'identité.
+**Clément** : Nous éviterons de l'utiliser, merci. Voici nos pièces d'identité.
 
 **La réceptionniste** : Merci. Le petit sac vous sera monté. Et ceci est votre clé, avec la carte du restaurant.
 
@@ -92,7 +92,7 @@
 
 **Clément** : Je suis surtout vivant, ce qui est plus rare qu'on ne le croit.
 
-**Paul** : Je vous laisse, j'essaie de réparer mon écran. Il a pris un coup dans la soute.
+**Paul** : Je vous laisse, j'essaie de réparer mon portable. Il a pris un coup dans la soute.
 
 **Clément** : Rendez-vous à neuf heures dans le hall, rasés, nourris et sans caisse.
 
@@ -190,31 +190,31 @@
 
 ### 장면 7. Le déjeuner du conseiller — 대사관 식당, 13시 00분
 
-**Delmas** : Monsieur Laporte, permettez-moi de vous présenter Rémi Aubin, mon conseiller politique.
+**Delmas** : Monsieur Laporte, permettez-moi de vous présenter Rémi Fabre, mon conseiller politique.
 
-**Aubin** : Enchanté. On m'a dit que vous veniez pour la frontière. Quelle drôle d'idée.
+**Fabre** : Enchanté. On m'a dit que vous veniez pour la frontière. Quelle drôle d'idée.
 
 **Clément** : Pourquoi drôle ? Les frontières sont rarement aussi calmes que les télégrammes.
 
-**Aubin** : Parce que j'ai personnellement vérifié auprès de mes homologues. Rien. Pas un coup de feu.
+**Fabre** : Parce que j'ai personnellement vérifié auprès de mes homologues. Rien. Pas un coup de feu.
 
-**Clément** : Vos homologues sont-ils les mêmes qui, il y a un mois, niaient les convois d'armes ?
+**Clément** : Vos homologues sont-ils ceux qui, il y a un mois, niaient les convois d'armes ?
 
-**Aubin** : Je n'ai pas dit cela. Vous interprétez.
+**Fabre** : Je n'ai pas dit cela. Vous interprétez.
 
 **Clément** : Je compare, seulement. Vous prendrez de la salade ou le poisson ?
 
-**Aubin** : Le poisson. On ne le trouve ici que le jeudi, quand le fleuve est généreux.
+**Fabre** : Le poisson. On ne le trouve ici que le jeudi, quand le fleuve est généreux.
 
 **Delmas** : Je prendrai la même chose. Madame Rivière, vous êtes bien silencieuse.
 
 **Inès** : J'écoute, monsieur l'ambassadeur. Cela me coûte moins cher que de parler.
 
-**Aubin** : Vous êtes d'une rare économie de moyens, madame.
+**Fabre** : Vous êtes d'une rare économie de moyens, madame.
 
 **Inès** : J'ai un doute sur un point : le « rien » du conseiller est-il un fait ou une opinion ?
 
-**Aubin** : C'est un constat, madame. Pas une opinion.
+**Fabre** : C'est un constat, madame. Pas une opinion.
 
 **Inès** : Alors je le classe en « communiqué », non en « observé ». La nuance est importante.
 
@@ -371,11 +371,11 @@
 
 **Clément** : 네, 세 개 방이고 오늘부터 나흘, 더 길어질 수도 있습니다.
 
-**La réceptionniste** : 2층에 방 두 개, 4층에 하나가 보이네요. 괜찮으신가요?
+**La réceptionniste** : 2층에 방 하나, 4층에 둘이 보이네요. 괜찮으신가요?
 
 **Clément** : 같은 층에 있고 싶은데, 어렵지 않다면요.
 
-**La réceptionniste** : 2층은 내일까지 만실입니다. 정오에 방을 바꿔 드릴 수는 있어요.
+**La réceptionniste** : 2층의 다른 방들은 정오까지 차 있습니다. 그때 가서 바꿔 드릴 수 있어요.
 
 **Clément** : 그럼 가능한 방을 일단 받고, 정오에 바꾸겠습니다.
 
@@ -389,7 +389,7 @@
 
 **La réceptionniste** : 없어요. 하지만 대사관에 폐쇄망이 있어요. 지나가는 손님들이 많이 씁니다.
 
-**Clément** : 폐를 끼칠 생각은 없습니다. 신분증 여기 있습니다.
+**Clément** : 쓰지 않도록 하겠습니다, 감사합니다. 신분증 여기 있습니다.
 
 **La réceptionniste** : 감사합니다. 작은 가방은 올려다 드릴게요. 그리고 이건 객실 열쇠와 식당 메뉴판입니다.
 
@@ -413,7 +413,7 @@
 
 **Clément** : 그보다는 살아 있다는 쪽이 더 드문 일이죠.
 
-**Paul** : 전 이만. 모니터를 고쳐 보겠습니다. 수하물칸에서 충격을 받았어요.
+**Paul** : 전 이만. 노트북을 고쳐 보겠습니다. 수하물칸에서 충격을 받았어요.
 
 **Clément** : 아홉 시에 로비에서 봅시다. 면도하고, 식사하고, 상자 없이요.
 
@@ -473,7 +473,7 @@
 
 **Clément** : 마지막 것은 누가 썼습니까? 실례가 아니라면요.
 
-**Delmas** : 내 참사관이오. 국방부에 친구가 너무 많은 친구지.
+**Delmas** : 내 참사관이오. 국방부에 지인이 너무 많은 사람이지.
 
 **Clément** : 친구가 너무 많은 참사관이라, 조용히 한번 만나 보고 싶습니다.
 
@@ -511,31 +511,31 @@
 
 ### 장면 7. Le déjeuner du conseiller — 대사관 식당, 13시 00분
 
-**Delmas** : 라포르트 씨, 내 정무 참사관 레미 오뱅을 소개하겠소.
+**Delmas** : 라포르트 씨, 내 정무 참사관 레미 파브르을 소개하겠소.
 
-**Aubin** : 반갑습니다. 국경 때문에 오셨다고 들었는데, 이상한 발상이군요.
+**Fabre** : 반갑습니다. 국경 때문에 오셨다고 들었는데, 이상한 발상이군요.
 
 **Clément** : 왜 이상합니까? 국경이 전문(電文)처럼 평온한 경우는 드뭅니다.
 
-**Aubin** : 제가 직접 상대측 인사들에게 확인했거든요. 아무것도 없어요. 총성 한 발도 없었습니다.
+**Fabre** : 제가 직접 상대측 인사들에게 확인했거든요. 아무것도 없어요. 총성 한 발도 없었습니다.
 
 **Clément** : 그 상대측 인사들은 한 달 전 무기 수송대를 부인했던 사람들과 같은 이들입니까?
 
-**Aubin** : 그렇게 말한 적 없습니다. 해석을 하시는군요.
+**Fabre** : 그렇게 말한 적 없습니다. 해석을 하시는군요.
 
 **Clément** : 비교하는 것뿐입니다. 샐러드로 하시겠습니까, 생선으로 하시겠습니까?
 
-**Aubin** : 생선이요. 이곳에선 강이 풍성한 목요일에만 먹을 수 있죠.
+**Fabre** : 생선이요. 이곳에선 강이 풍성한 목요일에만 먹을 수 있죠.
 
-**Delmas** : 같은 걸로 하겠소. 리비에르 양은 퍽 조용하시구려.
+**Delmas** : 같은 걸로 하겠소. 리비에르 씨는 퍽 조용하시구려.
 
 **Inès** : 듣고 있습니다, 대사님. 말하는 것보다 비용이 덜 들어서요.
 
-**Aubin** : 보기 드물게 절제 있는 분이시군요.
+**Fabre** : 보기 드물게 절제 있는 분이시군요, 부인.
 
 **Inès** : 한 가지가 의심스럽네요. 참사관님의 "아무것도 없다"는 사실입니까, 의견입니까?
 
-**Aubin** : 확인된 사실입니다, 아가씨. 의견이 아니라.
+**Fabre** : 확인된 사실입니다, 부인. 의견이 아니라.
 
 **Inès** : 그럼 "관찰됨"이 아니라 "발표됨"으로 분류하겠습니다. 이 구분은 중요하거든요.
 

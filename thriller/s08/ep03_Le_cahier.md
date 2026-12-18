@@ -58,7 +58,7 @@
 
 **Clément** : Un homme qui ne finit pas son verre n'a pas soif. Il attend.
 
-**Dembélé** : Qui peut vouloir vous suivre à Bamako ? Vous êtes arrivé avant-hier.
+**Dembélé** : Qui peut vouloir vous suivre à Bamako ? Vous êtes arrivé il y a trois jours.
 
 **Clément** : Quelqu'un qui sait que je dîne chez Keïta. On le sait déjà partout.
 
@@ -232,7 +232,7 @@
 
 **Awa** : Père exagère toujours. Je ne tiens que ses rendez-vous. Bonsoir, monsieur Laporte.
 
-**Clément** : Enchanté, mademoiselle. Je vous dois peut-être déjà des excuses : je vous ai fait attendre toute une semaine.
+**Clément** : Enchanté, mademoiselle. Je vous dois peut-être déjà des excuses : je me suis fait attendre deux jours.
 
 **Awa** : Pas du tout. Père dit que les invités ne viennent que lorsqu'ils sont mûrs.
 
@@ -266,7 +266,7 @@
 
 **Aubry** : Alors vous avez une mémoire à utiliser vite. Dictez-moi ce que vous retenez.
 
-**Clément** : Trois lignes, une marge codée. Des initiales : A. D., M. T., la veuve D., et un C. avec un fils à Paris.
+**Clément** : Quatre lignes, une marge codée. Des initiales : A. D., M. T., la veuve D., et un C. avec un fils à Paris.
 
 **Aubry** : Un C. qui a un fils à Paris. Cela peut désigner beaucoup de monde.
 
@@ -341,7 +341,7 @@
 | 15 | une dette que l'on préfère ne pas rembourser | C1 | 갚지 않는 편을 택하는 빚 | 장면 6 |
 | 16 | en rendre compte | B2 | 보고하다 | 장면 7 |
 | 17 | Je ne perds pas le contrôle, je perds le sommeil | C1 | 통제가 아니라 잠을 잃는다 | 장면 7 |
-| 18 | Je soupçonne tout le monde | B2 | 모두를 의심한다 | 장면 8 |
+| 18 | se faire attendre | B2 | 기다리게 하다 | 장면 8 |
 | 19 | Méfiez-vous des gens qui lisent si bien | C1 | 그렇게 잘 읽는 사람들을 조심하라 | 장면 9 |
 | 20 | de mémoire | B2 | 기억에 의지해 | 장면 10 |
 
@@ -393,7 +393,7 @@
 
 **Clément** : 잔을 비우지 않는 사람은 목이 마른 게 아니죠. 기다리는 겁니다.
 
-**Dembélé** : 바마코에서 누가 선생님을 따라붙이겠습니까? 그저께 도착하셨는데.
+**Dembélé** : 누가 바마코에서 선생님을 따라붙이겠습니까? 사흘 전에 도착하셨는데.
 
 **Clément** : 제가 케이타 씨 댁에서 저녁을 먹는다는 걸 아는 사람이죠. 이미 어디서나 알려졌어요.
 
@@ -481,7 +481,7 @@
 
 **Keïta** : 그리고 거북함을. 거북함은 힘일세, 조절만 한다면.
 
-**Clément** : 머리글자는 연감, 조직도, 호적과 대조해 볼 수 있습니다.
+**Clément** : 머리글자는 인명록, 조직도, 호적과 대조해 볼 수 있습니다.
 
 **Keïta** : 사려는 자들이 할 일이지. 날 순진하다고 보는가?
 
@@ -567,7 +567,7 @@
 
 **Awa** : 아버지는 늘 과장하세요. 저는 약속만 챙길 뿐이에요. 안녕하세요, 라포르트 씨.
 
-**Clément** : 반갑습니다. 벌써 사과드릴 일이 있을지도요. 일주일 내내 기다리게 했군요.
+**Clément** : 반갑습니다. 벌써 사과드릴 일이 있을지도요. 이틀이나 기다리시게 했네요.
 
 **Awa** : 전혀요. 아버지는 손님이란 익었을 때에야 온다고 하세요.
 
@@ -585,7 +585,7 @@
 
 **Clément** : 모두를 의심합니다. 존경하는 사람에게만 그렇다고 말하죠.
 
-**Keïta** : 서로 말이 통하는 아이들이로군. 걱정스럽고도 기쁘네.
+**Keïta** : 서로 말이 통하는 젊은이들이로군. 걱정스럽고도 기쁘네.
 
 **Awa** : 아버지, 또 식탁에서 저희를 짝지어 주시려는 건 아니죠.
 
@@ -601,7 +601,7 @@
 
 **Aubry** : 그럼 빨리 써야 할 기억이군요. 기억하는 것을 불러 주세요.
 
-**Clément** : 세 줄과 암호화된 여백입니다. 머리글자는 A. D., M. T., 미망인 D., 그리고 파리에 아들이 있는 C.입니다.
+**Clément** : 네 줄과 암호화된 여백입니다. 머리글자는 A. D., M. T., 미망인 D., 그리고 파리에 아들이 있는 C.입니다.
 
 **Aubry** : 파리에 아들이 있는 C라. 가리킬 사람이 아주 많군요.
 

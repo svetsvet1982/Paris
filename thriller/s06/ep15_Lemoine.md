@@ -128,7 +128,7 @@
 
 **Lemoine** : Qui avez-vous lu, ces derniers temps ? Quelqu'un que je connais ?
 
-**Clément** : Un certain Wauters. Vingt-quatre signatures, sans une rature.
+**Clément** : Un certain Wauters. Treize signatures, sans une rature.
 
 *(Lemoine ferme les yeux. La pendule du salon sonne la demie, puis le silence revient.)*
 
@@ -176,7 +176,7 @@
 
 **Lemoine** : Je le sais. Mathilde vous a laissé monter, donc je le sais.
 
-**Clément** : Un expert a comparé vingt-quatre signatures au nom de Wauters avec vos notes de service.
+**Clément** : Un expert a comparé treize signatures au nom de Wauters avec vos notes de service.
 
 **Lemoine** : Un expert. Voilà un métier qui n'existait pas, à mon époque. On se fiait aux gens.
 
@@ -208,7 +208,7 @@
 
 **Lemoine** : C'est mon écriture, et ce n'est pas ma signature. La nuance est là, monsieur.
 
-**Clément** : Je vous écoute.
+**Clément** : Expliquez-moi la nuance, je vous prie.
 
 **Lemoine** : Je n'ai fait qu'écrire. On m'a demandé d'écrire, et j'ai écrit. Je ne signais pas, j'écrivais pour un autre.
 
@@ -226,7 +226,7 @@
 
 **Clément** : Un nom, monsieur Lemoine ? Un seul.
 
-**Lemoine** : Non. Pas ce soir. Peut-être pas jamais.
+**Lemoine** : Non. Pas ce soir. Peut-être jamais.
 
 **La nièce** : Mon oncle, tu n'es pas obligé de continuer.
 
@@ -234,7 +234,7 @@
 
 ### 장면 8. Les feuilles — 식탁, 저녁 9시
 
-**Clément** : Vous parliez de feuilles. Quelqu'un vous apportait des pages à écrire ?
+**Clément** : Vous parliez de pages. Quelqu'un vous apportait des feuilles à remplir ?
 
 **Lemoine** : Des feuilles sans texte, avec seulement un nom en bas. Je devais le recopier.
 
@@ -286,7 +286,7 @@
 
 **Lemoine** : Une dernière chose, monsieur Laporte.
 
-**Clément** : Je vous écoute.
+**Clément** : Bien sûr, monsieur. Tout ce que vous voudrez.
 
 **Lemoine** : Ce que je vous ai dit, je l'ai dit à un inconnu. Ne le faites pas retomber sur quelqu'un.
 
@@ -351,7 +351,7 @@
 | 15 | écrire pour un autre | B2 | 남을 대신해 쓰다 | 장면 7 |
 | 16 | Une dette se paie par morceaux | C1 | 빚은 나눠서 갚는 것이다 | 장면 7 |
 | 17 | Cela revient au même | B2 | 결국 마찬가지다 | 장면 7 |
-| 18 | le premier mardi du mois | B1 | 매달 첫째 화요일 | 장면 8 |
+| 18 | le premier mardi du mois | B1 | 매달 첫째 화요일 | 장면 8·10 |
 | 19 | ne pas avoir besoin de | A2 | ~할 필요가 없다 | 장면 8 |
 | 20 | capricieux (éclairage) | B2 | 변덕스러운 | 장면 10 |
 | 21 | recouper une information | C1 | 정보를 교차 확인하다 | 장면 10 |
@@ -474,7 +474,7 @@
 
 **Lemoine** : 요즘 누구를 읽었소? 내가 아는 사람이오?
 
-**Clément** : 바우터스라는 사람이요. 서명 스물네 개, 지운 자국 하나 없이요.
+**Clément** : 바우터스라는 사람이요. 서명 열세 개, 지운 자국 하나 없이요.
 
 *(르무안이 눈을 감는다. 거실 시계가 반 시를 치고 다시 정적이 돌아온다.)*
 
@@ -522,7 +522,7 @@
 
 **Lemoine** : 알고 있소. 마틸드가 올라오게 했으니까 아는 거지.
 
-**Clément** : 감정사가 바우터스 이름으로 된 서명 스물네 개를 선생님의 업무 메모와 비교했습니다.
+**Clément** : 감정사가 바우터스 이름으로 된 서명 열세 개를 선생님의 업무 메모와 비교했습니다.
 
 **Lemoine** : 감정사라, 내 시절엔 없던 직업이오. 사람을 믿었지.
 
@@ -554,7 +554,7 @@
 
 **Lemoine** : 내 필체지만 내 서명은 아니오. 뉘앙스는 거기 있소.
 
-**Clément** : 듣고 있습니다.
+**Clément** : 그 뉘앙스를 설명해 주시겠습니까.
 
 **Lemoine** : 나는 쓰기만 했소. 쓰라고 해서 썼지. 서명한 게 아니라 남을 대신해 쓴 거요.
 
@@ -580,7 +580,7 @@
 
 ### 장면 8. Les feuilles — 식탁, 저녁 9시
 
-**Clément** : 쪽이라고 하셨죠. 누가 쓸 종이를 가져왔습니까?
+**Clément** : 쪽이라고 하셨죠. 누가 채울 종이를 가져왔습니까?
 
 **Lemoine** : 본문 없는 종이에 이름만 아래 있었소. 그걸 옮겨 적어야 했지.
 
@@ -632,7 +632,7 @@
 
 **Lemoine** : 마지막으로 하나만, 라포르트 씨.
 
-**Clément** : 듣겠습니다.
+**Clément** : 물론입니다, 어르신. 말씀하세요.
 
 **Lemoine** : 내가 한 말은 낯선 사람에게 한 말이오. 그게 누군가에게 되돌아가지 않게 해 주시오.
 

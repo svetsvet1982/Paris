@@ -6,7 +6,7 @@
 | 첩보 기술 | 압박 신호 포착 |
 | 일상 장면 | 식당 점심 |
 | 난이도 | A2~B1 |
-| 분량 | 대사 148턴 · 장면 10개 · 핵심 표현 16개 |
+| 분량 | 대사 147턴 · 장면 10개 · 핵심 표현 16개 |
 
 > 나디아는 점심 자리에서 병든 아버지의 치료비가 매달 그녀를 짓누른다고 털어놓는다. 클레망은 돈·가족·자존심 같은 압박 신호를 하나씩 확인하면서도 그것을 지렛대로 쓰지 않기로 마음먹는다. 저녁 보고에서 그는 오브리와 처음으로 윤리 문제를 두고 맞선다.
 
@@ -42,7 +42,7 @@
 
 **Nadia** : Vous voyez, ici, tout le monde se connaît. C'est ça qui est bien.
 
-**Clément** : Dans ce quartier, vous avez une famille, une vie ?
+**Clément** : Vous habitez près d'ici ? Vous avez de la famille dans la région ?
 
 **Nadia** : J'ai un appartement et un chat. C'est déjà beaucoup.
 
@@ -190,7 +190,7 @@
 
 **Clément** : Nadia, une chose avant de repartir.
 
-**Nadia** : Oui ?
+**Nadia** : Une chose ? Vous avez l'air grave.
 
 **Clément** : Ce que vous venez de dire ne sort pas d'ici. Personne ne le saura par moi.
 
@@ -286,7 +286,7 @@
 
 *(Clément marche une heure sans but. Il traverse un pont, longe une rivière, fait deux fois demi-tour.)*
 
-**Clément** : Dix mille euros de la fondation, deux mois avant l'alerte.
+*(Dix mille euros de la fondation, deux mois avant l'alerte.)*
 
 *(Elle les a pris, elle n'a rien dit. Elle ne sait peut-être pas d'où ils viennent.)*
 
@@ -405,7 +405,7 @@
 
 **Nadia** : 보세요, 여기서는 다들 서로 알아요. 그게 좋아요.
 
-**Clément** : 이 동네에 가족이나 생활이 있나요?
+**Clément** : 이 근처에 사세요? 이 지역에 가족이 있나요?
 
 **Nadia** : 아파트 하나와 고양이 한 마리요. 그것만으로도 많죠.
 
@@ -553,7 +553,7 @@
 
 **Clément** : 나디아, 돌아가기 전에 한 가지만요.
 
-**Nadia** : 네?
+**Nadia** : 한 가지요? 표정이 심각하시네요.
 
 **Clément** : 방금 하신 말씀은 여기서 나가지 않습니다. 저를 통해 아무도 모를 겁니다.
 
@@ -649,7 +649,7 @@
 
 *(클레망은 목적 없이 한 시간을 걷는다. 다리를 건너고 강변을 따라가다 두 번 되돌아선다.)*
 
-**Clément** : 재단에서 나온 1만 유로, 경보가 오기 두 달 전.
+*(재단에서 나온 1만 유로, 경보가 오기 두 달 전.)*
 
 *(그녀는 받았고 아무 말 안 했다. 어디서 온 돈인지 모를 수도 있다.)*
 

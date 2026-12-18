@@ -1,6 +1,6 @@
 # S7 · Le Jardin du Sud — A–Z 색인
 
-핵심 표현 283개 (화 번호는 등장 화)
+핵심 표현 282개 (화 번호는 등장 화)
 
 | 표현 | 레벨 | 뜻 | 화 |
 |---|---|---|---|
@@ -35,7 +35,6 @@
 | ça se gâte | B2 | 상황이 나빠지다 | 10 |
 | un cadeau empoisonné | B2 | 독이 든 선물 (받으면 곤란한 호의) | 1 |
 | la cale vide | B2 | 빈 선창 | 7 |
-| un canal de trop | B2 | 지나치게 많은 (하나뿐인) 통로, 필요 이상 | 10 |
 | le canal est compromis | B2 | 오염된 통로 | 12 |
 | ce genre de calendrier est censé rester confidentiel | B2 | 그런 일정은 기밀이어야 한다 (être censé) | 9 |
 | Ce n'est pas à toi de décider | B1 | 결정은 네 몫이 아니다 | 13 |
@@ -59,7 +58,6 @@
 | un changement de rythme | B2 | 리듬(패턴)의 변화 | 1 |
 | le charme des réformes | C1 | 개혁의 매력 (반어) | 6 |
 | des chaussures de pont | B2 | 갑판용 신발 | 8 |
-| Cinq maillons | B2 | (사슬의) 고리 | 12 |
 | un circuit parallèle | C1 | 병렬(별개) 경로 | 8 |
 | le cloisonnement | B2 | 칸막이 원칙(정보 분리) | 2 |
 | commande à emporter | A2 | 포장 주문 | 10 |
@@ -90,7 +88,6 @@
 | domicilié à | B2 | ~에 주소를 둔 | 7 |
 | donne sur la cour | B1 | 안뜰 쪽으로 향하다 | 12 |
 | dormi comme une pierre | B2 | 돌처럼 깊이 자다 | 12 |
-| dormir sur ses deux oreilles / Je dormirai quand j'aurai conclu | B2 | 결론을 낼 때까지 못 잔다 | 15 |
 | un double fond | B1 | 이중 바닥 | 4 |
 | un double jeu | B2 | 이중 게임, 양면 작전 | 13 |
 | **E** | | | |
@@ -149,6 +146,7 @@
 | j'accueillerais un voleur avec un plateau | C1 | 쟁반을 내밀며 맞이하다 (지나치게 환대) | 6 |
 | J'ai tout vu | B1 | 다 봤다 | 7 |
 | Je constate | B2 | 확인할 뿐이다 (판단 보류) | 7 |
+| Je dormirai quand j'aurai conclu | B2 | 결론을 낼 때까지 못 잔다 (미래완료) | 15 |
 | Je fais semblant de | B1 | ~하는 척하다 | 14 |
 | Je garde le mot | B2 | 그 말을 간직하겠다 | 7 |
 | Je l'ai appris par les trous | C1 | 빈틈을 짚으며 외우다 | 3 |
@@ -160,7 +158,6 @@
 | Je ne dis pas cela au téléphone | B2 | 전화로는 말하지 않겠다 | 7 |
 | Je ne fais confiance à personne avant la troisième vérification | B2 | 세 번째 검증 전엔 누구도 믿지 않는다 | 2 |
 | Je ne l'ai pas entendu | B2 | (못 들은 걸로 하겠다) 묵인의 표현 | 4 |
-| Je ne le dirai pas | B1 | 말하지 않겠다 | 13 |
 | Je ne refuse jamais une tasse | B1 | ~를 사양한 적 없다 | 1 |
 | Je ne signerai pas | B1 | 서명하지 않겠다 | 4 |
 | Je ne suis pas né de la dernière pluie | B2 | 호락호락하지 않다, 어수룩하지 않다 | 4 |
@@ -220,7 +217,7 @@
 | un point de contact | B2 | 연락 창구 | 5 |
 | un point de départ | B1 | 출발점 | 2 |
 | un point de repli | B2 | 후퇴 지점 | 14 |
-| un point faible | B1 | 약점 | 5 |
+| un point faible | B1 | 약점 | 5, 10 |
 | une position intenable | C1 | 지속할 수 없는 입장 | 13 |
 | une précaution | B1 | 예방 조치 | 3 |
 | Prenez garde à ne pas | B2 | ~하지 않도록 조심하십시오 | 7 |
@@ -236,7 +233,7 @@
 | qui s'attarde | C1 | 오래 머무르다 | 14 |
 | **R** | | | |
 | la rancune | C1 | 원한 | 2 |
-| rassurer | B2 | 안심시키다 | 10 |
+| rassurer | B1 | 안심시키다 | 10 |
 | une rature | B2 | 지운 자국, 수정 흔적 | 15 |
 | raye | B2 | 지우다, 제외하다 (rayer) | 12 |
 | une réaffectation | C1 | 재배치 | 15 |
@@ -250,6 +247,7 @@
 | un renseignement que quelqu'un vous offre | C1 | 누가 내주는 정보 | 5 |
 | une réserve large | C1 | 폭넓은 단서 | 3 |
 | réserver une table | A2 | 자리를 예약하다 | 13 |
+| Retourner la situation | B2 | 상황을 뒤집다 | 13 |
 | Un rhum vieux, sans glace | B1 | 숙성 럼, 얼음 없이 | 8 |
 | rien à déclarer | A2 | 신고할 것이 없다 | 5 |
 | rien à signaler | B1 | 특이 사항 없음 | 12 |
@@ -257,7 +255,7 @@
 | La rigueur est une forme de courtoisie | C1 | 엄밀함은 예의의 한 형태다 | 2 |
 | un rôle de composition | C1 | (인물을 꾸며 내야 하는) 연기 역할 | 8 |
 | rupture de contact | B2 | 연락 두절 | 14 |
-| une rupture nette | C1 | 뚜렷한 단절이지 서서히 어긋난 것이 아니다 | 10 |
+| une rupture nette | C1 | 뚜렷한 단절 (서서히 어긋난 것이 아님) | 10 |
 | **S** | | | |
 | une saisie n'est pas une enquête | C1 | 압수는 수사가 아니다 | 4 |
 | sans autorisation écrite | B2 | 서면 허가 없이 | 14 |
@@ -295,6 +293,7 @@
 | La trahison est une hypothèse, pas un fait | C1 | 배신은 가설이지 사실이 아니다 | 15 |
 | un transbordement | C1 | 환적, 옮겨 싣기 | 7 |
 | transformer le doute en mesure | C1 | 의심을 측정으로 바꾸다 | 11 |
+| Trois maillons | B2 | (사슬의) 고리, 중계 단계 | 12 |
 | Un trou n'est pas un mensonge | C1 | 구멍은 거짓말이 아니다 (빈틈과 거짓의 구분) | 13 |
 | truqué | B2 | 조작된 | 15 |
 | **V** | | | |

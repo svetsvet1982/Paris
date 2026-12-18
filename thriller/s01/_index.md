@@ -48,7 +48,8 @@
 | un compte rendu | B1 | 회의록, 보고 기록 | 10 |
 | le conditionnel de l'information non confirmée | B2 | 미확인 정보의 조건법 ("aurait disparu") | 3 |
 | faire confiance à | B1 | ~을 신뢰하다 | 5, 12 |
-| confirmer un rendez-vous | A2 | 약속을 확인하다 | 12 |
+| confirmer un déjeuner | A2 | 점심 약속을 확인하다 | 12 |
+| connaître par cœur | A2 | 외우고 있다 | 2 |
 | Un conseil d'ami | B1 | 친구로서의 충고 | 7 |
 | contourner un pâté de maisons | B1 | 건물 한 블록을 돌아가다 | 7 |
 | un contrôle de la direction | B1 | 국장 점검 | 15 |
@@ -85,7 +86,7 @@
 | l'embarquement | A2 | 탑승 | 4 |
 | en toutes lettres | B1 | 철자 그대로 풀어서 | 7 |
 | l'enregistrement en ligne | A2 | 온라인 체크인 | 4 |
-| un entretien libre | B1 | 자유 면담 (정해진 질문 없는 비공식 청문) | 12 |
+| un entretien | B1 | 면담, 인터뷰 | 12 |
 | épeler un nom | A2 | 이름의 철자를 불러 주다 | 13 |
 | est-ce que cette place est libre | A2 | 이 자리 비어 있나요 | 3 |
 | être à la retraite / prendre sa retraite | A2 | 은퇴해 있다 / 은퇴하다 | 1 |
@@ -100,7 +101,6 @@
 | être un habitué | B1 | 단골이다 | 12 |
 | Excusez le désordre | A2 | 어수선해서 죄송합니다 | 14 |
 | **F** | | | |
-| une facture détaillée | B1 | 상세 청구서 | 8 |
 | des faits, pas des impressions | B1 | 인상이 아닌 사실 | 10 |
 | des feuilles agrafées | B1 | 스테이플러로 철한 종이들 | 7 |
 | fidèle / la fidélité | B1 | 충직한 / 충직 | 1 |
@@ -146,7 +146,6 @@
 | je vais être franc avec vous | B1 | 솔직하게 말씀드리겠습니다 | 6 |
 | Je vous écoute | A2 | 말씀하세요 (듣겠습니다) | 3, 10, 12 |
 | Je vous en donne huit mille | B1 | 8천에 사겠습니다 (제안 구문) | 6 |
-| Je vous fais confiance | B1 | 당신을 믿습니다 | 12 |
 | Je vous présente mes condoléances | B1 | 조의를 표합니다 | 14 |
 | **L** | | | |
 | avoir la tête ailleurs | B1 | 정신이 딴 데 가 있다 | 15 |
@@ -159,7 +158,6 @@
 | une main (écriture) | B2 | 필체 ("on reconnaît une main") | 7 |
 | un malaise | B1 | 갑작스러운 불편함·현기증 | 13 |
 | une manie | B1 | 버릇, 편집증적 집착 | 12 |
-| marchander | B1 | 흥정하다 | 6 |
 | Marché conclu | B1 | 거래 성사 | 5 |
 | se méfier de | B2 | ~을 경계하다 | 8 |
 | une mémoire sélective | B2 | 선택적 기억 (자기에게 유리한 것만 기억하는) | 11 |
@@ -172,7 +170,6 @@
 | un mot-clé | B1 | 검색 키워드 | 10 |
 | **N** | | | |
 | Ne modifiez rien | B1 | 아무것도 수정하지 마시오 | 7 |
-| ne pas avoir de fil à tirer | C1 | 파고들 실마리가 없다 (비유) | 12 |
 | ne pas avoir de nouvelles | A2 | 소식이 없다 | 13 |
 | ne rien dire d'inexact | B2 | 부정확한 건 한마디도 하지 않다 | 9 |
 | Ne t'inquiète pas | A2 | 걱정 마 | 1 |
@@ -216,7 +213,9 @@
 | Qui est à l'appareil ? | A2 | (전화) 누구십니까? | 12 |
 | **R** | | | |
 | rallonger la course | B2 | 택시 요금·거리를 늘리다 | 8 |
+| Un rapport décrit, il ne juge pas | B1 | 보고서는 서술할 뿐 판단하지 않는다 | 3 |
 | Un rapport sans date est une rumeur | B2 | 날짜 없는 보고서는 소문이다 (격언조) | 3 |
+| un reçu détaillé | B1 | 상세 영수증 | 8 |
 | se refermer sur soi-même | B2 | 마음을 닫다, 입을 닫다 | 13 |
 | un reflet | B1 | 반사된 모습 | 8 |
 | Un regard peut coûter cher | B2 | 눈으로 한 번 보는 것도 값이 비쌀 수 있다 | 5 |
@@ -236,10 +235,8 @@
 | **S** | | | |
 | sans difficulté | A2 | 어려움 없이 | 15 |
 | sans glaçons | A2 | 얼음 없이 | 5 |
-| savoir par cœur | A2 | 외우고 있다 | 2 |
 | un scellé intact | B2 | 온전한 봉인 | 14 |
 | faire semblant de | B1 | ~하는 척하다 | 6 |
-| séparer les faits des hypothèses | B1 | 사실과 가설을 구분하다 | 3 |
 | le service de cardiologie | B1 | 심장내과 병동 | 13 |
 | Le service est compris ? | A2 | 봉사료 포함인가요? | 7 |
 | si cela ne vous dérange pas | B1 | 괜찮으시다면 (정중한 허락 구하기) | 2 |
@@ -257,6 +254,8 @@
 | **T** | | | |
 | un témoin | B1 | 증인 | 3 |
 | un texte source | B1 | 원문 | 7 |
+| tirer les vers du nez à quelqu'un | C1 | 구슬려서 비밀을 캐내다 | 12 |
+| tôt ou tard | B1 | 언젠가는, 조만간 | 12 |
 | tourner à gauche au feu | A2 | 신호등에서 좌회전하다 | 13 |
 | tout est en ordre | A2 | 모두 이상 없다 | 4 |
 | tout est en règle | B1 | 모든 게 규정대로다 | 15 |
@@ -276,5 +275,6 @@
 | Vous avez fait bon voyage ? | A2 | 여행 잘 하셨어요? | 5 |
 | vous avez mauvaise mine | A2 | 안색이 안 좋으세요 | 3 |
 | Vous êtes bien informé | B2 | 정보가 밝으시군요 (은근한 경계) | 6 |
+| Vous êtes dur en affaires | B1 | 장사에 독하시군요 | 6 |
 | Vous n'avez rien à déclarer ? | A2 | 신고할 물품 없습니까? | 8 |
 | vous recevra dans un instant | B1 | 곧 맞이할 것이다 | 6 |

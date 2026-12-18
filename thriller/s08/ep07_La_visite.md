@@ -52,9 +52,9 @@
 
 **Le gardien** : Je ne vois pas votre nom sur ma liste.
 
-**Clément** : Il y a probablement une erreur de transcription. Mon assistante a écrit « Aubert » avec un D.
+**Clément** : Il y a probablement une erreur de transcription. Mon assistante a dû écrire « Obert », sans le A.
 
-**Le gardien** : Aubert avec un D, vous dites ? Ah, le voilà. Aubert, huit heures, cabinet de Lyon.
+**Le gardien** : Obert, sans le A ? Ah, le voilà. Obert, huit heures, cabinet de Lyon.
 
 **Clément** : Je suis en retard, pardonnez-moi. La route est ce qu'elle est.
 
@@ -132,7 +132,7 @@
 
 **Ondo** : Deuxième flacon, le rejet. L'eau est plus colorée ici, monsieur. Presque rouge.
 
-**Clément** : Notez-le dans votre relevé, je vous prie. Presque rouge, quatorze heures dix.
+**Clément** : Notez-le dans votre relevé, je vous prie. Presque rouge, dix heures dix.
 
 ### 장면 5. Le déjeuner à la cantine — 구내식당, 정오
 
@@ -208,7 +208,7 @@
 
 **Clément** : Alors je consignerai votre refus dans mon rapport. Il sera lu au siège du bailleur.
 
-**Mintsa** : Voilà qui est une pression, monsieur Aubert.
+**Mintsa** : Voilà une pression, monsieur Aubert.
 
 **Clément** : Un rappel de procédure, monsieur. Je ne souhaite pas que ce soit autre chose.
 
@@ -246,7 +246,7 @@
 
 **Mintsa** : Alors parlons d'autre chose. Vous connaissez Abidjan ?
 
-**Clément** : Un peu. J'y suis passé la semaine dernière, pour une autre mission.
+**Clément** : Un peu. J'y suis passé il y a quelques jours, pour une autre mission.
 
 **Mintsa** : Une autre mission ? Vous êtes un homme très demandé.
 
@@ -328,7 +328,7 @@
 | 4 | la route est ce qu'elle est | B2 | 길 사정이 그렇다 (체념) | 장면 2 |
 | 5 | sur place | B2 | 현장에서 | 장면 3 |
 | 6 | je vous en serai reconnaissant | B2 | 감사하겠습니다 | 장면 3 |
-| 7 | un bassin de décantation | C1 | 침전지 | 장면 4 |
+| 7 | décanter | C1 | (불순물을) 가라앉히다, 침전시키다 | 장면 4 |
 | 8 | vous vous y connaissez | B2 | 잘 아시는군요 | 장면 4 |
 | 9 | à condition que + 접속법 | B2 | ~라는 조건이면 | 장면 4 |
 | 10 | un empêchement | B2 | (부득이한) 사정 | 장면 5 |
@@ -339,7 +339,7 @@
 | 15 | un rappel de procédure | C1 | 절차 상기 (압박의 완곡어) | 장면 7 |
 | 16 | Eh bien soit | C1 | 좋습니다, 그렇다고 합시다 | 장면 7 |
 | 17 | refuser un plat est un reproche | C1 | 음식을 사양하는 것은 책망이다 | 장면 8 |
-| 18 | Je ne l'ai jamais mentionné | B2 | 언급한 적이 없다 | 장면 8 |
+| 18 | Je ne l'ai jamais mentionné | B1 | 언급한 적이 없다 | 장면 8 |
 | 19 | en savoir plus long que | C1 | ~보다 훨씬 많이 알다 | 장면 9 |
 | 20 | Je vous le revaudrai | C1 | 이 신세는 갚겠습니다 | 장면 10 |
 
@@ -385,9 +385,9 @@
 
 **Le gardien** : 제 명단에 성함이 없는데요.
 
-**Clément** : 아마 표기 오류일 겁니다. 제 비서가 "오베르"를 D로 썼을 거예요.
+**Clément** : 아마 표기 오류일 겁니다. 제 비서가 "Aubert"를 A 없이 "Obert"로 썼을 거예요.
 
-**Le gardien** : D가 붙은 오베르요? 아, 있네요. 오베르, 여덟 시, 리옹 사무소.
+**Le gardien** : A 없는 Obert요? 아, 있네요. Obert, 여덟 시, 리옹 사무소.
 
 **Clément** : 늦어서 죄송합니다. 길 사정이 그렇죠.
 
@@ -465,7 +465,7 @@
 
 **Ondo** : 두 번째 병, 배출구입니다. 여기 물은 색이 더 진해요, 선생님. 거의 붉습니다.
 
-**Clément** : 측정지에 적어 주세요. 거의 붉음, 열네 시 십 분.
+**Clément** : 측정지에 적어 주세요. 거의 붉음, 열 시 십 분.
 
 ### 장면 5. Le déjeuner à la cantine — 구내식당, 정오
 
@@ -579,7 +579,7 @@
 
 **Mintsa** : 그럼 다른 얘기를 합시다. 아비장을 아십니까?
 
-**Clément** : 조금요. 지난주에 다른 임무로 들렀습니다.
+**Clément** : 조금요. 며칠 전에 다른 임무로 들렀습니다.
 
 **Mintsa** : 다른 임무요? 수요가 많은 분이시군요.
 

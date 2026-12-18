@@ -18,11 +18,11 @@
 
 *(Quai de la gare de Grenoble. Une jeune femme du service des légendes remet à Clément une enveloppe.)*
 
-**La jeune femme** : Voici le dossier de Julien Marchand, vingt-neuf ans de carrière.
+**La jeune femme** : Voici le dossier d'Étienne Garrel, trente-quatre ans, dix ans de carrière.
 
-**Clément** : Vingt-neuf ans ? Je n'en ai pas autant.
+**Clément** : Dix ans de métier ? Il est plus expérimenté que moi.
 
-**La jeune femme** : Il a commencé tôt. Une usine, puis un poste d'acheteur industriel.
+**La jeune femme** : Il a commencé en usine, puis il a eu un poste d'acheteur industriel.
 
 **Clément** : Mon histoire doit tenir en trois phrases. Dites-les-moi.
 
@@ -36,13 +36,13 @@
 
 **La jeune femme** : Exactement. Évitez les détails inutiles, ils se retournent contre vous.
 
-**Clément** : Et mon prénom ? Je réponds s'il m'appelle Julien ?
+**Clément** : Et mon prénom ? Je réponds s'il m'appelle Étienne ?
 
 **La jeune femme** : Entraînez-vous dans le train. Dites-le dix fois.
 
-**Clément** : Julien, Julien, Julien... Bon, ça passe.
+**Clément** : Étienne, Étienne, Étienne... Bon, ça passe.
 
-**La jeune femme** : Bonne chance, monsieur Marchand.
+**La jeune femme** : Bonne chance, monsieur Garrel.
 
 ### 장면 2. La salle d'attente — 알티마스크 대기실, 오전 10시
 
@@ -70,15 +70,15 @@
 
 **Candidat** : Alors on est dans le même bateau. Bonne chance, camarade.
 
-**Clément** : À vous aussi. Vous êtes passé en premier ?
+**Clément** : À vous aussi. Vous passez avant moi ?
 
 **Candidat** : Non, c'est vous. Tenez, on vous appelle.
 
-**Assistante** : Monsieur Marchand ? Vous pouvez venir, madame Gaudin vous attend.
+**Assistante** : Monsieur Garrel ? Vous pouvez venir, madame Gaudin vous attend.
 
 ### 장면 3. La poignée de main — 면접실, 오전 10시 45분
 
-**Madame Gaudin** : Bonjour monsieur Marchand. Excusez le retard, je n'ai pas arrêté depuis ce matin.
+**Madame Gaudin** : Bonjour monsieur Garrel. Excusez le retard, je n'ai pas arrêté depuis ce matin.
 
 **Clément** : Ce n'est rien. J'ai profité de la salle d'attente.
 
@@ -86,9 +86,9 @@
 
 **Clément** : Merci, madame Gaudin. Je vous ai apporté mon curriculum.
 
-**Madame Gaudin** : Parfait. Voyons ça. Vingt-neuf ans d'expérience, c'est beaucoup.
+**Madame Gaudin** : Parfait. Voyons ça. Dix ans d'expérience, c'est solide.
 
-**Clément** : Je suis entré à l'usine à dix-neuf ans. J'ai toujours aimé les commandes.
+**Clément** : Je suis entré à l'usine à vingt-quatre ans. J'ai toujours aimé les commandes.
 
 **Madame Gaudin** : Pourquoi les commandes ?
 
@@ -178,7 +178,7 @@
 
 **Madame Gaudin** : Parce que vous avez posé les bonnes questions, sans les poser trop vite.
 
-**Clément** : Je suis toute oreille.
+**Clément** : Je suis tout oreilles.
 
 **Madame Gaudin** : Le poste que vous visez, personne ne veut le garder plus de six mois.
 
@@ -238,7 +238,7 @@
 
 **Clément** : Bien sûr.
 
-**Madame Gaudin** : Qui vous envoie, monsieur Marchand ?
+**Madame Gaudin** : Qui vous envoie, monsieur Garrel ?
 
 **Clément** : Personne. Je suis venu de moi-même, pour le poste.
 
@@ -264,7 +264,7 @@
 
 *(Dans le hall, Madame Gaudin lui serre la main et glisse une carte de visite entre ses doigts.)*
 
-**Madame Gaudin** : Merci de votre visite, monsieur Marchand. Nous vous écrirons.
+**Madame Gaudin** : Merci de votre visite, monsieur Garrel. Nous vous écrirons.
 
 **Clément** : J'attendrai votre courrier avec impatience.
 
@@ -302,7 +302,7 @@
 
 **Clément** : Non, des notes pour moi-même.
 
-*(Il écrit : « Marchand brûlé. Ne plus l'utiliser. »)*
+*(Il écrit : « Garrel brûlé. Ne plus l'utiliser. »)*
 
 *(Puis, pour Aubry : « Roux, directeur commercial. Négociant externe. Doubles. »)*
 
@@ -338,7 +338,7 @@
 | 6 | votre plus grand défaut | A2 | 당신의 가장 큰 단점 | 장면 4 |
 | 7 | une commande spéciale | B1 | 특별 주문 | 장면 5 |
 | 8 | une société de négoce | B2 | 무역 중개 회사 | 장면 5 |
-| 9 | je suis toute oreille | B2 | 귀 기울이고 있다 | 장면 6 |
+| 9 | je suis tout oreilles | B2 | 귀 기울이고 있다 | 장면 6 |
 | 10 | un bordereau | B2 | 송장, 전표 | 장면 7 |
 | 11 | trancher | B2 | (결정을) 내리다 | 장면 7 |
 | 12 | être trop qualifié | B1 | 자격이 지나치다 | 장면 8 |
@@ -355,11 +355,11 @@
 
 *(그르노블 역 승강장. 위장신분 지원팀의 젊은 여직원이 클레망에게 봉투를 건넨다.)*
 
-**La jeune femme** : 쥘리앵 마르샹의 서류입니다. 경력 29년으로 되어 있습니다.
+**La jeune femme** : 에티엔 가렐의 서류입니다. 서른네 살, 경력 10년으로 되어 있습니다.
 
-**Clément** : 29년이요? 저는 그렇게 안 됐는데요.
+**Clément** : 10년 경력이요? 저보다 노련한 사람이군요.
 
-**La jeune femme** : 일찍 시작한 설정입니다. 공장, 이어서 산업 구매 담당 직책입니다.
+**La jeune femme** : 공장에서 시작해 이어서 산업 구매 담당을 맡은 설정입니다.
 
 **Clément** : 제 이력은 세 문장으로 요약돼야 합니다. 말해 주세요.
 
@@ -373,13 +373,13 @@
 
 **La jeune femme** : 그렇습니다. 불필요한 세부는 피하세요, 오히려 불리해집니다.
 
-**Clément** : 이름은요? 쥘리앵이라고 부르면 대답해야 합니까?
+**Clément** : 이름은요? 에티엔이라고 부르면 대답해야 합니까?
 
 **La jeune femme** : 기차에서 연습하세요. 열 번 말해 보세요.
 
-**Clément** : 쥘리앵, 쥘리앵, 쥘리앵... 좋아, 들어줄 만하네요.
+**Clément** : 에티엔, 에티엔, 에티엔... 좋아, 들어줄 만하네요.
 
-**La jeune femme** : 행운을 빕니다, 마르샹 씨.
+**La jeune femme** : 행운을 빕니다, 가렐 씨.
 
 ### 장면 2. La salle d'attente — 알티마스크 대기실, 오전 10시
 
@@ -407,25 +407,25 @@
 
 **Candidat** : 그럼 같은 배를 탄 거네요. 행운을 빌어요, 동료.
 
-**Clément** : 당신도요. 먼저 들어가시나요?
+**Clément** : 당신도요. 저보다 먼저 들어가시나요?
 
 **Candidat** : 아니요, 당신 차례예요. 보세요, 부르네요.
 
-**Assistante** : 마르샹 씨? 오세요, 고댕 부인이 기다리십니다.
+**Assistante** : 가렐 씨? 오세요, 고댕 부인이 기다리십니다.
 
 ### 장면 3. La poignée de main — 면접실, 오전 10시 45분
 
-**Madame Gaudin** : 안녕하세요, 마르샹 씨. 지연돼서 죄송해요, 아침부터 쉬지 못했습니다.
+**Madame Gaudin** : 안녕하세요, 가렐 씨. 지연돼서 죄송해요, 아침부터 쉬지 못했습니다.
 
-**Clément** : 괜찮습니다. 대기실에서 잘 있었어요.
+**Clément** : 괜찮습니다. 대기실에서 잠시 쉬었습니다.
 
 **Madame Gaudin** : 저는 인사 책임자입니다. 앉으세요.
 
 **Clément** : 감사합니다, 고댕 부인. 이력서를 가져왔습니다.
 
-**Madame Gaudin** : 좋아요. 봅시다. 29년 경력, 많군요.
+**Madame Gaudin** : 좋아요. 봅시다. 10년 경력, 탄탄하군요.
 
-**Clément** : 열아홉 살에 공장에 들어갔습니다. 늘 주문 업무를 좋아했어요.
+**Clément** : 스물네 살에 공장에 들어갔습니다. 늘 주문 업무를 좋아했어요.
 
 **Madame Gaudin** : 왜 주문 업무입니까?
 
@@ -447,7 +447,7 @@
 
 **Madame Gaudin** : 5년 뒤에 어디에 계실 것 같습니까?
 
-**Clément** : 아직 존재하는 회사에요. 그것만으로도 성공이겠죠.
+**Clément** : 아직 문 닫지 않은 회사에 있겠죠. 그것만으로도 성공이겠죠.
 
 **Madame Gaudin** : 유머가 있으시군요, 좋습니다.
 
@@ -575,7 +575,7 @@
 
 **Clément** : 물론입니다.
 
-**Madame Gaudin** : 누가 보냈습니까, 마르샹 씨?
+**Madame Gaudin** : 누가 보냈습니까, 가렐 씨?
 
 **Clément** : 아무도요. 직접, 지원하러 왔습니다.
 
@@ -601,7 +601,7 @@
 
 *(현관 로비에서 고댕 부인은 그와 악수하며 손가락 사이로 명함 한 장을 밀어 넣는다.)*
 
-**Madame Gaudin** : 방문 감사합니다, 마르샹 씨. 연락드리겠습니다.
+**Madame Gaudin** : 방문 감사합니다, 가렐 씨. 연락드리겠습니다.
 
 **Clément** : 편지를 기다리겠습니다.
 
@@ -639,7 +639,7 @@
 
 **Clément** : 아니요, 제 메모입니다.
 
-*(그는 이렇게 적는다. "마르샹은 소진됨. 다시 쓰지 말 것.")*
+*(그는 이렇게 적는다. "가렐은 소진됨. 다시 쓰지 말 것.")*
 
 *(이어서 오브리에게 보낼 메모. "루, 영업 이사. 외부 중개상. 이중 서류.")*
 

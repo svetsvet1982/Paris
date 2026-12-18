@@ -158,7 +158,7 @@
 
 *(Odile ne bouge pas, mais son verre cesse un instant de tourner dans sa main.)*
 
-**Odile** : Brandel ? Je ne le représente pas. Vous trouverez cela chez les enchères.
+**Odile** : Brandel ? Je ne le représente pas. Vous le trouverez aux enchères, à Paris.
 
 **Carrel** : Je sais. Je voulais seulement voir qui, dans cette foire, connaît le nom.
 
@@ -278,7 +278,7 @@
 
 **Odile** : Cela me convient parfaitement. Voici le formulaire de livraison.
 
-**Desmet** : Livrez à un entrepôt franc. Les détails sont dans ce carton.
+**Desmet** : Livrez à un entrepôt franc. Les détails sont sur cette carte.
 
 **Clément** : Un entrepôt à Luxembourg, comme les autres. Cela doit être une coïncidence.
 
@@ -316,7 +316,7 @@
 
 **Garnier** : Alors dors, toi aussi. Et qui écrit la règle cinq ?
 
-**Clément** : C'est ce que je me demande depuis ce soir. Bonne nuit, Antoine.
+**Clément** : C'est ce que je me demande depuis ce soir. Bonne nuit.
 
 ---
 
@@ -491,7 +491,7 @@
 
 *(오달은 움직이지 않지만 손에 든 잔이 잠시 돌기를 멈춘다.)*
 
-**Odile** : 브랑델이요? 저는 그의 대리인이 아니에요. 경매에서 보실 수 있을 거예요.
+**Odile** : 브랑델이요? 저는 그의 대리인이 아니에요. 파리 경매에서 보실 수 있을 거예요.
 
 **Carrel** : 압니다. 이 아트페어에서 누가 이 이름을 아는지 보고 싶었을 뿐입니다.
 
@@ -649,4 +649,4 @@
 
 **Garnier** : 그럼 너도 자. 그런데 다섯 번째 규칙은 누가 쓰지?
 
-**Clément** : 오늘 밤부터 그게 궁금해. 잘 자, 앙투안.
+**Clément** : 오늘 밤부터 그게 궁금해. 잘 자.

@@ -38,7 +38,7 @@
 
 **Clément** : Alors les œufs d'abord. On juge mieux avec l'estomac plein.
 
-**Paul** : Je vous accorde que l'information est mieux digérée que lue.
+**Paul** : D'accord, mais gardez-moi un œuf : une omelette bien faite vaut mieux qu'un mauvais communiqué.
 
 **La serveuse** : Voilà votre café. Attention, il est brûlant.
 
@@ -56,7 +56,7 @@
 
 **Aubry** : Elle y verra de la prudence, ou de l'incompétence.
 
-**Clément** : Elle y verra ce que je ne peux pas encore appuyer sur un fait.
+**Clément** : Elle y verra ce que je peux appuyer sur des faits, et rien de plus.
 
 **Aubry** : Combien de temps vous faut-il pour me donner mieux ?
 
@@ -226,7 +226,7 @@
 
 **Clément** : Deux : le message initial a été envoyé en même temps à trois rédactions, depuis un serveur à Lomé.
 
-**Aubry** : Qui envoie des communiqués depuis Lomé quand il est à la frontière ? Trois : ?
+**Aubry** : Qui envoie un communiqué depuis Lomé quand il est à la frontière ? Et le troisième point ?
 
 **Clément** : Trois : un témoin auditif confirme des tirs, mais sans précision de lieu.
 
@@ -246,7 +246,7 @@
 
 **Paul** : Un compte créé il y a trois jours, avec une photo de profil volée.
 
-**Clément** : Trois jours : c'est exactement le délai de préparation d'une opération.
+**Clément** : Trois jours : cela sent la préparation, pas le témoin de passage.
 
 **Inès** : Regardez : on voit un pick-up, des silhouettes en uniforme, une fumée sur la droite.
 
@@ -307,7 +307,7 @@
 | 1 | selon une source sécuritaire | B2 | 보안 소식통에 따르면 (기사체) | 장면 1 |
 | 2 | auraient éclaté (conditionnel journalistique) | C1 | ~했다고 한다 (불확실성 표시의 조건법) | 장면 1 |
 | 3 | s'emparer de | B2 | (언론이) 달려들다, 점유하다 | 장면 2 |
-| 4 | appuyer sur un fait | C1 | 사실에 근거하다 | 장면 2 |
+| 4 | appuyer sur des faits | C1 | 사실에 근거를 두다 | 장면 2 |
 | 5 | un point à vingt heures | B2 | 20시 보고 | 장면 2 |
 | 6 | une source indépendante | B2 | 독립 출처 | 장면 3 |
 | 7 | mot pour mot | B2 | 한 글자도 틀리지 않고 | 장면 3 |
@@ -317,7 +317,7 @@
 | 11 | marché conclu | B2 | 거래 성사 | 장면 4 |
 | 12 | à vie | B2 | 평생 | 장면 4 |
 | 13 | les en-têtes | C1 | (메일) 헤더 | 장면 7 |
-| 14 | contre mon silence | C1 | 제 침묵과 교환으로 | 장면 5 |
+| 14 | contre + 명사 (en échange de) | B2 | ~와 교환으로 | 장면 5 |
 | 15 | donner signe de vie | B2 | 생존·연락 소식을 알리다 | 장면 6 |
 | 16 | en retrait | C1 | 뒤로 물러나, 비공개로 | 장면 6 |
 | 17 | infirmer | C1 | (주장을) 반증하다, 무효화하다 | 장면 8 |
@@ -355,7 +355,7 @@
 
 **Clément** : 그럼 달걀부터요. 배가 불러야 판단도 낫습니다.
 
-**Paul** : 정보도 읽는 것보다 소화하는 게 낫다는 말씀에는 동의합니다.
+**Paul** : 동의합니다. 제 몫으로 달걀 하나 남겨 주세요. 잘 만든 오믈렛이 엉터리 발표문보다 낫죠.
 
 **La serveuse** : 커피 나왔습니다. 뜨거우니 조심하세요.
 
@@ -363,7 +363,7 @@
 
 ### 장면 2. L'appel de Paris — 대사관 보안실, 08시 30분
 
-**Aubry** : 클레망, 언론이 아겔랄 사건을 물었어요. 어떻게 생각합니까?
+**Aubry** : 클레망, 언론이 아겔랄 사건에 달려들었어요. 어떻게 생각합니까?
 
 **Clément** : 아직은 그 사건이 존재한다고 말할 수 없다고 생각합니다, 국장님.
 
@@ -373,7 +373,7 @@
 
 **Aubry** : 장관은 그걸 신중함으로 보실 수도, 무능으로 보실 수도 있어요.
 
-**Clément** : 아직 사실로 뒷받침할 수 없는 부분을 보시게 될 겁니다.
+**Clément** : 사실로 뒷받침할 수 있는 것만 보시게 될 겁니다.
 
 **Aubry** : 더 나은 걸 주시려면 시간이 얼마나 필요합니까?
 
@@ -543,7 +543,7 @@
 
 **Clément** : 둘. 최초 메시지는 로메 서버에서 세 편집국에 동시에 발송되었습니다.
 
-**Aubry** : 국경에 있는 사람이 로메에서 보도자료를 보냅니까? 셋은요?
+**Aubry** : 국경에 있는 사람이 로메에서 보도자료를 보냅니까? 세 번째는요?
 
 **Clément** : 셋. 청취 증언자 한 명이 총성을 확인하지만 장소는 특정하지 못합니다.
 
@@ -563,7 +563,7 @@
 
 **Paul** : 사흘 전에 만든 계정이고 프로필 사진은 도용한 거예요.
 
-**Clément** : 사흘이라, 작전 준비 기간과 딱 맞는군요.
+**Clément** : 사흘이라, 지나가던 목격자가 아니라 사전 준비 냄새가 나는군요.
 
 **Inès** : 보세요, 픽업트럭과 제복 입은 실루엣들, 오른쪽에 연기가 보여요.
 

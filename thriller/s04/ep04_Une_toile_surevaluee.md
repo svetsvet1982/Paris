@@ -56,13 +56,13 @@
 
 **La bibliothécaire** : Deux heures par jour. Le poste douze est libre, au fond.
 
-**Clément** : Merci. Je cherche des résultats de ventes aux enchères, y a-t-il une base gratuite ?
+**Clément** : Merci. Je cherche des résultats de ventes aux enchères. Y a-t-il une base gratuite ?
 
 **La bibliothécaire** : Il y a un portail professionnel. Votre carte d'étudiant ?
 
 **Clément** : Je suis un peu trop vieux pour cela. J'ai seulement ma pièce d'identité.
 
-**La bibliothécaire** : Dans ce cas, je vous donne un code d'accès temporaire. Il expire dans trois heures.
+**La bibliothécaire** : Dans ce cas, je vous donne un code d'accès temporaire. Il expire dans deux heures.
 
 **Clément** : Parfait, c'est largement suffisant.
 
@@ -84,9 +84,9 @@
 
 ### 장면 3. Quatre critères — 센 강변 벤치, 점심 시간
 
-**Garnier** : Tu t'es dérangé pour me dire que ce prix est trop haut ?
+**Garnier** : Un rendez-vous hors du jeudi, ce n'est pas la règle. Tu me déranges pour un prix trop haut ?
 
-**Clément** : Pour te dire pourquoi il l'est. Il y a quatre critères que j'applique.
+**Clément** : Pour te dire pourquoi il l'est. J'applique quatre critères.
 
 **Garnier** : Je t'écoute. Tu veux un sandwich ?
 
@@ -94,7 +94,7 @@
 
 **Garnier** : Il n'y en a pas, et c'est justement le problème.
 
-**Clément** : Deuxième critère : la comparaison avec des pairs. Les prix de ses pairs sont vingt fois plus bas.
+**Clément** : Deuxième critère : la comparaison avec des pairs. Les prix de ses pairs sont presque vingt fois plus bas.
 
 **Garnier** : Troisième ?
 
@@ -148,7 +148,7 @@
 
 ### 장면 5. Le mot « raisonnable » — 오달의 사무실
 
-**Odile** : Julien, une minute. Inès m'a dit que vous aviez posé des questions sur Brandel.
+**Odile** : Julien, une minute. On me dit que vous avez posé des questions sur Brandel.
 
 **Clément** : Je n'ai rien fait de répréhensible, je l'espère.
 
@@ -192,7 +192,7 @@
 
 **Clément** : Volontiers, merci. Inès, une question sans rapport avec Brandel.
 
-**Inès** : Je parie qu'elle va être sans rapport avec rien du tout.
+**Inès** : Je parie que cette question a un rapport avec Brandel.
 
 **Clément** : Odile a des associés ? Des gens derrière la galerie ?
 
@@ -204,7 +204,7 @@
 
 **Clément** : Normal, en effet. Excusez ma curiosité.
 
-**Inès** : Vous avez beaucoup de curiosité pour quelqu'un qui est là depuis une semaine.
+**Inès** : Vous avez beaucoup de curiosité pour quelqu'un qui est là depuis plus d'une semaine.
 
 **Clément** : Je suis nouveau, je veux comprendre l'endroit où je suis. Vous n'êtes pas contente ?
 
@@ -232,9 +232,9 @@
 
 **Clément** : Non, ce n'est pas nécessaire. Je rappellerai.
 
-*(Il raccroche. La ville du client Rouvière et le voyage de ce Nolan se recoupent.)*
+*(Il raccroche. La ville du client Rouvière et les voyages de ce Nolan coïncident.)*
 
-*(Il pense à haute voix, sans que personne ne l'entende : Luxembourg encore, des répétitions et non des hasards.)*
+*(Il se dit, sans un mot : Luxembourg encore, une répétition et non un hasard.)*
 
 ### 장면 8. L'accrochage — 화랑, 오후 늦게
 
@@ -248,7 +248,7 @@
 
 **Odile** : « L'Heure creuse ». Le jeune de Strasbourg. Il mérite le meilleur mur.
 
-**Clément** : Vous avez dit qu'on ne défend bien que ce qu'on a découvert.
+**Clément** : Vous avez dit qu'on ne défend bien que ceux qu'on a découverts.
 
 **Odile** : Je le pense toujours. Le problème de Brandel, c'est que personne ne l'a découvert.
 
@@ -274,7 +274,7 @@
 
 **Clément** : Lot cent douze, Théo Brandel, et un cabinet Nolan, conseil en patrimoine, Luxembourg.
 
-**Garnier** : Rouvière a aussi une adresse luxembourgeoise. Je vérifie les recoupements.
+**Garnier** : Rouvière a aussi une adresse luxembourgeoise. Je fais les recoupements.
 
 **Clément** : Je ne veux pas t'imposer un faux départ. C'est peut-être une coïncidence.
 
@@ -284,7 +284,7 @@
 
 **Garnier** : Aubry a été claire : tu observes, tu ne touches à rien. Pas de démarche personnelle.
 
-**Clément** : J'ai été à la bibliothèque, pas dans un fichier privé. Je reste dans la règle.
+**Clément** : Je suis allé à la bibliothèque, pas dans un fichier privé. Je reste dans la règle.
 
 **Garnier** : Tu as pris un risque avec Inès. Elle ne sait pas qui tu es.
 
@@ -296,7 +296,7 @@
 
 **Garnier** : Bien. J'envoie le nom Nolan à la cellule financière, et je te donne des nouvelles d'ici une semaine.
 
-**Clément** : Bonne soirée, Antoine. Et merci du sandwich, l'autre jour.
+**Clément** : Bonne soirée. Et merci du sandwich, l'autre jour.
 
 ### 장면 10. Le coup de fil d'Inès — 클레망의 아파트, 밤
 
@@ -314,7 +314,7 @@
 
 **Inès** : Et si Odile me pose la question ?
 
-**Clément** : Dites la vérité, partiellement. Que vous avez rangé une boîte.
+**Clément** : Dites une part de vérité : que vous avez rangé une boîte.
 
 **Inès** : Une demi-vérité vaut mieux qu'un mensonge, c'est cela ?
 
@@ -345,8 +345,8 @@
 | 11 | entraîner qqn sur un terrain | C1 | ~를 (불편한) 영역으로 끌어들이다 | 장면 5 |
 | 12 | Va pour... | B1 | ~로 하죠 | 장면 6 |
 | 13 | Je parie que... | B1 | 분명 ~일 것이다 | 장면 6 |
-| 14 | le conseil en patrimoine | B2 | 자산 컨설팅 | 장면 7 |
-| 15 | se recouper | C1 | (정보가) 서로 맞아떨어지다 | 장면 7 |
+| 14 | le conseil en patrimoine | B2 | 자산 컨설팅 | 장면 4 |
+| 15 | faire des recoupements | B2 | 정보를 교차 확인하다 | 장면 9 |
 | 16 | mettre des mots dans la bouche de qqn | C1 | 남의 입에 말을 넣다 | 장면 8 |
 | 17 | Attendez, je prends l'autre côté | A2 | 잠깐만요, 반대쪽을 잡을게요 | 장면 8 |
 | 18 | un faux départ | B2 | 잘못된 출발 | 장면 9 |
@@ -404,7 +404,7 @@
 
 **Clément** : 학생증 쓰기엔 좀 늙었네요. 신분증만 있습니다.
 
-**La bibliothécaire** : 그럼 임시 접속 코드를 드릴게요. 세 시간 후에 만료돼요.
+**La bibliothécaire** : 그럼 임시 접속 코드를 드릴게요. 두 시간 후에 만료돼요.
 
 **Clément** : 좋아요, 충분합니다.
 
@@ -426,7 +426,7 @@
 
 ### 장면 3. Quatre critères — 센 강변 벤치, 점심 시간
 
-**Garnier** : 가격이 너무 높다고 말하려고 일부러 온 거야?
+**Garnier** : 목요일 외의 만남은 규칙에 없어. 가격이 너무 높다는 얘기로 날 부른 거야?
 
 **Clément** : 왜 높은지 말하려고. 내가 적용하는 기준이 네 가지 있어.
 
@@ -436,7 +436,7 @@
 
 **Garnier** : 이력이 없고, 그게 바로 문제야.
 
-**Clément** : 두 번째는 동료 작가와의 비교. 동료들의 가격이 스무 배는 낮아.
+**Clément** : 두 번째는 동료 작가와의 비교. 동료들의 가격이 거의 스무 배나 낮아.
 
 **Garnier** : 세 번째는?
 
@@ -490,7 +490,7 @@
 
 ### 장면 5. Le mot « raisonnable » — 오달의 사무실
 
-**Odile** : 쥘리앵, 잠깐요. 이네스가 브랑델에 대해 질문했다고 하더군요.
+**Odile** : 쥘리앵, 잠깐요. 브랑델에 대해 질문을 하고 다닌다고 들었어요.
 
 **Clément** : 나무랄 만한 일은 안 했길 바랍니다.
 
@@ -534,7 +534,7 @@
 
 **Clément** : 그러죠, 고맙습니다. 이네스, 브랑델과 상관없는 질문이에요.
 
-**Inès** : 분명 아무것과도 상관없지 않은 질문일걸요.
+**Inès** : 분명 브랑델과 관련 있는 질문일걸요.
 
 **Clément** : 오달에게 동업자가 있나요? 화랑 뒤에 있는 사람들요?
 
@@ -546,7 +546,7 @@
 
 **Clément** : 맞아요, 정상이죠. 호기심을 용서하세요.
 
-**Inès** : 일주일 된 사람치고 호기심이 아주 많네요.
+**Inès** : 일주일 넘은 사람치고 호기심이 아주 많네요.
 
 **Clément** : 신입이니 있는 곳을 이해하고 싶어서요. 마음에 안 드세요?
 
@@ -576,7 +576,7 @@
 
 *(그는 전화를 끊는다. 고객 루비에르의 도시와 이 놀랑의 출장지가 겹친다.)*
 
-*(그는 아무도 듣지 못하게 속으로 되뇐다. 또 룩셈부르크, 우연이 아니라 반복이다.)*
+*(그는 말없이 속으로 되뇐다. 또 룩셈부르크, 우연이 아니라 반복이다.)*
 
 ### 장면 8. L'accrochage — 화랑, 오후 늦게
 
@@ -638,7 +638,7 @@
 
 **Garnier** : 좋아. 놀랑이라는 이름은 재무 분석 팀에 보내고 일주일 안에 소식 줄게.
 
-**Clément** : 좋은 저녁 보내, 앙투안. 그리고 저번 샌드위치 고마워.
+**Clément** : 좋은 저녁 보내. 그리고 저번 샌드위치 고마워.
 
 ### 장면 10. Le coup de fil d'Inès — 클레망의 아파트, 밤
 
@@ -656,7 +656,7 @@
 
 **Inès** : 오달이 제게 물으면요?
 
-**Clément** : 부분적으로 진실을 말하세요. 상자 하나를 정리했다고요.
+**Clément** : 진실의 일부만 말하세요. 상자 하나를 정리했다고요.
 
 **Inès** : 반쪽 진실이 거짓보다 낫다, 그런 건가요?
 

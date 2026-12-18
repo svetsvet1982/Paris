@@ -28,12 +28,12 @@ Clément: Que voulez-vous de moi ? || 저에게 원하시는 게 뭡니까?
 Inspectrice: Écartons une hypothèse : que vous veniez ici en accusateur. || 한 가지 가설은 접어 두죠. 당신이 고발자로 왔다는 가설요.
 Clément: Je vous en remercie. Elle serait fausse. || 감사합니다. 그건 틀린 가설일 겁니다.
 Inspectrice: Il nous reste un faisceau de signes. Premièrement : la recommandation de Garnier. || 남는 것은 징후의 다발입니다. 첫째, 가르니에의 추천입니다.
-Clément: Elle date de trente ans. À l'époque, il n'y avait aucune raison de se méfier. || 삼십 년 전 일입니다. 그때는 의심할 이유가 없었습니다.
+Clément: Elle date de plus de vingt-cinq ans. À l'époque, il n'y avait aucune raison de se méfier. || 이십오 년도 더 전 일입니다. 그때는 의심할 이유가 없었습니다.
 Inspectrice: Deuxièmement : Garnier cite M. Morisse comme référence dans son interrogatoire. || 둘째, 가르니에가 심문에서 모리스 씨를 참고인으로 언급했습니다.
 Clément: Il l'a cité pour me déstabiliser. Je l'ai dit à la directrice. || 저를 흔들려고 거명한 겁니다. 국장님께 말씀드렸습니다.
 Inspectrice: Troisièmement : M. Morisse vous a invité à déjeuner après trois mois de silence. || 셋째, 모리스 씨가 석 달의 침묵 뒤에 당신을 점심에 초대했습니다.
 Clément: Un vieil homme qui s'ennuie invite son ancien élève. Cela s'est déjà vu. || 심심한 노인이 옛 제자를 초대한 겁니다. 흔한 일이죠.
-Inspectrice: Un vieil homme qui s'ennuie n'envoie pas un message de six mots le soir où son protégé est interrogé. || 심심한 노인은 피보호자가 심문받은 날 저녁에 여섯 단어짜리 메시지를 보내지 않습니다.
+Inspectrice: Un vieil homme qui s'ennuie n'envoie pas un message le soir même où son protégé passe aux aveux. || 심심한 노인은 피보호자가 자백한 바로 그날 저녁에 메시지를 보내지 않습니다.
 Clément: Vous avez lu mon téléphone. || 제 전화를 읽으셨군요.
 Inspectrice: Nous avons lu ce que vous aviez accepté de nous remettre il y a deux ans. Vous aviez signé. || 이 년 전 제출에 동의하신 범위에서 읽었습니다. 서명하셨죠.
 Clément: Je n'avais pas imaginé que ce serait pour cela. || 그 목적이 이것일 줄은 상상하지 못했습니다.
@@ -80,7 +80,7 @@ Hélène: Marchons. Je pense mieux debout. || 걷자. 나는 서서 더 잘 생�
 Clément: Tu as toujours pensé en marchant. Même à l'école. || 넌 늘 걸으면서 생각했지. 학교 때도.
 Hélène: Et toi, en regardant par la fenêtre. Voilà la différence entre un diplomate et un espion. || 너는 창밖을 보면서. 외교관과 첩자의 차이가 그거야.
 Clément: Tu m'as appelé pour me dire quoi ? || 무슨 말을 하려고 날 불렀어?
-Hélène: Que l'Inspection a posé des questions sur Morisse au Quai d'Orsay. || 감찰실이 외무부에 모리스에 대해 물었다고.
+Hélène: Que l'Inspection a posé des questions sur Morisse au Quai. || 감찰실이 외무부에 모리스에 대해 물었다고.
 Clément: Elle avance vite. || 빠르게 가는군.
 Hélène: Très vite. Trop vite pour être honnête, si tu veux mon avis. || 아주 빨라. 정직하기엔 너무 빠르지, 내 의견을 묻는다면.
 Clément: Je me demande si je suis en train de trahir un homme que j'aime. || 내가 사랑하는 사람을 배신하는 건 아닌지 자문하게 돼.
@@ -111,7 +111,7 @@ Clément: Croyez les papiers, et méfiez-vous de ceux qui les interprètent. Moi
 
 ## 7. Le plateau-repas — 구내식당, 오후 세 시 십오 분
 > Une cantine presque vide, des chaises empilées. Garnier est seul à une table, un plateau devant lui. || 거의 빈 구내식당, 쌓아 올린 의자들. 가르니에가 쟁반을 앞에 두고 혼자 앉아 있다.
-Garnier: Tu veux t'asseoir ? Je ne mords pas, même les jours de retard. || 앉을래? 난 안 물어, 마감 늦은 날에도.
+Garnier: Tu veux t'asseoir ? Je ne mords pas, même quand on m'ignore. || 앉을래? 난 안 물어, 무시당해도.
 Clément: Je prends un café et je repars. || 커피 한 잔 받아서 갈 거야.
 Garnier: Tu as vu les têtes, dans les couloirs ? L'Inspection est montée au cinquième. || 복도 사람들 표정 봤어? 감찰실이 오층으로 올라왔더라.
 Clément: Je ne regarde pas les têtes. Je regarde les dossiers. || 나는 표정은 안 봐. 서류철을 보지.
@@ -134,14 +134,14 @@ Clément: Je compte ce qui plaide pour lui, et ce qui plaide contre. || 그에�
 Roy: Et le résultat ? || 결과는요?
 Clément: Pour lui : trente ans de service, aucun faux pas connu. Contre : un paraphe, un silence, une phrase de trop. || 유리한 쪽은 삼십 년 근속, 알려진 실책 없음. 불리한 쪽은 약식 서명, 침묵, 군더더기 문장 하나.
 Roy: Quelle phrase ? || 어떤 문장이죠?
-Clément: « Je préfère te laisser la dire d'abord. » Un innocent ne laisse rien à personne. || "네가 먼저 말하게 하려는 거다." 결백한 사람은 누구에게도 아무것도 맡기지 않아요.
-Roy: Ou alors un maître laisse son élève conclure. C'est de la confiance, pas de la ruse. || 아니면 스승이 제자에게 결론을 맡기는 거죠. 책략이 아니라 신뢰입니다.
+Clément: « Je préfère que tu me le dises d'abord. » Un innocent aurait posé la question lui-même. || "네가 먼저 말해 주길 바라서다." 결백한 사람이라면 직접 물었을 겁니다.
+Roy: Ou alors un maître laisse son élève parler le premier. C'est de la confiance, pas de la ruse. || 아니면 스승이 제자에게 먼저 말하게 하는 거죠. 책략이 아니라 신뢰입니다.
 Clément: Vous plaidez pour lui ? || 그분을 변호하시는 겁니까?
 Roy: Je plaide pour l'élève qui n'a pas envie d'avoir raison. || 옳기를 바라지 않는 제자를 위해 변호하는 겁니다.
 Clément: Je tourne autour de cette phrase depuis une heure, comme un chien autour d'un os. || 한 시간째 이 문장 주위를 맴돌고 있어요, 뼈다귀 주위를 도는 개처럼.
 Roy: Appelez-le, alors. Une voix vaut mieux qu'un bout de papier. || 그럼 전화해 보세요. 목소리는 종잇조각보다 낫습니다.
 > Clément compose le numéro, écoute quatre sonneries. Roy attend, discret, près de la porte. || 클레망은 번호를 눌러 신호음 네 번을 듣는다. 로이는 문가에서 조용히 기다린다.
-Répondeur: Vous êtes bien au domicile de Maurice Morisse. Laissez un message, ou n'en laissez pas. || 모리스 모리스 씨 댁입니다. 메시지를 남기시든가, 남기지 않으셔도 됩니다.
+Répondeur: Vous êtes bien chez monsieur Morisse. Laissez un message, ou n'en laissez pas. || 모리스 씨 댁입니다. 메시지를 남기시든가, 남기지 않으셔도 됩니다.
 Clément: Il a gardé ce message. Il le gardera jusqu'à sa mort. || 이 메시지를 그대로 두었네요. 죽을 때까지 두겠죠.
 > Il raccroche sans parler. Ses mains tremblent un peu. || 그는 말없이 끊는다. 손이 약간 떨린다.
 Roy: Ne pas laisser de message, c'est un aveu ou une prudence ? || 메시지를 남기지 않는 건 자백입니까, 신중함입니까?
@@ -167,10 +167,10 @@ Morisse: Du bon côté, mon garçon. Il n'y en a qu'un seul, et tu y es. || 좋�
 
 @expressions
 par porteur | C1 | 인편으로 | 장면 9
-convoquer / une convocation | B2 | 소환하다 / 소환 | 장면 1
+convoquer / une convocation | B2 | 소환하다 / 소환 | 장면 7
 un compte rendu | B2 | 보고서, 경과 보고 | 장면 3
 un faisceau de signes | C1 | 징후의 다발 (여러 정황 증거) | 장면 2
-méfiez-vous de | B2 | 경계하다 | 장면 2
+méfiez-vous de | B2 | 경계하다 | 장면 6
 témoigne contre lui | B2 | ~에게 불리하게 증언하다 | 장면 2
 Une charge se discute. | C1 | 고발은 논박될 수 있다 | 장면 3
 ne regarde plus | C1 | 의심은 더는 보지 않는다 | 장면 3
@@ -185,6 +185,6 @@ conclure à votre place | C1 | ~ 대신 결론짓다 | 장면 6
 lise à l'envers | B2 | 거꾸로 읽다 | 장면 6
 ce qui plaide pour / contre | C1 | ~에게 유리한 / 불리한 점 | 장면 8
 tourne autour de | B2 | ~의 주위를 맴돌다 | 장면 8
-raccroche | B1 | 전화를 끊다 | 장면 8
+n'a pas envie d'avoir raison | B2 | 옳기를 바라지 않는다 | 장면 8
 en observateur | B2 | 참관인 자격으로 | 장면 9
 mis d'accord | B2 | 말을 맞추다 | 장면 9

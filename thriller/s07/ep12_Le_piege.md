@@ -6,7 +6,7 @@
 | 첩보 기술 | 누설 경로 추적 |
 | 일상 장면 | 호텔 로비에서 체크인과 아침 인사 |
 | 난이도 | B2 |
-| 분량 | 대사 138턴 · 장면 9개 · 핵심 표현 16개 |
+| 분량 | 대사 139턴 · 장면 9개 · 핵심 표현 16개 |
 
 > 23일 밤 클레망은 카옌에서 가짜 정보가 현실이 되는지 지켜본다. 새벽 1시, 정확히 그 부두에 어선이 들어오고 누군가 그 화물을 기다리고 있었다. 클레망은 정보가 거쳐 간 사람들을 하나씩 지워 가며 누설 경로를 좁히고, 그 경로의 한가운데에 사미르가 서 있음을 확인한다.
 
@@ -44,7 +44,7 @@
 
 **Clément** : Bonne soirée à vous.
 
-**Réceptionniste** : Ah, monsieur ! Un message est arrivé pour vous.
+**Réceptionniste** : Ah, monsieur ! Un capitaine a appelé : il vous rappellera à onze heures.
 
 ### 장면 2. Le dispositif — 호텔 방, 밤 11시
 
@@ -102,15 +102,17 @@
 
 **Clément** : Surveillez cette lumière, et rien d'autre.
 
-**Capitaine** : Elle s'est éteinte. Elle se rallume. Un signal ?
+**Capitaine** : Elle s'est éteinte, puis rallumée, et elle clignote. Un signal ?
 
-**Clément** : Trois clignotements ? Notez-les.
+**Clément** : Combien de clignotements ? Notez-les.
 
-**Capitaine** : Trois, oui. Puis une pause longue.
+**Capitaine** : Trois. Puis une longue pause.
 
 **Clément** : C'est une reconnaissance. Quelqu'un attend une réponse.
 
 **Capitaine** : Il est une heure moins cinq.
+
+**Clément** : Alors silence radio, sauf pour ce qui bouge.
 
 ### 장면 4. Le chalutier — 항구, 새벽 1시
 
@@ -160,9 +162,9 @@
 
 **Clément** : Samir, au déjeuner, puis Colibri, à qui il l'a transmise. À partir de là, le chemin est flou.
 
-**Capitaine** : Cinq personnes ont dû la relayer pour arriver ici en une semaine.
+**Capitaine** : Combien de mains cette phrase a-t-elle traversées en deux semaines ?
 
-**Clément** : Cinq maillons au moins. Et pourtant le mot « une heure » est intact.
+**Clément** : Trois maillons, peut-être quatre. Et pourtant le mot « une heure » est intact.
 
 **Capitaine** : Personne ne l'a déformé en route. Étrange pour une rumeur.
 
@@ -216,7 +218,7 @@
 
 **Clément** : Monsieur Roux. Je ne vous attendais pas si tôt.
 
-**Roux** : J'avais un passage dans le quartier. L'hôtel est sur mon chemin.
+**Roux** : J'avais à passer dans le quartier. L'hôtel est sur mon chemin.
 
 **Clément** : Vous prenez un café avec moi ?
 
@@ -226,7 +228,7 @@
 
 **Roux** : Un chalutier est entré à une heure du matin, sans cargaison, paraît-il.
 
-**Clément** : Un chalutier sans cargaison ? C'est un peu le principe de la pêche, non ?
+**Clément** : Un chalutier qui rentre bredouille ? Cela arrive aux meilleurs pêcheurs.
 
 **Roux** : Pas à cette heure-là, ni à ce quai.
 
@@ -244,7 +246,7 @@
 
 ### 장면 8. Le cheminement — 호텔 방, 정오
 
-**Capitaine** : Voici les photos de la nuit, développées ce matin. Le chalutier, le camion, les hommes.
+**Capitaine** : Voici les photos de la nuit, imprimées ce matin. Le chalutier, le camion, les hommes.
 
 **Clément** : Merci. Asseyez-vous, nous allons refaire la liste de ceux qui connaissaient la phrase.
 
@@ -288,15 +290,15 @@
 
 **Aubry** : Donc l'information a bien quitté Samir.
 
-**Clément** : Elle a quitté son bureau, du moins. Pas forcément sa volonté.
+**Clément** : Elle est sortie de ses mains, du moins. Pas forcément de son plein gré.
 
 **Aubry** : Soyez précis, Clément. Qu'affirmez-vous ?
 
 **Clément** : Que le canal est compromis. Rien de plus, pour l'instant.
 
-**Aubry** : Et Roux ? Il était à l'hôtel ce matin ?
+**Aubry** : Rien d'autre à signaler ?
 
-**Clément** : Oui, et il en savait plus que la police portuaire.
+**Clément** : Roux, de la douane, est passé à l'hôtel ce matin. Il en savait plus que la police portuaire.
 
 **Aubry** : Ce n'est pas un crime d'être bien informé.
 
@@ -316,7 +318,7 @@
 |---|---|---|---|---|
 | 1 | le dispositif | B2 | 관측 체제 | 장면 2 |
 | 2 | à froid | B2 | 냉정하게, 감정이 가라앉은 상태에서 | 장면 5 |
-| 3 | Cinq maillons | B2 | (사슬의) 고리 | 장면 5 |
+| 3 | Trois maillons | B2 | (사슬의) 고리, 중계 단계 | 장면 5 |
 | 4 | une fuite accidentelle | B2 | 우연한 누설 | 장면 5 |
 | 5 | après coup | B2 | 사후에, 뒤늦게 | 장면 8 |
 | 6 | raye | B2 | 지우다, 제외하다 (rayer) | 장면 8 |
@@ -325,7 +327,7 @@
 | 9 | dormi comme une pierre | B2 | 돌처럼 깊이 자다 | 장면 7 |
 | 10 | sur mon chemin | B1 | 가는 길에 있는 | 장면 7 |
 | 11 | Je vous en prie | A2 | 별말씀을요 | 장면 6 |
-| 12 | donne sur la cour | B1 | 안뜰 쪽으로 향하다 | 장면 1 |
+| 12 | donne sur la cour | B1 | 안뜰 쪽으로 향하다 | 장면 6 |
 | 13 | pile | B1 | 정각, 딱 | 장면 4 |
 | 14 | rien à signaler | B1 | 특이 사항 없음 | 장면 3 |
 | 15 | bonne veille | B2 | 근무 잘 서세요 | 장면 2 |
@@ -365,7 +367,7 @@
 
 **Clément** : 안녕히 계십시오.
 
-**Réceptionniste** : 아, 손님! 메시지가 하나 와 있습니다.
+**Réceptionniste** : 아, 손님! 대위라는 분이 전화하셨습니다. 11시에 다시 걸겠다고 하셨어요.
 
 ### 장면 2. Le dispositif — 호텔 방, 밤 11시
 
@@ -423,15 +425,17 @@
 
 **Clément** : 그 불빛만 감시하세요, 다른 건 말고.
 
-**Capitaine** : 꺼졌습니다. 다시 켜집니다. 신호일까요?
+**Capitaine** : 꺼졌다가 다시 켜지고, 깜빡입니다. 신호일까요?
 
-**Clément** : 세 번 깜빡입니까? 기록해 두세요.
+**Clément** : 몇 번 깜빡입니까? 기록해 두세요.
 
-**Capitaine** : 네, 세 번입니다. 그다음에 긴 휴지.
+**Capitaine** : 세 번입니다. 그다음에 긴 휴지가 있습니다.
 
 **Clément** : 확인 신호입니다. 누군가 응답을 기다립니다.
 
 **Capitaine** : 1시 5분 전입니다.
+
+**Clément** : 그럼 움직이는 것 말고는 무전 침묵입니다.
 
 ### 장면 4. Le chalutier — 항구, 새벽 1시
 
@@ -481,9 +485,9 @@
 
 **Clément** : 점심 때 사미르가, 그리고 그가 전달한 콜리브리가요. 그 뒤부터는 길이 흐립니다.
 
-**Capitaine** : 일주일 만에 여기 닿으려면 다섯 명은 중계했겠군요.
+**Capitaine** : 이 문장이 2주 동안 몇 사람의 손을 거쳤을까요?
 
-**Clément** : 적어도 다섯 고리입니다. 그런데 "1시"라는 말은 그대로예요.
+**Clément** : 세 고리, 어쩌면 네 고리입니다. 그런데 "1시"라는 말은 그대로예요.
 
 **Capitaine** : 도중에 아무도 변형하지 않았군요. 소문치고는 이상합니다.
 
@@ -547,7 +551,7 @@
 
 **Roux** : 새벽 1시에 어선 한 척이 들어왔는데 화물이 없었다고 하더군요.
 
-**Clément** : 화물 없는 어선이요? 그게 낚시의 원칙 아닙니까?
+**Clément** : 빈손으로 돌아온 어선이요? 최고의 어부에게도 있는 일이죠.
 
 **Roux** : 그 시각, 그 부두에서는 아니죠.
 
@@ -609,15 +613,15 @@
 
 **Aubry** : 그러니까 정보는 사미르에게서 확실히 나갔군요.
 
-**Clément** : 적어도 그의 손에서는요. 반드시 그의 의지로는 아닐 수도 있고요.
+**Clément** : 적어도 그의 손에서는 나갔습니다. 반드시 본인 뜻이었다고 할 수는 없지만요.
 
 **Aubry** : 정확히 하세요, 클레망. 무엇을 단언합니까?
 
 **Clément** : 통로가 오염됐다는 것입니다. 지금은 그 이상은 없습니다.
 
-**Aubry** : 루는요? 오늘 아침 호텔에 있었습니까?
+**Aubry** : 그 밖에 보고할 건 없습니까?
 
-**Clément** : 네, 항만경찰보다 더 많이 알고 있었습니다.
+**Clément** : 세관의 루가 오늘 아침 호텔에 들렀습니다. 항만경찰보다 더 많이 알고 있더군요.
 
 **Aubry** : 정보에 밝은 것은 범죄가 아니죠.
 

@@ -84,7 +84,7 @@
 
 **Keïta** : Et le deuxième doux comme l'amour, et le troisième suave comme la mort. Tu connais la formule.
 
-**Clément** : Je l'ai lue dans un guide. Je crains que cela ne me donne aucun mérite.
+**Clément** : Je l'ai lue dans un guide. Je crains que cela ne m'enlève tout mérite.
 
 **Keïta** : Le mérite est dans l'humilité de l'avouer. Sucre ?
 
@@ -325,8 +325,8 @@
 | 3 | sans un mot | B2 | 한마디도 없이 | 장면 2 |
 | 4 | Je ne refuse pas. Je note | C1 | 거절하지 않고 기록해 둔다 (호의의 계산) | 장면 2 |
 | 5 | Voilà qui est rassurant | B2 | 그건 안심이 되는군요 | 장면 2 |
-| 6 | Je crains que cela ne me donne aucun mérite | C1 | 그게 제게 아무 공도 안 될까 걱정이다 (접속법) | 장면 3 |
-| 7 | en noter le prix | B2 | 그 대가를 적어 두다 | 장면 3 |
+| 6 | Je crains que cela ne m'enlève tout mérite | C1 | 그 때문에 제 공이 모두 사라질까 걱정이다 (접속법) | 장면 3 |
+| 7 | noter le prix | B2 | 그 값(대가)을 적어 두다 | 장면 3 |
 | 8 | se méfier des raisons qui suffisent trop bien | C1 | 지나치게 충분한 이유를 경계하다 | 장면 4 |
 | 9 | La franchise est le luxe des gens qui ont déjà tout | C1 | 솔직함은 이미 다 가진 자의 사치다 | 장면 4 |
 | 10 | avancer (de l'argent) | B2 | (돈을) 선불·대여하다 | 장면 5 |
@@ -337,7 +337,7 @@
 | 15 | Une faveur seule est un cadeau, dix faveurs sont une créance | C1 | 호의 하나는 선물, 열 개는 채권 | 장면 7 |
 | 16 | être débiteur / créancier | B2 | 채무자 / 채권자이다 | 장면 7 |
 | 17 | s'abstenir de + 동사원형 | B2 | ~을 삼가다 | 장면 7 |
-| 18 | tenir le compte | B2 | 셈을 맡아 두다, 장부를 관리하다 | 장면 10 |
+| 18 | perdre le compte | B2 | 셈을 잊다, 헷갈리다 | 장면 10 |
 | 19 | en remboursement / en intérêts | C1 | 상환으로 / 이자로 | 장면 8 |
 | 20 | monter les enchères | B2 | 값을 올리다 | 장면 9 |
 | 21 | ne pas être négligeable | B2 | 무시할 수 없다 | 장면 9 |
@@ -416,7 +416,7 @@
 
 **Keïta** : 둘째 잔은 사랑처럼 달고, 셋째 잔은 죽음처럼 부드럽다네. 격언을 아는군.
 
-**Clément** : 안내서에서 읽었습니다. 그래서 별 자랑거리가 못 될까 걱정입니다.
+**Clément** : 안내서에서 읽었습니다. 그래서 공이 모두 사라질까 걱정입니다.
 
 **Keïta** : 자랑거리는 그걸 겸손하게 인정하는 데 있지. 설탕은?
 
@@ -470,7 +470,7 @@
 
 ### 장면 5. Les hôtes qui attendent — 베란다, 저녁 무렵
 
-**Keïta** : 바나나나무 옆의 푸른 부부를 입은 남자 보이나? 전직 도지사일세.
+**Keïta** : 바나나나무 옆의 푸른 부부(서아프리카 전통 긴 겉옷) 차림의 남자 보이나? 전직 도지사일세.
 
 **Clément** : 이제 담당 구역은 별로 없어 보이는군요.
 
@@ -530,7 +530,7 @@
 
 ### 장면 7. L'arithmétique de la faveur — 정원, 식사 후
 
-**Clément** : 소리 내어 셈을 해 봐도 되겠습니까. 운전사, 차, 저녁, 돌아갈 차량.
+**Clément** : 소리 내어 셈을 해 봐도 되겠습니까. 운전사 한 명, 차 한 잔, 저녁 식사, 돌아갈 차량.
 
 **Keïta** : 내 앞에서 셈을 하나? 반가운 무례로군.
 
@@ -604,7 +604,7 @@
 
 **Keïta** : 그럴 수 있겠지, 그러면 그들이 나를 원망할 수도 있고. 그런데 자네는 내게 무엇을 줄 수 있나?
 
-**Clément** : 제 입 무거움입니다. 협상할 수 있는 건 그것뿐이에요.
+**Clément** : 제 신중함입니다. 협상할 수 있는 건 그것뿐이에요.
 
 **Keïta** : 무시할 만하진 않네. 하지만 아직 살 마음은 없다네.
 

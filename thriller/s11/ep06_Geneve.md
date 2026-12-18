@@ -110,7 +110,7 @@
 
 **Clément** : Je vous remercie de me recevoir en dehors du cadre officiel.
 
-**Keller** : Il n'y a pas de cadre officiel. Je vous ai reçu en tant que cliente, pour une consultation d'une heure.
+**Keller** : Il n'y a pas de cadre officiel. Je vous ai reçu comme un client, pour une consultation d'une heure.
 
 **Clément** : Dois-je vous régler des honoraires ?
 
@@ -158,9 +158,9 @@
 
 ### 장면 6. Le protecteur — 변호사 사무실, 12시
 
-**Clément** : Vous m'avez dit qu'on ne peut pas retrouver le propriétaire. Je ne vous crois pas.
+**Clément** : Vous m'avez dit que le propriétaire n'est plus une personne. Je ne vous crois pas.
 
-**Keller** : Je n'ai pas dit « on ne peut pas ». J'ai dit qu'il s'est transformé. Regardez ici : le protecteur.
+**Keller** : Je n'ai pas dit qu'on ne peut pas le retrouver. J'ai dit qu'il s'est transformé. Regardez ici : le protecteur.
 
 **Clément** : Un protecteur ? Je connais le mot dans le droit des trusts. Il surveille le fiduciaire.
 
@@ -178,7 +178,7 @@
 
 **Keller** : Je l'ai. Je ne vous la montrerai pas. Mais je peux vous dire quelle forme prennent les noms.
 
-**Clément** : Je vous écoute.
+**Clément** : Quelle forme, alors ?
 
 **Keller** : Des initiales suivies d'un millésime. H.L. quatre-vingt-un. Voilà ce que je peux dire sans trahir.
 
@@ -188,7 +188,7 @@
 
 ### 장면 7. Le déjeuner suisse — 호숫가 식당, 12시 45분
 
-**Le serveur** : Mesdames, messieurs, trois menus : fondue, filets de perche, ou assiette du terroir.
+**Le serveur** : Madame, monsieur, trois suggestions : fondue, filets de perche, ou assiette du terroir.
 
 **Keller** : Les filets de perche, avec une salade verte. Pas de frites, je suis au régime.
 
@@ -240,7 +240,7 @@
 
 **Clément** : Alors dites-moi ce que vous voulez.
 
-**Keller** : Que vous regardiez le lac, après le café. Une demi-heure. Seul. J'aurai un papier pour vous.
+**Keller** : Que vous regardiez le lac demain matin, une demi-heure. Seul. J'aurai un papier pour vous.
 
 **Clément** : Un papier d'où ?
 
@@ -262,7 +262,7 @@
 
 **Aubry** : Un millésime. Pas une date de naissance, donc. Une année d'entrée, ou de constitution.
 
-**Clément** : Mon grand-père s'appelait Henri Laporte. Il est entré en affaires avec l'Afrique en quatre-vingt-un.
+**Clément** : Mon grand-père s'appelait Henri Laporte. Il a signé son dernier grand contrat africain en quatre-vingt-un.
 
 **Aubry** : Ne tirez rien de cela pour l'instant. Nous avons besoin de pièces, pas d'échos.
 
@@ -292,7 +292,7 @@
 
 **Clément** : Vous l'avez gardé ?
 
-**Le veilleur de nuit** : Je l'ai remis à la réception, sous enveloppe. Voilà : il est à votre disposition, si vous souhaitez le voir.
+**Le veilleur de nuit** : Je l'ai remis à la réception, sous enveloppe. Il est là, si vous souhaitez le voir.
 
 **Clément** : Non, gardez-le. Et si l'homme revient, dites que je suis monté dormir.
 
@@ -428,7 +428,7 @@
 
 **Clément** : 공식 절차 밖에서 만나 주셔서 감사합니다.
 
-**Keller** : 공식 절차는 없습니다. 의뢰인 자격으로, 한 시간짜리 상담으로 받아들였죠.
+**Keller** : 공식 절차는 없습니다. 의뢰인으로, 한 시간짜리 상담으로 받아들였죠.
 
 **Clément** : 보수를 드려야 합니까?
 
@@ -476,9 +476,9 @@
 
 ### 장면 6. Le protecteur — 변호사 사무실, 12시
 
-**Clément** : 소유자를 찾을 수 없다고 하셨죠. 믿지 않습니다.
+**Clément** : 소유자가 더는 사람이 아니라고 하셨죠. 믿지 않습니다.
 
-**Keller** : "찾을 수 없다"고 하진 않았어요. 변형됐다고 했죠. 여기 보세요, 보호자입니다.
+**Keller** : 찾을 수 없다고 하진 않았어요. 변형됐다고 했죠. 여기 보세요, 보호자입니다.
 
 **Clément** : 보호자요? 신탁법에서 쓰는 말이죠. 수탁자를 감시하는 사람.
 
@@ -496,7 +496,7 @@
 
 **Keller** : 갖고 있어요. 보여 드리진 않을 겁니다. 하지만 그 이름들이 어떤 형태인지는 말씀드릴 수 있죠.
 
-**Clément** : 듣고 있습니다.
+**Clément** : 어떤 형태죠?
 
 **Keller** : 머리글자 다음에 연도가 옵니다. H.L. 81. 배신하지 않고 말씀드릴 수 있는 건 거기까지입니다.
 
@@ -506,7 +506,7 @@
 
 ### 장면 7. Le déjeuner suisse — 호숫가 식당, 12시 45분
 
-**Le serveur** : 여러분, 메뉴는 세 가지입니다. 퐁뒤, 페르슈 필레, 지역 모둠 접시요.
+**Le serveur** : 부인, 손님, 추천 메뉴는 세 가지입니다. 퐁뒤, 페르슈 필레, 지역 모둠 접시요.
 
 **Keller** : 페르슈 필레에 그린 샐러드로요. 감자튀김은 빼고, 다이어트 중이에요.
 
@@ -558,7 +558,7 @@
 
 **Clément** : 그럼 무엇을 원하시는지 말씀해 주세요.
 
-**Keller** : 커피 뒤에 호수를 바라보세요. 삼십 분 동안, 혼자서. 당신께 드릴 종이가 있을 겁니다.
+**Keller** : 내일 아침 호수를 바라보세요. 삼십 분 동안, 혼자서. 당신께 드릴 종이가 있을 겁니다.
 
 **Clément** : 어디서 나온 종이입니까?
 
@@ -580,7 +580,7 @@
 
 **Aubry** : 연도라. 생년이 아니라 가입이나 설립 연도겠군요.
 
-**Clément** : 제 할아버지 이름은 앙리 라포르트입니다. 1981년에 아프리카와 사업을 시작하셨죠.
+**Clément** : 제 할아버지 이름은 앙리 라포르트입니다. 1981년에 마지막 대형 아프리카 계약을 체결하셨죠.
 
 **Aubry** : 지금은 거기서 아무것도 끌어내지 마요. 필요한 건 반향이 아니라 증빙이에요.
 
@@ -610,7 +610,7 @@
 
 **Clément** : 그걸 받으셨습니까?
 
-**Le veilleur de nuit** : 접수처에 봉투에 넣어 맡겼습니다. 보고 싶으시면 쓰시도록 두었어요.
+**Le veilleur de nuit** : 접수처에 봉투에 넣어 맡겼습니다. 보고 싶으시면 거기 있습니다.
 
 **Clément** : 아니요, 가지세요. 그리고 그 사람이 다시 오면 제가 자러 올라갔다고 하세요.
 

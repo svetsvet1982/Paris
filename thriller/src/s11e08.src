@@ -56,12 +56,12 @@ Aubry: Je ne dirai ni oui ni non. C'est une réponse suffisante, je crois. || �
 Aubry: Vous n'avez pas dîné, je suppose. Moi non plus. Je commande quelque chose. || 저녁 못 먹었겠죠. 나도 그래요. 뭘 시킬게요.
 Clément: À cette heure ? Que reste-t-il d'ouvert ? || 이 시간에요? 문 연 곳이 남아 있습니까?
 Aubry: Un traiteur vietnamien, rue de Rivoli. Ils livrent jusqu'à deux heures. || 리볼리 거리의 베트남 음식점이요. 두 시까지 배달해요.
-Clément: Je prendrai ce que vous prenez. Je ne me sens pas de choisir. || 국장님이 드시는 걸로 먹겠습니다. 고를 기분이 아니라서요.
+Clément: Je prendrai ce que vous prenez. Je ne me sens pas la force de choisir. || 국장님이 드시는 걸로 먹겠습니다. 고를 기운이 없어서요.
 Aubry: Allô ? Oui, bonsoir. Deux bo bun, un sans porc, et deux thés au jasmin. || 여보세요? 네, 안녕하세요. 보분 두 개, 하나는 돼지고기 빼고, 그리고 자스민차 둘이요.
 Le traiteur: Vous êtes à quelle adresse, madame ? Il me faut le nom et le code. || 주소가 어디십니까, 부인? 이름과 출입 번호가 필요합니다.
 Aubry: Boulevard Mortier, à l'accueil. Au nom de Berthier. Vous laisserez la commande au gardien. || 모르티에 대로, 안내 데스크로요. 베르티에 이름으로요. 주문품은 경비원에게 맡겨 주세요.
 Le traiteur: Très bien, madame Berthier. Vingt minutes, environ. Vous payez par carte ou en espèces ? || 알겠습니다, 베르티에 부인. 이십 분쯤 걸립니다. 카드로 하시겠어요, 현금으로 하시겠어요?
-Aubry: En espèces. Le livreur n'aura pas à me demander ma pièce d'identité. || 현금으로요. 배달원이 신분증을 요구할 일은 없겠죠.
+Aubry: En espèces. Une carte laisse une trace, et dans cette maison, les traces ont des lecteurs. || 현금으로요. 카드는 흔적을 남기고, 이 건물에서는 흔적을 읽는 사람이 있으니까요.
 Le traiteur: Merci, madame. Bonne soirée, ou plutôt bonne nuit. || 감사합니다, 부인. 좋은 저녁, 아니 좋은 밤 되세요.
 Clément: Berthier ? Vous avez un nom d'emprunt pour commander à manger ? || 베르티에요? 음식을 시키는 데도 가명을 쓰십니까?
 Aubry: C'est une vieille habitude. Je n'aime pas qu'on sache que la directrice mange des nouilles à deux heures du matin. || 오래된 습관이에요. 국장이 새벽 두 시에 국수를 먹는다는 걸 아는 게 싫어요.
@@ -72,8 +72,8 @@ Le livreur: Bonsoir. Commande Berthier, deux bo bun, deux thés. Quatorze euros 
 Le gardien: Je vais prévenir la personne. Elle descend ? || 해당 분께 알리겠습니다. 내려오시나요?
 Le livreur: Elle a dit de laisser au gardien. Mais il faut que quelqu'un me règle. || 경비원에게 맡기라고 했는데, 누가 계산은 해 주셔야죠.
 Clément: Je descends vous payer. Voici vingt euros, gardez la monnaie. || 제가 내려가서 계산하겠습니다. 20유로예요, 잔돈은 가지세요.
-Le livreur: C'est trop, monsieur. Vous avez de la chance, il pleut dehors et mes freins sont mouillés. || 너무 많아요, 손님. 운 좋으시네요, 밖에는 비가 오고 제 브레이크가 젖었거든요.
-Clément: Alors vous avez bien mérité le pourboire. Rentrez doucement. || 그럼 팁을 받으실 만하군요. 천천히 돌아가세요.
+Le livreur: C'est trop, monsieur. Mais merci : avec cette pluie, un pourboire réchauffe. || 너무 많아요, 손님. 그래도 고맙습니다. 이런 빗속에선 팁이 몸을 데워 주죠.
+Clément: Vous l'avez bien mérité. Rentrez doucement. || 받으실 만합니다. 천천히 돌아가세요.
 Le livreur: Vous travaillez toute la nuit, ici ? Je vous vois souvent, de dehors, par les fenêtres. || 여기서 밤새 일하세요? 밖에서 창문으로 자주 보이던데요.
 Clément: Les fenêtres éclairées rassurent les gens. Elles n'indiquent pas toujours qui travaille. || 불 켜진 창은 사람들을 안심시키죠. 누가 일하는지 항상 알려 주진 않지만요.
 Le livreur: Ma mère disait que les gens qui veillent tard portent le monde. Je ne sais pas. || 어머니는 늦게까지 깨어 있는 사람들이 세상을 떠받친다고 하셨어요. 저는 모르겠고요.
@@ -164,11 +164,11 @@ avoir le coup de main | B2 | 요령이 있다 | 장면 2
 la douceur du ton | C1 | 어조의 부드러움 (위협의 완곡한 형태) | 장면 2
 se terminer d'elles-mêmes | C1 | 저절로 끝나다 (수사의 완곡한 중단) | 장면 2
 un nom d'emprunt | B2 | 가명 | 장면 4
-ne pas se sentir de + 동사 | C1 | ~할 기분이 아니다 | 장면 4
+ne pas se sentir la force de + 동사 | C1 | ~할 기운이 없다 | 장면 4
 Je note, je ne discute pas | B2 | 적을 뿐 따지지 않는다 | 장면 1
 être favorable à | B2 | ~에 찬성하다 | 장면 6
 une clôture définitive | C1 | 최종 폐쇄, 영구 봉인 | 장면 6
-Je constate, je ne reproche pas | C1 | 탓하는 게 아니라 확인한다 (완곡한 평가) | 장면 6
+je ne vous le reproche pas, je constate | C1 | 탓하는 게 아니라 확인한다 (완곡한 평가) | 장면 6
 tolérer / profiter | C1 | 묵인하다 / 이득을 보다 (책임 정도의 구분) | 장면 7
 reviendrait à détruire les deux | C1 | ~하는 것은 둘 다 부수는 셈이다 (조건법) | 장면 7
 un marchandage | C1 | 흥정 | 장면 7

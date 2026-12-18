@@ -226,7 +226,7 @@
 
 **Aubry** : Bien. Où est cette copie en ce moment, monsieur Laporte ?
 
-**Clément** : Dans mon bureau, sous clé. Je ne l'ai pas emportée chez moi.
+**Clément** : Dans mon bureau, sous clé, depuis ce matin. Je l'ai lue chez moi, une seule nuit.
 
 ### 장면 8. La décision — 같은 방
 
@@ -343,10 +343,10 @@
 | 1 | est-ce que cette place est libre | A2 | 이 자리 비어 있나요 | 장면 1 |
 | 2 | il reste ... stations | A2 | ...정거장 남았다 | 장면 1 |
 | 3 | la correspondance | A2 | 환승 | 장면 1 |
-| 4 | avoir l'air fatigué | A2 | 피곤해 보이다 | 장면 1·2 |
+| 4 | avoir l'air fatigué | A2 | 피곤해 보이다 | 장면 1 |
 | 5 | être chargé de | B1 | ~을 맡고 있다 | 장면 3 |
 | 6 | un témoin | B1 | 증인 | 장면 3 |
-| 7 | séparer les faits des hypothèses | B1 | 사실과 가설을 구분하다 | 장면 4 |
+| 7 | Un rapport décrit, il ne juge pas | B1 | 보고서는 서술할 뿐 판단하지 않는다 | 장면 4 |
 | 8 | il est possible que + 접속법 | B1 | ~일 가능성이 있다 | 장면 4·6 |
 | 9 | un informateur privé | B1 | 민간 정보 제공자 | 장면 4·6 |
 | 10 | Un rapport sans date est une rumeur | B2 | 날짜 없는 보고서는 소문이다 (격언조) | 장면 5 |
@@ -354,7 +354,7 @@
 | 12 | la formule standard | B1 | 표준 문구 | 장면 4 |
 | 13 | Je vous écoute | A2 | 말씀하세요 (듣겠습니다) | 장면 6 |
 | 14 | le conditionnel de l'information non confirmée | B2 | 미확인 정보의 조건법 ("aurait disparu") | 장면 6 |
-| 15 | sous clé | B1 | 열쇠로 잠가서 | 장면 7·9 |
+| 15 | sous clé | B1 | 열쇠로 잠가서 | 장면 7 |
 | 16 | faire un point | B1 | 중간 점검·보고를 하다 | 장면 9 |
 | 17 | déformation professionnelle | B2 | 직업병 | 장면 10 |
 | 18 | vous avez mauvaise mine | A2 | 안색이 안 좋으세요 | 장면 11 |
@@ -437,7 +437,7 @@
 
 **Clément** : 응, 짧고 분명했으면 좋겠어.
 
-**Garnier** : 물론이지. 회의실로 가자, 비어 있어.
+**Garnier** : 그럼 회의실로 가자, 비어 있어.
 
 ### 장면 4. Les mots justes — 작은 회의실, 오전 9시 20분
 
@@ -575,7 +575,7 @@
 
 **Aubry** : 좋아요. 이 사본은 지금 어디에 있죠, 라포르트 씨?
 
-**Clément** : 제 사무실에 잠가 뒀습니다. 집에는 가져가지 않았습니다.
+**Clément** : 오늘 아침부터 제 사무실에 잠가 뒀습니다. 집에서는 하룻밤 읽었을 뿐입니다.
 
 ### 장면 8. La décision — 같은 방
 

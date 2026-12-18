@@ -6,7 +6,7 @@
 | 첩보 기술 | 제보 평가 |
 | 일상 장면 | 열차 좌석 |
 | 난이도 | A2~B1 |
-| 분량 | 대사 134턴 · 장면 10개 · 핵심 표현 16개 |
+| 분량 | 대사 133턴 · 장면 10개 · 핵심 표현 16개 |
 
 > 클레망은 아침 기차로 그르노블로 향하며 익명 제보 메시지를 다시 읽는다. 분석관과 통화하면서 출처의 신뢰도(A~F)와 정보의 신빙성(1~6)을 따로 매기는 법을 확인하고, 이 제보에 잠정 등급을 붙인다. 도착한 뒤 연구소를 밖에서 살펴보며 첫 질문 세 가지를 정리한다.
 
@@ -30,7 +30,7 @@
 
 **Clément** : Le train a du retard aujourd'hui ?
 
-**Contrôleur** : Aucun retard annoncé. Mais je ne promets rien, c'est la SNCF.
+**Contrôleur** : Aucun retard annoncé. Mais je ne promets rien, c'est le rail.
 
 **Clément** : Je m'en doutais. Merci beaucoup.
 
@@ -206,7 +206,7 @@
 
 *(Prudence ordinaire. Ça ne coûte rien.)*
 
-### 장면 7. Le tramway — 그르노블 트램 A선, 오후 1시
+### 장면 7. Le tramway — 그르노블 트램 정류장과 B선, 오후 1시
 
 **Clément** : Pardon, quelle ligne va vers l'Esplanade ?
 
@@ -238,7 +238,7 @@
 
 *(L'institut est un bâtiment de verre clair, entouré d'une grille basse. À l'entrée, un portique et une caméra.)*
 
-**Clément** : Un seul accès pour les piétons, un portail pour les voitures, deux caméras visibles.
+*(Il compte : un seul accès pour les piétons, un portail pour les voitures, deux caméras visibles.)*
 
 *(Il s'assoit sur un banc en face, avec un journal, et note à intervalles réguliers les entrées et sorties.)*
 
@@ -262,11 +262,11 @@
 
 **Clément** : Non, je viens de Paris. Je visite la ville.
 
-**Le vigile** : Alors visitez les remparts, pas notre trottoir.
+**Le vigile** : Alors visitez la Bastille, pas notre trottoir.
 
 **Clément** : Je prends note. Où se trouve un café, par ici ?
 
-**Le vigile** : Au coin de la rue. Mais il est fermé le lundi.
+**Le vigile** : Au coin de la rue. Mais il ferme tôt, vers seize heures.
 
 **Clément** : Je tenterai ma chance. Merci.
 
@@ -328,9 +328,9 @@
 
 **Aubry** : Bien raisonné. Demain, vous commencez par le badge. Pas avant.
 
-**Clément** : Compris. Bonne nuit, madame la directrice.
+**Clément** : Compris. Je vais d'abord dormir un peu, madame la directrice.
 
-**Aubry** : Dormez. Vous aurez besoin de vos réflexes.
+**Aubry** : Faites-le. Vous aurez besoin de vos réflexes.
 
 **Clément** : Une question : le message dit « une preuve sous dix jours ». Dois-je attendre ?
 
@@ -359,18 +359,18 @@
 | 1 | avoir du retard | A2 | 지연되다 | 장면 1 |
 | 2 | se tromper de siège | A2 | 좌석을 착각하다 | 장면 2 |
 | 3 | porte-bagages | A2 | (기차의) 짐 선반 | 장면 2 |
-| 4 | sous dix jours | B1 | 열흘 이내에 | 장면 3 |
-| 5 | un message anonyme | A2 | 익명 메시지 | 장면 3 |
+| 4 | sous dix jours | B1 | 열흘 이내에 | 장면 10 |
+| 5 | lire entre les lignes | B1 | 행간을 읽다 | 장면 3 |
 | 6 | la cotation d'un renseignement | B1 | 정보 평가 등급 | 장면 4 |
 | 7 | fiabilité non évaluable | B2 | 신뢰도를 평가할 수 없음 | 장면 4 |
 | 8 | une règle d'or | B1 | 황금률, 철칙 | 장면 4 |
 | 9 | provisoirement | B1 | 잠정적으로 | 장면 5 |
 | 10 | prouver | B1 | 증명하다 ("ne prouve pas un plan volé") | 장면 5 |
 | 11 | ça se voit | A2 | 티가 난다, 보면 안다 | 장면 7 |
-| 12 | à intervalles réguliers | B1 | 일정한 간격으로 | 장면 8 |
+| 12 | ne pas être du coin | B1 | 이 동네 사람이 아니다 | 장면 8 |
 | 13 | avoir une réservation | A2 | 예약이 있다 | 장면 9 |
 | 14 | une habitude de voyageur | B1 | 여행자의 습관 | 장면 9 |
-| 15 | décrocher | B1 | 전화를 받다 | 장면 10 |
+| 15 | prendre note | A2 | 메모해 두다, 알아듣다 | 장면 8 |
 | 16 | suffire | B1 | 충분하다 ("ne suffit pas") | 장면 10 |
 
 ---
@@ -393,7 +393,7 @@
 
 **Clément** : 오늘 기차가 지연되나요?
 
-**Contrôleur** : 지연 예고는 없습니다. 그래도 장담은 못 해요, 철도니까요.
+**Contrôleur** : 지연 예고는 없습니다. 그래도 장담은 못 해요, 철도가 그렇죠.
 
 **Clément** : 그럴 줄 알았습니다. 감사합니다.
 
@@ -569,7 +569,7 @@
 
 *(평범한 신중함이다. 돈 드는 것도 아니고.)*
 
-### 장면 7. Le tramway — 그르노블 트램 A선, 오후 1시
+### 장면 7. Le tramway — 그르노블 트램 정류장과 B선, 오후 1시
 
 **Clément** : 실례합니다, 에스플라나드 쪽은 어느 노선이죠?
 
@@ -595,13 +595,13 @@
 
 **Une étudiante** : 고마워요, 그래야 해요!
 
-*(클레망은 미소 짓는다. 낯선 학생 덕에 연구소가 도시의 중심 같은 곳이고 그의 복장이 눈에 띈다는 걸 알았다.)*
+*(클레망은 미소 짓는다. 낯선 학생 덕에 연구소를 온 도시가 알고 있고 그의 옷차림이 그를 드러낸다는 걸 알았다.)*
 
 ### 장면 8. Le premier regard — 연구소 부근, 오후 2시
 
 *(연구소는 밝은 유리 건물이고 낮은 철책이 둘러싸고 있다. 입구에는 보안 게이트와 카메라가 있다.)*
 
-**Clément** : 보행자 출입구 하나, 차량 출입문 하나, 눈에 띄는 카메라 둘.
+*(그는 센다. 보행자 출입구 하나, 차량 출입문 하나, 눈에 띄는 카메라 둘.)*
 
 *(그는 맞은편 벤치에 신문을 들고 앉아 일정한 간격으로 드나드는 사람들을 기록한다.)*
 
@@ -625,11 +625,11 @@
 
 **Clément** : 아니요, 파리에서 왔습니다. 도시를 구경하는 중이에요.
 
-**Le vigile** : 그럼 성벽을 구경하세요, 우리 보도 말고요.
+**Le vigile** : 그럼 바스티유를 구경하세요, 우리 보도 말고요.
 
 **Clément** : 알겠습니다. 이 근처에 카페가 어디 있죠?
 
-**Le vigile** : 모퉁이에 있어요. 월요일은 쉬지만요.
+**Le vigile** : 모퉁이에 있어요. 하지만 일찍, 네 시쯤 닫아요.
 
 **Clément** : 운을 시험해 보죠. 감사합니다.
 
@@ -691,9 +691,9 @@
 
 **Aubry** : 잘 따졌어요. 내일은 방문증부터 시작하세요. 그 전에는 안 됩니다.
 
-**Clément** : 알겠습니다. 안녕히 주무십시오, 국장님.
+**Clément** : 알겠습니다. 우선 눈 좀 붙이겠습니다, 국장님.
 
-**Aubry** : 자요. 반사 신경이 필요할 겁니다.
+**Aubry** : 그러세요. 반사 신경이 필요할 겁니다.
 
 **Clément** : 질문 하나 있습니다. 메시지는 "열흘 안에 증거"라고 하는데, 기다려야 합니까?
 

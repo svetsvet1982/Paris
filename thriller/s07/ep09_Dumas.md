@@ -6,7 +6,7 @@
 | 첩보 기술 | 협상 (제안·양보·침묵의 활용) |
 | 일상 장면 | 해변 식당 점심 주문 |
 | 난이도 | B2 |
-| 분량 | 대사 135턴 · 장면 9개 · 핵심 표현 16개 |
+| 분량 | 대사 137턴 · 장면 9개 · 핵심 표현 16개 |
 
 > 요트 구매 희망자로 위장한 클레망은 중개인 뒤마와 본격적인 가격 협상에 들어간다. 협상 도중 뒤마는 마르세유의 소수만 아는 항만 단속 일정을 아무렇지 않게 입에 올린다. 클레망은 표정을 지키며 대화를 끝내고, 정보가 양방향으로 새고 있다는 의심을 안고 섬을 떠난다.
 
@@ -80,6 +80,8 @@
 
 ### 장면 3. Le premier prix — 선실 안, 정오 무렵
 
+**Clément** : Aïe ! Vous m'aviez pourtant prévenu, pour la porte.
+
 **Dumas** : Voici la cabine. Quatre couchettes, une vraie cuisine, un petit bureau.
 
 **Clément** : Un bureau sur un bateau. Vous pensez à tout.
@@ -138,7 +140,7 @@
 
 **Clément** : Vous parlez d'expérience ?
 
-**Dumas** : J'ai vendu des bateaux à des hommes ivres. Ils les ont rendus sobres.
+**Dumas** : J'ai vendu des bateaux à des hommes ivres. Ils me les ont rendus une fois dessoûlés.
 
 **Serveuse** : Voici vos plats, messieurs. Bon appétit !
 
@@ -208,7 +210,7 @@
 
 ### 장면 7. Le silence — 같은 식탁, 침묵
 
-**Dumas** : Mes sources sont ma propriété, comme le bateau est la vôtre, bientôt.
+**Dumas** : Mes sources sont ma propriété, comme le bateau sera bientôt le vôtre.
 
 **Clément** : Le bateau n'est pas encore à moi.
 
@@ -239,6 +241,8 @@
 **Dumas** : Comptant ? Voilà qui commence à m'intéresser.
 
 ### 장면 8. La contre-offre — 해변 산책로, 오후 3시
+
+**Clément** : Continuons sur la plage. Je négocie mieux debout.
 
 **Dumas** : Marchons un peu. La digestion se négocie mal assise.
 
@@ -274,7 +278,7 @@
 
 **Aubry** : Je vous écoute. La ligne est sûre ?
 
-**Clément** : Autant qu'elle puisse l'être. J'ai changé de téléphone cet après-midi.
+**Clément** : Autant qu'elle peut l'être. J'ai changé de téléphone cet après-midi.
 
 **Aubry** : Alors dites-moi. Dumas a-t-il mordu à l'hameçon ?
 
@@ -286,7 +290,7 @@
 
 **Aubry** : Cette date n'a été communiquée qu'à un cercle très restreint.
 
-**Clément** : Je le sais. Elle figurait dans le rapport de Colibri, rien d'autre.
+**Clément** : Je le sais. Elle ne figurait que dans le rapport de Colibri.
 
 **Aubry** : Vous voulez dire que l'information vient de chez nous ?
 
@@ -375,7 +379,7 @@
 
 **Clément** : 그럼 최근 몇 년 동안 무엇에 쓰였습니까?
 
-**Dumas** : 크루즈, 요트 경기, 결혼식 하객 접대. 별로 흥미로운 건 없습니다.
+**Dumas** : 크루즈, 요트 경기, 결혼식 한 번. 별로 흥미로운 건 없습니다.
 
 **Clément** : 소유주는 급히 팔 생각은 없는 건가요?
 
@@ -394,6 +398,8 @@
 **Dumas** : 이쪽입니다. 그런데 문이 낮으니 머리를 숙이세요.
 
 ### 장면 3. Le premier prix — 선실 안, 정오 무렵
+
+**Clément** : 아야! 문 얘기는 미리 해 주셨는데 말이죠.
 
 **Dumas** : 선실입니다. 침대 네 개, 제대로 된 주방, 작은 책상도 있고요.
 
@@ -453,7 +459,7 @@
 
 **Clément** : 경험담입니까?
 
-**Dumas** : 취한 사람들에게 배를 팔았죠. 나중에 그들이 정신 차리고 도로 돌려줬습니다.
+**Dumas** : 취한 사람들에게 배를 팔았죠. 술이 깨자 도로 돌려주더군요.
 
 **Serveuse** : 주문하신 요리입니다, 손님들. 맛있게 드세요!
 
@@ -555,6 +561,8 @@
 
 ### 장면 8. La contre-offre — 해변 산책로, 오후 3시
 
+**Clément** : 해변에서 계속하죠. 저는 서서 하는 협상이 더 낫습니다.
+
 **Dumas** : 좀 걷죠. 소화는 앉아서 협상하기 어렵습니다.
 
 **Clément** : 좋습니다. 그래서 현금 일시불의 최저가는요?
@@ -601,7 +609,7 @@
 
 **Aubry** : 그 날짜는 아주 좁은 범위에만 전달되었습니다.
 
-**Clément** : 압니다. 콜리브리의 보고서에 있었을 뿐 다른 곳에는 없었습니다.
+**Clément** : 압니다. 콜리브리의 보고서에만 있었습니다.
 
 **Aubry** : 우리 쪽에서 정보가 샜다는 말입니까?
 

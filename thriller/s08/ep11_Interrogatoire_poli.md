@@ -74,11 +74,11 @@
 
 **Clément** : J'espère n'y figurer qu'à une ligne.
 
-**Sidibé** : Vous y figurez déjà à trois : « Je demande le consul », « Je constate le procédé », « Je bois votre thé ».
+**Sidibé** : Vous y figurez déjà sur trois lignes : « Je demande le consul », « Je constate le procédé », « Je bois votre thé ».
 
 **Perrin** : Un bon témoin est un témoin qui se laisse citer peu.
 
-**Sidibé** : Alors M. Laporte est un très bon témoin.
+**Sidibé** : Alors monsieur Laporte est un très bon témoin.
 
 ### 장면 3. La première phrase — 같은 방, 열 시
 
@@ -148,19 +148,19 @@
 
 *(Un plat de riz au poulet fume sur une table basse. Trois assiettes, une seule carafe d'eau.)*
 
-**Sidibé** : Servez-vous. C'est le riz gras de ma mère. Elle m'en envoie tous les jeudis.
+**Sidibé** : Servez-vous. C'est le riz gras de ma mère. Elle m'en envoie tous les mardis.
 
-**Clément** : Aujourd'hui, c'est jeudi ?
+**Clément** : Aujourd'hui, c'est mardi ?
 
-**Sidibé** : Vous voyez, on perd vite le calendrier. Je vous le rends gratuitement.
+**Sidibé** : Vous voyez, on perd vite la notion des jours. Je vous la rends gratuitement.
 
 **Clément** : Merci. Cela sent merveilleusement bon.
 
 **Perrin** : Je crois que c'est le meilleur repas que j'aie fait depuis mon arrivée au Mali.
 
-**Sidibé** : Ne le dites pas à ma mère, elle voudrait vous épouser.
+**Sidibé** : Ne le dites pas à ma mère, elle voudrait faire de vous sa belle-fille.
 
-**Perrin** : Mes parents seraient ravis qu'on m'adopte.
+**Perrin** : Mes parents applaudiraient : ils attendent cela depuis dix ans.
 
 **Sidibé** : Vous êtes marié, monsieur Laporte ?
 
@@ -182,7 +182,7 @@
 
 **Sidibé** : Je vais vous dire quelque chose, monsieur Laporte, et ce n'est pas une question.
 
-**Clément** : Je vous écoute.
+**Clément** : Voilà qui change de ce matin.
 
 **Sidibé** : Mon père était fonctionnaire des postes, à Ségou, sous le régime d'avant. Un homme honnête, à ce qu'on disait.
 
@@ -216,7 +216,7 @@
 
 **Sidibé** : Voici ma proposition, et je la formule avec toute la politesse dont je suis capable.
 
-**Clément** : Je vous écoute.
+**Clément** : Une proposition, après une journée sans question ?
 
 **Sidibé** : Dites-moi si le nom de mon père s'y trouve. Un mot. Oui ou non. Et vous rentrez à votre hôtel ce soir.
 
@@ -226,7 +226,7 @@
 
 **Clément** : Je n'ai pas lu ce cahier comme on lit une liste. Je l'ai lu comme on lit un secret de famille. Et je ne livre pas ceux des autres.
 
-**Sidibé** : Même celui d'un homme dont le fils vous demande poliment ?
+**Sidibé** : Même celui d'un homme dont le fils vous le demande poliment ?
 
 **Clément** : Surtout dans ce cas. Si je vous répondais, vous me croiriez, et vous auriez tort de me croire.
 
@@ -288,17 +288,17 @@
 
 **Sidibé** : Madame la consule, monsieur Laporte, un instant.
 
-**Clément** : Oui, commandant ?
+**Clément** : Un instant pour quoi faire ? Vous n'avez posé aucune question.
 
-**Sidibé** : Je vais lever la séance pour aujourd'hui. Demain, vous ne me verrez peut-être pas.
+**Sidibé** : Justement. Je vais lever la séance pour aujourd'hui. Demain, vous ne me verrez peut-être pas.
 
 **Clément** : Un autre officier ?
 
-**Sidibé** : Quelqu'un de plus important. Quelqu'un qui n'a pas de mère qui m'envoie du riz.
+**Sidibé** : Quelqu'un de plus important. Quelqu'un qui n'a pas de mère pour lui envoyer du riz.
 
 **Perrin** : Qui est-ce ?
 
-**Sidibé** : Un homme de la présidence. Il est arrivé de Koulouba ce matin. Je dirais qu'il a de la hâte.
+**Sidibé** : Un homme de la présidence. Il est arrivé de Koulouba ce matin. Il m'a l'air pressé.
 
 **Clément** : Je vous remercie de me prévenir.
 
@@ -308,13 +308,13 @@
 
 **Perrin** : J'ai reçu un message de l'ambassade ce soir. Il m'a été dit de vous le transmettre tel quel.
 
-**Clément** : Je vous écoute.
+**Clément** : Alors transmettez, madame.
 
 **Perrin** : « Le bureau salue monsieur Laporte et lui rappelle que la maison ne ferme jamais avant minuit. »
 
 **Clément** : Merci. C'est un message utile.
 
-**Perrin** : Il ne veut rien dire pour moi.
+**Perrin** : Il ne veut rien dire pour moi. L'en-tête indique seulement une émission à cinq heures ce matin.
 
 **Clément** : Il veut dire que quelqu'un à Paris a fini par se rappeler mon existence.
 
@@ -345,7 +345,7 @@
 | 5 | répondre à ce qu'on vous demande, pas davantage | B2 | 질문받은 것에만 답하다 | 장면 3 |
 | 6 | une partie d'usure | C1 | 소모전, 끈기 싸움 | 장면 4 |
 | 7 | rétrécir (la question) | C1 | (질문의) 범위를 좁히다 | 장면 4 |
-| 8 | perdre le calendrier | B2 | 날짜 감각을 잃다 | 장면 5 |
+| 8 | perdre la notion des jours | B2 | 날짜 감각을 잃다 | 장면 5 |
 | 9 | à l'imparfait | B2 | 과거형으로 | 장면 6 |
 | 10 | Je ne pense pas, je crains. | C1 | 생각하는 게 아니라 두려워한다 | 장면 6 |
 | 11 | une facilité | C1 | 편의 (거래를 완곡하게 부르는 말) | 장면 7 |
@@ -493,19 +493,19 @@
 
 *(낮은 탁자 위에 닭고기 쌀밥이 김을 올린다. 접시 셋에 물병은 하나.)*
 
-**Sidibé** : 드십시오. 우리 어머니의 리 그라입니다. 매주 목요일마다 보내 주시지요.
+**Sidibé** : 드십시오. 우리 어머니의 리 그라입니다. 매주 화요일마다 보내 주시지요.
 
-**Clément** : 오늘이 목요일입니까?
+**Clément** : 오늘이 화요일입니까?
 
-**Sidibé** : 보십시오, 달력을 금세 잃지요. 공짜로 돌려 드립니다.
+**Sidibé** : 보십시오, 날짜 감각은 금세 잃지요. 공짜로 돌려 드립니다.
 
 **Clément** : 감사합니다. 냄새가 정말 좋군요.
 
 **Perrin** : 말리에 온 뒤 먹어 본 최고의 식사인 것 같아요.
 
-**Sidibé** : 어머니께는 말씀하지 마세요. 당신을 며느리 삼으려 하실 테니.
+**Sidibé** : 어머니께는 말씀하지 마세요. 부영사님을 며느리 삼으려 하실 테니.
 
-**Perrin** : 우리 부모님은 제가 입양되면 기뻐하실 거예요.
+**Perrin** : 우리 부모님은 박수를 치실 거예요. 십 년째 기다리고 계시거든요.
 
 **Sidibé** : 결혼하셨습니까, 라포르트 씨?
 
@@ -527,7 +527,7 @@
 
 **Sidibé** : 한 가지 말씀드리겠습니다, 라포르트 씨. 질문이 아닙니다.
 
-**Clément** : 듣고 있습니다.
+**Clément** : 오늘 아침과는 다르군요.
 
 **Sidibé** : 제 아버지는 이전 정권 때 세구의 우체국 공무원이셨습니다. 정직한 분이라고들 했지요.
 
@@ -561,7 +561,7 @@
 
 **Sidibé** : 제 제안입니다. 제가 낼 수 있는 모든 예의를 다해 말씀드리지요.
 
-**Clément** : 듣겠습니다.
+**Clément** : 하루 종일 질문 없이 보내고 나서 제안이라니요?
 
 **Sidibé** : 제 아버지 이름이 거기 있는지 말씀해 주십시오. 한마디. 예 혹은 아니요. 그러면 오늘 저녁 호텔로 돌아가십니다.
 
@@ -611,7 +611,7 @@
 
 **Clément** : 내놓을 만한 게 없습니다.
 
-**Sidibé** : 내놓지 못할 만한 추억이라도요.
+**Sidibé** : 그럼 내놓기 곤란한 추억이라도요.
 
 **Clément** : 할아버지, 열쇠로 잠긴 응접실, 들어가지 말라는 금지. 이 정도면 됩니까?
 
@@ -633,13 +633,13 @@
 
 **Sidibé** : 부영사님, 라포르트 씨, 잠깐만요.
 
-**Clément** : 네, 사령관님?
+**Clément** : 무엇 때문에 잠깐입니까? 질문은 하나도 안 하셨는데요.
 
 **Sidibé** : 오늘은 여기서 마치겠습니다. 내일은 저를 보지 못하실 수도 있어요.
 
 **Clément** : 다른 장교가 옵니까?
 
-**Sidibé** : 더 중요한 분이 옵니다. 제게 쌀밥을 보내 주는 어머니가 없는 분이지요.
+**Sidibé** : 더 중요한 분이 옵니다. 쌀밥을 보내 줄 어머니가 없는 분이지요.
 
 **Perrin** : 누구입니까?
 
@@ -653,13 +653,13 @@
 
 **Perrin** : 오늘 저녁 대사관에서 메시지를 받았습니다. 그대로 전하라는 말이 있었어요.
 
-**Clément** : 듣겠습니다.
+**Clément** : 그럼 전해 주십시오, 부영사님.
 
 **Perrin** : "사무실이 라포르트 씨에게 안부를 전하며, 집은 자정 전에는 결코 닫히지 않음을 상기시킵니다."
 
 **Clément** : 감사합니다. 유용한 메시지군요.
 
-**Perrin** : 제게는 아무 뜻도 아닌데요.
+**Perrin** : 제게는 아무 뜻도 아닌데요. 머리글에는 오늘 아침 다섯 시 발신이라고만 적혀 있어요.
 
 **Clément** : 파리의 누군가가 마침내 제 존재를 기억해 냈다는 뜻입니다.
 

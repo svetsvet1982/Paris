@@ -58,7 +58,7 @@
 
 **Clément** : Un absent excusé qui n'a pas de nom. Voilà un détail intéressant.
 
-**Camille** : Deuxième règle ?
+**Camille** : C'est noté. Et pour le corps du texte, on commence par où ?
 
 **Clément** : On lit l'ordre du jour, puis on compare avec ce qui a vraiment été voté.
 
@@ -70,9 +70,9 @@
 
 **Clément** : Retiré de la séance, ou discuté sans trace écrite.
 
-**Camille** : Je note les deux hypothèses. Troisième règle ?
+**Camille** : Je note les deux hypothèses. Et les verbes, on s'y fie ?
 
-**Clément** : Les verbes. « Il est décidé » n'est pas « il est proposé ».
+**Clément** : Il faut les lire de près. « Il est décidé » n'est pas « il est proposé ».
 
 **Camille** : Et « sous réserve de » ?
 
@@ -88,7 +88,7 @@
 
 **Clément** : Regardez les autres documents. Est-ce que le nom revient ailleurs ?
 
-**Camille** : Dans l'exercice précédent : quatre fois. Et dans le suivant : six fois.
+**Camille** : Dans l'exercice précédent : une fois. Et dans le suivant : huit fois.
 
 **Clément** : Il augmente. L'influence grandit, ou la prudence augmente.
 
@@ -102,7 +102,7 @@
 
 **Camille** : « Méridien » : c'est un nom de personne ? D'entreprise ? De club ?
 
-**Clément** : Le texte dit « l'accord de Méridien », avec l'article défini devant le nom.
+**Clément** : Le texte dit « l'accord de Méridien », sans prénom, sans forme juridique : ni S.A. ni S.A.R.L.
 
 **Camille** : Donc on s'adresse à lui comme à une instance.
 
@@ -146,7 +146,7 @@
 
 **Camille** : J'ai regardé les pages à la lampe, comme vous me l'avez demandé.
 
-**Clément** : Et ?
+**Clément** : Et vous avez vu quelque chose ?
 
 **Camille** : Sur la résolution trois, un mot a été gratté puis réécrit.
 
@@ -180,7 +180,7 @@
 
 **Clément** : Allô ? Je vous écoute.
 
-**Nadia** : Bonjour Clément. C'est moi. Je suis bien dans la bonne ligne ?
+**Nadia** : Bonjour Clément. C'est moi. Je suis bien sur la bonne ligne ?
 
 **Clément** : Oui. Ce numéro est réservé à vous. Comment allez-vous ?
 
@@ -242,7 +242,7 @@
 
 ### 장면 8. Chez Aubry — DGSE 국장실, 오후 6시
 
-**Aubry** : Camille Roux m'a transmis votre note. Un mot revient : Méridien.
+**Aubry** : Camille Faure m'a transmis votre note. Un mot revient : Méridien.
 
 **Clément** : Oui, directrice. Il apparaît dans onze résolutions sur vingt-deux.
 
@@ -268,7 +268,7 @@
 
 **Aubry** : Bien. N'en parlez à personne en dehors de cette pièce. Pas même à votre équipe.
 
-**Clément** : Camille Roux le sait déjà.
+**Clément** : Camille Faure le sait déjà.
 
 **Aubry** : Dans ce cas, qu'elle se taise aussi. Merci, Clément.
 
@@ -302,7 +302,7 @@
 
 **Camille** : À demain. N'oubliez pas de dormir !
 
-**Clément** : Promis. À demain, Camille.
+**Clément** : Promis. Enfin, je vais essayer.
 
 ---
 
@@ -311,7 +311,7 @@
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
 | 1 | copie certifiée | B1 | 인증 사본 | 장면 1 |
-| 2 | procès-verbal | B1 | 의사록 | 장면 2 |
+| 2 | procès-verbal | B1 | 의사록 | 장면 1 |
 | 3 | ordre du jour | B1 | 안건, 회의 일정 | 장면 2 |
 | 4 | sous réserve de | B2 | ~을 조건으로 | 장면 3 |
 | 5 | mot pour mot | B1 | 한 글자도 다르지 않게 | 장면 3 |
@@ -373,7 +373,7 @@
 
 **Clément** : 이름 없는 사유 불참자라. 흥미로운 대목이네요.
 
-**Camille** : 두 번째 규칙은요?
+**Camille** : 적었어요. 본문은 어디서부터 보나요?
 
 **Clément** : 안건을 읽고, 실제로 의결된 것과 비교하는 겁니다.
 
@@ -385,9 +385,9 @@
 
 **Clément** : 회의에서 빠졌거나, 기록 없이 논의됐겠죠.
 
-**Camille** : 두 가지 가설을 적을게요. 세 번째 규칙은요?
+**Camille** : 두 가지 가설을 적을게요. 그럼 동사는 믿어도 되나요?
 
-**Clément** : 동사입니다. "결정된다"는 "제안된다"와 다릅니다.
+**Clément** : 꼼꼼히 읽어야 합니다. "결정된다"는 "제안된다"와 다릅니다.
 
 **Camille** : 그럼 "~을 조건으로"는요?
 
@@ -403,7 +403,7 @@
 
 **Clément** : 다른 문서도 봅시다. 이 이름이 다른 곳에도 나옵니까?
 
-**Camille** : 이전 회계 연도에는 네 번이고, 다음 연도에는 여섯 번이에요.
+**Camille** : 이전 회계 연도에는 한 번이고, 다음 연도에는 여덟 번이에요.
 
 **Clément** : 늘어나는군요. 영향력이 커지거나 신중함이 커지는 거죠.
 
@@ -417,7 +417,7 @@
 
 **Camille** : "메리디언"은 사람 이름일까요, 회사일까요, 모임일까요?
 
-**Clément** : 텍스트는 "메리디언의 동의"라고 하고, 이름 앞에 정관사가 붙었어요.
+**Clément** : 텍스트는 "메리디언의 동의"라고만 해요. 이름도, 법인 형태도 없죠. 주식회사도 유한회사도 아니고요.
 
 **Camille** : 그러니 하나의 기구처럼 부르는 셈이죠.
 
@@ -461,7 +461,7 @@
 
 **Camille** : 말씀하신 대로 램프로 쪽을 비춰 봤어요.
 
-**Clément** : 그래서요?
+**Clément** : 그래서, 뭔가 보였나요?
 
 **Camille** : 결의 3에서 한 단어가 긁혀 있고 다시 쓰여 있어요.
 
@@ -557,7 +557,7 @@
 
 ### 장면 8. Chez Aubry — DGSE 국장실, 오후 6시
 
-**Aubry** : 카미유 루가 메모를 보냈더군요. 한 단어가 반복돼요, 메리디언.
+**Aubry** : 카미유 포르가 메모를 보냈더군요. 한 단어가 반복돼요, 메리디언.
 
 **Clément** : 네, 국장님. 스물두 개 결의 중 열한 개에 나옵니다.
 
@@ -583,7 +583,7 @@
 
 **Aubry** : 좋아요. 이 방 밖에서는 누구에게도 말하지 마세요. 팀원에게도요.
 
-**Clément** : 카미유 루는 이미 알고 있습니다.
+**Clément** : 카미유 포르는 이미 알고 있습니다.
 
 **Aubry** : 그렇다면 그녀도 입을 다물도록 하세요. 고마워요, 클레망.
 
@@ -617,4 +617,4 @@
 
 **Camille** : 내일 봐요. 자는 거 잊지 마세요!
 
-**Clément** : 약속할게요. 내일 봐요, 카미유.
+**Clément** : 약속할게요. 아니, 노력해 볼게요.

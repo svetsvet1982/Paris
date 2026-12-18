@@ -20,9 +20,9 @@
 
 **Garnier** : Allô, ici le standard. Vous avez le mot de passe ?
 
-**Clément** : « Horloge », comme toujours. Passe-moi le jeudi.
+**Clément** : « Horloge », comme toujours. J'attends la note du jeudi.
 
-**Garnier** : Je suis là, Clément. J'ai la note de la directrice à te lire.
+**Garnier** : Je l'ai devant moi, Clément. C'est la note de la directrice, je te la lis.
 
 **Clément** : Je t'écoute. Il y a du bruit derrière moi, un camion de livraison.
 
@@ -72,15 +72,15 @@
 
 **Clément** : Je note. Et pour la langue, je parle français avec eux ?
 
-**Odile** : Le Mali est francophone. Mais attendez neuf heures, heure de Bamako, pour appeler.
+**Odile** : Le Mali est francophone. Mais tenez compte du décalage : leurs bureaux ouvrent à huit heures, heure de Bamako.
 
-**Clément** : Il est donc déjà neuf heures chez eux, avec l'heure d'hiver.
+**Clément** : Il est déjà neuf heures chez eux, avec l'heure d'hiver. Je peux appeler.
 
 ### 장면 3. La chambre de commerce — 전화, 오전 10시 20분
 
 *(Clément compose le numéro. Après plusieurs sonneries, une voix de femme répond.)*
 
-**Fatoumata** : Chambre de commerce de Bamako, bonjour. Fatoumata Keïta à l'appareil.
+**Fatoumata** : Chambre de commerce de Bamako, bonjour. Fatoumata Diarra à l'appareil.
 
 **Clément** : Bonjour, madame. Julien Marchal, de la Galerie Hanin, à Paris. Je vous appelle pour une question de logistique.
 
@@ -128,7 +128,7 @@
 
 **Fatoumata** : Oui. Il y a des frais de timbre. Je vous les ferai payer par virement, si cela vous convient.
 
-**Clément** : Cela me convient parfaitement. Vous êtes très aimable, madame Keïta.
+**Clément** : Cela me convient parfaitement. Vous êtes très aimable, madame Diarra.
 
 **Fatoumata** : Dites-moi seulement si vous venez un jour à Bamako. Je vous inviterai à prendre le thé.
 
@@ -192,7 +192,7 @@
 
 ### 장면 7. Les factures — 안전 회선, 오후 3시
 
-*(L'e-mail du transitaire est arrivé avec un extrait de registre. Clément appelle Garnier sur la ligne sûre.)*
+*(Les courriels de la chambre de commerce et du transitaire sont arrivés, avec un extrait de registre. Clément appelle Garnier sur la ligne sûre.)*
 
 **Garnier** : Je t'écoute. Tu as reçu ce que tu attendais ?
 
@@ -218,7 +218,7 @@
 
 **Clément** : Personne. Il me faut une troisième source, quelqu'un qui a vu Kati sans rien avoir à vendre.
 
-**Garnier** : Demande à ta madame Keïta, mais sans que ça ressemble à un interrogatoire.
+**Garnier** : Demande à ta madame Diarra, mais sans que ça ressemble à un interrogatoire.
 
 **Clément** : Une phrase de client inquiet pour sa toile. J'y pense.
 
@@ -226,7 +226,7 @@
 
 **Fatoumata** : Chambre de commerce, bonjour. Oh, c'est encore vous, monsieur Marchal.
 
-**Clément** : Pardonnez-moi, madame Keïta. Votre extrait est très utile. J'ai une dernière question.
+**Clément** : Pardonnez-moi, madame Diarra. Votre extrait est très utile. J'ai une dernière question.
 
 **Fatoumata** : Je vous écoute. Mais je ferme à dix-sept heures.
 
@@ -276,9 +276,9 @@
 
 **Clément** : Trois pages, avec un schéma. Je vous l'apporte demain matin.
 
-**Aubry** : Et Clément, ne rappelez plus madame Keïta. Vous avez déjà fait ce qu'il fallait.
+**Aubry** : Et Clément, ne rappelez plus madame Diarra. Vous avez déjà fait ce qu'il fallait.
 
-**Clément** : Entendu. Je ne l'appellerai plus, et je ne laisserai aucune trace de mes appels.
+**Clément** : Entendu. Je ne l'appellerai plus, et mes notes ne quitteront pas ma poche.
 
 ### 장면 10. Un message sur le bureau — 화랑, 저녁 7시 30분
 
@@ -341,13 +341,13 @@
 
 **Garnier** : 여보세요, 교환입니다. 암호 있습니까?
 
-**Clément** : "린덴", 늘 그렇듯이. 목요일 담당 바꿔 줘.
+**Clément** : "시계", 늘 그렇듯이. 목요일 메모를 기다리고 있어.
 
-**Garnier** : 나 여기 있어, 클레망. 국장님 메모를 읽어 줄게.
+**Garnier** : 내 앞에 있어, 클레망. 국장님 메모야, 읽어 줄게.
 
 **Clément** : 듣고 있어. 뒤에서 배달 트럭 소리가 나.
 
-**Garnier** : 읽는다. "바마코 출장 금지. 본인도, 본인과 연결될 수 있는 누구도."
+**Garnier** : 읽을게. "바마코 출장 금지. 본인도, 본인과 연결될 수 있는 누구도."
 
 **Clément** : 왜 그렇게 강조하죠? 가겠다고 한 적도 없는데.
 
@@ -355,7 +355,7 @@
 
 **Clément** : 나를 잘못 아네. 나는 묻지 않아도 되는지 허락부터 구하고 표를 끊어.
 
-**Garnier** : 그건 국 전체가 할 법한 대답이네. 계속해.
+**Garnier** : 그건 윗선이 할 법한 대답이네. 계속해.
 
 **Clément** : 그럼 Sablier의 돈이 계약대로의 일에 쓰이는지는 어떻게 확인하죠?
 
@@ -393,15 +393,15 @@
 
 **Clément** : 알겠습니다. 언어는 그쪽과 프랑스어로 하면 되죠?
 
-**Odile** : 말리는 프랑스어권이에요. 하지만 바마코 시간으로 아홉 시까지는 기다리세요.
+**Odile** : 말리는 프랑스어권이에요. 하지만 시차를 감안하세요. 그쪽 사무실은 바마코 시간으로 8시에 열어요.
 
-**Clément** : 그럼 겨울 시간대라 그쪽은 벌써 아홉 시네요.
+**Clément** : 겨울 시간대라 그쪽은 벌써 아홉 시네요. 전화해도 되겠습니다.
 
 ### 장면 3. La chambre de commerce — 전화, 오전 10시 20분
 
 *(클레망이 번호를 누른다. 몇 번 신호가 간 뒤 여자 목소리가 받는다.)*
 
-**Fatoumata** : 바마코 상공회의소, 안녕하세요. 파투마타 케이타입니다.
+**Fatoumata** : 바마코 상공회의소, 안녕하세요. 파투마타 디아라입니다.
 
 **Clément** : 안녕하세요, 부인. 파리의 아냉 화랑 쥘리앵 마르샬입니다. 물류 문제로 전화드렸습니다.
 
@@ -449,7 +449,7 @@
 
 **Fatoumata** : 네. 인지세가 있어요. 괜찮으시면 송금으로 받을게요.
 
-**Clément** : 아주 좋습니다. 정말 친절하시네요, 케이타 부인.
+**Clément** : 아주 좋습니다. 정말 친절하시네요, 디아라 부인.
 
 **Fatoumata** : 언제든 바마코에 오시면 알려 주세요. 차를 대접할게요.
 
@@ -513,7 +513,7 @@
 
 ### 장면 7. Les factures — 안전 회선, 오후 3시
 
-*(운송업체의 이메일이 등록부 발췌본과 함께 도착했다. 클레망이 안전 회선으로 가르니에에게 전화한다.)*
+*(상공회의소와 운송업체의 이메일이 등록부 발췌본과 함께 도착했다. 클레망이 안전 회선으로 가르니에에게 전화한다.)*
 
 **Garnier** : 듣고 있어. 기다리던 걸 받았어?
 
@@ -539,7 +539,7 @@
 
 **Clément** : 아무도. 세 번째 출처가 필요해. 팔 것 없이 카티를 본 사람이.
 
-**Garnier** : 케이타 부인에게 물어봐. 심문처럼 들리지 않게.
+**Garnier** : 디아라 부인에게 물어봐. 심문처럼 들리지 않게.
 
 **Clément** : 그림이 걱정되는 고객의 말투로. 생각해 볼게.
 
@@ -547,7 +547,7 @@
 
 **Fatoumata** : 상공회의소입니다. 아, 또 마르샬 씨네요.
 
-**Clément** : 죄송합니다, 케이타 부인. 발췌본이 큰 도움이 됐어요. 마지막으로 하나만 여쭙겠습니다.
+**Clément** : 죄송합니다, 디아라 부인. 발췌본이 큰 도움이 됐어요. 마지막으로 하나만 여쭙겠습니다.
 
 **Fatoumata** : 말씀하세요. 하지만 우리는 5시에 닫아요.
 
@@ -597,9 +597,9 @@
 
 **Clément** : 도식을 넣어서 세 쪽으로 쓰겠습니다. 내일 아침 가져가겠습니다.
 
-**Aubry** : 그리고 클레망, 케이타 부인에게는 더 전화하지 마세요. 필요한 건 이미 하셨어요.
+**Aubry** : 그리고 클레망, 디아라 부인에게는 더 전화하지 마세요. 필요한 건 이미 하셨어요.
 
-**Clément** : 알겠습니다. 더는 전화하지 않고 통화 흔적도 남기지 않겠습니다.
+**Clément** : 알겠습니다. 더는 전화하지 않고, 메모도 제 주머니 밖으로 나가지 않게 하겠습니다.
 
 ### 장면 10. Un message sur le bureau — 화랑, 저녁 7시 30분
 

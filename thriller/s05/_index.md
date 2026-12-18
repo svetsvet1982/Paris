@@ -11,7 +11,6 @@
 | à huis clos | B2 | 비공개로, 밀실에서 | 1 |
 | à la légère | B2 | 가볍게, 신중하지 않게 | 2 |
 | à moins que + 접속법 | B2 | ~하지 않는 한 | 14 |
-| à peu de choses près | B2 | 거의, 약간의 차이를 빼고 | 3 |
 | à un jour de distance | B2 | 하루 간격으로 | 15 |
 | à voix basse | B1 | 낮은 목소리로 | 1 |
 | à voix haute | B1 | 소리 내어 | 3 |
@@ -19,9 +18,7 @@
 | un acte de décès | B1 | 사망 증서 | 14 |
 | l'addition | A2 | 계산서 | 4, 6 |
 | un agent titulaire | B2 | 정규직 직원 | 4 |
-| aider à quelque chose | A2 | ~하는 것을 돕다 | 15 |
 | une anomalie | B2 | 이상 징후, 불일치 | 12 |
-| anticiper | B2 | 앞당기다, 미리 예상하다 | 10 |
 | antidater | C1 | 날짜를 앞당겨 쓰다 | 12 |
 | après coup | B2 | 나중에, 사후에 | 2, 11, 12, 14 |
 | s'arrêter à mi-chemin | B2 | 중간에 멈추다 | 13 |
@@ -32,7 +29,7 @@
 | aux frais de la République | C1 | 공화국의 경비로 | 13 |
 | **B** | | | |
 | blanc comme un linge | B2 | 얼굴이 하얗게 질린 | 7 |
-| un bon de sortie | B1 | 출입증, 반출 허가서 | 12 |
+| un bon d'accès | B1 | 출입 허가서 | 12 |
 | un bordereau | C1 | 명세서, 전표 | 14 |
 | un bouclier | B2 | 방패 | 15 |
 | une brouille | C1 | 불화, 사이가 틀어짐 | 12 |
@@ -65,7 +62,6 @@
 | côte à côte | B1 | 나란히 | 12 |
 | croiser | B2 | 자료를 교차 대조하다 | 1, 7 |
 | **D** | | | |
-| dans le vide | B1 | 공백 속에, 아무것도 없이 | 9 |
 | de la part de | B1 | ~의 이름으로, ~가 보내서 | 7 |
 | avoir de l'avance | A2 | 여유가 있다, 일찍이다 | 9 |
 | avoir de l'entraînement | B1 | 숙달되어 있다 | 11 |
@@ -75,11 +71,12 @@
 | délimiter le périmètre | B2 | 범위를 정하다 | 1 |
 | un détail de présentation | B1 | 서식·표기상의 사소한 부분 | 11 |
 | dit Tilleul | B2 | 일명 틸욀 (통칭) | 12, 14 |
+| donner un coup de main | A2 | 거들다, 도와주다 | 15 |
 | Un dossier ne ment pas. Ce qui ment, c'est celui qui l'a rangé. | B2 | 모리스의 한 문장 | 2 |
 | un double | B1 | 사본, 복제본 | 11 |
 | faire du bien | B1 | 위로가 되다, 좋다 | 11 |
 | avoir du bon | B2 | 좋은 면이 있다 | 10 |
-| du bout des lèvres | C1 | 입속말로, 마지못해 | 1 |
+| avoir du feu | A2 | 불을 가지고 있다 (담뱃불 좀 빌리다) | 9 |
 | du mal à + 동사원형 | B1 | ~하기 어렵다 | 4 |
 | avoir du poids | B2 | 무게가 있다, 영향력이 있다 | 15 |
 | avoir du retard | B1 | 지연되다, 늦다 | 9 |
@@ -107,7 +104,7 @@
 | feuilles de présence | B2 | 서명(출석) 대장 | 3 |
 | se figer | C1 | (몸이) 굳다 | 15 |
 | figurer sur la liste | B1 | 명단에 올라 있다 | 3 |
-| filtrer | B1 | (정보가) 새어 나가다 | 1 |
+| filtrer | B2 | (정보가) 새어 나가다 | 1 |
 | Une fois, c'est un hasard. Trois fois, c'est une habitude. | B2 | 한 번이면 우연, 세 번이면 습관 | 1 |
 | se font passer pour | B2 | ~인 척하다 | 2 |
 | un formulaire visé | B2 | 결재(부서)가 된 신청서 | 5 |
@@ -126,7 +123,7 @@
 | **H** | | | |
 | un habitué | B2 | 단골 | 6 |
 | Le hasard est parfois paresseux | B2 | 우연이 가끔은 게으르다 (우연이 아님을 암시) | 9 |
-| un homme sans méfiance | B2 | 경계심 없는 사람 | 9 |
+| un horaire fixe | B1 | 고정된 시간 | 9 |
 | hors liste | B2 | 명단 밖이다 | 3 |
 | **I** | | | |
 | une identité dormante | C1 | 잠든 신분 (쓰이지 않는 신분) | 15 |
@@ -158,6 +155,7 @@
 | **L** | | | |
 | avoir la main lourde | B2 | (양념·양을) 과하게 쓰다 | 10 |
 | lâcher un nom | C1 | 이름을 슬쩍 흘리다 | 13 |
+| avoir l'air de | B1 | ~처럼 보이다 | 3 |
 | Laisse | A2 | 그만둬, 내버려 둬 | 12 |
 | laisser des traces | B1 | 흔적을 남기다 | 2 |
 | laisser la porte entrouverte | B1 | 문을 살짝 열어 두다 | 1 |
@@ -165,7 +163,7 @@
 | laisser quelqu'un en dehors de | B2 | ~에서 제외하다, 건드리지 않다 | 11 |
 | une lettre officielle | B1 | 공문 | 14 |
 | lever son verre à | B1 | ~을 위해 건배하다 | 13 |
-| la ligne de base | C1 | 기준선 (평소 행동의 기준) | 13 |
+| la ligne de base | B2 | 기준선 (평소 행동의 기준) | 13 |
 | une ligne prépayée | B2 | 선불 회선 | 10 |
 | Une ligne qui se paie toute seule | B2 | 저절로 지급되는 항목 | 7 |
 | lire ce qui n'est pas écrit | B2 | 적히지 않은 것을 읽다 | 11 |
@@ -186,6 +184,7 @@
 | ne pas faire de bruit | B1 | 소리 내지 않다 | 8 |
 | ne pas me jeter | B2 | 버리다, 내치다 | 11 |
 | ne pas s'en mêler | B1 | 끼어들지 않다 | 3 |
+| ne rien faire à moitié | B1 | 무엇이든 반쪽만 하지 않다 | 1 |
 | ne te méprends pas | C1 | 오해하다 | 6 |
 | ni confirmer ni démentir | B2 | 확인도 부인도 하지 않다 | 10 |
 | un nom de code | B1 | 별칭, 암호명 | 4 |
@@ -213,6 +212,7 @@
 | les pièces annexes | B2 | 첨부 서류 | 14 |
 | un pli urgent | B2 | 긴급 문서 | 15 |
 | une poignée de | B2 | 소수의, 한 줌의 | 1 |
+| la ponctualité | B1 | 시간 엄수 | 13 |
 | une porte dérobée | C1 | 뒷문 (비밀 접근로) | 7 |
 | pour le décor | B2 | 장식으로, 겉치레로 | 12 |
 | pour validation | B2 | 승인용으로 | 15 |
@@ -237,6 +237,7 @@
 | un rappel à l'ordre | B2 | 주의·경고 조치 | 8 |
 | se rattraper sur | B2 | ~로 만회하다 | 7 |
 | reconstituer | B2 | 재구성하다 | 7 |
+| faire regretter | B1 | 후회하게 만들다 | 10 |
 | un répondeur | B1 | 자동응답기 | 10 |
 | une réponse à tout | B2 | 모든 질문에 대한 답 | 8 |
 | reprendre | B1 | (다시 말을) 잇다 | 13 |
@@ -256,7 +257,7 @@
 | une société de courtage | B2 | 중개 회사 | 9 |
 | la sole meunière | B1 | 솔 뫼니에르 (생선 요리) | 13 |
 | sous la terre | B1 | 지하에 | 12 |
-| un stimulus | C1 | 자극 | 13 |
+| un stimulus | B2 | 자극 | 13 |
 | sur ordre de | B1 | ~의 지시로 | 1 |
 | un suspect | B1 | 용의자 | 10 |
 | **T** | | | |
@@ -281,4 +282,3 @@
 | un voisin de palier | B2 | 같은 층 이웃 | 6 |
 | vous avez ma parole | B1 | 약속드립니다 | 10 |
 | vous ne vous en rendez pas compte | B1 | 깨닫다 | 2 |
-| le vouvoiement | B1 | 존댓말(vous 사용) | 13 |

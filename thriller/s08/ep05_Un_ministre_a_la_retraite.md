@@ -60,17 +60,17 @@
 
 **Cissé** : Oui, surtout quand d'autres s'obstinent à se souvenir. Vous aimez les mangues ?
 
-**Clément** : J'en ai acheté hier au marché de Bamako. J'ai marchandé.
+**Clément** : J'en ai acheté avant-hier au marché de Bamako. J'ai marchandé.
 
 **Cissé** : Un homme qui marchande sait ce qu'il vaut. Ou ce qu'il ne vaut pas.
 
 **Clément** : Je tiens plutôt le même raisonnement pour les ministres.
 
-**Cissé** : Vous êtes direct. Mieux vaut l'être tard que jamais.
+**Cissé** : Vous êtes direct. Mieux vaut cela que de longs détours avant le dessert.
 
-**Clément** : Mon directeur dit que l'impolitesse est parfois une forme de respect.
+**Clément** : Ma directrice dit que l'impolitesse est parfois une forme de respect.
 
-**Cissé** : Votre directeur est une femme de goût. Mon chef de cabinet vous raccompagnera.
+**Cissé** : Votre directrice est une femme de goût. Mon chef de cabinet vous raccompagnera.
 
 ### 장면 3. Le couloir — 광업부 복도, 오후 세 시
 
@@ -130,7 +130,7 @@
 
 **Yao** : Ne vous en faites pas. C'est le meilleur état pour entendre un vieillard.
 
-**Clément** : Je vous écoute, monsieur. Je ne poserai pas de questions.
+**Clément** : Je vous écoute, monsieur. Je poserai le moins de questions possible.
 
 **Yao** : Voilà un homme qui a lu le manuel des interrogatoires polis.
 
@@ -228,7 +228,7 @@
 
 ### 장면 8. Le nom de Keïta — 정원, 밤이 내리다
 
-**Clément** : Vous parlez de Keïta avec une certaine réserve.
+**Clément** : Vous n'avez pas encore prononcé le nom de Keïta, et vous le contournez avec réserve.
 
 **Yao** : Il m'a appris que la bonté est une langue. Il la parle mieux que moi.
 
@@ -306,7 +306,7 @@
 
 **Clément** : Je pars quand ?
 
-**Aubry** : Dès que vous aurez refermé votre compte à Abidjan. Soyez courtois jusqu'au bout.
+**Aubry** : Dès que vous aurez bouclé vos affaires à Abidjan. Soyez courtois jusqu'au bout.
 
 **Clément** : La courtoisie est ma monnaie préférée, madame.
 
@@ -328,7 +328,7 @@
 | 2 | créneau | B2 | (일정상의) 시간대 | 장면 1 |
 | 3 | il se laisse regretter | C1 | (죽은 사람은) 그리워질 뿐이다 | 장면 1 |
 | 4 | La parenté est notre plus vieille administration | C1 | 친족은 가장 오래된 행정이다 | 장면 2 |
-| 5 | mieux vaut tard que jamais | B2 | 아예 안 하는 것보다 늦게라도 낫다 | 장면 2 |
+| 5 | mieux vaut A que B | B2 | A가 B보다 낫다 | 장면 2 |
 | 6 | un conseil intéressé / prudent | C1 | 사심 있는 / 신중한 조언 | 장면 3 |
 | 7 | retomber sur | C1 | (책임 등이) ~에게 돌아가다 | 장면 3 |
 | 8 | sans préavis | B2 | 예고 없이 | 장면 4 |
@@ -396,17 +396,17 @@
 
 **Cissé** : 그렇죠, 남들이 기를 쓰고 기억하려 들 때는 더욱요. 망고 좋아하십니까?
 
-**Clément** : 어제 바마코 시장에서 샀습니다. 흥정도 했고요.
+**Clément** : 그저께 바마코 시장에서 샀습니다. 흥정도 했고요.
 
 **Cissé** : 흥정하는 사람은 자기 값어치를 압니다. 혹은 값어치가 없다는 것을요.
 
 **Clément** : 저는 장관들에 대해서도 같은 논리를 적용하는 편입니다.
 
-**Cissé** : 직설적이시군요. 늦더라도 안 하는 것보다는 낫지요.
+**Cissé** : 직설적이시군요. 디저트 전까지 에둘러 가는 것보다는 낫지요.
 
-**Clément** : 제 국장은 무례함이 때로 존경의 한 형태라고 합니다.
+**Clément** : 제 국장님은 무례함이 때로 존경의 한 형태라고 합니다.
 
-**Cissé** : 국장님은 취향이 좋은 분이시군요. 비서실장이 배웅해 드릴 겁니다.
+**Cissé** : 국장님께서 취향이 좋은 분이시군요. 비서실장이 배웅해 드릴 겁니다.
 
 ### 장면 3. Le couloir — 광업부 복도, 오후 세 시
 
@@ -466,7 +466,7 @@
 
 **Yao** : 걱정 마시오. 늙은이의 말을 듣기에는 최상의 상태라오.
 
-**Clément** : 듣겠습니다. 질문은 하지 않겠습니다.
+**Clément** : 듣겠습니다. 질문은 가능한 한 적게 하겠습니다.
 
 **Yao** : 공손한 심문 교범을 읽은 사람이로군.
 
@@ -564,7 +564,7 @@
 
 ### 장면 8. Le nom de Keïta — 정원, 밤이 내리다
 
-**Clément** : 케이타 이야기를 하실 때 어느 정도 거리를 두시는군요.
+**Clément** : 아직 케이타 씨의 이름을 입에 올리지 않으셨고, 조심스레 피해 가시는군요.
 
 **Yao** : 그는 호의가 하나의 언어라는 걸 가르쳐 줬소. 나보다 훨씬 잘하지.
 
@@ -642,7 +642,7 @@
 
 **Clément** : 언제 떠납니까?
 
-**Aubry** : 아비장 계정을 닫는 대로요. 끝까지 정중하세요.
+**Aubry** : 아비장 일을 정리하는 대로요. 끝까지 정중하세요.
 
 **Clément** : 정중함은 제가 가장 좋아하는 화폐입니다, 국장님.
 

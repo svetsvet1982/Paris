@@ -6,7 +6,7 @@
 | 첩보 기술 | 정체 간파 |
 | 일상 장면 | 저녁 식사 |
 | 난이도 | B1~B2 (사교·식탁 대화, 완곡 표현) |
-| 분량 | 대사 130턴 · 장면 10개 · 핵심 표현 16개 |
+| 분량 | 대사 131턴 · 장면 10개 · 핵심 표현 15개 |
 
 > 바렌 거리의 저택에서 Sablier 대표 에티엔 마르샹이 주최한 만찬. 손님은 클레망을 포함해 네 명뿐이다. 식사와 대화가 이어지는 동안 클레망은 목소리, 손짓, 말버릇의 작은 조각을 모은다. 주인이 던진 한 문장은 분명히 어디선가 들어 본 것이다. 만찬이 끝나고 주인은 클레망만 남아 달라고 청한다.
 
@@ -18,7 +18,7 @@
 
 *(Clément arrive à pied, un paquet noir à la main. Il s'arrête devant une porte cochère.)*
 
-**Clément** : Numéro vingt-sept. Cinq minutes d'avance. Je fais le tour du pâté de maisons.
+*(Numéro vingt-sept. Cinq minutes d'avance : il fait le tour du pâté de maisons.)*
 
 *(Il longe le mur, repère deux caméras discrètes et une voiture sombre garée, moteur éteint.)*
 
@@ -30,7 +30,7 @@
 
 **Clément** : Julien Marchal. Monsieur Marchand m'a fait l'honneur de m'inviter.
 
-**Une voix** : Entrez, monsieur. Traversez la cour, c'est la porte de gauche.
+**Une voix** : Entrez, monsieur. Franchissez la porte cochère, traversez la cour, c'est la porte de gauche.
 
 *(La grille s'ouvre dans un léger bourdonnement. Clément traverse une cour pavée.)*
 
@@ -45,6 +45,10 @@
 **Le majordome** : Les autres invités sont déjà arrivés. Vous êtes le dernier, mais pas en retard.
 
 **Clément** : J'espère ne pas avoir fait attendre quelqu'un.
+
+**Le majordome** : Monsieur déteste les retards, mais il a plus horreur encore des excuses.
+
+**Clément** : Alors je n'en ferai aucune.
 
 ### 장면 2. Le salon — 응접실, 저녁 8시 05분
 
@@ -70,7 +74,7 @@
 
 **Maître Vidal** : Il exagère. Je les lis à voix haute, parfois.
 
-**Clément** : Enchanté, maître. Je m'interdis de parler droit devant un avocat.
+**Clément** : Enchanté, maître. Je m'interdis de parler de droit devant un avocat.
 
 **Étienne** : Très sage. Un apéritif ? Un porto blanc, un whisky, ou quelque chose de plus pétillant ?
 
@@ -102,7 +106,9 @@
 
 *(La voix de l'hôte est grave, légèrement nasale, avec un « r » roulé qu'il ne contrôle pas.)*
 
-**Clément** : Pardon, monsieur Marchand. Vous avez de l'accent ? Je n'arrive pas à le placer.
+*(Cette voix. Plus grave qu'avant, mais le « r » est resté.)*
+
+**Clément** : Pardon, monsieur Marchand. Vous avez un accent ? Je n'arrive pas à le situer.
 
 **Étienne** : J'ai vécu à Lyon, à Genève, à Dakar. Mes consonnes se sont perdues en route.
 
@@ -130,7 +136,7 @@
 
 **Maître Vidal** : Une qualité rare, de nos jours.
 
-**Clément** : Julien Marchal, vous avez dit ? Il y a un « Marchand » et un « Marchal » à la même table.
+**Clément** : Je remarque qu'il y a un « Marchand » et un « Marchal » à la même table.
 
 **Étienne** : Une coïncidence amusante. Elle me ravit. Les coïncidences sont rarement gratuites.
 
@@ -190,7 +196,7 @@
 
 **Étienne** : Vous êtes un marcheur. Cela se voit à vos chaussures. Elles ont vécu.
 
-**Clément** : Elles ont eu droit à un bon cirage cet après-midi. Il paraît que vous regardez les chaussures.
+**Clément** : Elles ont eu droit à un bon cirage ce matin. Il paraît que vous regardez les chaussures.
 
 **Étienne** : On vous a renseigné. Je suis flatté qu'on parle de moi à la galerie.
 
@@ -236,7 +242,7 @@
 
 **Étienne** : Vous avez la grâce de ne pas en réclamer. Mon chauffeur vous raccompagne.
 
-**Madame Bréval** : Monsieur Marchal, venez me voir à la galerie, un jour. Pas pour acheter. Pour bavarder.
+**Madame Bréval** : Monsieur Marchal, venez me voir chez moi, un jour. Pas pour acheter. Pour bavarder.
 
 **Clément** : Avec plaisir, madame. À très bientôt.
 
@@ -266,7 +272,7 @@
 
 **Clément** : Un verre d'eau, plutôt. Je crois que j'ai la gorge sèche.
 
-*(Il tousse deux fois, légèrement. Le majordome ne bronche pas.)*
+*(Le majordome incline la tête, sans un mot de trop.)*
 
 **Le majordome** : Tout de suite, monsieur. Monsieur Marchand vous attend dans son cabinet.
 
@@ -324,13 +330,13 @@
 
 **Clément** : Monsieur, je crois que je devine. Mais je préfère que vous le disiez.
 
-**Étienne** : Alors regardez bien l'image, et dites-moi qui vous voyez à ma droite.
+**Étienne** : Alors regardez bien l'image. Au deuxième rang, qui voyez-vous ?
 
 **Clément** : Un garçon maigre, avec un sourire de travers. Il tient une orange.
 
-**Étienne** : Et à ma gauche ?
+**Étienne** : Et à sa droite ?
 
-**Clément** : Un garçon qui regarde l'objectif comme s'il craignait d'y laisser sa vérité.
+**Clément** : Un garçon qui regarde ailleurs, comme s'il craignait que l'objectif ne lise sa vérité.
 
 **Étienne** : Vous le connaissez ?
 
@@ -348,7 +354,7 @@
 |---|---|---|---|---|
 | 1 | porte cochère | C1 | 마차가 드나드는 큰 출입문 | 장면 1 |
 | 2 | m'a fait l'honneur de | B2 | 영광스럽게도 ~해 주다 | 장면 1 |
-| 3 | du bout des doigts | B2 | 손끝으로만, 마지못해 | 장면 2 |
+| 3 | tâcher de | B2 | ~하도록 애쓰다 | 장면 4 |
 | 4 | sensible à | B2 | ~을 고맙게 여기는, ~에 민감한 | 장면 1 |
 | 5 | perdu de vue | B1 | 연락이 끊기다, 시야에서 놓치다 | 장면 3 |
 | 6 | se révèle | B2 | 본모습을 드러내다 | 장면 4 |
@@ -359,9 +365,8 @@
 | 11 | sans conclusion | B2 | 결론 없이 | 장면 8 |
 | 12 | prendre congé | B2 | 작별 인사를 하고 물러나다 | 장면 8 |
 | 13 | à votre disposition | B1 | 말씀만 하십시오, 마음대로 쓰십시오 | 장면 8 |
-| 14 | fais le tour du pâté de maisons | B2 | 한 구역을 돌다 | 장면 1 |
-| 15 | à part | B2 | 방백으로 말하다 (à part) | 장면 3 |
-| 16 | n'ayez pas peur | B1 | 두려워하지 마세요 | 장면 10 |
+| 14 | décanter | B2 | (와인을) 디캔팅하다 | 장면 7 |
+| 15 | n'ayez pas peur | B1 | 두려워하지 마세요 | 장면 10 |
 
 ---
 
@@ -371,7 +376,7 @@
 
 *(클레망은 검은 포장지에 싼 와인을 들고 걸어서 도착해 마차 출입문 앞에 선다.)*
 
-**Clément** : 27번지. 5분 일러. 이 구역을 한 바퀴 돌고 오자.
+*(27번지. 5분 일러서 그는 이 구역을 한 바퀴 돈다.)*
 
 *(그는 담을 따라 걸으며 눈에 띄지 않는 카메라 두 대와 시동이 꺼진 채 주차된 어두운 차를 확인한다.)*
 
@@ -383,7 +388,7 @@
 
 **Clément** : 쥘리앵 마르샬입니다. 마르샹 씨께서 초대해 주셨습니다.
 
-**Une voix** : 들어오세요. 안뜰을 지나서 왼쪽 문입니다.
+**Une voix** : 들어오세요. 대문을 지나 안뜰을 가로질러 왼쪽 문입니다.
 
 *(철문이 가볍게 윙 소리를 내며 열린다. 클레망은 포석이 깔린 안뜰을 건넌다.)*
 
@@ -398,6 +403,10 @@
 **Le majordome** : 다른 손님들은 이미 도착하셨습니다. 마지막이시지만 늦으신 건 아닙니다.
 
 **Clément** : 누구도 기다리게 하지 않았기를 바랍니다.
+
+**Le majordome** : 주인께서는 지각을 싫어하시지만 변명은 더 싫어하십니다.
+
+**Clément** : 그럼 변명은 하지 않겠습니다.
 
 ### 장면 2. Le salon — 응접실, 저녁 8시 05분
 
@@ -455,7 +464,9 @@
 
 *(주인의 목소리는 낮고 약간 코맹맹이이며, 본인도 어쩌지 못하는 굴리는 r 발음이 있다.)*
 
-**Clément** : (방백) 이 목소리. 예전보다 낮아졌지만 r 발음은 그대로야. 실례합니다, 마르샹 선생님. 억양이 있으신가요? 어디 말씨인지 짚이지 않네요.
+*(이 목소리. 예전보다 낮아졌지만 r 발음은 그대로야.)*
+
+**Clément** : 실례합니다, 마르샹 선생님. 억양이 있으신가요? 어디 말씨인지 짚이지 않네요.
 
 **Étienne** : 리옹, 제네바, 다카르에서 살았죠. 자음들이 가는 길에 흩어졌습니다.
 
@@ -483,7 +494,7 @@
 
 **Maître Vidal** : 요즘엔 드문 장점이죠.
 
-**Clément** : 쥘리앵 마르샬. 같은 식탁에 "마르샹"과 "마르샬"이 앉아 있네요.
+**Clément** : 같은 식탁에 "마르샹"과 "마르샬"이 앉아 있다는 걸 알겠네요.
 
 **Étienne** : 재미있는 우연입니다. 기쁘군요. 우연은 좀처럼 공짜가 아니거든요.
 
@@ -529,7 +540,7 @@
 
 *(나선이 접시 위에서 작은 계단처럼 감긴다. 클레망은 이 장면을 어딘가의 구내식당에서 본 적이 있다.)*
 
-*((방백) 구내식당, 식판들, 그리고 한 여학생을 감탄시키려고 오렌지 껍질을 돌려 벗기던 남학생.)*
+*(구내식당, 식판들, 그리고 한 여학생을 감탄시키려고 오렌지 껍질을 돌려 벗기던 남학생.)*
 
 **Clément** : 그건 어디서 배우셨어요? 구내식당에서요?
 
@@ -543,7 +554,7 @@
 
 **Étienne** : 걷는 사람이군요. 구두를 보면 알아요. 살아 있는 구두입니다.
 
-**Clément** : 오늘 오후 정성껏 닦았어요. 선생님이 구두를 본다고 들었습니다.
+**Clément** : 오늘 아침 정성껏 닦았어요. 선생님이 구두를 본다고 들었습니다.
 
 **Étienne** : 정보를 들으셨군요. 화랑에서 제 이야기가 오가다니 영광입니다.
 
@@ -589,7 +600,7 @@
 
 **Étienne** : 그것을 요구하지 않는 품위가 있으시죠. 제 운전기사가 모셔다 드릴 겁니다.
 
-**Madame Bréval** : 마르샬 씨, 언제 화랑으로 한번 찾아와요. 사러 오라는 게 아니라 수다 떨러요.
+**Madame Bréval** : 마르샬 씨, 언제 저희 집에 한번 찾아와요. 사러 오라는 게 아니라 수다 떨러요.
 
 **Clément** : 기꺼이요, 부인. 곧 뵙겠습니다.
 
@@ -619,7 +630,7 @@
 
 **Clément** : 차라리 물 한 잔 부탁드립니다. 목이 좀 마르네요.
 
-*(그는 가볍게 두 번 기침한다. 집사는 눈도 깜박하지 않는다.)*
+*(집사는 군말 없이 고개를 숙인다.)*
 
 **Le majordome** : 곧 가져오겠습니다. 마르샹 선생님께서 서재에서 기다리십니다.
 
@@ -677,13 +688,13 @@
 
 **Clément** : 선생님, 짐작이 갑니다. 그래도 직접 말씀해 주시길 바랍니다.
 
-**Étienne** : 그럼 사진을 잘 보시고, 제 오른쪽에 누가 있는지 말씀해 보세요.
+**Étienne** : 그럼 사진을 잘 보세요. 두 번째 줄에 누가 보입니까?
 
 **Clément** : 마른 소년이 비뚤어진 미소를 짓고 있습니다. 오렌지를 들고 있네요.
 
-**Étienne** : 제 왼쪽은요?
+**Étienne** : 그 오른쪽은요?
 
-**Clément** : 진실을 남길까 두려운 듯 렌즈를 쳐다보는 소년이네요.
+**Clément** : 렌즈가 자기 진실을 읽을까 두려운 듯 다른 곳을 보는 소년이네요.
 
 **Étienne** : 아는 사람입니까?
 

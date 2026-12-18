@@ -104,7 +104,7 @@
 
 **Aubry** : Morisse disait beaucoup de choses. Certaines étaient même exactes.
 
-**Clément** : Vous ne l'aimez pas beaucoup, ce soir.
+**Clément** : Vous ne l'aimez pas beaucoup, ce matin.
 
 **Aubry** : Je ne parlais pas de lui. Allez, la réunion de service est à neuf heures.
 
@@ -120,7 +120,7 @@
 
 **Roy** : Quatre mille pièces numérisées, dont un millier encore sans index.
 
-**Garnier** : L'indexation, c'est mon affaire. Je peux la boucler d'ici à la fin du mois.
+**Garnier** : L'indexation, c'est mon affaire. Je peux la boucler d'ici la fin du mois.
 
 **Aubry** : Parfait, Antoine. Vous nous rendez un grand service.
 
@@ -222,7 +222,7 @@
 
 **Clément** : Je me demande si je mérite le compliment. Je mens à un ami.
 
-**Aubry** : Vous mentiez déjà, sans le savoir. Lui aussi. Il y a symétrie.
+**Aubry** : Il vous ment depuis des années. Vous ne faites que lui rendre la politesse. Il y a symétrie.
 
 **Clément** : Vous avez réponse à tout, madame.
 
@@ -348,7 +348,7 @@
 | 10 | change de canal | B2 | 경로를 바꾸다 | 장면 3 |
 | 11 | perdons le fil | B2 | 실마리를 잃다 | 장면 3 |
 | 12 | d'irréparable | C1 | 돌이킬 수 없는 (rien d'irréparable) | 장면 9 |
-| 13 | la réunion de service | B2 | 부서 회의 | 장면 3 |
+| 13 | la réunion de service | B1 | 부서 회의 | 장면 3 |
 | 14 | la boucler | B2 | (일을) 마무리하다 | 장면 4 |
 | 15 | la séance se poursuit | B2 | 회의를 계속합니다 | 장면 4 |
 | 16 | Je ne dirais pas cela. | B2 | 그렇게까지는 말하지 않겠습니다 (완곡한 부정) | 장면 6 |
@@ -451,7 +451,7 @@
 
 **Aubry** : 모리스는 말을 많이 했죠. 개중에는 맞는 것도 있었고요.
 
-**Clément** : 오늘은 그분을 별로 좋아하지 않으시는 것 같군요.
+**Clément** : 오늘 아침은 그분을 별로 좋아하지 않으시는 것 같군요.
 
 **Aubry** : 그분 얘기를 한 게 아닙니다. 자, 부서 회의가 아홉 시입니다.
 
@@ -569,7 +569,7 @@
 
 **Clément** : 그 칭찬을 들을 자격이 있는지 모르겠습니다. 친구에게 거짓말을 하고 있어요.
 
-**Aubry** : 당신은 이미 모르는 채 거짓을 말하고 있었어요. 그도 마찬가지고요. 대칭인 셈이죠.
+**Aubry** : 그는 수년간 당신에게 거짓말을 해 왔어요. 당신은 답례하는 것뿐입니다. 대칭인 셈이죠.
 
 **Clément** : 모든 것에 답을 가지고 계시는군요, 국장님.
 

@@ -6,7 +6,7 @@
 | 첩보 기술 | 이체 추적 |
 | 일상 장면 | 은행 방문 |
 | 난이도 | B1~B2 (금융 어휘 포함) |
-| 분량 | 대사 130턴 · 장면 10개 · 핵심 표현 16개 |
+| 분량 | 대사 132턴 · 장면 10개 · 핵심 표현 16개 |
 
 > 경매 이튿날, 120만 유로의 낙찰 대금이 어디로 흘러가는지 쫓는다. 갤러리 일로 은행에 간 클레망은 창구 직원의 말에서 이체의 형식을 배운다. 대금은 경매사의 정산 계좌를 거쳐 무명 화가의 회사로, 다시 컨설팅 비용이라는 이름으로 Sablier의 모회사 쪽으로 돌아간다. 돈은 한 바퀴를 돌아 처음 자리로 온다.
 
@@ -44,7 +44,7 @@
 
 ### 장면 2. Une course à la banque — 대표실, 이어서
 
-**Odile** : Je dois déposer un chèque et signer un document pour la commission de la vente de mardi.
+**Odile** : Je dois déposer un chèque et signer un document pour la commission de la vente d'hier.
 
 **Clément** : Je peux m'en charger si vous me donnez une procuration.
 
@@ -76,7 +76,7 @@
 
 **La conseillère** : Bonjour, madame Hanin. Et voici le nouveau collaborateur dont vous m'avez parlé ?
 
-**Odile** : Julien Marchal. Il est avec moi depuis un mois. Il observe.
+**Odile** : Julien Marchal. Il est avec moi depuis deux mois. Il observe.
 
 **La conseillère** : Enchantée, monsieur Marchal. Installez-vous, je vous en prie.
 
@@ -120,7 +120,7 @@
 
 **Clément** : Et les virements internationaux ?
 
-**La conseillère** : Là, on regarde le code BIC et l'IBAN. Les trois premières lettres de l'IBAN disent le pays.
+**La conseillère** : Là, on regarde le code BIC et l'IBAN. Les deux premières lettres de l'IBAN disent le pays.
 
 **Clément** : Quand une somme passe par plusieurs pays, comment suit-on son chemin ?
 
@@ -144,7 +144,7 @@
 
 *(Il ouvre la pochette bleue, feuillette discrètement la liasse de pièces et s'arrête sur une page.)*
 
-*(Le décompte de la vente de mardi. Prix d'adjudication, frais acheteur, frais vendeur...)*
+*(Le décompte de la vente d'hier. Prix d'adjudication, frais acheteur, frais vendeur...)*
 
 *(Lot quarante-sept. Un million deux cent mille euros, plus vingt-cinq pour cent de frais acheteur.)*
 
@@ -174,7 +174,7 @@
 
 **Odile** : Vous avez lu quelque chose dans le décompte, n'est-ce pas ?
 
-**Clément** : Un million deux cent mille euros pour un tableau sans historique. Cela donne le vertige.
+**Clément** : Un million deux cent mille euros, plus les frais acheteur, pour un tableau sans historique. Cela donne le vertige.
 
 **Odile** : Vous ne vous demandez pas où va l'argent du vendeur ?
 
@@ -206,7 +206,7 @@
 
 **Delmas** : Allô ? Qui est à l'appareil ?
 
-**Clément** : Le client du moelleux au chocolat. Vous avez cinq minutes ?
+**Clément** : Le client du waterzooi. Vous avez cinq minutes ?
 
 **Delmas** : Pour vous, j'en ai dix. Qu'est-ce qu'il vous faut ?
 
@@ -234,11 +234,11 @@
 
 **Clément** : Qui l'a signé ?
 
-**Aubry** : Un certain monsieur Dufresne, résident luxembourgeois. Passeport français, adresse de domiciliation.
+**Aubry** : Un certain monsieur Dufresne, résident luxembourgeois. Passeport français, adresse chez une société de domiciliation.
 
-**Clément** : Dufresne, comme la société de domiciliation ?
+**Clément** : Dufresne... Un nom qu'on oublie aussitôt. On dirait qu'il a été choisi pour ça.
 
-**Aubry** : Vous allez vite. Oui, c'est un nom qui revient dans quarante dossiers.
+**Aubry** : Vous avez l'œil. Il revient dans quarante dossiers.
 
 **Clément** : Un homme qui signe pour tout le monde et que personne ne connaît.
 
@@ -246,7 +246,7 @@
 
 **Clément** : Dites-moi où va le million trente mille euros du vendeur.
 
-**Aubry** : Sur le compte de l'Atelier Veyrac, comme vous l'avez deviné. Puis sept cent mille euros ressortent, dans les quarante-huit heures.
+**Aubry** : Sur le compte de l'Atelier Veyrac, comme vous l'avez deviné, déduction faite des frais. Puis sept cent mille euros ressortent, dans les quarante-huit heures.
 
 **Clément** : Vers qui ?
 
@@ -256,7 +256,7 @@
 
 **Aubry** : Moins la part de la maison de ventes, de la galerie, et de ceux qui ferment les yeux.
 
-**Clément** : Autrement dit, personne n'a rien perdu, et un tableau a servi de laveuse.
+**Clément** : Autrement dit, personne n'a rien perdu, et un tableau a servi de machine à laver.
 
 ### 장면 9. Ce que cela finance — 안전가옥, 이어서
 
@@ -278,9 +278,13 @@
 
 **Clément** : Alors disons que l'argent d'une vente de tableau finance une armée privée.
 
-**Aubry** : Disons-le comme un historien, dans trente ans. En attendant, vous continuez à accrocher des cadres. Gardez en tête que Julien Marchal ne sait pas lire un virement. Il apprend.
+**Aubry** : Disons-le comme un historien, dans trente ans. En attendant, vous continuez à accrocher des cadres.
 
-**Clément** : Un élève appliqué, mais discret. Je dois aussi vérifier que le contrat est réellement exécuté là-bas.
+**Clément** : Julien Marchal ne sait pas lire un virement, je m'en souviens. Il apprend, c'est tout.
+
+**Aubry** : Un élève appliqué, mais discret.
+
+**Clément** : Je dois aussi vérifier que le contrat est réellement exécuté là-bas.
 
 **Aubry** : C'est pour cela que je vous prépare Bamako. Pas sur place. Par écrit.
 
@@ -329,8 +333,8 @@
 | 5 | libellé | B2 | 이체 적요, 명목 | 장면 4 |
 | 6 | code BIC | B2 | 은행 식별 코드 | 장면 4 |
 | 7 | IBAN | B1 | 국제 은행 계좌 번호 | 장면 4 |
-| 8 | frais acheteur | B2 | 구매자 수수료 | 장면 5 |
-| 9 | déduction faite des frais | C1 | 비용을 공제한 후 | 장면 5 |
+| 8 | frais acheteur | B2 | 구매자 수수료 | 장면 6 |
+| 9 | déduction faite des frais | C1 | 비용을 공제한 후 | 장면 8 |
 | 10 | société de domiciliation | C1 | 주소지 제공(명목상 본점) 회사 | 장면 8 |
 | 11 | honoraires de conseil | B2 | 자문 수수료 | 장면 8 |
 | 12 | avance sur prestation | C1 | 용역 선급금 | 장면 9 |
@@ -373,7 +377,7 @@
 
 ### 장면 2. Une course à la banque — 대표실, 이어서
 
-**Odile** : 화요일 판매 수수료 때문에 수표를 입금하고 서류에 서명해야 해요.
+**Odile** : 어제 경매 수수료 때문에 수표를 입금하고 서류에 서명해야 해요.
 
 **Clément** : 위임장을 주시면 제가 처리할 수 있습니다.
 
@@ -405,7 +409,7 @@
 
 **La conseillère** : 안녕하세요, 아냉 대표님. 말씀하신 신입 직원이 이분인가요?
 
-**Odile** : 쥘리앵 마르샬이에요. 한 달째 저와 일하고 있고, 관찰 중입니다.
+**Odile** : 쥘리앵 마르샬이에요. 두 달째 저와 일하고 있고, 관찰 중입니다.
 
 **La conseillère** : 반갑습니다, 마르샬 씨. 앉으세요.
 
@@ -473,7 +477,7 @@
 
 *(그는 파란 서류철을 열어 서류 묶음을 조용히 넘기다 한 페이지에서 멈춘다.)*
 
-*(화요일 판매 정산서. 낙찰가, 구매자 수수료, 판매자 수수료...)*
+*(어제 경매 정산서. 낙찰가, 구매자 수수료, 판매자 수수료...)*
 
 *(47번 로트. 120만 유로에 구매자 수수료 25퍼센트가 더해진다.)*
 
@@ -503,7 +507,7 @@
 
 **Odile** : 정산서에서 뭔가 읽으셨죠?
 
-**Clément** : 이력도 없는 그림 한 점에 120만 유로. 현기증이 나더군요.
+**Clément** : 이력도 없는 그림 한 점에 120만 유로, 거기에 구매자 수수료까지. 현기증이 나더군요.
 
 **Odile** : 판매자의 돈이 어디로 가는지는 궁금하지 않나요?
 
@@ -535,7 +539,7 @@
 
 **Delmas** : 여보세요? 누구십니까?
 
-**Clément** : 초콜릿 무스케이크 손님입니다. 5분 괜찮으세요?
+**Clément** : 와테르조이 손님입니다. 5분 괜찮으세요?
 
 **Delmas** : 당신이라면 10분도 됩니다. 뭐가 필요하십니까?
 
@@ -563,11 +567,11 @@
 
 **Clément** : 누가 서명했습니까?
 
-**Aubry** : 뒤프렌이라는 룩셈부르크 거주자입니다. 프랑스 여권에 거점 주소를 썼고요.
+**Aubry** : 뒤프렌이라는 룩셈부르크 거주자입니다. 프랑스 여권에, 주소는 주소지 제공 회사로 되어 있고요.
 
-**Clément** : 뒤프렌이면 그 거점 제공 회사와 같은 이름이죠?
+**Clément** : 뒤프렌이라... 듣자마자 잊어버릴 이름이네요. 그러려고 고른 것 같습니다.
 
-**Aubry** : 빠르시군요. 맞아요, 마흔 개 서류에 반복되는 이름입니다.
+**Aubry** : 눈이 좋군요. 마흔 개 서류에 반복되는 이름입니다.
 
 **Clément** : 모두를 대신해 서명하지만 아무도 모르는 사람이군요.
 
@@ -575,7 +579,7 @@
 
 **Clément** : 판매자의 103만 유로가 어디로 가는지 말해 주세요.
 
-**Aubry** : 짐작하신 대로 아틀리에 베이락 계좌로 들어갑니다. 그리고 48시간 안에 70만 유로가 나갑니다.
+**Aubry** : 짐작하신 대로, 수수료를 공제하고 아틀리에 베이락 계좌로 들어갑니다. 그리고 48시간 안에 70만 유로가 나갑니다.
 
 **Clément** : 누구에게요?
 
@@ -607,9 +611,13 @@
 
 **Clément** : 그럼 그림 경매에서 나온 돈이 사설 군대의 자금이 된다고만 해 두죠.
 
-**Aubry** : 30년 뒤의 역사가처럼 말해 두죠. 그때까지 당신은 계속 액자를 거세요. 쥘리앵 마르샬은 이체 내역을 읽을 줄 모른다는 점을 기억하세요. 그는 배우는 중입니다.
+**Aubry** : 30년 뒤의 역사가처럼 말해 두죠. 그때까지 당신은 계속 액자를 거세요.
 
-**Clément** : 성실하지만 조용한 학생이죠. 계약이 그곳에서 실제로 이행되는지도 확인해야 합니다.
+**Clément** : 쥘리앵 마르샬은 이체 내역을 읽을 줄 모르죠, 기억하고 있습니다. 배우는 중일 뿐이에요.
+
+**Aubry** : 성실하지만 조용한 학생이죠.
+
+**Clément** : 계약이 그곳에서 실제로 이행되는지도 확인해야 합니다.
 
 **Aubry** : 그래서 바마코를 준비하고 있어요. 현지가 아니라 서면으로요.
 

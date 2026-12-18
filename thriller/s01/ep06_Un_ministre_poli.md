@@ -164,7 +164,7 @@
 
 **Le directeur** : Il y a toujours des exceptions. C'est ce qui rend la loi intéressante.
 
-**Clément** : Un contrat de vingt-quatre articles, par exemple, signé il y a cinq ans.
+**Clément** : Un contrat de vingt-quatre pages, par exemple, signé il y a cinq ans.
 
 *(Clément se tait. Le directeur remue son thé lentement : un silence de quelques secondes.)*
 
@@ -304,7 +304,7 @@
 
 **Clément** : Allô ? Cabinet Delmas Conseil ? Je voudrais parler à la secrétaire.
 
-**Garnier** : Cabinet Delmas, bonsoir. C'est elle à l'appareil.
+**Garnier** : Cabinet Delmas, bonsoir. Je suis de permanence ce soir, je vous écoute.
 
 **Clément** : Loïc Maurel. Je suis à Niamey, tout se passe bien.
 
@@ -324,7 +324,7 @@
 
 **Clément** : Merci. Bonne soirée.
 
-*(Clément raccroche. La phrase du directeur est maintenant à Paris, pensée, dite, et effacée de l'air.)*
+*(Clément raccroche. La phrase du directeur n'a pas passé le téléphone : elle reste dans sa mémoire, dite, puis effacée de l'air.)*
 
 ---
 
@@ -333,7 +333,7 @@
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
 | 1 | faire semblant de | B1 | ~하는 척하다 | 장면 1 |
-| 2 | marchander | B1 | 흥정하다 | 장면 2 |
+| 2 | Vous êtes dur en affaires | B1 | 장사에 독하시군요 | 장면 2 |
 | 3 | dernier prix | A2 | 마지막 가격 | 장면 2 |
 | 4 | Je vous en donne huit mille | B1 | 8천에 사겠습니다 (제안 구문) | 장면 2 |
 | 5 | remplir une fiche | A2 | 카드(양식)를 작성하다 | 장면 3 |
@@ -505,7 +505,7 @@
 
 **Le directeur** : 예외는 늘 있지요. 그래서 법이 흥미로운 겁니다.
 
-**Clément** : 가령 24개 조항으로 된, 5년 전에 서명된 계약이라면요.
+**Clément** : 가령 24쪽짜리, 5년 전에 서명된 계약이라면요.
 
 *(클레망은 입을 다문다. 국장은 찻잔을 천천히 젓는다. 몇 초의 침묵이 흐른다.)*
 
@@ -645,7 +645,7 @@
 
 **Clément** : 여보세요? 델마 컨설팅이죠? 비서분과 통화하고 싶습니다.
 
-**Garnier** : 델마 사무소입니다, 안녕하세요. 제가 담당입니다.
+**Garnier** : 델마 사무소입니다, 안녕하세요. 오늘 밤 당직입니다, 말씀하세요.
 
 **Clément** : 로이크 모렐입니다. 니아메에 있고, 모든 게 순조롭습니다.
 
@@ -665,4 +665,4 @@
 
 **Clément** : 감사합니다. 좋은 저녁 보내세요.
 
-*(클레망은 전화를 끊는다. 국장의 그 문장은 이제 파리에 닿았다. 생각되고, 말해지고, 공기 속에서는 지워졌다.)*
+*(클레망은 전화를 끊는다. 국장의 그 문장은 전화로 넘어가지 않았다. 말해진 뒤 공기 속에서는 지워지고, 그의 기억에만 남는다.)*

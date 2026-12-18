@@ -230,11 +230,11 @@
 
 **Clément** : Comment voulez-vous procéder pour me la remettre ?
 
-**Vaillant** : Elle est dans ce sac en tissu, sous mon journal.
+**Vaillant** : Elle est dans une enveloppe brune, glissée dans mon journal.
 
 **Clément** : Le plus simple est d'échanger nos journaux, comme si on se les prêtait.
 
-**Vaillant** : Une idée de professionnel. J'ai glissé une enveloppe brune dans le journal.
+**Vaillant** : Une idée de professionnel. Personne ne remarque deux journaux qui changent de main.
 
 **Clément** : Très bien. J'ai mon journal ici. Posons-les côte à côte sur la banquette.
 
@@ -296,7 +296,7 @@
 
 **Vaillant** : Il a l'air délicieux. Mangeons, on parlera d'autre chose.
 
-**Clément** : Avec plaisir. Parlez-moi plutôt de Lyon. J'y ai fait mes études.
+**Clément** : Avec plaisir. Parlez-moi plutôt de Lyon. J'y suis allé une fois pour le travail.
 
 **Vaillant** : Lyon est une belle ville. Ma fille dit que le Rhône est plus joli que la Seine.
 
@@ -325,7 +325,7 @@
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
 | 1 | être de retour | A2 | 돌아와 있다 ("Je serai de retour à quinze heures") | 장면 2 |
-| 2 | savoir par cœur | A2 | 외우고 있다 | 장면 2 |
+| 2 | connaître par cœur | A2 | 외우고 있다 | 장면 2 |
 | 3 | mieux vaut + 동사원형 | B1 | ~하는 편이 낫다 | 장면 2 |
 | 4 | sous quarante-huit heures | B1 | 48시간 이내에 (기한) | 장면 2 |
 | 5 | à tout à l'heure | A2 | 이따 봐 | 장면 2 |
@@ -563,11 +563,11 @@
 
 **Clément** : 어떻게 건네주시겠습니까?
 
-**Vaillant** : 이 천 가방 안, 제 신문 밑에 있습니다.
+**Vaillant** : 갈색 봉투에 담아 제 신문 안에 끼워 놨습니다.
 
 **Clément** : 가장 간단한 건 신문을 서로 바꾸는 겁니다, 빌려주는 것처럼요.
 
-**Vaillant** : 전문가다운 생각이네요. 신문 안에 갈색 봉투를 끼워 놨습니다.
+**Vaillant** : 전문가다운 생각이네요. 신문 두 부가 오가는 건 아무도 눈여겨보지 않죠.
 
 **Clément** : 좋습니다. 제 신문은 여기 있어요. 의자 위에 나란히 놓읍시다.
 
@@ -629,7 +629,7 @@
 
 **Vaillant** : 맛있어 보이네요. 먹읍시다, 다른 얘기를 하죠.
 
-**Clément** : 기꺼이요. 리옹 이야기를 해 주세요. 거기서 공부했거든요.
+**Clément** : 기꺼이요. 리옹 이야기를 해 주세요. 일로 한 번 가 봤거든요.
 
 **Vaillant** : 리옹은 아름다운 도시예요. 딸은 론강이 센강보다 예쁘다고 하죠.
 

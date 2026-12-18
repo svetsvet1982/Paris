@@ -6,7 +6,7 @@
 | 첩보 기술 | 포섭 대화의 초반 (라포 형성) |
 | 일상 장면 | 카페 |
 | 난이도 | A2~B1 |
-| 분량 | 대사 137턴 · 장면 10개 · 핵심 표현 16개 |
+| 분량 | 대사 135턴 · 장면 10개 · 핵심 표현 16개 |
 
 > 클레망은 칩 설계자 나디아 페랑과 처음 만나 아무것도 요구하지 않고 그녀의 연구 이야기를 들어 준다. 퇴근 후 카페에서 산과 가족 이야기가 오가지만, 연구비와 급여 이야기가 나오자 그녀의 말이 느려진다. 클레망은 그 느림을 기록하되 밀어붙이지 않는다.
 
@@ -146,7 +146,7 @@
 
 *(Dans le couloir, Clément s'arrête devant la fenêtre et rédige une note dans sa tête.)*
 
-**Clément** : Elle m'a donné un horaire. C'est elle qui a fait le premier pas.
+*(Elle lui a donné un horaire : elle a fait le premier pas.)*
 
 *(Règle numéro un du premier contact : ne rien demander.)*
 
@@ -156,7 +156,7 @@
 
 **Camille Roche** : Alors, cette rencontre ? Elle ne vous a pas mangé ?
 
-**Clément** : Pas du tout. Elle est brillante et plutôt chaleureuse.
+**Clément** : Pas du tout. Elle est brillante, et c'est elle qui a fait le premier pas : elle m'a donné un horaire.
 
 **Camille Roche** : Chaleureuse ? Vous parlez de la même Nadia ?
 
@@ -310,11 +310,9 @@
 
 *(Clément s'assoit au bord du lit. Il n'écrit rien tout de suite. Il repasse la soirée dans sa tête.)*
 
-**Clément** : Elle a ralenti trois fois. Quand j'ai parlé du salaire, de la fondation, du téléphone.
+*(Elle a ralenti trois fois : au salaire, à la fondation, au téléphone.)*
 
 *(Trois fois, le même mot dans la bouche : « argent ». Sans qu'elle le dise.)*
-
-*(Il se répète : elle a ralenti trois fois, et chaque fois pour la même raison.)*
 
 *(Il ouvre son carnet et écrit seulement : « Ne rien presser. Elle viendra. »)*
 
@@ -363,7 +361,7 @@
 | 13 | sourire en parlant d'argent | B2 | 돈 이야기를 하며 웃다 | 장면 9 |
 | 14 | Je n'ai jamais vu ça sous cet angle | B2 | 그런 각도로 본 적이 없다 | 장면 7 |
 | 15 | être pressé | A2 | 서두르다 | 장면 10 |
-| 16 | on hérite des silences | C1 | 침묵은 물려받는다 | 장면 7 |
+| 16 | on hérite des silences | B2 | 침묵은 물려받는다 | 장면 7 |
 
 ---
 
@@ -501,7 +499,7 @@
 
 *(복도에서 클레망은 창가에 멈춰 서서 머릿속으로 메모를 쓴다.)*
 
-**Clément** : 그녀가 시간을 알려 줬다. 첫걸음은 그녀가 뗐다.
+*(그녀가 시간을 알려 줬다. 첫걸음은 그녀가 뗐다.)*
 
 *(첫 접촉의 첫 번째 규칙, 아무것도 요구하지 않는다.)*
 
@@ -511,7 +509,7 @@
 
 **Camille Roche** : 그래, 만남은 어땠어요? 잡아먹지는 않던가요?
 
-**Clément** : 전혀요. 뛰어나고 꽤 따뜻한 분입니다.
+**Clément** : 전혀요. 뛰어난 분이고, 먼저 다가와 주셨습니다. 시간까지 알려 줬어요.
 
 **Camille Roche** : 따뜻하다고요? 같은 나디아 얘기 맞아요?
 
@@ -665,11 +663,9 @@
 
 *(클레망은 침대 가장자리에 앉는다. 곧바로 아무것도 적지 않고 저녁을 머릿속으로 되짚는다.)*
 
-**Clément** : 그녀는 세 번 느려졌다. 급여를 말할 때, 재단을 말할 때, 전화를 말할 때.
+*(그녀는 세 번 느려졌다. 급여, 재단, 전화 이야기에서.)*
 
 *(세 번, 입 속에 같은 단어가 있었다. "돈." 그녀가 말하지 않은 채로.)*
-
-*(그는 되뇐다. 그녀는 세 번 느려졌고 매번 같은 이유 때문이었다.)*
 
 *(그는 수첩을 열고 이렇게만 적는다. "서두르지 말 것. 그녀가 올 것이다.")*
 

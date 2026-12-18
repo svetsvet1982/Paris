@@ -84,7 +84,7 @@
 
 **Odette** : Ne rien déplacer ? Pourquoi ?
 
-**Clément** : Il y a peut-être des papiers de l'ambassade. Ils sont délicats, ils doivent être classés correctement.
+**Clément** : Il y a peut-être des papiers de l'ambassade. Ils sont confidentiels et doivent être classés correctement.
 
 **Odette** : Je comprends. Ma fille voulait ranger sa chambre, mais je lui dirai d'attendre.
 
@@ -94,9 +94,9 @@
 
 **Clément** : Je le fais par précaution, c'est tout. Les administrations sont curieuses après un décès.
 
-**Odette** : Je comprends. Vous voulez voir son bureau ?
+**Odette** : Très bien. Vous voulez voir son bureau ?
 
-**Clément** : Oui, si vous permettez. Puis-je regarder le bureau depuis la porte ? Je ne toucherai à rien.
+**Clément** : Oui, mais depuis la porte seulement. Je ne toucherai à rien.
 
 **Odette** : Allez-y. La clef est dans la serrure.
 
@@ -108,7 +108,7 @@
 
 ### 장면 4. La boîte à chaussures — 침실 옷장 앞
 
-**Odette** : Vous cherchiez quelque chose en particulier ?
+**Odette** : Il y a autre chose que vous vouliez voir, monsieur ?
 
 **Clément** : Votre mari m'a parlé d'une boîte à chaussures, au fond d'un placard.
 
@@ -128,7 +128,7 @@
 
 **Odette** : Non, monsieur. Lucien gardait ses papiers au bureau, ou à l'ambassade.
 
-**Clément** : Je note que la boîte est vide de papiers. Je la remets exactement comme elle était.
+**Clément** : Je constate qu'il n'y a aucun papier dans cette boîte. Je la remets exactement comme elle était.
 
 **Odette** : Pourquoi cette précision ?
 
@@ -142,7 +142,7 @@
 
 **Aubry** : Asseyez-vous, Clément. Je suis désolée pour monsieur Vaillant.
 
-**Clément** : Merci, madame. Je vous remets mon rapport oral, puis écrit demain matin.
+**Clément** : Merci, madame. Je vous fais mon rapport oral, puis je remettrai l'écrit demain matin.
 
 **Aubry** : Je vous écoute. Commencez par les faits.
 
@@ -152,13 +152,13 @@
 
 **Clément** : Le médecin de garde et sa veuve. Certificat de décès signé ce matin.
 
-**Aubry** : Deuxièmement ?
+**Aubry** : Pas d'autopsie, j'imagine ?
 
-**Clément** : Il n'y aura pas d'autopsie. Le dossier médical montrait une maladie du cœur connue.
+**Clément** : Non. Le dossier médical montrait une maladie du cœur connue.
 
-**Aubry** : Et troisièmement ?
+**Aubry** : Rien d'inhabituel ?
 
-**Clément** : Un visiteur inconnu est venu à l'hôpital l'avant-veille. Sa veuve ne connaît pas son nom.
+**Clément** : Un visiteur inconnu est venu à l'hôpital dimanche après-midi. Sa veuve ne connaît pas son nom.
 
 **Aubry** : Ce sont les faits. Maintenant, vos conclusions.
 
@@ -194,15 +194,15 @@
 
 **Clément** : Oui. Le médecin a été très clair.
 
-**Garnier** : Et la copie ? Tu l'as déposée où, finalement ?
+**Garnier** : Et la copie ? Tu ne l'as pas gardée dans ton bureau, finalement ?
 
-**Clément** : Dans la salle des dépôts sécurisés, tiroir numéro sept. Pourquoi ?
+**Clément** : Non, avant Niamey je l'ai transférée à la salle des dépôts sécurisés, tiroir numéro sept. Pourquoi ?
 
 **Garnier** : Pour rien. Je pensais que tu aurais voulu la garder sur toi.
 
-**Clément** : Non. Un document ne protège jamais mieux qu'un tiroir fermé à clef.
+**Clément** : Non. Un document n'est jamais mieux protégé que dans un tiroir fermé à clef.
 
-**Garnier** : Tu as raison. Va te reposer, tu as une tête fatiguée.
+**Garnier** : Tu as raison. Va te reposer, tu as l'air fatigué.
 
 ### 장면 7. La salle des dépôts — 지하 보관실, 저녁 7시
 
@@ -244,7 +244,7 @@
 
 **Odette** : Merci d'être venu, monsieur Laporte. Je vous présente ma fille, Claire.
 
-**Claire** : Bonjour, monsieur. Ma mère m'a dit que vous l'avez beaucoup aidée.
+**Claire** : Bonjour, monsieur. Ma mère m'a dit que vous l'aviez beaucoup aidée.
 
 **Clément** : Je n'ai fait que ce qui était normal. Mes pensées sont avec vous deux.
 
@@ -276,7 +276,7 @@
 
 **Claire** : Je ne sais pas. Maman pense que c'est l'ancien ambassadeur.
 
-**Rochefort** : Mademoiselle, je vous présente mes plus sincères condoléances.
+**Rochefort** : Madame, je vous présente mes plus sincères condoléances.
 
 *(Rochefort est apparu derrière eux, vêtu d'un manteau noir, très droit.)*
 
@@ -335,7 +335,7 @@
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
 | 1 | Je vous présente mes condoléances | B1 | 조의를 표합니다 | 장면 2·8 |
-| 2 | mort naturelle / cause naturelle | B1 | 자연사 / 자연적인 원인 | 장면 2·5 |
+| 2 | mort naturelle / cause naturelle | B1 | 자연사 / 자연적인 원인 | 장면 2·6 |
 | 3 | un certificat de décès | B1 | 사망 진단서 | 장면 2 |
 | 4 | les démarches | B1 | (행정) 절차 | 장면 2 |
 | 5 | Excusez le désordre | A2 | 어수선해서 죄송합니다 | 장면 3 |
@@ -426,7 +426,7 @@
 
 **Odette** : 아무것도 옮기지 말라고요? 왜요?
 
-**Clément** : 대사관 서류가 있을지도 모릅니다. 민감해서 제대로 분류되어야 합니다.
+**Clément** : 대사관 서류가 있을지도 모릅니다. 기밀이라 제대로 분류되어야 합니다.
 
 **Odette** : 알겠어요. 딸이 방을 정리하고 싶어 했지만 기다리라고 할게요.
 
@@ -436,9 +436,9 @@
 
 **Clément** : 예방 차원에서 하는 것뿐입니다. 사망 뒤에는 행정 기관들이 호기심을 보이니까요.
 
-**Odette** : 알겠어요. 남편 서재를 보시겠어요?
+**Odette** : 그래요. 남편 서재를 보시겠어요?
 
-**Clément** : 문가에서 서재를 좀 봐도 될까요? 아무것도 만지지 않겠습니다.
+**Clément** : 네, 하지만 문가에서만요. 아무것도 만지지 않겠습니다.
 
 **Odette** : 보세요. 열쇠는 자물쇠에 꽂혀 있어요.
 
@@ -450,7 +450,7 @@
 
 ### 장면 4. La boîte à chaussures — 침실 옷장 앞
 
-**Odette** : 특별히 찾으시는 게 있었나요?
+**Odette** : 달리 보고 싶으신 게 있었나요?
 
 **Clément** : 남편분이 옷장 깊숙한 곳의 신발 상자 이야기를 했습니다.
 
@@ -470,7 +470,7 @@
 
 **Odette** : 없어요. 뤼시앵은 서류를 서재나 대사관에 두었어요.
 
-**Clément** : 서류는 들어 있지 않군요. 상자는 정확히 원래대로 돌려놓겠습니다.
+**Clément** : 서류는 하나도 없군요. 상자는 정확히 원래대로 돌려놓겠습니다.
 
 **Odette** : 왜 그렇게 정확히 하세요?
 
@@ -494,13 +494,13 @@
 
 **Clément** : 당직의와 미망인입니다. 사망 진단서는 오늘 아침 서명되었습니다.
 
-**Aubry** : 두 번째는요?
+**Aubry** : 부검은 없겠죠?
 
-**Clément** : 부검은 없습니다. 의무 기록에 이미 알려진 심장병이 있었습니다.
+**Clément** : 없습니다. 의무 기록에 이미 알려진 심장병이 있었습니다.
 
-**Aubry** : 세 번째는요?
+**Aubry** : 특이한 점은 없습니까?
 
-**Clément** : 그 이틀 전에 병원에 정체불명의 방문객이 다녀갔습니다. 미망인은 이름을 모릅니다.
+**Clément** : 일요일 오후에 병원에 정체불명의 방문객이 다녀갔습니다. 미망인은 이름을 모릅니다.
 
 **Aubry** : 사실은 그렇군요. 이제 결론을 말해 보세요.
 
@@ -536,15 +536,15 @@
 
 **Clément** : 응. 의사가 아주 분명했어.
 
-**Garnier** : 그리고 사본은? 결국 어디에 맡겼지?
+**Garnier** : 그리고 사본은? 결국 네 사무실에 두지 않았지?
 
-**Clément** : 보안 보관실, 7번 서랍. 왜?
+**Clément** : 아니, 니아메 가기 전에 보안 보관실 7번 서랍으로 옮겼어. 왜?
 
 **Garnier** : 아냐. 네가 몸에 지니고 싶어 할 줄 알았어.
 
-**Clément** : 아니. 문서는 잠긴 서랍보다 더 잘 보호받지 못해.
+**Clément** : 아니. 문서는 잠긴 서랍 안에 있을 때 가장 안전해.
 
-**Garnier** : 네 말이 맞아. 가서 쉬어, 얼굴이 피곤해 보여.
+**Garnier** : 네 말이 맞아. 가서 쉬어, 피곤해 보여.
 
 ### 장면 7. La salle des dépôts — 지하 보관실, 저녁 7시
 
@@ -618,7 +618,7 @@
 
 **Claire** : 모르겠어요. 어머니는 전직 대사님이라고 생각하세요.
 
-**Rochefort** : 아가씨, 깊이 조의를 표합니다.
+**Rochefort** : 부인, 깊이 조의를 표합니다.
 
 *(로슈포르가 그들 뒤에 나타난다. 검은 코트를 입고 허리를 곧게 편 채다.)*
 

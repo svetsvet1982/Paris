@@ -6,7 +6,7 @@
 | 첩보 기술 | 조항 비교 |
 | 일상 장면 | 번역 사무소 |
 | 난이도 | B1 |
-| 분량 | 대사 145턴 · 장면 10개 · 핵심 표현 20개 |
+| 분량 | 대사 144턴 · 장면 10개 · 핵심 표현 20개 |
 
 > 마이가를 통해 오렐리스의 채굴권 사양서를 입수한 클레망은 번역 사무소의 도움으로 영어 부록을 읽는다. 14조의 "특별 조정" 문구가 S1 계약서의 14조와 같은 표현이라는 것을 사본 없이 수첩과 가르니에의 메모로 대조해 확인한다.
 
@@ -146,9 +146,9 @@
 
 ### 장면 5. Deux textes côte à côte — 번역 사무소, 저녁 6시
 
-**La traductrice** : Vous revenez déjà, monsieur Duret ? La traduction est prête depuis cet après-midi.
+**La traductrice** : Vous revenez déjà, monsieur Duret ? Vous avez oublié quelque chose ?
 
-**Clément** : Je sais, je la prends. J'ai aussi une petite demande, entre nous.
+**Clément** : Non, j'ai une petite demande, entre nous.
 
 **La traductrice** : Je vous écoute.
 
@@ -184,7 +184,7 @@
 
 **Garnier** : Oui, dans mon bureau. Tu as une voix fatiguée.
 
-**Clément** : Un peu. J'ai besoin d'un service : te souviens-tu de la note que tu avais écrite après ma réunion avec Aubry ?
+**Clément** : Un peu. J'ai besoin d'un service : tu te souviens de la note que tu avais écrite après ma réunion avec Aubry ?
 
 **Garnier** : Celle qui disait « source privée, document non déclaré » ? Oui.
 
@@ -212,7 +212,7 @@
 
 ### 장면 7. Les trois degrés — 호텔 방, 밤 9시 (전화)
 
-**Garnier** : J'ai photographié la note et je l'ai mise au coffre. Alors, ton tableau ?
+**Garnier** : C'est fait, la note est au coffre. Alors, ton tableau ?
 
 **Clément** : Trois colonnes : l'élément comparé, le texte de Paris, le texte d'Orelys.
 
@@ -226,23 +226,21 @@
 
 **Garnier** : Le modèle voyage, mais les bénéficiaires changent.
 
-**Clément** : Exactement. Je propose trois conclusions, avec trois degrés de certitude.
+**Clément** : Exactement. Je propose trois conclusions, avec trois degrés de certitude. D'abord, même formule : presque certain.
 
-**Garnier** : Je t'écoute. Premier degré ?
+**Garnier** : Et le même rédacteur ? Tu en es sûr ?
 
-**Clément** : Même formule : presque certain.
+**Clément** : Pas sûr : probable. Selon la traductrice, la ponctuation est la même.
 
-**Garnier** : Deuxième ?
-
-**Clément** : Même rédacteur : probable.
-
-**Garnier** : Et le troisième ?
+**Garnier** : De la ponctuation ? Et le donneur d'ordre ?
 
 **Clément** : Même donneur d'ordre : possible. Rien de plus.
 
 **Garnier** : C'est prudent. Ton rapport sera lisible par un juge.
 
-**Clément** : C'est le but. Bonne nuit, Antoine.
+**Clément** : C'est le but. Je ne veux pas qu'on puisse lui reprocher un mot.
+
+**Garnier** : Dors bien, Clément. Et ne perds pas ton carnet.
 
 ### 장면 8. Un coup à la porte — 호텔 방, 밤 10시
 
@@ -252,7 +250,7 @@
 
 **Le réceptionniste** : Un jeune homme, qui a dit : « de la part de monsieur Maïga ».
 
-**Clément** : Merci. Je le prends. Vous avez un pourboire pour le jeune homme ?
+**Clément** : Merci. Je le prends. Je dois quelque chose au jeune homme ?
 
 **Le réceptionniste** : Il est parti, monsieur. Je lui ai donné cinq cents francs de ma poche.
 
@@ -262,7 +260,7 @@
 
 *(Il ouvre le paquet : une seule feuille, l'article quinze, celui qui manquait.)*
 
-*(Il traite des « tiers désignés » : trois sociétés sans adresse, dont la société sœur du Luxembourg.)*
+*(L'article porte sur les « tiers désignés » : trois sociétés sans adresse, dont la société sœur du Luxembourg.)*
 
 *(Maïga lui envoie la page sans qu'il l'ait demandée : cadeau, avertissement ou invitation ?)*
 
@@ -300,7 +298,7 @@
 
 ### 장면 10. Le rapport codé — 니아메 시내 카페, 아침 10시
 
-*(Clément s'assoit à une table du fond. Un homme en chemise claire pose son journal à côté de lui.)*
+*(Clément s'assoit à une table du fond. Un homme en chemise claire pose son journal à côté de lui ; Clément y glisse une enveloppe.)*
 
 **Le collègue** : Il fait chaud pour un mardi. Vous avez trouvé de quoi alimenter votre dossier ?
 
@@ -328,13 +326,13 @@
 
 **Le collègue** : Le rapport est complet, alors ?
 
-**Clément** : Exact, mais incomplet : j'ignore qui a rédigé la clause.
+**Clément** : Oui, mais incomplet : j'ignore qui a rédigé la clause.
 
 **Le collègue** : Je prends l'enveloppe avec mon journal. Bonne continuation, monsieur Duret.
 
 **Clément** : Merci. Une dernière chose : faites attention à qui lit ce rapport avant la directrice.
 
-*(Le collègue hoche la tête sans répondre. Clément regarde un instant la chaise vide de Maïga.)*
+*(Le collègue hoche la tête sans répondre. Clément regarde un instant la chaise vide en face de lui et pense à Maïga.)*
 
 ---
 
@@ -345,7 +343,7 @@
 | 1 | un cahier des charges | B1 | 사양서, 과업 지시서 | 장면 1 |
 | 2 | se procurer | B1 | 구하다, 입수하다 | 장면 1 |
 | 3 | rendre service | B1 | 도와주다 | 장면 1 |
-| 4 | la structure avant le contenu | B1 | 내용보다 구조 | 장면 2 |
+| 4 | feuilleter un dossier | B1 | 서류를 훑어보다 | 장면 2 |
 | 5 | la quote-part | B2 | 지분율 | 장면 2 |
 | 6 | une traduction certifiée | B1 | 공증 번역 | 장면 3 |
 | 7 | un acompte | B1 | 선금 | 장면 3 |
@@ -499,9 +497,9 @@
 
 ### 장면 5. Deux textes côte à côte — 번역 사무소, 저녁 6시
 
-**La traductrice** : 벌써 오셨네요, 뒤레 씨? 번역은 오후부터 준비돼 있어요.
+**La traductrice** : 벌써 다시 오셨네요, 뒤레 씨? 두고 가신 게 있나요?
 
-**Clément** : 압니다, 받아 가겠습니다. 그리고 사적인 작은 부탁이 있습니다.
+**Clément** : 아니요, 사적인 작은 부탁이 하나 있습니다.
 
 **La traductrice** : 말씀하세요.
 
@@ -523,7 +521,7 @@
 
 **Clément** : 많이 달라지나요?
 
-**La traductrice** : 네. "can"은 선택권을 주고 "is"는 의무를 만듭니다. 새 텍스트가 더 강해요.
+**La traductrice** : 네. "peut"(할 수 있다)는 선택권을 주고 "est"(된다)는 의무를 만듭니다. 새 텍스트가 더 강해요.
 
 **Clément** : 누구에게 더 강한가요?
 
@@ -537,7 +535,7 @@
 
 **Garnier** : 응, 내 사무실이야. 목소리가 피곤하네.
 
-**Clément** : 조금. 부탁이 있어. 내가 아우브리와 한 회의 뒤에 네가 쓴 메모 기억나?
+**Clément** : 조금. 부탁이 있어. 내가 오브리와 한 회의 뒤에 네가 쓴 메모 기억나?
 
 **Garnier** : "개인 정보원, 미신고 문서"라고 쓴 거? 응.
 
@@ -557,21 +555,21 @@
 
 **Garnier** : 메모는 내가 보관하고 사진도 찍어 둘게. 금고에 넣어 두겠어.
 
-**Clément** : 고마워. 그리고 내가 돌아오기 전에는 아무에게도, 아우브리에게도 보이지 마.
+**Clément** : 고마워. 그리고 내가 돌아오기 전에는 아무에게도, 오브리에게도 보이지 마.
 
-**Garnier** : 왜 아우브리에게도?
+**Garnier** : 왜 오브리에게도?
 
 **Clément** : 예방 차원이야. 파리에서 설명할게.
 
 ### 장면 7. Les trois degrés — 호텔 방, 밤 9시 (전화)
 
-**Garnier** : 메모는 사진 찍어서 금고에 넣었어. 그래서 네 표는?
+**Garnier** : 끝났어, 메모는 금고에 있어. 그래서 네 표는?
 
 **Clément** : 세 열이야. 비교 항목, 파리 텍스트, 오렐리스 텍스트.
 
 **Garnier** : 결과는?
 
-**Clément** : 제목 동일. 핵심어 동일, 셋 다 일치. 차이는 "can"이 "is"로 바뀐 것뿐이야.
+**Clément** : 제목 동일. 핵심어 동일, 셋 다 일치. 차이는 "peut"가 "est"로 바뀐 것뿐이야.
 
 **Garnier** : 그럼 텍스트가 강화된 거네. 누구에게 유리하게?
 
@@ -579,23 +577,21 @@
 
 **Garnier** : 양식은 이동하고 수혜자는 바뀐다는 거군.
 
-**Clément** : 정확해. 확실성 세 단계로 결론 셋을 제안할게.
+**Clément** : 정확해. 확실성 세 단계로 결론 셋을 제안할게. 먼저 같은 문구: 거의 확실.
 
-**Garnier** : 들을게. 첫 단계는?
+**Garnier** : 같은 작성자라는 건? 확신해?
 
-**Clément** : 같은 문구, 거의 확실.
+**Clément** : 확신은 아니고 개연적이야. 번역가 말로는 구두점 습관이 같대.
 
-**Garnier** : 둘째는?
+**Garnier** : 구두점이라고? 그럼 의뢰인은?
 
-**Clément** : 같은 작성자, 개연적.
-
-**Garnier** : 셋째는?
-
-**Clément** : 같은 의뢰인, 가능성 있음. 그 이상은 아니야.
+**Clément** : 같은 의뢰인은 가능성 있음. 그 이상은 아니야.
 
 **Garnier** : 신중하군. 판사도 읽을 수 있는 보고서가 되겠어.
 
-**Clément** : 그게 목적이야. 잘 자, 앙투안.
+**Clément** : 그게 목적이야. 단어 하나도 트집 잡히고 싶지 않거든.
+
+**Garnier** : 잘 자, 클레망. 수첩 잃어버리지 말고.
 
 ### 장면 8. Un coup à la porte — 호텔 방, 밤 10시
 
@@ -605,7 +601,7 @@
 
 **Le réceptionniste** : 한 젊은 남자가 "마이가 씨가 보냈다"고 했습니다.
 
-**Clément** : 감사합니다. 받겠습니다. 그 젊은이에게 줄 팁은 있나요?
+**Clément** : 감사합니다. 받겠습니다. 그 젊은이에게 드릴 게 있나요?
 
 **Le réceptionniste** : 이미 떠났습니다. 제 돈 5백 프랑을 줬어요.
 
@@ -653,7 +649,7 @@
 
 ### 장면 10. Le rapport codé — 니아메 시내 카페, 아침 10시
 
-*(클레망은 안쪽 탁자에 앉는다. 밝은 셔츠의 남자가 신문을 그 옆에 놓는다.)*
+*(클레망은 안쪽 탁자에 앉는다. 밝은 셔츠의 남자가 신문을 그 옆에 놓고, 클레망은 그 사이로 봉투를 밀어 넣는다.)*
 
 **Le collègue** : 화요일치고 덥네요. 서류를 채울 거리는 찾았습니까?
 
@@ -681,10 +677,10 @@
 
 **Le collègue** : 그럼 보고서는 완성인가요?
 
-**Clément** : 정확하지만 불완전합니다. 누가 조항을 작성했는지 모릅니다.
+**Clément** : 네, 하지만 불완전합니다. 누가 조항을 작성했는지 모릅니다.
 
 **Le collègue** : 봉투는 신문에 끼워 가져가겠습니다. 계속 수고하세요, 뒤레 씨.
 
 **Clément** : 고맙습니다. 하나만요. 국장님 전에 누가 이 보고서를 읽는지 조심해 주세요.
 
-*(동료는 대답 없이 고개를 끄덕인다. 클레망은 마이가의 빈 의자를 잠시 바라본다.)*
+*(동료는 대답 없이 고개를 끄덕인다. 클레망은 맞은편 빈 의자를 잠시 바라보며 마이가를 떠올린다.)*

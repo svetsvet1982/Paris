@@ -22,7 +22,7 @@
 
 **La comptable** : Un déjeuner à quatre-vingt-douze euros ? Avenue Hoche ?
 
-**Clément** : Mon hôte a insisté pour régler. Ce ticket correspond à mon kir et à ma part du pourboire.
+**Clément** : Mon hôte a réglé l'addition, mais j'ai gardé le détail de ma part : mon plat, mon kir et le pourboire.
 
 **La comptable** : Il faut un justificatif détaillé, avec la mention « repas de travail ».
 
@@ -106,7 +106,7 @@
 
 ### 장면 4. Le schéma — 클레망의 사무실, 오전 11시 45분
 
-**Garnier** : Tu es revenu ? Je t'ai rapporté ton café. Tu dessines quoi ?
+**Garnier** : Me revoilà, avec ton café. Tu dessines quoi ?
 
 **Clément** : Une chaîne : Valmont au départ, un compte à l'arrivée, trois relais entre les deux.
 
@@ -124,7 +124,7 @@
 
 **Garnier** : Elles servent à quoi ?
 
-**Clément** : À rendre chaque société « rentable ». Une société qui ne garde rien paraîtrait suspecte.
+**Clément** : À rendre chaque société « rentable » : c'est une question de vraisemblance. Une société qui ne garde rien paraîtrait suspecte.
 
 **Garnier** : Donc une fraude bien faite.
 
@@ -166,7 +166,7 @@
 
 **Le vendeur** : Un jambon-beurre, une compote, une eau plate. Dix euros dix.
 
-**Clément** : Tenez. Gardez un ticket pour moi, je dois le faire rembourser.
+**Clément** : Tenez. Gardez-moi un ticket, je dois le faire rembourser.
 
 **Le vendeur** : Vous êtes la deuxième personne qui me dit ça aujourd'hui.
 
@@ -175,8 +175,6 @@
 **Le vendeur** : Moi, je ne contrôle rien, je vends du pain. Bon appétit.
 
 **Clément** : Merci, c'est gentil.
-
-*(Un enfant fait voler une petite voile blanche sur le bassin. Clément le regarde un moment.)*
 
 *(Un enfant fait voler une petite voile blanche sur le bassin. Clément pense : trois sociétés, trois pavillons, un seul vent qui pousse le bateau, celui qui a fixé le taux à dix-huit pour cent, et qui a dû signer quelque chose, quelque part.)*
 
@@ -278,7 +276,7 @@
 
 **Morisse** : Bonne nuit. Éteins la lumière avant de relire, tu verras mieux.
 
-**Clément** : Éteindre pour mieux voir. Il parle comme un vieux livre.
+**Clément** : Éteindre pour mieux voir. Vous parlez comme un vieux livre, Maurice.
 
 ### 장면 10. Le pli — 우편물실, 다음 날 아침 8시 40분
 
@@ -326,7 +324,7 @@
 | 10 | une demande restée sans réponse | B2 | 회신 없이 남은 요청 | 장면 5 |
 | 11 | la prescription | C1 | (공소) 시효 | 장면 5 |
 | 12 | On ne remarque que ce que l'on nous demande de regarder | C1 | 우리는 보라고 한 것만 알아챈다 | 장면 5 |
-| 13 | sous pli | C1 | 봉인한 서신으로 | 장면 7·10 |
+| 13 | sous pli | C1 | 봉인한 서신으로 | 장면 7 |
 | 14 | précautionneux | B2 | 신중한, 조심스러운 | 장면 7 |
 | 15 | se faire pardonner | B2 | 용서를 구하다 | 장면 8 |
 | 16 | connaître l'État de l'intérieur | C1 | 국가를 안에서 알다 | 장면 8 |
@@ -345,7 +343,7 @@
 
 **La comptable** : 점심이 92유로요? 아브뉘 오슈에서요?
 
-**Clément** : 상대가 계산하겠다고 우겼어요. 이 영수증은 제 키르 값과 팁 몫입니다.
+**Clément** : 상대가 계산을 했지만 제 몫의 내역은 챙겨 뒀어요. 제 요리, 키르, 팁입니다.
 
 **La comptable** : 항목별 영수증이 필요하고 "업무 식사"라고 적혀 있어야 합니다.
 
@@ -429,7 +427,7 @@
 
 ### 장면 4. Le schéma — 클레망의 사무실, 오전 11시 45분
 
-**Garnier** : 돌아왔어? 커피 가져왔어. 뭘 그리는 거야?
+**Garnier** : 나 왔어, 커피 가져왔어. 뭘 그리는 거야?
 
 **Clément** : 사슬이야. 출발은 발몽, 도착은 계좌, 그 사이에 중계 셋.
 
@@ -447,7 +445,7 @@
 
 **Garnier** : 그건 뭐 하러 남기는 건데?
 
-**Clément** : 회사마다 "수익성 있어" 보이게 하려고. 아무것도 안 남기는 회사는 수상해 보이니까.
+**Clément** : 회사마다 "수익성 있어" 보이게 하려고. 개연성의 문제야. 아무것도 안 남기는 회사는 수상해 보이니까.
 
 **Garnier** : 그러니까 잘 만든 사기네.
 
@@ -489,7 +487,7 @@
 
 **Le vendeur** : 햄버터 샌드위치, 콤포트, 생수입니다. 10유로 10센트예요.
 
-**Clément** : 여기요. 환급받아야 하니 영수증 한 장 남겨 주세요.
+**Clément** : 여기요. 환급받아야 하니 영수증 한 장 챙겨 주세요.
 
 **Le vendeur** : 오늘 그 말 하는 분이 두 번째네요.
 
@@ -498,8 +496,6 @@
 **Le vendeur** : 저는 아무것도 통제 안 해요, 빵을 팔 뿐이죠. 맛있게 드세요.
 
 **Clément** : 고맙습니다, 친절하시네요.
-
-*(아이가 연못에서 작은 흰 돛단배를 띄운다. 클레망은 잠시 그것을 바라본다.)*
 
 *(아이가 연못에서 작은 흰 돛단배를 띄운다. 클레망은 생각한다. 회사 셋, 깃발 셋, 배를 미는 바람은 하나, 요율을 18퍼센트로 정한 사람이다. 그는 어딘가에서 뭔가에 서명했을 것이다.)*
 
@@ -601,7 +597,7 @@
 
 **Morisse** : 잘 자. 다시 읽기 전에 불을 꺼, 더 잘 보일 거다.
 
-**Clément** : 더 잘 보려고 끈다. 오래된 책처럼 말씀하시네.
+**Clément** : 더 잘 보려고 끈다. 오래된 책처럼 말씀하시네요, 모리스.
 
 ### 장면 10. Le pli — 우편물실, 다음 날 아침 8시 40분
 

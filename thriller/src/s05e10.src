@@ -19,7 +19,7 @@ Clément: Non. Une ligne prépayée, sans titulaire. || 아니요. 명의자 없
 Morisse: Voilà qui est troublant. Mais avant d'aller plus loin, trois questions. Un, est-ce nécessaire ? Deux, existe-t-il un moyen moins intrusif ? || 그거 수상하긴 하군. 하지만 더 나아가기 전에 질문이 셋 있네. 하나, 꼭 필요한가? 둘, 덜 침해적인 방법은 없나?
 Clément: Et trois ? || 셋째는요?
 Morisse: Pourrais-tu regarder l'homme dans les yeux et lui expliquer pourquoi tu as fait cela ? || 그 사람 눈을 보고 왜 그렇게 했는지 설명할 수 있겠나?
-Clément: Et si la réponse à la troisième est non ? || 셋째 질문의 답이 아니라면요?
+Clément: Et si la réponse à la troisième est non ? || 셋째 질문의 답이 '아니오'라면요?
 Morisse: Alors c'est que tu as déjà franchi la ligne, même si personne ne te voit. || 그럼 이미 선을 넘은 거야. 아무도 보지 않더라도.
 Clément: Salles est sur la liste. Je ne peux pas le rayer sans le connaître. || 살은 명단에 있습니다. 모르고서는 지울 수도 없어요.
 Morisse: Alors connais-le. Mais en entrant par la porte, jamais par la fenêtre. || 그럼 알아 가게. 창문이 아니라 문으로 들어가서.
@@ -35,9 +35,9 @@ Salles: Joli mot. Écoutez, vendredi soir, je cuisine chez moi. Vous viendriez ?
 Clément: Chez vous ? Je ne voudrais pas vous déranger. || 댁에서요? 폐를 끼치고 싶지 않은데요.
 Salles: Vous ne me dérangez pas. Je prépare toujours pour deux, par habitude. || 폐가 아닙니다. 습관 때문에 늘 두 사람 몫을 준비하거든요.
 Clément: Alors j'accepte, avec plaisir. À quelle heure ? || 그럼 기꺼이 받아들이겠습니다. 몇 시에 갈까요?
-Salles: Vingt heures. Le septième étage, sans ascenseur en panne, rassurez-vous. || 여덟 시요. 칠 층인데 엘리베이터는 고장 나지 않았으니 걱정 마세요.
+Salles: Vingt heures. Septième étage, mais l'ascenseur marche, rassurez-vous. || 여덟 시요. 칠 층이지만 엘리베이터는 작동하니 걱정 마세요.
 Clément: J'apporterai quelque chose. Du vin ? || 뭘 좀 가져가겠습니다. 와인이 좋을까요?
-Salles: Surtout pas de rouge. Mon médecin m'a mis au régime d'eau gazeuse. || 빨간 건 절대 안 됩니다. 의사가 제게 탄산수 식이를 시켰거든요.
+Salles: Surtout pas de vin. Mon médecin m'a mis à l'eau gazeuse. || 와인은 절대 안 됩니다. 의사가 탄산수만 마시라고 하더군요.
 Clément: Alors des fleurs, peut-être. || 그럼 꽃으로 할까요.
 Salles: Des fleurs... oui. Cela fait longtemps qu'il n'y en a plus chez moi. || 꽃이라... 그렇군요. 우리 집엔 꽃이 없어진 지 오래됐어요.
 
@@ -53,7 +53,7 @@ Clément: Une dizaine de jours... c'est assez pour qu'on s'y attache. || 열흘�
 La fleuriste: Vous voulez une petite carte ? || 작은 카드를 넣어 드릴까요?
 Clément: Non, merci. Les mots sont parfois plus lourds que les fleurs. || 아니요, 괜찮습니다. 말이 꽃보다 무거울 때도 있으니까요.
 La fleuriste: Quarante-deux euros, monsieur. || 사십이 유로입니다.
-Clément: Voici. Pourriez-vous me faire un paquet, qu'il ne se voie pas de loin ? || 여기 있습니다. 멀리서는 눈에 안 띄게 포장해 주실 수 있나요?
+Clément: Voici. Pourriez-vous l'emballer de façon discrète ? || 여기 있습니다. 눈에 띄지 않게 포장해 주실 수 있나요?
 La fleuriste: Vous préférez la discrétion ? Je vous mets du papier brun. || 조용한 게 좋으시군요. 갈색 종이로 싸 드릴게요.
 
 ## 4. Le septième étage — 살의 아파트, 저녁 여덟 시
@@ -89,9 +89,9 @@ Salles: Ou un vice, selon le jour. Vous reprendrez de la viande ? || 날에 따�
 Clément: Volontiers, une petite part seulement. || 감사합니다, 조금만요.
 Salles: Vous mangez comme un homme qui compte ses heures. || 시간을 헤아리는 사람처럼 드시네요.
 Clément: Ah bon ? Je ne m'en étais pas rendu compte. || 그런가요? 저는 몰랐어요.
-Salles: Les gens de notre maison mangent vite. Moi, depuis Claire, je mange lentement. || 우리 사람들은 빨리 먹죠. 저는 클레르가 떠난 뒤로 천천히 먹어요.
+Salles: Les gens de notre maison mangent vite. Moi, depuis qu'elle est partie, je mange lentement. || 우리 사람들은 빨리 먹죠. 저는 아내가 떠난 뒤로 천천히 먹어요.
 Clément: Pour que le repas dure ? || 식사가 길어지게요?
-Salles: Pour que la soirée dure, surtout. Les soirées sont longues. || 저녁이 길어지게요, 사실은. 저녁이 길거든요.
+Salles: Pour que la soirée passe, surtout. Les soirées sont longues. || 저녁이 흘러가게요, 사실은. 저녁은 기니까요.
 
 ## 6. Le couvert de trop — 거실, 밤 아홉 시 반
 > Clément remarque un troisième jeu de couverts dressé sur une console, près d'un portrait. || 클레망은 초상 사진 옆 협탁에 놓인 세 번째 식기 한 벌을 발견한다.
@@ -111,19 +111,19 @@ Clément: Les silences ont du bon. || 침묵에도 좋은 점이 있군요.
 Salles: Ils ont aussi un défaut : on ne peut plus les interrompre quand l'autre est parti. || 단점도 있어요. 상대가 떠나고 나면 그 침묵을 더 깨뜨릴 수 없다는 점이죠.
 
 ## 7. La sonnerie de vingt-deux heures — 거실, 밤 열 시
-> Le téléphone sonne sur le buffet. Salles regarde l'écran, puis hésite. || 찬장 위 전화기가 울린다. 살은 화면을 보고 머뭇거린다.
-Salles: Excusez-moi, je dois répondre. Un instant. || 실례합니다, 받아야 해서요. 잠깐만요.
+> Sur le buffet, l'écran du téléphone affiche vingt-deux heures. Salles le prend, puis hésite. || 찬장 위 전화기 화면에 열 시가 뜬다. 살은 전화기를 집어 들고 머뭇거린다.
+Salles: Excusez-moi, je dois passer un coup de fil. Un instant. || 실례합니다, 전화를 한 통 걸어야 해서요. 잠깐만요.
 Clément: Je vous en prie. Je débarrasse la table, si vous permettez. || 그러세요. 괜찮으시면 제가 식탁을 치우겠습니다.
 Salles: Non, laissez... Bon, comme vous voulez. Je reviens tout de suite. || 아니, 그냥 두세요... 그럼 뜻대로 하시죠. 곧 오겠습니다.
-> Salles passe dans la chambre et ferme la porte à moitié. Clément entend une voix de femme, enregistrée, très douce. || 살은 침실로 들어가 문을 반쯤 닫는다. 클레망은 부드러운 여성의 녹음된 목소리를 듣는다.
-Clément: Je ne devrais pas écouter. Je ne devrais surtout pas comprendre. Ce n'est pas un contact. C'est un répondeur. || 들으면 안 돼. 이해하려 해서는 더더욱 안 되고. 접선 상대가 아니야. 자동응답기야.
+Clément: Prenez votre temps. Je ne bouge pas d'ici. || 천천히 하세요. 여기서 꼼짝 않겠습니다.
+> Salles passe dans la chambre et ferme la porte à moitié. Clément entend à travers la porte une voix de femme, enregistrée, très douce. Il ne devrait pas écouter, ni surtout comprendre : ce n'est pas un contact. || 살은 침실로 들어가 문을 반쯤 닫는다. 클레망은 문 너머로 부드러운 여성의 녹음된 목소리를 듣는다. 들어서도, 이해해서도 안 된다. 이건 접선 상대가 아니다.
 > La voix répète : « Bonsoir, vous êtes bien chez Claire et Bruno. Laissez-nous un message. » || 목소리가 되풀이한다. "안녕하세요, 클레르와 브뤼노의 집입니다. 메시지를 남겨 주세요."
 > Salles revient quelques minutes plus tard, les yeux rouges. || 몇 분 뒤 살이 충혈된 눈으로 돌아온다.
 Salles: Vous avez entendu, n'est-ce pas ? || 들으셨죠, 그렇죠?
 Clément: Une partie. Je suis désolé. Je n'avais pas à... || 일부요. 죄송합니다. 제가 그럴 자격은...
 Salles: Ne vous excusez pas. Vous êtes un homme de métier : vous écoutez, c'est naturel. || 사과하지 마세요. 직업인이니 듣는 게 당연합니다.
 Clément: Ce numéro, c'est... || 그 번호는...
-Salles: C'est son ancien portable. Je paie l'abonnement pour garder sa voix. || 아내의 옛 휴대폰입니다. 목소리를 간직하려고 요금을 계속 내고 있어요.
+Salles: C'est son ancien portable, avec son répondeur. Je paie l'abonnement pour garder sa voix. || 아내의 옛 휴대폰이에요, 자동응답기가 아직 살아 있죠. 목소리를 간직하려고 요금을 계속 내고 있습니다.
 
 ## 8. Les huit cents euros — 거실, 밤 열 시 반
 Salles: Vous avez dû vous demander ce que cachent mes retraits en liquide. || 제 현금 인출이 뭘 숨기고 있는지 궁금하셨겠죠.
@@ -140,7 +140,7 @@ Salles: Le propriétaire est un vieux monsieur qui n'aime pas les virements. C'e
 Clément: Et si je vous demandais l'adresse, pour vérifier ? || 확인차 주소를 여쭤본다면요?
 Salles: Je vous la donnerais. Mais j'espère que vous ne le ferez pas. || 드리겠죠. 하지만 그러지 않으시길 바랍니다.
 Clément: Non. Je ne le ferai pas. || 아니요. 그러지 않겠습니다.
-Salles: Merci. La confiance est la seule chose qui me reste de plus que l'argent. || 고맙습니다. 믿음은 제게 남은 것 중 돈보다 값진 유일한 것이에요.
+Salles: Merci. La confiance est la seule chose qui me reste, et elle vaut plus que l'argent. || 고맙습니다. 믿음이 제게 남은 유일한 것이고, 그건 돈보다 값지니까요.
 
 ## 9. Une question en retour — 현관, 밤 열한 시
 Salles: Laporte, avant que vous partiez, une chose me tracasse. On m'a posé des questions sur vous, la semaine dernière. || 라포르트, 가시기 전에 마음에 걸리는 게 하나 있습니다. 지난주에 누가 당신에 대해 제게 물었어요.
@@ -150,8 +150,8 @@ Clément: Que voulait-il savoir ? || 뭘 알고 싶어 했습니까?
 Salles: Vos horaires, vos amis, si vous veniez parfois chez moi. || 당신의 근무 시간, 친구, 가끔 우리 집에 오는지까지요.
 Clément: Et que lui avez-vous répondu ? || 그래서 뭐라고 답하셨나요?
 Salles: Que vous étiez poli, ponctuel, et que je ne vous avais jamais invité. || 예의 바르고 시간을 잘 지킨다고, 그리고 초대한 적은 없다고 했죠.
-Clément: Alors vous avez menti pour moi. || 저를 위해 거짓말을 해 주셨군요.
-Salles: Je ne mens pas. J'ai simplement anticipé le vendredi. || 거짓말은 아닙니다. 금요일을 앞당겨 말했을 뿐이에요.
+Clément: Alors c'était exact, la semaine dernière. || 그럼 지난주에는 사실이었네요.
+Salles: Oui. Mais s'il revient, je ne sais pas ce que je répondrai. || 네. 하지만 그가 다시 오면 뭐라고 답할지 모르겠습니다.
 Clément: Je vous dois une explication. || 설명을 드려야겠네요.
 Salles: Vous me devez surtout de ne pas me faire regretter cette soirée. || 이 저녁을 후회하게 만들지 않는 게 먼저입니다.
 Clément: Je ne vous la ferai pas regretter. Vous avez ma parole. || 후회하게 하지 않겠습니다. 약속드립니다.
@@ -195,5 +195,5 @@ vous avez ma parole | B1 | 약속드립니다 | 장면 9
 un geste fidèle | B2 | 충실한 몸짓 | 장면 6
 un suspect | B1 | 용의자 | 장면 10
 en payer le prix | B1 | 대가를 치르다 | 장면 10
-anticiper | B2 | 앞당기다, 미리 예상하다 | 장면 9
+faire regretter | B1 | 후회하게 만들다 | 장면 9
 je ne le ferai pas | A2 | 그러지 않겠습니다 | 장면 8

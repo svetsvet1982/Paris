@@ -212,7 +212,7 @@
 
 **Clément** : Et un dossier incomplet ?
 
-**Le doctorant** : Il est vrai, parce qu'il saigne un peu. Mais l'absence a une forme, et la forme parle.
+**Le doctorant** : Il dit vrai, parce qu'il saigne un peu. Mais l'absence a une forme, et la forme parle.
 
 **Clément** : Cette idée-là, vous devriez la mettre dans votre introduction.
 
@@ -246,7 +246,7 @@
 
 **Madame Perrin** : C'est à vous de le découvrir. Je ne fais que tendre le répertoire.
 
-**Clément** : Merci, madame. Vous êtes la meilleure des lectrices.
+**Clément** : Merci, madame. Vous êtes la meilleure des gardiennes.
 
 ### 장면 9. Le compte rendu — 국장실 앞 복도, 오후 6시
 
@@ -272,7 +272,7 @@
 
 **Garnier** : Je ne sais pas qui. On ne me le dit jamais.
 
-**Clément** : Alors je lui écrirai un mot. Je le laisse chez toi, tu le lui remettras ?
+**Clément** : Alors je lui écrirai un mot. Je le laisse à ton bureau, tu le lui remettras ?
 
 **Garnier** : Bien sûr. Mets-le sous pli, je ne le lirai pas.
 
@@ -282,7 +282,7 @@
 
 **Le gardien** : Monsieur Laporte, il est vingt heures trente. Vous restez encore longtemps ?
 
-**Clément** : Une demi-heure, pas plus. Je termine une fiche.
+**Clément** : Une demi-heure, pas plus. Je termine de recopier une fiche au propre.
 
 **Le gardien** : Vous voulez que je laisse la lumière du couloir ?
 
@@ -320,17 +320,17 @@
 | 2 | la consigne | B1 | (물품) 보관함 | 장면 1 |
 | 3 | un lecteur modèle | B1 | 모범 열람자 | 장면 1 |
 | 4 | être habilité à | B2 | ~할 권한이 있다 | 장면 3 |
-| 5 | un fonds d'archives | C1 | (기록관의) 문서군 | 장면 5 |
+| 5 | un fonds | C1 | (기록관의) 문서군 | 장면 5 |
 | 6 | le registre de lecture | B2 | 열람 대장 | 장면 5·6 |
 | 7 | un visa spécial | C1 | 특별 승인 (열람 허가 도장) | 장면 6 |
 | 8 | reclassement administratif | C1 | 행정 재분류 (완곡한 은폐 표현) | 장면 5 |
 | 9 | le silence est de rigueur | B2 | 정숙이 원칙이다 | 장면 5 |
-| 10 | un support de mousse | B2 | 스펀지 받침 | 장면 4 |
+| 10 | un feuillet abîmé | B2 | 훼손된 장 | 장면 4 |
 | 11 | Je ne fais que + 동사 | B2 | 단지 ~할 뿐이다 | 장면 8 |
 | 12 | sauf pour | B1 | ~을 제외하고 | 장면 8 |
 | 13 | l'absence a une forme | C1 | 결락에는 형태가 있다 | 장면 7 |
 | 14 | Il rend mal la monnaie | B1 | 거스름돈을 잘 못 내준다 | 장면 7 |
-| 15 | un mot sous pli | C1 | 봉한 쪽지 | 장면 9 |
+| 15 | sous pli | C1 | 봉해서, 봉인한 채로 | 장면 9 |
 | 16 | tendre le répertoire | B2 | 목록을 건네다 | 장면 8 |
 | 17 | une forme de survie | B2 | 생존 방식 | 장면 3 |
 | 18 | au propre | B2 | 정서(淨書)하여, 깨끗이 | 장면 10 |
@@ -537,7 +537,7 @@
 
 **Clément** : 그럼 불완전한 서류철은요?
 
-**Le doctorant** : 진실해요, 조금 피를 흘리니까요. 하지만 결락에는 형태가 있고, 그 형태가 말을 합니다.
+**Le doctorant** : 진실을 말해요, 조금 피를 흘리니까요. 하지만 결락에는 형태가 있고, 그 형태가 말을 합니다.
 
 **Clément** : 그 생각은 서론에 넣으셔야겠어요.
 
@@ -571,7 +571,7 @@
 
 **Madame Perrin** : 그건 직접 알아내세요. 저는 목록을 건넬 뿐입니다.
 
-**Clément** : 감사합니다, 선생님. 가장 훌륭한 독자이십니다.
+**Clément** : 감사합니다, 선생님. 가장 훌륭한 수문장이십니다.
 
 ### 장면 9. Le compte rendu — 국장실 앞 복도, 오후 6시
 
@@ -597,7 +597,7 @@
 
 **Garnier** : 누구인지는 몰라. 내게는 절대 말해 주지 않거든.
 
-**Clément** : 그럼 쪽지를 써서 남길게. 네 자리에 두면 전해 줄래?
+**Clément** : 그럼 쪽지를 써서 남길게. 네 책상에 두면 전해 줄래?
 
 **Garnier** : 물론이지. 봉해서 줘, 읽지 않을게.
 
@@ -607,13 +607,13 @@
 
 **Le gardien** : 라포르트 씨, 8시 30분입니다. 아직 오래 계실 건가요?
 
-**Clément** : 30분만요, 더는 아닙니다. 카드 한 장 끝내는 중이에요.
+**Clément** : 30분만요, 더는 아닙니다. 카드 한 장을 정서하는 중이에요.
 
 **Le gardien** : 복도 불을 켜 놓을까요?
 
 **Clément** : 그래 주시면 고맙죠. 그런데 저녁에 사람이 많이 보입니까?
 
-**Le gardien** : 거의 없어요. 목요일에 가끔 승인과 부장님이 오시는 정도죠.
+**Le gardien** : 거의 없어요. 목요일에 가끔 승인 담당 부서장님이 오시는 정도죠.
 
 **Clément** : 목요일이요? 그럼 정해진 날이네요.
 
@@ -623,7 +623,7 @@
 
 **Le gardien** : 선생님도요. 불 끄는 거 잊지 마세요.
 
-**Clément** : 마지막 질문입니다. 승인과 부장을 알아보실 수 있겠습니까?
+**Clément** : 마지막 질문입니다. 승인 담당 부서장을 알아보실 수 있겠습니까?
 
 **Le gardien** : 키 크고 가죽 가방에 둥근 안경을 썼어요. 저녁 인사를 한 번도 안 합니다.
 

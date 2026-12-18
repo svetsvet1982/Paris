@@ -60,11 +60,11 @@
 
 **Clément** : Alors je te l'explique. Le premier cercle, ce sont ceux qui savent tout : nous deux, Aubry.
 
-**Lucie** : Le deuxième ?
+**Lucie** : Et Mercier ? Il nous a formés, il doit tout savoir.
 
-**Clément** : Ceux qui savent une partie, parce qu'ils nous aident : Kouamé, Diallo. Chacun un fragment.
+**Clément** : Mercier connaît le métier, pas la mission. Le deuxième cercle, ce sont ceux qui savent une partie parce qu'ils nous aident : Kouamé, Diallo.
 
-**Lucie** : Et le troisième ?
+**Lucie** : Et le troisième, c'est le monde entier, j'imagine ?
 
 **Clément** : Tous les autres. Ils ne doivent rien savoir, même pas qu'il y a un cercle.
 
@@ -154,15 +154,15 @@
 
 **Bastien** : Il est un peu sérieux, votre collègue. Il est toujours comme ça ?
 
-**Lucie** : Toujours. Mais c'est un bon fond. Il pense que je parle trop.
+**Lucie** : Toujours. Mais il a bon fond. Il pense que je parle trop.
 
 **Bastien** : Moi, j'aime les gens qui parlent. Cela change des silencieux.
 
 **Lucie** : Je vais vous dire un secret : nous étions censés rencontrer quelqu'un jeudi.
 
-**Bastien** : Jeudi ? Tiens, jeudi, c'est la date de l'inspection du bloc douze.
+**Bastien** : Jeudi ? Tiens, il y a du mouvement jeudi, du côté du bloc douze.
 
-**Lucie** : Ah, vous êtes au courant ? Alors, ce n'est pas un secret, je peux en parler.
+**Lucie** : Vous parlez de l'inspection ? Alors vous êtes au courant, ce n'est plus un secret.
 
 **Bastien** : Tout le monde le sait dans la profession. Vous y assisterez ?
 
@@ -194,7 +194,7 @@
 
 **Lucie** : Bonne soirée, Bastien. C'était très agréable.
 
-**Bastien** : Moi de même. Si vous revenez à Abidjan, je serai à l'hôtel de la baie.
+**Bastien** : Moi de même. Si vous repassez par ce bar, j'y suis souvent le soir.
 
 **Clément** : Nous n'y manquerons pas. Au revoir.
 
@@ -228,7 +228,7 @@
 
 **Lucie** : Je… je crois que c'est moi. Non, attends. Lui a dit « jeudi », puis moi « inspection ».
 
-**Clément** : Donc c'est toi qui as complété le mot. C'est la même chose pour lui.
+**Clément** : Donc c'est toi qui as prononcé le mot. Lui n'avait dit que « jeudi ».
 
 **Lucie** : J'ai dit aussi que nous avions rencontré une inspectrice.
 
@@ -270,7 +270,7 @@
 
 **Clément** : Alors nous sommes quittes. Un trop curieux, une trop bavarde.
 
-**Lucie** : Ça ne change pas le dommage. Bastien est ingénieur d'un sous-traitant de la plateforme.
+**Lucie** : Ça ne change pas le dommage. Bastien est ingénieur chez un sous-traitant de la plateforme.
 
 **Clément** : Oui. Et il a su, grâce à toi, que deux consultants ont vu deux versions.
 
@@ -286,11 +286,11 @@
 
 *(Clément sort un carnet, mais ne note rien ; il se contente de parler à voix basse.)*
 
-**Clément** : Trois niveaux de dommage. Le premier : l'identité. Il connaît nos prénoms.
+**Clément** : Trois niveaux de dommage. Le premier : l'identité. Il connaît nos prénoms, rien de plus.
 
-**Lucie** : Des prénoms de couverture, non ? Dubois et Moreau, pas les vrais.
+**Lucie** : Je n'ai pas dit « Moreau ». Ni « Dubois », ni rien d'autre.
 
-**Clément** : Oui. Rien à craindre. Le deuxième : notre mission. Il sait que nous regardons l'inspection.
+**Clément** : Alors rien à craindre. Le deuxième : notre mission. Il sait que nous regardons l'inspection.
 
 **Lucie** : Ça, c'est de ma faute.
 
@@ -365,7 +365,7 @@
 | 7 | c'est offert | A2 | 서비스입니다(공짜입니다) | 장면 3 |
 | 8 | À condition que je choisisse ma chaise. | B2 | 내가 내 의자를 고른다는 조건으로 | 장면 3 |
 | 9 | une escale | B2 | 기항(중간 체류) | 장면 4 |
-| 10 | un bon fond | B2 | 심성이 좋음 | 장면 5 |
+| 10 | avoir bon fond | B2 | 심성이 좋다 | 장면 5 |
 | 11 | Vous en avez déjà beaucoup dit. | B1 | 이미 꽤 많이 말씀하셨네요 | 장면 5 |
 | 12 | Je n'ai pas manqué grand-chose ? | B1 | 많이 놓치진 않았죠? | 장면 6 |
 | 13 | « Je ne crois pas » n'est pas une réponse. | B2 | "아닌 것 같다"는 대답이 아니다 | 장면 6 |
@@ -427,11 +427,11 @@
 
 **Clément** : 그럼 설명해 줄게. 첫 번째 원은 모든 걸 아는 사람들이야, 우리 둘과 국장님.
 
-**Lucie** : 두 번째는?
+**Lucie** : 메르시에는? 우리를 가르쳤으니 다 알 거 아냐.
 
-**Clément** : 일부만 아는 사람들이야, 도와주니까. 쿠아메, 디아요. 각자 조각 하나씩.
+**Clément** : 메르시에는 일은 알지만 임무는 몰라. 두 번째 원은 우리를 도와서 일부만 아는 사람들이야. 쿠아메, 디아요.
 
-**Lucie** : 세 번째는?
+**Lucie** : 세 번째는 나머지 온 세상이겠네?
 
 **Clément** : 나머지 모든 사람들. 그들은 아무것도 몰라야 해, 원이 있다는 사실조차.
 
@@ -469,7 +469,7 @@
 
 **Lucie** : 고마워요. 생선 굽는 냄새가 나는데, 뒤에 식당이 있나요?
 
-**Le barman** : 네, 부인, 테라스에 있습니다. 오늘의 생선 카피텐 구이가 훌륭해요.
+**Le barman** : 네, 부인, 테라스에 있습니다. 오늘의 카피텐(나일퍼치) 구이가 훌륭해요.
 
 **Clément** : 식사는 나중에 하겠습니다. 우선 좀 쉬죠.
 
@@ -485,7 +485,7 @@
 
 ### 장면 4. Bastien — 바 창가 자리, 저녁 8시 40분
 
-*(아마 셔츠를 입은 키 큰 남자가 맥주잔을 들고 다가온다.)*
+*(리넨 셔츠를 입은 키 큰 남자가 맥주잔을 들고 다가온다.)*
 
 **Bastien** : 실례합니다, 방해하고 싶진 않은데 프랑스어가 들려서요.
 
@@ -527,9 +527,9 @@
 
 **Lucie** : 비밀 하나 말해 줄게요. 저희 목요일에 누구를 만나기로 되어 있었어요.
 
-**Bastien** : 목요일이요? 어, 목요일은 12광구 점검일인데요.
+**Bastien** : 목요일이요? 어, 목요일엔 12광구 쪽에 움직임이 있던데요.
 
-**Lucie** : 아, 알고 계세요? 그럼 비밀도 아니네요, 말해도 되겠어요.
+**Lucie** : 점검 말씀이세요? 그럼 아시는 거네요, 이제 비밀도 아니에요.
 
 **Bastien** : 업계에선 다 알아요. 참관하시나요?
 
@@ -561,7 +561,7 @@
 
 **Lucie** : 좋은 저녁 보내요, 바스티앵. 즐거웠어요.
 
-**Bastien** : 저도요. 아비장에 다시 오시면 만 호텔에 있을 겁니다.
+**Bastien** : 저도요. 이 바에 다시 들르시면 저녁엔 자주 여기 있습니다.
 
 **Clément** : 꼭 들르겠습니다. 안녕히 가세요.
 
@@ -595,7 +595,7 @@
 
 **Lucie** : 내가… 내가 한 것 같아. 아니, 잠깐. 그가 "목요일"이라 했고 그다음 내가 "점검".
 
-**Clément** : 그럼 네가 그 단어를 완성한 거네. 그에겐 같은 거야.
+**Clément** : 그럼 그 단어를 꺼낸 건 너네. 그는 "목요일"밖에 말하지 않았어.
 
 **Lucie** : 점검관을 만났다는 얘기도 했어.
 
@@ -653,9 +653,9 @@
 
 *(클레망은 수첩을 꺼내지만 적지는 않고 낮은 목소리로만 말한다.)*
 
-**Clément** : 피해는 세 단계야. 첫째, 신원. 그는 우리 이름을 알아.
+**Clément** : 피해는 세 단계야. 첫째, 신원. 그는 우리 이름만 알아.
 
-**Lucie** : 위장 이름이잖아? 뒤부아와 모로, 진짜가 아니고.
+**Lucie** : 난 "모로"라고 안 했어. "뒤부아"도, 다른 것도.
 
 **Clément** : 응. 걱정할 게 없어. 둘째, 임무. 그는 우리가 점검을 보고 있다는 걸 알아.
 

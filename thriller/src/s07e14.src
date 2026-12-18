@@ -9,7 +9,7 @@
 
 ## 1. Le jour sans signal — 사무실, 오전 8시
 Clément: Quel jour sommes-nous exactement ? || 오늘이 정확히 며칠입니까?
-Standardiste: Le jeudi vingt-neuf, monsieur. Je viens d'arriver. || 29일 목요일입니다, 선생님. 방금 출근했습니다.
+Standardiste: Le jeudi trente, monsieur. Je viens d'arriver. || 30일 목요일입니다, 선생님. 방금 출근했습니다.
 Clément: Y a-t-il un message de monsieur Benali ? || 베날리 씨에게서 온 메시지가 있습니까?
 Standardiste: Non, rien depuis hier. Il n'est pas encore là. || 아뇨, 어제 이후로 없습니다. 아직 출근하지 않았습니다.
 Clément: Il n'a pas prévenu de son retard ? || 지각한다고 알리지 않았습니까?
@@ -26,7 +26,7 @@ Clément: Merci. Apportez aussi un café, s'il vous plaît. || 고맙습니다. 
 Standardiste: Tout de suite, monsieur. || 바로 가져오겠습니다.
 
 ## 2. La procédure — 클레망의 사무실, 오전 8시 30분
-Standardiste: Voici le classeur, monsieur. Le café est sur la table. || 바인더 여기 있습니다, 선생님. 커피는 탁자 위에 있어요.
+> La standardiste revient avec le classeur et pose le café sur la table. || 안내 직원이 바인더를 가져오고 커피를 탁자에 놓는다.
 Clément: Merci. Restez, j'ai besoin d'un témoin. Page un : définition de la rupture. || 고맙습니다. 증인이 필요하니 계세요. 1쪽, 두절의 정의.
 Standardiste: « Un signal attendu qui manque deux fois de suite. » || "기대된 신호가 연속 두 번 오지 않을 때."
 Clément: Hier soir, il manquait déjà. Ce matin, c'est la deuxième fois. || 어제 저녁에도 없었습니다. 오늘 아침이 두 번째입니다.
@@ -39,8 +39,8 @@ Clément: Un point de repli, au jardin du Pharo, banc numéro quatre. En dernier
 Standardiste: C'est très bien conçu. Monsieur Benali pense à tout. || 아주 잘 설계됐네요. 베날리 씨는 모든 걸 생각하시는군요.
 Clément: Sauf à sa propre disparition. Cette page-là manque. || 자기 자신의 실종만 빼고요. 그 쪽은 빠져 있습니다.
 Standardiste: Un procédé parfait ne prévoit pas le départ de son auteur, alors ? || 그럼 완벽한 절차는 설계자의 이탈을 예상하지 않는다는 건가요?
-Clément: Voilà. Appelez le téléphone de Samir, je vais laisser un message neutre. || 그렇습니다. 사미르 전화를 연결해 주세요, 중립적인 메시지를 남기겠습니다.
-Standardiste: Boîte vocale, monsieur. Je vous passe l'enregistrement. || 음성사서함입니다, 선생님. 녹음으로 연결합니다.
+Clément: Voilà. Appelez le téléphone de Samir, je veux l'entendre moi-même. || 그렇습니다. 사미르 전화를 걸어 주세요, 제가 직접 들어 보겠습니다.
+Standardiste: Ça ne sonne même pas, monsieur. Seulement une tonalité d'erreur. || 신호음도 가지 않습니다, 선생님. 오류음만 나옵니다.
 
 ## 3. La boîte morte — 졸리에트 다리 아래, 오전 10시
 Collègue: Je suis dans la camionnette, côté nord. Vous me recevez ? || 북쪽 승합차 안입니다. 들리십니까?
@@ -76,7 +76,7 @@ Clément: Je comprends. Merci pour votre aide. || 알겠습니다. 도와주셔�
 Opératrice: Je vous en prie. Bonne journée. || 별말씀을요. 좋은 하루 되세요.
 Clément: Bonne journée à vous aussi. || 당신도 좋은 하루 되세요.
 
-## 5. Le point de repli — 파로 정원, 오후 2시
+## 5. Le point de repli — 파로 정원, 오후 2시 40분
 Collègue: Je suis sur la terrasse du café, en face. Je vous vois sur le banc. || 맞은편 카페 테라스에 있습니다. 벤치에 앉은 모습이 보입니다.
 Clément: Quatrième banc, journal ouvert. Le protocole dit vingt minutes. || 네 번째 벤치, 신문을 펼쳤습니다. 규정은 20분입니다.
 Collègue: Quelqu'un doit venir avec un livre vert sous le bras. || 초록색 책을 옆구리에 낀 사람이 와야 하죠.
@@ -119,8 +119,8 @@ Clément: Ce n'est pas un départ précipité. C'est un départ préparé. || �
 Gardienne: Dans le tiroir de la cuisine, il y a une enveloppe pour vous. || 부엌 서랍에 선생님께 온 봉투가 있어요.
 Clément: Pour moi ? Comment le savez-vous ? || 저에게요? 어떻게 아십니까?
 Gardienne: Il m'avait dit : « Quelqu'un viendra, donnez-la-lui. » || 이렇게 말했어요. "누가 올 거예요, 그 사람에게 주세요."
-Clément: Pourquoi ne pas me l'avoir dit hier au téléphone ? || 어제 전화로 왜 말씀 안 하셨습니까?
-Gardienne: Je n'ouvre pas le courrier des autres, monsieur. Ouvrez-la. || 남의 우편물은 열지 않습니다, 선생님. 열어 보세요.
+Clément: Pourquoi ne pas me l'avoir dit tout à l'heure, au téléphone ? || 아까 전화로 왜 말씀 안 하셨습니까?
+Gardienne: Je voulais d'abord voir votre carte, monsieur. Ouvrez-la. || 먼저 신분증을 보고 싶었습니다, 선생님. 열어 보세요.
 Clément: Une seule ligne : « Ne cherche pas Colibri. » || 한 줄뿐입니다. "콜리브리를 찾지 마."
 Gardienne: C'est tout ? Pas de signature ? || 그게 다예요? 서명도 없고요?
 Clément: Pas de signature, mais c'est bien son écriture. || 서명은 없지만 틀림없는 그의 필체입니다.
@@ -130,14 +130,14 @@ Gardienne: Vous avez l'air triste, monsieur. Il était poli, ce garçon. || 슬�
 Aubry: Dites-moi ce que vous avez trouvé. Sans commentaire. || 찾아낸 것을 말하세요. 논평 없이요.
 Clément: La boîte morte est vide. Le point de repli est surveillé par un inconnu. || 비밀 보관함은 비어 있습니다. 후퇴 지점은 모르는 사람이 감시합니다.
 Aubry: Et Samir ? || 사미르는요?
-Clément: Son téléphone est suspendu depuis hier soir. Son appartement est vidé avec soin. || 전화는 어제 저녁부터 정지됐고, 아파트는 말끔히 비워졌습니다.
-Aubry: Vidé ? Il a emporté des objets ? || 비워졌다고요? 물건을 가져갔습니까?
-Clément: Non. Il n'en a presque pas laissé. Il a effacé ses traces. || 아뇨. 거의 남겨 두지 않았습니다. 흔적을 지웠습니다.
+Clément: Son téléphone est suspendu depuis hier soir. Son appartement est rangé avec soin. || 전화는 어제 저녁부터 정지됐고, 아파트는 꼼꼼히 정리돼 있습니다.
+Aubry: Rangé ? Il n'a rien emporté ? || 정리돼 있다고요? 아무것도 안 가져갔습니까?
+Clément: Une valise, pas plus, d'après la gardienne. Il a effacé ses traces. || 관리인 말로는 가방 하나뿐입니다. 흔적을 지웠습니다.
 Aubry: Vous avez trouvé un mot ? || 쪽지를 찾았습니까?
 Clément: Une ligne : « Ne cherche pas Colibri. » Je vous la remets. || 한 줄이었습니다. "콜리브리를 찾지 마." 이걸 드리겠습니다.
 Aubry: Une injonction, ou un avertissement ? || 명령입니까, 경고입니까?
 Clément: Je n'en sais rien. Les deux, peut-être. || 모르겠습니다. 어쩌면 둘 다.
-Aubry: Il vous avait demandé une semaine. Il ne vous en a laissé que trois jours. || 그가 일주일을 요청했는데, 사흘밖에 안 남겼군요.
+Aubry: Vous lui aviez donné cinq jours. Il n'a même pas attendu la fin du délai. || 닷새를 주셨는데, 그는 기한이 끝나기도 전에 떠났군요.
 Clément: Ou il a décidé que le délai ne servait plus à rien. || 아니면 기한이 더는 쓸모없다고 판단했거나요.
 Aubry: Que comptez-vous faire ? || 어떻게 할 생각입니까?
 Clément: Reprendre toutes les données, depuis le premier rapport. || 첫 보고서부터 모든 자료를 다시 정리하겠습니다.
@@ -151,10 +151,10 @@ Clément: Je les prends. Et aussi les copies du registre du port. || 가져가�
 Archiviste: Celles que monsieur Benali a déposées ? || 베날리 씨가 맡겨 둔 것들 말입니까?
 Clément: Précisément. Avec ses annotations au crayon. || 정확히 그것들입니다. 연필 주석이 달린 채로요.
 Archiviste: Il faut signer le registre de sortie. Date, heure, motif. || 반출 장부에 서명하셔야 합니다. 날짜, 시각, 사유요.
-Clément: Motif : « analyse rétrospective ». J'ajoute la date d'hier. || 사유는 "회고적 분석"입니다. 날짜는 어제로 적어 두죠.
-Archiviste: Hier ? Vous êtes sûr ? || 어제요? 확실하십니까?
-Clément: Non. Je plaisante, la date du jour suffira. || 아뇨, 농담입니다. 오늘 날짜면 됩니다.
-Archiviste: Vous êtes le premier à plaisanter ici depuis deux ans. || 여기서 농담하신 분은 2년 만에 처음입니다.
+Clément: Motif : « analyse rétrospective ». Et à la ligne « urgence », que mettre ? || 사유는 "회고적 분석"입니다. 그리고 "긴급" 칸에는 뭘 적죠?
+Archiviste: Rien. Personne n'est jamais pressé, ici. || 아무것도요. 여기서는 아무도 서두르지 않으니까요.
+Clément: Alors je serai le premier. || 그럼 제가 처음이 되겠군요.
+Archiviste: Et le premier à plaisanter depuis deux ans. || 그리고 2년 만에 처음 농담하는 분이기도 하고요.
 Clément: C'est que je n'ai plus grand-chose d'autre à faire de ma soirée. || 오늘 밤 달리 할 일이 없는 탓이겠죠.
 Archiviste: Voulez-vous un chariot pour les cartons ? || 상자를 옮길 수레가 필요하십니까?
 Clément: Volontiers. Je les monte jusqu'à mon bureau. || 고맙습니다. 제 사무실까지 올려 가겠습니다.

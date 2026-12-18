@@ -22,7 +22,7 @@
 
 **L'officier** : Surtout si elle n'a pas été brûlée. Quelqu'un a pu la noter sans que vous le sachiez.
 
-**Clément** : Je comprends. Qui devrai-je être, cette fois ?
+**Clément** : Je comprends. Qui dois-je être, cette fois ?
 
 **L'officier** : Marc Duret, quarante et un ans, acheteur dans une société d'équipements hydrauliques.
 
@@ -222,7 +222,7 @@
 
 **Un vendeur** : Deux cents francs. Il est très sucré, mais bon.
 
-**Clément** : Je prends un peu de sucre, merci. Vous êtes ici tous les soirs ?
+**Clément** : Avec peu de sucre, alors. Vous êtes ici tous les soirs ?
 
 **Un vendeur** : Tous les soirs, de six heures à minuit. Je connais tout le monde.
 
@@ -268,7 +268,7 @@
 
 *(Il verrouille la porte et cale une chaise sous la poignée. Une habitude, pas une peur.)*
 
-### 장면 9. La réunion du matin — 호텔 조식당, 다음 날 아침 7시
+### 장면 9. Le petit déjeuner — 호텔 조식당, 다음 날 아침 7시
 
 **Le serveur** : Bonjour monsieur. Café, thé ou jus d'orange ?
 
@@ -609,13 +609,13 @@
 
 **La secrétaire** : 내일 뵙겠습니다, 뒤레 씨.
 
-*(그는 전화를 끊는다. "마담"은 아우브리와 정해 둔 말로 "이상 없이 도착"이라는 뜻이다.)*
+*(그는 전화를 끊는다. "마담"은 오브리와 정해 둔 말로 "이상 없이 도착"이라는 뜻이다.)*
 
 *(평범하고 밋밋하고 거의 지루한 통화. 위장 통화의 가장 좋은 점이다.)*
 
 *(그는 문을 잠그고 손잡이 밑에 의자를 괴어 둔다. 두려움이 아니라 습관이다.)*
 
-### 장면 9. La réunion du matin — 호텔 조식당, 다음 날 아침 7시
+### 장면 9. Le petit déjeuner — 호텔 조식당, 다음 날 아침 7시
 
 **Le serveur** : 안녕하세요. 커피, 차, 오렌지 주스 중 뭘로 하시겠어요?
 

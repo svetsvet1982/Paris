@@ -37,7 +37,7 @@ Le vieux monsieur: Et si ma sœur avait voulu changer d'écriture à la fin ? ||
 Clément: Cela arrive. Mais on change rarement tout à la fois, et jamais dans la durée. || 그럴 수 있습니다. 하지만 한꺼번에 다 바꾸기는 드물고, 오래 유지하지도 못합니다.
 Le vieux monsieur: Vous me redonnez espoir, monsieur. Je n'ai pas votre patience. || 희망이 생기네요, 선생. 저는 선생 같은 인내심이 없어요.
 Clément: La patience s'apprend à force de salles d'attente. || 인내는 대기실을 거치면서 배우는 겁니다.
-La secrétaire: Monsieur Laporte, madame Rossignol vous reçoit. || 라포르트 씨, 로시뇰 선생님이 맞이하십니다.
+La secrétaire: Monsieur Laporte, madame Rossignol vous reçoit. || 라포르트 씨, 로시뇰 선생님이 들어오시라고 하십니다.
 Le vieux monsieur: Bonne chance ! Que les lettres vous soient favorables. || 행운을 빕니다! 글자들이 당신 편이길요.
 
 ## 3. Le cabinet — 감정사 연구실, 오전 10시
@@ -79,8 +79,8 @@ Madame Rossignol: Regardez la première période. Un mouvement ample, rapide, la
 Clément: Je l'ai observé aussi, à Bruxelles. Cette boucle en haut, avant le « W ». || 브뤼셀에서 저도 봤습니다. "W" 앞 위쪽의 그 고리요.
 Madame Rossignol: Les deuxième et troisième périodes diffèrent beaucoup. Mouvement plus lent, plus appuyé. || 두 번째와 세 번째 시기는 많이 달라요. 움직임이 더 느리고 필압이 강하죠.
 Clément: Cela suggère un autre scripteur, non ? || 다른 필자를 시사하는 것 아닌가요?
-Madame Rossignol: Cela suggère une imitation lente. Mais prudence. Regardons les détails sans intention. || 느린 모방을 시사해요. 하지만 신중해야 합니다. 의도 없이 세부를 봅시다.
-Clément: Que remarquez-vous, sans intention ? || 의도 없이 보면 무엇이 눈에 띕니까?
+Madame Rossignol: Cela suggère une imitation lente. Mais prudence. Regardons les détails sans a priori. || 느린 모방을 시사해요. 하지만 신중해야 합니다. 선입견 없이 세부를 봅시다.
+Clément: Que remarquez-vous, sans a priori ? || 선입견 없이 보면 무엇이 눈에 띕니까?
 Madame Rossignol: Le « a » est fermé par un petit crochet vers l'intérieur. Je le retrouve dans les trois signatures. || "a"가 안쪽으로 작은 갈고리를 만들며 닫혀 있어요. 세 서명 모두에서 보입니다.
 Clément: Cela ne suffit pas, vous me l'avez dit. || 그것만으로는 부족하다고 하셨죠.
 Madame Rossignol: Non. Mais regardez les deux signatures tardives : le « t » est barré à droite, d'un coup sec. || 맞아요. 하지만 나중 두 서명을 보세요. "t"의 가로획이 오른쪽에서 짧고 날카롭게 그어져 있어요.
@@ -92,8 +92,8 @@ Clément: Alors la deuxième et la troisième, c'est la même personne ? || 그�
 Madame Rossignol: Je dis seulement qu'il y a une habitude constante. Je n'ai pas dit « même personne ». || 일관된 습관이 있다고만 말하는 겁니다. "같은 사람"이라고는 안 했어요.
 
 ## 6. Le café du palais — 법원 근처 카페, 낮 12시 반
-Le serveur: Une salade niçoise, un croque-monsieur, et deux cafés. Vous avez pris le même ? || 니수아즈 샐러드와 크로크무슈, 커피 두 잔입니다. 같은 걸로 시키셨나요?
-Madame Rossignol: Un café serré, merci. Ce n'est pas la peine de poser les deux assiettes au même endroit. || 진한 커피로요, 고마워요. 접시 둘을 같은 자리에 놓을 필요는 없어요.
+Le serveur: Une salade niçoise, un croque-monsieur, et deux cafés. C'est bien cela ? || 니수아즈 샐러드와 크로크무슈, 커피 두 잔입니다. 맞나요?
+Madame Rossignol: C'est bien cela, mais un café serré pour moi, merci. || 맞아요, 다만 저는 진한 커피로 부탁해요.
 Clément: Je vous ai invitée pour vous remercier de votre franchise. || 솔직하게 말해 주신 데 감사해서 초대했습니다.
 Madame Rossignol: Je ne suis pas franche, monsieur Laporte. Je suis exacte, c'est différent. || 저는 솔직한 게 아니에요, 라포르트 씨. 정확한 거죠. 다릅니다.
 Clément: Alors permettez-moi de saluer votre exactitude. Vous mangez toujours si vite ? || 그럼 정확함에 경의를 표하게 해 주세요. 늘 그렇게 빨리 드십니까?
@@ -111,11 +111,11 @@ Madame Rossignol: Je n'ai pas dit cela. Vous voyez bien que votre café refroidi
 > De retour au cabinet, elle déplace deux pièces et en sort une troisième, plus grande. || 연구실로 돌아와 그녀는 자료 두 장을 치우고 더 큰 세 번째 자료를 꺼낸다.
 Madame Rossignol: Cette page de registre, vous me l'avez donnée comme document complémentaire, sans explication. || 이 장부 쪽은 보충 문서로 설명 없이 주셨죠.
 Clément: C'est un extrait du registre parisien, avec des chiffres manuscrits. || 파리 장부의 발췌본입니다. 손으로 쓴 숫자가 있죠.
-Madame Rossignol: Regardez le « 7 » : barré au milieu, avec un empattement à gauche. Ce n'est pas une habitude française. || "7"을 보세요. 가운데 가로획이 있고 왼쪽에 받침이 있어요. 프랑스식 습관은 아닙니다.
-Clément: Un 7 barré, c'est plutôt répandu en Europe de l'Est ? || 가로획 있는 7은 동유럽 쪽에서 흔하지 않나요?
-Madame Rossignol: Aussi chez des gens formés à une certaine école de comptabilité, il y a longtemps. || 오래전 특정 회계 교육을 받은 사람들 사이에서도 그래요.
-Clément: Vous voulez dire que la personne a appris à écrire les chiffres avant les ordinateurs. || 컴퓨터 이전에 숫자 쓰는 법을 배운 사람이라는 말씀이군요.
-Madame Rossignol: Oui, quelqu'un de cinquante-cinq ans au moins, probablement beaucoup plus. || 네, 적어도 쉰다섯, 아마 훨씬 더 많을 겁니다.
+Madame Rossignol: Regardez le « 7 » : barré au milieu, avec un empattement à gauche. C'est ainsi qu'on l'enseignait aux comptables, autrefois. || "7"을 보세요. 가운데 가로획이 있고 왼쪽에 받침이 있어요. 예전에 회계사들에게 그렇게 가르쳤죠.
+Clément: Pour qu'on ne confonde jamais un 7 et un 1, je suppose ? || 7과 1을 절대 혼동하지 않게 하려고요, 맞습니까?
+Madame Rossignol: Exactement. Un geste de métier, appris bien avant les ordinateurs. || 그렇습니다. 컴퓨터가 나오기 훨씬 전에 배운 직업적 동작이에요.
+Clément: Quel âge cela donne-t-il à cette main ? || 그럼 이 손의 나이는 어느 정도입니까?
+Madame Rossignol: Quelqu'un de cinquante-cinq ans au moins, probablement beaucoup plus. || 적어도 쉰다섯, 아마 훨씬 더 많을 겁니다.
 Clément: Et cette main de chiffres, vous la retrouvez dans les signatures des périodes deux et trois ? || 이 숫자의 손을 두 번째, 세 번째 시기 서명에서도 찾으십니까?
 Madame Rossignol: Je retrouve la même économie de gestes, le même appui sur le « t ». || 같은 동작의 절제, "t"에 같은 눌림이 보입니다.
 Clément: Ce n'est pas une preuve. C'est un air de famille. || 증거가 아니라 집안 내력 같은 거군요.
@@ -156,7 +156,7 @@ Clément: Je préfère le retirer ici. Je n'aime pas que les documents voyagent.
 La secrétaire: Comme vous voudrez. Revenez dans huit jours. || 원하시는 대로요. 8일 후에 다시 오세요.
 
 ## 10. Le trottoir — 감정소 앞 길, 오후 4시 반
-> Dehors, Clément s'adosse au mur et relit ses notes une dernière fois. || 밖에서 클레망은 벽에 기대 메모를 마지막으로 다시 읽는다.
+> Dehors, Clément s'adosse au mur et relit ses notes une dernière fois. Son téléphone sonne. || 밖에서 클레망은 벽에 기대 메모를 마지막으로 다시 읽는다. 휴대전화가 울린다.
 > Habitude constante. Air de famille. Un sept barré. Quelqu'un qui écrit des chiffres depuis plus de quarante ans. || 일관된 습관. 집안 내력. 가로획 있는 7. 사십 년 넘게 숫자를 써 온 사람.
 > Wauters, onze ans plus tôt, signait vite. Puis une autre main est arrivée, lente, appliquée, patiente. || 11년 전 바우터스는 빠르게 서명했다. 그러다 다른 손이 왔다. 느리고 성실하고 인내심 있는.
 Aubry: Laporte, vous avez les conclusions ? Je n'ai qu'un quart d'heure. || 라포르트, 결론은 나왔습니까? 15분밖에 시간이 없습니다.
@@ -187,7 +187,7 @@ une habitude constante | B2 | 일관된 습관 | 장면 5
 un empattement | C1 | 글자 받침(세리프) | 장면 7
 je réserve le droit de | C1 | ~할 권리를 보유한다 | 장면 6
 un café serré | A2 | 진하게 뽑은 커피 | 장면 6
-Je suis exacte, pas franche | B2 | 저는 솔직한 게 아니라 정확한 것이다 | 장면 6
+je ne suis pas franche, je suis exacte | B2 | 솔직한 게 아니라 정확한 것이다 | 장면 6
 être en peine de + 동사원형 | C1 | ~하기 곤란하다, 난처하다 | 장면 8
 la convention d'honoraires | C1 | 수수료 약정서 | 장면 9
 un numéro d'engagement | C1 | 지출 결의 번호 | 장면 9

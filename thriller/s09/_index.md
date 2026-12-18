@@ -40,7 +40,6 @@
 | **C** | | | |
 | Ça fait du monde à convaincre | B2 | 설득할 사람이 많다 | 2 |
 | Ça restera entre nous | B2 | 우리끼리만 아는 걸로 할게 | 2 |
-| cachetée de cire | C1 | 밀랍으로 봉인된 | 15 |
 | un cadeau empoisonné | B2 | 독이 든 선물 (받으면 곤란한 호의) | 9 |
 | un camouflage | B2 | 위장 | 7 |
 | un canari dans la mine | C1 | 탄광의 카나리아 (조기 경보·함정 정보) | 2 |
@@ -70,11 +69,9 @@
 | convoquer / une convocation | B2 | 소환하다 / 소환 | 13 |
 | se corrige par réflexe | C1 | 반사적으로 바로잡다 | 4 |
 | se corrige par vanité | C1 | 허영 때문에 바로잡다 | 4 |
-| corrigeriez, ou si vous protégeriez | B2 | 감싸다 / 바로잡다 | 4 |
 | côté fenêtre, dans le sens de la marche | B1 | 창가 쪽, 진행 방향으로 | 6 |
 | un coup de main | B1 | 도움 | 6 |
 | Courtier en quoi | B2 | 중개인 | 3 |
-| un couteau d'office | C1 | 과도 | 15 |
 | **D** | | | |
 | dans quelle main elle a dormi | C1 | 어느 손안에서 잠들었는지 (비유) | 2 |
 | dans un rayon | B2 | 반경 안에 | 6 |
@@ -82,7 +79,6 @@
 | de nature différente | C1 | 성격이 다른 오류 | 4 |
 | De trop d'amitié, certainement. | C1 | 지나친 우정에는 분명히 | 15 |
 | de vive voix | B2 | 구두로 | 6 |
-| débarrasse la table | B2 | 식탁을 치우다 | 11 |
 | décliner votre identité | C1 | 신원을 밝히다 | 14 |
 | déconseillé | B2 | 만류하다 | 15 |
 | une demande de copie intégrale | B2 | 전체 사본 신청 | 8 |
@@ -99,12 +95,13 @@
 | une écoute | B2 | 감청 | 5 |
 | l'élégance du troc | C1 | 물물교환 | 5 |
 | Elle coûte plus cher que la réponse | C1 | 대답보다 값이 더 나간다 | 4 |
-| Emportée | B2 | 가져가다 / 넘기다 | 11 |
+| Emportée | B1 | 가져갔다 (emporter의 과거분사) | 11 |
 | en avance de deux minutes | B1 | 이 분 일찍 | 12 |
 | en bas âge | C1 | 어린 나이에 | 8 |
 | En cause | B2 | 문제가 되는, 관련된 | 10 |
 | en espèces | B1 | 현금으로 | 4 |
 | en observateur | B2 | 참관인 자격으로 | 13 |
+| en passant | B1 | 지나가는 김에, 지나가듯 | 7 |
 | en référer à ma hiérarchie | C1 | 상부에 보고하다 | 4 |
 | Une enquête mal reposée ressemble à une confession | C1 | 쉬지 못한 수사는 고백을 닮는다 | 6 |
 | éplucher | B1 | (채소) 껍질을 벗기다 | 12 |
@@ -121,8 +118,6 @@
 | un faisceau de signes | C1 | 징후의 다발 (여러 정황 증거) | 13 |
 | falsifié un registre | B2 | 호적부(등록부)를 위조하다 | 10 |
 | fermé le mardi | A2 | 화요일 휴업 | 3 |
-| la filature | B2 | 미행 | 8 |
-| un fondant au chocolat | B2 | 초콜릿 퐁당 (케이크) | 11 |
 | frise le doute de soi | C1 | 자기 불신에 가까워지다 | 2 |
 | fuiter | C1 | (정보가) 새다, 유출되다 | 5 |
 | **G** | | | |
@@ -143,11 +138,13 @@
 | Il ne figure nulle part | C1 | 어디에도 기재되어 있지 않다 | 7 |
 | Il se méfie, mais il n'a pas peur. | C1 | 경계는 하지만 겁은 먹지 않았다 | 10 |
 | Il vaut mieux être méthodique | B2 | 체계적인 편이 낫다 | 1 |
+| Il y a pire. | B1 | 더 나쁜 것도 있다 | 14 |
 | Il y a symétrie. | C1 | 대칭입니다 (서로 같은 처지다) | 9 |
 | Il y a une différence. | B2 | 차이가 있다 | 12 |
 | Ils avouent ce qu'ils veulent | C1 | 원하는 것만 자백한다 | 8 |
 | Des inquiétudes. Ce n'est pas un synonyme. | C1 | 우려였지, 동의어는 아닙니다 | 14 |
 | une insinuation | C1 | 암시, 빗대기 | 7 |
+| Une intuition n'est pas une preuve | B2 | 직감은 증거가 아니다 | 6 |
 | **J** | | | |
 | J'ai assisté à une erreur | C1 | 나는 실수를 지켜봤다 | 7 |
 | Je constate qu | B2 | ~임을 확인하다 | 10 |
@@ -164,13 +161,17 @@
 | Je ne l'ignorais pas. Je ne le savais pas. | C1 | 모르지 않았다 / 알지 못했다 (구분) | 12 |
 | Je ne vous l'ai pas dit. | C1 | 제가 그렇게 말한 적은 없습니다 (암묵적 시인) | 10 |
 | Je n'insiste pas | B2 | 고집하지 않겠다 | 8 |
+| Je préfère qu'elle te fasse du mal plus tard | C1 | 나중에 해가 되는 편이 낫다 | 15 |
 | Je présume | B2 | 그렇겠죠 (확인하며) | 5 |
 | Je suis simplement anglais | C1 | 그냥 영국인일 뿐이다 (냉소) | 5 |
+| je suis son outil | B2 | 나는 그의 도구다 | 11 |
 | Je suis une tombe | B2 | 나는 무덤이야 (비밀을 지킨다) | 7 |
-| Je tranche | B2 | 썰다, 자르다 | 12 |
+| Je tiens à ce qu'on le note | B2 | 기록해 두기를 원합니다 | 10 |
+| Je tranche | B1 | 썰다, 자르다 | 12 |
 | Je voulais que vous partiez avec des yeux | C1 | 눈을 가지고 떠나길 바랐다 | 8 |
 | Je vous l'accorde. | C1 | 그건 인정합니다 | 14 |
 | Je vous laisse choisir l'hypothèse | C1 | 가설은 당신이 고르세요 | 5 |
+| Les jours se confondent | B2 | 날들이 헷갈리다, 뒤섞이다 | 4 |
 | **L** | | | |
 | lacunaire | C1 | 빈틈이 있는 | 8 |
 | leurs états d'âme coûtent moins cher que les tiens | C1 | 그들의 심정이 네 것보다 값싸다 (비꼼) | 13 |
@@ -180,7 +181,7 @@
 | **M** | | | |
 | maillon par maillon | C1 | (사슬의) 고리 | 6 |
 | Maintenant, c'est ton tour. | B2 | 이제 네 차례다 | 15 |
-| mais par ce qu'il épargne | C1 | 자백은 아껴 둔 것으로 가치가 정해진다 | 11 |
+| mais par ce qu'il épargne | C1 | 자백의 가치는 아껴 둔 내용에 있다 | 11 |
 | Une maison de verre | B2 | 유리 집 (투명하되 감시당하는 곳) | 2 |
 | Les maîtres sont une forme de fuite | C1 | 스승은 하나의 유출 경로다 | 7 |
 | Manquement à l'obligation de signalement | C1 | 보고 의무 위반 | 15 |
@@ -201,13 +202,14 @@
 | mon oreillette | B2 | 이어피스 | 4 |
 | Mon silence est un service | C1 | 내 침묵은 서비스다 | 4 |
 | faire monter mes bagages | B1 | 짐을 올려 달라고 하다 | 3 |
+| un mort ne réclame rien | B2 | 죽은 사람은 아무것도 요구하지 않는다 | 11 |
 | Les morts ne se plaignent jamais. | C1 | 죽은 사람은 불평하지 않는다 | 10 |
-| Un mot de passage | B2 | 지나가는 말 | 7 |
 | Mot pour mot | B1 | 한 글자도 다르지 않게 | 7 |
 | motus | C1 | 쉿 (입 다물어) | 7 |
 | les murs ne tiennent plus | C1 | 벽이 더 버티지 못한다 | 5 |
 | Les murs ont des oreilles | B2 | 벽에도 귀가 있다 | 4 |
 | **N** | | | |
+| n'a pas envie d'avoir raison | B2 | 옳기를 바라지 않는다 | 13 |
 | Ne dramatise pas. | B2 | 극적으로 만들지 마 | 11 |
 | ne peut pas esquiver | B2 | 질문을 피하다 | 13 |
 | ne regarde plus | C1 | 의심은 더는 보지 않는다 | 13 |
@@ -218,6 +220,7 @@
 | Un nuage de lait | B2 | 우유 조금 | 6 |
 | Numéro vingt-trois | A2 | 23번 (대기 번호) | 8 |
 | **O** | | | |
+| On ne descend jamais à la bonne gare du premier coup | C1 | 처음부터 맞는 역에 내리는 사람은 없다 | 15 |
 | On ne nomme pas cela de la manipulation, mais de la courtoisie | C1 | 그건 조작이 아니라 예의라고 부른다 | 5 |
 | On ne peut pas cacher qu'on a parlé | C1 | 말했다는 사실은 숨길 수 없다 | 3 |
 | On ne peut plus rien reprocher à personne | C1 | 아무도 책망할 수 없다 | 6 |
@@ -253,7 +256,6 @@
 | une plaidoirie | C1 | 변론 | 14 |
 | plausible | B2 | 그럴듯한 | 2 |
 | Le plus beau des aveux est toujours une manœuvre. | C1 | 가장 아름다운 자백은 늘 책략이다 | 11 |
-| poinçonne le billet | B2 | 표에 펀치 구멍을 내다 | 15 |
 | points de concordance | C1 | 일치점 | 8 |
 | une porte close | C1 | 닫힌 문 | 3 |
 | une porte dérobée | C1 | 비밀 통로, 뒷문 | 6 |
@@ -274,7 +276,6 @@
 | Qu'il en soit ainsi | C1 | 그렇게 하도록 (접속법 3인칭 명령) | 2 |
 | **R** | | | |
 | raccompagne | B2 | 배웅하다 | 5 |
-| raccroche | B1 | 전화를 끊다 | 13 |
 | Raison de plus pour que | C1 | 그만큼 더 ~해야 한다 | 1 |
 | raisonnez en enquêteur | B2 | 수사관으로서 생각하다 | 9 |
 | le rayon des morts | C1 | 죽은 자들의 서가 | 8 |
@@ -290,7 +291,7 @@
 | reprenons | B1 | 다시 합시다 | 2 |
 | ressusciter | C1 | 되살리다 | 8 |
 | Reste à savoir qui. | C1 | 문제는 누구냐입니다 | 10 |
-| la réunion de service | B2 | 부서 회의 | 9 |
+| la réunion de service | B1 | 부서 회의 | 9 |
 | reviens sur mes pas | B2 | 왔던 길을 되돌아가다 | 4 |
 | une rumeur qui traîne | B2 | 떠도는 소문 | 1 |
 | **S** | | | |
@@ -305,7 +306,6 @@
 | la séance est-elle levée | C1 | 회의가 끝났다 | 15 |
 | la séance se poursuit | B2 | 회의를 계속합니다 | 9 |
 | sens de la formule | C1 | 말솜씨가 있다 | 14 |
-| Les sentiments ne sont pas des preuves | B2 | 느낌은 증거가 아니다 | 6 |
 | seuil de recevabilité | C1 | 증거 인정 기준 | 8 |
 | seulement omis | C1 | 생략하다, 빠뜨리다 | 12 |
 | si cela ne vous dérange pas | B1 | 괜찮으시다면 | 1 |
@@ -316,8 +316,7 @@
 | sortie temporaire | B2 | 일시 반출 | 8 |
 | un suiveur | B2 | 미행자 | 4 |
 | sur la cour | B1 | 안뜰 쪽 객실 | 3 |
-| une suspension d'audience | C1 | 휴정 | 14 |
-| une suspension de séance | C1 | 휴정 | 10 |
+| Surtout pas de contact visuel | B2 | 눈을 마주치지 마세요 | 8 |
 | Suspension de toutes les prérogatives | C1 | 정직(시키다), 권한을 정지하다 | 15 |
 | **T** | | | |
 | Une table pour deux | A2 | 두 명 자리 | 4 |
@@ -325,7 +324,7 @@
 | téléphones jetables | B2 | 일회용 전화 | 6 |
 | Les téléphones sont des vitres | C1 | 전화도 유리창이다 (모리스의 경구) | 2 |
 | témoigne contre lui | B2 | ~에게 불리하게 증언하다 | 13 |
-| Un test minuscule. | B2 | 아주 작은 시험 | 10 |
+| Un test minuscule. | B1 | 아주 작은 시험 | 10 |
 | tient en un nom | B2 | 이름 하나로 요약되다 | 9 |
 | tire-bouchon | B1 | 코르크 따개 | 12 |
 | tourne autour de | B2 | ~의 주위를 맴돌다 | 13 |
@@ -351,7 +350,8 @@
 | une version témoin | B2 | 대조용 판본 | 2 |
 | un vice de famille | C1 | 집안 내력의 결점 | 11 |
 | un visa | C1 | 확인 서명·날인 | 8 |
-| votre badge | B2 | 출입증 | 10 |
+| voir si vous corrigeriez | B2 | 바로잡는지 지켜보다 (과거에서 본 미래의 조건법) | 4 |
+| votre badge | B1 | 출입증 | 10 |
 | vous en veut | B2 | ~에게 원한을 품다 | 12 |
 | Vous êtes bien informé | C1 | 정보가 밝으시군요 (완곡한 놀람) | 4 |
 | Vous êtes bien mystérieux, pour un homme qui prétend ne rien cacher. | C1 | 아무것도 숨기지 않는다는 사람치고 꽤 신비롭군요 | 9 |
@@ -360,11 +360,11 @@
 | Vous n'avez pas à l'aimer. Vous avez à le démontrer | C1 | 좋아할 필요 없다, 입증하면 된다 | 7 |
 | Vous ne confirmez ni ne démentez | C1 | 확인도 부인도 하지 않으시는군요 | 3 |
 | Vous ne le croyez pas encore. Nuance. | C1 | 아직 그렇게 믿지 않는 거죠. 차이가 있습니다 | 10 |
+| Vous ne m'en voulez pas ? | B2 | 저를 원망하지 않으십니까? | 15 |
 | vous piéger | B2 | ~에게 덫을 놓다 | 10 |
 | vous raccompagner à votre poste | B2 | 자리까지 안내하다 | 10 |
 | Vous regardez une vitrine | B2 | 진열창을 보세요 (미행 중 시선을 돌리는 법) | 8 |
-| vous reprenez-vous | C1 | 말을 고치다 | 4 |
-| Une voûte tient sans clef | C1 | 둥근 천장은 쐐기돌 없이도 버틴다 | 8 |
+| Une voûte tient par toutes ses pierres | C1 | 둥근 천장은 모든 돌로 버틴다 (증거 하나가 아닌 겹침) | 8 |
 | Le vrai ne nuit qu'à ceux qui ont menti. | C1 | 진실은 거짓말한 사람에게만 해가 된다 | 12 |
 | **Z** | | | |
 | une zone neutre | B2 | 중립 지대 | 3 |

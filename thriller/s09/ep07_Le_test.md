@@ -24,7 +24,7 @@
 
 **Clément** : Alors ?
 
-**L'analyste** : Il a pris le train de Bruxelles à dix-huit heures, le jour des messages. Il est arrivé à Paris à dix-neuf heures cinquante.
+**L'analyste** : Il a pris le train de Bruxelles à dix-neuf heures, le jour des messages. Il est arrivé à Paris à vingt heures vingt-cinq.
 
 **Clément** : Il était donc à Paris à vingt heures quarante-deux.
 
@@ -130,7 +130,7 @@
 
 **L'analyste** : Je veux vous dire quelque chose avant que le résultat tombe.
 
-**Clément** : Dites.
+**Clément** : Un aveu avant le verdict ? Vous m'inquiétez.
 
 **L'analyste** : J'espère que ce n'est pas lui. Il m'a fait rire pendant six ans.
 
@@ -264,13 +264,13 @@
 
 **Clément** : Pourquoi me dire cela ?
 
-**Haddad** : Je vous le dois. Vous avez payé le café.
+**Haddad** : Considérez-le comme une avance sur le service que vous me devez.
 
 ### 장면 9. Le procès-verbal — 오브리의 집무실, 오후 3시
 
 **Aubry** : Résumez-moi la situation, sans l'ornement habituel.
 
-**Clément** : Une information donnée à un seul homme, oralement, est apparue à Beyrouth en vingt-quatre heures.
+**Clément** : Une information donnée à un seul homme, oralement, est apparue à Beyrouth en moins de deux jours.
 
 **Aubry** : Le nom de cet homme ?
 
@@ -326,7 +326,7 @@
 
 **Garnier** : Oui ?
 
-**Clément** : Rien. Un mot de passage. À demain.
+**Clément** : Rien. Je disais ça en passant. À demain.
 
 **Garnier** : À demain, Clément.
 
@@ -359,7 +359,7 @@
 | 21 | pudeur | C1 | 수치심, 조심스러움 | 장면 8 |
 | 22 | sans l'ornement habituel | C1 | 평소의 수사 없이 | 장면 9 |
 | 23 | Vous n'avez pas à l'aimer. Vous avez à le démontrer | C1 | 좋아할 필요 없다, 입증하면 된다 | 장면 9 |
-| 24 | Un mot de passage | B2 | 지나가는 말 | 장면 10 |
+| 24 | en passant | B1 | 지나가는 김에, 지나가듯 | 장면 10 |
 
 ---
 
@@ -375,7 +375,7 @@
 
 **Clément** : 그래서요?
 
-**L'analyste** : 메시지가 발송된 날 18시 브뤼셀발 기차를 탔어요. 19시 50분에 파리에 도착했고요.
+**L'analyste** : 메시지가 발송된 날 19시 브뤼셀발 기차를 탔어요. 20시 25분에 파리에 도착했고요.
 
 **Clément** : 그러면 20시 42분에는 파리에 있었군요.
 
@@ -481,7 +481,7 @@
 
 **L'analyste** : 결과가 나오기 전에 말씀드리고 싶은 게 있어요.
 
-**Clément** : 말씀하세요.
+**Clément** : 판결 전에 고백이라니, 걱정되는데요.
 
 **L'analyste** : 그가 아니길 바라요. 육 년 동안 저를 웃게 해 줬거든요.
 
@@ -615,13 +615,13 @@
 
 **Clément** : 왜 그걸 말합니까?
 
-**Haddad** : 빚졌으니까요. 커피값을 내셨잖아요.
+**Haddad** : 당신이 제게 빚진 호의의 선금이라고 생각하세요.
 
 ### 장면 9. Le procès-verbal — 오브리의 집무실, 오후 3시
 
 **Aubry** : 평소의 수사 없이 상황을 요약해 보세요.
 
-**Clément** : 한 사람에게만 구두로 준 정보가 스물네 시간 만에 베이루트에 나타났습니다.
+**Clément** : 한 사람에게만 구두로 준 정보가 이틀도 안 돼 베이루트에 나타났습니다.
 
 **Aubry** : 그 사람의 이름은요?
 
@@ -677,6 +677,6 @@
 
 **Garnier** : 응?
 
-**Clément** : 아무것도 아니야. 지나가는 말이야. 내일 보자.
+**Clément** : 아무것도 아니야. 그냥 지나가며 한 말이야. 내일 보자.
 
 **Garnier** : 내일 보자, 클레망.

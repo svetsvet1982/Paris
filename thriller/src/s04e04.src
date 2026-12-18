@@ -29,10 +29,10 @@ Inès: Dans les archives, au sous-sol. Je regarderai si vous voulez. || 지하 �
 La bibliothécaire: Bonjour. Vous avez un abonnement, ou vous prenez un ticket horaire ? || 안녕하세요. 회원증이 있으세요, 아니면 시간권을 끊으시겠어요?
 Clément: Un ticket d'une heure, s'il vous plaît. Combien de temps de connexion maximum ? || 한 시간권 주세요. 최대 접속 시간이 어떻게 되죠?
 La bibliothécaire: Deux heures par jour. Le poste douze est libre, au fond. || 하루 두 시간이에요. 12번 컴퓨터가 안쪽에 비어 있어요.
-Clément: Merci. Je cherche des résultats de ventes aux enchères, y a-t-il une base gratuite ? || 고마워요. 경매 결과를 찾으려는데 무료 데이터베이스가 있나요?
+Clément: Merci. Je cherche des résultats de ventes aux enchères. Y a-t-il une base gratuite ? || 고마워요. 경매 결과를 찾으려는데 무료 데이터베이스가 있나요?
 La bibliothécaire: Il y a un portail professionnel. Votre carte d'étudiant ? || 전문가용 포털이 있어요. 학생증 있으세요?
 Clément: Je suis un peu trop vieux pour cela. J'ai seulement ma pièce d'identité. || 학생증 쓰기엔 좀 늙었네요. 신분증만 있습니다.
-La bibliothécaire: Dans ce cas, je vous donne un code d'accès temporaire. Il expire dans trois heures. || 그럼 임시 접속 코드를 드릴게요. 세 시간 후에 만료돼요.
+La bibliothécaire: Dans ce cas, je vous donne un code d'accès temporaire. Il expire dans deux heures. || 그럼 임시 접속 코드를 드릴게요. 두 시간 후에 만료돼요.
 Clément: Parfait, c'est largement suffisant. || 좋아요, 충분합니다.
 La bibliothécaire: Je peux vous aider à lire les tableaux de résultats, si vous voulez. || 원하시면 결과표 읽는 걸 도와드릴게요.
 Clément: Volontiers. Je cherche un peintre de Lille, Théo Brandel. || 고맙습니다. 릴 출신 화가 테오 브랑델을 찾아요.
@@ -44,12 +44,12 @@ La bibliothécaire: Voilà. Leurs meilleurs prix ne dépassent pas trente mille 
 Clément: Donc une toile à cinq cent mille est anormale. Merci, madame. || 그러니 50만 유로짜리 그림은 비정상이네요. 고맙습니다.
 
 ## 3. Quatre critères — 센 강변 벤치, 점심 시간
-Garnier: Tu t'es dérangé pour me dire que ce prix est trop haut ? || 가격이 너무 높다고 말하려고 일부러 온 거야?
-Clément: Pour te dire pourquoi il l'est. Il y a quatre critères que j'applique. || 왜 높은지 말하려고. 내가 적용하는 기준이 네 가지 있어.
+Garnier: Un rendez-vous hors du jeudi, ce n'est pas la règle. Tu me déranges pour un prix trop haut ? || 목요일 외의 만남은 규칙에 없어. 가격이 너무 높다는 얘기로 날 부른 거야?
+Clément: Pour te dire pourquoi il l'est. J'applique quatre critères. || 왜 높은지 말하려고. 내가 적용하는 기준이 네 가지 있어.
 Garnier: Je t'écoute. Tu veux un sandwich ? || 들어 볼게. 샌드위치 먹을래?
 Clément: Volontiers, jambon-beurre. Premier critère : l'historique de prix. || 좋지, 잠봉뵈르로. 첫 번째 기준은 가격 이력.
 Garnier: Il n'y en a pas, et c'est justement le problème. || 이력이 없고, 그게 바로 문제야.
-Clément: Deuxième critère : la comparaison avec des pairs. Les prix de ses pairs sont vingt fois plus bas. || 두 번째는 동료 작가와의 비교. 동료들의 가격이 스무 배는 낮아.
+Clément: Deuxième critère : la comparaison avec des pairs. Les prix de ses pairs sont presque vingt fois plus bas. || 두 번째는 동료 작가와의 비교. 동료들의 가격이 거의 스무 배나 낮아.
 Garnier: Troisième ? || 세 번째는?
 Clément: Le réseau. Qui parle de lui ? Aucun critique sérieux, aucun musée, aucune foire. || 연결망. 누가 그를 이야기하나? 진지한 비평가도, 미술관도, 아트페어도 없어.
 Garnier: Et le quatrième ? || 네 번째는?
@@ -78,7 +78,7 @@ Inès: Si Odile apprend que je vous ai aidé, elle comprendra tout. Dépêchez-v
 Clément: Deux minutes. Et je remets la boîte dans l'ordre exact. || 2분이면 됩니다. 상자는 정확히 원래 순서로 돌려놓을게요.
 
 ## 5. Le mot « raisonnable » — 오달의 사무실
-Odile: Julien, une minute. Inès m'a dit que vous aviez posé des questions sur Brandel. || 쥘리앵, 잠깐요. 이네스가 브랑델에 대해 질문했다고 하더군요.
+Odile: Julien, une minute. On me dit que vous avez posé des questions sur Brandel. || 쥘리앵, 잠깐요. 브랑델에 대해 질문을 하고 다닌다고 들었어요.
 Clément: Je n'ai rien fait de répréhensible, je l'espère. || 나무랄 만한 일은 안 했길 바랍니다.
 Odile: Non, mais je préfère que vous me posiez directement vos questions. || 안 했어요. 하지만 질문은 제게 직접 하는 쪽이 좋겠어요.
 Clément: Très bien. Pourquoi avez-vous refusé ce peintre il y a deux ans ? || 알겠습니다. 2년 전에 그 화가를 왜 거절하셨나요?
@@ -101,13 +101,13 @@ Clément: Va pour la soupe de poisson. Et un verre de vin blanc ? || 생선 수�
 Inès: Pas pendant les heures de travail. Un thé glacé pour moi. || 근무 중엔 안 돼요. 저는 아이스티요.
 Le serveur: Je vous apporte tout cela. Du pain, pendant que vous patientez ? || 모두 갖다 드릴게요. 기다리시는 동안 빵 드릴까요?
 Clément: Volontiers, merci. Inès, une question sans rapport avec Brandel. || 그러죠, 고맙습니다. 이네스, 브랑델과 상관없는 질문이에요.
-Inès: Je parie qu'elle va être sans rapport avec rien du tout. || 분명 아무것과도 상관없지 않은 질문일걸요.
+Inès: Je parie que cette question a un rapport avec Brandel. || 분명 브랑델과 관련 있는 질문일걸요.
 Clément: Odile a des associés ? Des gens derrière la galerie ? || 오달에게 동업자가 있나요? 화랑 뒤에 있는 사람들요?
 Inès: Elle dit qu'elle a quelques « amis du lieu ». Je n'ai jamais vu leurs noms. || "화랑의 친구들"이 몇 있다고 해요. 이름은 본 적이 없어요.
 Clément: Ils financent les achats importants ? || 큰 구매 자금을 대 주나요?
 Inès: Parfois. C'est normal, une galerie a besoin de trésorerie. || 가끔요. 정상이에요, 화랑은 자금이 필요하니까요.
 Clément: Normal, en effet. Excusez ma curiosité. || 맞아요, 정상이죠. 호기심을 용서하세요.
-Inès: Vous avez beaucoup de curiosité pour quelqu'un qui est là depuis une semaine. || 일주일 된 사람치고 호기심이 아주 많네요.
+Inès: Vous avez beaucoup de curiosité pour quelqu'un qui est là depuis plus d'une semaine. || 일주일 넘은 사람치고 호기심이 아주 많네요.
 Clément: Je suis nouveau, je veux comprendre l'endroit où je suis. Vous n'êtes pas contente ? || 신입이니 있는 곳을 이해하고 싶어서요. 마음에 안 드세요?
 Inès: Si, mais soyez prudent. Odile a de la mémoire, et pas seulement pour les prix. || 아니에요, 하지만 조심하세요. 오달은 기억력이 좋고, 그건 가격에만 해당하지 않아요.
 
@@ -122,8 +122,8 @@ Le standardiste: Je ne sais pas. Il voyage beaucoup, entre Luxembourg et Bruxell
 Clément: Luxembourg, bien sûr. Merci de votre aide. || 룩셈부르크군요. 도와주셔서 감사합니다.
 Le standardiste: Je vous en prie. Voulez-vous laisser votre nom ? || 별말씀을요. 성함을 남기시겠어요?
 Clément: Non, ce n'est pas nécessaire. Je rappellerai. || 아니요, 필요 없습니다. 다시 걸게요.
-> Il raccroche. La ville du client Rouvière et le voyage de ce Nolan se recoupent. || 그는 전화를 끊는다. 고객 루비에르의 도시와 이 놀랑의 출장지가 겹친다.
-> Il pense à haute voix, sans que personne ne l'entende : Luxembourg encore, des répétitions et non des hasards. || 그는 아무도 듣지 못하게 속으로 되뇐다. 또 룩셈부르크, 우연이 아니라 반복이다.
+> Il raccroche. La ville du client Rouvière et les voyages de ce Nolan coïncident. || 그는 전화를 끊는다. 고객 루비에르의 도시와 이 놀랑의 출장지가 겹친다.
+> Il se dit, sans un mot : Luxembourg encore, une répétition et non un hasard. || 그는 말없이 속으로 되뇐다. 또 룩셈부르크, 우연이 아니라 반복이다.
 
 ## 8. L'accrochage — 화랑, 오후 늦게
 Odile: Julien, aidez-moi à décrocher ce cadre. Il est plus lourd qu'il n'en a l'air. || 쥘리앵, 이 액자 내리는 것 좀 도와줘요. 보기보다 무거워요.
@@ -131,7 +131,7 @@ Clément: Attendez, je prends l'autre côté. À trois : un, deux, trois. || 잠
 Odile: Doucement. Posons-le contre le mur, face visible. || 살살요. 벽에 기대 놓아요, 그림이 보이게요.
 Clément: Quelle toile met-on à la place ? || 그 자리에 어떤 그림을 거나요?
 Odile: « L'Heure creuse ». Le jeune de Strasbourg. Il mérite le meilleur mur. || "텅 빈 시간". 스트라스부르 청년의 작품요. 가장 좋은 벽을 받을 만해요.
-Clément: Vous avez dit qu'on ne défend bien que ce qu'on a découvert. || 발굴한 사람만 제대로 옹호할 수 있다고 하셨죠.
+Clément: Vous avez dit qu'on ne défend bien que ceux qu'on a découverts. || 발굴한 사람만 제대로 옹호할 수 있다고 하셨죠.
 Odile: Je le pense toujours. Le problème de Brandel, c'est que personne ne l'a découvert. || 지금도 그렇게 생각해요. 브랑델의 문제는 아무도 그를 발굴하지 않았다는 거예요.
 Clément: On l'a fabriqué, alors. || 그럼 만들어 낸 거군요.
 Odile: Je n'ai pas dit cela. Évitez de mettre des mots dans ma bouche. || 그렇게 말하지 않았어요. 제 입에 말을 넣지 마세요.
@@ -145,18 +145,18 @@ Odile: Vous avez de l'œil. Je commence à croire que je vais vous garder. || �
 ## 9. Appel du jeudi — 카페, 저녁
 Garnier: Pivoine, c'est moi. Tu as le numéro du lot et le nom du cabinet ? || 작약, 나야. 로트 번호와 사무소 이름 있어?
 Clément: Lot cent douze, Théo Brandel, et un cabinet Nolan, conseil en patrimoine, Luxembourg. || 112번, 테오 브랑델, 그리고 룩셈부르크의 놀랑 자산 컨설팅 사무소.
-Garnier: Rouvière a aussi une adresse luxembourgeoise. Je vérifie les recoupements. || 루비에르도 룩셈부르크 주소를 쓰지. 교차 확인할게.
+Garnier: Rouvière a aussi une adresse luxembourgeoise. Je fais les recoupements. || 루비에르도 룩셈부르크 주소를 쓰지. 교차 확인할게.
 Clément: Je ne veux pas t'imposer un faux départ. C'est peut-être une coïncidence. || 잘못된 출발점을 강요하고 싶진 않아. 우연일 수도 있어.
 Garnier: Tu me dis toujours que les coïncidences n'existent pas. || 너는 늘 우연은 없다고 하잖아.
 Clément: Je dis qu'elles sont rares. Il y a une nuance. || 드물다고 하는 거야. 뉘앙스가 있지.
 Garnier: Aubry a été claire : tu observes, tu ne touches à rien. Pas de démarche personnelle. || 오브리 국장님은 분명했어. 관찰만 하고 아무것도 건드리지 마. 개인 행동은 안 돼.
-Clément: J'ai été à la bibliothèque, pas dans un fichier privé. Je reste dans la règle. || 나는 도서관에 갔을 뿐 사적인 파일엔 안 들어갔어. 규칙 안에 있어.
+Clément: Je suis allé à la bibliothèque, pas dans un fichier privé. Je reste dans la règle. || 나는 도서관에 갔을 뿐 사적인 파일엔 안 들어갔어. 규칙 안에 있어.
 Garnier: Tu as pris un risque avec Inès. Elle ne sait pas qui tu es. || 이네스와 위험을 감수했잖아. 그녀는 네가 누군지 몰라.
 Clément: Elle sait que je suis curieux. Cela suffit. || 내가 호기심 많다는 건 알아. 그거면 충분해.
 Garnier: Fais attention. L'amitié, dans une légende, est le point faible. || 조심해. 위장 속의 우정은 약점이야.
 Clément: Je sais. Je pense à elle comme à une collègue, rien de plus. || 알아. 동료 이상으로는 생각 안 해.
 Garnier: Bien. J'envoie le nom Nolan à la cellule financière, et je te donne des nouvelles d'ici une semaine. || 좋아. 놀랑이라는 이름은 재무 분석 팀에 보내고 일주일 안에 소식 줄게.
-Clément: Bonne soirée, Antoine. Et merci du sandwich, l'autre jour. || 좋은 저녁 보내, 앙투안. 그리고 저번 샌드위치 고마워.
+Clément: Bonne soirée. Et merci du sandwich, l'autre jour. || 좋은 저녁 보내. 그리고 저번 샌드위치 고마워.
 
 ## 10. Le coup de fil d'Inès — 클레망의 아파트, 밤
 Inès: Julien ? Excusez-moi, je vous appelle chez vous. Vous dormiez ? || 쥘리앵? 집으로 전화해서 미안해요. 주무셨어요?
@@ -166,7 +166,7 @@ Clément: Beaucoup. Les trois lettres, la carte du cabinet Nolan. Merci du risqu
 Inès: Vous allez en parler à quelqu'un ? || 누군가에게 말할 건가요?
 Clément: À personne de la galerie. Je vous promets cela. || 화랑 사람에겐 아무에게도요. 약속해요.
 Inès: Et si Odile me pose la question ? || 오달이 제게 물으면요?
-Clément: Dites la vérité, partiellement. Que vous avez rangé une boîte. || 부분적으로 진실을 말하세요. 상자 하나를 정리했다고요.
+Clément: Dites une part de vérité : que vous avez rangé une boîte. || 진실의 일부만 말하세요. 상자 하나를 정리했다고요.
 Inès: Une demi-vérité vaut mieux qu'un mensonge, c'est cela ? || 반쪽 진실이 거짓보다 낫다, 그런 건가요?
 Clément: Qui vous a dit cela ? || 누가 그런 말을 했죠?
 Inès: Personne. Je l'ai inventé, mais vous avez eu l'air surpris. || 아무도요. 제가 지어냈는데 놀란 표정이시네요.
@@ -187,8 +187,8 @@ répréhensible | C1 | 나무랄 만한, 비난받을 | 장면 5
 entraîner qqn sur un terrain | C1 | ~를 (불편한) 영역으로 끌어들이다 | 장면 5
 Va pour... | B1 | ~로 하죠 | 장면 6
 Je parie que... | B1 | 분명 ~일 것이다 | 장면 6
-le conseil en patrimoine | B2 | 자산 컨설팅 | 장면 7
-se recouper | C1 | (정보가) 서로 맞아떨어지다 | 장면 7
+le conseil en patrimoine | B2 | 자산 컨설팅 | 장면 4
+faire des recoupements | B2 | 정보를 교차 확인하다 | 장면 9
 mettre des mots dans la bouche de qqn | C1 | 남의 입에 말을 넣다 | 장면 8
 Attendez, je prends l'autre côté | A2 | 잠깐만요, 반대쪽을 잡을게요 | 장면 8
 un faux départ | B2 | 잘못된 출발 | 장면 9

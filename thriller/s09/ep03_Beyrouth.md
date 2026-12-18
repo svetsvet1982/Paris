@@ -72,7 +72,7 @@
 
 **Clément** : La circulation est toujours aussi dense ?
 
-**Le chauffeur** : Dense ? Elle est une philosophie ! On n'avance pas, on médite.
+**Le chauffeur** : Dense ? C'est une philosophie ! On n'avance pas, on médite.
 
 **Clément** : Alors je méditerai avec vous jusqu'à la mer.
 
@@ -318,9 +318,9 @@
 
 **Aubry** : Parfait. Dormez, si c'est possible. Demain, c'est lui qui travaillera pour vous.
 
-**Clément** : Bonne nuit, madame. Sans vouloir vous offenser, vous avez parlé de lui avant que je l'aperçoive.
+**Clément** : Bonne nuit, madame. Vous parlez de cet homme comme d'une vieille connaissance.
 
-**Aubry** : Je n'ai rien dit de tel. Bonne nuit, Laporte.
+**Aubry** : Je parle de tout le monde ainsi. Bonne nuit, Laporte.
 
 ---
 
@@ -344,7 +344,7 @@
 | 14 | Courtier en quoi | B2 | 중개인 | 장면 7 |
 | 15 | Vous ne confirmez ni ne démentez | C1 | 확인도 부인도 하지 않으시는군요 | 장면 7 |
 | 16 | Je ne confirme que ce que je peux facturer | C1 | 청구할 수 있는 것만 확인한다 | 장면 7 |
-| 17 | fermé le mardi | A2 | 화요일 휴업 | 장면 8·9 |
+| 17 | fermé le mardi | A2 | 화요일 휴업 | 장면 8 |
 | 18 | Gardez la monnaie | A2 | 잔돈은 가지세요 | 장면 8 |
 | 19 | Nous sommes quittes | B2 | 비긴 셈입니다 | 장면 8 |
 | 20 | Le registre est confidentiel | B2 | 투숙 명부는 기밀이다 | 장면 9 |
@@ -459,7 +459,7 @@
 
 **Clément** : 중립 지대요? 외교적 의미로요?
 
-**Le correspondant** : 실용적인 의미로요. 호텔, 제과점, 터키탕. 모든 기관이 와 있지만 누구도 거기서 움직이지 않습니다.
+**Le correspondant** : 실용적인 의미로요. 호텔, 제과점, 하맘(전통 목욕탕). 모든 기관이 와 있지만 누구도 거기서 움직이지 않습니다.
 
 **Clément** : 왜죠?
 
@@ -659,6 +659,6 @@
 
 **Aubry** : 좋아요. 가능하면 주무세요. 내일은 그가 당신을 위해 일하게 될 겁니다.
 
-**Clément** : 안녕히 주무세요, 국장님. 실례지만 제가 알아채기 전에 이미 그를 말씀하셨네요.
+**Clément** : 안녕히 주무세요, 국장님. 그 남자를 오랜 지인처럼 말씀하시는군요.
 
-**Aubry** : 그런 말은 한 적 없습니다. 안녕히 주무세요, 라포르트.
+**Aubry** : 저는 모두를 그렇게 말합니다. 안녕히 주무세요, 라포르트.

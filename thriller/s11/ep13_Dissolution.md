@@ -148,7 +148,7 @@
 
 ### 장면 5. Le liquidateur — 법무부 복도와 사무실, 오후 4시
 
-**Le liquidateur** : Maître Roche, liquidateur désigné par ordonnance du tribunal. Enchanté, monsieur Laporte.
+**Le liquidateur** : Maître Ferrand, liquidateur désigné par ordonnance du tribunal. Enchanté, monsieur Laporte.
 
 **Clément** : Enchanté. J'ai déposé hier la demande de publication au greffe.
 
@@ -168,7 +168,7 @@
 
 **Clément** : Alors l'enjeu, c'est de prouver la fraude. Et de la prouver vite.
 
-**Le liquidateur** : Vite n'est pas dans le vocabulaire de ma profession. Précisément, je serai prudent.
+**Le liquidateur** : Vite n'est pas dans le vocabulaire de ma profession. Je serai donc prudent.
 
 **Clément** : Vous aurez les procès-verbaux de Genève et les dépositions des membres entendus.
 
@@ -192,7 +192,7 @@
 
 **Clément** : Je n'en promets pas. Deux cafés aussi ? Un noisette ?
 
-**Hélène** : Un noisette, merci. J'ai passé la journée à ne pas dire des choses. Ça donne soif.
+**Hélène** : Un noisette, merci. J'ai passé la journée à parler. Ça donne soif.
 
 **Clément** : Tu as eu le sentiment de trahir, aujourd'hui ?
 
@@ -234,7 +234,7 @@
 
 **Clément** : Ne plaisante pas.
 
-**Garnier** : Je plaisante pour ne pas pleurer, tu le sais bien. Comment va-t-elle, la petite ?
+**Garnier** : Je plaisante pour ne pas pleurer, tu le sais bien. Comment va-t-elle, ma fille ?
 
 **Clément** : Elle est protégée, par les soins d'Aubry. Elle ne sait rien, pour l'instant.
 
@@ -252,7 +252,7 @@
 
 **Clément** : Je te regarde, Antoine. Tu as changé de visage depuis la dernière fois.
 
-**Garnier** : Je ne me suis jamais regardé dans une glace depuis vingt ans. Peut-être qu'il est revenu.
+**Garnier** : Je ne me suis pas regardé dans une glace depuis vingt ans. Peut-être qu'il est revenu.
 
 **Clément** : Il te va mieux que l'autre.
 
@@ -262,7 +262,7 @@
 
 **Garnier** : Il se punit en parlant. C'est très lui.
 
-**Clément** : Il m'a dit que tu étais traître et que tu l'étais devenu. Les deux.
+**Clément** : Il m'a dit que tu avais trahi, et qu'on t'avait rendu traître. Les deux.
 
 **Garnier** : Les deux. Oui. Je n'ai jamais entendu de phrase plus juste, ni plus difficile à porter.
 
@@ -490,7 +490,7 @@
 
 ### 장면 5. Le liquidateur — 법무부 복도와 사무실, 오후 4시
 
-**Le liquidateur** : 로슈 변호사입니다, 법원 결정으로 지정된 청산인입니다. 반갑습니다, 라포르트 씨.
+**Le liquidateur** : 페랑 변호사입니다, 법원 결정으로 지정된 청산인입니다. 반갑습니다, 라포르트 씨.
 
 **Clément** : 반갑습니다. 어제 서기과에 공시 신청을 제출했습니다.
 
@@ -510,7 +510,7 @@
 
 **Clément** : 그럼 관건은 사기를 입증하는 것이고, 빨리 입증하는 것이군요.
 
-**Le liquidateur** : 빨리라는 말은 제 직업 어휘에 없습니다. 오히려 신중하겠습니다.
+**Le liquidateur** : 빨리라는 말은 제 직업 어휘에 없습니다. 그래서 신중하겠습니다.
 
 **Clément** : 제네바 의사록과 청취된 구성원들의 진술을 받으실 겁니다.
 
@@ -534,7 +534,7 @@
 
 **Clément** : 장담은 못 해. 커피도 두 잔? 아니면 누아제트?
 
-**Hélène** : 누아제트로. 하루 종일 말하지 않을 것들을 안 하고 있었더니 목이 마르네.
+**Hélène** : 누아제트로. 하루 종일 말만 했더니 목이 마르네.
 
 **Clément** : 오늘 배신한 느낌이 들었어?
 
@@ -576,7 +576,7 @@
 
 **Clément** : 농담하지 마.
 
-**Garnier** : 울지 않으려고 농담하는 거야, 알잖아. 아이는 어때?
+**Garnier** : 울지 않으려고 농담하는 거야, 알잖아. 내 딸은 어때?
 
 **Clément** : 아브리 국장이 보호하고 있어. 아직은 아무것도 몰라.
 
@@ -604,7 +604,7 @@
 
 **Garnier** : 말함으로써 스스로를 벌하는 거네. 아주 그다운 방식이야.
 
-**Clément** : 네가 배신자였고, 배신자가 된 사람이기도 하다고 했어. 둘 다.
+**Clément** : 네가 배신했고, 또 배신자로 만들어졌다고 했어. 둘 다.
 
 **Garnier** : 둘 다. 그래. 그보다 정확하고 견디기 어려운 말은 들어 본 적이 없어.
 

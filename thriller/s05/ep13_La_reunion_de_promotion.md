@@ -6,7 +6,7 @@
 | 첩보 기술 | 반응 관찰 |
 | 일상 장면 | 동창 저녁 |
 | 난이도 | B1~B2 |
-| 분량 | 대사 130턴 · 장면 10개 · 핵심 표현 20개 |
+| 분량 | 대사 132턴 · 장면 10개 · 핵심 표현 20개 |
 
 > 동기 모임 저녁에 클레망은 모리스에게서 배운 대로 기준 반응을 확인한 뒤, 대화 속에 후보 다섯 이름 중 둘을 슬쩍 섞는다. 아무도 눈에 띄게 반응하지 않지만 거울 속에서 한 잔이 멈추고, Hélène가 곧바로 화제를 바꾼다. 테라스에서 그녀는 친구들을 명단에 올리지 말라고 부탁한다.
 
@@ -20,7 +20,7 @@
 
 **Clément** : Je vous appelle parce que vous m'avez appris les archives. J'ai besoin de savoir regarder les gens.
 
-**Morisse** : Tu t'adresses à un vieux archiviste. Je ne suis pas psychologue.
+**Morisse** : Tu t'adresses à un vieil archiviste. Je ne suis pas psychologue.
 
 **Clément** : Vous êtes quelqu'un qui a observé les gens signer leurs papiers pendant quarante ans.
 
@@ -82,15 +82,15 @@
 
 **Un camarade** : C'est le prix de la banque d'affaires. Un menu à midi, un autre le soir.
 
-**Orme** : Bonsoir, Clément. Je suis ravi de vous voir.
+**Orme** : Bonsoir, Clément. Je suis ravi de te voir.
 
-**Clément** : Pascal. Nous nous tutoyons, non, entre anciens ?
+**Clément** : Pascal. Toujours ponctuel, à ce que je vois.
 
-**Orme** : Je préfère garder le vouvoiement. Cela donne de la dignité aux souvenirs.
+**Orme** : La ponctualité est la politesse de ceux qui n'ont rien à cacher.
 
-**Clément** : Alors vous me permettrez de lever mon verre à votre dignité.
+**Clément** : Alors je lève mon verre à ta ponctualité.
 
-**Orme** : Je l'accepte avec reconnaissance. Que prenez-vous ?
+**Orme** : Je l'accepte avec reconnaissance. Que prends-tu ?
 
 **Clément** : Un kir. Je veux une boisson modeste pour commencer.
 
@@ -106,7 +106,7 @@
 
 ### 장면 4. À table — 레스토랑 홀, 저녁 아홉 시
 
-**Hélène** : Place. Clément, à côté de moi. Orme, en face. Roy, à ta gauche.
+**Hélène** : On s'installe : Clément à côté de moi, Orme en face, Roy à ta gauche.
 
 **Orme** : Une disposition intelligente. Nous nous voyons tous.
 
@@ -154,7 +154,7 @@
 
 **Clément** : C'est ce que nous avons fait toute notre vie. Des questions dont on connaît la réponse.
 
-**Orme** : Je vous trouve bien mélancolique, ce soir.
+**Orme** : Je te trouve bien mélancolique, ce soir.
 
 **Clément** : Un peu de fatigue. Et ce bourgogne est dangereux.
 
@@ -172,7 +172,7 @@
 
 **Clément** : C'était une coïncidence. Même voiture, mêmes habitudes.
 
-**Roy** : Il m'a même payé une omelette. Enfin, je crois qu'il l'a mise sur sa note.
+**Roy** : Il m'a même offert une bière. Enfin, je crois qu'il l'a mise sur sa note de frais.
 
 **Orme** : Voilà bien l'administration. On dîne aux frais de la République et l'on s'en vante.
 
@@ -186,7 +186,7 @@
 
 **Clément** : Longue vie, et surtout, bonne conservation.
 
-**Orme** : Vous parlez des dossiers comme d'un fromage.
+**Orme** : Tu parles des dossiers comme d'un fromage.
 
 **Clément** : Les deux demandent du froid et de la patience.
 
@@ -202,13 +202,17 @@
 
 **Un camarade** : Ce vieux Salles ? On le disait lugubre.
 
-**Clément** : Il est surtout seul. Et chez nous, la solitude passe pour de la discrétion. Le lendemain, j'ai croisé Irène Fabre, à la documentation. Elle m'a dit une chose étrange.
+**Clément** : Il est surtout seul. Chez nous, la solitude passe pour de la discrétion.
+
+**Roy** : Et c'est tout ce que vous avez appris, cette semaine ?
+
+**Clément** : Non. J'ai aussi croisé Irène Fabre, à la documentation. Elle m'a dit une chose étrange.
 
 **Roy** : Quelle chose ?
 
-**Clément** : Qu'on se demandait dans le service si le registre des lectures était fiable. Je ne vois pas à qui il appartient. Orme et Roy sont assis côte à côte.
+**Clément** : Qu'on se demandait dans le service si le registre des lectures était fiable.
 
-*(Dans le miroir derrière le bar, un verre s'arrête à mi-chemin des lèvres.)*
+*(Dans le miroir derrière le bar, un verre s'arrête à mi-chemin des lèvres. Clément ne voit pas à qui il appartient : Orme et Roy sont assis côte à côte.)*
 
 *(Une demi-seconde, peut-être une seconde. Puis le verre repart.)*
 
@@ -270,7 +274,7 @@
 
 ### 장면 10. Le verre qui s'arrête — 파리, 거리, 자정
 
-**Morisse** : Tu as un air étrange, dans la voix. Raconte.
+**Morisse** : Tu as quelque chose d'étrange dans la voix. Raconte.
 
 **Clément** : J'ai prononcé deux noms. Aucun mot n'a changé. Mais un verre s'est arrêté.
 
@@ -278,7 +282,7 @@
 
 **Clément** : Je ne l'ai pas vu. Je regardais le miroir, comme vous me l'aviez conseillé.
 
-**Morisse** : Tu as bien fait de ne pas te retourner. Une preuve non vue vaut mieux qu'une erreur.
+**Morisse** : Tu as bien fait de ne pas te retourner. Un doute honnête vaut mieux qu'une erreur.
 
 **Clément** : Une seconde de pause. Cela n'a rien d'une preuve.
 
@@ -306,13 +310,13 @@
 
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
-| 1 | la ligne de base | C1 | 기준선 (평소 행동의 기준) | 장면 1 |
-| 2 | un stimulus | C1 | 자극 | 장면 1 |
+| 1 | la ligne de base | B2 | 기준선 (평소 행동의 기준) | 장면 1 |
+| 2 | un stimulus | B2 | 자극 | 장면 1 |
 | 3 | reprendre | B1 | (다시 말을) 잇다 | 장면 1 |
 | 4 | parier | B1 | 내기하다 | 장면 2 |
 | 5 | un cadeau empoisonné | B2 | 독이 든 선물, 곤란한 선물 | 장면 2 |
 | 6 | prendre de l'assurance | B2 | 자신감이 붙다 | 장면 3 |
-| 7 | le vouvoiement | B1 | 존댓말(vous 사용) | 장면 3 |
+| 7 | la ponctualité | B1 | 시간 엄수 | 장면 3 |
 | 8 | lever son verre à | B1 | ~을 위해 건배하다 | 장면 3 |
 | 9 | la sole meunière | B1 | 솔 뫼니에르 (생선 요리) | 장면 4 |
 | 10 | par-dessus ses lunettes | B2 | 안경 너머로 | 장면 4 |
@@ -399,15 +403,15 @@
 
 **Un camarade** : 투자은행의 대가야. 점심에 코스 하나, 저녁에 또 하나.
 
-**Orme** : 안녕하세요, 클레망. 뵙게 되어 반갑습니다.
+**Orme** : 안녕, 클레망. 보게 돼서 반가워.
 
-**Clément** : 파스칼. 동기끼리니까 말 놓지 않아요?
+**Clément** : 파스칼. 여전히 시간을 칼같이 지키는군.
 
-**Orme** : 저는 존댓말이 좋아요. 추억에 품위가 생기거든요.
+**Orme** : 시간 엄수는 숨길 게 없는 사람의 예의야.
 
-**Clément** : 그럼 당신의 품위를 위해 잔을 들게 해 주세요.
+**Clément** : 그럼 네 시간 엄수를 위해 잔을 들게.
 
-**Orme** : 감사히 받겠습니다. 뭘 드시겠어요?
+**Orme** : 고맙게 받을게. 넌 뭘 마실래?
 
 **Clément** : 키르요. 처음엔 소박한 걸로 하죠.
 
@@ -423,7 +427,7 @@
 
 ### 장면 4. À table — 레스토랑 홀, 저녁 아홉 시
 
-**Hélène** : 자리 정하자. 클레망은 내 옆. 오름은 맞은편. 루아는 네 왼쪽이고.
+**Hélène** : 앉자. 클레망은 내 옆, 오름은 맞은편, 루아는 네 왼쪽이야.
 
 **Orme** : 현명한 배치군요. 모두가 서로 보이니까요.
 
@@ -471,7 +475,7 @@
 
 **Clément** : 우리는 평생 그렇게 해 왔죠. 답을 아는 질문들만요.
 
-**Orme** : 오늘따라 많이 침울해 보이시네요.
+**Orme** : 오늘따라 많이 침울해 보이네.
 
 **Clément** : 피로한 탓이에요. 그리고 이 부르고뉴가 위험하네요.
 
@@ -489,7 +493,7 @@
 
 **Clément** : 우연이었어요. 같은 칸, 같은 습관이었죠.
 
-**Roy** : 오믈렛까지 샀어요. 아니, 자기 경비로 처리한 것 같지만요.
+**Roy** : 맥주까지 샀어요. 아니, 자기 경비로 처리한 것 같지만요.
 
 **Orme** : 행정부답군요. 공화국 경비로 식사하고 그걸 자랑하다니.
 
@@ -503,7 +507,7 @@
 
 **Clément** : 영원하길, 그리고 무엇보다 보존 상태 양호하길.
 
-**Orme** : 서류를 치즈 이야기하듯 하시네요.
+**Orme** : 서류를 치즈 이야기하듯 하는구나.
 
 **Clément** : 둘 다 서늘함과 인내가 필요하죠.
 
@@ -519,13 +523,17 @@
 
 **Un camarade** : 그 늙은 살 말이야? 음침하다고들 하던데.
 
-**Clément** : 외로울 뿐이에요. 우리 쪽에선 외로움이 신중함으로 통하죠. 다음 날 문서과의 이렌 파브르를 마주쳤는데 이상한 말을 하더군요.
+**Clément** : 외로울 뿐이에요. 우리 쪽에선 외로움이 신중함으로 통하죠.
+
+**Roy** : 이번 주에 알게 된 게 그것뿐입니까?
+
+**Clément** : 아니요. 문서과의 이렌 파브르도 마주쳤는데 이상한 말을 하더군요.
 
 **Roy** : 무슨 말이요?
 
-**Clément** : 부서에서 열람 대장이 믿을 만한지 의문시한다고요. 누구의 잔인지 알 수 없다. 오름과 루아가 나란히 앉아 있다.
+**Clément** : 부서에서 열람 대장이 믿을 만한지 의문시한다고요.
 
-*(바 뒤쪽 거울 속에서 잔 하나가 입술 앞 중간에서 멈춘다.)*
+*(바 뒤쪽 거울 속에서 잔 하나가 입술 앞 중간에서 멈춘다. 누구의 잔인지는 알 수 없다. 오름과 루아가 나란히 앉아 있다.)*
 
 *(반 초, 어쩌면 일 초. 그러고 나서 잔이 다시 움직인다.)*
 
@@ -595,7 +603,7 @@
 
 **Clément** : 못 봤어요. 말씀하신 대로 거울을 보고 있었거든요.
 
-**Morisse** : 돌아보지 않은 건 잘했네. 못 본 증거가 오류보다 낫지.
+**Morisse** : 돌아보지 않은 건 잘했네. 정직한 의심이 오류보다 낫지.
 
 **Clément** : 일 초의 정적이에요. 증거라고 할 수는 없죠.
 
@@ -611,7 +619,7 @@
 
 **Clément** : 틸욀의 것이요?
 
-**Morisse** : 그래. 잔이 말해 주지 않는 건 호적 대장이 더 잘 말해 주지.
+**Morisse** : 그래. 잔이 말해 주지 않는 건 신분 등록부가 더 잘 말해 주지.
 
 **Clément** : 같이 가시겠습니까?
 

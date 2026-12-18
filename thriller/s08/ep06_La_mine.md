@@ -86,9 +86,9 @@
 
 **Obame** : Voilà un arrangement honorable. Je prends le poulet, vous prenez le poisson.
 
-**Clément** : Vous vous appelez Obame, si je lis bien votre badge. Obame comme le chef de village ?
+**Clément** : Vous vous appelez Obame, si je lis bien votre badge. C'est un nom de la région de Moanda, n'est-ce pas ?
 
-**Obame** : Mon grand-oncle est chef. Dans les environs de Moanda. Pourquoi cette question ?
+**Obame** : Mon grand-oncle est chef de village, près de Moanda. Pourquoi cette question ?
 
 **Clément** : Par curiosité. J'aimerais comprendre ce que devient la part qui lui revient.
 
@@ -142,9 +142,9 @@
 
 **Le chauffeur** : On s'arrête vingt minutes. Il y a des brochettes, du manioc et de l'eau fraîche.
 
-**Clément** : Je vous offre les brochettes. J'ai honte de n'avoir encore rien payé.
+**Clément** : Je vous offre les brochettes. Vous m'avez donné la meilleure statistique de ma semaine.
 
-**Le chauffeur** : Vous avez payé le trajet. C'est déjà beaucoup. Madame, trois brochettes !
+**Le chauffeur** : Alors nous sommes quittes, mais je ne refuse pas. Madame, trois brochettes !
 
 **La cuisinière** : Voilà, monsieur. Piment ou pas ?
 
@@ -266,7 +266,7 @@
 
 **Aubry** : Dites-moi ce que vous avez appris, et ce qu'on vous a laissé entendre.
 
-**Clément** : Le permis de la SMO appartient à quatre-vingt-huit pour cent à la SMO elle-même. Les douze pour cent de la communauté sont gérés par Akanda, détenue à quatre-vingt-dix pour cent par Bwiti Conseil.
+**Clément** : La SMO détient quatre-vingt-huit pour cent du permis. Les douze pour cent de la communauté sont gérés par Akanda, détenue à quatre-vingt-dix pour cent par Bwiti Conseil.
 
 **Aubry** : Et Bwiti Conseil ?
 
@@ -278,7 +278,7 @@
 
 **Aubry** : Quel lien avec Cissé ?
 
-**Clément** : La concession a été signée par lui. Mais l'enveloppe, c'est ailleurs : quelqu'un a organisé les trois sociétés.
+**Clément** : La concession a été signée par lui. Mais la mécanique est ailleurs : quelqu'un a monté ces trois sociétés.
 
 **Aubry** : Un cabinet d'avocats ?
 
@@ -430,9 +430,9 @@
 
 **Obame** : 점잖은 타협이네요. 저는 닭, 선생님은 생선으로 하죠.
 
-**Clément** : 배지를 보니 오바메시군요. 촌장과 같은 오바메입니까?
+**Clément** : 배지를 보니 오바메시군요. 모아다 지역에 많은 성이죠?
 
-**Obame** : 종조부께서 촌장이에요. 모아다 근처에서요. 왜 물으세요?
+**Obame** : 종조부께서 모아다 근처 마을의 촌장이세요. 왜 물으세요?
 
 **Clément** : 호기심입니다. 그분께 돌아가야 할 몫이 어떻게 되는지 이해하고 싶어서요.
 
@@ -444,7 +444,7 @@
 
 **Clément** : 그걸 봐야 합니다. 종조부께서 저를 만나 주실까요?
 
-**Obame** : 선물을 들고 메모 수첩 없이 오시면요. 수첩을 의심하세요.
+**Obame** : 선물을 들고 메모 수첩 없이 오시면요. 수첩이라면 경계하시거든요.
 
 **Clément** : 빈손에 열린 귀로 가겠습니다.
 
@@ -486,9 +486,9 @@
 
 **Le chauffeur** : 이십 분 쉽니다. 꼬치, 마니옥, 시원한 물이 있어요.
 
-**Clément** : 꼬치는 제가 사겠습니다. 아직 아무것도 못 낸 게 부끄럽네요.
+**Clément** : 꼬치는 제가 사겠습니다. 이번 주 최고의 통계를 알려 주셨으니까요.
 
-**Le chauffeur** : 차비는 내셨잖아요. 그걸로 충분해요. 아주머니, 꼬치 세 개요!
+**Le chauffeur** : 그럼 비긴 셈이지만 사양은 안 할게요. 아주머니, 꼬치 세 개요!
 
 **La cuisinière** : 여기 있어요, 선생님. 고추 넣을까요, 뺄까요?
 
@@ -610,7 +610,7 @@
 
 **Aubry** : 알게 된 것과 암시받은 것을 말해 주세요.
 
-**Clément** : SMO 허가의 88퍼센트는 SMO 자체의 몫입니다. 공동체 12퍼센트는 아칸다가 관리하는데, 아칸다의 90퍼센트는 부위티 컨설팅이 갖고 있습니다.
+**Clément** : SMO가 허가의 88퍼센트를 갖고 있습니다. 공동체 12퍼센트는 아칸다가 관리하는데, 아칸다의 90퍼센트는 부위티 컨설팅이 갖고 있습니다.
 
 **Aubry** : 부위티 컨설팅은요?
 
@@ -622,7 +622,7 @@
 
 **Aubry** : 시세와는 어떤 연결입니까?
 
-**Clément** : 채굴권은 그가 서명했습니다. 하지만 봉투는 다른 곳입니다. 누군가 이 세 회사를 조직했어요.
+**Clément** : 채굴권은 그가 서명했습니다. 하지만 구조를 짠 곳은 따로 있습니다. 누군가 이 세 회사를 만들었어요.
 
 **Aubry** : 법률사무소입니까?
 

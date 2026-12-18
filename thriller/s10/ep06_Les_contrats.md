@@ -28,7 +28,7 @@
 
 **Clément** : Je ne vous poserai que celles dont la réponse vous protège. La première : êtes-vous menacé ?
 
-**Le douanier** : Pas directement. Mais un homme est venu à ma porte, il y a douze jours, pour me parler de ma fille.
+**Le douanier** : Pas directement. Mais un homme est venu à ma porte, il y a trois semaines, pour me parler de ma fille.
 
 **Clément** : Il vous a dit quoi, précisément ? Pas de ses mots à lui, mais de ce que vous avez compris.
 
@@ -86,7 +86,7 @@
 
 **Clément** : Sablier. Voilà qui explique les lettres effacées sur le mur de l'entrepôt.
 
-**Paul** : Ce nom ne vous est pas inconnu, à vous, n'est-ce pas ?
+**Paul** : Vous avez réagi comme si ce nom vous était familier.
 
 **Clément** : Il m'a occupé pendant toute une enquête. C'est un nom que je connais mieux que le mien.
 
@@ -146,7 +146,7 @@
 
 **Le serveur** : Parfait. Et à boire, pour les messieurs ?
 
-**Hassan** : Un jus de mangue pour moi. Je n'ai pas le droit de boire pendant le service.
+**Hassan** : Un jus de mangue pour moi. Pas d'alcool pendant le service.
 
 **Le serveur** : Je vous apporte tout cela dans dix minutes. Vous désirez du pain ?
 
@@ -206,9 +206,9 @@
 
 **Clément** : Je m'y rends demain, par vol de ligne, avec Inès et Paul.
 
-**Aubry** : Prenez aussi l'interprète. Il pourrait être utile avec les marins.
+**Aubry** : Gardez bien l'interprète avec vous. Il sera utile avec les marins.
 
-**Clément** : Il est déjà dans l'avion, dans mon esprit.
+**Clément** : Il figure déjà sur la liste des passagers, directrice.
 
 **Aubry** : Et Clément : ne cherchez pas Marchetti avant d'avoir une preuve. Il pourrait vous attendre.
 
@@ -341,7 +341,7 @@
 
 **Clément** : 대답이 당신을 지켜 주는 질문만 하겠습니다. 첫째, 위협을 받고 있습니까?
 
-**Le douanier** : 직접적으로는 아닙니다. 하지만 열이틀 전에 어떤 남자가 제 딸 이야기를 하러 집에 왔어요.
+**Le douanier** : 직접적으로는 아닙니다. 하지만 삼 주 전에 어떤 남자가 제 딸 이야기를 하러 집에 왔어요.
 
 **Clément** : 구체적으로 뭐라고 했습니까? 그의 말 그대로가 아니라 당신이 이해한 바를요.
 
@@ -399,7 +399,7 @@
 
 **Clément** : 사블리에. 창고 벽에 지워진 글자가 설명되는군요.
 
-**Paul** : 그 이름은 당신에게 낯설지 않죠?
+**Paul** : 그 이름에 익숙한 사람처럼 반응하셨어요.
 
 **Clément** : 한 사건 내내 저를 붙잡았던 이름입니다. 제 이름보다 더 잘 아는 이름이죠.
 
@@ -459,7 +459,7 @@
 
 **Le serveur** : 알겠습니다. 신사분들 음료는요?
 
-**Hassan** : 저는 망고 주스요. 근무 중엔 마시면 안 되니까요.
+**Hassan** : 저는 망고 주스요. 근무 중엔 술을 안 마시니까요.
 
 **Le serveur** : 십 분 안에 가져다 드리겠습니다. 빵도 드릴까요?
 
@@ -519,9 +519,9 @@
 
 **Clément** : 내일 정기편으로 이네스, 폴과 함께 갑니다.
 
-**Aubry** : 통역사도 데려가세요. 선원들과는 도움이 될 수 있어요.
+**Aubry** : 통역사를 꼭 곁에 두세요. 선원들과는 도움이 될 겁니다.
 
-**Clément** : 제 머릿속에서는 이미 비행기에 타 있습니다.
+**Clément** : 이미 탑승자 명단에 들어 있습니다, 국장님.
 
 **Aubry** : 그리고 클레망, 증거를 얻기 전에는 마르케티를 찾지 마세요. 그가 당신을 기다리고 있을 수 있어요.
 

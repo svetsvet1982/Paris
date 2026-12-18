@@ -172,17 +172,13 @@
 
 **Aubry** : Ah. Vous avez de bons yeux.
 
-**Clément** : Et vous m'avez dit tout à l'heure : « le troisième dossier ». Pourquoi pas le quatrième ?
+**Clément** : Et pourquoi la garder sous clé avec les autres, si rien ne s'est passé ?
 
-**Aubry** : Parce que le quatrième est encore en cours. Il ne s'est rien passé.
+**Aubry** : Parce qu'elle n'est pas la seule que je garde. Il y en a une cinquième, dont je ne montre même pas la chemise.
 
-**Clément** : Alors le cinquième ? Vous avez parlé de « cinq » en entrant, du bout des lèvres.
+**Clément** : Alors ce sont cinq opérations, et vous m'en montrez trois.
 
-**Aubry** : J'ai dit cinq ? Je me suis trompée.
-
-**Clément** : Madame, je ne vous crois pas, et vous le savez.
-
-**Aubry** : Vous avez raison de ne pas me croire. Il y a une cinquième opération.
+**Aubry** : Vous avez raison de ne pas me croire quand je dis « trois ». Il y a bien une cinquième opération.
 
 **Clément** : Et vous ne pouvez pas m'en parler.
 
@@ -191,6 +187,10 @@
 **Clément** : C'est une demande étrange : chercher une fuite sans connaître tout ce qui a fui.
 
 **Aubry** : C'est peut-être mieux ainsi. Vous chercherez sans préjugé.
+
+**Clément** : Ou sans boussole. Un préjugé, au moins, indique un nord.
+
+**Aubry** : Alors prenez le mien : méfiez-vous des gens qui arrivent trop tôt.
 
 ### 장면 7. Les règles du jeu — 국장실, 오전 9시 30분
 
@@ -339,8 +339,8 @@
 | 11 | une poignée de | B2 | 소수의, 한 줌의 | 장면 4 |
 | 12 | saisir l'Inspection | B2 | 감찰에 사건을 넘기다 | 장면 5 |
 | 13 | à huis clos | B2 | 비공개로, 밀실에서 | 장면 8 |
-| 14 | filtrer | B1 | (정보가) 새어 나가다 | 장면 4 |
-| 15 | du bout des lèvres | C1 | 입속말로, 마지못해 | 장면 6 |
+| 14 | filtrer | B2 | (정보가) 새어 나가다 | 장면 4 |
+| 15 | ne rien faire à moitié | B1 | 무엇이든 반쪽만 하지 않다 | 장면 8 |
 | 16 | travailler à découvert | B2 | 드러내 놓고 일하다 | 장면 7 |
 | 17 | Je ne dirai que quelques mots. | B1 | 몇 마디만 하겠습니다 | 장면 10 |
 
@@ -366,7 +366,7 @@
 
 **Clément** : 여덟 시에? 나한테는 아무 연락도 없었는데.
 
-**Garnier** : 그러니까 말이야. 메시지가 아니라 내 동료한테 낮게 말로 전했어.
+**Garnier** : 그러니까 말이야. 메시지가 아니라 낮은 목소리로 내 동료에게 말했어.
 
 **Clément** : 무슨 일인지 알아?
 
@@ -506,17 +506,13 @@
 
 **Aubry** : 아. 눈이 좋군요.
 
-**Clément** : 그리고 아까 "세 번째 건"이라고 하셨죠. 왜 네 번째는 아닌가요?
+**Clément** : 아무 일도 없었다면 왜 다른 것들과 함께 잠가 두십니까?
 
-**Aubry** : 네 번째는 아직 진행 중이기 때문입니다. 아무 일도 안 일어났어요.
+**Aubry** : 그것만 잠가 둔 게 아니니까요. 다섯 번째 건이 있는데, 서류철조차 보여 드리지 않습니다.
 
-**Clément** : 그럼 다섯 번째는요? 들어오실 때 입속말로 "다섯"이라고 하셨는데요.
+**Clément** : 그럼 작전이 다섯 건인데 세 건만 보여 주시는군요.
 
-**Aubry** : 제가 다섯이라고 했나요? 착각했네요.
-
-**Clément** : 국장님, 믿지 않습니다, 그리고 아시잖아요.
-
-**Aubry** : 믿지 않는 게 옳아요. 다섯 번째 작전이 있습니다.
+**Aubry** : "세 건"이라는 말을 믿지 않는 게 옳아요. 다섯 번째 작전은 분명히 있습니다.
 
 **Clément** : 그리고 저에게 말씀하실 수 없고요.
 
@@ -525,6 +521,10 @@
 **Clément** : 이상한 요청이군요. 무엇이 샜는지 다 모르는 채 유출을 찾으라니.
 
 **Aubry** : 어쩌면 그게 낫죠. 선입견 없이 찾게 될 테니.
+
+**Clément** : 아니면 나침반 없이겠죠. 선입견은 적어도 북쪽은 알려 주니까요.
+
+**Aubry** : 그럼 제 것을 쓰세요. 너무 일찍 오는 사람들을 경계하세요.
 
 ### 장면 7. Les règles du jeu — 국장실, 오전 9시 30분
 

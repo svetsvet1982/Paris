@@ -34,7 +34,7 @@
 
 **Inès** : Je vais demander un petit-déjeuner dans la chambre, pour gagner du temps.
 
-**Paul** : Prenez-moi un thé noir, et une tartine, avec de la confiture d'abricot.
+**Paul** : Commandez-moi un thé noir, et une tartine, avec de la confiture d'abricot.
 
 **Clément** : Je prends un jus d'orange. Il faut que les yeux restent frais toute la matinée.
 
@@ -76,7 +76,7 @@
 
 **Clément** : Cherchons un second témoin dans l'image. Un objet dont l'ombre contredirait la première.
 
-**Paul** : Le poteau à gauche. Son ombre part vers l'ouest, et celle du pick-up vers le nord-ouest.
+**Paul** : Le poteau à gauche. Son ombre part vers l'ouest, et celle du pick-up vers l'ouest-nord-ouest.
 
 **Inès** : Deux ombres de directions différentes, dans le même plan : cela dépasse la perspective.
 
@@ -160,9 +160,9 @@
 
 ### 장면 6. Le colonel revient — 대사관 정원, 14시 00분
 
-**Roux** : Votre équipe de reconnaissance aurait pu m'épargner une nuit blanche. Ils sont rentrés.
+**Roux** : L'équipe de reconnaissance de l'armée aurait pu m'épargner une nuit blanche. Elle est rentrée.
 
-**Clément** : Rien de grave, j'espère ? Ils ont trouvé autre chose que le poste vide ?
+**Clément** : Rien de grave, j'espère ? A-t-elle trouvé autre chose que le poste vide ?
 
 **Roux** : Des traces de pneus récentes, des douilles à terre, mais très peu. Dix tout au plus.
 
@@ -202,7 +202,7 @@
 
 **Clément** : Et le ciel ? Aucun oiseau, aucun insecte ?
 
-**Paul** : Aucun. Dans le Sahel, au matin, c'est quasi impossible. Même à minuit, il y a des criquets.
+**Paul** : Aucun. Au Sahel, au petit matin, c'est quasi impossible. Même à minuit, il y a des criquets.
 
 **Clément** : Donc : voix de studio, boucle de moteur, absence de faune, ombre incompatible.
 
@@ -220,7 +220,7 @@
 
 **Paul** : « DJB », puis un tiret, et un sept ou un un, difficile à dire.
 
-**Inès** : DJB, c'est le code habituel de l'aéroport de Djibouti, mais aussi celui d'un entrepôt portuaire.
+**Inès** : DJB, cela peut renvoyer à Djibouti, mais aussi au sigle d'un entrepôt portuaire.
 
 **Clément** : Un entrepôt portuaire, donc une logistique d'exportation. Pas une improvisation locale.
 
@@ -238,7 +238,7 @@
 
 **Inès** : Donc direction Djibouti. J'espère que mes valises sont prêtes.
 
-**Clément** : Elles le sont toujours, chez ceux qui servent. Réservez trois places.
+**Clément** : Elles le sont toujours, chez ceux qui servent. Réservez quatre places.
 
 ### 장면 9. Le rapport — 대사관 보안실, 18시 00분
 
@@ -254,7 +254,7 @@
 
 **Aubry** : Vous en êtes sûr ? Le ministère ne me pardonnera pas de me tromper sur une chose pareille.
 
-**Clément** : Sûr à quatre-vingt-cinq pour cent, directrice. Les quinze autres tiennent à la provenance.
+**Clément** : Sûr à quatre-vingt-cinq pour cent, directrice. Les quinze pour cent restants tiennent à la provenance.
 
 **Aubry** : Et la provenance ?
 
@@ -292,7 +292,7 @@
 
 **Inès** : C'est rare. Cela m'inquiète presque.
 
-**Clément** : Vous apprenez, madame Rivière. Dans ce métier, la gentillesse sans prix a toujours un prix.
+**Clément** : Vous apprenez vite, Inès. Dans ce métier, la gentillesse sans prix a toujours un prix.
 
 **Moussa** : Allons boire notre thé avant que cette conversation ne devienne trop philosophique.
 
@@ -305,7 +305,7 @@
 | 1 | un scellé | C1 | 봉인 | 장면 1 |
 | 2 | recoller | B2 | 다시 붙이다 | 장면 1 |
 | 3 | l'éphéméride | C1 | 천체력 | 장면 2 |
-| 4 | l'élévation du soleil | C1 | 태양 고도 | 장면 2 |
+| 4 | une élévation de X degrés | C1 | (각도) 고도 | 장면 2 |
 | 5 | incompatible avec | C1 | ~와 양립할 수 없는 | 장면 2·9 |
 | 6 | un montage | B2 | 합성, 편집 | 장면 3 |
 | 7 | diverger | C1 | 갈라지다, 벌어지다 | 장면 3 |
@@ -389,7 +389,7 @@
 
 **Clément** : 영상 속에서 두 번째 증인을 찾읍시다. 첫 그림자와 어긋나는 그림자를 가진 물체요.
 
-**Paul** : 왼쪽 전봇대요. 그림자는 서쪽으로, 픽업트럭 그림자는 북서쪽으로 뻗어 있어요.
+**Paul** : 왼쪽 전봇대요. 그림자는 서쪽으로, 픽업트럭 그림자는 서북서쪽으로 뻗어 있어요.
 
 **Inès** : 같은 평면에서 방향이 다른 그림자 둘이라니, 원근법으로 설명이 안 되네요.
 
@@ -473,7 +473,7 @@
 
 ### 장면 6. Le colonel revient — 대사관 정원, 14시 00분
 
-**Roux** : 정찰조가 내 밤샘을 막아 줄 수도 있었을 텐데. 돌아왔소.
+**Roux** : 군 정찰조가 내 밤샘을 덜어 줄 수도 있었을 텐데. 돌아왔소.
 
 **Clément** : 별일 없었길 바랍니다. 빈 초소 말고 다른 걸 찾았습니까?
 
@@ -533,7 +533,7 @@
 
 **Paul** : "DJB", 하이픈, 그리고 7인지 1인지 분간이 어려운 숫자요.
 
-**Inès** : DJB는 지부티 공항 코드이기도 하지만 항구 창고 코드이기도 해요.
+**Inès** : DJB는 지부티를 가리킬 수도 있지만 항구 창고의 약호일 수도 있어요.
 
 **Clément** : 항구 창고라면 수출 물류군요. 현지의 즉흥 행위가 아닙니다.
 
@@ -551,7 +551,7 @@
 
 **Inès** : 그럼 지부티로 가는 거군요. 짐 쌀 준비가 됐으면 좋겠네요.
 
-**Clément** : 이 일을 하는 사람은 항상 준비되어 있죠. 좌석 세 개를 예약하세요.
+**Clément** : 이 일을 하는 사람은 항상 준비되어 있죠. 좌석 네 개를 예약하세요.
 
 ### 장면 9. Le rapport — 대사관 보안실, 18시 00분
 
@@ -605,6 +605,6 @@
 
 **Inès** : 드문 일이네요. 오히려 불안할 정도예요.
 
-**Clément** : 배우고 계시군요, 리비에르 씨. 이 일에서 대가 없는 친절에는 늘 값이 붙어 있습니다.
+**Clément** : 빠르게 배우시는군요, 이네스. 이 일에서 대가 없는 친절에는 늘 값이 붙어 있습니다.
 
 **Moussa** : 이 대화가 너무 철학적으로 변하기 전에 차를 마시러 가죠.

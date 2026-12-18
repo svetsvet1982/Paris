@@ -88,7 +88,7 @@
 
 **Le contrôleur** : Madame prend les notes. C'est la procédure.
 
-**Clément** : Très bien. Et je suis ici en qualité de quoi ?
+**Clément** : Très bien. Et en quelle qualité suis-je ici ?
 
 **Le contrôleur** : D'agent entendu à titre d'information. Vous n'êtes pas mis en cause, pour l'instant.
 
@@ -172,7 +172,7 @@
 
 **Le contrôleur** : Pourquoi ?
 
-**Clément** : Parce que ma conclusion appartient à la directrice, pas à vous, avec respect.
+**Clément** : Parce que ma conclusion appartient à la directrice, pas à vous, avec tout le respect que je vous dois.
 
 **Le contrôleur** : Votre franchise est remarquée.
 
@@ -344,7 +344,7 @@
 | 2 | à titre d'information | B1 | 참고인으로, 참고용으로 | 장면 3 |
 | 3 | mettre en cause | B1 | 혐의를 두다, 연루시키다 | 장면 3 |
 | 4 | pour l'instant | A2 | 지금으로서는 | 장면 3 |
-| 5 | combler le vide | B1 | 빈 곳(침묵)을 메우다 | 장면 4 |
+| 5 | un blâme | B2 | 견책(경징계) | 장면 7 |
 | 6 | formuler une hypothèse | B1 | 가설을 세우다 | 장면 4 |
 | 7 | mot pour mot | B1 | 한마디 한마디 그대로 | 장면 4 |
 | 8 | ce n'est pas la même chose | A2 | 그건 같은 게 아니다 | 장면 1 |
@@ -519,7 +519,7 @@
 
 **Le contrôleur** : 왜죠?
 
-**Clément** : 제 결론은 국장님께 속하기 때문입니다. 실례지만 당신께가 아니라요.
+**Clément** : 제 결론은 국장님께 속하기 때문입니다. 감찰관님께 속하는 게 아니라요, 실례지만.
 
 **Le contrôleur** : 솔직함이 눈에 띄는군요.
 

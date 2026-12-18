@@ -6,7 +6,7 @@
 | 첩보 기술 | 정당한 방문 위장 (진짜 신분의 일부만 말하기) |
 | 일상 장면 | 구내식당 |
 | 난이도 | A2~B1 |
-| 분량 | 대사 134턴 · 장면 10개 · 핵심 표현 16개 |
+| 분량 | 대사 132턴 · 장면 10개 · 핵심 표현 16개 |
 
 > 클레망은 거짓 신분 없이 진짜 직함의 일부만 말하는 방식으로 연구소의 공식 방문증을 받는다. 사무총장의 안내로 클린룸 복도와 보안 구역을 둘러보고, 구내식당에서 연구원들의 대화를 귀담아듣는다. 하루가 끝날 무렵 그는 방문 기록 자체가 가장 큰 단서임을 깨닫는다.
 
@@ -112,7 +112,7 @@
 
 **Berthier** : Autre chose : vous êtes bien rattaché à un ministère régalien ?
 
-**Clément** : Mon service est placé auprès de l'État, oui. C'est exact.
+**Clément** : Mon service relève de l'État, oui. C'est exact.
 
 **Berthier** : Je n'ai pas bien saisi lequel, mais ça n'a pas d'importance.
 
@@ -134,7 +134,7 @@
 
 *(Dans le couloir, Clément repasse en esprit chaque phrase prononcée. Rien de faux. Mais rien de complet non plus.)*
 
-**Clément** : Un menteur doit tout mémoriser. Celui qui dit vrai, lui, n'a qu'à choisir.
+*(Il pense : un menteur doit tout mémoriser ; celui qui dit vrai n'a qu'à choisir.)*
 
 **Madame Roche** : Monsieur Laporte ? Je suis Camille Roche, chargée de la sécurité des sites.
 
@@ -226,7 +226,7 @@
 
 **Un chercheur** : Les anciens livraient plus vite. Ceux-là sont lents et chers.
 
-**Clément** : Je bois mon eau et j'écoute sans regarder. Le fournisseur change : à noter.
+*(Clément boit son eau et écoute sans regarder. Le fournisseur a changé : à noter.)*
 
 **Madame Roche** : Vous aimez la cuisine ? Vous avez l'air absent.
 
@@ -316,7 +316,7 @@
 
 **Aubry** : Le mardi soir. Quand l'alerte est arrivée chez nous ?
 
-**Clément** : Trois jours avant, exactement. Je ne conclus pas, je constate.
+**Clément** : Quatre jours avant, exactement. Je ne conclus pas, je constate.
 
 **Aubry** : Bon réflexe. Demain, parlez à ceux qui travaillent, pas à ceux qui dirigent.
 
@@ -339,8 +339,8 @@
 | 5 | chargé de mission | B1 | 임무 담당관 | 장면 3 |
 | 6 | ne pas détailler davantage | B2 | 더 자세히 말하지 않다 | 장면 3 |
 | 7 | répondre de manière exacte | B2 | 정확하게 답하다 | 장면 4 |
-| 8 | repasser en esprit | B2 | 머릿속으로 되짚다 | 장면 4 |
-| 9 | la salle blanche | B1 | 클린룸 | 장면 5·6 |
+| 8 | avoir l'air absent | B1 | 멍해 보이다 | 장면 7 |
+| 9 | la salle blanche | B1 | 클린룸 | 장면 5 |
 | 10 | en principe / dans la pratique | B1 | 원칙적으로 / 실제로는 | 장면 5 |
 | 11 | un registre | B1 | 대장, 기록부 | 장면 5·8 |
 | 12 | être journalisé | B2 | (접속이) 기록되다 | 장면 6 |
@@ -451,7 +451,7 @@
 
 **Berthier** : 또 하나, 주권 관련 부처 소속이 맞습니까?
 
-**Clément** : 제 부서는 국가 기관에 속해 있습니다, 맞습니다.
+**Clément** : 제 부서는 국가 기관 소속입니다, 맞습니다.
 
 **Berthier** : 어느 곳인지 정확히 못 알아들었지만 중요하진 않군요.
 
@@ -473,9 +473,9 @@
 
 *(복도에서 클레망은 자신이 한 말을 하나하나 되짚는다. 거짓은 없다. 그러나 완전하지도 않다.)*
 
-**Clément** : 거짓말쟁이는 전부 외워야 한다. 사실을 말하는 사람은 고르기만 하면 된다.
+*(그는 생각한다. 거짓말쟁이는 전부 외워야 하지만, 사실을 말하는 사람은 고르기만 하면 된다.)*
 
-**Madame Roche** : 라포르트 씨? 저는 엘렌 로슈, 시설 보안 담당입니다.
+**Madame Roche** : 라포르트 씨? 저는 카미유 로슈, 시설 보안 담당입니다.
 
 ### 장면 5. La visite guidée — 연구소 복도, 오전 10시
 
@@ -565,7 +565,7 @@
 
 **Un chercheur** : 예전 업체는 더 빨랐지. 지금 업체는 느리고 비싸.
 
-**Clément** : 물을 마시며 쳐다보지 않고 듣는다. 공급업체가 바뀌었다, 적어 둘 것.
+*(클레망은 물을 마시며 쳐다보지 않고 듣는다. 공급업체가 바뀌었다, 적어 둘 것.)*
 
 **Madame Roche** : 음식 마음에 드십니까? 멍해 보이시네요.
 
@@ -655,7 +655,7 @@
 
 **Aubry** : 화요일 밤이요. 우리에게 경보가 들어온 시기와요?
 
-**Clément** : 정확히 사흘 전입니다. 결론짓지 않고 확인할 뿐입니다.
+**Clément** : 정확히 나흘 전입니다. 결론짓지 않고 확인할 뿐입니다.
 
 **Aubry** : 좋은 반응이에요. 내일은 관리자 말고 일하는 사람들과 이야기하세요.
 

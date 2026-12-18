@@ -18,7 +18,7 @@
 
 **Contrôleur** : Contrôle des billets, s'il vous plaît.
 
-**Clément** : Voici mon billet. Et mon abonnement de réduction.
+**Clément** : Voici mon billet. Et ma carte de réduction.
 
 **Contrôleur** : Merci. Vous descendez à Grenoble ?
 
@@ -46,7 +46,7 @@
 
 **Voyageuse** : Seulement de nom. Elle dit que l'argent n'y manque jamais.
 
-**Clément** : C'est ce que je viens vérifier : d'où vient cet argent.
+**Clément** : On dit cela de beaucoup d'instituts. Je viens simplement voir comment celui-ci s'organise.
 
 **Voyageuse** : Vous êtes comptable ? Vous posez des questions de comptable.
 
@@ -220,9 +220,9 @@
 
 *(Clément consulte ensuite les comptes publiés : deux millions de dons en six ans, un seul donateur, un trust luxembourgeois.)*
 
-### 장면 7. Du trust à Halden — 카페, 저녁 6시
+### 장면 7. Du trust à Halden — 공중전화, 저녁 6시
 
-*(Clément appelle Camille Roux depuis une cabine, par précaution.)*
+*(Clément appelle Camille Faure depuis une cabine, par précaution.)*
 
 **Camille** : Allô ? Qui est à l'appareil ?
 
@@ -276,15 +276,15 @@
 
 **Serveur** : Vous dessinez, monsieur ? C'est un plan de la ville ?
 
-**Clément** : Non, une chaîne à quatre maillons. Chaque maillon est légal, ou presque.
+**Clément** : Non, une chaîne à quatre maillons, pour mon travail. Rien de passionnant.
 
 **Serveur** : Une chaîne de quoi ?
 
-**Clément** : D'argent. Personne ne commet de faute visible, c'est cela qui est élégant.
+**Clément** : Des poupées russes, disons : chaque maillon cache le suivant.
 
-**Serveur** : Et à l'arrivée, qui en profite ?
+**Serveur** : Et à l'arrivée, qu'est-ce qu'on trouve ?
 
-**Clément** : À l'arrivée, un laboratoire dépend d'un argent qu'il ne connaît pas.
+**Clément** : À l'arrivée, en général, quelqu'un qui préfère qu'on ne le trouve pas.
 
 **Serveur** : Voilà vos ravioles, monsieur. Attention, le plat est très chaud.
 
@@ -300,15 +300,15 @@
 
 **Aubry** : Je vous écoute. Vous avez trouvé quelque chose ?
 
-**Clément** : Je crains d'avoir confondu deux fondations. Il existe une Fondation Alpine pour l'Innovation et une Association Alpine d'Innovation.
+**Clément** : Je crains d'avoir confondu deux structures. Il existe une Fondation Alpine pour l'Innovation et une Association Alpine de l'Innovation.
 
-**Aubry** : Même sigle, pays différents. Vous avez comparé ?
+**Aubry** : Deux noms presque identiques. Vous avez comparé ?
 
-**Clément** : Les dates de création diffèrent de quatre ans, les adresses sont distinctes.
+**Clément** : Les dates de création diffèrent de quatre ans, les adresses sont distinctes. Les statuts que j'ai lus portent le nom de la fondation.
 
 **Aubry** : Et les signatures ?
 
-**Clément** : Ce sont celles de la fondation suisse. Pas de confusion possible.
+**Clément** : Ce sont celles du conseil de la fondation, présidente genevoise comprise. Pas de confusion possible.
 
 **Aubry** : Bien. Que comptez-vous écrire dans votre rapport ?
 
@@ -358,7 +358,7 @@
 
 **Contrôleur** : 승차권 검사입니다.
 
-**Clément** : 여기 승차권이요. 할인 정기권도 있어요.
+**Clément** : 여기 승차권이요. 할인 카드도 있어요.
 
 **Contrôleur** : 감사합니다. 그르노블에서 내리시죠?
 
@@ -386,7 +386,7 @@
 
 **Voyageuse** : 이름만요. 딸 말로는 거기엔 돈이 모자란 적이 없대요.
 
-**Clément** : 제가 확인하러 가는 게 그겁니다. 그 돈이 어디서 오는지요.
+**Clément** : 많은 연구소가 그렇게들 말하죠. 저는 이곳이 어떻게 운영되는지 보러 갈 뿐입니다.
 
 **Voyageuse** : 회계사세요? 회계사 같은 질문을 하시네요.
 
@@ -420,7 +420,7 @@
 
 **Clément** : 인심이 좋네요. 감사합니다.
 
-**Perrin** : 라포르트 씨? 엘렌 페랭, 행정 책임자입니다. 따라오세요.
+**Perrin** : 라포르트 씨? 실비 페랭, 행정 책임자입니다. 따라오세요.
 
 **Clément** : 만나서 반갑습니다, 페랭 씨. 만나 주셔서 감사합니다.
 
@@ -458,7 +458,7 @@
 
 **Clément** : 기준표를 알려 주지 않는다. 흥미롭네요.
 
-**Perrin** : 학술 책임자을 신뢰한다는 게 그쪽 신조예요.
+**Perrin** : 학술 책임자를 신뢰한다는 게 그쪽 신조예요.
 
 **Clément** : 수혜자에게는 아주 기분 좋은 신조네요.
 
@@ -556,13 +556,13 @@
 
 **Clément** : 감사합니다. 하루를 벌게 해 주셨어요.
 
-**Employé** : 원래 이 창구의 목적이 그거죠. 좋은 저녁 보내세요.
+**Employé** : 원래 이 창구의 목적이 그거죠. 남은 하루 잘 보내세요.
 
 *(클레망은 이어서 공시된 결산을 열람한다. 육 년간 기부 이백만, 기부자는 한 곳, 룩셈부르크 신탁이다.)*
 
-### 장면 7. Du trust à Halden — 카페, 저녁 6시
+### 장면 7. Du trust à Halden — 공중전화, 저녁 6시
 
-*(클레망은 신중을 기해 공중전화로 카미유 루에게 전화한다.)*
+*(클레망은 신중을 기해 공중전화로 카미유 포르에게 전화한다.)*
 
 **Camille** : 여보세요? 누구세요?
 
@@ -616,15 +616,15 @@
 
 **Serveur** : 그림을 그리세요, 손님? 시내 지도인가요?
 
-**Clément** : 아니요, 고리가 넷인 사슬이에요. 고리마다 합법이거나, 거의 그렇죠.
+**Clément** : 아니요, 일 때문에 그리는 고리 네 개짜리 사슬이에요. 별로 흥미롭진 않습니다.
 
 **Serveur** : 무슨 사슬이요?
 
-**Clément** : 돈의 사슬이요. 눈에 보이는 위법을 저지르는 사람이 없다는 점이 우아하죠.
+**Clément** : 마트료시카 같은 거죠. 고리마다 다음 고리를 감추고 있어요.
 
-**Serveur** : 그럼 마지막엔 누가 이득을 보죠?
+**Serveur** : 그럼 끝에는 뭐가 나옵니까?
 
-**Clément** : 마지막엔 연구소가 자신이 모르는 돈에 의존하게 됩니다.
+**Clément** : 끝에는 보통 누가 찾아내지 않기를 바라는 사람이 있죠.
 
 **Serveur** : 라비올 나왔습니다, 손님. 접시가 아주 뜨거우니 조심하세요.
 
@@ -640,15 +640,15 @@
 
 **Aubry** : 듣겠습니다. 뭔가 찾았나요?
 
-**Clément** : 재단 두 곳을 혼동했을까 봐 걱정입니다. 알프 혁신 재단과 알프 혁신 협회가 있거든요.
+**Clément** : 두 기관을 혼동했을까 봐 걱정입니다. 알프 혁신 재단과 알프 혁신 협회가 있거든요.
 
-**Aubry** : 약칭은 같고 나라가 다르군요. 비교해 봤나요?
+**Aubry** : 이름이 거의 같군요. 비교해 봤나요?
 
-**Clément** : 설립일은 사 년 차이가 나고 주소도 다릅니다.
+**Clément** : 설립일은 사 년 차이가 나고 주소도 다릅니다. 제가 읽은 정관에는 재단 이름이 적혀 있어요.
 
 **Aubry** : 서명은요?
 
-**Clément** : 스위스 재단의 서명입니다. 혼동의 여지가 없습니다.
+**Clément** : 재단 이사회의 서명이고, 제네바 거주 회장도 포함돼 있습니다. 혼동의 여지가 없습니다.
 
 **Aubry** : 좋아요. 보고서에는 무엇을 쓸 생각이죠?
 

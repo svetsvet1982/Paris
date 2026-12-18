@@ -64,7 +64,7 @@
 
 **Le correspondant** : Il traverse. Mais il ne s'approche pas.
 
-**Clément** : Un suiveur qui ne cherche pas à me perdre : on veut que je le voie.
+**Clément** : Un suiveur qui ne cherche pas à se cacher : on veut que je le voie.
 
 **Le correspondant** : Un message, en somme.
 
@@ -140,11 +140,11 @@
 
 **Clément** : Cela m'arrive quand je voyage. Je confonds les jours.
 
-**Haddad** : Les jours se confondent, mais les hôtels ne se confondent pas. Cet hôtel est fermé le jeudi ?
+**Haddad** : Les jours se confondent, mais les hôtels ne se confondent pas. Vous voulez donc savoir s'il ouvre le jeudi ?
 
 **Clément** : Je l'ignore. Je croyais que c'était le mardi.
 
-**Haddad** : Vous aviez raison la première fois, alors. Pourquoi vous reprenez-vous ?
+**Haddad** : Alors pourquoi me dire jeudi ? Vous voulez voir ce que je sais du calendrier ?
 
 **Clément** : Parce que j'ai un doute. Quel est votre avis ?
 
@@ -270,7 +270,7 @@
 
 **Clément** : Je ne peux accepter. C'est moi qui vous ai invité.
 
-**Haddad** : Alors partageons, à la libanaise : je paie, et vous me devez un service.
+**Haddad** : Alors faisons à la libanaise : je paie, et vous me devez un service.
 
 **Clément** : Un service ? Lequel ?
 
@@ -316,7 +316,7 @@
 
 **Clément** : Je pars ce soir. Gardez les enveloppes. Et ne vous fiez à personne.
 
-**Le correspondant** : Pas même à vous ?
+**Le correspondant** : Pas même à moi ?
 
 ---
 
@@ -339,12 +339,12 @@
 | 13 | pour la forme | B2 | 형식상 | 장면 4 |
 | 14 | venons-en à | B2 | ~로 들어가 봅시다 | 장면 4 |
 | 15 | Les murs ont des oreilles | B2 | 벽에도 귀가 있다 | 장면 4 |
-| 16 | vous reprenez-vous | C1 | 말을 고치다 | 장면 5 |
+| 16 | Les jours se confondent | B2 | 날들이 헷갈리다, 뒤섞이다 | 장면 5 |
 | 17 | Je n'ai pas d'avis sur | B2 | ~에 대해 의견이 없다 | 장면 5 |
 | 18 | Vous êtes bien informé | C1 | 정보가 밝으시군요 (완곡한 놀람) | 장면 6 |
 | 19 | Elle coûte plus cher que la réponse | C1 | 대답보다 값이 더 나간다 | 장면 6 |
 | 20 | payé pour avoir raison | C1 | 맞히도록 돈을 받는 | 장면 6 |
-| 21 | corrigeriez, ou si vous protégeriez | B2 | 감싸다 / 바로잡다 | 장면 7 |
+| 21 | voir si vous corrigeriez | B2 | 바로잡는지 지켜보다 (과거에서 본 미래의 조건법) | 장면 7 |
 | 22 | Je n'ai pas bronché | C1 | 동요하지 않다 | 장면 7 |
 | 23 | Mon silence est un service | C1 | 내 침묵은 서비스다 | 장면 8 |
 | 24 | payables d'avance | B2 | 선불 | 장면 8 |
@@ -406,7 +406,7 @@
 
 **Le correspondant** : 건넜습니다. 하지만 다가오진 않는군요.
 
-**Clément** : 나를 놓치지 않으려 하지 않는 미행자라면, 보이기를 원한다는 뜻이죠.
+**Clément** : 숨으려 하지 않는 미행자라면, 내가 보기를 원한다는 뜻이죠.
 
 **Le correspondant** : 결국 메시지라는 거군요.
 
@@ -482,11 +482,11 @@
 
 **Clément** : 여행하면 날을 헷갈립니다.
 
-**Haddad** : 날은 헷갈려도 호텔은 헷갈리지 않죠. 그 호텔이 목요일에 닫습니까?
+**Haddad** : 날은 헷갈려도 호텔은 헷갈리지 않죠. 그러니까 목요일에 문을 여는지 알고 싶으신 겁니까?
 
 **Clément** : 모릅니다. 화요일인 줄 알았는데요.
 
-**Haddad** : 그럼 처음이 맞았군요. 왜 말을 바꾸십니까?
+**Haddad** : 그런데 왜 목요일이라고 하셨죠? 제가 달력에 대해 뭘 아는지 보려는 겁니까?
 
 **Clément** : 의심이 들어서요. 어떻게 생각하십니까?
 
@@ -658,4 +658,4 @@
 
 **Clément** : 오늘 밤 떠납니다. 봉투를 보관해 주세요. 그리고 누구도 믿지 마세요.
 
-**Le correspondant** : 저 자신도요?
+**Le correspondant** : 저도요?

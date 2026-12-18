@@ -66,7 +66,7 @@
 
 **Clément** : Quelle distance a-t-il pu parcourir dans cet intervalle ?
 
-**Inès** : À quatorze nœuds, environ deux cent quatre-vingts kilomètres. Assez pour un détour de deux ports.
+**Inès** : À quatorze nœuds, environ deux cent quatre-vingt-dix kilomètres. Assez pour un détour de deux ports.
 
 **Clément** : Ou pour un rendez-vous en mer avec un autre navire, pour transférer des caisses.
 
@@ -78,7 +78,7 @@
 
 **La responsable** : Bonjour. Vous êtes de la mission technique ? J'ai ordre de vous aider, dans la limite du règlement.
 
-**Clément** : Merci, madame. Nous cherchons l'historique de deux conteneurs arrivés par le Al-Noor il y a quinze jours.
+**Clément** : Merci, madame. Nous cherchons l'historique de deux conteneurs arrivés par le Al-Noor il y a près de deux semaines.
 
 **La responsable** : Donnez-moi les numéros. Je consulte le système de gestion des terminaux.
 
@@ -140,9 +140,9 @@
 
 **Clément** : Joseph, je suppose. Merci d'avoir accepté de nous recevoir à cette heure.
 
-**Joseph** : Je finis à sept heures et demie. Je vous donne vingt minutes. Pas une de plus.
+**Joseph** : Je finis à sept heures et demie. Vingt minutes, pas davantage.
 
-**Clément** : Il y a quinze jours, deux conteneurs du Al-Noor ont été déchargés ici, au quai six.
+**Clément** : Il y a près de deux semaines, deux conteneurs du Al-Noor ont été déchargés ici, au quai six.
 
 **Joseph** : Je m'en souviens. Un conteneur trop léger, ça dérange.
 
@@ -394,7 +394,7 @@
 
 **Clément** : 그 사이에 얼마나 항해할 수 있었습니까?
 
-**Inès** : 14노트면 약 이백팔십 킬로미터예요. 항구 두 곳을 들를 수 있는 거리죠.
+**Inès** : 14노트면 약 이백구십 킬로미터예요. 항구 두 곳을 들를 수 있는 거리죠.
 
 **Clément** : 아니면 다른 배와 바다에서 만나 상자를 옮기는 데 충분하죠.
 
@@ -406,7 +406,7 @@
 
 **La responsable** : 안녕하세요. 기술 임무 팀이시죠? 규정이 허용하는 한 도우라는 지시를 받았습니다.
 
-**Clément** : 감사합니다. 보름 전 알 누르호로 도착한 컨테이너 두 개의 이력을 찾고 있습니다.
+**Clément** : 감사합니다. 이 주 가까이 전 알 누르호로 도착한 컨테이너 두 개의 이력을 찾고 있습니다.
 
 **La responsable** : 번호를 주세요. 터미널 관리 시스템에서 조회하겠습니다.
 
@@ -468,9 +468,9 @@
 
 **Clément** : 조셉이시죠. 이 시각에 만나 주셔서 감사합니다.
 
-**Joseph** : 일곱 시 반에 끝나오. 이십 분 주겠소. 일 분도 더는 안 되오.
+**Joseph** : 일곱 시 반에 끝나오. 이십 분이오, 그 이상은 안 되오.
 
-**Clément** : 보름 전 이 6번 부두에서 알 누르호 컨테이너 두 개가 하역되었습니다.
+**Clément** : 이 주 가까이 전 이 6번 부두에서 알 누르호 컨테이너 두 개가 하역되었습니다.
 
 **Joseph** : 기억하오. 너무 가벼운 컨테이너는 거슬리는 법이오.
 

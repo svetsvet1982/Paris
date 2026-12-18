@@ -6,7 +6,7 @@
 | 첩보 기술 | 이중 요원 역이용 작전의 설계 |
 | 일상 장면 | 저녁 식사 예약과 식당 대화 |
 | 난이도 | B2 |
-| 분량 | 대사 137턴 · 장면 9개 · 핵심 표현 15개 |
+| 분량 | 대사 138턴 · 장면 9개 · 핵심 표현 15개 |
 
 > 카옌의 결과를 안고 돌아온 클레망은 콜리브리를 적에게 거짓 정보를 흘리는 통로로 역이용하자고 제안한다. 오브리는 조건부로 승인하지만, 저녁 식사 자리에서 사미르는 단호히 반대한다. 이유를 묻자 사미르는 "말할 수 없다"고만 답하고, 두 사람은 처음으로 정면 충돌한다.
 
@@ -44,13 +44,13 @@
 
 **Aubry** : C'est un jeu dangereux. Qui d'autre sera informé ?
 
-**Clément** : Vous, moi, et personne d'autre. Pas même Samir.
+**Clément** : Vous, moi, et personne d'autre. Pas même Samir, tant que je n'ai pas votre accord.
 
 ### 장면 2. Les conditions — 같은 방, 이어서
 
 **Aubry** : Un double jeu exige trois choses : un objectif, une durée, une sortie.
 
-**Clément** : L'objectif : faire croire à l'adversaire que le contrôle du dix-neuf est annulé.
+**Clément** : L'objectif : faire croire à l'adversaire que le prochain contrôle renforcé de Marseille est annulé.
 
 **Aubry** : Pour qu'il envoie la marchandise, et qu'on la saisisse.
 
@@ -66,7 +66,7 @@
 
 **Aubry** : Colibri est notre seul accès à ce réseau. Perdre cette source serait lourd.
 
-**Clément** : Colibri ne nous a rien donné d'exact depuis six mois. Que perdons-nous ?
+**Clément** : Colibri ne nous a presque rien donné d'exact depuis six mois. Que perdons-nous ?
 
 **Aubry** : Une illusion de renseignement. C'est parfois pire que l'ignorance.
 
@@ -76,7 +76,7 @@
 
 **Clément** : Laquelle ?
 
-**Aubry** : Parlez à Samir avant d'agir. Écoutez ses raisons.
+**Aubry** : Parlez-en à Samir avant d'agir. Écoutez ses raisons.
 
 **Clément** : Je dînerai avec lui ce soir.
 
@@ -142,7 +142,7 @@
 
 **Clément** : Prends l'agneau, c'est la recommandation de la maison.
 
-**Samir** : Va pour l'agneau, alors. Et le vin ?
+**Samir** : Va pour l'agneau, alors. Je vois que tu as déjà choisi le vin.
 
 ### 장면 5. La proposition — 같은 식탁, 식사 중
 
@@ -186,7 +186,7 @@
 
 **Clément** : Et c'est là tout le problème.
 
-**Samir** : Tu veux retourner un homme sans savoir qui il est ?
+**Samir** : Tu veux retourner une source sans savoir ce qu'elle risque ?
 
 **Clément** : Je veux juste savoir ce qui se passe de l'autre côté de ta porte.
 
@@ -232,7 +232,7 @@
 
 **Samir** : Tu me connais assez pour savoir que ce n'est pas mon cas.
 
-**Clément** : Je te connais depuis dix-huit mois, Samir. Pas depuis dix-huit ans.
+**Clément** : Je te connais depuis deux mois, Samir. Pas depuis vingt ans.
 
 **Samir** : Et pourtant tu me juges comme si c'était le cas.
 
@@ -242,7 +242,9 @@
 
 ### 장면 8. La rue — 파니에 거리, 밤 10시
 
-**Samir** : Je ne te raccompagne pas. J'ai besoin de marcher.
+**Clément** : Je fais un bout de chemin avec toi ?
+
+**Samir** : Non. J'ai besoin de marcher seul.
 
 **Clément** : Comme tu veux. Je rentre à pied aussi.
 
@@ -312,7 +314,7 @@
 
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
-| 1 | un double jeu | B2 | 이중 게임, 양면 작전 | 장면 1 |
+| 1 | un double jeu | B2 | 이중 게임, 양면 작전 | 장면 2 |
 | 2 | à son insu | B2 | 본인도 모르게 | 장면 5 |
 | 3 | On le tient à l'œil | B2 | 감시하다, 눈여겨보다 | 장면 8 |
 | 4 | tourner autour du pot | B2 | 에둘러 말하다 | 장면 8 |
@@ -321,7 +323,7 @@
 | 7 | une preuve de bonne foi | B2 | 선의의 증거 | 장면 2 |
 | 8 | Va pour l'agneau | B1 | 양고기로 하죠 | 장면 4 |
 | 9 | Un faux pas | B2 | 실수를 하다 | 장면 5 |
-| 10 | Je ne le dirai pas | B1 | 말하지 않겠다 | 장면 6 |
+| 10 | Retourner la situation | B2 | 상황을 뒤집다 | 장면 1 |
 | 11 | une question de survie | B2 | 생존의 문제 | 장면 6 |
 | 12 | Ce n'est pas à toi de décider | B1 | 결정은 네 몫이 아니다 | 장면 5 |
 | 13 | je te donne cinq jours | B1 | 닷새를 주겠다 | 장면 9 |
@@ -362,13 +364,13 @@
 
 **Aubry** : 위험한 놀이입니다. 그 밖에 누가 알게 됩니까?
 
-**Clément** : 국장님과 저, 그리고 아무도 없습니다. 사미르도 포함해서요.
+**Clément** : 국장님과 저, 그 외에는 아무도 모릅니다. 국장님의 승인 전에는 사미르도 마찬가지고요.
 
 ### 장면 2. Les conditions — 같은 방, 이어서
 
 **Aubry** : 이중 게임에는 세 가지가 필요합니다. 목표, 기간, 출구.
 
-**Clément** : 목표는 19일 단속이 취소됐다고 적이 믿게 하는 것입니다.
+**Clément** : 목표는 마르세유의 다음 강화 단속이 취소됐다고 적이 믿게 하는 것입니다.
 
 **Aubry** : 적이 화물을 보내게 해서 압수하려는 거군요.
 
@@ -384,7 +386,7 @@
 
 **Aubry** : 콜리브리는 그 조직으로 가는 유일한 접근로입니다. 이 정보원을 잃으면 타격이 큽니다.
 
-**Clément** : 콜리브리는 6개월 동안 정확한 걸 하나도 주지 않았습니다. 무엇을 잃습니까?
+**Clément** : 콜리브리는 6개월 동안 정확한 정보를 거의 주지 못했습니다. 무엇을 잃습니까?
 
 **Aubry** : 정보라는 환상이죠. 때로는 무지보다 나쁩니다.
 
@@ -394,7 +396,7 @@
 
 **Clément** : 어떤 증거 말입니까?
 
-**Aubry** : 행동하기 전에 사미르와 이야기하세요. 그의 이유를 들어 보세요.
+**Aubry** : 행동하기 전에 사미르에게 말해 보세요. 그의 이유를 들어 보세요.
 
 **Clément** : 오늘 저녁 그와 식사하겠습니다.
 
@@ -460,7 +462,7 @@
 
 **Clément** : 양고기로 해. 이 집 추천이야.
 
-**Samir** : 그럼 양고기로 하지. 와인은?
+**Samir** : 그럼 양고기로 하지. 와인은 벌써 골라 놓은 모양이네.
 
 ### 장면 5. La proposition — 같은 식탁, 식사 중
 
@@ -478,7 +480,7 @@
 
 **Clément** : 왜? 설명해 봐.
 
-**Samir** : 콜리브리는 약한 존재니까. 실수 하나면 전부 무너져.
+**Samir** : 콜리브리는 취약하니까. 실수 하나면 전부 무너져.
 
 **Clément** : 콜리브리는 이미 내 거짓 정보를 카옌까지 흘려보냈어.
 
@@ -504,7 +506,7 @@
 
 **Clément** : 바로 그게 문제의 전부야.
 
-**Samir** : 누구인지도 모르는 사람을 뒤집겠다는 거야?
+**Samir** : 무엇을 걸고 있는지도 모르는 정보원을 뒤집겠다는 거야?
 
 **Clément** : 네 문 건너편에서 무슨 일이 벌어지는지 알고 싶을 뿐이야.
 
@@ -550,7 +552,7 @@
 
 **Samir** : 그 정도는 나를 알잖아. 내 경우는 아니야.
 
-**Clément** : 나는 너를 18개월 알았어, 사미르. 18년이 아니라.
+**Clément** : 나는 너를 안 지 두 달이야, 사미르. 20년이 아니라.
 
 **Samir** : 그런데도 마치 그런 것처럼 나를 판단하는군.
 
@@ -560,7 +562,9 @@
 
 ### 장면 8. La rue — 파니에 거리, 밤 10시
 
-**Samir** : 데려다주진 않을게. 걸어야겠어.
+**Clément** : 같이 좀 걸을까?
+
+**Samir** : 아니. 혼자 걸어야겠어.
 
 **Clément** : 마음대로. 나도 걸어서 갈게.
 

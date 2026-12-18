@@ -8,8 +8,8 @@
 @summary: 브뤼셀 공증인 사무소에서 증명서를 받아 든 클레망은 귀국 열차 안에서 증명서 뒷면의 미세한 문구를 발견한다. 동석한 은퇴 변호사에게서 계약서 읽는 법을 배우고, 그 문구가 사헬의 용병 대체 계약과 예술품 현물 지급을 암시한다는 것을 가르니에와 함께 확인한다.
 
 ## 1. Chez le notaire — 브뤼셀 공증인 사무소
-Le notaire: Madame Hanin, monsieur Marchal, asseyez-vous je vous prie. J'ai le dossier ici. || 아냉 부인, 마르샬 씨, 앉으세요. 서류는 여기 있습니다.
-Odile: Merci, maître. Vous avez préparé le certificat comme prévu ? || 감사합니다, 변호사님. 예정대로 증명서를 준비하셨나요?
+Le notaire: Madame Hanin, monsieur Marchal, asseyez-vous, je vous prie. J'ai le dossier ici. || 아냉 부인, 마르샬 씨, 앉으세요. 서류는 여기 있습니다.
+Odile: Merci, maître. Vous avez préparé le certificat comme prévu ? || 감사합니다, 공증인님. 예정대로 증명서를 준비하셨나요?
 Le notaire: Oui. Une œuvre de Marit Vestergaard, deux grands formats, au nom d'Aurélia Holding. || 네. 마리트 베스테르고르의 대형 작품 두 점, 오렐리아 홀딩 앞으로요.
 Clément: Pardon, maître, mais c'est inhabituel de passer par un notaire pour un certificat d'œuvre. || 실례지만 작품 증명서에 공증인을 거치는 건 이례적이지 않습니까?
 Le notaire: C'est une demande de la société acquéreuse. Nous authentifions la signature, pas l'œuvre. || 구매 회사의 요청입니다. 우리는 작품이 아니라 서명을 인증합니다.
@@ -21,7 +21,7 @@ Odile: Voilà. Combien vous dois-je pour le déplacement ? || 됐습니다. 출�
 Le notaire: Rien. La société Aurélia règle directement nos honoraires. || 없습니다. 오렐리아 사에서 보수를 직접 지급합니다.
 Clément: Une société qui paie le notaire du vendeur. Voilà une pratique généreuse. || 구매 회사가 판매자의 공증인에게 지불하다니 후한 관행이네요.
 Le notaire: Le monde est plein de sociétés généreuses, monsieur. Elles aiment les formalités bien faites. || 세상은 후한 회사로 가득합니다. 형식이 잘 지켜지는 걸 좋아하죠.
-Odile: Merci, maître. Julien, la chemise cartonnée est pour vous. || 감사합니다, 변호사님. 쥘리앵, 이 서류철은 당신 몫이에요.
+Odile: Merci, maître. Julien, la chemise cartonnée est pour vous. || 감사합니다, 공증인님. 쥘리앵, 이 서류철은 당신 몫이에요.
 
 ## 2. Un colis sans sceau — 공증인 사무소 앞
 Odile: Je vous confie le certificat. Vous rentrez ce soir par le train, moi je reste. || 증명서를 맡길게요. 오늘 저녁 기차로 돌아가고, 저는 남아요.
@@ -74,7 +74,7 @@ Clément: Je dois avouer que je ne sais pas lire un document juridique sérieuse
 Madame Pirson: Alors écoutez, jeune homme. Je vous donne la méthode que j'enseignais aux stagiaires. || 그럼 들어 봐요, 젊은이. 수습 변호사들에게 가르치던 방법을 알려 줄게요.
 Clément: Je suis très attentif. || 아주 집중해서 듣겠습니다.
 Madame Pirson: Étape un : lire d'abord les définitions. Tout ce qui est écrit avec une majuscule a un sens précis. || 1단계, 정의 조항부터 읽어요. 대문자로 쓴 말은 정확한 뜻이 있어요.
-Clément: Comme « le Prestataire » ou « les Parties » ? || "수행자"나 "당사자들" 같은 말인가요?
+Clément: Comme « le Prestataire » ou « les Parties » ? || "용역 제공자"나 "당사자들" 같은 말인가요?
 Madame Pirson: Exactement. Étape deux : l'objet. À quoi sert réellement le contrat ? Pas ce qu'il dit, ce qu'il fait. || 맞아요. 2단계, 목적. 계약이 실제로 뭘 위한 건가? 말하는 것이 아니라 하는 것을요.
 Clément: Et ensuite ? || 그다음은요?
 Madame Pirson: Étape trois : le prix. L'argent est toujours le meilleur indice. Qui paie, combien, comment. || 3단계, 대금. 돈이 항상 최고의 단서예요. 누가, 얼마를, 어떻게 지불하는지.
@@ -93,7 +93,7 @@ Clément: Je retourne le certificat. Au dos, un tampon, et sous le tampon, du te
 Madame Pirson: Utilisez la lampe de votre téléphone, en biais. Vous verrez les reliefs. || 휴대폰 손전등을 비스듬히 비춰 봐요. 요철이 보일 거예요.
 Clément: Oui, ça apparaît. « Annexe sept : modalités de règlement complémentaire. » || 네, 나타나네요. "부속서 7: 보충 결제 방식".
 Madame Pirson: Une annexe sur un certificat d'œuvre ? Curieux. Lisez à voix basse. || 작품 증명서에 부속서요? 이상하네요. 낮게 읽어 봐요.
-Clément: « Le Prestataire assure le remplacement des effectifs étatiques sur les sites désignés à l'article trois. » || "수행자는 3조에 지정된 현장에서 국가 병력의 대체를 수행한다."
+Clément: « Le Prestataire assure le remplacement des effectifs étatiques sur les sites désignés à l'article trois. » || "용역 제공자는 3조에 지정된 현장에서 국가 병력의 대체를 수행한다."
 Madame Pirson: Remplacement d'effectifs étatiques. Cela ressemble à de la sous-traitance militaire. || 국가 병력 대체라, 군사 하청처럼 들리네요.
 Clément: « Une partie du règlement pourra être effectuée en nature, par cession d'œuvres d'art. » || "대금의 일부는 현물, 즉 미술품 양도로 지급할 수 있다."
 Madame Pirson: Je n'ai jamais vu une chose pareille sur un certificat. Quelle drôle de maison que la vôtre ! || 증명서에서 이런 건 본 적이 없어요. 당신 회사 참 이상한 곳이네요!
@@ -147,14 +147,14 @@ Garnier: Ce que tu me montres, c'est un morceau d'un contrat qui n'existe pas of
 Clément: Un contrat discret. Une annexe sans contrat visible. || 은밀한 계약. 계약서 본문이 보이지 않는 부속서지.
 Garnier: Et la référence S-B-L ? || 그리고 S-B-L이라는 참조는?
 Clément: Des initiales de société, je pense. Je n'ai pas encore le nom complet. || 회사 이니셜 같아. 아직 전체 이름은 몰라.
-Garnier: On le trouvera. Aubry va aimer cette pièce. Elle déteste les pièces qui ne s'arrêtent pas. || 찾아낼 거야. 오브리 국장님이 이 조각을 좋아하시겠어. 끝나지 않는 조각을 싫어하시거든.
+Garnier: On le trouvera. Aubry va aimer cette pièce. Elle adore les pièces qui s'emboîtent. || 찾아낼 거야. 오브리 국장님이 이 조각을 좋아하시겠어. 딱 맞아떨어지는 조각을 좋아하시니까.
 Clément: Elle déteste aussi qu'on la dérange la nuit. || 밤에 방해받는 것도 싫어하시지.
-Garnier: Elle m'a dit de t'appeler à toute heure pour cela précisément. || 이런 일이면 언제든 네게 연락하라고 하셨어.
+Garnier: Elle m'a dit de décrocher à toute heure pour ce genre de pièce. || 이런 조각이면 언제든 전화를 받으라고 하셨어.
 Clément: Dis-lui que je remets le certificat à Inès demain matin, intact. || 내일 아침 이네스에게 증명서를 온전한 채로 전달한다고 전해 줘.
 Garnier: Tu me rassures. Mange quelque chose, tu es pâle. || 안심된다. 뭐 좀 먹어, 안색이 창백해.
 
 ## 10. L'avis d'Aubry — 브라스리 근처 공중전화, 밤 11시
-Aubry: Dites-moi votre mot, Laporte. Pas de nom. || 암호를 말하세요, 라포르트. 이름은 말고요.
+Aubry: Dites-moi votre mot. Rien d'autre. || 암호를 말하세요. 그 외엔 말고요.
 Clément: Pivoine, madame. Garnier vous a transmis les photographies ? || 작약입니다, 국장님. 가르니에가 사진을 전달했습니까?
 Aubry: À l'instant. Une annexe sans contrat, un règlement en nature. Vous en concluez quoi ? || 방금요. 계약서 없는 부속서, 현물 결제. 당신은 무엇을 결론짓습니까?
 Clément: Qu'un tableau à cinq cent mille euros peut payer deux cents hommes pendant un an. || 50만 유로짜리 그림 한 점이 200명을 일 년간 먹일 수 있다는 겁니다.
@@ -162,11 +162,11 @@ Aubry: Le prix gonflé est donc un taux de change. || 부풀린 가격은 곧 �
 Clément: Exactement. Et le départ de nos troupes est devenu un marché. || 정확합니다. 우리 군의 철수가 시장이 되었습니다.
 Aubry: Odile Hanin le sait-elle ? || 오달 아냉은 알고 있습니까?
 Clément: Je ne crois pas encore. Mais elle sait qu'il y a une chose à ne pas savoir. || 아직은 아니라고 봅니다. 하지만 알면 안 되는 무언가가 있다는 건 압니다.
-Aubry: Demain, rendez le certificat sans une seule remarque. Regardez ses mains. || 내일 한마디도 없이 증명서를 돌려주세요. 그녀의 손을 보세요.
+Aubry: Demain, remettez le certificat à Inès sans une seule remarque. Quand Odile rentrera, regardez ses mains. || 내일 한마디도 없이 이네스에게 증명서를 전달하세요. 오달이 돌아오면 그녀의 손을 보세요.
 Clément: Ses mains, pas son visage. C'est déjà prévu. || 얼굴이 아니라 손요. 이미 그럴 계획입니다.
 Aubry: Il reste le nom derrière ces trois lettres. Vous l'aurez à Bruxelles ou à Paris ? || 그 세 글자 뒤의 이름이 남았군요. 브뤼셀에서 얻게 될까요, 파리에서일까요?
 Clément: Là où Odile me mènera. Je ne le prononcerai pas avant d'en avoir le droit. || 오달이 데려가는 곳에서요. 그럴 권리를 얻기 전엔 입에 올리지 않겠습니다.
-Aubry: Bien. Une page de rapport, pas plus. Bonne nuit, Laporte. || 좋아요. 보고서는 한 쪽, 그 이상은 안 됩니다. 잘 자요, 라포르트.
+Aubry: Bien. Une page de rapport, pas plus. Bonne nuit. || 좋아요. 보고서는 한 쪽, 그 이상은 안 됩니다. 잘 자요.
 
 @expressions
 une formalité | B1 | 형식적 절차 | 장면 1

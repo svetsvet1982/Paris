@@ -66,7 +66,7 @@
 
 **Clément** : Cent quatre-vingt-dix lots, c'est beaucoup.
 
-**L'huissier** : Moins que ce que nous vendons en décembre. Nous venons de faire de la place.
+**L'huissier** : Moins qu'en décembre, monsieur. Les grandes ventes ont lieu en hiver.
 
 **Odile** : Nous montons. Merci, Gaspard.
 
@@ -84,15 +84,15 @@
 
 **Odile** : L'estimation, c'est l'avis de la maison. Une opinion, pas une vérité.
 
-**Clément** : Et ce chiffre plus bas, en petits caractères ?
+**Clément** : Et il n'y a pas de chiffre plus bas, en petits caractères ?
 
-**Odile** : Rien d'écrit, justement. Le prix de réserve est secret. C'est le minimum en dessous duquel le vendeur refuse.
+**Odile** : Non, justement. Le prix de réserve est secret. C'est le minimum en dessous duquel le vendeur refuse.
 
 **Clément** : Donc personne ne sait à partir de quand le lot est vraiment à vendre.
 
-**Odile** : Le commissaire-priseur le sait. Il connaît aussi le montant des ordres secrets.
+**Odile** : Le commissaire-priseur le sait. Il connaît aussi le montant des ordres d'achat déposés.
 
-**Clément** : Des ordres secrets, c'est-à-dire des offres écrites avant la vente ?
+**Clément** : Des ordres d'achat, c'est-à-dire des offres écrites avant la vente ?
 
 **Odile** : Exactement. Et il y a les enchères au téléphone, tenues par des employés qui chuchotent.
 
@@ -110,7 +110,7 @@
 
 **Claire** : Madame Hanin ! Vous êtes venue voir le lot soixante-douze ?
 
-**Odile** : Entre autres. Claire Aubin, notre spécialiste. Voici Julien Marchal.
+**Odile** : Entre autres. Claire Aubin, la spécialiste de la maison. Voici Julien Marchal.
 
 **Claire** : Enchantée. Vous voulez regarder la surface de plus près ? Voici une loupe.
 
@@ -136,7 +136,7 @@
 
 **Clément** : Vous faites confiance, ou vous contrôlez ?
 
-**Claire** : Les deux, dans la mesure du possible. Ce n'est jamais très mesurable.
+**Claire** : Les deux, dans la mesure du possible. Et le possible est modeste.
 
 ### 장면 5. La salle d'essai — 경매 홀, 오후
 
@@ -268,7 +268,7 @@
 
 **Clément** : Qu'un prix est une histoire qu'on raconte, et qu'on répète jusqu'à ce que l'on y croie.
 
-**Odile** : C'est exact. Un prix est un récit, et la maison de ventes est un narrateur très convaincant.
+**Odile** : Presque. Un prix est un récit, et la maison de ventes en est le narrateur le plus convaincant.
 
 **Clément** : Et vous, qui êtes-vous dans cette histoire ?
 
@@ -278,7 +278,7 @@
 
 **Odile** : Presque toujours. Pourquoi cette question ?
 
-**Clément** : Parce que le lot cent douze me trouble. Un inconnu à cinq cent mille euros.
+**Clément** : Parce que le lot cent douze me trouble. Un inconnu à cinq cent mille euros environ.
 
 **Odile** : Laissez cela, Julien. Chaque maison a ses coups de cœur. Il se vendra, ou pas.
 
@@ -292,7 +292,7 @@
 
 **Garnier** : Pivoine, c'est moi. Tu as pu noter quelque chose à la vente ?
 
-**Clément** : Lot cent douze, Théo Brandel, première vente publique. Estimation de quatre cent à six cent mille.
+**Clément** : Lot cent douze, Théo Brandel, première vente publique. Estimation de quatre cent à six cent mille euros.
 
 **Garnier** : Quatre cent mille pour un inconnu ? Qui vend ?
 
@@ -306,7 +306,7 @@
 
 **Clément** : Je demande à Inès comment on attribue ces numéros. Sans insister.
 
-**Garnier** : Prudence. Aubry n'aime que les preuves.
+**Garnier** : Prudence. Aubry lit entre les lignes, mais elle ne signe que sur des preuves.
 
 **Clément** : Elle m'a pourtant envoyé ici sur un soupçon. Voilà la contradiction.
 
@@ -338,7 +338,7 @@
 | 14 | le vernissage | B1 | 전시 개막(오프닝) | 장면 8 |
 | 15 | sourire aux lèvres | B2 | 미소를 띤 채 | 장면 8 |
 | 16 | un coup de cœur | B2 | 마음에 쏙 든 작품 | 장면 9 |
-| 17 | Un prix est un récit | C1 | 가격은 하나의 서사다 | 장면 9 |
+| 17 | Un prix est un récit | B2 | 가격은 하나의 서사다 | 장면 9 |
 | 18 | Sans insister | B1 | 집요하지 않게 | 장면 10 |
 | 19 | entre les lignes | B2 | 행간에 | 장면 10 |
 
@@ -398,7 +398,7 @@
 
 **Clément** : 190점이면 많네요.
 
-**L'huissier** : 12월에 파는 것보다는 적어요. 막 자리를 비운 참이죠.
+**L'huissier** : 12월보다는 적습니다. 큰 경매는 겨울에 열리거든요.
 
 **Odile** : 올라갈게요. 고마워요, 가스파르.
 
@@ -416,15 +416,15 @@
 
 **Odile** : 추정가는 경매사의 의견이에요. 진실이 아니라 의견이죠.
 
-**Clément** : 그리고 작은 글씨로 적힌 더 낮은 숫자는요?
+**Clément** : 작은 글씨로 적힌 더 낮은 숫자는 없나요?
 
-**Odile** : 정확히 아무것도 안 적혀 있죠. 최저 낙찰 보장가는 비밀이에요. 그 아래에서는 판매자가 거절하는 최저선이고요.
+**Odile** : 없어요, 바로 그게 핵심이죠. 최저 낙찰 보장가는 비밀이에요. 그 아래에서는 판매자가 거절하는 최저선이고요.
 
 **Clément** : 그럼 언제부터 진짜 팔리는지는 아무도 모르는군요.
 
-**Odile** : 경매사는 알아요. 비밀 서면 입찰 금액도 알고 있고요.
+**Odile** : 경매사는 알아요. 사전에 접수된 서면 응찰 금액도 알고 있고요.
 
-**Clément** : 비밀 입찰이라면, 경매 전에 서면으로 낸 응찰이요?
+**Clément** : 서면 응찰이라면, 경매 전에 글로 낸 제안이요?
 
 **Odile** : 맞아요. 그리고 직원들이 속삭이며 받는 전화 입찰이 있고요.
 
@@ -436,13 +436,13 @@
 
 **Odile** : 약 25퍼센트요. 판매자도 자기 몫을 내고요. 말하자면 임대료죠.
 
-**Clément** : 다른 데서는 살 수 없는 위신의 임대료이군요.
+**Clément** : 다른 데서는 살 수 없는 위신의 임대료인 셈이군요.
 
 ### 장면 4. Le constat d'état — 전시실, 확대경 앞
 
 **Claire** : 아냉 대표님! 72번 작품 보러 오셨어요?
 
-**Odile** : 그중 하나요. 우리 쪽 전문가 클레르 오뱅이에요. 이쪽은 쥘리앵 마르샬.
+**Odile** : 그중 하나요. 경매사 전문가 클레르 오뱅이에요. 이쪽은 쥘리앵 마르샬.
 
 **Claire** : 반갑습니다. 표면을 더 가까이 보시겠어요? 확대경 여기 있어요.
 
@@ -468,7 +468,7 @@
 
 **Clément** : 신뢰하세요, 검증하세요?
 
-**Claire** : 가능한 범위에서 둘 다요. 측정이 잘 되진 않지만요.
+**Claire** : 가능한 범위에서 둘 다요. 그 범위가 넓진 않지만요.
 
 ### 장면 5. La salle d'essai — 경매 홀, 오후
 
@@ -596,11 +596,11 @@
 
 **Clément** : 대단한 곡예였죠. 르누아르 부인 드레스가 걱정됐어요.
 
-**Odile** : 같은 옷이 스무 벌은 더 있어요. 자, 오늘 하루에서 뭘 기억하나요?
+**Odile** : 다른 드레스가 스무 벌은 더 있어요. 자, 오늘 하루에서 뭘 기억하나요?
 
 **Clément** : 가격은 사람들이 이야기하고 믿을 때까지 되풀이하는 이야기라는 것요.
 
-**Odile** : 맞아요. 가격은 서사이고, 경매 하우스는 아주 설득력 있는 화자죠.
+**Odile** : 거의요. 가격은 서사이고, 경매 하우스는 그 이야기의 가장 설득력 있는 화자죠.
 
 **Clément** : 대표님은 이 이야기에서 어떤 역할이죠?
 
@@ -610,7 +610,7 @@
 
 **Odile** : 거의 항상요. 왜 그런 질문을?
 
-**Clément** : 112번 때문에 마음이 불편해서요. 무명 작가가 50만 유로라니.
+**Clément** : 112번 때문에 마음이 불편해서요. 무명 작가가 50만 유로 안팎이라니.
 
 **Odile** : 그건 내버려 둬요, 쥘리앵. 경매사마다 애정 작품이 있죠. 팔리거나, 안 팔리거나요.
 
@@ -638,7 +638,7 @@
 
 **Clément** : 이네스에게 이런 번호가 어떻게 붙는지 물어볼 거야. 집요하지 않게.
 
-**Garnier** : 신중해. 오브리 국장님은 증거만 좋아하셔.
+**Garnier** : 신중해. 오브리 국장님은 행간을 읽지만 서명은 증거 위에만 하셔.
 
 **Clément** : 그런데도 국장님은 의심 하나로 나를 여기 보냈어. 이게 모순이야.
 

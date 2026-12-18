@@ -78,7 +78,7 @@
 
 ### 장면 3. L'enregistrement — 호텔 델타, 프런트, 오후
 
-**Le réceptionniste** : Bonsoir, monsieur. Vous avez une réservation à quel nom ?
+**Le réceptionniste** : Bonjour, monsieur. Vous avez une réservation à quel nom ?
 
 **Clément** : Laporte. Une chambre simple pour trois semaines, réservée depuis Paris.
 
@@ -86,7 +86,7 @@
 
 **Clément** : Oui. Je dors mal quand il y a du bruit.
 
-**Le réceptionniste** : Alors vous serez bien servi. La cour est calme, sauf quand le groupe électrogène démarre.
+**Le réceptionniste** : Alors vous serez bien servi : la cour est calme, sauf quand le groupe électrogène démarre.
 
 **Clément** : Il démarre souvent ?
 
@@ -130,7 +130,7 @@
 
 **Clément** : Des dettes d'argent ?
 
-**Hélène** : Pas seulement. À l'Ouest, on dit qu'une dette d'honneur se transmet comme un titre foncier.
+**Hélène** : Pas seulement. En Afrique de l'Ouest, on dit qu'une dette d'honneur se transmet comme un titre foncier.
 
 **Clément** : Quelqu'un à Paris sait-il où est le carnet ?
 
@@ -272,7 +272,7 @@
 
 **Clément** : J'ai de quoi vous inquiéter, ce qui est plus honnête.
 
-**Aubry** : Je vous écoute.
+**Aubry** : M'inquiéter de quelle façon ? Soyez précis.
 
 **Clément** : Le carnet n'a été vu par personne. On a vu l'homme écrire, ce qui n'est pas la même chose.
 
@@ -345,8 +345,8 @@
 | 9 | arriver à bon port | B2 | 무사히 도착하다 | 장면 4 |
 | 10 | une dette d'honneur | B2 | 명예의 빚 | 장면 4 |
 | 11 | la nuance m'échappe | C1 | 그 차이를 파악하지 못하겠다 | 장면 4 |
-| 12 | remonter la chaîne | B2 | 출처의 사슬을 거슬러 올라가다 | 장면 5 |
-| 13 | une histoire propre a été lavée | C1 | 깨끗한 이야기는 세탁된 것이다 (비유) | 장면 5 |
+| 12 | apprendre sa leçon | B2 | (증인이) 대사를 외우다, 시킨 대로 배우다 | 장면 5 |
+| 13 | une histoire propre a presque toujours été lavée | C1 | 깨끗한 이야기는 세탁된 것이다 (비유) | 장면 5 |
 | 14 | la peur est un actif | C1 | 두려움은 자산이다 (정치적 비유) | 장면 6 |
 | 15 | vendre des rumeurs | B2 | 소문을 팔다 | 장면 6 |
 | 16 | être redevable | B2 | 신세를 지고 있다 | 장면 7 |
@@ -431,7 +431,7 @@
 
 **Clément** : 네. 시끄러우면 잠을 잘 못 자서요.
 
-**Le réceptionniste** : 그럼 만족하실 겁니다. 안뜰은 조용합니다, 발전기가 돌기 전까지는요.
+**Le réceptionniste** : 그럼 제대로 겪으시겠군요. 안뜰은 조용합니다, 발전기가 돌기 전까지는요.
 
 **Clément** : 자주 돌아갑니까?
 
@@ -451,7 +451,7 @@
 
 **Clément** : 그럼 휴대폰을 쓰는 편이 낫겠군요. 조언 고맙습니다.
 
-**Le réceptionniste** : 열쇠입니다, 14호, 이 층입니다. 즐거운 체류 되세요.
+**Le réceptionniste** : 열쇠입니다, 14호, 2층입니다. 즐거운 체류 되세요.
 
 ### 장면 4. Le mot de Vasseur — 호텔 객실, 저녁 전화
 
@@ -475,7 +475,7 @@
 
 **Clément** : 돈 빚이야?
 
-**Hélène** : 그것만이 아니야. 서쪽에서는 명예의 빚이 토지 문서처럼 대물림된다고들 해.
+**Hélène** : 그것만이 아니야. 서아프리카에서는 명예의 빚이 토지 문서처럼 대물림된다고들 해.
 
 **Clément** : 파리에서 그 수첩이 어디 있는지 아는 사람이 있어?
 
@@ -617,7 +617,7 @@
 
 **Clément** : 불안하게 할 거리는 있습니다. 그게 더 솔직하죠.
 
-**Aubry** : 듣고 있습니다.
+**Aubry** : 어떤 식으로 불안하게 한다는 거죠? 정확히 말해 보세요.
 
 **Clément** : 수첩을 본 사람은 없습니다. 그가 쓰는 모습을 봤을 뿐이고, 그건 같은 게 아닙니다.
 

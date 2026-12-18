@@ -92,7 +92,7 @@
 
 **Clément** : Des bleus, très bien. Numérotez les intercalaires de un à quarante-deux.
 
-**Une secrétaire** : Quarante-deux ? Vous avez dit quarante et une pièces tout à l'heure.
+**Une secrétaire** : Quarante-deux ? Sur la liste que je viens de copier, il n'y en a que quarante et une.
 
 **Clément** : Une pièce de plus vient d'apparaître. Je vous expliquerai quand je l'aurai comprise.
 
@@ -142,7 +142,7 @@
 
 *(L'archiviste pose la chemise sans cote sur la table, entre deux piles. Clément l'ouvre avec des gants.)*
 
-**Clément** : Un contrat de courtage. Daté de mille neuf cent soixante-dix-huit.
+**Clément** : Un contrat de courtage. Daté de mille neuf cent quatre-vingt-un.
 
 **L'archiviste** : Les termes ont l'air banals. Courtier, mandant, commission de trois pour cent.
 
@@ -154,7 +154,7 @@
 
 **L'archiviste** : Votre parent ?
 
-**Clément** : Mon grand-père. Il me faisait recopier cette lettre-là, enfant, pour que j'aie une belle écriture.
+**Clément** : Mon grand-père. Il me faisait recopier ce « H », enfant, pour que j'aie une belle écriture.
 
 **L'archiviste** : Je suis désolé. Je dois néanmoins l'inscrire à l'inventaire, vous le comprenez.
 
@@ -166,7 +166,7 @@
 
 **L'archiviste** : Et l'état de conservation ?
 
-**Clément** : Bon. Trop bon pour un papier qu'on prétend avoir oublié depuis quarante-sept ans.
+**Clément** : Bon. Trop bon pour un papier qu'on prétend avoir oublié depuis quarante-quatre ans.
 
 **L'archiviste** : Quelqu'un en a pris soin. Ou quelqu'un l'a replacé récemment.
 
@@ -194,7 +194,7 @@
 
 **Clément** : Alors tout ou rien.
 
-**Aubry** : Tout ou rien. Je vous demande de ne pas choisir à ma place, ni de choisir pour lui.
+**Aubry** : Tout ou rien. Je vous demande de ne choisir ni à ma place ni pour lui.
 
 **Clément** : Pour lui, il est trop tard. Il ne choisira plus rien.
 
@@ -234,7 +234,7 @@
 
 **Hélène** : Je t'appelle tard, pardonne-moi. Tu ne dors pas, je suppose.
 
-**Clément** : Non. Je range des pièces, tout le monde en a besoin quand le reste vacille.
+**Clément** : Non. Je range des pièces. Ça occupe les mains quand le reste vacille.
 
 **Hélène** : J'ai entendu dire que tu ajoutais une pièce familiale.
 
@@ -244,7 +244,7 @@
 
 **Clément** : Je n'ai rien dissimulé, je n'ai pas de raison de le faire.
 
-**Hélène** : Je ne suis pas sûre que ce soit courage. Peut-être que c'est de l'orgueil à l'envers.
+**Hélène** : Je ne suis pas sûre que ce soit du courage. Peut-être que c'est de l'orgueil à l'envers.
 
 **Clément** : Tu pourrais avoir raison. Je n'ai pas le recul pour trancher.
 
@@ -256,7 +256,7 @@
 
 **Clément** : Je tâcherai. Toi aussi, Hélène.
 
-**Hélène** : Si on se parle demain, ne me demande pas où je serai ce soir-là.
+**Hélène** : Si on se reparle demain, ne me demande pas d'où j'appelle.
 
 **Clément** : Je ne demande jamais ce que j'ai déjà compris.
 
@@ -425,7 +425,7 @@
 
 **Clément** : 파란색으로 좋습니다. 구분 속지에 1부터 42까지 번호를 매겨 주세요.
 
-**Une secrétaire** : 42요? 아까는 41점이라고 하셨는데요.
+**Une secrétaire** : 42요? 방금 복사한 목록에는 41점뿐인데요.
 
 **Clément** : 한 점이 새로 나타났어요. 이해하면 설명드리겠습니다.
 
@@ -475,7 +475,7 @@
 
 *(기록 담당자가 청구 번호 없는 서류철을 두 더미 사이에 올려놓는다. 클레망이 장갑을 낀 채 연다.)*
 
-**Clément** : 중개 계약서군요. 1978년 날짜입니다.
+**Clément** : 중개 계약서군요. 1981년 날짜입니다.
 
 **L'archiviste** : 조건은 평범해 보여요. 중개인, 위임자, 수수료 3퍼센트.
 
@@ -487,7 +487,7 @@
 
 **L'archiviste** : 친척이십니까?
 
-**Clément** : 제 할아버지입니다. 어릴 때 이 글자를 베껴 쓰게 하셨어요, 글씨를 예쁘게 쓰라고요.
+**Clément** : 제 할아버지입니다. 어릴 때 이 "H"를 베껴 쓰게 하셨어요, 글씨를 예쁘게 쓰라고요.
 
 **L'archiviste** : 안타깝네요. 그래도 목록에 기재해야 하는 건 이해하시죠.
 
@@ -499,7 +499,7 @@
 
 **L'archiviste** : 보존 상태는요?
 
-**Clément** : 양호합니다. 47년 동안 잊혔다고 하기엔 너무 양호하군요.
+**Clément** : 양호합니다. 44년 동안 잊혔다고 하기엔 너무 양호하군요.
 
 **L'archiviste** : 누군가 돌봐 왔거나, 최근에 다시 갖다 놓은 거겠죠.
 
@@ -567,7 +567,7 @@
 
 **Hélène** : 늦게 전화해서 미안해. 안 자고 있겠지.
 
-**Clément** : 응. 증거를 정리하고 있어, 나머지가 흔들릴 땐 누구나 그런 게 필요하잖아.
+**Clément** : 응. 증거를 정리하고 있어. 나머지가 흔들릴 땐 손이라도 바쁜 게 낫잖아.
 
 **Hélène** : 가족 관련 증거를 하나 추가한다고 들었어.
 
@@ -589,7 +589,7 @@
 
 **Clément** : 노력해 볼게. 너도, 엘렌.
 
-**Hélène** : 내일 얘기하게 되면, 오늘 밤 내가 어디 있었는지는 묻지 마.
+**Hélène** : 내일 다시 얘기하게 되면, 내가 어디서 전화하는지는 묻지 마.
 
 **Clément** : 이미 알아챈 건 묻지 않아.
 
@@ -599,9 +599,9 @@
 
 **Clément** : 봉인 스티커를 붙이기 전에 일련번호를 확인하세요.
 
-**L'archiviste** : 봉인 A183, 9시 20분에 귀하의 입회 하에 부착했습니다.
+**L'archiviste** : 봉인 A183, 9시 20분에 당신의 입회 하에 부착했습니다.
 
-**Clément** : 봉인과 상자에 걸쳐 부서 서명을 합니다, 뜯으면 반드시 훼손되도록요.
+**Clément** : 봉인과 상자에 걸쳐 연서합니다, 뜯으면 반드시 훼손되도록요.
 
 **L'archiviste** : 됐습니다. 그리고 42번 증거가 든 6번 상자는요?
 

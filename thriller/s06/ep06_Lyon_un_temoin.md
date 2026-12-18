@@ -6,7 +6,7 @@
 | 첩보 기술 | 증언 이끌기 (열린 질문·되받기·침묵 활용) |
 | 일상 장면 | 브라스리 점심 주문 |
 | 난이도 | B2 중심 (일부 B1·C1) |
-| 분량 | 대사 130턴 · 장면 10개 · 핵심 표현 18개 |
+| 분량 | 대사 132턴 · 장면 10개 · 핵심 표현 18개 |
 
 > 클레망은 퇴직 회계사 명단에서 리옹에 사는 전 동료 바스티드를 만나러 간다. 브라스리에서 점심을 나누지만 그는 "그때 일은 전부 서명했습니다"라는 말만 되풀이한다. 클레망은 질문을 줄이고 침묵과 되받기로 대화를 이끌며, 반복되는 문장 자체를 단서로 챙긴다.
 
@@ -172,7 +172,7 @@
 
 **Clément** : Je vous écoute. Vous avez dit que tout avait été signé.
 
-**Bastide** : Oui. Tout. C'est ce que j'ai dit à l'époque. Et ce que je dirai aujourd'hui.
+**Bastide** : Oui. Tout a été signé. C'est ce que j'ai dit à l'époque. Et ce que je dirai aujourd'hui.
 
 **Clément** : À l'époque, à qui l'avez-vous dit ?
 
@@ -254,7 +254,7 @@
 
 **Clément** : Oui, s'il vous plaît. C'est moi qui invite.
 
-**Bastide** : Je n'ai pas l'habitude. Les inviteurs, d'ordinaire, me demandent quelque chose.
+**Bastide** : Je n'ai pas l'habitude. Ceux qui invitent, d'ordinaire, me demandent quelque chose.
 
 **Clément** : Je vous demande seulement la permission de revenir un jour, sans carnet.
 
@@ -282,15 +282,17 @@
 
 ### 장면 10. Le retour — 리옹 페라슈 역 승강장, 오후 6시 20분
 
-*(Clément s'assoit sur un banc, sort son carnet et note la phrase de Bastide.)*
-
-*(Clément note la phrase de Bastide, répétée cinq fois au mot près : « Tout a été signé. » Jamais « par moi », une phrase sans sujet, qui protège quelqu'un. Et il a dit « fin de mois », avant de le nier aussitôt : le déni est un aveu à demi.)*
+*(Clément s'assoit sur un banc, sort son carnet et note la phrase de Bastide, répétée quatre fois au mot près : « Tout a été signé. » Jamais « par moi », une phrase sans sujet, qui protège quelqu'un. Et il a dit « fin de mois », avant de le nier aussitôt : le déni est un aveu à demi.)*
 
 *(Le téléphone vibre : un message de la directrice.)*
 
 **Aubry** : Alors, Laporte ? Il a parlé ?
 
-**Clément** : Il a répété. C'est une autre manière de parler.
+**Clément** : Il a répété une phrase sans sujet : « Tout a été signé ». C'est une autre manière de parler.
+
+**Aubry** : Répété, ou appris par cœur ?
+
+**Clément** : Les deux. Et il a nié avoir dit « fin de mois » : le déni est un aveu à demi.
 
 **Aubry** : Vous reviendrez demain ?
 
@@ -357,7 +359,7 @@
 
 **Le guichetier** : 4호 차 32번 좌석입니다. 84유로예요.
 
-**Clément** : 카드로 계산하겠습니다. 영수증 청구서가 필요합니다.
+**Clément** : 카드로 계산하겠습니다. 청구서 형식의 영수증이 필요합니다.
 
 **Le guichetier** : 출력해 드릴게요. 누구 이름으로 할까요?
 
@@ -501,7 +503,7 @@
 
 **Clément** : 듣고 있습니다. 전부 서명됐다고 하셨죠.
 
-**Bastide** : 네, 전부요. 그때도 그렇게 말했고 오늘도 그렇게 말할 겁니다.
+**Bastide** : 네, 전부 서명됐습니다. 그때도 그렇게 말했고 오늘도 그렇게 말할 겁니다.
 
 **Clément** : 그때는 누구에게 말했습니까?
 
@@ -611,15 +613,17 @@
 
 ### 장면 10. Le retour — 리옹 페라슈 역 승강장, 오후 6시 20분
 
-*(클레망은 벤치에 앉아 수첩을 꺼내 바스티드의 문장을 적는다.)*
-
-*(클레망은 바스티드의 문장을 적는다. 다섯 번, 한 단어도 다르지 않게 "전부 서명됐다." "내가"는 한 번도 없었다. 누군가를 지켜 주는 주어 없는 문장이다. 그리고 "월말"이라고 말했다가 곧바로 부인했다. 부인은 절반의 자백이다.)*
+*(클레망은 벤치에 앉아 수첩을 꺼내 바스티드의 문장을 적는다. 네 번, 한 단어도 다르지 않게 "전부 서명됐다." "내가"는 한 번도 없었다. 누군가를 지켜 주는 주어 없는 문장이다. 그리고 "월말"이라고 말했다가 곧바로 부인했다. 부인은 절반의 자백이다.)*
 
 *(전화가 진동한다. 국장의 메시지다.)*
 
 **Aubry** : 어땠습니까, 라포르트? 말했습니까?
 
-**Clément** : 되풀이했습니다. 그것도 말하는 한 방식입니다.
+**Clément** : 주어 없는 문장 하나를 되풀이했습니다. "전부 서명됐다." 그것도 말하는 한 방식입니다.
+
+**Aubry** : 되풀이한 겁니까, 외운 겁니까?
+
+**Clément** : 둘 다입니다. 그리고 "월말"이라고 말해 놓고 부인했습니다. 부인은 절반의 자백이죠.
 
 **Aubry** : 내일 돌아옵니까?
 

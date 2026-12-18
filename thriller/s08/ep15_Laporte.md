@@ -124,7 +124,7 @@
 
 **Clément** : À quelque chose que j'ai vu là-bas. Une écriture pas tout à fait semblable.
 
-**Mère** : Alors ?
+**Mère** : Pas tout à fait semblable, mais assez pour te faire froncer les sourcils.
 
 **Clément** : Le H de grand-père a deux montants très écartés, avec une barre en diagonale. Je l'ai déjà vu.
 
@@ -262,7 +262,7 @@
 
 **Clément** : Il a su avant ou après Bamako ?
 
-**Aubry** : Avant. Le dossier avait déjà été consulté, il y a des années. Celle de cette nuit est la seconde demande.
+**Aubry** : Avant. Le dossier avait déjà été consulté, il y a des années. La demande de cette nuit est la seconde.
 
 **Clément** : La première consultation, par qui ?
 
@@ -332,7 +332,7 @@
 
 *(Elle tend une enveloppe blanche. Une seule ligne, dactylographiée.)*
 
-**Clément** : Lisez-moi cela, madame, j'ai les yeux fatigués.
+**Clément** : Posez-la sur la table, sans la toucher davantage. Que dit-elle ?
 
 **Voisine** : « Ne cherchez pas. » Pas de signature.
 
@@ -415,7 +415,7 @@
 
 **Mère** : 그럼 누가 열었던 거구나.
 
-**Clément** : 아마 아버지가 떠나시기 직전에요. 열어 봅시다.
+**Clément** : 아마 아버지가 떠나시기 직전에요. 열어 봐요.
 
 **Mère** : 옷, 신발, 모자. 그분의 회색 웃옷이 보이는구나.
 
@@ -483,7 +483,7 @@
 
 **Clément** : 거기서 본 것과요. 똑같지는 않은 필적입니다.
 
-**Mère** : 그래서?
+**Mère** : 똑같지는 않아도 네 미간이 찌푸려질 만큼은 닮았나 보구나.
 
 **Clément** : 할아버지의 H는 두 기둥이 아주 벌어져 있고 가로획이 사선이에요. 전에 본 적이 있습니다.
 
@@ -621,7 +621,7 @@
 
 **Clément** : 바마코 전에 알았습니까, 후에 알았습니까?
 
-**Aubry** : 전입니다. 그 서류는 몇 년 전에도 열람된 적이 있어요. 오늘 밤이 두 번째 요청이고요.
+**Aubry** : 전입니다. 그 서류는 몇 년 전에도 열람된 적이 있어요. 어젯밤 요청이 두 번째고요.
 
 **Clément** : 첫 열람은 누가 했습니까?
 
@@ -691,7 +691,7 @@
 
 *(그녀가 흰 봉투를 내민다. 타자로 친 단 한 줄.)*
 
-**Clément** : 읽어 주시겠어요, 눈이 피곤해서요.
+**Clément** : 탁자에 내려놓으세요, 더는 만지지 마시고요. 뭐라고 쓰여 있습니까?
 
 **Voisine** : "찾지 마라." 서명은 없네요.
 

@@ -34,7 +34,7 @@
 
 **Clément** : Parfait. Y a-t-il quelque chose que vous ne mangez pas ?
 
-**Rochefort** : Je mange de tout, sauf les poissons trop petits. Je déteste faire du tri.
+**Rochefort** : Je mange de tout, sauf les poissons trop petits. Trop d'arêtes pour trop peu de chair.
 
 **Clément** : Je m'en souviendrai. Merci de me recevoir, monsieur.
 
@@ -56,9 +56,9 @@
 
 **Garnier** : Il écrit des articles, il donne des conférences. Il n'a jamais eu d'ennuis.
 
-**Clément** : Quelle langue utilise-t-il avec les journalistes ?
+**Clément** : Quel ton prend-il avec les journalistes ?
 
-**Garnier** : Polie, calme, précise. Il ne dit jamais « non », il dit « pas encore ».
+**Garnier** : Poli, calme, précis. Il ne dit jamais « non », il dit « pas encore ».
 
 **Clément** : Un homme qui sait attendre. Parfait pour une conversation lente.
 
@@ -88,17 +88,17 @@
 
 **Clément** : Alors j'aurai appris qu'il n'a rien à dire, ou qu'il a beaucoup à cacher.
 
-**Aubry** : Règle numéro un ?
+**Aubry** : Votre règle d'or ?
 
 **Clément** : Ne jamais accuser. L'accusation ferme la bouche.
 
-**Aubry** : Règle numéro deux ?
+**Aubry** : Et pendant le repas ?
 
 **Clément** : Laisser l'autre parler de lui. Les gens aiment parler d'eux-mêmes.
 
-**Aubry** : Règle numéro trois ?
+**Aubry** : Et quand le silence devient pesant ?
 
-**Clément** : Ne pas remplir les silences. C'est lui qui les remplira, tôt ou tard.
+**Clément** : Je ne remplis pas les silences. C'est lui qui les remplira, tôt ou tard.
 
 **Aubry** : Bien. Je ne vous demande qu'une chose : ne lui dites rien de Vaillant.
 
@@ -122,7 +122,7 @@
 
 **Rochefort** : Asseyez-vous. Vous préférez cette chaise, face à la porte ? Un vieux réflexe, je suppose.
 
-**Clément** : Une habitude de lecteur : j'aime voir qui entre.
+**Clément** : Une habitude d'observateur : j'aime voir qui entre.
 
 **Rochefort** : Moi aussi, j'ai passé quarante ans à regarder les portes.
 
@@ -166,7 +166,7 @@
 
 **Clément** : Elle est délicieuse, monsieur. Vous aviez raison.
 
-**Rochefort** : Vous voyez ? Je vous avais promis une terrine.
+**Rochefort** : Vous voyez ? Un vieil homme peut encore être utile.
 
 ### 장면 6. Le vin et la philosophie — 같은 식당, 13시 40분
 
@@ -202,7 +202,7 @@
 
 **Rochefort** : Vous ne me posez pas de questions. Cela m'inquiète un peu.
 
-**Clément** : Je préfère écouter, monsieur. Je n'ai pas de fil à tirer.
+**Clément** : Je préfère écouter, monsieur. Je ne cherche pas à vous tirer les vers du nez.
 
 **Rochefort** : Votre lettre ne disait pas pourquoi vous veniez.
 
@@ -228,11 +228,11 @@
 
 **Clément** : Avec beaucoup de respect, monsieur.
 
-**Rochefort** : Je le crois. Il en avait plus que ce que je méritais.
+**Rochefort** : Je le crois. Il en a toujours eu plus que je n'en méritais.
 
 ### 장면 8. « Je n'ai fait que signer » — 같은 식당, 14시 25분
 
-**Clément** : Lors de nos échanges avec Niamey, un contrat a retenu mon attention.
+**Clément** : Dans mes lectures sur Niamey, un contrat a retenu mon attention.
 
 **Rochefort** : Un contrat ? Il y en avait des dizaines.
 
@@ -266,7 +266,7 @@
 
 *(Le serveur débarrasse les assiettes. Rochefort demande deux cafés.)*
 
-**Rochefort** : Vous voyez, le café est arrivé. Je vous avais promis la vérité à la fin.
+**Rochefort** : Vous voyez, le café est arrivé. Je vous l'avais dit : la vérité vient à la fin.
 
 **Clément** : Je vous écoute, monsieur.
 
@@ -304,9 +304,9 @@
 
 **Clément** : Merci encore pour cet après-midi, monsieur l'ambassadeur.
 
-**Rochefort** : Une conversation, vous avez dit. J'espère qu'elle fut agréable.
+**Rochefort** : Une conversation, vous avez dit. J'espère qu'elle a été agréable.
 
-**Clément** : Elle fut instructive.
+**Clément** : Elle a été instructive.
 
 **Rochefort** : C'est une autre façon de dire « inquiétante ». Bonne journée, jeune homme.
 
@@ -329,22 +329,22 @@
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
 | 1 | Qui est à l'appareil ? | A2 | (전화) 누구십니까? | 장면 1 |
-| 2 | confirmer un rendez-vous | A2 | 약속을 확인하다 | 장면 1 |
+| 2 | confirmer un déjeuner | A2 | 점심 약속을 확인하다 | 장면 1 |
 | 3 | être un habitué | B1 | 단골이다 | 장면 1 |
 | 4 | faire confiance à | B1 | ~를 믿다, 신뢰하다 | 장면 3·5 |
-| 5 | un entretien libre | B1 | 자유 면담 (정해진 질문 없는 비공식 청문) | 장면 3 |
+| 5 | un entretien | B1 | 면담, 인터뷰 | 장면 2 |
 | 6 | laisser l'autre parler | B1 | 상대가 말하게 두다 | 장면 3 |
 | 7 | remplir les silences | B2 | 침묵을 채우다 | 장면 3 |
 | 8 | être en poste | B1 | 근무 중이다, 부임해 있다 | 장면 5 |
 | 9 | Je constate | B2 | 확인할 뿐입니다 (판단은 유보) | 장면 8 |
 | 10 | Je n'ai fait que signer | B2 | 서명만 했을 뿐이다 (책임 회피 표현) | 장면 8 |
 | 11 | un vieux réflexe | B1 | 오래된 반사적 습관 | 장면 4 |
-| 12 | ne pas avoir de fil à tirer | C1 | 파고들 실마리가 없다 (비유) | 장면 7 |
+| 12 | tirer les vers du nez à quelqu'un | C1 | 구슬려서 비밀을 캐내다 | 장면 7 |
 | 13 | C'est moi qui vous ai invité | A2 | 제가 초대했습니다 (계산을 하겠다는 뜻) | 장면 10 |
 | 14 | une manie | B1 | 버릇, 편집증적 집착 | 장면 7 |
 | 15 | mot pour mot | B1 | 한 글자도 바꾸지 않고, 그대로 | 장면 10 |
 | 16 | Je vous écoute | A2 | 듣고 있습니다 | 장면 9 |
-| 17 | Je vous fais confiance | B1 | 당신을 믿습니다 | 장면 3·5 |
+| 17 | tôt ou tard | B1 | 언젠가는, 조만간 | 장면 3 |
 
 ---
 
@@ -370,7 +370,7 @@
 
 **Clément** : 좋습니다. 드시지 않는 음식이 있습니까?
 
-**Rochefort** : 모든 걸 먹습니다, 너무 작은 생선만 빼고요. 가려내는 건 질색이라서요.
+**Rochefort** : 모든 걸 먹습니다, 너무 작은 생선만 빼고요. 가시는 많고 살은 적으니까요.
 
 **Clément** : 기억하겠습니다. 만나 주셔서 감사합니다, 대사님.
 
@@ -392,7 +392,7 @@
 
 **Garnier** : 기고문을 쓰고 강연을 해. 문제를 일으킨 적은 한 번도 없어.
 
-**Clément** : 기자들에게는 어떤 말투로 얘기해?
+**Clément** : 기자들에게는 어떤 어조로 말해?
 
 **Garnier** : 공손하고 차분하고 정확하게. 절대 "아니오"라고 하지 않고 "아직은"이라고 해.
 
@@ -424,17 +424,17 @@
 
 **Clément** : 그럼 할 말이 없거나 숨길 게 많다는 걸 알게 되겠죠.
 
-**Aubry** : 첫 번째 규칙은?
+**Aubry** : 철칙이 뭡니까?
 
 **Clément** : 절대 비난하지 않는 것. 비난은 입을 닫게 합니다.
 
-**Aubry** : 두 번째는?
+**Aubry** : 식사 중에는요?
 
 **Clément** : 상대가 자기 얘기를 하게 두는 것. 사람들은 자기 얘기를 좋아합니다.
 
-**Aubry** : 세 번째는?
+**Aubry** : 침묵이 무거워지면요?
 
-**Clément** : 침묵을 채우지 않는 것. 그가 언젠가는 채울 겁니다.
+**Clément** : 침묵을 채우지 않습니다. 그가 언젠가는 채울 겁니다.
 
 **Aubry** : 좋습니다. 한 가지만 요구하죠. 바이양에 대해서는 그에게 아무 말도 하지 마세요.
 
@@ -458,7 +458,7 @@
 
 **Rochefort** : 앉으세요. 문을 마주 보는 이 의자가 좋으십니까? 오래된 반사 습관이겠죠.
 
-**Clément** : 독자의 습관입니다. 누가 들어오는지 보는 걸 좋아해서요.
+**Clément** : 관찰자의 습관입니다. 누가 들어오는지 보는 걸 좋아해서요.
 
 **Rochefort** : 저도 사십 년을 문을 바라보며 보냈습니다.
 
@@ -502,7 +502,7 @@
 
 **Clément** : 맛있습니다, 대사님. 말씀이 맞았네요.
 
-**Rochefort** : 보세요? 테린을 약속했지요.
+**Rochefort** : 보세요? 늙은이도 아직 쓸모가 있지요.
 
 ### 장면 6. Le vin et la philosophie — 같은 식당, 13시 40분
 
@@ -538,7 +538,7 @@
 
 **Rochefort** : 질문을 하지 않으시네요. 조금 걱정되는군요.
 
-**Clément** : 듣는 쪽이 좋습니다. 잡아당길 실이 없어서요.
+**Clément** : 듣는 쪽이 좋습니다. 대사님께 말을 캐내려는 게 아닙니다.
 
 **Rochefort** : 편지에는 왜 오시는지 적혀 있지 않았지요.
 
@@ -564,11 +564,11 @@
 
 **Clément** : 대단한 존경심을 담아서요, 대사님.
 
-**Rochefort** : 믿습니다. 그는 제가 받을 만한 것보다 더 큰 존경을 가지고 있었죠.
+**Rochefort** : 믿습니다. 그는 늘 제가 받을 만한 것보다 더 큰 존경을 품고 있었죠.
 
 ### 장면 8. « Je n'ai fait que signer » — 같은 식당, 14시 25분
 
-**Clément** : 니아메 건으로 오가는 중에 계약 하나가 눈에 들어왔습니다.
+**Clément** : 니아메에 대해 읽다가 계약 하나가 눈에 들어왔습니다.
 
 **Rochefort** : 계약이요? 수십 개가 있었습니다.
 
@@ -602,7 +602,7 @@
 
 *(웨이터가 접시를 치운다. 로슈포르는 커피 두 잔을 청한다.)*
 
-**Rochefort** : 보세요, 커피가 나왔습니다. 끝에 진실을 내놓겠다고 약속했지요.
+**Rochefort** : 보세요, 커피가 나왔습니다. 말씀드렸죠, 진실은 마지막에 온다고요.
 
 **Clément** : 듣고 있습니다, 대사님.
 

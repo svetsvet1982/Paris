@@ -16,7 +16,7 @@
 
 ### 장면 1. Par la cour — 차 안, 아침 10시 15분
 
-**Moussa** : Monsieur Marchal, vous voulez descendre ici ?
+**Moussa** : Monsieur Maurel, vous voulez descendre ici ?
 
 **Clément** : Oui, au carrefour. J'irai à pied jusqu'au bureau de traduction.
 
@@ -216,7 +216,7 @@
 
 **Clément** : Je vous recontacterai par le signal habituel. Merci pour tout.
 
-**Aïssata** : Bonne chance, monsieur Marchal. Mangez quelque chose, vous êtes pâle.
+**Aïssata** : Bonne chance, monsieur Maurel. Mangez quelque chose, vous êtes pâle.
 
 ### 장면 8. Le déjeuner au bord du fleuve — 레스토랑 르 카피텐, 오후 1시 반
 
@@ -244,7 +244,7 @@
 
 **Clément** : Il est excellent, pardon, je pensais. Monsieur, l'addition, s'il vous plaît.
 
-**Le serveur** : Voilà. Quatre mille huit cents francs en tout.
+**Le serveur** : Voilà. Quatre mille huit cents francs CFA en tout.
 
 **Clément** : Le service est compris ?
 
@@ -256,7 +256,7 @@
 
 ### 장면 9. L'homme au costume gris — 호텔 로비, 오후 4시
 
-**Le monsieur** : Monsieur Marchal ? Excusez-moi de vous déranger.
+**Le monsieur** : Monsieur Maurel ? Excusez-moi de vous déranger.
 
 **Clément** : Oui ? Je ne crois pas avoir le plaisir.
 
@@ -284,7 +284,7 @@
 
 **Clément** : Je prends note de votre conseil.
 
-**Le monsieur** : Je l'espère. Bonne fin de séjour, monsieur Marchal.
+**Le monsieur** : Je l'espère. Bonne fin de séjour, monsieur Maurel.
 
 ### 장면 10. La nuit des mots — 호텔 방, 밤 10시
 
@@ -337,7 +337,7 @@
 
 ### 장면 1. Par la cour — 차 안, 아침 10시 15분
 
-**Moussa** : 마르샬 씨, 여기서 내리시겠어요?
+**Moussa** : 모렐 씨, 여기서 내리시겠어요?
 
 **Clément** : 네, 사거리에서요. 번역 사무소까지는 걸어가겠습니다.
 
@@ -537,7 +537,7 @@
 
 **Clément** : 평소 신호로 다시 연락하겠습니다. 모든 것 고마워요.
 
-**Aïssata** : 행운을 빌어요, 마르샬 씨. 뭘 좀 드세요, 얼굴이 창백해요.
+**Aïssata** : 행운을 빌어요, 모렐 씨. 뭘 좀 드세요, 얼굴이 창백해요.
 
 ### 장면 8. Le déjeuner au bord du fleuve — 레스토랑 르 카피텐, 오후 1시 반
 
@@ -563,9 +563,9 @@
 
 **Moussa** : 많이 조용하시네요, 손님. 생선이 별로인가요?
 
-**Clément** : 저기요, 계산서 부탁합니다.
+**Clément** : 아주 맛있어요, 미안해요, 생각 중이었어요. 저기요, 계산서 부탁합니다.
 
-**Le serveur** : 여기 있습니다. 전부 4천8백 프랑입니다.
+**Le serveur** : 여기 있습니다. 전부 4천8백 CFA프랑입니다.
 
 **Clément** : 봉사료는 포함인가요?
 
@@ -577,7 +577,7 @@
 
 ### 장면 9. L'homme au costume gris — 호텔 로비, 오후 4시
 
-**Le monsieur** : 마르샬 씨? 방해해서 죄송합니다.
+**Le monsieur** : 모렐 씨? 방해해서 죄송합니다.
 
 **Clément** : 네? 처음 뵙는 것 같은데요.
 
@@ -605,7 +605,7 @@
 
 **Clément** : 조언을 새겨 두겠습니다.
 
-**Le monsieur** : 그러길 바랍니다. 남은 체류 잘 보내세요, 마르샬 씨.
+**Le monsieur** : 그러길 바랍니다. 남은 체류 잘 보내세요, 모렐 씨.
 
 ### 장면 10. La nuit des mots — 호텔 방, 밤 10시
 

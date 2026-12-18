@@ -48,9 +48,9 @@
 
 ### 장면 2. Le rappel des faits — 회의실, 오전 8시
 
-**Clément** : Je commence par les faits, sans adjectifs. Mardi, un convoi a quitté Mombasa à six heures trente-huit.
+**Clément** : Je commence par les faits, sans adjectifs. Lundi, un convoi a quitté Mombasa à six heures trente-huit.
 
-**Nora** : Trajet estimé : soixante à soixante-dix heures, soit une arrivée samedi à quatre heures trente, au plus tôt.
+**Nora** : Trajet estimé : cent dix-huit heures, soit une arrivée samedi vers quatre heures trente, au plus tôt.
 
 **Clément** : Objectif présumé : un second événement filmé, destiné à la presse avant l'ouverture du sommet.
 
@@ -178,7 +178,7 @@
 
 **Clément** : Si une information n'existe que dans ses notes, et réapparaît dans le communiqué officiel, la source de la fuite est établie.
 
-**Bastien** : Un piège à lecteur, en somme. Comme quand on glisse une fausse phrase dans un document pour repérer qui le copie.
+**Bastien** : Un piège à canari, en somme. Comme quand on glisse une fausse phrase dans un document pour repérer qui le copie.
 
 **Clément** : C'est précisément la technique. Mais je ne sais pas si Samir l'a fait volontairement.
 
@@ -198,7 +198,7 @@
 
 **Bastien** : Voilà le thé, avec dix minutes de retard. Je suis donc sanctionné moi-même.
 
-**Nora** : Tu devrais faire bouillir l'eau avant d'organiser la réunion, pas pendant.
+**Nora** : Vous devriez faire bouillir l'eau avant d'organiser la réunion, pas pendant.
 
 **Bastien** : Je note, madame la cheffe de projet. En attendant, buvez, ça refroidit.
 
@@ -210,13 +210,13 @@
 
 **Clément** : Presque. Je ne suis jamais complètement sympathique avant le coucher du soleil.
 
-**Nora** : Et la lumière du soir, tu en as parlé pour la vidéo, Salomé ?
+**Nora** : Et la lumière du soir, vous en avez parlé pour la vidéo, Salomé ?
 
 **Salomé** : Oui, je dois refaire une série de mesures au même horaire que l'événement, pour la comparaison.
 
 **Bastien** : Je vous conduis où vous voulez, à l'heure que vous voulez.
 
-**Salomé** : Au bord de la mer, demain à seize heures, avec un mât, une règle et un ciel dégagé.
+**Salomé** : Au bord de la mer, cet après-midi à seize heures, avec un mât, une règle et un ciel dégagé.
 
 **Bastien** : Le mât, je m'en charge. Pour le ciel, je n'ai pas de contact.
 
@@ -276,7 +276,7 @@
 
 **Nora** : Dernier angle : nous devançons peut-être un plan qui n'existe que dans notre tête.
 
-**Clément** : Cela fait partie des risques. Je préfère avoir prévenu pour rien que rien prévenu.
+**Clément** : Cela fait partie des risques. Je préfère avoir prévenu pour rien que n'avoir prévenu personne.
 
 **Nora** : C'est une phrase de directrice, ça.
 
@@ -330,11 +330,11 @@
 | 10 | un constat technique | C1 | 기술적 사실 확인 | 장면 5 |
 | 11 | diluer | C1 | 희석하다 | 장면 5 |
 | 12 | le maillon faible | B2 | 약한 고리 | 장면 6 |
-| 13 | un piège à lecteur | C1 | (가짜 문장으로 베낀 이를 찾는) 독자 함정, 카나리아 함정 | 장면 6 |
+| 13 | un piège à canari | C1 | (가짜 문장으로 유출자를 찾는) 카나리아 함정 | 장면 6 |
 | 14 | l'avocat du diable | B2 | 악마의 대변인(반론 담당) | 장면 9 |
-| 15 | préférer avoir prévenu pour rien que rien prévenu | C1 | 괜히 경고하는 편이 아무 경고도 안 하는 것보다 낫다 | 장면 9 |
+| 15 | préférer avoir prévenu pour rien que n'avoir prévenu personne | C1 | 괜히 경고하는 편이 아무도 안 말리는 것보다 낫다 | 장면 9 |
 | 16 | une inconnue déclarée | C1 | 공개된 미지수 | 장면 10 |
-| 17 | sous la pression | B2 | 압력 아래서 | 장면 10 |
+| 17 | sous la pression | B1 | 압력 아래서 | 장면 10 |
 
 ---
 
@@ -374,9 +374,9 @@
 
 ### 장면 2. Le rappel des faits — 회의실, 오전 8시
 
-**Clément** : 형용사 없이 사실부터 시작합니다. 화요일 6시 38분에 호송대가 몸바사를 떠났습니다.
+**Clément** : 형용사 없이 사실부터 시작합니다. 월요일 6시 38분에 호송대가 몸바사를 떠났습니다.
 
-**Nora** : 예상 이동 시간 60~70시간, 즉 빨라도 토요일 4시 30분 도착이야.
+**Nora** : 예상 이동 시간 118시간, 즉 빨라도 토요일 4시 30분경 도착이야.
 
 **Clément** : 추정 목적은 정상회의 개막 전에 언론에 공개할 두 번째 촬영 사건입니다.
 
@@ -504,7 +504,7 @@
 
 **Clément** : 어떤 정보가 그의 메모에만 있고 공식 성명에 다시 나타난다면, 유출 경로가 확정되는 거죠.
 
-**Bastien** : 결국 독자를 노린 함정이군요. 문서에 가짜 문장을 넣어 누가 베끼는지 찾아내는 것처럼.
+**Bastien** : 결국 카나리아 함정이군요. 문서에 가짜 문장을 넣어 누가 베끼는지 찾아내는 것처럼.
 
 **Clément** : 정확히 그 기법입니다. 하지만 사미르가 의도적으로 했는지는 모릅니다.
 
@@ -524,7 +524,7 @@
 
 **Bastien** : 차 나왔습니다, 10분 늦었네요. 제가 제재받아야겠어요.
 
-**Nora** : 회의를 준비하기 전에 물을 끓여야지, 도중에 끓이면 안 돼.
+**Nora** : 회의를 준비하기 전에 물을 끓여야죠, 도중에 끓이면 안 돼요.
 
 **Bastien** : 적어 둘게요, 프로젝트 팀장님. 일단 드세요, 식고 있어요.
 
@@ -536,13 +536,13 @@
 
 **Clément** : 거의요. 저는 해가 지기 전에는 완전히 호감형이 되지 못합니다.
 
-**Nora** : 저녁 빛 말인데, 영상 때문에 살로메가 말했었지?
+**Nora** : 저녁 빛 말인데, 영상 때문에 말씀하셨죠, 살로메?
 
 **Salomé** : 네, 사건과 같은 시각에 측정을 다시 해서 비교해야 해요.
 
 **Bastien** : 원하는 곳으로 원하는 시각에 모셔다 드리겠습니다.
 
-**Salomé** : 내일 오후 4시 바닷가로요. 막대 하나, 자 하나, 맑은 하늘이 필요해요.
+**Salomé** : 오늘 오후 4시 바닷가로요. 막대 하나, 자 하나, 맑은 하늘이 필요해요.
 
 **Bastien** : 막대는 제가 맡죠. 하늘은 아는 사람이 없네요.
 
@@ -602,7 +602,7 @@
 
 **Nora** : 마지막 각도야. 우리 머릿속에만 있는 계획을 앞질러 가는 건지도 몰라.
 
-**Clément** : 위험의 일부야. 아무것도 경고하지 않는 것보다 괜히 경고하는 편이 낫지.
+**Clément** : 위험의 일부야. 아무에게도 경고하지 않는 것보다 괜히 경고하는 편이 낫지.
 
 **Nora** : 국장님 같은 말이네.
 

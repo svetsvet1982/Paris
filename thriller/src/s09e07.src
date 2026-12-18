@@ -12,7 +12,7 @@ L'analyste: Bonjour. Je vous ai gardé une tasse, le percolateur est de nouveau 
 Clément: Merci. Vous avez déjà l'air d'avoir travaillé toute la nuit. || 고맙습니다. 벌써 밤새 일한 얼굴이군요.
 L'analyste: Seulement trois heures. J'ai vérifié les billets de train de Roy. || 세 시간만요. Roy의 기차표를 확인했습니다.
 Clément: Alors ? || 그래서요?
-L'analyste: Il a pris le train de Bruxelles à dix-huit heures, le jour des messages. Il est arrivé à Paris à dix-neuf heures cinquante. || 메시지가 발송된 날 18시 브뤼셀발 기차를 탔어요. 19시 50분에 파리에 도착했고요.
+L'analyste: Il a pris le train de Bruxelles à dix-neuf heures, le jour des messages. Il est arrivé à Paris à vingt heures vingt-cinq. || 메시지가 발송된 날 19시 브뤼셀발 기차를 탔어요. 20시 25분에 파리에 도착했고요.
 Clément: Il était donc à Paris à vingt heures quarante-deux. || 그러면 20시 42분에는 파리에 있었군요.
 L'analyste: Oui, et il n'a rien dit. Son agenda affichait « Bruxelles, dîner ». || 네, 그리고 아무 말도 안 했죠. 일정표에는 "브뤼셀, 저녁 식사"로 되어 있었어요.
 Clément: Il a menti sur son agenda. C'est une faute, pas encore un crime. || 일정표에 대해 거짓말한 겁니다. 잘못이지만 아직 범죄는 아니죠.
@@ -68,7 +68,7 @@ Clément: Mot pour mot. Un menteur peut traduire un chiffre, pas une image. || �
 L'analyste: Et si ce n'est pas lui ? || 그가 아니라면요?
 Clément: Alors les stores verts mourront dans cette pièce, et je me serai trompé pour la seconde fois. || 그럼 푸른 차양은 이 방에서 죽을 거고, 저는 두 번째로 틀리게 되겠죠.
 L'analyste: Je veux vous dire quelque chose avant que le résultat tombe. || 결과가 나오기 전에 말씀드리고 싶은 게 있어요.
-Clément: Dites. || 말씀하세요.
+Clément: Un aveu avant le verdict ? Vous m'inquiétez. || 판결 전에 고백이라니, 걱정되는데요.
 L'analyste: J'espère que ce n'est pas lui. Il m'a fait rire pendant six ans. || 그가 아니길 바라요. 육 년 동안 저를 웃게 해 줬거든요.
 Clément: Il fait rire tout le monde. C'est son principal talent. || 그는 모두를 웃겨요. 그게 주된 재능이죠.
 L'analyste: Ce n'est pas une preuve. || 증거는 아니에요.
@@ -139,11 +139,11 @@ Haddad: Par amitié pour moi, ou par haine de vous. À Beyrouth, on ne fait pas 
 Clément: Je ne paierai pas dix mille dollars un nom que je connais déjà. || 이미 아는 이름에 만 달러는 내지 않겠습니다.
 Haddad: Alors je vous le donne gratuitement : méfiez-vous du plus gai de vos amis. || 그럼 공짜로 드리죠. 친구 중 가장 명랑한 사람을 조심하세요.
 Clément: Pourquoi me dire cela ? || 왜 그걸 말합니까?
-Haddad: Je vous le dois. Vous avez payé le café. || 빚졌으니까요. 커피값을 내셨잖아요.
+Haddad: Considérez-le comme une avance sur le service que vous me devez. || 당신이 제게 빚진 호의의 선금이라고 생각하세요.
 
 ## 9. Le procès-verbal — 오브리의 집무실, 오후 3시
 Aubry: Résumez-moi la situation, sans l'ornement habituel. || 평소의 수사 없이 상황을 요약해 보세요.
-Clément: Une information donnée à un seul homme, oralement, est apparue à Beyrouth en vingt-quatre heures. || 한 사람에게만 구두로 준 정보가 스물네 시간 만에 베이루트에 나타났습니다.
+Clément: Une information donnée à un seul homme, oralement, est apparue à Beyrouth en moins de deux jours. || 한 사람에게만 구두로 준 정보가 이틀도 안 돼 베이루트에 나타났습니다.
 Aubry: Le nom de cet homme ? || 그 사람의 이름은요?
 Clément: Antoine Garnier. Je n'aime pas le dire. || 앙투안 Garnier입니다. 말하기 싫군요.
 Aubry: Vous n'avez pas à l'aimer. Vous avez à le démontrer. || 좋아할 필요는 없습니다. 입증하면 됩니다.
@@ -172,7 +172,7 @@ Clément: Je compte dessus. || 믿고 있어.
 Garnier: Allez, bonne soirée, mon vieux. Mange quelque chose. || 자, 좋은 저녁 보내, 친구. 뭐라도 먹어.
 Clément: Toi aussi. Antoine ? || 너도. 앙투안?
 Garnier: Oui ? || 응?
-Clément: Rien. Un mot de passage. À demain. || 아무것도 아니야. 지나가는 말이야. 내일 보자.
+Clément: Rien. Je disais ça en passant. À demain. || 아무것도 아니야. 그냥 지나가며 한 말이야. 내일 보자.
 Garnier: À demain, Clément. || 내일 보자, 클레망.
 
 @expressions
@@ -199,4 +199,4 @@ par haine de | C1 | ~에 대한 증오로 | 장면 8
 pudeur | C1 | 수치심, 조심스러움 | 장면 8
 sans l'ornement habituel | C1 | 평소의 수사 없이 | 장면 9
 Vous n'avez pas à l'aimer. Vous avez à le démontrer | C1 | 좋아할 필요 없다, 입증하면 된다 | 장면 9
-Un mot de passage | B2 | 지나가는 말 | 장면 10
+en passant | B1 | 지나가는 김에, 지나가듯 | 장면 10

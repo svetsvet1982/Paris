@@ -78,7 +78,7 @@
 
 **Clément** : Devant le pont, merci. Gardez la monnaie.
 
-### 장면 3. Le briefing de la directrice — DGSE 사무실, 오전 11시
+### 장면 3. Le briefing de la directrice — 본부 국장실, 오전 11시
 
 **Aubry** : Asseyez-vous, Laporte. Résumez-moi la situation en cinq minutes.
 
@@ -138,7 +138,7 @@
 
 **Clément** : « Livraison D ». Un D, comme une initiale ?
 
-**L'analyste** : Je ne tire aucune conclusion. Je vous donne ce que je vois.
+**L'analyste** : Je ne suppose rien. Je vous donne ce que je vois.
 
 ### 장면 5. Le tableau blanc — 작은 회의실, 오후 2시
 
@@ -200,7 +200,7 @@
 
 **Garnier** : Tu as les factures de livraison de la société ?
 
-**Clément** : Le fournisseur de Grenoble les a transmises à Bastide. Elle me les a envoyées.
+**Clément** : Le fournisseur du laboratoire les a transmises à Bastide. Elle me les a envoyées.
 
 **Garnier** : Et que disent-elles ?
 
@@ -224,7 +224,7 @@
 
 **Garnier** : Tu es dur avec toi-même.
 
-**Clément** : Je suis juste précis. Le tiroir de mon bureau n'était pas fermé à clé ce soir-là.
+**Clément** : Je suis juste précis. Mon tiroir était fermé à clé, et la copie a disparu quand même.
 
 **Garnier** : Tu t'en veux encore.
 
@@ -343,8 +343,8 @@
 | 9 | une flèche pleine / en pointillés | B1 | 실선 화살표 / 점선 화살표 | 장면 5 |
 | 10 | une hypothèse, pas une preuve | B1 | 증거가 아니라 가설 | 장면 5 |
 | 11 | la légende (d'un schéma) | B1 | (도식의) 범례 | 장면 5 |
-| 12 | sceptique par métier | B1 | 직업적으로 회의적인 | 장면 6 |
-| 13 | le registre du commerce | B1 | 상업 등기부 | 장면 6 |
+| 12 | par métier | B1 | 직업상, 직업병으로 | 장면 6 |
+| 13 | un registre public | B1 | 공개 등기부 | 장면 6 |
 | 14 | s'en vouloir | B1 | 자책하다 | 장면 7 |
 | 15 | maladresse ou signal | B2 | 실수인가 신호인가 | 장면 8 |
 | 16 | une observation passive | B2 | 수동적 관찰 (개입 없는 감시) | 장면 9 |
@@ -421,7 +421,7 @@
 
 **Clément** : 다리 앞에서 부탁합니다. 거스름돈은 가지세요.
 
-### 장면 3. Le briefing de la directrice — DGSE 사무실, 오전 11시
+### 장면 3. Le briefing de la directrice — 본부 국장실, 오전 11시
 
 **Aubry** : 앉으세요, 라포르트. 5분 안에 상황을 요약해 보세요.
 
@@ -445,7 +445,7 @@
 
 **Aubry** : 좋아요. 오늘 저녁까지 작은 회의실을 쓰세요.
 
-**Clément** : 키 안의 데이터를 볼 분석관도 필요합니다.
+**Clément** : USB 안의 데이터를 볼 분석관도 필요합니다.
 
 **Aubry** : 이미 3층에서 기다리고 있어요. 지치게 하지는 마세요.
 
@@ -453,7 +453,7 @@
 
 ### 장면 4. La copie de la clé — 분석실, 낮 12시 반
 
-**L'analyste** : 안녕하세요. 키의 이미지 복제를 끝냈습니다. 화면으로 보여 드리겠습니다.
+**L'analyste** : 안녕하세요. USB의 이미지 복제를 끝냈습니다. 화면으로 보여 드리겠습니다.
 
 **Clément** : 먼저, 쓰기 방지 장치를 사용하셨습니까?
 
@@ -481,7 +481,7 @@
 
 **Clément** : "납품 D". D, 머리글자일까요?
 
-**L'analyste** : 저는 결론을 내리지 않습니다. 보이는 것만 드립니다.
+**L'analyste** : 저는 추측하지 않습니다. 보이는 것만 드립니다.
 
 ### 장면 5. Le tableau blanc — 작은 회의실, 오후 2시
 
@@ -543,7 +543,7 @@
 
 **Garnier** : 그 회사 납품 청구서는 있어?
 
-**Clément** : 그르노블 협력사가 바스티드에게 보냈고, 그녀가 내게 보내 줬어.
+**Clément** : 연구소 협력사가 바스티드에게 보냈고, 그녀가 내게 보내 줬어.
 
 **Garnier** : 거기엔 뭐라고 쓰여 있는데?
 
@@ -567,7 +567,7 @@
 
 **Garnier** : 넌 스스로에게 가혹해.
 
-**Clément** : 정확할 뿐이야. 그날 저녁 내 책상 서랍은 잠겨 있지 않았어.
+**Clément** : 정확할 뿐이야. 내 서랍은 잠겨 있었는데도 사본은 사라졌어.
 
 **Garnier** : 아직도 자책하고 있구나.
 
@@ -585,7 +585,7 @@
 
 **Garnier** : 무슨 식별자?
 
-**Clément** : USB 식별자야. 청구서 없는 로트의 열다섯 번째 키와 일치해.
+**Clément** : USB 식별자야. 청구서 없는 로트의 열다섯 번째 USB와 일치해.
 
 **Garnier** : 그럼 나디아가 찾은 건 전송에 쓰인 키가 아니란 거야?
 

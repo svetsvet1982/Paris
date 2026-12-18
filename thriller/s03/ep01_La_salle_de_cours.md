@@ -74,9 +74,9 @@
 
 **Aubry** : Là où on aura besoin de vous. Je ne peux pas en dire plus.
 
-**Clément** : Oui ?
+**Clément** : Pas même un pays, un service ?
 
-**Aubry** : Écoutez bien Mercier. Il est désagréable, mais il a toujours raison.
+**Aubry** : Pas même cela. Écoutez bien Mercier. Il est désagréable, mais il a toujours raison.
 
 **Clément** : Je m'en souviendrai. Merci, madame.
 
@@ -190,7 +190,7 @@
 
 **Mercier** : Excuses acceptées. Je n'oublierai pas pour autant.
 
-**Clément** : Je vois.
+**Clément** : Je tâcherai de ne pas vous donner d'autre raison de m'en vouloir.
 
 **Mercier** : Premier principe : vous n'êtes pas ici pour devenir des acteurs.
 
@@ -198,17 +198,17 @@
 
 **Mercier** : Des gens qu'on oublie. Un agent réussi, c'est quelqu'un dont personne ne se souvient.
 
-**Lucie** : Continuez.
+**Lucie** : Et comment devient-on quelqu'un qu'on oublie ?
 
-**Mercier** : Écrivez sur votre cahier : « Le plus dangereux des déguisements, c'est le mensonge bavard. »
+**Mercier** : D'abord, écrivez sur votre cahier : « Le plus dangereux des déguisements, c'est le mensonge bavard. »
 
 **Clément** : Le mensonge bavard ? Je croyais qu'il fallait inventer une histoire convaincante.
 
 **Mercier** : Voilà l'erreur de tous les débutants. Plus vous mentez, plus on vous retient.
 
-**Clément** : D'accord.
+**Clément** : Alors mieux vaut se taire que mal mentir ?
 
-**Mercier** : Un bon mensonge est court, simple, et il ressemble à la vérité.
+**Mercier** : Pas se taire : un silence aussi se remarque. Un bon mensonge est court, simple, et il ressemble à la vérité.
 
 **Lucie** : Donc, la meilleure légende est celle qui contient le moins d'inventions.
 
@@ -230,7 +230,7 @@
 
 **Mercier** : Non. Le plus risqué, c'est de sauter l'étape de la confiance.
 
-**Clément** : Et ensuite ?
+**Clément** : Pourquoi cela ?
 
 **Mercier** : Un inconnu qui pose des questions précises au bout de deux minutes est un danger.
 
@@ -242,7 +242,7 @@
 
 **Mercier** : Regardez l'autre. S'il croise les bras ou regarde sa montre, vous avez forcé.
 
-**Clément** : Précisément ?
+**Clément** : Comment s'y prend-on, concrètement ?
 
 **Mercier** : Écoutez deux fois plus que vous ne parlez. Posez des questions ouvertes.
 
@@ -272,7 +272,7 @@
 
 **Lucie** : Non. D'où mon intérêt pour ce cours. Passez-moi le sel, s'il vous plaît.
 
-**Clément** : Tenez. Vous avez un autre métier avant celui-ci ?
+**Clément** : Tenez. Vous aviez un autre métier avant celui-ci ?
 
 **Lucie** : J'étais traductrice. Je lisais les discours des autres, sans jamais dire ce que j'en pensais.
 
@@ -286,7 +286,7 @@
 
 **Lucie** : Qui commence, monsieur ?
 
-**Mercier** : Un de vous est la cible, l'autre est l'approcheur. Puis vous échangez.
+**Mercier** : L'un de vous est la cible, l'autre est celui qui aborde. Puis vous échangez.
 
 **Lucie** : Quelle est la consigne exacte, monsieur ?
 
@@ -296,7 +296,7 @@
 
 **Mercier** : C'est le but. Si elle devient méfiante, vous avez échoué.
 
-*(Clément joue l'approcheur. Lucie fait semblant de lire un journal.)*
+*(Clément aborde. Lucie fait semblant de lire un journal.)*
 
 **Clément** : Excusez-moi, vous savez à quelle heure passe le prochain bus ?
 
@@ -439,7 +439,7 @@
 
 **Aubry** : 필요한 곳으로요. 더는 말할 수 없습니다.
 
-**Clément** : 네?
+**Clément** : 나라나 부서도 말씀해 주실 수 없습니까?
 
 **Aubry** : 메르시에 교관의 말을 잘 들으세요. 불쾌한 사람이지만 늘 옳습니다.
 
@@ -555,7 +555,7 @@
 
 **Mercier** : 사과는 받겠습니다. 그렇다고 잊지는 않겠습니다.
 
-**Clément** : 그렇군요.
+**Clément** : 더 이상 원망하실 이유를 드리지 않도록 하겠습니다.
 
 **Mercier** : 첫 번째 원칙입니다. 여러분은 배우가 되려고 여기 있는 게 아닙니다.
 
@@ -563,7 +563,7 @@
 
 **Mercier** : 잊히는 사람들입니다. 성공한 요원은 아무도 기억하지 못하는 사람이죠.
 
-**Lucie** : 계속하세요.
+**Lucie** : 그럼 어떻게 해야 잊히는 사람이 됩니까?
 
 **Mercier** : 공책에 쓰세요. "가장 위험한 위장은 수다스러운 거짓말이다."
 
@@ -571,7 +571,7 @@
 
 **Mercier** : 초심자의 흔한 실수입니다. 거짓말을 많이 할수록 사람들은 당신을 기억하죠.
 
-**Clément** : 알겠습니다.
+**Clément** : 그럼 서투르게 거짓말하느니 입을 다무는 게 낫습니까?
 
 **Mercier** : 좋은 거짓말은 짧고 단순하며 진실을 닮았습니다.
 
@@ -595,7 +595,7 @@
 
 **Mercier** : 아닙니다. 가장 위험한 건 신뢰 단계를 건너뛰는 것입니다.
 
-**Clément** : 그다음은요?
+**Clément** : 왜 그렇습니까?
 
 **Mercier** : 2분 만에 구체적인 질문을 하는 낯선 사람은 위험 신호죠.
 
@@ -607,7 +607,7 @@
 
 **Mercier** : 상대를 보세요. 팔짱을 끼거나 시계를 보면 무리한 겁니다.
 
-**Clément** : 정확히요?
+**Clément** : 구체적으로 어떻게 합니까?
 
 **Mercier** : 말하는 것보다 두 배 더 들으세요. 열린 질문을 하세요.
 
@@ -651,7 +651,7 @@
 
 **Lucie** : 누가 먼저 합니까?
 
-**Mercier** : 한 명은 대상, 다른 한 명은 접근자입니다. 그다음 바꿉니다.
+**Mercier** : 한 명은 대상, 다른 한 명은 말을 거는 쪽입니다. 그다음 바꿉니다.
 
 **Lucie** : 정확한 지시 사항이 뭡니까?
 
@@ -661,7 +661,7 @@
 
 **Mercier** : 그게 목적입니다. 의심하게 만들면 실패한 겁니다.
 
-*(클레망이 접근자를 맡는다. 뤼시는 신문을 읽는 척한다.)*
+*(클레망이 말을 건다. 뤼시는 신문을 읽는 척한다.)*
 
 **Clément** : 실례합니다, 다음 버스가 몇 시에 오는지 아세요?
 

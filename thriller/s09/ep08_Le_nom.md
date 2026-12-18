@@ -4,7 +4,7 @@
 |---|---|
 | 무대 | 파리 |
 | 첩보 기술 | 확정 근거 정리 (독립된 증거를 겹쳐 결론 세우기) |
-| 일상 장면 | 퇴근길 대화 |
+| 일상 장면 | 호적 창구 대기, 차 주문 |
 | 난이도 | B2~C1 |
 | 분량 | 대사 138턴 · 장면 10개 · 핵심 표현 28개 |
 
@@ -30,7 +30,7 @@
 
 **L'employée** : Vous avez la commune de naissance ?
 
-**Clément** : Troyes, dans l'Aube. Il y a une quarantaine d'années.
+**Clément** : Troyes, dans l'Aube. Il y a une cinquantaine d'années.
 
 **L'employée** : Je lance la recherche. Cela prend un quart d'heure. Vous voulez un café ?
 
@@ -92,13 +92,13 @@
 
 **Le secrétaire** : Parce que, souvent, une reconstitution de naissance se fait à partir du nom d'un enfant mort.
 
-**Clément** : Ma chère madame, pouvez-vous me passer l'appareil ?
+**Clément** : Madame, puis-je prendre l'appareil un instant ?
 
 **L'employée** : Je vous en prie.
 
 **Clément** : Monsieur, je vous écoute. Y a-t-il un Antoine Garnier mort en bas âge ?
 
-**Le secrétaire** : Non, justement. Rien. Aucun Antoine Garnier n'est mort à Troyes, ni né, ni enterré.
+**Le secrétaire** : Non, justement. Rien. Aucun Antoine Garnier n'est né, mort ni enterré à Troyes.
 
 **Clément** : Aucun Garnier du tout ?
 
@@ -174,7 +174,7 @@
 
 **L'analyste** : Chacun se suffirait pour un soupçon, aucun pour une condamnation.
 
-**Clément** : Ensemble, ils font une voûte. Et une voûte tient sans clef.
+**Clément** : Ensemble, ils font une voûte. Et une voûte tient par toutes ses pierres, pas par une seule.
 
 **L'analyste** : Vous voulez dire sans aveu.
 
@@ -230,7 +230,7 @@
 
 **Aubry** : Je savais qu'il avait existé. Et qu'il était mort. Ce n'est pas la même chose que le connaître.
 
-**Clément** : La directrice des opérations de l'époque, c'était vous ?
+**Clément** : Vous étiez à Beyrouth, à l'époque, madame ?
 
 **Aubry** : J'étais adjointe, à Beyrouth. C'est un détail que je préférerais que vous oubliiez.
 
@@ -296,7 +296,7 @@
 
 **Clément** : Celui-ci est mort une fois, à Paris, après Beyrouth.
 
-**Morisse** : ... Je vois.
+**Morisse** : ... Une seule fois ? C'est peu, pour un homme de notre métier.
 
 **Clément** : Vous avez un souvenir ?
 
@@ -332,14 +332,14 @@
 | 14 | points de concordance | C1 | 일치점 | 장면 5 |
 | 15 | seuil de recevabilité | C1 | 증거 인정 기준 | 장면 5 |
 | 16 | ressusciter | C1 | 되살리다 | 장면 5 |
-| 17 | Une voûte tient sans clef | C1 | 둥근 천장은 쐐기돌 없이도 버틴다 | 장면 6 |
+| 17 | Une voûte tient par toutes ses pierres | C1 | 둥근 천장은 모든 돌로 버틴다 (증거 하나가 아닌 겹침) | 장면 6 |
 | 18 | Ils avouent ce qu'ils veulent | C1 | 원하는 것만 자백한다 | 장면 6 |
 | 19 | une identité de substitution | C1 | 대체 신분 | 장면 7 |
 | 20 | Pas de préambule | B2 | 서두 없이 | 장면 7 |
 | 21 | consigner par écrit | C1 | 문서로 기록해 두다 | 장면 7 |
 | 22 | bien élevé | B2 | 교육을 잘 받은, 예의 바른 | 장면 8 |
 | 23 | Je voulais que vous partiez avec des yeux | C1 | 눈을 가지고 떠나길 바랐다 | 장면 8 |
-| 24 | la filature | B2 | 미행 | 장면 9 |
+| 24 | Surtout pas de contact visuel | B2 | 눈을 마주치지 마세요 | 장면 9 |
 | 25 | un dispositif | C1 | (감시) 대형, 배치 | 장면 9 |
 | 26 | Vous regardez une vitrine | B2 | 진열창을 보세요 (미행 중 시선을 돌리는 법) | 장면 9 |
 | 27 | prendre de vos nouvelles | B1 | 안부를 묻다 | 장면 10 |
@@ -365,7 +365,7 @@
 
 **L'employée** : 출생한 시·읍은 아십니까?
 
-**Clément** : 오브의 트루아입니다. 사십 년쯤 전이고요.
+**Clément** : 오브의 트루아입니다. 오십 년쯤 전이고요.
 
 **L'employée** : 검색을 돌리겠습니다. 십오 분 걸려요. 커피 드시겠어요?
 
@@ -427,13 +427,13 @@
 
 **Le secrétaire** : 출생 재작성은 흔히 죽은 아이의 이름을 바탕으로 이뤄지거든요.
 
-**Clément** : 부인, 수화기를 제게 넘겨주시겠습니까?
+**Clément** : 잠시 수화기를 제가 받아도 될까요?
 
 **L'employée** : 그러세요.
 
 **Clément** : 선생님, 말씀하세요. 어려서 죽은 앙투안 Garnier가 있습니까?
 
-**Le secrétaire** : 아니요, 바로 그게 문제입니다. 없어요. 트루아에서 태어나지도 묻히지도 않았습니다.
+**Le secrétaire** : 아니요, 바로 그게 문제입니다. 없어요. 트루아에서 태어나지도 죽지도 묻히지도 않았습니다.
 
 **Clément** : Garnier 성이 아예 없다고요?
 
@@ -509,7 +509,7 @@
 
 **L'analyste** : 하나하나는 의심으로는 충분해도 유죄로는 부족하죠.
 
-**Clément** : 함께 있으면 둥근 천장이 됩니다. 천장은 쐐기돌 없이도 버티죠.
+**Clément** : 함께 있으면 둥근 천장이 됩니다. 천장은 돌 하나가 아니라 모든 돌로 버티죠.
 
 **L'analyste** : 자백 없이도 서 있다는 뜻이군요.
 
@@ -565,7 +565,7 @@
 
 **Aubry** : 존재했고 죽었다는 건 알았습니다. 안다고 하는 것과는 다르죠.
 
-**Clément** : 당시 작전국장이 당신이셨습니까?
+**Clément** : 그 시절 베이루트에 계셨습니까, 국장님?
 
 **Aubry** : 저는 베이루트의 차장이었습니다. 잊어 주셨으면 하는 세부 사항이죠.
 
@@ -631,7 +631,7 @@
 
 **Clément** : 이 사람은 베이루트 근무 뒤 파리에서 한 번 죽었어요.
 
-**Morisse** : …그렇구나.
+**Morisse** : …한 번뿐이라고? 우리 직업에선 적은 편이구나.
 
 **Clément** : 기억나는 게 있으십니까?
 

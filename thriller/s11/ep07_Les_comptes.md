@@ -170,7 +170,7 @@
 
 **Clément** : Monsieur Perrenoud, quel âge ont les cygnes, ici ? Ils vivent vieux ?
 
-**Le vieux monsieur** : Trente ans, parfois. Certains ont connu trois bourgmestres et cinq marchands de glaces.
+**Le vieux monsieur** : Trente ans, parfois. Certains ont connu trois maires et cinq marchands de glaces.
 
 **Keller** : Voilà une fidélité qu'on ne trouve plus dans les banques.
 
@@ -178,7 +178,7 @@
 
 **Clément** : Qui était votre banquier, à l'époque ?
 
-**Le vieux monsieur** : Un Bernois qui s'est pendu en quatre-vingt-dix. Enfin, je ne devrais pas dire cela devant une dame.
+**Le vieux monsieur** : Un Bernois qui a disparu avec la caisse en quatre-vingt-dix. Enfin, je ne devrais pas dire cela devant une dame.
 
 **Keller** : Nous parlions justement de ces années-là, monsieur Perrenoud. Poursuivez votre promenade.
 
@@ -264,7 +264,7 @@
 
 **Clément** : Alors je descendrai à Nyon, comme prévu, et je prendrai le train du soir.
 
-**Le contrôleur** : Bonne traversée, monsieur. Ici, le lac est une assurance : il nous oblige à nous asseoir sans rien faire.
+**Le contrôleur** : Bonne traversée, monsieur. Ici, le lac est une thérapie : il nous oblige à nous asseoir sans rien faire.
 
 **Clément** : Je n'ai pas fait autre chose depuis ce matin, et pourtant j'ai l'impression d'avoir couru.
 
@@ -296,11 +296,11 @@
 
 **Clément** : Des conditions ? Pour quoi faire ?
 
-**Aubry** : Pour le jour où nous déciderons de défaire ce qu'ils ont construit, et de ce qu'il en coûtera.
+**Aubry** : Pour le jour où nous déciderons de défaire ce qu'ils ont construit, et pour ce qu'il nous en coûtera.
 
 **Clément** : Alors vous êtes décidée, directrice ?
 
-**Aubry** : Pas encore. Mais je commence à ne plus pouvoir faire semblant de l'être pas.
+**Aubry** : Pas encore. Mais je ne peux plus guère faire semblant de ne pas l'être.
 
 ---
 
@@ -321,7 +321,7 @@
 | 11 | un successeur de signature | C1 | 서명의 후계자 (고인의 서명을 이어 쓰는 사람) | 장면 5 |
 | 12 | un compte dormant | C1 | 휴면 계좌 | 장면 5 |
 | 13 | brouiller le précédent | C1 | 앞 단계를 흐리다 | 장면 7 |
-| 14 | un tampon de validation | C1 | 승인 도장 | 장면 7 |
+| 14 | un signe de validation | C1 | 승인 표시(도장) | 장면 7 |
 | 15 | l'enquêteur devient l'objet de ce qu'il cherche | C1 | 수사관이 자신이 찾던 대상이 된다 | 장면 8 |
 | 16 | sans les déclarer | B2 | 신고 없이 | 장면 8 |
 | 17 | à qui de droit | C1 | 권한 있는 사람에게 | 장면 10 |
@@ -496,7 +496,7 @@
 
 **Clément** : 그때 은행가가 누구였습니까?
 
-**Le vieux monsieur** : 1990년에 목숨을 끊은 베른 사람이었죠. 아, 부인 앞에서 할 얘기는 아니군요.
+**Le vieux monsieur** : 1990년에 금고째 사라진 베른 사람이었죠. 아, 부인 앞에서 할 얘기는 아니군요.
 
 **Keller** : 마침 그 시절 이야기를 하던 참이에요, 페레노 씨. 산책 계속하세요.
 
@@ -582,7 +582,7 @@
 
 **Clément** : 그럼 계획대로 니옹에서 내려 저녁 기차를 타겠습니다.
 
-**Le contrôleur** : 즐거운 항해 되세요, 손님. 여기서 호수는 일종의 보험이죠. 앉아서 아무것도 하지 않게 만드니까요.
+**Le contrôleur** : 즐거운 항해 되세요, 손님. 여기서 호수는 일종의 치료죠. 앉아서 아무것도 하지 않게 만드니까요.
 
 **Clément** : 아침부터 다른 건 한 게 없는데도 달린 것 같은 기분입니다.
 

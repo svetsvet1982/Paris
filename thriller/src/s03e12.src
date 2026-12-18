@@ -31,9 +31,9 @@ Lucie: Qu'est-ce que c'est que ce montage ? Un jeu ? || 이게 무슨 구성이�
 Clément: Une leçon de Mercier. Il l'appelait « la règle des trois cercles ». || 메르시에의 수업이야. 그는 "세 개의 원 규칙"이라고 불렀어.
 Lucie: Je ne m'en souviens pas. J'étais malade ce jour-là. || 기억 안 나. 그날 아팠거든.
 Clément: Alors je te l'explique. Le premier cercle, ce sont ceux qui savent tout : nous deux, Aubry. || 그럼 설명해 줄게. 첫 번째 원은 모든 걸 아는 사람들이야, 우리 둘과 국장님.
-Lucie: Le deuxième ? || 두 번째는?
-Clément: Ceux qui savent une partie, parce qu'ils nous aident : Kouamé, Diallo. Chacun un fragment. || 일부만 아는 사람들이야, 도와주니까. 쿠아메, 디아요. 각자 조각 하나씩.
-Lucie: Et le troisième ? || 세 번째는?
+Lucie: Et Mercier ? Il nous a formés, il doit tout savoir. || 메르시에는? 우리를 가르쳤으니 다 알 거 아냐.
+Clément: Mercier connaît le métier, pas la mission. Le deuxième cercle, ce sont ceux qui savent une partie parce qu'ils nous aident : Kouamé, Diallo. || 메르시에는 일은 알지만 임무는 몰라. 두 번째 원은 우리를 도와서 일부만 아는 사람들이야. 쿠아메, 디아요.
+Lucie: Et le troisième, c'est le monde entier, j'imagine ? || 세 번째는 나머지 온 세상이겠네?
 Clément: Tous les autres. Ils ne doivent rien savoir, même pas qu'il y a un cercle. || 나머지 모든 사람들. 그들은 아무것도 몰라야 해, 원이 있다는 사실조차.
 Lucie: Facile. Ça se résume à : ne parle à personne. || 간단하네. 요약하면 아무에게도 말하지 말라는 거잖아.
 Clément: Non. Cela se résume à : sache toujours dans quel cercle tu parles. || 아니야. 요약하면, 지금 어느 원에서 말하는지 항상 알라는 거야.
@@ -53,7 +53,7 @@ Le barman: Une eau gazeuse ? Monsieur est malade ? || 탄산수요? 손님, 어�
 Clément: Non, monsieur est raisonnable. C'est la même chose, de loin. || 아니요, 합리적일 뿐입니다. 멀리서 보면 같은 거죠.
 Le barman: Très bien. Voici vos boissons, et des cacahuètes, c'est offert. || 알겠습니다. 음료 나왔습니다, 땅콩은 서비스예요.
 Lucie: Merci. Ça sent le poisson grillé, il y a un restaurant derrière ? || 고마워요. 생선 굽는 냄새가 나는데, 뒤에 식당이 있나요?
-Le barman: Oui, madame, sur la terrasse. Le capitaine grillé du jour est excellent. || 네, 부인, 테라스에 있습니다. 오늘의 생선 카피텐 구이가 훌륭해요.
+Le barman: Oui, madame, sur la terrasse. Le capitaine grillé du jour est excellent. || 네, 부인, 테라스에 있습니다. 오늘의 카피텐(나일퍼치) 구이가 훌륭해요.
 Clément: Nous mangerons après. D'abord, un peu de repos. || 식사는 나중에 하겠습니다. 우선 좀 쉬죠.
 Le barman: Comme vous voulez. Il y a une table libre près de la fenêtre. || 편하신 대로요. 창가에 빈 자리가 있습니다.
 Lucie: Allons-y. Je déteste le comptoir, on y est toujours trop proche des gens. || 가자. 난 카운터가 싫어, 늘 사람들과 너무 가깝거든.
@@ -62,7 +62,7 @@ Lucie: Tu es trop sérieux. Ce soir, je m'assieds près de la fenêtre. || 넌 �
 Clément: D'accord. À condition que je choisisse ma chaise. || 좋아. 내 의자를 내가 고르는 조건으로.
 
 ## 4. Bastien — 바 창가 자리, 저녁 8시 40분
-> Un homme grand, en chemise de lin, s'approche avec un verre de bière. || 아마 셔츠를 입은 키 큰 남자가 맥주잔을 들고 다가온다.
+> Un homme grand, en chemise de lin, s'approche avec un verre de bière. || 리넨 셔츠를 입은 키 큰 남자가 맥주잔을 들고 다가온다.
 Bastien: Pardonnez-moi, je ne voudrais pas vous déranger, mais j'ai entendu parler français. || 실례합니다, 방해하고 싶진 않은데 프랑스어가 들려서요.
 Lucie: Ah, un compatriote ! Asseyez-vous, la place est libre. || 아, 동포시네요! 앉으세요, 자리 비어 있어요.
 Bastien: Merci. Bastien. Je suis ingénieur, je travaille à Abidjan depuis deux ans. || 고맙습니다. 바스티앵입니다. 엔지니어고 아비장에서 2년째 일하고 있어요.
@@ -81,11 +81,11 @@ Lucie: Avec plaisir. Je prendrai la même chose. || 기꺼이요. 같은 걸로 
 ## 5. Le petit dérapage — 바 창가 자리, 저녁 9시 15분
 > Clément s'excuse, sort un instant dans le couloir pour répondre à un appel. || 클레망은 양해를 구하고 걸려 온 전화를 받으러 잠시 복도로 나간다.
 Bastien: Il est un peu sérieux, votre collègue. Il est toujours comme ça ? || 동료분이 좀 진지하시네요. 늘 저러신가요?
-Lucie: Toujours. Mais c'est un bon fond. Il pense que je parle trop. || 늘 그래요. 하지만 심성은 좋아요. 제가 말이 많다고 생각하죠.
+Lucie: Toujours. Mais il a bon fond. Il pense que je parle trop. || 늘 그래요. 하지만 심성은 좋아요. 제가 말이 많다고 생각하죠.
 Bastien: Moi, j'aime les gens qui parlent. Cela change des silencieux. || 전 말하는 사람이 좋아요. 침묵하는 사람들과는 다르니까.
 Lucie: Je vais vous dire un secret : nous étions censés rencontrer quelqu'un jeudi. || 비밀 하나 말해 줄게요. 저희 목요일에 누구를 만나기로 되어 있었어요.
-Bastien: Jeudi ? Tiens, jeudi, c'est la date de l'inspection du bloc douze. || 목요일이요? 어, 목요일은 12광구 점검일인데요.
-Lucie: Ah, vous êtes au courant ? Alors, ce n'est pas un secret, je peux en parler. || 아, 알고 계세요? 그럼 비밀도 아니네요, 말해도 되겠어요.
+Bastien: Jeudi ? Tiens, il y a du mouvement jeudi, du côté du bloc douze. || 목요일이요? 어, 목요일엔 12광구 쪽에 움직임이 있던데요.
+Lucie: Vous parlez de l'inspection ? Alors vous êtes au courant, ce n'est plus un secret. || 점검 말씀이세요? 그럼 아시는 거네요, 이제 비밀도 아니에요.
 Bastien: Tout le monde le sait dans la profession. Vous y assisterez ? || 업계에선 다 알아요. 참관하시나요?
 Lucie: Peut-être. Une inspectrice nous a proposé d'y être. Mais elle est discrète. || 어쩌면요. 점검관이 참석해 보라고 제안했어요. 근데 그분이 조심스러워서요.
 Bastien: Une inspectrice ? Madame Diallo, probablement. Elle est connue pour être stricte. || 점검관이요? 아마 디아요 씨겠군요. 엄격하기로 유명하죠.
@@ -102,7 +102,7 @@ Bastien: Non, nous parlions de la mer. Votre collègue est une conteuse formidab
 Clément: Elle l'est. Et moi, je suis le type qui l'arrête avant la fin de l'histoire. || 그렇죠. 그리고 저는 이야기 끝나기 전에 끊는 사람이고요.
 Bastien: Je comprends. Je vous laisse alors. Bonne soirée à vous deux. || 알겠습니다. 그럼 자리를 비켜 드리죠. 두 분 좋은 저녁 되세요.
 Lucie: Bonne soirée, Bastien. C'était très agréable. || 좋은 저녁 보내요, 바스티앵. 즐거웠어요.
-Bastien: Moi de même. Si vous revenez à Abidjan, je serai à l'hôtel de la baie. || 저도요. 아비장에 다시 오시면 만 호텔에 있을 겁니다.
+Bastien: Moi de même. Si vous repassez par ce bar, j'y suis souvent le soir. || 저도요. 이 바에 다시 들르시면 저녁엔 자주 여기 있습니다.
 Clément: Nous n'y manquerons pas. Au revoir. || 꼭 들르겠습니다. 안녕히 가세요.
 > L'homme s'éloigne ; Clément attend qu'il ait disparu pour reprendre la parole. || 남자가 멀어진다. 클레망은 그가 사라질 때까지 기다렸다가 입을 연다.
 Lucie: Il est parti vite, non ? || 서둘러 갔네, 그렇지?
@@ -120,7 +120,7 @@ Clément: Première question : qui a parlé en premier, lui ou toi ? || 첫 질�
 Lucie: Lui. Il s'est approché, il a dit qu'il avait entendu du français. || 그 사람. 다가와서 프랑스어가 들려서 왔다고 했어.
 Clément: Deuxième question : qui a prononcé le mot « inspection » pour la première fois ? || 두 번째 질문. "점검"이라는 단어를 처음 말한 사람은 누구야?
 Lucie: Je… je crois que c'est moi. Non, attends. Lui a dit « jeudi », puis moi « inspection ». || 내가… 내가 한 것 같아. 아니, 잠깐. 그가 "목요일"이라 했고 그다음 내가 "점검".
-Clément: Donc c'est toi qui as complété le mot. C'est la même chose pour lui. || 그럼 네가 그 단어를 완성한 거네. 그에겐 같은 거야.
+Clément: Donc c'est toi qui as prononcé le mot. Lui n'avait dit que « jeudi ». || 그럼 그 단어를 꺼낸 건 너네. 그는 "목요일"밖에 말하지 않았어.
 Lucie: J'ai dit aussi que nous avions rencontré une inspectrice. || 점검관을 만났다는 얘기도 했어.
 Clément: Sans nom ? || 이름 없이?
 Lucie: Sans nom. Mais lui a dit « madame Diallo » et je n'ai pas démenti. || 이름 없이. 하지만 그가 "디아요 씨"라고 했고 난 부인하지 않았어.
@@ -142,7 +142,7 @@ Lucie: Toi ? Tu es trop silencieux, c'est ça ? || 너? 넌 너무 과묵하다�
 Clément: À Marseille, j'ai posé tant de questions à un inconnu que Mercier m'a repris devant tout le monde. || 마르세유에서 낯선 사람에게 질문을 너무 많이 해서 메르시에가 모두 앞에서 나를 지적했어.
 Lucie: Je m'en souviens. Tu étais rouge comme une tomate. || 기억나. 토마토처럼 빨갰지.
 Clément: Alors nous sommes quittes. Un trop curieux, une trop bavarde. || 그럼 우리 비긴 거야. 너무 궁금해하는 사람 하나, 너무 말 많은 사람 하나.
-Lucie: Ça ne change pas le dommage. Bastien est ingénieur d'un sous-traitant de la plateforme. || 피해가 달라지는 건 아니야. 바스티앵은 플랫폼 하청업체 엔지니어잖아.
+Lucie: Ça ne change pas le dommage. Bastien est ingénieur chez un sous-traitant de la plateforme. || 피해가 달라지는 건 아니야. 바스티앵은 플랫폼 하청업체 엔지니어잖아.
 Clément: Oui. Et il a su, grâce à toi, que deux consultants ont vu deux versions. || 응. 그리고 네 덕에 컨설턴트 둘이 판본 둘을 봤다는 걸 알게 됐고.
 Lucie: Il peut le répéter à qui ? || 그가 누구에게 되풀이할 수 있을까?
 Clément: Peut-être à personne. Peut-être à son directeur dès demain matin. || 아무에게도 안 할 수 있어. 어쩌면 내일 아침 곧장 상사에게 할 수도 있고.
@@ -151,9 +151,9 @@ Clément: On mesure l'exposition, et on prévient Aubry. Ce soir. || 노출 범�
 
 ## 9. L'évaluation du dommage — 석호 산책로, 밤 11시
 > Clément sort un carnet, mais ne note rien ; il se contente de parler à voix basse. || 클레망은 수첩을 꺼내지만 적지는 않고 낮은 목소리로만 말한다.
-Clément: Trois niveaux de dommage. Le premier : l'identité. Il connaît nos prénoms. || 피해는 세 단계야. 첫째, 신원. 그는 우리 이름을 알아.
-Lucie: Des prénoms de couverture, non ? Dubois et Moreau, pas les vrais. || 위장 이름이잖아? 뒤부아와 모로, 진짜가 아니고.
-Clément: Oui. Rien à craindre. Le deuxième : notre mission. Il sait que nous regardons l'inspection. || 응. 걱정할 게 없어. 둘째, 임무. 그는 우리가 점검을 보고 있다는 걸 알아.
+Clément: Trois niveaux de dommage. Le premier : l'identité. Il connaît nos prénoms, rien de plus. || 피해는 세 단계야. 첫째, 신원. 그는 우리 이름만 알아.
+Lucie: Je n'ai pas dit « Moreau ». Ni « Dubois », ni rien d'autre. || 난 "모로"라고 안 했어. "뒤부아"도, 다른 것도.
+Clément: Alors rien à craindre. Le deuxième : notre mission. Il sait que nous regardons l'inspection. || 응. 걱정할 게 없어. 둘째, 임무. 그는 우리가 점검을 보고 있다는 걸 알아.
 Lucie: Ça, c'est de ma faute. || 그건 내 잘못이야.
 Clément: Ce n'est pas le moment de chercher des fautes. Troisième : le contenu. || 지금은 잘못을 따질 때가 아니야. 셋째, 내용.
 Lucie: Deux versions, une ligne qui change de nom. Rien de plus. || 판본 둘, 이름이 바뀌는 한 줄. 그게 전부야.
@@ -195,7 +195,7 @@ Sache toujours dans quel cercle tu parles. | B2 | 지금 어느 원에서 말하
 c'est offert | A2 | 서비스입니다(공짜입니다) | 장면 3
 À condition que je choisisse ma chaise. | B2 | 내가 내 의자를 고른다는 조건으로 | 장면 3
 une escale | B2 | 기항(중간 체류) | 장면 4
-un bon fond | B2 | 심성이 좋음 | 장면 5
+avoir bon fond | B2 | 심성이 좋다 | 장면 5
 Vous en avez déjà beaucoup dit. | B1 | 이미 꽤 많이 말씀하셨네요 | 장면 5
 Je n'ai pas manqué grand-chose ? | B1 | 많이 놓치진 않았죠? | 장면 6
 « Je ne crois pas » n'est pas une réponse. | B2 | "아닌 것 같다"는 대답이 아니다 | 장면 6

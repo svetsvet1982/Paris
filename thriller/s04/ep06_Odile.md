@@ -24,7 +24,7 @@
 
 **Clément** : Cela y répond de la manière la plus élégante possible.
 
-**Odile** : Vingt heures, au restaurant Le Verjus, rue de la Boétie. Vous connaissez ?
+**Odile** : Vingt heures, au restaurant Le Verjus, rue La Boétie. Vous connaissez ?
 
 **Clément** : Non, mais je trouverai. Faut-il une tenue particulière ?
 
@@ -86,7 +86,7 @@
 
 **Odile** : Vous avez trois minutes de retard. Je les ai comptées avec bonheur.
 
-**Clément** : Je m'excuse. Le métro s'est arrêté à la station avant.
+**Clément** : Pardonnez-moi. Le métro s'est arrêté à la station avant.
 
 **Odile** : Ne vous excusez pas, c'est le charme des gens ponctuels. Asseyez-vous.
 
@@ -186,7 +186,7 @@
 
 **Odile** : Une question, Julien, très simple. Qu'est-ce qui vous ferait quitter Paris ?
 
-**Clément** : Une femme, ou une dette, ou une promesse. Mais je n'en ai aucune.
+**Clément** : Une femme, une dette ou une promesse. Aucune des trois, pour l'instant.
 
 **Odile** : Une promesse ? Quel genre de promesse ?
 
@@ -196,7 +196,7 @@
 
 **Clément** : Ne jamais conduire de moto. Je la tiens depuis dix ans.
 
-**Odile** : Et vous la tiendrez encore dix ans. Quelle belle discipline.
+**Odile** : Et vous la tiendrez encore dix ans. Par amour, ou par peur ?
 
 *(Odile regarde Clément un long moment sans rien dire, puis elle sourit.)*
 
@@ -262,7 +262,7 @@
 
 **Clément** : Je suis flatté. Vous ne dites pas cela à tout le monde.
 
-**Odile** : Non. Voici mon immeuble. Montez demain à neuf heures, j'ai une surprise.
+**Odile** : Non. Voici mon immeuble. Soyez à la galerie demain à neuf heures, j'ai une surprise.
 
 **Clément** : Bonne nuit, madame Hanin. Merci pour le dîner.
 
@@ -345,7 +345,7 @@
 | 11 | sans ostentation | C1 | 과시하지 않고 | 장면 8 |
 | 12 | raccompagner | B1 | 바래다주다 | 장면 8 |
 | 13 | gants blancs | B1 | 흰 장갑 | 장면 9 |
-| 14 | dresser l'inventaire | B2 | 재고 목록을 작성하다 | 장면 10 |
+| 14 | faire l'inventaire | B1 | 재고 목록을 작성하다 | 장면 9 |
 | 15 | ce ne sera pas pour rien | B2 | 이유 없는 일이 아닐 것이다 | 장면 10 |
 
 ---
@@ -434,9 +434,9 @@
 
 **Clément** : 여기선 무엇을 추천하세요? 대표님의 취향을 따르고 싶습니다.
 
-**Odile** : 고기를 좋아하시면 구운 비둘기요. 아니면 아주 섬세한 광어요.
+**Odile** : 고기를 좋아하시면 구운 비둘기요. 아니면 아주 섬세한 대문짝넙치요.
 
-**Clément** : 그럼 광어로 하겠습니다. 전채로 푸아그라를 곁들여도 될까요?
+**Clément** : 그럼 대문짝넙치로 하겠습니다. 전채로 푸아그라를 곁들여도 될까요?
 
 **Odile** : 훌륭한 선택이에요. 저는 아스파라거스를 먹고 디저트는 나눠 먹죠.
 
@@ -512,7 +512,7 @@
 
 ### 장면 6. La question du dessert — 식당 테이블
 
-**Le serveur** : 광어 나왔습니다, 선생님. 아스파라거스는 부인 것이고요. 와인을 더 드릴까요?
+**Le serveur** : 대문짝넙치 나왔습니다, 선생님. 아스파라거스는 부인 것이고요. 와인을 더 드릴까요?
 
 **Odile** : 생토뱅 반 병 부탁해요.
 
@@ -524,7 +524,7 @@
 
 **Odile** : 질문 하나요, 쥘리앵, 아주 간단한 거예요. 무엇이 당신을 파리에서 떠나게 만들까요?
 
-**Clément** : 여자, 빚, 약속 중 하나겠죠. 하지만 저는 어느 것도 없어요.
+**Clément** : 여자, 빚, 약속 중 하나겠죠. 지금은 셋 다 없지만요.
 
 **Odile** : 약속이요? 어떤 종류의 약속이요?
 
@@ -534,7 +534,7 @@
 
 **Clément** : 절대 오토바이를 타지 않겠다는 것요. 10년째 지키고 있죠.
 
-**Odile** : 앞으로도 10년 지키시겠죠. 멋진 규율이에요.
+**Odile** : 앞으로도 10년 지키시겠죠. 사랑 때문인가요, 두려움 때문인가요?
 
 *(오달은 한참 아무 말 없이 클레망을 바라보다가 미소 짓는다.)*
 
@@ -600,7 +600,7 @@
 
 **Clément** : 영광이네요. 아무에게나 하는 말은 아니겠죠.
 
-**Odile** : 아니에요. 제 건물이 여기네요. 내일 아홉 시에 오세요, 깜짝 선물이 있어요.
+**Odile** : 아니에요. 제 건물이 여기네요. 내일 아홉 시에 화랑으로 오세요, 깜짝 선물이 있어요.
 
 **Clément** : 안녕히 주무세요, 아냉 대표님. 저녁 감사합니다.
 

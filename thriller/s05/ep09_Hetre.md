@@ -6,7 +6,7 @@
 | 첩보 기술 | 출장 기록 대조 |
 | 일상 장면 | 열차 식당칸 |
 | 난이도 | B1~B2 |
-| 분량 | 대사 145턴 · 장면 10개 · 핵심 표현 20개 |
+| 분량 | 대사 146턴 · 장면 10개 · 핵심 표현 20개 |
 
 > 클레망은 브뤼셀 연락관 Roy의 출장 명령서, 호텔 영수증, 열차표, 출입 기록을 나란히 놓고 대조한다. 열차 식당칸에서 Roy와 점심을 먹은 뒤, 공식 일정 속에 두 시간 십오 분의 빈 시간이 있음을 확인하고 그가 들어가는 건물까지 따라간다. 우편함이 텅 빈 그 건물은 훗날 중개 회사로 다시 등장한다.
 
@@ -22,7 +22,7 @@
 
 **Clément** : Les ordres de mission de Camille Roy sur les deux dernières années.
 
-**Garnier** : Hêtre... je veux dire Roy, notre liaison de Bruxelles ? Pourquoi ?
+**Garnier** : Roy ? Notre liaison de Bruxelles ? Pourquoi ?
 
 **Clément** : Un audit de budget, rien de plus. On veut comprendre le coût des déplacements.
 
@@ -64,13 +64,13 @@
 
 **Morisse** : C'est là que l'on commence à travailler. L'écart est plus intéressant que l'accord.
 
-**Clément** : Je dois donc chercher ce qui ne colle pas d'une demi-heure.
+**Clément** : Je dois donc chercher ce qui ne colle pas, même à une demi-heure près.
 
 **Morisse** : Une demi-heure, une heure. Les menteurs soignés oublient le temps.
 
 **Clément** : Et si je me trompe, si Roy est irréprochable ?
 
-**Morisse** : Alors tu auras abîmé quelques heures de ta vie pour rien. Ce n'est pas la première fois.
+**Morisse** : Alors tu auras gâché quelques heures de ta vie pour rien. Ce n'est pas la première fois.
 
 **Clément** : Vous êtes rassurant, comme toujours.
 
@@ -132,7 +132,11 @@
 
 **Clément** : Un homme prudent ne dit jamais exactement où il va.
 
-**Roy** : Vous avez raison. Moi non plus, d'ailleurs. Mon planning est un secret d'État. Quelle coïncidence. Je dors dans le même quartier. Nous dînerons ensemble.
+**Roy** : Vous avez raison. Moi non plus, d'ailleurs : mon planning est un secret d'État.
+
+**Clément** : Vous logez où, à Bruxelles ?
+
+**Roy** : Près de la Grand-Place, comme toujours. Quelle coïncidence : nous dînerons ensemble ?
 
 **Clément** : Volontiers, si votre agenda vous le permet.
 
@@ -188,15 +192,15 @@
 
 **Garnier** : Voilà, c'est parti. Alors ? Ça colle ?
 
-**Clément** : Entrée à treize heures cinquante-cinq, sortie à quatorze heures quarante.
+**Clément** : Mardi dernier : entrée à treize heures cinquante-cinq, sortie à quatorze heures quarante.
 
 **Garnier** : Il sort avant la fin de sa réunion. Ça arrive, on va fumer, on téléphone.
 
-**Clément** : Il rentre à seize heures cinquante-cinq. Deux heures et quinze minutes plus tard.
+**Clément** : Il est rentré à seize heures cinquante-cinq. Deux heures et quinze minutes plus tard.
 
 **Garnier** : Deux heures, ce n'est plus une cigarette. Cela se reproduit ?
 
-**Clément** : Six fois sur dix, le mardi, entre quatorze et dix-sept heures.
+**Clément** : Six fois sur dix, un mardi, entre quatorze et dix-sept heures.
 
 **Garnier** : Un horaire fixe. Ce n'est pas un accident, c'est une habitude.
 
@@ -242,9 +246,7 @@
 
 *(Roy sonne à une porte noire et entre sans parler dans l'interphone.)*
 
-**Clément** : Trente-quatre, rue des Tanneurs... Un immeuble de bureaux, quatre étages. Quinze boîtes. Douze sans nom. Les trois autres ont des étiquettes effacées. Aucune lettre dans aucune boîte. Même pas une publicité.
-
-*(Dans le hall, Clément lit les noms sur la rangée de boîtes aux lettres.)*
+*(Dans le hall du 34, rue des Tanneurs, Clément lit la rangée de boîtes aux lettres : quinze boîtes, douze sans nom, trois aux étiquettes effacées. Aucune lettre, pas même une publicité.)*
 
 **Le concierge** : Je peux vous aider, monsieur ?
 
@@ -314,7 +316,7 @@
 
 **Morisse** : Allô ? Il est tard. J'espère que c'est important.
 
-**Clément** : Je suis à Bruxelles. J'ai le trou : deux heures et quinze minutes, toujours mardi après-midi.
+**Clément** : Je suis à Bruxelles. J'ai trouvé le trou : deux heures et quinze minutes, toujours mardi après-midi.
 
 **Morisse** : Tu l'as suivi ?
 
@@ -359,13 +361,13 @@
 | 5 | avoir de l'avance | A2 | 여유가 있다, 일찍이다 | 장면 3 |
 | 6 | Le hasard est parfois paresseux | B2 | 우연이 가끔은 게으르다 (우연이 아님을 암시) | 장면 3 |
 | 7 | un secret d'État | B1 | 국가 기밀 (과장·농담) | 장면 4 |
-| 8 | dans le vide | B1 | 공백 속에, 아무것도 없이 | 장면 6 |
+| 8 | un horaire fixe | B1 | 고정된 시간 | 장면 6 |
 | 9 | passer chercher | A2 | 가지러 들르다 | 장면 1 |
 | 10 | ne pas conclure | B2 | 결론을 서두르지 않다 | 장면 10 |
 | 11 | une société de courtage | B2 | 중개 회사 | 장면 8 |
 | 12 | garder précieusement | B1 | 소중히 간직하다 | 장면 10 |
 | 13 | gardez la monnaie | A2 | 잔돈은 두세요 | 장면 7 |
-| 14 | un homme sans méfiance | B2 | 경계심 없는 사람 | 장면 7 |
+| 14 | avoir du feu | A2 | 불을 가지고 있다 (담뱃불 좀 빌리다) | 장면 7 |
 | 15 | la précision d'horloger | B2 | 시계공처럼 정확함 | 장면 5 |
 | 16 | avoir du retard | B1 | 지연되다, 늦다 | 장면 5 |
 | 17 | je ne me plains pas | B1 | 불평하지 않다 | 장면 9 |
@@ -385,7 +387,7 @@
 
 **Clément** : 최근 이 년간 카미유 루아의 출장 명령서 전부.
 
-**Garnier** : 그러니까 루아, 브뤼셀 연락관 말이야? 왜?
+**Garnier** : 루아? 브뤼셀 연락관 말이야? 왜?
 
 **Clément** : 예산 감사일 뿐이야. 출장비가 어디에 드는지 파악하려는 거지.
 
@@ -427,7 +429,7 @@
 
 **Morisse** : 그때부터 일이 시작되지. 일치보다 어긋남이 더 흥미로워.
 
-**Clément** : 그럼 삼십 분쯤 맞지 않는 곳을 찾아야 한다는 거군요.
+**Clément** : 그럼 삼십 분 차이라도 맞지 않는 곳을 찾아야 한다는 거군요.
 
 **Morisse** : 삼십 분, 한 시간. 꼼꼼한 거짓말쟁이도 시간은 잊어버리거든.
 
@@ -495,7 +497,11 @@
 
 **Clément** : 신중한 사람은 정확히 어디로 가는지 말하지 않는 법이에요.
 
-**Roy** : 맞아요. 저도 마찬가지고요. 제 일정은 국가 기밀입니다. 우연이네요. 저도 같은 동네에서 잡니다. 저녁도 같이 합시다.
+**Roy** : 맞아요. 저도 그렇고요. 제 일정은 국가 기밀입니다.
+
+**Clément** : 브뤼셀에서는 어디에 묵으세요?
+
+**Roy** : 늘 그랑플라스 근처예요. 우연이네요. 저녁도 같이 할까요?
 
 **Clément** : 좋죠, 일정이 허락한다면요.
 
@@ -551,7 +557,7 @@
 
 **Garnier** : 보냈어. 어때? 맞아떨어져?
 
-**Clément** : 입실이 한 시 오십오 분, 퇴실이 두 시 사십 분이야.
+**Clément** : 지난 화요일은 입실이 한 시 오십오 분, 퇴실이 두 시 사십 분이야.
 
 **Garnier** : 회의가 끝나기 전에 나갔네. 가끔 있는 일이지, 담배 피우거나 전화하러.
 
@@ -559,7 +565,7 @@
 
 **Garnier** : 두 시간이면 담배는 아니네. 반복되는 일이야?
 
-**Clément** : 열 번 중 여섯 번, 화요일 두 시에서 다섯 시 사이야.
+**Clément** : 열 번 중 여섯 번이 화요일 두 시에서 다섯 시 사이야.
 
 **Garnier** : 고정된 시간이라. 사고가 아니라 습관이군.
 
@@ -605,17 +611,15 @@
 
 *(루아는 검은 문의 초인종을 누르고 인터폰에 말도 없이 들어간다.)*
 
-**Clément** : 타뇌르 거리 34번지... 사무실 건물, 사 층이야. 열다섯 개 중 열두 개는 이름이 없고, 나머지 셋도 라벨이 지워졌어. 어떤 우편함에도 편지가 없어. 광고 전단 하나조차.
-
-*(현관 홀에서 클레망은 우편함에 붙은 이름들을 읽는다.)*
+*(타뇌르 거리 34번지 현관 홀에서 클레망은 우편함을 읽는다. 열다섯 개 중 열두 개는 이름이 없고 셋은 라벨이 지워졌다. 편지는 한 통도, 광고 전단 하나도 없다.)*
 
 **Le concierge** : 도와 드릴까요, 선생님?
 
-**Clément** : 중개 회사를 찾고 있습니다. 이 층이라고 들었는데요.
+**Clément** : 중개 회사를 찾고 있습니다. 2층이라고 들었는데요.
 
 **Le concierge** : 여기엔 회사가 많아요. 계속 바뀌고요.
 
-**Clément** : 이 층은 어느 회사가 쓰는지 아세요?
+**Clément** : 2층은 어느 회사가 쓰는지 아세요?
 
 **Le concierge** : 모르겠어요. 방문객도 안 받습니다. 임대료만 내죠.
 

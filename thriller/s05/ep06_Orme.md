@@ -6,7 +6,7 @@
 | 첩보 기술 | 면담 설계 |
 | 일상 장면 | 브라스리 |
 | 난이도 | B1~B2 |
-| 분량 | 대사 141턴 · 장면 10개 · 핵심 표현 16개 |
+| 분량 | 대사 139턴 · 장면 10개 · 핵심 표현 16개 |
 
 > 클레망은 질문의 순서와 침묵까지 설계한 뒤 국장실 보좌관 Orme-Durand와 브라스리에서 점심을 먹는다. Orme는 모든 질문에 막힘없이, 완벽하게 대답한다. 너무 완벽해서 오히려 의심스럽고, 알리바이는 이웃 한 사람의 증언에만 기댄다. 식사가 끝날 무렵 질문을 던지는 쪽은 Orme가 된다.
 
@@ -18,7 +18,7 @@
 
 *(Sur la table de la cuisine, Clément a disposé quatre cartes blanches, comme un jeu de patience. Le téléphone sonne.)*
 
-**Morisse** : Vous préparez votre déjeuner de demain, je suppose. Pas de noms au téléphone.
+**Morisse** : Vous préparez votre déjeuner de midi, je suppose. Pas de noms au téléphone.
 
 **Clément** : Comment... Peu importe. Oui, avec l'orme. Je n'ai pas dormi.
 
@@ -64,7 +64,7 @@
 
 *(Clément arrive en avance et fait deux fois le tour du pâté de maisons.)*
 
-**Clément** : Je regarde si quelqu'un me suit, ou s'il est déjà là.
+*(Il regarde si quelqu'un le suit, ou si Orme est déjà là.)*
 
 *(Un vendeur de journaux plie son éventaire. Un couple traverse. Rien d'anormal.)*
 
@@ -164,7 +164,7 @@
 
 **Clément** : On vérifie les emplois du temps de ceux qui avaient accès aux dossiers pendant la semaine de Marseille.
 
-**Orme** : Évidemment. C'est normal. Où voulais-tu que je sois ? Ah oui, la veille de l'opération, j'étais à Rouen.
+**Orme** : Évidemment, c'est normal. Voyons... la veille de l'opération, j'étais à Rouen.
 
 **Clément** : À Rouen ? Pour quelle raison ?
 
@@ -214,7 +214,7 @@
 
 *(Clément repose sa fourchette. Une réponse sans la moindre hésitation, ni sur le lieu, ni sur l'heure.)*
 
-**Clément** : Il répond comme s'il avait répété. Peut-être a-t-il répété. Peut-être est-ce seulement un homme précis.
+*(Il répond comme s'il avait répété. Peut-être a-t-il répété. Peut-être n'est-ce qu'un homme précis.)*
 
 ### 장면 7. Le silence — 브라스리, 오후 2시
 
@@ -288,7 +288,7 @@
 
 *(Les cafés arrivent. Orme n'ajoute pas de sucre. Il fixe Clément sans cligner des yeux.)*
 
-**Orme** : Tu sais, Clément, on dit que tu as été vu trois fois chez un retraité de Meudon.
+**Orme** : Tu sais, Clément, on dit que tu as été vu deux fois chez un retraité de Meudon.
 
 **Clément** : Quelqu'un a dû confondre. Je ne connais personne à Meudon.
 
@@ -342,7 +342,7 @@
 
 **Morisse** : Vous n'irez pas demain. Le voisin attendra, et l'orme ne sera pas prévenu.
 
-**Clément** : Et si Orme lui téléphone avant moi ?
+**Clément** : Et si l'orme lui téléphone avant moi ?
 
 **Morisse** : Alors nous apprendrons qu'il téléphone. C'est déjà une information.
 
@@ -383,7 +383,7 @@
 
 *(부엌 식탁 위에 클레망이 흰 카드 넉 장을 인내 게임처럼 늘어놓았다. 전화가 울린다.)*
 
-**Morisse** : 내일 점심을 준비하고 계시겠군요. 전화로 이름은 빼죠.
+**Morisse** : 오늘 점심을 준비하고 계시겠군요. 전화로 이름은 빼죠.
 
 **Clément** : 어떻게... 아닙니다. 네, 느릅나무와요. 잠을 못 잤습니다.
 
@@ -429,7 +429,7 @@
 
 *(클레망은 일찍 도착해 블록을 두 바퀴 돈다.)*
 
-**Clément** : 누가 따라오는지, 아니면 이미 와 있는지 살핀다.
+*(그는 누가 따라오는지, 혹은 오름뒤랑이 이미 와 있는지 살핀다.)*
 
 *(신문 판매원이 가판대를 접는다. 한 쌍의 연인이 길을 건넌다. 이상한 점은 없다.)*
 
@@ -481,7 +481,7 @@
 
 **Serveur** : 음료는요?
 
-**Orme** : 가벼운 레드 와인 한 병 주세요. 아니, 상세르 하프 보틀로 할까요?
+**Orme** : 가벼운 레드 와인 한 피처 주세요. 아니, 상세르 하프 보틀로 할까요?
 
 **Clément** : 솔에는 상세르가 어울리네. 나는 한 잔이면 돼.
 
@@ -529,9 +529,9 @@
 
 **Clément** : 마르세유 주간에 서류 접근권이 있던 사람들의 일정을 점검하고 있어.
 
-**Orme** : 당연하지. 정상적인 일이야. 내가 어디 있었냐고? 아, 작전 전날 나는 루앙에 있었어.
+**Orme** : 당연하지, 정상적인 일이야. 어디 보자... 작전 전날 나는 루앙에 있었어.
 
-**Clément** : 루앙이요? 무슨 이유로?
+**Clément** : 루앙? 무슨 일로?
 
 **Orme** : 어머니 댁에. 여든일곱이신데 집을 떠나길 거부하셔.
 
@@ -579,7 +579,7 @@
 
 *(클레망이 포크를 내려놓는다. 장소에도 시간에도 한 치의 망설임 없는 대답이다.)*
 
-**Clément** : 연습한 듯이 대답한다. 연습했을지도, 그냥 정확한 사람일 뿐일지도 모른다.
+*(연습한 듯이 대답한다. 연습했을지도, 그냥 정확한 사람일 뿐일지도 모른다.)*
 
 ### 장면 7. Le silence — 브라스리, 오후 2시
 
@@ -653,7 +653,7 @@
 
 *(커피가 나온다. 오름뒤랑은 설탕을 넣지 않는다. 눈도 깜박이지 않고 클레망을 응시한다.)*
 
-**Orme** : 클레망, 네가 뫼동의 은퇴자 집에 세 번 갔다는 소문이 있어.
+**Orme** : 클레망, 네가 뫼동의 은퇴자 집에 두 번 갔다는 소문이 있어.
 
 **Clément** : 누가 착각했겠지. 뫼동에는 아는 사람이 없어.
 
@@ -669,7 +669,7 @@
 
 *(그는 부드럽게 웃지만 계속 그를 쳐다본다.)*
 
-**Clément** : 호기심 많은 사람들도 처방전 없이 고쳐 주죠.
+**Clément** : 호기심 많은 사람들도 처방전 없이 고쳐 줘.
 
 **Orme** : 오해하지 마, 나는 네 적이 아니야. 경고하는 거야. 누군가 너를 관찰하고 있어.
 
@@ -707,7 +707,7 @@
 
 **Morisse** : 내일은 안 갑니다. 이웃은 기다릴 테고 느릅나무는 연락받지 못할 겁니다.
 
-**Clément** : 오름이 저보다 먼저 전화하면요?
+**Clément** : 느릅나무가 저보다 먼저 전화하면요?
 
 **Morisse** : 그럼 그가 전화한다는 걸 알게 되죠. 그것도 이미 정보입니다.
 

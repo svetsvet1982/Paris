@@ -66,7 +66,7 @@
 
 **Morisse** : Je le sais.
 
-**Inspectrice** : Vous l'avez recommandé à son recrutement il y a trente ans.
+**Inspectrice** : Vous l'avez recommandé à son recrutement il y a plus de vingt-cinq ans.
 
 **Morisse** : Oui.
 
@@ -106,7 +106,7 @@
 
 ### 장면 4. Le nom de Tilleul — 같은 방, 열 시 사십 분
 
-**Inspectrice** : Saviez-vous que M. Garnier vivait sous l'identité d'un enfant décédé ?
+**Inspectrice** : Saviez-vous que M. Garnier vivait sous l'identité d'un homme décédé, dit Tilleul ?
 
 **Morisse** : Non.
 
@@ -162,7 +162,7 @@
 
 **Inspectrice** : Vous espériez obtenir des informations de lui ?
 
-**Morisse** : Non. J'espérais lui en donner.
+**Morisse** : Non. J'espérais plutôt lui en donner.
 
 *(Clément se redresse sans un bruit. Il fixe la table.)*
 
@@ -204,7 +204,7 @@
 
 ### 장면 7. Le paraphe — 같은 방, 오후 두 시
 
-**Inspectrice** : Reprenons. Nous avons retrouvé un bordereau portant la signature de M. Garnier.
+**Inspectrice** : Reprenons. Nous avons retrouvé, de notre côté, un bordereau portant la signature de M. Garnier.
 
 **Morisse** : Je vous écoute.
 
@@ -338,7 +338,7 @@
 | 8 | une faille dans la procédure | C1 | 절차상의 결함 | 장면 3 |
 | 9 | Des inquiétudes. Ce n'est pas un synonyme. | C1 | 우려였지, 동의어는 아닙니다 | 장면 4 |
 | 10 | Je la prends. | B2 | (책임을) 제가 지겠습니다 | 장면 4 |
-| 11 | une suspension d'audience | C1 | 휴정 | 장면 6 |
+| 11 | Il y a pire. | B1 | 더 나쁜 것도 있다 | 장면 6 |
 | 12 | anodins | C1 | 대수롭지 않은, 평범한 | 장면 6 |
 | 13 | sens de la formule | C1 | 말솜씨가 있다 | 장면 6 |
 | 14 | paraphé / un paraphe | C1 | 약식 서명(하다) | 장면 7 |
@@ -369,7 +369,7 @@
 
 **Morisse** : 안녕하세요, 여러분. 안녕, 얘야.
 
-**Clément** : 안녕하십니까, 선생님.
+**Clément** : 안녕하십니까, 선배님.
 
 **Inspectrice** : 모리스 씨, 조력자를 둘 권리가 있습니다. 원하지 않으셨습니까?
 
@@ -405,7 +405,7 @@
 
 **Morisse** : 알고 있습니다.
 
-**Inspectrice** : 삼십 년 전 그의 채용을 추천하셨습니다.
+**Inspectrice** : 이십오 년도 더 전에 그의 채용을 추천하셨습니다.
 
 **Morisse** : 네.
 
@@ -445,7 +445,7 @@
 
 ### 장면 4. Le nom de Tilleul — 같은 방, 열 시 사십 분
 
-**Inspectrice** : 가르니에 씨가 사망한 아이의 신원으로 살고 있었다는 것을 알고 계셨습니까?
+**Inspectrice** : 가르니에 씨가 사망한 사람, 일명 틸욀의 신원으로 살고 있었다는 것을 알고 계셨습니까?
 
 **Morisse** : 아니요.
 
@@ -501,7 +501,7 @@
 
 **Inspectrice** : 그에게서 정보를 얻기를 기대하셨습니까?
 
-**Morisse** : 아니요. 정보를 주려고 기대했습니다.
+**Morisse** : 아니요. 오히려 제가 주기를 바랐습니다.
 
 *(클레망이 소리 없이 몸을 곧추세운다. 그는 탁자를 응시한다.)*
 
@@ -543,7 +543,7 @@
 
 ### 장면 7. Le paraphe — 같은 방, 오후 두 시
 
-**Inspectrice** : 재개하겠습니다. 가르니에 씨의 서명이 있는 전표를 찾았습니다.
+**Inspectrice** : 재개하겠습니다. 저희 쪽에서도 가르니에 씨의 서명이 있는 전표를 찾았습니다.
 
 **Morisse** : 듣겠습니다.
 

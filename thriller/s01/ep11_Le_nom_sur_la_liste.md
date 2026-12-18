@@ -108,7 +108,7 @@
 
 **Clément** : « J.B. ». Jacques Brisson, professeur, université de Paris.
 
-**La documentaliste** : Vous le connaissez ? Vous avez changé de visage.
+**La documentaliste** : Vous le connaissez ? Vous avez changé de tête.
 
 **Clément** : Un moment. C'est mon ancien professeur de droit international.
 
@@ -126,11 +126,11 @@
 
 **La documentaliste** : Cherchez alors quelque chose qui est unique : une adresse, une publication.
 
-**Clément** : Il a signé un livre. Je me souviens du titre : « Les clauses silencieuses ».
+**Clément** : Il a publié un livre. Je me souviens du titre : « Les clauses silencieuses ».
 
 **La documentaliste** : Je regarde dans le catalogue. Brisson, Jacques... Voilà.
 
-**Clément** : Et la liste dit « auteur de Les clauses silencieuses ». C'est lui.
+**Clément** : Et la liste dit « auteur des Clauses silencieuses ». C'est lui.
 
 **La documentaliste** : Alors ce n'est pas un homonyme.
 
@@ -164,15 +164,15 @@
 
 **Clément** : Pourquoi dis-tu cela ?
 
-**Hélène** : Parce que la dernière fois, tu m'as parlé d'une « affaire de minerais ». Je suis simplement logique.
+**Hélène** : Parce que la dernière fois, tu m'as parlé de « contrats miniers ». Je suis simplement logique.
 
-**Clément** : Tu es toujours aussi rapide. Je t'invite à déjeuner à mon retour ?
+**Clément** : Tu es toujours aussi rapide. Notre déjeuner de la semaine prochaine tient toujours ?
 
-**Hélène** : Avec plaisir. Appelle-moi quand tu es à Paris. À bientôt, Clément.
+**Hélène** : Bien sûr. Appelle-moi quand tu es à Paris. À bientôt, Clément.
 
 ### 장면 6. Les trois autres initiales — 열람실, 오후 1시
 
-**La documentaliste** : Vous avez mangé ? Vous avez l'air d'avoir oublié.
+**La documentaliste** : Vous avez mangé ? Vous avez sûrement oublié de déjeuner.
 
 **Clément** : J'ai pris un café. Je préfère finir cette vérification.
 
@@ -188,7 +188,7 @@
 
 **Clément** : Alors je les laisse de côté. Un nom courant ne prouve rien.
 
-**La documentaliste** : Et « P.D. » ? Vous aviez trois candidats.
+**La documentaliste** : Et « P.D. » ? Vous aviez deux candidats.
 
 **Clément** : Un seul est cité plusieurs fois : Pierre Delorme. Mais aucune autre trace.
 
@@ -218,7 +218,7 @@
 
 **Garnier** : Brisson, ton ancien professeur ? Il est dans la liste ?
 
-**Clément** : Comment sais-tu qu'il fut mon professeur ?
+**Clément** : Comment sais-tu qu'il a été mon professeur ?
 
 **Garnier** : Tu m'en as parlé un jour, à la machine à café. Tu as une mémoire sélective, toi !
 
@@ -226,7 +226,7 @@
 
 **Garnier** : Pas de problème. Bon retour, et n'oublie pas les chocolats.
 
-**Clément** : Je les ai achetés ce matin. À tout à l'heure.
+**Clément** : Je les achèterai avant le train. À demain.
 
 ### 장면 8. La liste dans la poche — 열람실, 오후 3시
 
@@ -258,7 +258,7 @@
 
 **Clément** : Oui. Et les copies, c'est ce qui m'intéresse en ce moment.
 
-### 장면 9. Le soir à la gare — 미디 역, 저녁 6시
+### 장면 9. Le soir à la gare — 미디 역, 저녁 6시 25분
 
 *(Le hall est bruyant. Clément achète une boîte de chocolats à un petit magasin.)*
 
@@ -266,7 +266,7 @@
 
 **Clément** : Le voici. Le train de dix-huit heures quarante, c'est bien le mien ?
 
-**Le contrôleur** : Oui, quai six, voiture quatre. Vous avez un peu de retard ?
+**Le contrôleur** : Oui, quai six, voiture quatre. Vous êtes pressé ?
 
 **Clément** : Non, j'ai quinze minutes. Le train part à l'heure ?
 
@@ -286,7 +286,7 @@
 
 *(Le portable sonne. C'est Garnier. Clément sort dans le couloir du train.)*
 
-**Garnier** : Rebonjour. J'ai une bonne nouvelle : l'ambassadeur Rochefort accepte de te voir.
+**Garnier** : Re-salut, c'est encore moi. J'ai une bonne nouvelle : l'ambassadeur Rochefort accepte de te voir.
 
 **Clément** : Déjà ? La directrice n'a pas dit non ?
 
@@ -463,7 +463,7 @@
 
 *(클레망은 인도로 나가 업무용 전화로 엘렌에게 전화를 건다.)*
 
-**Hélène** : 엘렌 바쇠르입니다. 클레망? 브뤼셀에서 거는 거야? 번호가 벨기에 거네.
+**Hélène** : 엘렌 바세르입니다. 클레망? 브뤼셀에서 거는 거야? 번호가 벨기에 거네.
 
 **Clément** : 귀가 밝네. 이틀간 여기 있어.
 
@@ -487,15 +487,15 @@
 
 **Clément** : 왜 그렇게 말해?
 
-**Hélène** : 지난번에 "광물 건"이라고 말했으니까. 그냥 논리적으로 생각한 거야.
+**Hélène** : 지난번에 "광물 계약"이라고 말했잖아. 그냥 논리적으로 생각한 거야.
 
-**Clément** : 여전히 빠르네. 돌아가면 점심 살게?
+**Clément** : 여전히 빠르네. 다음 주 점심은 그대로지?
 
-**Hélène** : 좋아. 파리에 오면 전화해. 곧 보자, 클레망.
+**Hélène** : 물론이지. 파리에 오면 전화해. 곧 보자, 클레망.
 
 ### 장면 6. Les trois autres initiales — 열람실, 오후 1시
 
-**La documentaliste** : 점심 드셨어요? 잊으신 얼굴인데요.
+**La documentaliste** : 점심 드셨어요? 분명 식사를 잊으셨죠.
 
 **Clément** : 커피를 마셨습니다. 이 확인을 끝내고 싶어요.
 
@@ -511,7 +511,7 @@
 
 **Clément** : 그럼 제쳐 두겠습니다. 흔한 이름은 아무것도 증명하지 못해요.
 
-**La documentaliste** : "P.D."는요? 후보가 셋이었잖아요.
+**La documentaliste** : "P.D."는요? 후보가 둘이었잖아요.
 
 **Clément** : 한 명만 여러 번 언급됩니다. 피에르 들로름. 하지만 다른 흔적은 없어요.
 
@@ -549,7 +549,7 @@
 
 **Garnier** : 문제없어. 잘 돌아와, 그리고 초콜릿 잊지 마.
 
-**Clément** : 오늘 아침에 샀어. 이따 봐.
+**Clément** : 기차 타기 전에 살게. 내일 보자.
 
 ### 장면 8. La liste dans la poche — 열람실, 오후 3시
 
@@ -581,7 +581,7 @@
 
 **Clément** : 네. 지금 저에게 흥미로운 건 사본입니다.
 
-### 장면 9. Le soir à la gare — 미디 역, 저녁 6시
+### 장면 9. Le soir à la gare — 미디 역, 저녁 6시 25분
 
 *(홀은 소란스럽다. 클레망은 작은 가게에서 초콜릿 한 상자를 산다.)*
 
@@ -589,7 +589,7 @@
 
 **Clément** : 여기 있습니다. 18시 40분 열차가 제 것 맞죠?
 
-**Le contrôleur** : 네, 6번 승강장 4호차입니다. 시간이 좀 늦으셨나요?
+**Le contrôleur** : 네, 6번 승강장 4호차입니다. 서두르시나요?
 
 **Clément** : 아니요, 15분 남았습니다. 열차는 정시에 출발합니까?
 

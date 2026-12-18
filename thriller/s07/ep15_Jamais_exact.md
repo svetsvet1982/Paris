@@ -6,7 +6,7 @@
 | 첩보 기술 | 사후 분석 (원본 대조와 결론의 구분) |
 | 일상 장면 | 아침 커피와 동료와의 잡담 |
 | 난이도 | B2 |
-| 분량 | 대사 137턴 · 장면 9개 · 핵심 표현 16개 |
+| 분량 | 대사 139턴 · 장면 9개 · 핵심 표현 16개 |
 
 > 클레망은 항만 부서에서 받은 원본 기록부를 사미르가 건넨 사본과 대조하고, 콜리브리의 보고가 처음 네 건까지 포함해 한 번도 정확하지 않았음을 확인한다. 사본의 연필 주석이 사미르의 필체라는 사실이 드러나자 클레망은 사미르가 자신을 속였다고 확신한다. 오브리는 결론과 가설을 구분하라고 말하지만, 그는 새 임무인 바마코로 떠나며 사미르의 이름을 닫아 둔다.
 
@@ -22,7 +22,7 @@
 
 **Barista** : Vous avez une mine terrible, si je peux me permettre.
 
-**Clément** : Quatre jours sans vraie nuit, et trois cartons de papier.
+**Clément** : Quatre jours sans vraie nuit, et quatre cartons de papier.
 
 **Barista** : Ah, la paperasse. Elle ne dort jamais, elle non plus.
 
@@ -80,6 +80,8 @@
 
 ### 장면 3. La comparaison — 같은 방, 오전 10시 30분
 
+**Clément** : Déjà ? Vous êtes plus rapide que votre réputation.
+
 **Archiviste du port** : Voici vos photocopies certifiées. Vous avez trouvé quelque chose ?
 
 **Clément** : Le second rapport : un conteneur au quai six. Dans l'original, où était-il ?
@@ -130,7 +132,7 @@
 
 **Expert** : La personne qui a signé ce bordereau, très probablement.
 
-**Clément** : Je ne cherche plus s'il est coupable. Je cherche pourquoi.
+**Clément** : Le « qui », je l'ai. Reste le pourquoi.
 
 **Expert** : Pour l'argent ? Par idéologie ? Sous la contrainte ?
 
@@ -176,7 +178,7 @@
 
 ### 장면 6. L'analyse — 오브리의 사무실, 오후 3시
 
-**Aubry** : Asseyez-vous. J'ai reçu votre note à midi. Je l'ai lue deux fois.
+**Aubry** : Asseyez-vous. J'ai reçu votre note il y a une heure. Je l'ai lue deux fois.
 
 **Clément** : Elle est brève. Les faits sont brefs, quand ils sont durs.
 
@@ -208,6 +210,8 @@
 
 ### 장면 7. La nuance — 같은 방, 이어서
 
+**Clément** : Vous voulez dire que je me trompe ?
+
 **Aubry** : Écoutez-moi bien, Clément. La trahison est une hypothèse, pas un fait.
 
 **Clément** : Le fait, c'est qu'il a retouché les registres.
@@ -232,7 +236,7 @@
 
 **Clément** : Pour m'empêcher d'ouvrir la porte.
 
-**Aubry** : Ou pour vous empêcher de passer à travers.
+**Aubry** : Ou pour vous empêcher de l'ouvrir trop tôt.
 
 **Clément** : Je vous laisse la nuance. Je garde le dossier.
 
@@ -326,7 +330,7 @@
 | 12 | une réaffectation | C1 | 재배치 | 장면 9 |
 | 13 | Comme d'habitude | A2 | 평소처럼 | 장면 1 |
 | 14 | si je peux me permettre | B2 | 외람되지만 | 장면 1 |
-| 15 | dormir sur ses deux oreilles / Je dormirai quand j'aurai conclu | B2 | 결론을 낼 때까지 못 잔다 | 장면 5 |
+| 15 | Je dormirai quand j'aurai conclu | B2 | 결론을 낼 때까지 못 잔다 (미래완료) | 장면 5 |
 | 16 | a refait surface | B2 | 다시 떠오르다 | 장면 9 |
 
 ---
@@ -341,7 +345,7 @@
 
 **Barista** : 외람되지만 안색이 굉장히 안 좋으십니다.
 
-**Clément** : 나흘 동안 제대로 못 잤고 서류 상자가 세 개입니다.
+**Clément** : 나흘 동안 제대로 못 잤고 서류 상자가 네 개입니다.
 
 **Barista** : 아, 서류 더미. 그것도 안 자는군요.
 
@@ -389,7 +393,7 @@
 
 **Archiviste du port** : 옮겨 적다가 생긴 오류일 수도 있습니다.
 
-**Clément** : 오류일 수도 있죠. 하지만 보고서에 딱 맞게 해 주는 오류입니다.
+**Clément** : 오류일 수도 있죠. 하지만 보고서 내용에 딱 맞춰 주는 오류입니다.
 
 **Archiviste du port** : 인증된 복사본을 만들어 드릴까요?
 
@@ -398,6 +402,8 @@
 **Archiviste du port** : 30분 걸립니다.
 
 ### 장면 3. La comparaison — 같은 방, 오전 10시 30분
+
+**Clément** : 벌써요? 소문보다 빠르시군요.
 
 **Archiviste du port** : 인증 복사본입니다. 뭔가 찾으셨습니까?
 
@@ -449,7 +455,7 @@
 
 **Expert** : 이 전표에 서명한 사람일 가능성이 매우 높습니다.
 
-**Clément** : 이제 그가 유죄인지는 찾지 않습니다. 이유를 찾습니다.
+**Clément** : "누구"는 알았습니다. 남은 건 "왜"입니다.
 
 **Expert** : 돈 때문에요? 이념 때문에요? 강요 때문에요?
 
@@ -495,7 +501,7 @@
 
 ### 장면 6. L'analyse — 오브리의 사무실, 오후 3시
 
-**Aubry** : 앉으세요. 정오에 당신의 메모를 받았고 두 번 읽었습니다.
+**Aubry** : 앉으세요. 한 시간 전에 당신의 메모를 받았고 두 번 읽었습니다.
 
 **Clément** : 짧습니다. 사실이 가혹하면 짧아지는 법이죠.
 
@@ -527,6 +533,8 @@
 
 ### 장면 7. La nuance — 같은 방, 이어서
 
+**Clément** : 제가 틀렸다는 말씀입니까?
+
 **Aubry** : 잘 들으세요, 클레망. 배신은 가설이지 사실이 아닙니다.
 
 **Clément** : 사실은 그가 기록부를 수정했다는 것입니다.
@@ -551,7 +559,7 @@
 
 **Clément** : 제가 문을 여는 것을 막으려고요.
 
-**Aubry** : 아니면 문을 통과하지 못하게 하려고요.
+**Aubry** : 아니면 너무 일찍 여는 걸 막으려고요.
 
 **Clément** : 뉘앙스는 국장님께 맡기겠습니다. 서류는 제가 갖겠습니다.
 

@@ -150,9 +150,9 @@
 
 **Clément** : Cela suggère un autre scripteur, non ?
 
-**Madame Rossignol** : Cela suggère une imitation lente. Mais prudence. Regardons les détails sans intention.
+**Madame Rossignol** : Cela suggère une imitation lente. Mais prudence. Regardons les détails sans a priori.
 
-**Clément** : Que remarquez-vous, sans intention ?
+**Clément** : Que remarquez-vous, sans a priori ?
 
 **Madame Rossignol** : Le « a » est fermé par un petit crochet vers l'intérieur. Je le retrouve dans les trois signatures.
 
@@ -174,9 +174,9 @@
 
 ### 장면 6. Le café du palais — 법원 근처 카페, 낮 12시 반
 
-**Le serveur** : Une salade niçoise, un croque-monsieur, et deux cafés. Vous avez pris le même ?
+**Le serveur** : Une salade niçoise, un croque-monsieur, et deux cafés. C'est bien cela ?
 
-**Madame Rossignol** : Un café serré, merci. Ce n'est pas la peine de poser les deux assiettes au même endroit.
+**Madame Rossignol** : C'est bien cela, mais un café serré pour moi, merci.
 
 **Clément** : Je vous ai invitée pour vous remercier de votre franchise.
 
@@ -210,15 +210,15 @@
 
 **Clément** : C'est un extrait du registre parisien, avec des chiffres manuscrits.
 
-**Madame Rossignol** : Regardez le « 7 » : barré au milieu, avec un empattement à gauche. Ce n'est pas une habitude française.
+**Madame Rossignol** : Regardez le « 7 » : barré au milieu, avec un empattement à gauche. C'est ainsi qu'on l'enseignait aux comptables, autrefois.
 
-**Clément** : Un 7 barré, c'est plutôt répandu en Europe de l'Est ?
+**Clément** : Pour qu'on ne confonde jamais un 7 et un 1, je suppose ?
 
-**Madame Rossignol** : Aussi chez des gens formés à une certaine école de comptabilité, il y a longtemps.
+**Madame Rossignol** : Exactement. Un geste de métier, appris bien avant les ordinateurs.
 
-**Clément** : Vous voulez dire que la personne a appris à écrire les chiffres avant les ordinateurs.
+**Clément** : Quel âge cela donne-t-il à cette main ?
 
-**Madame Rossignol** : Oui, quelqu'un de cinquante-cinq ans au moins, probablement beaucoup plus.
+**Madame Rossignol** : Quelqu'un de cinquante-cinq ans au moins, probablement beaucoup plus.
 
 **Clément** : Et cette main de chiffres, vous la retrouvez dans les signatures des périodes deux et trois ?
 
@@ -294,7 +294,7 @@
 
 ### 장면 10. Le trottoir — 감정소 앞 길, 오후 4시 반
 
-*(Dehors, Clément s'adosse au mur et relit ses notes une dernière fois.)*
+*(Dehors, Clément s'adosse au mur et relit ses notes une dernière fois. Son téléphone sonne.)*
 
 *(Habitude constante. Air de famille. Un sept barré. Quelqu'un qui écrit des chiffres depuis plus de quarante ans.)*
 
@@ -344,7 +344,7 @@
 | 12 | un empattement | C1 | 글자 받침(세리프) | 장면 7 |
 | 13 | je réserve le droit de | C1 | ~할 권리를 보유한다 | 장면 6 |
 | 14 | un café serré | A2 | 진하게 뽑은 커피 | 장면 6 |
-| 15 | Je suis exacte, pas franche | B2 | 저는 솔직한 게 아니라 정확한 것이다 | 장면 6 |
+| 15 | je ne suis pas franche, je suis exacte | B2 | 솔직한 게 아니라 정확한 것이다 | 장면 6 |
 | 16 | être en peine de + 동사원형 | C1 | ~하기 곤란하다, 난처하다 | 장면 8 |
 | 17 | la convention d'honoraires | C1 | 수수료 약정서 | 장면 9 |
 | 18 | un numéro d'engagement | C1 | 지출 결의 번호 | 장면 9 |
@@ -413,7 +413,7 @@
 
 **Clément** : 인내는 대기실을 거치면서 배우는 겁니다.
 
-**La secrétaire** : 라포르트 씨, 로시뇰 선생님이 맞이하십니다.
+**La secrétaire** : 라포르트 씨, 로시뇰 선생님이 들어오시라고 하십니다.
 
 **Le vieux monsieur** : 행운을 빕니다! 글자들이 당신 편이길요.
 
@@ -491,9 +491,9 @@
 
 **Clément** : 다른 필자를 시사하는 것 아닌가요?
 
-**Madame Rossignol** : 느린 모방을 시사해요. 하지만 신중해야 합니다. 의도 없이 세부를 봅시다.
+**Madame Rossignol** : 느린 모방을 시사해요. 하지만 신중해야 합니다. 선입견 없이 세부를 봅시다.
 
-**Clément** : 의도 없이 보면 무엇이 눈에 띕니까?
+**Clément** : 선입견 없이 보면 무엇이 눈에 띕니까?
 
 **Madame Rossignol** : "a"가 안쪽으로 작은 갈고리를 만들며 닫혀 있어요. 세 서명 모두에서 보입니다.
 
@@ -515,9 +515,9 @@
 
 ### 장면 6. Le café du palais — 법원 근처 카페, 낮 12시 반
 
-**Le serveur** : 니수아즈 샐러드와 크로크무슈, 커피 두 잔입니다. 같은 걸로 시키셨나요?
+**Le serveur** : 니수아즈 샐러드와 크로크무슈, 커피 두 잔입니다. 맞나요?
 
-**Madame Rossignol** : 진한 커피로요, 고마워요. 접시 둘을 같은 자리에 놓을 필요는 없어요.
+**Madame Rossignol** : 맞아요, 다만 저는 진한 커피로 부탁해요.
 
 **Clément** : 솔직하게 말해 주신 데 감사해서 초대했습니다.
 
@@ -551,15 +551,15 @@
 
 **Clément** : 파리 장부의 발췌본입니다. 손으로 쓴 숫자가 있죠.
 
-**Madame Rossignol** : "7"을 보세요. 가운데 가로획이 있고 왼쪽에 받침이 있어요. 프랑스식 습관은 아닙니다.
+**Madame Rossignol** : "7"을 보세요. 가운데 가로획이 있고 왼쪽에 받침이 있어요. 예전에 회계사들에게 그렇게 가르쳤죠.
 
-**Clément** : 가로획 있는 7은 동유럽 쪽에서 흔하지 않나요?
+**Clément** : 7과 1을 절대 혼동하지 않게 하려고요, 맞습니까?
 
-**Madame Rossignol** : 오래전 특정 회계 교육을 받은 사람들 사이에서도 그래요.
+**Madame Rossignol** : 그렇습니다. 컴퓨터가 나오기 훨씬 전에 배운 직업적 동작이에요.
 
-**Clément** : 컴퓨터 이전에 숫자 쓰는 법을 배운 사람이라는 말씀이군요.
+**Clément** : 그럼 이 손의 나이는 어느 정도입니까?
 
-**Madame Rossignol** : 네, 적어도 쉰다섯, 아마 훨씬 더 많을 겁니다.
+**Madame Rossignol** : 적어도 쉰다섯, 아마 훨씬 더 많을 겁니다.
 
 **Clément** : 이 숫자의 손을 두 번째, 세 번째 시기 서명에서도 찾으십니까?
 
@@ -635,7 +635,7 @@
 
 ### 장면 10. Le trottoir — 감정소 앞 길, 오후 4시 반
 
-*(밖에서 클레망은 벽에 기대 메모를 마지막으로 다시 읽는다.)*
+*(밖에서 클레망은 벽에 기대 메모를 마지막으로 다시 읽는다. 휴대전화가 울린다.)*
 
 *(일관된 습관. 집안 내력. 가로획 있는 7. 사십 년 넘게 숫자를 써 온 사람.)*
 

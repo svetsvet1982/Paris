@@ -6,7 +6,7 @@
 | 첩보 기술 | 동맹 정보 교환 (등가 교환·출처 가리기) |
 | 일상 장면 | 펍에서 주문하기 |
 | 난이도 | B2~C1 |
-| 분량 | 대사 142턴 · 장면 10개 · 핵심 표현 27개 |
+| 분량 | 대사 140턴 · 장면 10개 · 핵심 표현 27개 |
 
 > 클레망은 런던에서 영국 정보기관의 Alistair Crane과 비공식으로 정보를 교환한다. 점심과 펍을 오가는 대화 끝에 Crane은 Haddad에게 파리 쪽 회선으로 메시지가 들어간 시각을 내놓고, 클레망은 출처를 가린 정보로 값을 치른다.
 
@@ -150,7 +150,7 @@
 
 **Clément** : Vous parlez d'expérience ?
 
-**Crane** : Nous avons eu notre Cambridge, notre Philby. Chaque pays a son miroir fêlé.
+**Crane** : Nous avons eu nos taupes de l'après-guerre. Chaque pays a son miroir fêlé.
 
 **Clément** : Et comment s'en remet-on ?
 
@@ -162,7 +162,7 @@
 
 **Clément** : Vous êtes cynique.
 
-**Crane** : Je suis simplement anglais. Dites-moi, ce Beyrouth, vous y avez rencontré quelqu'un ?
+**Crane** : Je suis simplement anglais. Et à Beyrouth, y avez-vous rencontré quelqu'un ?
 
 **Clément** : Un courtier du nom de Haddad. Vous le connaissez, je crois.
 
@@ -212,15 +212,15 @@
 
 **Clément** : Qu'avez-vous entendu ?
 
-**Crane** : Un message, il y a douze jours, qui contient les mots « hôtel Mirabelle » et « mardi ».
+**Crane** : Un message, il y a quatre jours, qui contient les mots « hôtel Mirabelle » et « mardi ».
 
 **Clément** : D'où venait-il ?
 
 **Crane** : D'un téléphone prépayé, activé à Paris. Vingt heures quarante-deux, heure locale.
 
-**Clément** : Vingt heures quarante-deux. Quelques minutes après que j'ai quitté mon bureau.
+**Clément** : Vingt heures quarante-deux. Moins d'une heure après mon appel à Roy.
 
-**Crane** : Et il y en a un second, le lendemain matin, avec « Wadih » et « quatre cent mille ».
+**Crane** : Et il y en a un second, vingt-cinq minutes plus tard, avec « Walid » et « silo ».
 
 **Clément** : Le même téléphone ?
 
@@ -234,13 +234,9 @@
 
 ### 장면 8. Le prix de l'information — 같은 방, 밤 8시 30분
 
-**Crane** : Un nom. Pas celui de votre traître. Celui de l'homme qui a rencontré Haddad la semaine dernière.
+**Crane** : Un nom : celui de l'homme qui, à Paris, paie Haddad. Mais d'abord, avez-vous remarqué l'homme à la veste claire ?
 
-**Clément** : C'est moi qui l'ai rencontré.
-
-**Crane** : Je sais. Mais vous n'étiez pas le seul à son rendez-vous du matin.
-
-**Clément** : Un homme à la veste claire. Il s'est laissé voir exprès.
+**Clément** : Oui. Il s'est laissé voir exprès.
 
 **Crane** : Il est à nous. Vous avez bien observé. Nous voulions savoir si vous le verriez.
 
@@ -248,9 +244,9 @@
 
 **Crane** : Entre amis, on ne dit pas « tester », on dit « vérifier ».
 
-**Clément** : Vous voulez que je vous donne son nom ? Il ne me l'a jamais dit.
+**Clément** : Entre amis, vous me demandez pourtant un nom que je n'ai pas.
 
-**Crane** : Ce n'est pas le sien que je demande, mais celui de celui qui paie Haddad à Paris.
+**Crane** : Vous l'aurez, tôt ou tard. Je ne demande qu'une priorité.
 
 **Clément** : Je ne l'ai pas encore. Je peux vous promettre de vous le donner le premier.
 
@@ -272,11 +268,11 @@
 
 **Le chef de poste** : Cela se digère moins bien. Que contient la note ?
 
-**Clément** : Deux horodatages et deux appareils prépayés. Allumés à vingt-cinq minutes d'intervalle.
+**Clément** : Deux horodatages et deux appareils prépayés. Vingt-cinq minutes d'écart, un seul arrondissement.
 
 **Le chef de poste** : Dans quel secteur de Paris ?
 
-**Clément** : Le septième arrondissement. Notre siège n'est pas dans le septième, mais un café où nous allons tous, si.
+**Clément** : Le septième, à quatre cents mètres près. Notre siège est dans le rayon, et un café où nous allons tous aussi.
 
 **Le chef de poste** : Un café ? Lequel ?
 
@@ -492,7 +488,7 @@
 
 **Clément** : 경험에서 하시는 말씀입니까?
 
-**Crane** : 우리에게도 케임브리지 사건이 있었죠. 나라마다 금 간 거울이 있습니다.
+**Crane** : 우리에게도 전후의 이중첩자들이 있었죠. 나라마다 금 간 거울이 있습니다.
 
 **Clément** : 어떻게 회복합니까?
 
@@ -504,7 +500,7 @@
 
 **Clément** : 냉소적이시군요.
 
-**Crane** : 그냥 영국인일 뿐이죠. 그런데 그 베이루트에서 누군가를 만나셨습니까?
+**Crane** : 그냥 영국인일 뿐이죠. 그런데 베이루트에서 누군가를 만나셨습니까?
 
 **Clément** : Haddad라는 중개인이요. 아시리라 생각합니다.
 
@@ -540,7 +536,7 @@
 
 **Crane** : 동전 던지기요? 앞면이면 제가 사죠.
 
-**Clément** : 뒷면이네요. 제가 냅니다. 잘 당하셨네요.
+**Clément** : 뒷면이네요. 제가 냅니다. 솜씨 좋으시군요.
 
 **Crane** : 우연의 게임에선 절대 못 이깁니다. 속임수를 쓰는 게임에서만 이기죠.
 
@@ -554,15 +550,15 @@
 
 **Clément** : 무엇을 들으셨습니까?
 
-**Crane** : 십이 일 전, "미라벨 호텔"과 "화요일"이 들어간 메시지 하나입니다.
+**Crane** : 나흘 전, "미라벨 호텔"과 "화요일"이 들어간 메시지 하나입니다.
 
 **Clément** : 어디서 왔습니까?
 
 **Crane** : 파리에서 개통한 선불 전화입니다. 현지 시각 20시 42분.
 
-**Clément** : 20시 42분. 제가 사무실을 나선 지 몇 분 뒤군요.
+**Clément** : 20시 42분. Roy에게 전화한 지 한 시간도 안 됐군요.
 
-**Crane** : 그리고 다음 날 아침에 두 번째가 있습니다. "Wadih"와 "사십만"이 들어 있죠.
+**Crane** : 그리고 이십오 분 뒤에 두 번째가 있습니다. "Walid"와 "저장고"가 들어 있죠.
 
 **Clément** : 같은 전화입니까?
 
@@ -576,13 +572,9 @@
 
 ### 장면 8. Le prix de l'information — 같은 방, 밤 8시 30분
 
-**Crane** : 이름 하나요. 당신의 배신자가 아니라, 지난주 Haddad를 만난 사람의 이름입니다.
+**Crane** : 이름 하나요. 파리에서 Haddad에게 돈을 대는 사람의 이름입니다. 하지만 먼저, 밝은 재킷의 남자를 눈여겨보셨습니까?
 
-**Clément** : 접촉한 건 접니다.
-
-**Crane** : 알고 있습니다. 하지만 아침 약속에 있던 사람은 당신만이 아니었죠.
-
-**Clément** : 밝은 재킷의 남자요. 일부러 보였습니다.
+**Clément** : 네. 일부러 보이더군요.
 
 **Crane** : 우리 사람입니다. 잘 관찰하셨네요. 당신이 알아볼지 보고 싶었죠.
 
@@ -590,9 +582,9 @@
 
 **Crane** : 친구 사이엔 "시험"이라 하지 않고 "확인"이라 합니다.
 
-**Clément** : 그의 이름을 달라는 겁니까? 그는 제게 말한 적 없는데요.
+**Clément** : 친구 사이라면서 제게 없는 이름을 요구하시는군요.
 
-**Crane** : 그의 이름이 아니라 파리에서 Haddad에게 돈을 대는 사람의 이름을 묻는 겁니다.
+**Crane** : 언젠가 갖게 되실 겁니다. 저는 우선권만 요구합니다.
 
 **Clément** : 아직 모릅니다. 가장 먼저 알려 드리겠다고 약속은 할 수 있습니다.
 
@@ -614,11 +606,11 @@
 
 **Le chef de poste** : 그건 소화가 더 안 되죠. 메모에 뭐가 있습니까?
 
-**Clément** : 타임스탬프 둘과 선불 기기 둘입니다. 이십오 분 간격으로 켜졌습니다.
+**Clément** : 타임스탬프 둘과 선불 기기 둘입니다. 이십오 분 간격에 같은 구입니다.
 
 **Le chef de poste** : 파리의 어느 구역입니까?
 
-**Clément** : 7구입니다. 우리 본청은 7구가 아니지만, 우리가 모두 가는 카페는 7구죠.
+**Clément** : 7구, 사백 미터 반경입니다. 우리 본청이 그 안에 있고, 우리가 모두 가는 카페도 있죠.
 
 **Le chef de poste** : 카페요? 어디입니까?
 

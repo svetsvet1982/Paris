@@ -16,11 +16,11 @@
 
 ### 장면 1. Un prêt d'une nuit — 케이타의 베란다, 해 질 녘
 
-**Keïta** : Vous avez lu trois soirs de suite, mon cher Clément. Je commence à croire que ce cahier vous fascine plus que moi.
+**Keïta** : Tu as lu trois soirs de suite, mon cher Clément. Je commence à croire que ce cahier te fascine plus que moi.
 
 **Clément** : Il fascine tout le monde, monsieur Keïta, à commencer par ceux qui prétendent ne l'avoir jamais vu.
 
-**Keïta** : Ah, vous avez de la repartie. Votre père en avait aussi, quand il croyait avoir raison.
+**Keïta** : Ah, tu as de la repartie. Ton père en avait aussi, quand il croyait avoir raison.
 
 **Clément** : Il ne m'a pas laissé beaucoup d'occasions de comparer.
 
@@ -28,11 +28,11 @@
 
 **Clément** : Je m'en aperçois.
 
-**Keïta** : Écoutez. Je suis vieux, mon dos me joue des tours, et je ne veux plus vous voir plié sur cette table de jardin.
+**Keïta** : Écoute. Je suis vieux, mon dos me joue des tours, et je ne veux plus te voir plié sur cette table de jardin.
 
 **Clément** : Que me proposez-vous ?
 
-**Keïta** : Emportez-le à votre hôtel. Une nuit. Vous me le rapporterez demain avant midi.
+**Keïta** : Emporte-le à ton hôtel. Une nuit. Tu me le rapporteras demain avant midi.
 
 **Clément** : C'est… inattendu. Il y a trois jours, vous refusiez même de me dire où vous le gardiez.
 
@@ -40,11 +40,11 @@
 
 **Clément** : Et si je le perdais ?
 
-**Keïta** : Vous ne le perdrez pas. Un homme qui lit comme vous ne perd pas ce qu'il lit.
+**Keïta** : Tu ne le perdras pas. Un homme qui lit comme toi ne perd pas ce qu'il lit.
 
 **Clément** : Vous dites cela avec beaucoup de douceur.
 
-**Keïta** : La douceur est mon arme, comme le silence était celle de votre père.
+**Keïta** : La douceur est mon arme, comme le silence était celle de ton père.
 
 **Clément** : Je ne sais pas si je dois y voir un compliment ou un avertissement.
 
@@ -60,7 +60,7 @@
 
 **Clément** : Je n'ai pas dit que je le garderais.
 
-**Aubry** : Vous n'avez pas dit non plus que vous le photographieriez.
+**Aubry** : Vous n'avez pas dit non plus que vous ne le photographieriez pas.
 
 **Clément** : Je préférerais ne pas en parler sur cette ligne, Directrice.
 
@@ -108,11 +108,13 @@
 
 **Veilleur** : Je n'ai rien vu, monsieur. Je suis venu pour le thé.
 
-*(Il sort. Dans le couloir, une porte se ferme doucement, à l'autre bout.)*
+*(Dans le couloir, une porte se ferme doucement, à l'autre bout.)*
 
 **Clément** : Vous n'êtes pas le seul à avoir entendu, je crois.
 
-**Veilleur** : Les chambres ont de petites oreilles, ici. Bonne nuit, monsieur.
+**Veilleur** : Les murs ont des oreilles, ici. Bonne nuit, monsieur.
+
+*(Il sort.)*
 
 *(Clément cache le cahier sous le matelas et dort d'un œil.)*
 
@@ -160,7 +162,7 @@
 
 *(Il entrouvre la pochette en toile. Elle se penche, sans toucher.)*
 
-**Awa** : Votre trait est de l'encre ferrogallique. Elle mord le papier, c'est pourquoi la rature est si profonde.
+**Awa** : Votre trait est à l'encre ferrogallique. Elle mord le papier, c'est pourquoi la rature est si profonde.
 
 **Clément** : Donc le texte du dessous n'a pas disparu.
 
@@ -180,7 +182,7 @@
 
 **Clément** : Je n'avais pas votre expérience.
 
-**Awa** : Il faut l'inclinaison du crayon à quarante-cinq degrés et un mouvement lent, toujours dans le même sens.
+**Awa** : Il faut incliner le crayon à quarante-cinq degrés et garder un mouvement lent, toujours dans le même sens.
 
 **Clément** : Le sens n'a pas d'importance ?
 
@@ -214,7 +216,7 @@
 
 **Clément** : Il les dictait ? Je croyais qu'il ne faisait que le garder.
 
-**Awa** : Il a gardé le cahier pour un ami, un ancien diplomate. Mais les premières pages, c'est la main de mon père.
+**Awa** : Il a gardé le cahier pour son ami Vernay, l'ancien diplomate. Mais les premières pages, c'est la main de mon père, avant que Vernay ne prenne la plume.
 
 **Clément** : Vous êtes sûre de ce que vous dites ?
 
@@ -334,7 +336,7 @@
 
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
-| 1 | la lumière rasante | B2 | 사선광 (표면과 거의 나란히 비추는 빛) | 장면 3·5 |
+| 1 | la lumière rasante | B2 | 사선광 (표면과 거의 나란히 비추는 빛) | 장면 5 |
 | 2 | un frottage | B2 | 프로타주 (연필로 문질러 요철을 드러내기) | 장면 3·6 |
 | 3 | rature / raturer | B2 | 삭제선 / 줄을 그어 지우다 | 장면 5·7 |
 | 4 | l'encre ferrogallique | C1 | 철 담즙 잉크 | 장면 5 |
@@ -344,7 +346,7 @@
 | 8 | avoir de la repartie | B2 | 말대꾸·응수에 능하다 | 장면 1 |
 | 9 | être redevable à qqn | C1 | ~에게 신세를 지다 | 장면 2 |
 | 10 | à crédit | B1 | 외상으로 | 장면 1 |
-| 11 | avoir des oreilles | B2 | (비유) 엿듣는 귀가 있다 | 장면 3 |
+| 11 | les murs ont des oreilles | B1 | 벽에도 귀가 있다 (엿듣는 사람이 있다) | 장면 3 |
 | 12 | garder la monnaie | A2 | 거스름돈은 가지다 | 장면 9 |
 | 13 | Si les circonstances s'y prêtent | C1 | 상황이 허락한다면 | 장면 9 |
 | 14 | garder la gorge humide | B2 | 목을 축이다 (농담조 조언) | 장면 10 |
@@ -357,39 +359,39 @@
 
 ### 장면 1. Un prêt d'une nuit — 케이타의 베란다, 해 질 녘
 
-**Keïta** : 사흘 저녁을 내리 읽으셨군요, 친애하는 클레망. 이 장부가 저보다 당신을 더 매혹하는 것 같습니다.
+**Keïta** : 사흘 저녁을 내리 읽었군, 친애하는 클레망. 이 장부가 나보다 자네를 더 매혹하는 것 같네.
 
 **Clément** : 모두를 매혹하지요, 케이타 씨. 본 적이 없다고 우기는 사람들부터요.
 
-**Keïta** : 아, 말재주가 있으시군요. 아버님도 자기가 옳다고 믿을 땐 그러셨지요.
+**Keïta** : 아, 말재주가 있군. 자네 아버지도 자기가 옳다고 믿을 땐 그랬지.
 
 **Clément** : 아버지는 비교해 볼 기회를 많이 남기지 않으셨습니다.
 
-**Keïta** : 아버지들이 그렇지요. 다 설명하기도 전에 떠납니다.
+**Keïta** : 아버지들이란 그런 법이지. 다 설명하기도 전에 떠나니까.
 
 **Clément** : 그렇다는 걸 느끼고 있습니다.
 
-**Keïta** : 들어 보세요. 저는 늙었고, 허리는 말썽이고, 이 정원 탁자 위에서 몸을 구부린 당신을 더는 보고 싶지 않습니다.
+**Keïta** : 들어 보게. 나는 늙었고 허리는 말썽이고, 이 정원 탁자 위에서 몸을 구부린 자네를 더는 보고 싶지 않네.
 
 **Clément** : 무엇을 제안하시는 겁니까?
 
-**Keïta** : 호텔로 가져가세요. 하룻밤만입니다. 내일 정오 전에 돌려주시면 됩니다.
+**Keïta** : 호텔로 가져가게. 하룻밤만이야. 내일 정오 전에 돌려주게.
 
 **Clément** : 뜻밖이군요. 사흘 전만 해도 어디 보관하시는지조차 말씀을 안 하셨는데요.
 
-**Keïta** : 제 나이에 사흘은 깁니다. 신뢰는 망고보다 빨리 익지요.
+**Keïta** : 내 나이에 사흘은 길다네. 신뢰는 망고보다 빨리 익지.
 
 **Clément** : 제가 잃어버리면요?
 
-**Keïta** : 잃어버리지 않을 겁니다. 당신처럼 읽는 사람은 읽은 것을 잃지 않아요.
+**Keïta** : 잃어버리지 않을 걸세. 자네처럼 읽는 사람은 읽은 것을 잃지 않아.
 
 **Clément** : 아주 부드럽게 말씀하시는군요.
 
-**Keïta** : 부드러움은 제 무기입니다. 아버님께는 침묵이 그랬듯이요.
+**Keïta** : 부드러움은 내 무기라네. 자네 아버지에게 침묵이 그랬듯이.
 
 **Clément** : 칭찬으로 받아야 할지 경고로 받아야 할지 모르겠군요.
 
-**Keïta** : 어느 쪽도 아닙니다. 그저 관찰이지요. 바마코에서는 환대란 외상으로 갚는 빚이라고들 합니다.
+**Keïta** : 어느 쪽도 아닐세. 그저 관찰이지. 바마코에서는 환대란 외상으로 갚는 빚이라고들 하네.
 
 ### 장면 2. La lampe de la chambre 214 — 호텔 방, 밤
 
@@ -401,7 +403,7 @@
 
 **Clément** : 제가 그걸 간직하겠다고는 말하지 않았습니다.
 
-**Aubry** : 사진을 찍겠다고도, 안 찍겠다고도 말하지 않았군요.
+**Aubry** : 사진을 찍지 않겠다고도 말하지 않았군요.
 
 **Clément** : 이 회선으로는 말씀드리지 않는 편이 좋겠습니다, 국장님.
 
@@ -449,11 +451,13 @@
 
 **Veilleur** : 저는 아무것도 못 봤습니다, 손님. 차 때문에 왔을 뿐이에요.
 
-*(그가 나간다. 복도 저편에서 문 하나가 조용히 닫힌다.)*
+*(복도 저편에서 문 하나가 조용히 닫힌다.)*
 
 **Clément** : 들은 사람이 당신만은 아닌 것 같군요.
 
-**Veilleur** : 이 호텔 방들엔 작은 귀가 있습니다. 안녕히 주무세요, 손님.
+**Veilleur** : 이곳 벽엔 귀가 달려 있지요. 안녕히 주무세요, 손님.
+
+*(그가 나간다.)*
 
 *(클레망은 장부를 매트리스 밑에 숨기고 선잠을 잔다.)*
 
@@ -537,7 +541,7 @@
 
 **Clément** : 대문자 L이군요. 그다음 작은 곡선은 a고요.
 
-**Awa** : 그리고 곧은 세로획 위쪽에 불룩한 부분이 있어요. 아마 p겠지요. 
+**Awa** : 그리고 곧은 세로획 위쪽에 불룩한 부분이 있어요. 아마 p겠지요.
 
 **Clément** : L, a, p. 뒤가 이어지나요?
 
@@ -551,17 +555,17 @@
 
 **Clément** : 케이타 양, 이해하지 않으셔도 되는 질문을 하겠습니다. 아버님께서는 이 이름을 알고 계셨을까요?
 
-**Awa** : 아버지는 이 장부의 모든 이름을 알고 계세요. 불러 주신 게 바로 아버지가니까요.
+**Awa** : 아버지는 이 장부의 모든 이름을 알고 계세요. 불러 주신 게 바로 아버지니까요.
 
 **Clément** : 불러 주셨다고요? 보관만 하는 줄 알았는데요.
 
-**Awa** : 외교관이던 친구 대신 장부를 보관해 왔죠. 하지만 앞쪽 몇 장은 아버지의 필적이에요.
+**Awa** : 친구인 전직 외교관 베르네를 대신해 장부를 보관해 왔죠. 하지만 앞쪽 몇 장은 베르네가 펜을 잡기 전이라 아버지의 필적이에요.
 
 **Clément** : 확실한가요?
 
 **Awa** : 하루 종일 필적을 읽는 사람이에요. 아버지의 d 고리는 천 개 중에서도 알아봐요.
 
-**Clément** : 앞쪽이 아버지의 필적이라면 줄을 그은 것도 아버지가겠군요.
+**Clément** : 앞쪽이 아버지의 필적이라면 줄을 그은 것도 아버지겠군요.
 
 **Awa** : 그렇게 말하진 않았어요. 아버지가 안 계신 자리에서 아버지를 탓하지는 않습니다.
 

@@ -16,7 +16,7 @@
 
 ### 장면 1. Chez le notaire — 브뤼셀 공증인 사무소
 
-**Le notaire** : Madame Hanin, monsieur Marchal, asseyez-vous je vous prie. J'ai le dossier ici.
+**Le notaire** : Madame Hanin, monsieur Marchal, asseyez-vous, je vous prie. J'ai le dossier ici.
 
 **Odile** : Merci, maître. Vous avez préparé le certificat comme prévu ?
 
@@ -278,11 +278,11 @@
 
 **Clément** : Des initiales de société, je pense. Je n'ai pas encore le nom complet.
 
-**Garnier** : On le trouvera. Aubry va aimer cette pièce. Elle déteste les pièces qui ne s'arrêtent pas.
+**Garnier** : On le trouvera. Aubry va aimer cette pièce. Elle adore les pièces qui s'emboîtent.
 
 **Clément** : Elle déteste aussi qu'on la dérange la nuit.
 
-**Garnier** : Elle m'a dit de t'appeler à toute heure pour cela précisément.
+**Garnier** : Elle m'a dit de décrocher à toute heure pour ce genre de pièce.
 
 **Clément** : Dis-lui que je remets le certificat à Inès demain matin, intact.
 
@@ -290,7 +290,7 @@
 
 ### 장면 10. L'avis d'Aubry — 브라스리 근처 공중전화, 밤 11시
 
-**Aubry** : Dites-moi votre mot, Laporte. Pas de nom.
+**Aubry** : Dites-moi votre mot. Rien d'autre.
 
 **Clément** : Pivoine, madame. Garnier vous a transmis les photographies ?
 
@@ -306,7 +306,7 @@
 
 **Clément** : Je ne crois pas encore. Mais elle sait qu'il y a une chose à ne pas savoir.
 
-**Aubry** : Demain, rendez le certificat sans une seule remarque. Regardez ses mains.
+**Aubry** : Demain, remettez le certificat à Inès sans une seule remarque. Quand Odile rentrera, regardez ses mains.
 
 **Clément** : Ses mains, pas son visage. C'est déjà prévu.
 
@@ -314,7 +314,7 @@
 
 **Clément** : Là où Odile me mènera. Je ne le prononcerai pas avant d'en avoir le droit.
 
-**Aubry** : Bien. Une page de rapport, pas plus. Bonne nuit, Laporte.
+**Aubry** : Bien. Une page de rapport, pas plus. Bonne nuit.
 
 ---
 
@@ -348,7 +348,7 @@
 
 **Le notaire** : 아냉 부인, 마르샬 씨, 앉으세요. 서류는 여기 있습니다.
 
-**Odile** : 감사합니다, 변호사님. 예정대로 증명서를 준비하셨나요?
+**Odile** : 감사합니다, 공증인님. 예정대로 증명서를 준비하셨나요?
 
 **Le notaire** : 네. 마리트 베스테르고르의 대형 작품 두 점, 오렐리아 홀딩 앞으로요.
 
@@ -372,7 +372,7 @@
 
 **Le notaire** : 세상은 후한 회사로 가득합니다. 형식이 잘 지켜지는 걸 좋아하죠.
 
-**Odile** : 감사합니다, 변호사님. 쥘리앵, 이 서류철은 당신 몫이에요.
+**Odile** : 감사합니다, 공증인님. 쥘리앵, 이 서류철은 당신 몫이에요.
 
 ### 장면 2. Un colis sans sceau — 공증인 사무소 앞
 
@@ -470,7 +470,7 @@
 
 **Madame Pirson** : 1단계, 정의 조항부터 읽어요. 대문자로 쓴 말은 정확한 뜻이 있어요.
 
-**Clément** : "수행자"나 "당사자들" 같은 말인가요?
+**Clément** : "용역 제공자"나 "당사자들" 같은 말인가요?
 
 **Madame Pirson** : 맞아요. 2단계, 목적. 계약이 실제로 뭘 위한 건가? 말하는 것이 아니라 하는 것을요.
 
@@ -506,7 +506,7 @@
 
 **Madame Pirson** : 작품 증명서에 부속서요? 이상하네요. 낮게 읽어 봐요.
 
-**Clément** : "수행자는 3조에 지정된 현장에서 국가 병력의 대체를 수행한다."
+**Clément** : "용역 제공자는 3조에 지정된 현장에서 국가 병력의 대체를 수행한다."
 
 **Madame Pirson** : 국가 병력 대체라, 군사 하청처럼 들리네요.
 
@@ -608,11 +608,11 @@
 
 **Clément** : 회사 이니셜 같아. 아직 전체 이름은 몰라.
 
-**Garnier** : 찾아낼 거야. 오브리 국장님이 이 조각을 좋아하시겠어. 끝나지 않는 조각을 싫어하시거든.
+**Garnier** : 찾아낼 거야. 오브리 국장님이 이 조각을 좋아하시겠어. 딱 맞아떨어지는 조각을 좋아하시니까.
 
 **Clément** : 밤에 방해받는 것도 싫어하시지.
 
-**Garnier** : 이런 일이면 언제든 네게 연락하라고 하셨어.
+**Garnier** : 이런 조각이면 언제든 전화를 받으라고 하셨어.
 
 **Clément** : 내일 아침 이네스에게 증명서를 온전한 채로 전달한다고 전해 줘.
 
@@ -620,7 +620,7 @@
 
 ### 장면 10. L'avis d'Aubry — 브라스리 근처 공중전화, 밤 11시
 
-**Aubry** : 암호를 말하세요, 라포르트. 이름은 말고요.
+**Aubry** : 암호를 말하세요. 그 외엔 말고요.
 
 **Clément** : 작약입니다, 국장님. 가르니에가 사진을 전달했습니까?
 
@@ -636,7 +636,7 @@
 
 **Clément** : 아직은 아니라고 봅니다. 하지만 알면 안 되는 무언가가 있다는 건 압니다.
 
-**Aubry** : 내일 한마디도 없이 증명서를 돌려주세요. 그녀의 손을 보세요.
+**Aubry** : 내일 한마디도 없이 이네스에게 증명서를 전달하세요. 오달이 돌아오면 그녀의 손을 보세요.
 
 **Clément** : 얼굴이 아니라 손요. 이미 그럴 계획입니다.
 
@@ -644,4 +644,4 @@
 
 **Clément** : 오달이 데려가는 곳에서요. 그럴 권리를 얻기 전엔 입에 올리지 않겠습니다.
 
-**Aubry** : 좋아요. 보고서는 한 쪽, 그 이상은 안 됩니다. 잘 자요, 라포르트.
+**Aubry** : 좋아요. 보고서는 한 쪽, 그 이상은 안 됩니다. 잘 자요.

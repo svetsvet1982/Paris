@@ -70,7 +70,7 @@
 
 **Le serveur** : Tout de suite, monsieur. Un chablis ?
 
-**Clément** : Parfait. Merci.
+**Clément** : Un chablis, très bien. Et une carafe d'eau, s'il vous plaît.
 
 ### 장면 3. Hélène — 같은 홀
 
@@ -194,7 +194,7 @@
 
 ### 장면 7. Le mot qui arrête une fourchette — 같은 식탁
 
-**Clément** : Un directeur dans un ministère africain. Je suis revenu hier de voyage.
+**Clément** : Un directeur dans un ministère africain. Je suis rentré hier de voyage.
 
 **Sophie** : Tu es bronzé, en effet. Tu étais où ?
 
@@ -204,7 +204,7 @@
 
 **Clément** : Les mines, oui. Les contrats miniers, surtout.
 
-**Sophie** : Un sujet technique. Moi, j'ai fait un dossier de ce genre il y a quelques années.
+**Sophie** : Un sujet technique. Moi, j'ai traité un dossier de ce genre il y a quelques années.
 
 *(Hélène, qui coupait sa terrine, s'immobilise. Le couteau reste en l'air une seconde.)*
 
@@ -276,7 +276,7 @@
 
 **Le serveur** : Voici la note : trente-cinq euros par personne, vin compris.
 
-**Hélène** : Je paie pour tous. C'est le ministère qui m'invite.
+**Hélène** : Je régale tout le monde. Le ministère a un budget de représentation.
 
 **Clément** : Non, Hélène. Je préfère payer ma part.
 
@@ -314,7 +314,7 @@
 
 **Hélène** : Je n'ai pas menti ce soir. J'ai seulement choisi mes silences.
 
-**Clément** : C'est ma phrase préférée. Je te la volerai.
+**Clément** : Elle est belle, cette phrase. Je te la volerai.
 
 **Hélène** : Fais attention à toi, Clément. Dans ce genre d'affaire, les amis sont des témoins.
 
@@ -409,7 +409,7 @@
 
 **Le serveur** : 바로 드리겠습니다. 샤블리로 하시겠어요?
 
-**Clément** : 좋아요. 감사합니다.
+**Clément** : 샤블리 좋아요. 물 한 병도 부탁합니다.
 
 ### 장면 3. Hélène — 같은 홀
 
@@ -615,7 +615,7 @@
 
 **Le serveur** : 계산서입니다. 와인 포함 1인당 35유로입니다.
 
-**Hélène** : 내가 다 낼게. 부처에서 접대비를 줘.
+**Hélène** : 내가 다 낼게. 부처에 접대 예산이 있거든.
 
 **Clément** : 아니, 엘렌. 내 몫은 내가 낼게.
 
@@ -653,7 +653,7 @@
 
 **Hélène** : 오늘은 거짓말 안 했어. 침묵을 골랐을 뿐이야.
 
-**Clément** : 내가 제일 좋아하는 문장이야. 훔쳐 갈게.
+**Clément** : 멋진 문장이네. 훔쳐 갈게.
 
 **Hélène** : 몸조심해, 클레망. 이런 사건에서 친구들은 증인이야.
 

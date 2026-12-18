@@ -8,7 +8,7 @@
 | 난이도 | A2~B1 |
 | 분량 | 대사 131턴 · 장면 9개 · 핵심 표현 14개 |
 
-> 일요일 아침 집을 치우던 클레망은 서류 더미에서 두 개의 자금 흐름을 다시 떠올린다. 월요일, 분석관 Camille Roux와 함께 반도체 대금과 우라늄 지불금을 추적해 둘이 같은 역외 계좌에 모인다는 사실을 확인한다. 연결의 근거와 한계를 구분해 Aubry에게 보고한다.
+> 일요일 아침 집을 치우던 클레망은 서류 더미에서 두 개의 자금 흐름을 다시 떠올린다. 월요일, 분석관 Camille Faure와 함께 반도체 대금과 우라늄 지불금을 추적해 둘이 같은 역외 계좌에 모인다는 사실을 확인한다. 연결의 근거와 한계를 구분해 Aubry에게 보고한다.
 
 ---
 
@@ -40,7 +40,7 @@
 
 **Voisine** : Vous voyagez beaucoup, je crois. Vous n'êtes jamais là.
 
-**Clément** : Pour le travail, oui. Je suis revenu d'Afrique la semaine dernière.
+**Clément** : Pour le travail, oui. Je suis rentré de voyage la semaine dernière.
 
 **Voisine** : Alors reposez-vous. Et jetez ces journaux, ça sent le papier vieux.
 
@@ -80,7 +80,7 @@
 
 **Camille** : Parce qu'on sait où tout se trouve ! À demain, Clément.
 
-**Clément** : À demain, Camille.
+**Clément** : À demain, Camille. Apportez de quoi noter, j'apporte les croissants.
 
 ### 장면 3. Lundi matin — DGSE 분석실, 아침 9시
 
@@ -244,7 +244,7 @@
 
 **Aubry** : Vous avez demandé à me voir avant dix-huit heures. J'ai dix minutes.
 
-**Clément** : Directrice, voici le tableau d'une analyse croisée avec Camille Roux.
+**Clément** : Directrice, voici le tableau d'une analyse croisée avec Camille Faure.
 
 **Aubry** : Résumez.
 
@@ -298,7 +298,7 @@
 
 **Bouquiniste** : Alors bon courage, monsieur. Revenez me dire si vous l'avez défait !
 
-**Clément** : Je n'y manquerai pas. Merci, bonne soirée à vous aussi.
+**Clément** : Je n'y manquerai pas. Merci, bonne soirée.
 
 ---
 
@@ -351,7 +351,7 @@
 
 **Voisine** : 여행을 많이 다니시는 것 같던데요. 늘 안 계시고요.
 
-**Clément** : 일 때문에요, 네. 지난주에 아프리카에서 돌아왔어요.
+**Clément** : 일 때문에요, 네. 지난주에 여행에서 돌아왔어요.
 
 **Voisine** : 그럼 쉬세요. 그리고 이 신문들은 버리세요, 오래된 종이 냄새가 나요.
 
@@ -391,7 +391,7 @@
 
 **Camille** : 어디에 뭐가 있는지 아니까요! 내일 봐요, 클레망.
 
-**Clément** : 내일 봐요, 카미유.
+**Clément** : 내일 봐요, 카미유. 메모할 거리를 챙겨 오세요, 크루아상은 제가 가져갈게요.
 
 ### 장면 3. Lundi matin — DGSE 분석실, 아침 9시
 
@@ -555,7 +555,7 @@
 
 **Aubry** : 열여덟 시 전에 보자고 했죠. 십 분 드리겠습니다.
 
-**Clément** : 국장님, 카미유 루와 한 교차 분석 표입니다.
+**Clément** : 국장님, 카미유 포르와 한 교차 분석 표입니다.
 
 **Aubry** : 요약하세요.
 
@@ -609,4 +609,4 @@
 
 **Bouquiniste** : 풀고 나면 와서 말해 주세요!
 
-**Clément** : 고맙습니다, 좋은 저녁 보내세요.
+**Clément** : 고맙습니다, 좋은 저녁 되세요.

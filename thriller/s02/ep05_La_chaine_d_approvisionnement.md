@@ -144,7 +144,7 @@
 
 ### 장면 5. Le contrôle de la réception — 입고장, 오후 1시 30분
 
-**Magasinier** : Bonjour, vous cherchez quelqu'un ? Je suis Karim, responsable du quai.
+**Karim** : Bonjour, vous cherchez quelqu'un ? Je suis Karim, responsable du quai.
 
 **Clément** : Bonjour. Je voudrais voir le registre des livraisons de masques.
 
@@ -178,15 +178,15 @@
 
 *(Un supermarché bondé. Des familles, des étudiants, des retraités. Clément prend un panier.)*
 
-**Caissière** : Bonsoir, vous avez la carte de fidélité ?
+**Employée** : Bonsoir, vous avez la carte de fidélité ?
 
 **Clément** : Non, désolé. Je suis de passage. Je veux juste prendre quelques fruits.
 
-**Caissière** : Les pommes de la région sont en promotion, deux euros le kilo.
+**Employée** : Les pommes de la région sont en promotion, deux euros le kilo.
 
 **Clément** : Merci, je vais en prendre. Le rayon fruits est par là ?
 
-**Caissière** : Au fond à droite. Après les légumes.
+**Employée** : Au fond à droite. Après les légumes.
 
 *(Il avance entre les rayons, vérifie les reflets des vitrines, laisse passer deux clients. Perrin n'est pas encore là.)*
 
@@ -286,7 +286,7 @@
 
 **Clément** : Quatre pièces, deux comptes. Une seule marchandise légère.
 
-*(Si le colis pesait presque rien, qu'est-ce qui a été livré ?)*
+*(Si le colis ne pesait presque rien, qu'est-ce qui a été livré ?)*
 
 *(Il écrit en dessous : « Marchandise ou information ? » Puis il barre les deux mots, par prudence.)*
 
@@ -337,7 +337,7 @@
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
 | 1 | un bon de commande / de livraison | B1 | 주문서 / 납품서 | 장면 2 |
-| 2 | le rapprochement à trois voies | B2 | 3자 대조 (주문·납품·청구 일치 확인) | 장면 2 |
+| 2 | le rapprochement à trois ou quatre voies | B2 | 3~4자 대조 (주문·납품·청구·지급 일치 확인) | 장면 2 |
 | 3 | concorder | B2 | 서로 일치하다 | 장면 2 |
 | 4 | un écart | B1 | 차이, 불일치 | 장면 2 |
 | 5 | se dérégler | B2 | 틀어지다, 이상해지다 | 장면 2 |
@@ -487,7 +487,7 @@
 
 ### 장면 5. Le contrôle de la réception — 입고장, 오후 1시 30분
 
-**Magasinier** : 안녕하세요, 누구 찾으세요? 저는 카림, 입고장 담당입니다.
+**Karim** : 안녕하세요, 누구 찾으세요? 저는 카림, 입고장 담당입니다.
 
 **Clément** : 안녕하세요. 마스크 납품 기록부를 보고 싶습니다.
 
@@ -521,15 +521,15 @@
 
 *(붐비는 슈퍼마켓. 가족, 학생, 은퇴자들. 클레망은 장바구니를 든다.)*
 
-**Caissière** : 안녕하세요, 적립 카드 있으세요?
+**Employée** : 안녕하세요, 적립 카드 있으세요?
 
 **Clément** : 아니요, 죄송합니다. 잠깐 들른 거라서요. 과일 몇 개만 사려고요.
 
-**Caissière** : 이 지역 사과가 할인 중이에요, 킬로에 2유로입니다.
+**Employée** : 이 지역 사과가 할인 중이에요, 킬로에 2유로입니다.
 
 **Clément** : 고맙습니다, 사겠습니다. 과일 코너가 저쪽인가요?
 
-**Caissière** : 안쪽 오른편이요. 채소 코너 다음입니다.
+**Employée** : 안쪽 오른편이요. 채소 코너 다음입니다.
 
 *(그는 진열대 사이를 걸으며 유리 반사를 살피고 손님 두 명을 먼저 보낸다. 페랭은 아직 오지 않았다.)*
 

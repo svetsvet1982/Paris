@@ -320,7 +320,7 @@
 
 ### 장면 10. Le message de Morisse — 클레망의 아파트 건물 앞, 저녁 7시
 
-*(Devant la porte de son immeuble, Clément trouve une carte postale glissée sous le paillasson.)*
+*(Devant la porte de son immeuble, Clément trouve une carte postale dans sa boîte aux lettres.)*
 
 **Voisine** : Bonsoir, monsieur Laporte. Vous avez reçu du courrier ?
 
@@ -348,7 +348,7 @@
 
 **Clément** : Merci, madame. À demain.
 
-*(Il monte l'escalier, la carte contre sa poitrine. Morisse a écrit cela hier, par prudence, ou il sait déjà. Demain, il lui parlera de vive voix.)*
+*(Il monte l'escalier, la carte contre sa poitrine. Morisse a écrit cela ce matin, par prudence, ou parce qu'il sait déjà. Demain, je lui parlerai de vive voix.)*
 
 ---
 
@@ -681,7 +681,7 @@
 
 ### 장면 10. Le message de Morisse — 클레망의 아파트 건물 앞, 저녁 7시
 
-*(아파트 현관 앞 발매트 밑에 엽서 한 장이 끼워져 있다.)*
+*(아파트 현관 앞, 클레망은 우편함에서 엽서 한 장을 발견한다.)*
 
 **Voisine** : 안녕하세요, 라포르트 씨. 우편물 받으셨나요?
 
@@ -709,4 +709,4 @@
 
 **Clément** : 고마워요, 부인. 내일 봬요.
 
-*(그는 엽서를 가슴에 대고 계단을 오른다. 모리스가 어제 신중하게 쓴 것이거나 이미 안 것이다. 내일 직접 이야기해야 한다.)*
+*(그는 엽서를 가슴에 대고 계단을 오른다. 모리스가 오늘 아침 신중해서 쓴 것이거나 이미 알고 있는 것이다. 내일 직접 이야기해야 한다.)*

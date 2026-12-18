@@ -88,7 +88,7 @@
 
 **Morisse** : Le poulet est trop cuit. Je te l'avais dit.
 
-**Clément** : Il a l'air parfait. Dorée, juteuse.
+**Clément** : Il a l'air parfait. Doré, juteux.
 
 **Morisse** : Tu mens avec politesse. C'est un progrès.
 
@@ -178,7 +178,7 @@
 
 ### 장면 6. Le faux nom — 식탁, 오후 두 시
 
-**Clément** : Il avait pris le nom d'un enfant mort. Vous l'ignoriez ?
+**Clément** : Il avait vécu sous le nom d'un mort. Vous l'ignoriez ?
 
 **Morisse** : Je ne l'ignorais pas. Je ne le savais pas. Il y a une différence.
 
@@ -236,7 +236,7 @@
 
 **Clément** : « À qui l'a-t-il remise ? » Vous n'avez pas demandé à qui il avait remis la copie.
 
-**Morisse** : Parce que je préfère te laisser la dire d'abord.
+**Morisse** : Parce que je préfère que tu me le dises d'abord.
 
 ### 장면 8. Le café du jardin — 정원, 오후 세 시
 
@@ -276,7 +276,7 @@
 
 **Morisse** : C'est exact. Et ensuite ?
 
-**Clément** : Que vous avez reconnu avoir recommandé Garnier il y a trente ans.
+**Clément** : Que vous avez reconnu avoir recommandé Garnier il y a plus de vingt-cinq ans.
 
 **Morisse** : C'est exact aussi. Rien d'autre ?
 
@@ -290,7 +290,7 @@
 
 **Clément** : Et si ce que j'écris vous nuit ?
 
-**Morisse** : Alors il aura fallu que ce soit vrai. Le vrai ne nuit qu'à ceux qui ont menti.
+**Morisse** : Alors c'est que c'est vrai. Le vrai ne nuit qu'à ceux qui ont menti.
 
 **Clément** : Vous êtes serein. Cela me trouble plus que tout le reste.
 
@@ -342,7 +342,7 @@
 | 4 | en avance de deux minutes | B1 | 이 분 일찍 | 장면 2 |
 | 5 | tu laisses entrer le froid | B1 | 찬 공기를 들이다 | 장면 2 |
 | 6 | éplucher | B1 | (채소) 껍질을 벗기다 | 장면 2 |
-| 7 | Je tranche | B2 | 썰다, 자르다 | 장면 3 |
+| 7 | Je tranche | B1 | 썰다, 자르다 | 장면 3 |
 | 8 | tire-bouchon | B1 | 코르크 따개 | 장면 3 |
 | 9 | à ta santé / à la vôtre | A2 | 건배 | 장면 3 |
 | 10 | parlez par énigmes | B2 | 수수께끼로 말하다 | 장면 4 |
@@ -401,7 +401,7 @@
 
 **Morisse** : 이 분 일찍 왔구나. 넌 늘 지나치게 시간을 잘 지켰지.
 
-**Clément** : 안녕하세요, 모리스. 야위셨네요.
+**Clément** : 안녕하세요, 모리스 선배님. 야위셨네요.
 
 **Morisse** : 의사가 해 준 서비스지. 어서 들어와, 찬바람이 들어온다.
 
@@ -417,7 +417,7 @@
 
 **Morisse** : 네 메시지 첫 마디에서 알았다. 넌 걱정할 때 더 짧게 쓰거든.
 
-**Clément** : 먼저 연락한 건 선생님이십니다.
+**Clément** : 먼저 연락한 건 선배님이십니다.
 
 **Morisse** : 맞아, 그리고 먼저 겁먹은 것도 나였지. 들어가자.
 
@@ -425,7 +425,7 @@
 
 **Morisse** : 더는 불리지 않는 것이. 늙은 경비견은 전화가 조용한 걸 잘 견디지 못한다.
 
-**Clément** : 선생님은 한 번도 경비견이었던 적이 없습니다.
+**Clément** : 선배님은 한 번도 경비견이었던 적이 없습니다.
 
 **Morisse** : 그럼 양치기 개지, 양을 낮은 목소리로 세는. 들어오라니까.
 
@@ -453,7 +453,7 @@
 
 **Morisse** : 건강을 위해, 얘야.
 
-**Clément** : 선생님 건강을 위해. 남은 것을 위해.
+**Clément** : 선배님 건강을 위해. 남은 것을 위해.
 
 **Morisse** : "남은 것"이라니, 무슨 뜻이냐?
 
@@ -469,7 +469,7 @@
 
 **Clément** : 이 사진들은 제대로 본 적이 없었네요. 다카르 시절 것도 있습니까?
 
-**Morisse** : 이거는 맞다, 옛 동료들과 찍은 거다. 뒤에 있는 사람 보이니?
+**Morisse** : 이건 그렇지, 옛 동료들과 찍은 거다. 뒤에 있는 사람 보이니?
 
 **Clément** : 젊은 남자네요, 마르고 머리가 헝클어졌고.
 
@@ -515,7 +515,7 @@
 
 **Morisse** : 짐작은 했다. 반만 놀랍구나.
 
-**Clément** : 놀라운 건 선생님이 전혀 놀라지 않으신다는 점입니다.
+**Clément** : 놀라운 건 선배님이 전혀 놀라지 않으신다는 점입니다.
 
 **Morisse** : 늙었으니까. 내 나이에 놀라움은 사치란다.
 
@@ -525,11 +525,11 @@
 
 ### 장면 6. Le faux nom — 식탁, 오후 두 시
 
-**Clément** : 죽은 아이의 이름을 가져왔습니다. 모르셨습니까?
+**Clément** : 그는 죽은 사람의 이름으로 살았습니다. 모르셨습니까?
 
 **Morisse** : 모르지 않았다고는 못 하지. 알지는 못했던 거다. 차이가 있다.
 
-**Clément** : 그 차이가 선생님께 유리하군요.
+**Clément** : 그 차이가 선배님께 유리하군요.
 
 **Morisse** : 유리하지. 동시에 나를 고발하기도 한다. 둘 다야.
 
@@ -545,11 +545,11 @@
 
 **Morisse** : 오브리는 그때 아직 오브리가 아니었다. 메모를 하던 젊은 여자였지.
 
-**Clément** : 왜 그분이 선생님께 원한을 품는지 이해되기 시작합니다.
+**Clément** : 왜 그분이 선배님께 원한을 품는지 이해되기 시작합니다.
 
 **Morisse** : 원한은 없다. 나를 대신했을 뿐이야. 그게 더 나쁘지.
 
-**Clément** : 선생님은 그분께 원한이 있으십니까?
+**Clément** : 선배님은 그분께 원한이 있으십니까?
 
 **Morisse** : 내 나이에는 오래 지속된 것들에 원한이 생기는 법이다.
 
@@ -561,11 +561,11 @@
 
 **Morisse** : 왜 내 이름이냐? 다른 곳이 아니라 왜 내 집에 왔지?
 
-**Clément** : 그를 추천하신 분이 선생님이시니까요. 뵈어야 했습니다.
+**Clément** : 그를 추천하신 분이 선배님이시니까요. 뵈어야 했습니다.
 
 **Morisse** : 그건 공식적인 이유지. 다른 이유는?
 
-**Clément** : 가르니에가 심문 중에 선생님 이름을 말했습니다.
+**Clément** : 가르니에가 심문 중에 선배님 이름을 말했습니다.
 
 **Morisse** : 어떤 의미로? 나를 반대해서, 아니면 나를 위해서?
 
@@ -577,13 +577,13 @@
 
 **Morisse** : 그럼 잘 봐라. 배고픈 노인 하나가 보일 거다.
 
-**Clément** : 선생님이 제가 기다리던 질문을 하지 않으셨다는 것도 보입니다.
+**Clément** : 선배님이 제가 기다리던 질문을 하지 않으셨다는 것도 보입니다.
 
 **Morisse** : 어떤 질문이요?
 
 **Clément** : "누구에게 넘겼느냐"입니다. 사본을 누구에게 넘겼는지 묻지 않으셨습니다.
 
-**Morisse** : 네가 먼저 말하게 하려는 거다.
+**Morisse** : 네가 먼저 말해 주길 바라서다.
 
 ### 장면 8. Le café du jardin — 정원, 오후 세 시
 
@@ -599,11 +599,11 @@
 
 **Morisse** : 사랑했던 사람만 배신하는 법이다. 나머지는 그냥 떠나지.
 
-**Clément** : 선생님의 문장이군요. 십 년 전에 제게 주신.
+**Clément** : 선배님의 문장이군요. 십 년 전에 제게 주신.
 
 **Morisse** : 기억나지 않았는데. 분실물처럼 돌려주는구나.
 
-**Clément** : 가르니에에게 들어맞습니다. 어쩌면 선생님께도 들어맞고요.
+**Clément** : 가르니에에게 들어맞습니다. 어쩌면 선배님께도 들어맞고요.
 
 **Morisse** : 나를 배신으로 고발하는 거냐?
 
@@ -623,7 +623,7 @@
 
 **Morisse** : 맞는 말이다. 그다음은?
 
-**Clément** : 삼십 년 전 가르니에를 추천했다고 인정하셨다는 것.
+**Clément** : 이십오 년도 더 전에 가르니에를 추천했다고 인정하셨다는 것.
 
 **Morisse** : 그것도 맞다. 다른 건?
 
@@ -635,9 +635,9 @@
 
 **Morisse** : 그렇게 부탁한 적 없다. 본 걸 써야지.
 
-**Clément** : 제가 쓴 것이 선생님께 해가 되면요?
+**Clément** : 제가 쓴 것이 선배님께 해가 되면요?
 
-**Morisse** : 그럼 그게 진실이어야 했던 거다. 진실은 거짓말한 사람에게만 해가 된다.
+**Morisse** : 그럼 사실이라는 거겠지. 진실은 거짓말한 사람에게만 해가 된다.
 
 **Clément** : 평온하시군요. 그게 무엇보다 저를 불안하게 합니다.
 

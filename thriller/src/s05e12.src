@@ -8,7 +8,7 @@
 @summary: 클레망과 모리스는 별관 지하 옛 기록 보관소에서 Tilleul의 인사 기록 원본을 본다. 퇴직 처리일(1996년)과 사망 처리일(1998년)이 다르고, 사망 메모의 용지와 로고는 훨씬 나중 것이다. 사망 서명의 필체를 알아본 모리스는 그것이 자기 후배의 글씨라고 말하고는 입을 다문다.
 
 ## 1. La clé du sous-sol — 별관 입구, 아침 아홉 시
-Le gardien: Bonjour. Vos badges, messieurs, et le bon de sortie du fonds ancien. || 안녕하세요. 두 분 배지와 옛 기록 보관소 출입증을 보여 주세요.
+Le gardien: Bonjour. Vos badges, messieurs, et le bon d'accès au fonds ancien. || 안녕하세요. 두 분 배지와 옛 기록 보관소 출입 허가서를 보여 주세요.
 Clément: Voici le mien. Monsieur Morisse est mon accompagnateur, il est retraité. || 제 배지입니다. 모리스 씨는 제 동행인이고 퇴직자입니다.
 Le gardien: Un retraité ? Je dois avoir une autorisation écrite. || 퇴직자요? 서면 허가가 있어야 합니다.
 Morisse: Elle est dans l'enveloppe. Signée de la Directrice elle-même. || 봉투 안에 있습니다. 국장 본인이 서명했어요.
@@ -95,7 +95,7 @@ Morisse: Moi, si. Regarde la barre du sept dans la date. Une petite fourche en b
 Clément: Oui, comme un petit crochet. || 네, 작은 갈고리 같네요.
 Morisse: Je connais cette écriture. Je l'ai corrigée pendant des années. || 이 필체는 알아. 몇 년이나 고쳐 줬으니까.
 Clément: Qui ? || 누구입니까?
-Morisse: Un jeune homme qui est entré à l'archive en quatre-vingt-quinze. Rémi Bastide. || 1995년에 기록실에 들어온 젊은이야. 레미 바스티드.
+Morisse: Un jeune homme qui est entré aux archives en quatre-vingt-quinze. Rémi Bastide. || 1995년에 기록실에 들어온 젊은이야. 레미 바스티드.
 Clément: Votre ancien subordonné. || 선배님의 예전 후배군요.
 Morisse: Plus qu'un subordonné. J'étais presque son parrain. || 후배 이상이었지. 거의 대부 같은 사이였네.
 Clément: Que devient-il aujourd'hui ? || 지금은 어떻게 지냅니까?
@@ -118,8 +118,8 @@ Clément: Vous voulez que j'arrête de poser des questions ? || 제가 질문을
 Morisse: Non. Pose-les. Mais accepte que je n'y réponde pas tous. || 아니, 하게. 하지만 내가 전부 답하지 않아도 받아들여 주게.
 Clément: Vous protégez quelqu'un ? || 누군가를 보호하고 계신가요?
 Morisse: Je me protège de ce que je pourrais découvrir. Ce n'est pas pareil. || 내가 알게 될지도 모르는 것에서 나를 보호하는 거야. 같은 일이 아니지.
-Clément: Je comprends. || 이해합니다.
-Morisse: Non, tu ne comprends pas encore. Mais tu comprendras, et ce jour-là, tu me pardonneras. || 아니, 아직은 몰라. 하지만 알게 될 거고, 그날 나를 용서하게 될 걸세.
+Clément: Vous protéger de quoi, exactement ? || 정확히 무엇으로부터요?
+Morisse: Tu ne comprends pas encore. Mais tu comprendras, et ce jour-là, tu me pardonneras. || 아직은 모르겠지. 하지만 알게 될 거고, 그날 나를 용서하게 될 걸세.
 
 ## 8. Les témoins — 지하 보관소, 오후 세 시 사십
 Clément: Je photographie chaque page recto verso, sous la même lumière. || 모든 장을 앞뒤로 같은 조명 아래서 촬영하겠습니다.
@@ -129,7 +129,7 @@ Morisse: Exactement, mais avec un témoin. Prends cette bandelette de papier. ||
 Clément: Comment fonctionne-t-elle ? || 어떻게 쓰는 거죠?
 Morisse: Tu la glisses entre la deuxième et la troisième pièce, avec un coin qui dépasse. || 두 번째와 세 번째 문서 사이에 끼우고 한쪽 모서리를 내밀어 두는 거야.
 Clément: Si quelqu'un ouvre le dossier... || 누가 서류철을 열면...
-Morisse: La bandelette tombera ou sera remise autrement. On saura qu'on est passé avant nous. || 띠가 떨어지거나 다르게 놓일 거야. 누가 우리보다 먼저 왔는지 알게 되지.
+Morisse: La bandelette tombera ou sera remise autrement. On saura que quelqu'un est passé avant nous. || 띠가 떨어지거나 다르게 놓일 거야. 누가 우리보다 먼저 왔는지 알게 되지.
 Clément: C'est ingénieux et très simple. || 기발하면서도 아주 간단하네요.
 Morisse: Les meilleures méthodes sont simples. Les mauvaises ont besoin de manuels. || 좋은 방법은 단순해. 나쁜 방법은 설명서가 필요하고.
 Clément: Je n'ai laissé aucune trace de mon passage ? || 제가 흔적을 남기진 않았을까요?
@@ -169,7 +169,7 @@ Hélène: Toujours. Dors un peu, Clément. || 늘 그렇지. 눈 좀 붙여, 클
 > Clément raccroche. Il repense à Morisse : « Tu me pardonneras. » Il ne sait pas encore de quoi. || 클레망은 전화를 끊는다. 모리스의 말이 떠오른다. "용서하게 될 걸세." 무엇을 용서할지는 아직 모른다.
 
 @expressions
-un bon de sortie | B1 | 출입증, 반출 허가서 | 장면 1
+un bon d'accès | B1 | 출입 허가서 | 장면 1
 valable une journée | B1 | 하루 동안 유효한 | 장면 1
 pour le décor | B2 | 장식으로, 겉치레로 | 장면 1
 la cote | C1 | 분류 번호 | 장면 2

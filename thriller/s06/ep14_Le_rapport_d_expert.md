@@ -164,7 +164,7 @@
 
 **Madame Rossignol** : Aussi. Un imitateur habile peut reproduire plusieurs de ces traits.
 
-**Clément** : Mais pas tous, et pas sur vingt-quatre signatures d'affilée.
+**Clément** : Mais pas tous, et pas sur treize signatures d'affilée.
 
 **Madame Rossignol** : Vous retenez bien. C'est même la limite la plus solide de mon avis.
 
@@ -180,7 +180,7 @@
 
 **Aubry** : Laporte, je suis dans mon bureau. Racontez-moi le rapport, mais en deux minutes.
 
-**Clément** : Les signatures des périodes deux et trois, les vingt-quatre, convergent avec l'écriture de Gérard Lemoine.
+**Clément** : Les signatures des périodes deux et trois, les treize, convergent avec l'écriture de Gérard Lemoine.
 
 **Aubry** : Donc c'est lui qui signait pour Wauters. Voilà une phrase, au moins.
 
@@ -296,7 +296,7 @@
 
 **Clément** : Probablement les deux, madame, mais pas en même temps.
 
-**Aubry** : Voici l'adresse que Bertin m'a transmise. Elle n'a pas bougé depuis dix ans.
+**Aubry** : Voici l'adresse tirée du fichier des retraités. Elle n'a pas bougé depuis dix ans.
 
 **Clément** : Une petite rue du treizième arrondissement. J'irai demain soir.
 
@@ -340,7 +340,7 @@
 | 2 | l'accusé de réception | B2 | 수령 확인서 | 장면 1 |
 | 3 | une enveloppe à bulles | B1 | 에어캡 봉투 | 장면 1 |
 | 4 | un bordereau | B2 | 송장, 명세서 | 장면 2 |
-| 5 | une chaîne de possession | C1 | 증거물 관리·보관 연쇄 | 장면 3 |
+| 5 | la provenance | B2 | 출처, 입수 경위 | 장면 3 |
 | 6 | convergences concordantes | C1 | 일치하는 수렴점들 | 장면 3 |
 | 7 | un résultat intermédiaire | B2 | 중간 결과 | 장면 3 |
 | 8 | d'affilée | B2 | 연이어, 연속으로 | 장면 5 |
@@ -511,7 +511,7 @@
 
 **Madame Rossignol** : 그렇죠. 노련한 모방자는 이런 특징 여러 개를 재현할 수 있습니다.
 
-**Clément** : 하지만 전부는 못 하고, 연속 스물네 개 서명에서 그러기는 어렵죠.
+**Clément** : 하지만 전부는 못 하고, 연속 열세 개 서명에서 그러기는 어렵죠.
 
 **Madame Rossignol** : 잘 기억하시네요. 제 소견의 가장 확실한 한계가 바로 그겁니다.
 
@@ -527,7 +527,7 @@
 
 **Aubry** : 라포르트, 사무실에 있습니다. 보고서를 이 분 안에 말해 보세요.
 
-**Clément** : 두 번째와 세 번째 시기의 서명 스물네 개가 제라르 르무안의 필체와 수렴합니다.
+**Clément** : 두 번째와 세 번째 시기의 서명 열세 개가 제라르 르무안의 필체와 수렴합니다.
 
 **Aubry** : 그러니까 그가 바우터스 대신 서명한 거로군요. 문장 하나는 얻었네요.
 
@@ -643,7 +643,7 @@
 
 **Clément** : 아마 둘 다일 겁니다, 국장님. 다만 동시에는 아니고요.
 
-**Aubry** : 베르탱이 전해 준 주소입니다. 십 년째 바뀌지 않았어요.
+**Aubry** : 퇴직자 명부에서 뽑은 주소입니다. 십 년째 바뀌지 않았어요.
 
 **Clément** : 13구의 작은 길이군요. 내일 저녁에 가겠습니다.
 

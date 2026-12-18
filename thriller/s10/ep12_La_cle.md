@@ -52,7 +52,7 @@
 
 **Nora** : J'ai comparé le communiqué officiel du ministère avec les rapports de Samir, ceux d'après le quatrième.
 
-**Clément** : Et ?
+**Clément** : Et alors ? Tu me fais peur.
 
 **Nora** : Trois détails apparaissent dans les deux textes. Le dépôt de Kel-Aman, les « camions bâchés bleus », et le nom d'un capitaine.
 
@@ -74,7 +74,7 @@
 
 **Clément** : Je la connais, oui. Je l'ai moi-même enseignée à Samir, il y a cinq ans.
 
-**Nora** : Alors il est possible que tu aies construit le piège dans lequel tu as accusé l'innocent.
+**Nora** : Alors il est possible que tu aies toi-même bâti le piège où tu as fait tomber un innocent.
 
 **Clément** : Possible. Je ne le saurai que s'il me le dit.
 
@@ -182,7 +182,7 @@
 
 **Clément** : « Samir, je me suis trompé sur toi. Je ne t'appelle pas pour me faire pardonner. »
 
-**Nora** : C'est à la fois honnête et habile. Je n'aime pas savoir que je l'ai pensé.
+**Nora** : C'est à la fois honnête et habile. Je me demande lequel des deux tu espères le plus.
 
 ### 장면 6. L'appel — 마당, 밤 9시
 
@@ -216,7 +216,7 @@
 
 **Clément** : Alors dis-moi où, et quand. J'y serai.
 
-**Samir** : Mombasa, le port, quai sept, ce soir même, vingt-deux heures. Seul.
+**Samir** : Mombasa, le port, quai sept, ce soir même, vingt-trois heures. Seul.
 
 ### 장면 7. Après l'appel — 마당, 밤 9시 20분
 
@@ -228,9 +228,9 @@
 
 **Clément** : Combien de temps de vol ?
 
-**Bastien** : Une heure quarante, plus le trajet jusqu'à l'aérodrome. Vous seriez au port vers vingt-trois heures trente.
+**Bastien** : Une heure quarante, plus le trajet jusqu'à l'aérodrome. Vous seriez au port vers minuit cinquante.
 
-**Clément** : Trop tard pour vingt-deux heures. Il m'attendra, ou non.
+**Clément** : Trop tard pour vingt-trois heures. Il m'attendra, ou non.
 
 **Nora** : Appelle-le. Prévins-le du retard.
 
@@ -248,7 +248,7 @@
 
 **Clément** : Demain matin, avant l'heure du deuxième point de contrôle. Je ne manquerai pas la douane.
 
-**Nora** : Tu as dit « seul » à Bastien, mais Samir a dit « seul » à toi. Respecte-le.
+**Nora** : Samir t'a dit « seul ». Bastien te dépose à l'aérodrome, pas plus loin. Respecte ça.
 
 ### 장면 8. Dans la voiture — 지부티 도로, 밤 9시 50분
 
@@ -314,9 +314,9 @@
 
 **Clément** : Merci. Savez-vous quelle est l'heure d'arrivée exacte ?
 
-**Pilote** : Vingt-trois heures vingt-cinq, si le vent reste favorable. Vous serez en avance.
+**Pilote** : Minuit trente, si le vent reste favorable. Vous aurez dix minutes d'avance.
 
-**Clément** : Alors Samir m'aura attendu une heure et demie. J'espère que c'est assez peu pour qu'il reste.
+**Clément** : Alors Samir m'aura attendu près de deux heures. J'espère qu'il aura la patience de rester.
 
 **Pilote** : Vous le connaissez bien, cet homme ?
 
@@ -346,7 +346,7 @@
 | 4 | hors champ | C1 | 화면 밖, 시야 밖 | 장면 3 |
 | 5 | faire irruption | C1 | 불쑥 들어오다 | 장면 6 |
 | 6 | c'est autre chose | B2 | 그건 별개의 문제다 | 장면 4 |
-| 7 | dire non, je comprendrai | B2 | 거절해도 이해하겠다(자유를 주는 말) | 장면 6 |
+| 7 | tu peux dire non, je comprendrai | B2 | 거절해도 이해하겠다(자유를 주는 말) | 장면 6 |
 | 8 | les mots qui ferment les portes | C1 | 문을 닫는 말들(비유) | 장면 5 |
 | 9 | laisser la liberté de refuser | C1 | 거절할 자유를 남기다 | 장면 5 |
 | 10 | se faire pardonner | B2 | 용서받다 | 장면 6 |
@@ -356,7 +356,7 @@
 | 14 | ressembler à un dossier | B2 | 자료다운 꼴을 갖추다 | 장면 1 |
 | 15 | fabriquer sa propre explication | C1 | 자기만의 설명을 만들어 내다 | 장면 8 |
 | 16 | je ne parle pas au téléphone | B2 | 나는 전화로는 말하지 않는다 | 장면 6 |
-| 17 | être en avance | A2 | 일찍 도착하다 | 장면 10 |
+| 17 | avoir dix minutes d'avance | B1 | 10분 일찍 도착하다 | 장면 10 |
 
 ---
 
@@ -400,7 +400,7 @@
 
 **Nora** : 정부 공식 성명을 사미르의 보고서, 네 번째 이후 것들과 대조했어.
 
-**Clément** : 그래서?
+**Clément** : 그래서? 겁나게 왜 그래.
 
 **Nora** : 두 문서에 공통으로 나오는 세부가 셋이야. 켈아만 창고, "푸른 덮개를 씌운 트럭", 그리고 어느 대위의 이름.
 
@@ -408,7 +408,7 @@
 
 **Nora** : 지적도에도 위성 사진에도 허가에도 흔적이 없어. 존재한 적이 없어.
 
-**Clément** : 그러니까 누군가 누군가의 지어낸 내용을 한 글자도 안 틀리고 가져다 썼다는 거군.
+**Clément** : 그러니까 누군가 지어낸 내용을 한 글자도 안 틀리고 가져다 썼다는 거군.
 
 **Nora** : 사미르가 만들어서 양쪽에 넘겼거나, 누가 억지로 만들게 했거나 둘 중 하나야.
 
@@ -420,9 +420,9 @@
 
 **Nora** : 방법을 아는 사람처럼 말하네.
 
-**Clément** : 아니, 알아. 5년 전에 내가 직접 사미르에게 가르쳤어.
+**Clément** : 맞아, 알아. 5년 전에 내가 직접 사미르에게 가르쳤어.
 
-**Nora** : 그럼 네가 만든 함정에 네가 죄 없는 사람을 빠뜨렸을 수도 있겠네.
+**Nora** : 그럼 네가 직접 만든 함정에 죄 없는 사람을 빠뜨렸을 수도 있겠네.
 
 **Clément** : 가능해. 그가 말해 줘야만 알 수 있어.
 
@@ -530,7 +530,7 @@
 
 **Clément** : "사미르, 내가 너에 대해 틀렸어. 용서받으려고 전화한 게 아니야."
 
-**Nora** : 정직하면서도 능숙하네. 그걸 내가 생각했다는 게 마음에 안 들지만.
+**Nora** : 정직하면서도 능숙하네. 둘 중 어느 쪽을 더 바라는 건지 궁금해.
 
 ### 장면 6. L'appel — 마당, 밤 9시
 
@@ -564,7 +564,7 @@
 
 **Clément** : 그럼 어디서 언제인지 말해. 갈게.
 
-**Samir** : 몸바사 항구, 7번 부두, 오늘 밤 22시. 혼자서.
+**Samir** : 몸바사 항구, 7번 부두, 오늘 밤 23시. 혼자서.
 
 ### 장면 7. Après l'appel — 마당, 밤 9시 20분
 
@@ -576,9 +576,9 @@
 
 **Clément** : 비행 시간은요?
 
-**Bastien** : 한 시간 사십 분, 비행장까지 이동 시간은 별도입니다. 항구에는 23시 30분경 도착합니다.
+**Bastien** : 한 시간 사십 분, 비행장까지 이동 시간은 별도입니다. 항구에는 0시 50분경 도착합니다.
 
-**Clément** : 22시에는 너무 늦네요. 그가 기다려 줄지 모르겠어요.
+**Clément** : 23시에는 너무 늦네요. 그가 기다려 줄지 모르겠어요.
 
 **Nora** : 전화해. 늦는다고 알려 줘.
 
@@ -596,7 +596,7 @@
 
 **Clément** : 내일 아침, 두 번째 점검 지점 전에. 세관 건은 놓치지 않을 거야.
 
-**Nora** : 바스티앵에게는 "혼자"라고 안 했지만 사미르는 너에게 "혼자"라고 했어. 지켜 줘.
+**Nora** : 사미르가 "혼자"라고 했어. 바스티앵은 비행장까지만 데려다주는 거야. 그건 지켜.
 
 ### 장면 8. Dans la voiture — 지부티 도로, 밤 9시 50분
 
@@ -662,9 +662,9 @@
 
 **Clément** : 감사합니다. 정확한 도착 시각을 아십니까?
 
-**Pilote** : 바람이 계속 순풍이면 23시 25분입니다. 예정보다 빠르죠.
+**Pilote** : 바람이 계속 순풍이면 0시 30분입니다. 10분 일찍 도착하죠.
 
-**Clément** : 그럼 사미르는 한 시간 반을 기다렸겠네요. 그가 남아 있을 만큼 짧길 바랍니다.
+**Clément** : 그럼 사미르는 두 시간 가까이 기다렸겠네요. 남아 있을 만큼 참을성이 있길 바랍니다.
 
 **Pilote** : 그 사람을 잘 아십니까?
 

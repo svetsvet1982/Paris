@@ -6,7 +6,7 @@
 | 첩보 기술 | 초대 응대 |
 | 일상 장면 | 만찬 준비 |
 | 난이도 | B1~B2 (격식 있는 초대·답신 표현) |
-| 분량 | 대사 130턴 · 장면 10개 · 핵심 표현 17개 |
+| 분량 | 대사 132턴 · 장면 10개 · 핵심 표현 17개 |
 
 > 오딜이 두꺼운 크림색 봉투를 건넨다. 보낸 사람은 Sablier의 대표. 토요일 저녁 사적 만찬에 쥘리앵 마르샬을 초대한다는 것이다. 응할지 말지, 응한다면 무엇을 알고 무엇을 모르는 척할지, 어떻게 빠져나올지를 클레망은 오브리, 가르니에와 함께 따져 본다. 그는 정중한 수락 답신을 직접 쓴다.
 
@@ -40,7 +40,7 @@
 
 **Clément** : « Monsieur Étienne Marchand prie Monsieur Julien Marchal de lui faire l'honneur de dîner chez lui, samedi à vingt heures. »
 
-*(Une carte imprimée, mais une dédicace à la main. Il tient à se montrer.)*
+*(Une carte imprimée, mais avec une dédicace à la main. Il tient à se montrer.)*
 
 **Odile** : Lisez la suite. Il y a une adresse, et une ligne manuscrite.
 
@@ -62,7 +62,7 @@
 
 **Odile** : La seconde réponse est plus juste, et plus prudente.
 
-**Clément** : Pourquoi m'invite-t-il, moi ? Je ne suis qu'un employé de trois mois.
+**Clément** : Pourquoi m'invite-t-il, moi ? Je ne suis qu'un employé de deux mois.
 
 **Odile** : Il a vu votre nom sur le dossier de la vente de jeudi. Il aime connaître ceux qui regardent.
 
@@ -74,7 +74,7 @@
 
 **Odile** : On ne refuse pas une invitation de monsieur Marchand. On la retarde, au plus.
 
-**Clément** : Je vous donnerai ma réponse avant midi. Merci de m'avoir prévenu.
+**Clément** : Je vous donnerai ma réponse aujourd'hui. Merci de m'avoir prévenu.
 
 ### 장면 3. Le café de l'angle — 카페, 오전 11시
 
@@ -110,11 +110,11 @@
 
 **Le serveur** : On répond toujours, monsieur. Ne serait-ce que pour dire non.
 
-**Clément** : Vous avez raison. Je répondrai avant midi.
+**Clément** : Vous avez raison. Je répondrai aujourd'hui.
 
-**Le serveur** : Autre chose avec votre café ? Un verre d'eau gazeuse ?
+**Le serveur** : Vous regardez cette carte comme si elle allait mordre.
 
-**Clément** : Non, merci. Je règle et je file.
+**Clément** : Les belles cartes mordent parfois. Je règle et je file.
 
 *(Une main qui m'est familière, et que je ne place pas. C'est agaçant.)*
 
@@ -132,7 +132,7 @@
 
 **Clément** : Oui. Il me reste à décider si j'accepte. Je demande une chose : que personne ne me suive samedi. Un suiveur se remarque.
 
-**Aubry** : Accordé. Nous resterons à distance, et nous ne bougerons pas. Posons les avantages. Vous entrez dans le premier cercle sans avoir forcé la porte.
+**Aubry** : Accordé. Nous resterons à distance, et nous ne bougerons pas. Pesons le pour et le contre. Les avantages d'abord : vous entrez dans le premier cercle sans avoir forcé la porte.
 
 **Garnier** : Et les inconvénients : il vous a déjà repéré, sans qu'on sache pourquoi.
 
@@ -216,7 +216,11 @@
 
 **Clément** : Je suis curieux. C'est moins grave.
 
-**Odile** : Pas dans cette maison. Ici, la curiosité est la forme la plus répandue d'ambition. Et n'apportez rien de ma part. Je ne veux pas qu'il croie que la galerie plaide votre cause.
+**Odile** : Pas dans cette maison. Ici, la curiosité est la forme la plus répandue d'ambition.
+
+**Clément** : Alors je suis en bonne compagnie.
+
+**Odile** : N'apportez rien de ma part. Je ne veux pas qu'il croie que la galerie plaide votre cause.
 
 **Clément** : Compris. Je serai là en mon propre nom, si l'on peut dire. Un conseil pour samedi, madame ? Vous connaissez ses goûts ?
 
@@ -228,9 +232,9 @@
 
 **Clément** : Je n'avais pas imaginé que la fortune se jugeait aux souliers.
 
-**Odile** : Ce n'est pas la fortune. C'est le soin. La fortune se voit à ce qu'on ne montre pas. Allez, filez préparer votre soirée. Demain, vous êtes libre à midi.
+**Odile** : Ce n'est pas la fortune. C'est le soin. La fortune se voit à ce qu'on ne montre pas. Allez, filez préparer votre soirée. Demain, prenez votre journée.
 
-### 장면 8. Chez le cordonnier — 구두 수선점, 이튿날 오전
+### 장면 8. Chez le cordonnier — 구두 수선점, 오후 6시 15분
 
 **Le cordonnier** : Bonjour, monsieur. Vous venez pour une réparation ?
 
@@ -244,27 +248,27 @@
 
 **Clément** : Combien de temps pour un travail soigné ?
 
-**Le cordonnier** : Le cuir est de bonne qualité, il a tenu. Vous marchez beaucoup ?
+**Le cordonnier** : Une nuit, pour que la cire prenne. Repassez demain à neuf heures.
+
+**Clément** : Entendu. Et pour le talon ? Il y a un petit trou, là.
+
+**Le cordonnier** : Je vois. Le cuir est de bonne qualité, il a tenu. Vous marchez beaucoup ?
 
 **Clément** : Beaucoup, oui. Un vieux défaut : je ne prends jamais le taxi quand je peux marcher.
 
-**Le cordonnier** : Deux heures. Repassez à quinze heures.
+**Le cordonnier** : Ça se voit à l'usure. Et quelqu'un a dû cacher quelque chose dans ce talon. Un billet, un papier...
 
-**Clément** : Et pour le talon ? Il y a un petit trou, là.
-
-**Le cordonnier** : Je vois. Quelqu'un a dû y glisser quelque chose. Un cachet, un papier...
-
-**Clément** : Je vous l'accorde, c'est une vieille habitude de métier. Je préfère la boucher.
+**Clément** : Une vieille habitude de gamin : je cachais mon argent de poche. Je préfère le boucher.
 
 **Le cordonnier** : Je vais le combler. Trente-cinq euros en tout, ça vous va ?
 
-**Clément** : Très bien. À quinze heures, donc.
+**Clément** : Très bien. À demain matin, donc.
 
-### 장면 9. Le vin et les fleurs — 와인 가게, 오후 4시
+### 장면 9. Le vin et les fleurs — 와인 가게, 오후 6시 50분
 
 **Le caviste** : Bonjour. Je peux vous aider ?
 
-**Clément** : Je cherche une bouteille à offrir à un hôte que je ne connais pas. Un homme de goût, d'après ce que j'ai compris.
+**Clément** : Je cherche une bouteille à offrir à un hôte que je ne connais pas. Un homme de goût qui vit seul, d'après ce que j'ai compris.
 
 **Le caviste** : Quel budget avez-vous en tête ?
 
@@ -302,7 +306,7 @@
 
 **Aubry** : Alors vous toussez deux fois, et vous demandez un verre d'eau.
 
-**Clément** : Deux toux, un verre d'eau. C'est enregistré.
+**Clément** : Deux petites toux, un verre d'eau. C'est enregistré.
 
 **Aubry** : Bien. Vous allez dîner avec un homme qui vous connaît mieux que vous ne le pensez.
 
@@ -314,7 +318,7 @@
 
 **Aubry** : Rien. Vous sourirez comme à un inconnu, et vous me le direz après.
 
-**Clément** : Alors gardez votre intuition pour moi. Bonne nuit.
+**Clément** : Alors gardez-la bien, j'en aurai peut-être besoin. Bonne nuit.
 
 **Aubry** : Bonne nuit, Clément. Dormez, si vous le pouvez.
 
@@ -374,7 +378,7 @@
 
 **Clément** : "에티엔 마르샹 씨가 쥘리앵 마르샬 씨를 토요일 저녁 8시에 자택 만찬에 초대하는 영광을 청합니다."
 
-*(인쇄된 카드지만 손으로 쓴 헌사가 있네요. 자신을 드러내고 싶은 거군요.)*
+*(인쇄된 카드지만 손으로 쓴 헌사가 붙어 있다. 자신을 드러내고 싶은 모양이다.)*
 
 **Odile** : 뒷부분도 읽어 보세요. 주소와 손으로 쓴 줄이 있을 거예요.
 
@@ -396,7 +400,7 @@
 
 **Odile** : 두 번째 답이 더 정확하고 더 신중하죠.
 
-**Clément** : 왜 저를 초대합니까? 저는 석 달 된 직원일 뿐인데요.
+**Clément** : 왜 저를 초대합니까? 저는 두 달 된 직원일 뿐인데요.
 
 **Odile** : 목요일 경매 서류에서 당신 이름을 봤을 거예요. 지켜보는 사람들을 알아 두기 좋아하죠.
 
@@ -408,7 +412,7 @@
 
 **Odile** : 마르샹 씨의 초대는 거절하지 않아요. 기껏해야 미룰 뿐이죠.
 
-**Clément** : 정오 전에 답을 드리겠습니다. 알려 주셔서 감사합니다.
+**Clément** : 오늘 중에 답을 드리겠습니다. 알려 주셔서 감사합니다.
 
 ### 장면 3. Le café de l'angle — 카페, 오전 11시
 
@@ -444,11 +448,11 @@
 
 **Le serveur** : 답은 늘 하는 법이죠, 손님. 아니라고 말하더라도요.
 
-**Clément** : 맞는 말씀입니다. 정오 전에 답하겠습니다.
+**Clément** : 맞는 말씀입니다. 오늘 중에 답하겠습니다.
 
-**Le serveur** : 커피에 곁들일 게 더 있으세요? 탄산수라도요?
+**Le serveur** : 그 카드를 물기라도 할 것처럼 보시네요.
 
-**Clément** : 아니요, 괜찮습니다. 계산하고 가겠습니다.
+**Clément** : 예쁜 카드는 가끔 뭅니다. 계산하고 가겠습니다.
 
 *(낯익은 필체인데 어디서 봤는지 짚이지 않아. 짜증 나는군.)*
 
@@ -466,7 +470,7 @@
 
 **Clément** : 네. 수락할지 결정만 남았습니다. 하나 부탁드립니다. 토요일에는 아무도 저를 미행하지 말아 주세요. 미행자는 눈에 띄니까요.
 
-**Aubry** : 승인합니다. 거리를 두고 움직이지 않겠어요. 장점부터 보죠. 문을 억지로 열지 않고 첫 번째 원 안으로 들어갑니다.
+**Aubry** : 승인합니다. 거리를 두고 움직이지 않겠어요. 장단점을 따져 봅시다. 장점부터: 문을 억지로 열지 않고 핵심 인맥 안으로 들어갑니다.
 
 **Garnier** : 그리고 단점은, 이유도 모른 채 이미 당신을 눈여겨봤다는 거고.
 
@@ -550,7 +554,11 @@
 
 **Clément** : 호기심이 있을 뿐이에요. 그건 덜 심각하죠.
 
-**Odile** : 이 집에서는 아니에요. 여기서 호기심은 가장 흔한 형태의 야심이니까요. 그리고 제 이름으로 아무것도 가져가지 마세요. 화랑이 당신 편을 든다고 생각하게 하고 싶지 않아요.
+**Odile** : 이 집에서는 아니에요. 여기서 호기심은 가장 흔한 형태의 야심이니까요.
+
+**Clément** : 그럼 좋은 동료들 틈에 있는 셈이군요.
+
+**Odile** : 제 이름으로는 아무것도 가져가지 마세요. 화랑이 당신 편을 든다고 생각하게 하고 싶지 않아요.
 
 **Clément** : 알겠습니다. 이 말이 맞다면, 제 이름으로 가는 거군요. 토요일을 위한 조언이 있나요, 대표님? 그분 취향을 아시나요?
 
@@ -562,9 +570,9 @@
 
 **Clément** : 부가 구두로 평가된다고는 생각하지 못했습니다.
 
-**Odile** : 부가 아니라 정성이에요. 부는 보여 주지 않는 것으로 드러나죠. 자, 가서 저녁을 준비하세요. 내일은 정오부터 자유예요.
+**Odile** : 부가 아니라 정성이에요. 부는 보여 주지 않는 것으로 드러나죠. 자, 가서 저녁 준비를 하세요. 내일은 하루 쉬세요.
 
-### 장면 8. Chez le cordonnier — 구두 수선점, 이튿날 오전
+### 장면 8. Chez le cordonnier — 구두 수선점, 오후 6시 15분
 
 **Le cordonnier** : 안녕하세요. 수선하러 오셨나요?
 
@@ -578,27 +586,27 @@
 
 **Clément** : 정성 들여 하면 얼마나 걸리나요?
 
-**Le cordonnier** : 가죽이 좋아서 버텼네요. 많이 걸으시나요?
+**Le cordonnier** : 밀랍이 굳으려면 하룻밤은 걸립니다. 내일 아침 9시에 다시 오세요.
+
+**Clément** : 알겠습니다. 굽은요? 여기 작은 구멍이 있는데요.
+
+**Le cordonnier** : 보이네요. 가죽이 좋아서 버텼어요. 많이 걸으시나요?
 
 **Clément** : 네, 많이요. 오래된 버릇이죠. 걸을 수 있으면 택시를 안 탑니다.
 
-**Le cordonnier** : 두 시간입니다. 오후 3시에 다시 오세요.
+**Le cordonnier** : 닳은 걸 보면 알죠. 그리고 이 굽에 누가 뭘 숨겼던 모양이네요. 지폐나 종이 같은 걸요.
 
-**Clément** : 굽은요? 여기에 작은 구멍이 있는데요.
-
-**Le cordonnier** : 보이네요. 누가 뭘 숨겼나 보군요. 알약이나 종이 같은 걸요.
-
-**Clément** : 맞아요, 직업상 오래된 습관이에요. 막아 버리고 싶습니다.
+**Clément** : 어릴 적 버릇이에요. 용돈을 숨겼거든요. 막아 버리고 싶습니다.
 
 **Le cordonnier** : 메우겠습니다. 전부 35유로, 괜찮으세요?
 
-**Clément** : 좋습니다. 그럼 3시에 뵙죠.
+**Clément** : 좋습니다. 그럼 내일 아침에 뵙죠.
 
-### 장면 9. Le vin et les fleurs — 와인 가게, 오후 4시
+### 장면 9. Le vin et les fleurs — 와인 가게, 오후 6시 50분
 
 **Le caviste** : 안녕하세요. 도와드릴까요?
 
-**Clément** : 모르는 초대자께 드릴 와인을 찾고 있어요. 취향이 높은 분이라고 들었습니다.
+**Clément** : 모르는 초대자께 드릴 와인을 찾고 있어요. 취향이 높고 혼자 사는 분이라고 들었습니다.
 
 **Le caviste** : 예산은 어느 정도 생각하세요?
 
@@ -636,7 +644,7 @@
 
 **Aubry** : 그럼 기침을 두 번 하고 물 한 잔을 청하세요.
 
-**Clément** : 기침 두 번, 물 한 잔. 기억했습니다.
+**Clément** : 짧은 기침 두 번, 물 한 잔. 기억했습니다.
 
 **Aubry** : 좋아요. 당신이 생각하는 것보다 당신을 더 잘 아는 사람과 식사하게 될 거예요.
 
@@ -648,7 +656,7 @@
 
 **Aubry** : 아무것도 하지 마세요. 모르는 사람에게 하듯 웃고, 끝난 뒤에 말해 주세요.
 
-**Clément** : 그럼 직감은 저를 위해 간직해 주세요. 안녕히 주무세요.
+**Clément** : 그럼 잘 간직해 두세요, 제가 필요할지도 모르니까요. 안녕히 주무세요.
 
 **Aubry** : 잘 자요, 클레망. 잘 수 있다면 자도록 해요.
 

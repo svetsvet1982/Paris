@@ -6,7 +6,7 @@
 | 첩보 기술 | 협상 관찰 |
 | 일상 장면 | 저녁 식사 |
 | 난이도 | B1 |
-| 분량 | 대사 137턴 · 장면 10개 · 핵심 표현 20개 |
+| 분량 | 대사 130턴 · 장면 10개 · 핵심 표현 20개 |
 
 > 마이가 덕분에 클레망은 오렐리스와 광업 위원회의 협상장에 말 없는 참관인으로 앉는다. 그는 좌석 배치, 메모하는 손, 침묵의 길이를 재며 누가 압박을 받는지 읽는다. 저녁 식사 뒤 호텔에서 누군가 그를 찾는 쪽지를 받는다.
 
@@ -16,13 +16,13 @@
 
 ### 장면 1. La règle du silence — 광업부 건물 입구, 오전 8시 반
 
-**Maïga** : Monsieur Duret, vous avez respiré, vous êtes prêt ?
+**Maïga** : Monsieur Duret, vous avez bien dormi ? Vous êtes prêt ?
 
 **Clément** : Prêt. Je vous écoute pour les consignes.
 
 **Maïga** : Un : vous êtes mon invité. Je vous présente comme un client qui observe.
 
-**Clément** : Deux ?
+**Clément** : Un client qui observe, soit. Qu'est-ce que je dois éviter ?
 
 **Maïga** : Deux : vous ne parlez pas. Pas un mot, pas une question, pas un commentaire.
 
@@ -30,7 +30,7 @@
 
 **Maïga** : Surtout si on vous le demande. Vous sourirez. Vous direz : « Je suis ici pour apprendre. »
 
-**Clément** : Très bien. Trois ?
+**Clément** : Très bien. Et pour ma façon de prendre des notes ?
 
 **Maïga** : Trois : vous prenez vos notes à la main, avec un stylo simple. Pas de tablette, pas de téléphone.
 
@@ -38,7 +38,7 @@
 
 **Maïga** : Les téléphones sont laissés à l'accueil, dans une boîte. Tout le monde le fait.
 
-**Clément** : Je dépose le mien avec la batterie en moins. C'est une vieille habitude.
+**Clément** : Je dépose le mien sans la batterie. C'est une vieille habitude.
 
 **Maïga** : Vous êtes un drôle d'acheteur de pompes, monsieur Duret.
 
@@ -48,21 +48,13 @@
 
 ### 장면 2. Le plan de la salle — 협상장, 오전 9시
 
-*(Une longue table ovale, douze chaises, un carafe d'eau, des verres retournés.)*
+*(Une longue table ovale, douze chaises, une carafe d'eau, des verres retournés. Les délégations n'ont pas encore commencé.)*
 
-**Clément** : Je prends place au fond, près de la fenêtre. Maïga s'assoit à ma droite.
-
-*(Il dessine le plan de la salle sans lever la tête : le ministère à gauche, cinq personnes avec la présidente ; Orelys à droite, trois personnes, un homme à lunettes à leur tête.)*
-
-**Le chef d'Orelys** : Madame la présidente, messieurs, bonjour. Merci de nous recevoir.
-
-**La présidente** : Soyez les bienvenus. Nous avons cinq points à l'ordre du jour.
-
-*(Il note que la présidente ne s'est pas levée pour saluer, alors que le chef d'Orelys s'est levé, et que trois stylos sont côté ministère contre un seul côté Orelys.)*
+*(Clément prend place au fond, près de la fenêtre, et dessine le plan de la salle sans lever la tête : le ministère à gauche, cinq personnes avec la présidente ; Orelys à droite, trois personnes, un homme à lunettes à leur tête.)*
 
 **Maïga** : À droite de la présidente, la juriste du comité. Elle parle peu, mais elle lit tout.
 
-**Clément** : Et l'homme au bout de la table ?
+**Clément** : Et l'homme au bout de la table ? Je demande à voix basse, comme convenu.
 
 **Maïga** : L'inspecteur des mines. Il prend des notes, comme vous.
 
@@ -72,13 +64,17 @@
 
 **Clément** : Rien d'important. Je note le nom des participants pour mon patron.
 
-**Maïga** : Vous êtes un élève sérieux.
+**Maïga** : Vous êtes un élève sérieux. Cinq points sont à l'ordre du jour, n'est-ce pas ?
 
-**Clément** : Je suis ici pour apprendre, comme vous me l'avez demandé de dire.
+**Clément** : Oui, et j'ai posé ma montre sur la table pour chronométrer les silences. C'est mon petit jeu.
 
-**Maïga** : Bien. À présent, regardez et ne dites rien.
+**Maïga** : Drôle de jeu. Ne vous faites pas remarquer. À présent, regardez et ne dites plus rien.
 
-**Clément** : Je commence à chronométrer les silences, avec le cadran de ma montre.
+**Le chef d'Orelys** : Madame la présidente, messieurs, bonjour. Merci de nous recevoir.
+
+**La présidente** : Soyez les bienvenus. Nous avons cinq points à l'ordre du jour.
+
+*(Clément note que la présidente ne s'est pas levée pour saluer, alors que le chef d'Orelys s'est levé, et qu'il y a trois stylos côté ministère contre un seul côté Orelys.)*
 
 ### 장면 3. Le premier prix — 협상장, 오전 9시 45분
 
@@ -86,13 +82,13 @@
 
 **Le chef d'Orelys** : Nous proposons deux pour cent de la valeur extraite, comme dans nos autres projets.
 
-*(Silence. La présidente regarde ses notes. Clément compte à voix basse dans sa tête.)*
+*(Silence. La présidente regarde ses notes. Clément compte dans sa tête : douze secondes, et personne ne parle côté ministère.)*
 
-**Clément** : Un, deux, trois... douze secondes. Personne ne parle côté ministère.
+**Maïga** : Regardez bien : elle laisse le vide s'installer, et c'est lui qui va le remplir.
 
 **Le chef d'Orelys** : Nous pouvons aussi envisager deux et demi, si le comité préfère.
 
-**Clément** : Il n'a pas attendu quinze secondes. Il a rempli le vide lui-même.
+*(Il n'a pas attendu quinze secondes : il a rempli le vide lui-même.)*
 
 **La présidente** : Deux et demi, c'est mieux. Mais la loi minière prévoit un minimum de cinq.
 
@@ -102,9 +98,7 @@
 
 **Le chef d'Orelys** : Quatre-vingts millions d'euros, sur cinq ans.
 
-*(Cette fois, c'est la délégation d'Orelys qui reste silencieuse, après avoir donné le chiffre.)*
-
-**Clément** : Quatre, cinq, six... sept secondes. Moins long. Elle parle, elle, la présidente.
+*(Cette fois, c'est la délégation d'Orelys qui reste silencieuse après avoir donné le chiffre : sept secondes, plus courtes, avant que la présidente ne parle.)*
 
 **La présidente** : Nous allons examiner ce montant. Nous vous répondrons à la reprise.
 
@@ -118,7 +112,7 @@
 
 **Un délégué** : Pardon, vous n'êtes pas dans la délégation d'Orelys, n'est-ce pas ?
 
-**Clément** : Non, je suis invité de monsieur Maïga. Je suis acheteur de matériel.
+**Clément** : Non, je suis l'invité de monsieur Maïga. Je suis acheteur de matériel.
 
 **Un délégué** : Ah, les pompes. Il faut en parler à la présidente, elle cherche de l'eau pour sa région.
 
@@ -138,11 +132,11 @@
 
 **Un délégué** : Je ne suis pas autorisé à en parler. Mais l'ambiance est fatiguée.
 
-**Clément** : Je comprends. Bon courage pour la suite.
+**Clément** : Je comprends. On dit que la fatigue fait signer, parfois. Bon courage pour la suite.
 
 **Un délégué** : Merci. Bonne fin de matinée.
 
-**Clément** : Voilà un détail utile : huit mois de négociation, des gens fatigués. La fatigue fait signer.
+*(Clément note dans sa tête : huit mois de négociation, des gens fatigués. Un détail utile.)*
 
 ### 장면 5. Le long silence — 협상장, 오전 11시
 
@@ -154,7 +148,7 @@
 
 *(Silence. Le chef d'Orelys regarde ses voisins, puis ses mains.)*
 
-*(Il compte : dix, quinze, vingt, vingt-cinq secondes. Le chef d'Orelys lit un papier qui ne dit rien, il est coincé.)*
+*(Il compte : dix, quinze, vingt, vingt-cinq secondes. Le chef d'Orelys lit un papier qui ne dit rien : il est coincé.)*
 
 *(À côté de lui, un collègue touche trois fois son stylo : un geste de nervosité.)*
 
@@ -166,13 +160,13 @@
 
 **La présidente** : Demain à neuf heures, ou nous passons à la proposition suivante.
 
-**Clément** : Elle a posé une échéance sans lever la voix. C'est ça, la force tranquille.
+**Maïga** : Elle a posé une échéance sans lever la voix : voilà la force tranquille. Plus le silence dure, plus celui qui parle perd du terrain.
 
-**Maïga** : Elle est forte, la présidente. Elle ne fait jamais de promesses.
+*(Clément écrit ces deux phrases dans son carnet, mot pour mot.)*
 
-**Clément** : Je note : plus le silence dure, plus la partie qui parle perd du terrain.
+**Clément** : Je croyais que le silence était la règle, monsieur Maïga.
 
-**Maïga** : Vous aussi, vous avez des silences très instructifs, monsieur Duret.
+**Maïga** : Entre nous, il est permis. Et vous aussi, vous avez des silences très instructifs, monsieur Duret.
 
 ### 장면 6. La clause spéciale — 협상장, 오전 11시 30분
 
@@ -186,9 +180,7 @@
 
 **La présidente** : Et qui définit une circonstance exceptionnelle ?
 
-*(Le chef d'Orelys ouvre la bouche, la referme. Sa voisine lui glisse une feuille.)*
-
-**Clément** : Quatorze secondes. Il n'a pas la réponse. Il attend un papier. Il n'a pas écrit cette clause.
+*(Le chef d'Orelys ouvre la bouche, la referme. Sa voisine lui glisse une feuille. Quatorze secondes : il n'a pas la réponse, il attend un papier. Ce n'est pas lui qui a écrit cette clause.)*
 
 **Le chef d'Orelys** : Ce sont des événements qui dépassent notre contrôle, comme une crise ou une catastrophe.
 
@@ -200,17 +192,15 @@
 
 *(Clément arrête de respirer une seconde. Il garde le même visage.)*
 
-**Clément** : Elle l'a déjà vue. Où ? Dans quel autre dossier ?
+*(Elle l'a déjà vue. Où ? Dans quel autre dossier ?)*
 
-**Maïga** : Je vous l'avais dit, monsieur Duret : cette clause voyage.
+**Maïga** : Vous voyez, monsieur Duret : cette clause voyage.
 
-**Clément** : Je ne suis pas sûr de comprendre ce que vous dites.
+**Clément** : Je ne vois pas de quoi vous parlez, monsieur Maïga.
 
 ### 장면 7. Le chuchotement — 협상장, 낮 12시
 
-*(Maïga se penche vers la présidente pour lui dire quelques mots à l'oreille.)*
-
-*(Maïga lui parle à voix basse. Elle écoute sans bouger, sans le regarder.)*
+*(Maïga se penche vers la présidente et lui parle à voix basse. Elle écoute sans bouger, sans le regarder.)*
 
 *(Quelques minutes plus tard, Maïga se penche vers le chef d'Orelys, avec le même sourire.)*
 
@@ -260,7 +250,7 @@
 
 **Clément** : Lequel ?
 
-**Maïga** : Elle est fatiguée, et l'Orelys le sait. Huit mois, ça use.
+**Maïga** : Elle est fatiguée, et Orelys le sait. Huit mois, ça use.
 
 **Clément** : Un délégué m'a dit la même chose près du distributeur d'eau.
 
@@ -296,6 +286,8 @@
 
 **Clément** : Merci. À propos, vous avez un téléphone fixe pour que je rappelle ma secrétaire ?
 
+**La serveuse** : Oui, à la réception, monsieur. Demandez une ligne extérieure, ils vous la passeront dans votre chambre.
+
 ### 장면 10. Le registre des silences — 호텔 방, 밤 10시 (전화)
 
 *(Clément a noté les silences de la journée dans un petit tableau : 12, 7, 25 et 14 secondes.)*
@@ -320,9 +312,9 @@
 
 **Clément** : Peut-être, mais à approcher avec soin.
 
-**Garnier** : Tu as l'air préoccupé. Autre chose ?
+**Garnier** : Tu as l'air préoccupé. Il y a autre chose ?
 
-*(On glisse une enveloppe sous la porte. Clément attend, puis la ramasse.)*
+*(On glisse une carte sous la porte. Clément attend, puis la ramasse.)*
 
 **Clément** : On vient de glisser une carte sous ma porte. Pas de nom.
 
@@ -358,7 +350,7 @@
 | 10 | La fatigue fait signer | B2 | 피로가 서명하게 만든다 | 장면 4 |
 | 11 | poser une échéance | B2 | 마감을 정하다 | 장면 5 |
 | 12 | la force tranquille | B2 | 조용한 힘 | 장면 5 |
-| 13 | Plus le silence dure, plus on perd du terrain | B2 | 침묵이 길수록 밀린다 | 장면 5 |
+| 13 | Plus le silence dure, plus celui qui parle perd du terrain | B2 | 침묵이 길수록 말하는 쪽이 밀린다 | 장면 5 |
 | 14 | une circonstance exceptionnelle | B2 | 예외적 상황 | 장면 6 |
 | 15 | passer sous les yeux | B2 | 눈앞을 지나가다 (본 적이 있다) | 장면 6 |
 | 16 | suspendre la séance | B2 | 휴정하다 | 장면 7 |
@@ -373,13 +365,13 @@
 
 ### 장면 1. La règle du silence — 광업부 건물 입구, 오전 8시 반
 
-**Maïga** : 뒤레 씨, 숨 좀 쉬셨어요? 준비되셨습니까?
+**Maïga** : 뒤레 씨, 잘 주무셨습니까? 준비되셨나요?
 
 **Clément** : 준비됐습니다. 지침을 듣겠습니다.
 
 **Maïga** : 하나, 당신은 제 손님입니다. 관찰하는 고객으로 소개합니다.
 
-**Clément** : 둘은요?
+**Clément** : 관찰하는 고객이라, 좋습니다. 무엇을 피해야 합니까?
 
 **Maïga** : 둘, 말하지 않습니다. 한마디도, 질문도, 논평도 안 됩니다.
 
@@ -387,7 +379,7 @@
 
 **Maïga** : 특히 그럴 때요. 미소 지으세요. "배우러 왔습니다"라고 하세요.
 
-**Clément** : 좋습니다. 셋은요?
+**Clément** : 좋습니다. 메모하는 방식은요?
 
 **Maïga** : 셋, 메모는 손으로 합니다. 평범한 펜으로요. 태블릿도 휴대전화도 안 됩니다.
 
@@ -395,7 +387,7 @@
 
 **Maïga** : 휴대전화는 접수처의 상자에 맡깁니다. 모두 그렇게 해요.
 
-**Clément** : 배터리를 뺀 채 맡기겠습니다. 오래된 습관이라서요.
+**Clément** : 배터리를 뺀 채로 맡기겠습니다. 오래된 습관이라서요.
 
 **Maïga** : 참 이상한 펌프 구매자시군요, 뒤레 씨.
 
@@ -405,21 +397,13 @@
 
 ### 장면 2. Le plan de la salle — 협상장, 오전 9시
 
-*(긴 타원형 탁자에 의자 열두 개, 물병 하나, 엎어 둔 잔들이 놓여 있다.)*
+*(긴 타원형 탁자에 의자 열두 개, 물병 하나, 엎어 둔 잔들이 놓여 있다. 대표단은 아직 시작하지 않았다.)*
 
-**Clément** : 안쪽 창가에 앉는다. 마이가는 내 오른쪽에 앉는다.
-
-*(그는 고개를 들지 않은 채 배치도를 그린다. 왼쪽은 위원장을 포함한 부처 다섯 명, 오른쪽은 안경 쓴 남자가 이끄는 오렐리스 세 명이다.)*
-
-**Le chef d'Orelys** : 위원장님, 여러분, 안녕하십니까. 맞아 주셔서 감사합니다.
-
-**La présidente** : 환영합니다. 의제는 다섯 가지입니다.
-
-*(그는 위원장이 인사하려 일어나지 않았고 오렐리스 대표만 일어났다는 점, 펜이 부처 쪽 셋, 오렐리스 쪽 하나라는 점을 적는다.)*
+*(클레망은 안쪽 창가에 앉아 고개를 들지 않은 채 배치도를 그린다. 왼쪽은 위원장을 포함한 부처 다섯 명, 오른쪽은 안경 쓴 남자가 이끄는 오렐리스 세 명이다.)*
 
 **Maïga** : 위원장 오른쪽은 위원회 법무 담당입니다. 말은 적지만 다 읽죠.
 
-**Clément** : 탁자 끝의 남자는요?
+**Clément** : 탁자 끝의 남자는요? 약속대로 작은 소리로 묻습니다.
 
 **Maïga** : 광업 감독관입니다. 당신처럼 메모를 하죠.
 
@@ -429,13 +413,17 @@
 
 **Clément** : 중요한 건 아닙니다. 사장님께 보고할 참석자 이름이에요.
 
-**Maïga** : 성실한 학생이시군요.
+**Maïga** : 성실한 학생이시군요. 의제는 다섯 가지죠?
 
-**Clément** : 말씀하신 대로 배우러 왔습니다.
+**Clément** : 네, 그리고 침묵을 재려고 시계를 탁자에 올려 뒀습니다. 제 작은 놀이예요.
 
-**Maïga** : 좋아요. 이제 보기만 하고 말은 하지 마세요.
+**Maïga** : 이상한 놀이군요. 눈에 띄지 마세요. 이제 보기만 하고 말은 하지 마세요.
 
-**Clément** : 손목시계 초침으로 침묵을 재기 시작한다.
+**Le chef d'Orelys** : 위원장님, 여러분, 안녕하십니까. 맞아 주셔서 감사합니다.
+
+**La présidente** : 환영합니다. 의제는 다섯 가지입니다.
+
+*(클레망은 위원장이 인사하려 일어나지 않았고 오렐리스 대표만 일어났다는 점, 펜이 부처 쪽 셋, 오렐리스 쪽 하나라는 점을 적는다.)*
 
 ### 장면 3. Le premier prix — 협상장, 오전 9시 45분
 
@@ -443,13 +431,13 @@
 
 **Le chef d'Orelys** : 채굴 가치의 2퍼센트를 제안합니다. 다른 사업과 같은 조건입니다.
 
-*(침묵. 위원장은 메모를 본다. 클레망은 머릿속으로 센다.)*
+*(침묵. 위원장은 메모를 본다. 클레망은 머릿속으로 센다. 12초, 부처 쪽에서는 아무도 말하지 않는다.)*
 
-**Clément** : 하나, 둘, 셋... 12초. 부처 쪽에서는 아무도 말하지 않는다.
+**Maïga** : 잘 보세요. 그녀는 빈틈이 자리 잡게 두고, 그걸 메우는 건 저쪽입니다.
 
 **Le chef d'Orelys** : 위원회가 원하시면 2.5퍼센트도 고려할 수 있습니다.
 
-**Clément** : 그는 15초를 기다리지 못했다. 빈틈을 스스로 메웠다.
+*(그는 15초를 기다리지 못하고 빈틈을 스스로 메웠다.)*
 
 **La présidente** : 2.5가 낫네요. 하지만 광업법은 최소 5를 규정합니다.
 
@@ -459,9 +447,7 @@
 
 **Le chef d'Orelys** : 5년간 8천만 유로입니다.
 
-*(이번에는 금액을 말한 뒤 오렐리스 대표단이 침묵한다.)*
-
-**Clément** : 넷, 다섯, 여섯... 7초. 더 짧다. 이번엔 위원장이 말한다.
+*(이번에는 금액을 말한 뒤 오렐리스 대표단이 침묵한다. 7초, 더 짧다. 이윽고 위원장이 입을 연다.)*
 
 **La présidente** : 그 금액은 검토하겠습니다. 재개 때 답하죠.
 
@@ -495,11 +481,11 @@
 
 **Un délégué** : 말씀드릴 권한이 없습니다. 다만 분위기가 지쳐 있어요.
 
-**Clément** : 이해합니다. 남은 회의 잘 되길 바랍니다.
+**Clément** : 이해합니다. 피로가 서명하게 만들 때도 있다고들 하죠. 남은 회의 잘 되길 바랍니다.
 
 **Un délégué** : 고맙습니다. 즐거운 오전 보내세요.
 
-**Clément** : 쓸모 있는 정보다. 8개월간의 협상, 지친 사람들. 피로는 서명하게 만든다.
+*(클레망은 머릿속에 적어 둔다. 8개월간의 협상, 지친 사람들. 쓸모 있는 정보다.)*
 
 ### 장면 5. Le long silence — 협상장, 오전 11시
 
@@ -511,7 +497,7 @@
 
 *(침묵. 오렐리스 대표는 옆 사람들을 보고 이어서 자기 손을 본다.)*
 
-*(그는 센다. 10초, 15초, 20초, 25초. 오렐리스 대표는 아무 내용 없는 종이를 읽고 있고 궁지에 몰렸다.)*
+*(그는 센다. 10초, 15초, 20초, 25초. 오렐리스 대표는 아무 내용 없는 종이를 읽고 있다. 궁지에 몰린 것이다.)*
 
 *(그 옆 동료는 펜을 세 번 만진다. 초조한 몸짓이다.)*
 
@@ -523,13 +509,13 @@
 
 **La présidente** : 내일 아침 9시까지입니다. 아니면 다음 제안으로 넘어갑니다.
 
-**Clément** : 목소리를 높이지 않고 마감을 정했다. 조용한 힘이란 이런 것이다.
+**Maïga** : 목소리를 높이지 않고 마감을 정했죠. 이게 조용한 힘입니다. 침묵이 길어질수록 말하는 쪽이 밀립니다.
 
-**Maïga** : 위원장은 강합니다. 약속은 절대 하지 않죠.
+*(클레망은 이 두 문장을 수첩에 그대로 적는다.)*
 
-**Clément** : 적는다. 침묵이 길어질수록 말을 하는 쪽이 밀린다.
+**Clément** : 침묵이 규칙인 줄 알았는데요, 마이가 씨.
 
-**Maïga** : 당신의 침묵도 아주 교훈적이에요, 뒤레 씨.
+**Maïga** : 우리끼리는 허용됩니다. 그리고 당신의 침묵도 아주 교훈적이에요, 뒤레 씨.
 
 ### 장면 6. La clause spéciale — 협상장, 오전 11시 30분
 
@@ -543,9 +529,7 @@
 
 **La présidente** : 예외적 상황은 누가 정의합니까?
 
-*(오렐리스 대표는 입을 열었다 닫는다. 옆 사람이 종이를 밀어 준다.)*
-
-**Clément** : 14초. 그는 답을 모른다. 종이를 기다린다. 이 조항을 쓴 건 그가 아니다.
+*(오렐리스 대표는 입을 열었다 닫는다. 옆 사람이 종이를 밀어 준다. 14초. 그는 답을 모르고 종이를 기다린다. 이 조항을 쓴 건 그가 아니다.)*
 
 **Le chef d'Orelys** : 위기나 재난처럼 우리 통제를 넘어서는 사건입니다.
 
@@ -557,17 +541,15 @@
 
 *(클레망은 1초간 숨을 멈추지만 표정은 그대로 유지한다.)*
 
-**Clément** : 전에 본 적이 있다고. 어디서? 어느 다른 서류에서?
+*(그녀는 전에 본 적이 있다. 어디서? 어느 다른 서류에서?)*
 
-**Maïga** : 말씀드렸죠, 뒤레 씨. 그 조항은 여행을 다닙니다.
+**Maïga** : 보시죠, 뒤레 씨. 그 조항은 여행을 다닙니다.
 
-**Clément** : 무슨 말씀인지 잘 모르겠습니다.
+**Clément** : 무슨 말씀인지 모르겠습니다, 마이가 씨.
 
 ### 장면 7. Le chuchotement — 협상장, 낮 12시
 
-*(마이가가 위원장에게 몸을 숙여 귓가에 몇 마디를 한다.)*
-
-*(마이가가 낮은 목소리로 말한다. 위원장은 움직이지도 쳐다보지도 않고 듣는다.)*
+*(마이가가 위원장에게 몸을 숙여 낮은 목소리로 말한다. 위원장은 움직이지도 쳐다보지도 않고 듣는다.)*
 
 *(몇 분 뒤 마이가는 같은 미소로 오렐리스 대표 쪽으로 몸을 숙인다.)*
 
@@ -653,6 +635,8 @@
 
 **Clément** : 고마워요. 그런데 비서에게 다시 전화할 일반 전화가 있나요?
 
+**La serveuse** : 네, 프런트에 있어요. 외선을 요청하시면 객실로 연결해 드립니다.
+
 ### 장면 10. Le registre des silences — 호텔 방, 밤 10시 (전화)
 
 *(클레망은 하루의 침묵을 작은 표에 적어 두었다. 12초, 7초, 25초, 14초.)*
@@ -677,15 +661,15 @@
 
 **Clément** : 어쩌면. 하지만 조심스럽게 다가가야 해.
 
-**Garnier** : 걱정스러운 목소리네. 다른 일 있어?
+**Garnier** : 걱정스러운 목소리네. 또 무슨 일 있어?
 
-*(문 밑으로 봉투가 밀려 들어온다. 클레망은 기다렸다가 주워 든다.)*
+*(문 밑으로 카드가 밀려 들어온다. 클레망은 기다렸다가 주워 든다.)*
 
 **Clément** : 방금 문 밑으로 카드가 들어왔어. 이름은 없어.
 
 **Garnier** : 뭐라고 쓰여 있는데?
 
-**Clément** : "내일 11시 커피 한잔, 르 구르메, 타포아 거리." 뒷면에 "컨설팅"이라고 손으로 썼어.
+**Clément** : "내일 11시 커피 한잔, 르 구르메, 타포아 거리." 뒷면에 "컨설팅"이라고 쓰여 있어.
 
 **Garnier** : 누군가 이미 네가 뭘 보는지 아는군. 혼자 가지 마.
 

@@ -52,7 +52,7 @@
 
 **Garnier** : Et le B, c'est le livre de caisse du service financier de l'État.
 
-**Clément** : Deux écritures, un seul événement. Je ne compare pas les totaux, je compare les lignes, une par une.
+**Clément** : Deux écritures, un seul événement. Je les pose côte à côte : je ne compare pas les totaux, je compare les lignes, une par une.
 
 **Garnier** : Commence par le trois avril. Dans le A, c'est quoi ?
 
@@ -92,7 +92,7 @@
 
 **Garnier** : Et dans le B, il y a un petit crochet. Un tremblement ?
 
-**Clément** : Exactement. Et la pression : A appuie sur la boucle, B sur la sortie du trait.
+**Clément** : Exactement. Et la pression du trait : A appuie sur la boucle, B sur la sortie du trait.
 
 **Garnier** : Donc le même nom, mais pas la même main.
 
@@ -130,7 +130,7 @@
 
 **Garnier** : Effacées ou jamais écrites ?
 
-**Clément** : Effacées. Au gras de la gomme, on voit le papier plus clair.
+**Clément** : Effacées. À la trace de gomme, on voit le papier plus clair.
 
 **Garnier** : Tu es fort. Moi, je n'aurais rien vu.
 
@@ -262,7 +262,7 @@
 
 **Garnier** : Dis, tu as noté mes madeleines dans ta comptabilité ? Trois paquets, deux euros pièce.
 
-**Clément** : Évidemment. Six euros, à mon crédit. Bonne nuit.
+**Clément** : Évidemment. Six euros, dans la colonne « offerts ». Bonne nuit.
 
 ### 장면 10. La liste du personnel — 인사 기록 보관실, 다음 날 아침 9시
 
@@ -345,7 +345,7 @@
 
 **Garnier** : 1유로 동전 있어? 자판기가 주는 족족 삼켜 버려.
 
-**Clément** : 자. 커피 마셔, 비스킷도 원하면 사고.
+**Clément** : 자. 커피 마셔, 비스킷도 원하면 먹고.
 
 **Garnier** : 고마워. 공용 과자 상자는 비었어, 월요일부터 아무도 안 채웠거든.
 
@@ -379,7 +379,7 @@
 
 **Garnier** : 그럼 B는 국가 재정 부서의 출납 장부네.
 
-**Clément** : 기록은 둘이고 사건은 하나야. 합계가 아니라 줄을 하나씩 비교해.
+**Clément** : 기록은 둘이고 사건은 하나야. 나란히 놓고 합계가 아니라 줄을 하나씩 비교해.
 
 **Garnier** : 4월 3일부터 해 봐. A에는 뭐라고 돼 있어?
 
@@ -457,7 +457,7 @@
 
 **Garnier** : 지워진 거야, 처음부터 안 쓴 거야?
 
-**Clément** : 지워졌어. 지우개 가루 자국 때문에 종이가 더 밝게 보여.
+**Clément** : 지워졌어. 지우개 자국 때문에 종이가 더 밝게 보여.
 
 **Garnier** : 대단하네. 나였으면 아무것도 못 봤을 거야.
 
@@ -589,7 +589,7 @@
 
 **Garnier** : 저기, 내 마들렌도 네 장부에 적었어? 세 봉지, 한 봉지에 2유로.
 
-**Clément** : 당연하지. 6유로, 내 대변에. 잘 자.
+**Clément** : 당연하지. 6유로, "선물" 칸에. 잘 자.
 
 ### 장면 10. La liste du personnel — 인사 기록 보관실, 다음 날 아침 9시
 

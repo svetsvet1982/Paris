@@ -22,7 +22,7 @@
 
 **Aubry** : Ou il feint d'avoir compris pour vous faire parler. Les deux hypothèses se valent.
 
-**Clément** : Je ne le fais pas arrêter ?
+**Clément** : On ne l'arrête donc pas ?
 
 **Aubry** : Nous n'arrêtons personne. Nous allons avoir une conversation, c'est tout.
 
@@ -78,7 +78,7 @@
 
 **Clément** : Commençons par le début. Votre nom, votre date de naissance.
 
-**Garnier** : Antoine Garnier, né à Lyon, le douze mars. Vous le savez déjà.
+**Garnier** : Antoine Garnier, né à Troyes, le douze mars mille neuf cent soixante-seize. Vous le savez déjà.
 
 **Clément** : Je sais ce qui figure sur le papier. Je vous demande ce qui est vrai.
 
@@ -88,7 +88,7 @@
 
 **Garnier** : C'est un arbre. Il y en avait un devant la maison de ma grand-mère.
 
-**Clément** : Et un enfant mort à l'âge de quatre ans, dans un registre de l'Ain.
+**Clément** : Et celui d'un certain Daniel Revel, déclaré mort à Paris, dans le douzième, en mille neuf cent quatre-vingt-dix-huit.
 
 **Garnier** : L'état civil est une littérature sinistre. Je ne la lis pas.
 
@@ -198,7 +198,7 @@
 
 **Clément** : Revenons à la copie du contrat du Niger. Elle a disparu d'un tiroir fermé.
 
-**Garnier** : Un tiroir que trois personnes pouvaient ouvrir. Vous, madame Aubry, moi.
+**Garnier** : Un tiroir que trois personnes pouvaient ouvrir. Vous, la directrice, moi.
 
 **Clément** : Vous reconnaissez donc que vous aviez accès.
 
@@ -214,7 +214,7 @@
 
 **Clément** : Vous ne vous rappelez pas le dossier, mais vous vous rappelez l'heure.
 
-**Garnier** : Vous venez de me la donner il y a une minute.
+**Garnier** : Vous me l'avez donnée vous-même, il y a une minute.
 
 **Clément** : C'est exact. Je suis allé trop vite, et vous êtes allé juste assez vite.
 
@@ -290,7 +290,7 @@
 
 **Clément** : Pour me déstabiliser. Il a vu que j'étais sensible à ce nom.
 
-**Aubry** : C'est possible. C'est aussi possible que ce soit la vérité.
+**Aubry** : C'est possible. Il est tout aussi possible que ce soit la vérité.
 
 **Clément** : Vous ne m'aidez pas, madame.
 
@@ -328,11 +328,11 @@
 | 10 | Les morts ne se plaignent jamais. | C1 | 죽은 사람은 불평하지 않는다 | 장면 3 |
 | 11 | à qui doit-on être loyal | B2 | 누구에게 충성해야 하는가 | 장면 4 |
 | 12 | un nom en tête | B2 | 마음에 둔 이름이 있다 | 장면 4 |
-| 13 | une suspension de séance | C1 | 휴정 | 장면 5 |
-| 14 | Un test minuscule. | B2 | 아주 작은 시험 | 장면 6 |
+| 13 | Je tiens à ce qu'on le note | B2 | 기록해 두기를 원합니다 | 장면 9 |
+| 14 | Un test minuscule. | B1 | 아주 작은 시험 | 장면 6 |
 | 15 | brandir | C1 | 휘두르다, 내세우다 | 장면 6 |
 | 16 | Il se méfie, mais il n'a pas peur. | C1 | 경계는 하지만 겁은 먹지 않았다 | 장면 6 |
-| 17 | votre badge | B2 | 출입증 | 장면 7 |
+| 17 | votre badge | B1 | 출입증 | 장면 7 |
 | 18 | vous piéger | B2 | ~에게 덫을 놓다 | 장면 7 |
 | 19 | Permettez-moi de vous retourner une question | C1 | 제가 되물어도 되겠습니까 | 장면 8 |
 | 20 | Vous ne le croyez pas encore. Nuance. | C1 | 아직 그렇게 믿지 않는 거죠. 차이가 있습니다 | 장면 8 |
@@ -352,7 +352,7 @@
 
 **Aubry** : 아니면 당신이 말하게 만들려고 눈치챈 척하는 것이겠죠. 두 가설은 대등합니다.
 
-**Clément** : 체포시키지 않는 겁니까?
+**Clément** : 그럼 체포하지 않는 겁니까?
 
 **Aubry** : 아무도 체포하지 않습니다. 우리는 대화를 나눌 뿐입니다.
 
@@ -408,7 +408,7 @@
 
 **Clément** : 처음부터 시작하죠. 이름과 생년월일을 말씀해 주십시오.
 
-**Garnier** : 앙투안 가르니에, 리옹 출생, 3월 12일입니다. 이미 아시잖습니까.
+**Garnier** : 앙투안 가르니에, 1976년 3월 12일 트루아 출생입니다. 이미 아시잖습니까.
 
 **Clément** : 서류에 적힌 건 압니다. 저는 무엇이 진실인지 묻는 겁니다.
 
@@ -418,7 +418,7 @@
 
 **Garnier** : 나무입니다. 할머니 집 앞에 한 그루 있었죠.
 
-**Clément** : 그리고 앵 지방 호적부에 사 세에 죽은 아이의 이름이기도 합니다.
+**Clément** : 그리고 1998년 파리 12구에서 사망 신고된 다니엘 르벨이라는 사람의 이름이기도 합니다.
 
 **Garnier** : 호적은 음산한 문학이죠. 저는 읽지 않습니다.
 
@@ -544,7 +544,7 @@
 
 **Clément** : 서류철은 기억 못 하면서 시각은 기억하는군요.
 
-**Garnier** : 방금 일 분 전에 당신이 알려 줬잖습니까.
+**Garnier** : 일 분 전에 당신이 직접 알려 줬잖습니까.
 
 **Clément** : 맞습니다. 제가 너무 빨랐고, 당신은 딱 알맞게 빨랐습니다.
 

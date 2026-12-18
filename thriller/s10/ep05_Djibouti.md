@@ -6,7 +6,7 @@
 | 첩보 기술 | 항구 정보 (선적 목록·컨테이너 번호·통관 서류 추적) |
 | 일상 장면 | 택시 타기와 요금 흥정 |
 | 난이도 | B2~C1 |
-| 분량 | 대사 133턴 · 장면 10개 · 핵심 표현 20개 |
+| 분량 | 대사 134턴 · 장면 10개 · 핵심 표현 20개 |
 
 > 팀은 아디스아바바를 거쳐 지부티에 내려, 영상 속 상자의 DJB 표식을 쫓는다. 항만청의 하역 기록, 선박 대리점의 선적 목록, 창고 열쇠 관리 장부를 차례로 대조하자, 연출에 쓰인 장비가 이곳을 거쳐 갔음이 드러난다. 그러나 서류의 한 장이 비어 있다.
 
@@ -18,9 +18,9 @@
 
 **Le chauffeur** : Taxi, taxi ! Où allez-vous, messieurs-dames ? Je vous emmène au centre pour pas cher.
 
-**Clément** : Nous allons à l'hôtel Kempinski, au bord de la mer. Quel est votre prix ?
+**Clément** : Nous allons à l'hôtel de la Corniche, au bord de la mer. Quel est votre prix ?
 
-**Le chauffeur** : Pour trois personnes avec les valises, ce sera trois mille francs djiboutiens.
+**Le chauffeur** : Pour quatre personnes avec les valises, ce sera trois mille francs djiboutiens.
 
 **Clément** : Trois mille, c'est le prix d'un touriste pressé. Je vous propose deux mille.
 
@@ -34,7 +34,9 @@
 
 **Clément** : Va pour deux mille cinq cents. Mais vous me laissez au bout de la corniche, pas devant l'hôtel.
 
-**Le chauffeur** : Comme vous voulez. C'est la première fois que vous venez à Djibouti ?
+**Moussa** : Laissez-moi lui parler en arabe, il baissera peut-être encore son prix.
+
+**Le chauffeur** : Pas la peine, c'est mon dernier prix ! Comme vous voulez. C'est la première fois que vous venez à Djibouti ?
 
 **Clément** : Pour moi, oui. Mon collègue, lui, est déjà venu.
 
@@ -54,7 +56,7 @@
 
 **Clément** : Voici l'agrandissement. Un pochoir, trois lettres, un tiret et un chiffre incomplet.
 
-**Hassan** : DJB-7, ou DJB-1. Le sept, c'est l'entrepôt sept, dans la zone franche. L'un est un hangar frigorifique.
+**Hassan** : DJB-7, ou DJB-1. Le sept, c'est l'entrepôt sept, dans la zone franche. Le un, c'est un hangar frigorifique.
 
 **Clément** : Un hangar frigorifique ne stocke pas de matériel de transmission.
 
@@ -118,9 +120,9 @@
 
 **Inès** : Trois : MSKU quatre-quatre-deux-six, également pour Mombasa, le même jour que le premier.
 
-**Clément** : Deux conteneurs consécutifs, même destination, même jour. Une paire. Continuez.
+**Clément** : Deux numéros voisins, même destination, même jour. Une paire. Continuez.
 
-**Inès** : Quatre et cinq sont pour Berbera. Mais regardez : dans la colonne « nature », c'est écrit « groupes électrogènes ».
+**Inès** : Quatre et cinq sont pour Berbera, rien de remarquable. Mais regardez les deux de Mombasa : dans la colonne « nature », c'est écrit « groupes électrogènes ».
 
 **Paul** : Pour une paire de conteneurs de quarante pieds, un groupe électrogène, ce n'est pas assez lourd.
 
@@ -134,7 +136,7 @@
 
 **Le gardien** : Zone privée, messieurs-dames. Vous avez un badge ?
 
-**Hassan** : Officier de liaison, capitaine de port a donné son accord. Voici l'autorisation.
+**Hassan** : Officier de liaison. Le capitaine de port a donné son accord. Voici l'autorisation.
 
 **Le gardien** : Il est écrit « une visite de courtoisie ». Je ne vois pas la mention d'une inspection.
 
@@ -222,7 +224,7 @@
 
 **Clément** : Quand a-t-il quitté Djibouti ? Et quelle était sa prochaine escale ?
 
-**Aden** : Il est parti il y a dix-neuf jours, direction Mombasa, avec une escale à Mogadiscio.
+**Aden** : Il est parti il y a quinze jours, direction Mombasa, avec une escale à Mogadiscio.
 
 **Clément** : Pouvez-vous me prêter la copie du manifeste de chargement ? Seulement ces deux conteneurs.
 
@@ -236,9 +238,9 @@
 
 **Clément** : Et qui a la responsabilité de l'envoi de cette page ?
 
-**Aden** : Mon collègue du service des douanes, mais il est en congé depuis dix jours.
+**Aden** : Mon collègue du service des douanes, mais il est en congé depuis quinze jours.
 
-**Clément** : Dix jours : depuis le départ du navire. Quel hasard.
+**Clément** : Quinze jours : depuis le départ du navire. Quel hasard.
 
 **Aden** : Je ne suis pas à l'aise avec ces insinuations, monsieur Laporte.
 
@@ -254,11 +256,11 @@
 
 **Clément** : Huit tonnes ont disparu entre le hangar et le quai, à moins qu'on ait mal écrit.
 
-**Inès** : Je pencherais pour une erreur volontaire. Un quatre est facile à transformer en douze.
+**Inès** : Je pencherais pour une erreur volontaire. Un « douze » devient vite un « quatre » d'un coup de stylo.
 
 **Clément** : Alors la page sept portait peut-être la preuve : la vraie liste, ou la signature d'un contrôleur.
 
-**Hassan** : Mon collègue des douanes peut être contacté, par la voie officielle. Mais cela prendra du temps.
+**Hassan** : Le collègue d'Aden, celui des douanes, peut être contacté par la voie officielle. Mais cela prendra du temps.
 
 **Clément** : Nous n'en avons pas. Qui sait où il passe ses congés ?
 
@@ -286,7 +288,7 @@
 
 **Clément** : Penser, oui. Écrire, pas encore. L'écriture donne aux idées un poids qu'elles n'ont pas gagné.
 
-**Hassan** : Pardon de vous interrompre. J'ai joint mon collègue des douanes : il accepte de vous voir demain.
+**Hassan** : Pardon de vous interrompre. J'ai joint le collègue d'Aden, celui des douanes : il accepte de vous voir demain.
 
 **Clément** : Où ça ? Et dans quelles conditions ?
 
@@ -300,7 +302,7 @@
 
 **Paul** : Je note : « rendez-vous avec la peur, au vieux port, demain ».
 
-**Clément** : Gardez cette phrase pour votre roman, Paul. Maintenant, allons dormir.
+**Clément** : Gardez cette phrase pour votre chat, Paul. Maintenant, allons dormir.
 
 ---
 
@@ -317,12 +319,12 @@
 | 7 | être en cours de + 명사 | B2 | ~ 중이다 | 장면 3 |
 | 8 | opportun | C1 | 시의적절한 | 장면 3 |
 | 9 | le registre de sortie | B2 | 출고 대장 | 장면 3·4 |
-| 10 | le conteneur plombé | C1 | 봉인된 컨테이너 | 장면 4·7 |
+| 10 | le conteneur plombé | C1 | 봉인된 컨테이너 | 장면 7 |
 | 11 | le chariot élévateur | C1 | 지게차 | 장면 5 |
 | 12 | une visite de courtoisie | B2 | 예방 방문 | 장면 5 |
 | 13 | le galon | C1 | 계급장(줄) | 장면 6 |
 | 14 | le connaissement | C1 | 선하증권 | 장면 7 |
-| 15 | le transitaire | C1 | 통관·운송 대행업자 | 장면 7·9 |
+| 15 | le transitaire | C1 | 통관·운송 대행업자 | 장면 7 |
 | 16 | le manifeste de chargement | C1 | 적하 목록 | 장면 8 |
 | 17 | une insinuation | C1 | 은근한 암시 | 장면 8 |
 | 18 | ne pas coller | B2 | 맞아떨어지지 않다 | 장면 9 |
@@ -337,9 +339,9 @@
 
 **Le chauffeur** : 택시요! 어디로 가세요, 손님들? 시내까지 싸게 모십니다.
 
-**Clément** : 바닷가의 켐핀스키 호텔로 갑니다. 얼마입니까?
+**Clément** : 바닷가의 코르니슈 호텔로 갑니다. 얼마입니까?
 
-**Le chauffeur** : 세 분에 짐까지 있으니 삼천 지부티 프랑입니다.
+**Le chauffeur** : 네 분에 짐까지 있으니 삼천 지부티 프랑입니다.
 
 **Clément** : 삼천이면 급한 관광객 가격이군요. 이천을 제안합니다.
 
@@ -352,6 +354,8 @@
 **Paul** : 절약 정신이 투철한 차네요.
 
 **Clément** : 이천오백으로 하죠. 대신 호텔 앞이 아니라 해안도로 끝에 내려 주세요.
+
+**Moussa** : 제가 아랍어로 말해 볼게요. 값을 더 내릴지도 모릅니다.
 
 **Le chauffeur** : 원하시는 대로요. 지부티는 처음이십니까?
 
@@ -373,7 +377,7 @@
 
 **Clément** : 확대본입니다. 스텐실에 글자 세 개, 하이픈, 불완전한 숫자 하나입니다.
 
-**Hassan** : DJB-7 아니면 DJB-1입니다. 7은 자유무역지대의 7번 창고고, 하나는 냉동 창고죠.
+**Hassan** : DJB-7 아니면 DJB-1입니다. 7은 자유무역지대의 7번 창고고, 1은 냉동 창고죠.
 
 **Clément** : 냉동 창고에 송출 장비를 보관하진 않겠죠.
 
@@ -437,9 +441,9 @@
 
 **Inès** : 셋, MSKU 4426, 마찬가지로 몸바사행이고 첫째와 같은 날이에요.
 
-**Clément** : 연속 번호의 컨테이너 둘이 같은 목적지, 같은 날이군요. 한 쌍입니다. 계속하세요.
+**Clément** : 번호가 이웃한 컨테이너 둘이 같은 목적지, 같은 날이군요. 한 쌍입니다. 계속하세요.
 
-**Inès** : 넷, 다섯은 베르베라행입니다. 그런데 보세요, "품목"란에 "발전기"라고 적혀 있어요.
+**Inès** : 넷, 다섯은 베르베라행인데 특이점은 없어요. 그런데 몸바사행 둘을 보세요. "품목"란에 "발전기"라고 적혀 있어요.
 
 **Paul** : 사십 피트 컨테이너 두 개에 발전기로는 무게가 안 맞아요.
 
@@ -541,7 +545,7 @@
 
 **Clément** : 언제 지부티를 떠났고 다음 기항지는 어디였습니까?
 
-**Aden** : 십구 일 전에 출항해서 모가디슈를 거쳐 몸바사로 갔습니다.
+**Aden** : 십오 일 전에 출항해서 모가디슈를 거쳐 몸바사로 갔습니다.
 
 **Clément** : 적하 목록 사본을 빌려 주실 수 있습니까? 이 두 컨테이너만요.
 
@@ -555,9 +559,9 @@
 
 **Clément** : 그 쪽을 보낼 책임은 누구에게 있습니까?
 
-**Aden** : 세관 부서의 제 동료인데, 십 일째 휴가 중입니다.
+**Aden** : 세관 부서의 제 동료인데, 십오 일째 휴가 중입니다.
 
-**Clément** : 십 일이라, 배가 떠난 때부터군요. 우연이 참 깁니다.
+**Clément** : 십오 일이라, 배가 떠난 날부터군요. 참 공교롭습니다.
 
 **Aden** : 그런 암시는 불편합니다, 라포르트 씨.
 
@@ -573,11 +577,11 @@
 
 **Clément** : 창고에서 부두까지 팔 톤이 사라졌군요. 잘못 적은 게 아니라면요.
 
-**Inès** : 저는 의도적인 오기라고 봐요. 숫자 4는 12로 쉽게 고칠 수 있으니까요.
+**Inès** : 저는 의도적인 오기라고 봐요. "12"는 펜 한 번이면 "4"가 되니까요.
 
 **Clément** : 그럼 7쪽에 증거가 있었을 수 있습니다. 진짜 목록이나 검사원의 서명이요.
 
-**Hassan** : 세관 동료는 공식 경로로 연락할 수 있습니다. 시간이 걸리겠지만요.
+**Hassan** : 아덴 씨의 세관 동료는 공식 경로로 연락할 수 있습니다. 시간이 걸리겠지만요.
 
 **Clément** : 우리에겐 시간이 없습니다. 그가 휴가를 어디서 보내는지 아는 사람이 있습니까?
 
@@ -605,7 +609,7 @@
 
 **Clément** : 생각은 하죠. 쓰는 건 아직입니다. 글은 아이디어가 얻지도 않은 무게를 실어 줍니다.
 
-**Hassan** : 말씀 중에 실례합니다. 세관 동료와 통화했는데 내일 만나겠다고 합니다.
+**Hassan** : 말씀 중에 실례합니다. 아덴 씨의 세관 동료와 통화했는데 내일 만나겠다고 합니다.
 
 **Clément** : 어디서요? 어떤 조건으로요?
 
@@ -619,4 +623,4 @@
 
 **Paul** : 적어 둘게요. "내일 구항구에서 두려움과의 약속."
 
-**Clément** : 그 문장은 소설용으로 간직하세요, 폴. 이제 자러 갑시다.
+**Clément** : 그 문장은 고양이한테나 들려주세요, 폴. 이제 자러 갑시다.

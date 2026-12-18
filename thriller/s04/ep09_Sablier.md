@@ -32,7 +32,7 @@
 
 **Odile** : Prenez votre temps. Inès s'occupe des visiteurs jusque-là.
 
-**Clément** : Merci, madame. Je vous rapporte un café de chez Wittamer ?
+**Clément** : Merci, madame. Je vous rapporte un café du Sablon ?
 
 **Odile** : Rapportez-moi plutôt des pralines. Pour Inès aussi.
 
@@ -136,11 +136,11 @@
 
 **Clément** : Je vous regarde dessiner.
 
-**Delmas** : En haut, la société opérationnelle : Sablier S.A., immatriculée à Bruxelles il y a six ans.
+**Delmas** : En haut, la société opérationnelle : Sablier S.A., immatriculée à Bruxelles il y a quatorze mois.
 
-**Clément** : Six ans, c'est jeune pour une société de sécurité.
+**Clément** : Quatorze mois, c'est bien jeune pour une société de sécurité.
 
-**Delmas** : Elle a surtout grandi vite. Son capital a été multiplié par vingt en trois ans.
+**Delmas** : Elle a surtout grandi vite. Son capital a été multiplié par vingt en six mois.
 
 **Clément** : Qui détient ses parts ?
 
@@ -226,7 +226,7 @@
 
 **Delmas** : Regardez les dates. Une société qui naît le même mois qu'un contrat n'a pas d'histoire, seulement un but.
 
-**Clément** : Sablier est née trois semaines avant la date du contrat de Bamako.
+**Clément** : Sablier est née un mois avant la date du contrat de Bamako.
 
 **Delmas** : Vous voyez ? Vous lisez déjà mieux que mes stagiaires.
 
@@ -272,7 +272,7 @@
 
 ### 장면 10. Le rapport du soir — 호텔 방, 밤 10시
 
-**Clément** : Je vous écoute, madame la directrice. Mon appel est un peu tardif.
+**Clément** : Bonsoir, madame la directrice. Mon appel est un peu tardif.
 
 **Aubry** : Je suis encore au bureau. Vous avez de quoi me surprendre ?
 
@@ -298,7 +298,7 @@
 
 **Clément** : Une dernière chose. Delmas m'a dit que les sociétés nées avec un contrat n'ont pas d'histoire.
 
-**Aubry** : Il a raison. Cherchez donc qui a voulu que celle-ci naisse en juin.
+**Aubry** : Il a raison. Cherchez donc qui a voulu que celle-ci naisse un mois avant le contrat.
 
 **Clément** : Bonne nuit. Et merci de ne pas me demander mon vrai nom.
 
@@ -313,11 +313,11 @@
 | 1 | tarifs dégressifs | B2 | 대량 구매 시 단가가 내려가는 요율 | 장면 1 |
 | 2 | pense à la marge | B2 | 마진을 염두에 두다 | 장면 1 |
 | 3 | prénom d'emprunt | B2 | 가명으로 쓰는 이름 | 장면 2 |
-| 4 | référence de contrat | B1 | 참조 번호를 제시하다 | 장면 2 |
+| 4 | référence de contrat | B1 | 계약 참조 번호 | 장면 2 |
 | 5 | société opérationnelle | B2 | 실제 영업을 수행하는 회사 | 장면 5 |
 | 6 | prête-nom | C1 | 명의 대여자, 바지 사장 | 장면 5 |
 | 7 | holding | B2 | 지주회사 | 장면 5 |
-| 8 | ne s'épluchent pas | B2 | (양파처럼) 껍질이 벗겨지다 | 장면 6 |
+| 8 | ne s'épluchent pas plus vite | B2 | (양파는) 더 빨리 까지지 않는다 — 재촉해도 일이 빨라지지 않는다는 뜻 | 장면 6 |
 | 9 | sinon | B1 | 아니면, 그렇지 않으면 | 장면 4 |
 | 10 | frais de représentation | B2 | 접대비 | 장면 8 |
 | 11 | domiciliée à | B2 | ~에 주소를 둔 | 장면 7 |
@@ -348,7 +348,7 @@
 
 **Odile** : 천천히 하세요. 그때까지는 이네스가 방문객을 맡을 테니까요.
 
-**Clément** : 감사합니다. 위타메르에서 커피 한 잔 사다 드릴까요?
+**Clément** : 감사합니다. 사블롱 쪽에서 커피 한 잔 사다 드릴까요?
 
 **Odile** : 그보다 프랄린을 사다 주세요. 이네스 것도요.
 
@@ -452,11 +452,11 @@
 
 **Clément** : 그리는 걸 보고 있겠습니다.
 
-**Delmas** : 맨 위에 실제 영업을 하는 회사, 6년 전 브뤼셀에 등기된 Sablier S.A.입니다.
+**Delmas** : 맨 위에 실제 영업을 하는 회사, 14개월 전 브뤼셀에 등기된 Sablier S.A.입니다.
 
-**Clément** : 6년이면 보안 회사치고는 젊군요.
+**Clément** : 14개월이면 보안 회사치고는 아주 젊군요.
 
-**Delmas** : 특히 빨리 컸죠. 자본금이 3년 만에 스무 배가 됐습니다.
+**Delmas** : 특히 빨리 컸죠. 자본금이 6개월 만에 스무 배가 됐습니다.
 
 **Clément** : 지분은 누가 갖고 있죠?
 
@@ -542,7 +542,7 @@
 
 **Delmas** : 날짜를 보세요. 계약과 같은 달에 태어난 회사에는 역사가 없고 목적만 있습니다.
 
-**Clément** : Sablier는 바마코 계약일보다 3주 먼저 생겼습니다.
+**Clément** : Sablier는 바마코 계약일보다 한 달 먼저 생겼습니다.
 
 **Delmas** : 보세요? 벌써 제 인턴들보다 잘 읽으시네요.
 
@@ -588,7 +588,7 @@
 
 ### 장면 10. Le rapport du soir — 호텔 방, 밤 10시
 
-**Clément** : 듣고 있습니다, 국장님. 제 전화가 조금 늦었군요.
+**Clément** : 안녕하십니까, 국장님. 제 전화가 조금 늦었군요.
 
 **Aubry** : 아직 사무실입니다. 놀랄 만한 소식이 있나요?
 
@@ -614,7 +614,7 @@
 
 **Clément** : 마지막으로요. 델마스가 계약과 함께 태어난 회사에는 역사가 없다고 하더군요.
 
-**Aubry** : 맞는 말이에요. 그러니 누가 이 회사를 6월에 태어나게 하고 싶어 했는지 찾아보세요.
+**Aubry** : 맞는 말이에요. 그러니 누가 이 회사를 계약 한 달 전에 태어나게 하고 싶어 했는지 찾아보세요.
 
 **Clément** : 안녕히 주무세요. 그리고 제 진짜 이름을 묻지 않아 주셔서 감사합니다.
 

@@ -42,7 +42,7 @@
 
 **Inès** : Les meilleurs collectionneurs achètent des murs qu'ils ne verront jamais.
 
-**Clément** : Je vois trois sociétés différentes destinataires, mais le même numéro d'entrepôt.
+**Clément** : Je vois trois sociétés destinataires différentes, mais le même numéro d'entrepôt.
 
 **Inès** : Ça arrive. Un entrepôt a plusieurs locataires, comme un immeuble.
 
@@ -84,7 +84,7 @@
 
 **Le bibliothécaire** : Siège dans le quartier des affaires, troisième étage. Administrateur : Paul Werner.
 
-**Clément** : Essayez « Kestrel Arts », s'il vous plaît.
+**Clément** : Et si je tape « Kestrel Arts » ?
 
 **Le bibliothécaire** : Même rue, même étage, même administrateur. C'est drôle.
 
@@ -94,7 +94,7 @@
 
 **Clément** : Un homme de cet âge qui préside trois sociétés d'art. Il doit être épuisé.
 
-**Le bibliothécaire** : Il siège dans quarante-deux sociétés, en fait. C'est un administrateur de service.
+**Le bibliothécaire** : Il siège dans quarante-deux sociétés, en fait. C'est un administrateur professionnel.
 
 **Clément** : Un prête-nom, donc. Il signe, il ne décide pas. Et l'adresse de domiciliation ?
 
@@ -160,7 +160,7 @@
 
 **Clément** : Je n'ai pas de nom. J'ai une architecture.
 
-**Garnier** : Une architecture, c'est bien le mot pour cette saison. Elle l'avait dit : « les architectes ».
+**Garnier** : Une architecture, oui. Aubry parle des « architectes » : ceux qui dessinent sans jamais habiter la maison.
 
 **Clément** : Elle t'a dit ça ? Elle me laisse toujours la moitié de ses phrases.
 
@@ -174,7 +174,7 @@
 
 **Inès** : Galerie Hanin, bonjour. Je vous passe quelqu'un. Julien, c'est pour vous !
 
-**Clément** : Pour moi ? Je n'ai encore donné mon numéro à personne.
+**Clément** : Pour moi ? Personne ne m'a encore appelé ici.
 
 **Rouvière** : Monsieur Marchal ? Rouvière. Je cherche madame Hanin, elle ne répond pas.
 
@@ -210,7 +210,7 @@
 
 **Clément** : Des olives, s'il vous plaît. Et un peu de pain grillé.
 
-**Inès** : Vous avez des petites manies, vous, hein ? Toujours à ranger vos affaires en rangées.
+**Inès** : Vous avez des petites manies, vous, hein ? Toujours à aligner vos stylos.
 
 **Clément** : Une habitude d'enfance. Mon père disait qu'un pharmacien qui range mal tue des clients.
 
@@ -240,7 +240,7 @@
 
 **Clément** : Vous êtes plus observatrice que vous ne le dites.
 
-**Inès** : Je suis responsable des ventes, pas sourde. Il y a des choses qui ne me plaisent pas ici.
+**Inès** : Je suis responsable des ventes, pas aveugle. Il y a des choses qui ne me plaisent pas ici.
 
 **Clément** : Lesquelles ?
 
@@ -266,7 +266,7 @@
 
 ### 장면 9. Aubry au téléphone — 공중전화, 밤
 
-**Aubry** : Dites-moi votre mot, Laporte. Pas de nom.
+**Aubry** : Dites-moi votre mot. Rien d'autre.
 
 **Clément** : Pivoine. Je vous appelle d'une cabine, tard, hors de mon rythme habituel.
 
@@ -280,7 +280,7 @@
 
 **Aubry** : Un avis n'est pas une preuve. Qu'avez-vous de plus ?
 
-**Clément** : Un cabinet de domiciliation à Luxembourg, Nolan. Et le nom d'un administrateur de service : Paul Werner.
+**Clément** : Un cabinet de domiciliation à Luxembourg, Nolan. Et le nom d'un administrateur professionnel : Paul Werner.
 
 **Aubry** : Werner est un nom que je connais. Pas de lui, mais de sa fonction.
 
@@ -318,7 +318,7 @@
 
 **Clément** : Un dîner de travail, cette fois ?
 
-**Odile** : Un dîner qui compte. Dormez bien, Julien.
+**Odile** : Un dîner qui compte. Tout un programme. Dormez bien, Julien.
 
 **Clément** : Bonne nuit, madame. À huit heures.
 
@@ -334,7 +334,7 @@
 | 2 | un entrepôt franc | B2 | 보세 창고 | 장면 1 |
 | 3 | mélanger | A2 | 섞다 | 장면 1 |
 | 4 | un prête-nom | C1 | 명의 대여자 | 장면 3 |
-| 5 | le registre du commerce | B2 | 상업 등기부 | 장면 3 |
+| 5 | le registre du commerce | B2 | 상업 등기부 | 장면 7 |
 | 6 | le bénéficiaire effectif | C1 | 실질 수익자 | 장면 3 |
 | 7 | une adresse de domiciliation | C1 | 법인 등록(주소 대행) 주소 | 장면 3 |
 | 8 | le numéro de palette | B2 | (경매) 응찰 패들 번호 | 장면 4 |
@@ -345,8 +345,8 @@
 | 13 | consciencieux | B2 | 성실한, 꼼꼼한 | 장면 6 |
 | 14 | Ça arrive | A2 | 그런 일 있어요 | 장면 1 |
 | 15 | une demi-vérité | B2 | 반쪽 진실 | 장면 9 |
-| 16 | un point d'appui | C1 | 받침점, 의지할 곳 | 장면 10 |
-| 17 | Tout un programme | B2 | 대단한 계획이네(반어) | 장면 10 |
+| 16 | un mandataire | B2 | 대리인 | 장면 8 |
+| 17 | Tout un programme | B2 | 대단한 일정이다(기대·부담) | 장면 10 |
 
 ---
 
@@ -422,7 +422,7 @@
 
 **Le bibliothécaire** : 본점은 업무 지구 3층이고 이사는 폴 베르네르입니다.
 
-**Clément** : "케스트럴 아츠"도 쳐 주시겠어요?
+**Clément** : "케스트럴 아츠"를 치면요?
 
 **Le bibliothécaire** : 같은 거리, 같은 층, 같은 이사네요. 신기하군요.
 
@@ -432,7 +432,7 @@
 
 **Clément** : 그 나이에 예술 회사 셋을 이끌다니. 피곤하겠네요.
 
-**Le bibliothécaire** : 사실 42개 회사에 앉아 있어요. 서비스용 이사예요.
+**Le bibliothécaire** : 사실 42개 회사에 앉아 있어요. 직업 이사예요.
 
 **Clément** : 명의 대여자군요. 서명만 하고 결정은 안 하죠. 등록 주소는요?
 
@@ -498,7 +498,7 @@
 
 **Clément** : 이름은 없어. 건축물은 있지.
 
-**Garnier** : 건축이라니, 이번 시즌에 딱 맞는 말이네. 국장님이 "설계자들"이라고 했었지.
+**Garnier** : 건축, 맞아. 오브리 국장님은 "설계자들"이라고 하셔. 집을 설계하면서도 거기 살지는 않는 사람들.
 
 **Clément** : 국장님이 그렇게 말했어? 나한테는 늘 문장의 절반만 주시는데.
 
@@ -512,7 +512,7 @@
 
 **Inès** : 아냉 화랑입니다. 바꿔 드릴게요. 쥘리앵, 전화예요!
 
-**Clément** : 저요? 아직 아무에게도 번호를 안 줬는데.
+**Clément** : 저요? 여기로 저를 찾는 전화는 처음인데요.
 
 **Rouvière** : 마르샬 씨? 루비에르입니다. 아냉 대표를 찾는데 전화를 안 받네요.
 
@@ -548,7 +548,7 @@
 
 **Clément** : 올리브 주세요. 구운 빵도 조금요.
 
-**Inès** : 작은 버릇이 있네요? 소지품을 늘 줄 맞춰 놓잖아요.
+**Inès** : 작은 버릇이 있네요? 필기구를 늘 줄 맞춰 놓잖아요.
 
 **Clément** : 어릴 적 습관이에요. 아버지가 정리 못 하는 약사는 손님을 죽인다고 하셨거든요.
 
@@ -578,7 +578,7 @@
 
 **Clément** : 말씀하시는 것보다 관찰력이 좋으시네요.
 
-**Inès** : 저는 판매 책임자지 귀머거리가 아니에요. 여기 마음에 안 드는 점들이 있어요.
+**Inès** : 저는 판매 책임자지 눈먼 사람이 아니에요. 여기 마음에 안 드는 점들이 있어요.
 
 **Clément** : 어떤 점이요?
 
@@ -604,7 +604,7 @@
 
 ### 장면 9. Aubry au téléphone — 공중전화, 밤
 
-**Aubry** : 암호를 말하세요, 라포르트. 이름은 말고요.
+**Aubry** : 암호를 말하세요. 그 외엔 말고요.
 
 **Clément** : 작약. 공중전화에서 평소 시간대 밖인 늦은 때에 전화드립니다.
 
@@ -618,7 +618,7 @@
 
 **Aubry** : 판단은 증거가 아니에요. 그 밖에 뭐가 있죠?
 
-**Clément** : 룩셈부르크의 주소 대행 사무소 놀랑. 그리고 서비스용 이사의 이름, 폴 베르네르입니다.
+**Clément** : 룩셈부르크의 주소 대행 사무소 놀랑. 그리고 직업 이사의 이름, 폴 베르네르입니다.
 
 **Aubry** : 베르네르라는 이름은 압니다. 그 사람이 아니라 그의 역할을요.
 
@@ -656,7 +656,7 @@
 
 **Clément** : 이번엔 업무 식사인가요?
 
-**Odile** : 중요한 저녁이에요. 푹 자요, 쥘리앵.
+**Odile** : 중요한 저녁이에요. 대단한 일정이죠. 푹 자요, 쥘리앵.
 
 **Clément** : 안녕히 주무세요. 8시에 뵙겠습니다.
 

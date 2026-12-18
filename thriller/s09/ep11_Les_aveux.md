@@ -28,7 +28,7 @@
 
 **Clément** : Donc, s'il avoue le vol, c'est qu'il protège autre chose.
 
-**Aubry** : Probablement. Un homme qui lâche le petit sacrifie le grand de la même façon.
+**Aubry** : Probablement. Un homme qui lâche le petit, c'est pour protéger le grand.
 
 **Clément** : Je note trois critères pour peser ses mots. La précision, le coût, la cohérence.
 
@@ -194,9 +194,9 @@
 
 **Garnier** : Un nom sur un acte, rien de plus. Il est parti avant mes cinq ans.
 
-**Clément** : Tu as repris le nom de Tilleul à quel âge ?
+**Clément** : Tu as pris les papiers de Tilleul à quel âge ?
 
-**Garnier** : Dix-neuf ans. Un homme m'avait dit : un enfant mort ne réclame rien.
+**Garnier** : Vingt-deux ans. Un homme m'avait dit : un mort ne réclame rien.
 
 **Clément** : Et tu l'as cru ?
 
@@ -214,7 +214,7 @@
 
 *(Un café pour Clément, une infusion pour Garnier. L'agent débarrasse la table.)*
 
-**Garnier** : Tu as oublié un détail dans ton interrogatoire. J'ai demandé le déjeuner, je ne t'ai rien demandé.
+**Garnier** : Remarque, j'ai demandé ce déjeuner sans rien te demander. Jusqu'à maintenant.
 
 **Clément** : Tu ne demandes jamais rien. C'est ta force.
 
@@ -232,7 +232,7 @@
 
 **Garnier** : Je l'ai appris d'un maître. Tu le connais.
 
-**Clément** : Je commence à croire qu'on a eu le même.
+**Clément** : Je commence à croire qu'on a eu le même maître.
 
 **Garnier** : Le même, oui. Mais il n'a pas eu la même opinion de nous.
 
@@ -248,7 +248,7 @@
 
 **Aubry** : Sur le coût ?
 
-**Clément** : Il reconnaît un vol, donc il s'expose. Mais il est peu risqué : le vol est déjà prouvé.
+**Clément** : Il reconnaît un vol, donc il s'expose. Mais c'est peu risqué : le vol est déjà prouvé.
 
 **Aubry** : Autrement dit, il a payé avec de la monnaie qui ne vaut plus rien.
 
@@ -270,9 +270,9 @@
 
 ### 장면 9. Une vérification — 문서고, 저녁 여섯 시
 
-**Roy** : Vous voulez le registre des clés du jeudi ? Vous n'avez rien à me demander d'habitude.
+**Roy** : Le registre des clés du jeudi ? C'est inhabituel, venant de vous.
 
-**Clément** : Je vous demande peu, mais ce soir c'est simple. Pouvez-vous le sortir discrètement ?
+**Clément** : Je vous demande rarement quelque chose, mais ce soir c'est simple. Pouvez-vous le sortir discrètement ?
 
 **Roy** : Je vous le sors. Quel jeudi ?
 
@@ -308,7 +308,7 @@
 
 **Hélène** : Le fils de qui ?
 
-**Clément** : D'un vieux maître, dont l'autre est l'outil. Ne me demande pas plus.
+**Clément** : D'un vieux maître. Et l'autre, paraît-il, en est l'outil. Ne me demande pas plus.
 
 **Hélène** : Je ne demande jamais rien. Tu me l'as assez reproché.
 
@@ -320,7 +320,7 @@
 
 **Clément** : Morisse. Il ne m'avait pas écrit depuis des mois.
 
-**Hélène** : Alors il sait que tu en as besoin. Ou qu'il a besoin de toi.
+**Hélène** : Alors il sait que tu as besoin de lui. Ou qu'il a besoin de toi.
 
 **Clément** : Il a écrit un second message : « Apporte du vin. » C'est déjà un ordre.
 
@@ -340,7 +340,7 @@
 
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
-| 1 | mais par ce qu'il épargne | C1 | 자백은 아껴 둔 것으로 가치가 정해진다 | 장면 1 |
+| 1 | mais par ce qu'il épargne | C1 | 자백의 가치는 아껴 둔 내용에 있다 | 장면 1 |
 | 2 | se braque | C1 | 반발하다, 완강해지다 | 장면 1 |
 | 3 | peser ses mots | B2 | 말의 무게를 재다, 신중히 말하다 | 장면 1 |
 | 4 | au tutoiement | B2 | 말을 놓다 | 장면 2 |
@@ -350,13 +350,13 @@
 | 8 | Un peu fermé | B2 | (와인이) 닫혀 있는, 덜 열린 | 장면 3 |
 | 9 | un vice de famille | C1 | 집안 내력의 결점 | 장면 3 |
 | 10 | à jeun | B2 | 공복으로 | 장면 3 |
-| 11 | Emportée | B2 | 가져가다 / 넘기다 | 장면 4 |
+| 11 | Emportée | B1 | 가져갔다 (emporter의 과거분사) | 장면 4 |
 | 12 | avec beaucoup de gentillesse | B2 | 아주 친절하게 | 장면 4 |
 | 13 | perspicace | C1 | 통찰력 있는, 눈치 빠른 | 장면 5 |
 | 14 | cela s'en approche | C1 | 그것에 가까워진다 | 장면 5 |
-| 15 | un fondant au chocolat | B2 | 초콜릿 퐁당 (케이크) | 장면 6 |
+| 15 | un mort ne réclame rien | B2 | 죽은 사람은 아무것도 요구하지 않는다 | 장면 6 |
 | 16 | La faim rend crédule. | C1 | 굶주림은 사람을 잘 믿게 한다 | 장면 6 |
-| 17 | débarrasse la table | B2 | 식탁을 치우다 | 장면 7 |
+| 17 | je suis son outil | B2 | 나는 그의 도구다 | 장면 7 |
 | 18 | Tu t'arrêtes toujours au bon moment. | C1 | 늘 적절한 때에 멈춘다 | 장면 7 |
 | 19 | Que vaut cet aveu ? | C1 | 이 자백의 가치는? | 장면 8 |
 | 20 | payé avec de la monnaie qui ne vaut plus rien | C1 | 더는 가치 없는 잔돈으로 치르다 | 장면 8 |
@@ -381,7 +381,7 @@
 
 **Clément** : 그러니 절도를 인정한다면 다른 무언가를 감싸고 있다는 뜻이군요.
 
-**Aubry** : 아마도요. 작은 것을 내주는 사람은 같은 방식으로 큰 것을 지키죠.
+**Aubry** : 아마도요. 작은 것을 내주는 사람은 큰 것을 지키려는 겁니다.
 
 **Clément** : 말의 무게를 재는 기준 세 가지를 적겠습니다. 정확성, 대가, 일관성입니다.
 
@@ -547,9 +547,9 @@
 
 **Garnier** : 증서에 적힌 이름일 뿐이야. 내가 다섯 살 되기 전에 떠났어.
 
-**Clément** : 틸욀이라는 이름은 몇 살에 가져왔어?
+**Clément** : 틸욀의 신분은 몇 살에 가져왔어?
 
-**Garnier** : 열아홉에. 어떤 사람이 말했지. 죽은 아이는 아무것도 요구하지 않는다고.
+**Garnier** : 스물두 살에. 어떤 사람이 말했지. 죽은 사람은 아무것도 요구하지 않는다고.
 
 **Clément** : 그 말을 믿었어?
 
@@ -567,7 +567,7 @@
 
 *(클레망에게는 커피, 가르니에에게는 허브차가 나온다. 직원이 식탁을 치운다.)*
 
-**Garnier** : 심문에서 네가 잊은 게 있어. 점심은 내가 청했지만, 네게 아무것도 요구하지 않았어.
+**Garnier** : 참고로, 난 이 점심을 청하면서 네게 아무것도 요구하지 않았어. 지금까지는.
 
 **Clément** : 넌 아무것도 요구하지 않지. 그게 네 힘이야.
 
@@ -585,7 +585,7 @@
 
 **Garnier** : 스승에게 배웠어. 너도 아는 분이지.
 
-**Clément** : 우리가 같은 스승을 둔 것 같기 시작하네.
+**Clément** : 우리가 같은 스승을 둔 것 같아.
 
 **Garnier** : 같은 스승이지. 하지만 우리를 같게 평가하진 않았어.
 
@@ -605,7 +605,7 @@
 
 **Aubry** : 다시 말해 더는 가치 없는 잔돈으로 치른 거군요.
 
-**Clément** : 일관성으로는, 틸욀 이야기는 앞뒤가 맞습니다. 어쩌면 너무 잘요.
+**Clément** : 일관성으로는, 틸욀 이야기는 앞뒤가 맞습니다. 어쩌면 지나치게 잘 맞습니다.
 
 **Aubry** : 지나치게 잘 짜인 이야기는 대개 여러 번 말해 본 것이죠.
 
@@ -623,9 +623,9 @@
 
 ### 장면 9. Une vérification — 문서고, 저녁 여섯 시
 
-**Roy** : 목요일 열쇠 대장을 원하십니까? 평소엔 저에게 아무것도 부탁하지 않으셨는데요.
+**Roy** : 목요일 열쇠 대장이요? 당신답지 않게 이례적이네요.
 
-**Clément** : 평소엔 드물게 부탁하죠, 그런데 오늘은 간단합니다. 조용히 꺼내 주시겠습니까?
+**Clément** : 좀처럼 부탁하지 않지만 오늘은 간단합니다. 조용히 꺼내 주시겠습니까?
 
 **Roy** : 꺼내 드리죠. 어느 목요일인가요?
 

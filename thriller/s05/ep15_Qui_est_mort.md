@@ -36,7 +36,7 @@
 
 **Morisse** : Cuisiner m'apaise. Je ne pense plus aux dates.
 
-**Clément** : Je peux vous aider à quelque chose ? Éplucher ? Couper ?
+**Clément** : Je peux vous donner un coup de main ? Éplucher ? Couper ?
 
 **Morisse** : Mets la table. Deux assiettes, deux verres. Les couverts sont dans le tiroir de gauche.
 
@@ -280,7 +280,7 @@
 
 **Morisse** : Va. Et Clément...
 
-**Clément** : Oui ?
+**Clément** : Qu'y a-t-il ?
 
 **Morisse** : Quoi que tu trouves, rappelle-toi que j'ai gardé ma main sur la table, ce soir.
 
@@ -296,13 +296,13 @@
 
 **Le coursier** : Le standard de la Direction, à vingt-trois heures. Je ne pose pas de questions.
 
-**Clément** : Un ordre de mission, daté de ce soir. « Audit des commissions de défense : affectation immédiate. »
+**Clément** : Un ordre de mission, daté de ce soir. « Audit des commissions de défense : affectation immédiate aux Archives. »
 
 **Le coursier** : Je ne l'ai pas ouvert, monsieur. Bonne nuit.
 
 *(Clément referme la porte et lit la dernière page sous la lampe. Sa main se fige sur la signature.)*
 
-*(« Pour validation : D. Revel, dit Tilleul. » Date de signature : aujourd'hui, quatorze heures dix.)*
+*(« Pour validation : D. Revel, dit Tilleul. » Date de signature : aujourd'hui, dix heures dix.)*
 
 *(À cette heure-là, il était à la mairie, devant l'acte de décès. Il appelle la ligne de garde de la Directrice.)*
 
@@ -328,7 +328,7 @@
 |---|---|---|---|---|
 | 1 | prendre la liberté de | B2 | 실례를 무릅쓰고 ~하다 | 장면 1 |
 | 2 | mettre la table | A2 | 식탁을 차리다 | 장면 1 |
-| 3 | aider à quelque chose | A2 | ~하는 것을 돕다 | 장면 1 |
+| 3 | donner un coup de main | A2 | 거들다, 도와주다 | 장면 1 |
 | 4 | se tenir tranquille | B1 | 얌전히 있다 | 장면 2 |
 | 5 | une identité dormante | C1 | 잠든 신분 (쓰이지 않는 신분) | 장면 4 |
 | 6 | un bouclier | B2 | 방패 | 장면 4 |
@@ -373,7 +373,7 @@
 
 **Morisse** : 요리를 하면 마음이 가라앉아. 날짜 생각을 안 하게 되거든.
 
-**Clément** : 도울 일이 있을까요? 껍질을 벗길까요? 자를까요?
+**Clément** : 도와 드릴까요? 껍질을 벗길까요? 자를까요?
 
 **Morisse** : 상을 차려 주게. 접시 둘, 잔 둘. 수저는 왼쪽 서랍에 있네.
 
@@ -617,7 +617,7 @@
 
 **Morisse** : 가게. 그리고 클레망...
 
-**Clément** : 네?
+**Clément** : 무슨 일이세요?
 
 **Morisse** : 무엇을 찾아내든 기억해 주게. 오늘 밤 내가 손을 탁자 위에 올려 두고 있었다는 것을.
 
@@ -633,13 +633,13 @@
 
 **Le coursier** : 열한 시에 국장실 교환대에서요. 저는 묻지 않습니다.
 
-**Clément** : 오늘 밤 날짜의 출장 명령서네요. "방산 커미션 감사: 즉시 배속."
+**Clément** : 오늘 밤 날짜의 출장 명령서네요. "방산 커미션 감사: 기록실로 즉시 배속."
 
 **Le coursier** : 열어 보지 않았습니다. 안녕히 주무세요.
 
 *(클레망은 문을 닫고 램프 아래서 마지막 장을 읽는다. 서명에서 손이 굳는다.)*
 
-*("승인: D. 르벨, 일명 틸욀." 서명 날짜는 오늘 열네 시 십 분이다.)*
+*("승인: D. 르벨, 일명 틸욀." 서명 날짜는 오늘 열 시 십 분이다.)*
 
 *(그 시각 그는 구청에서 사망 증서를 보고 있었다. 그는 국장의 당직 회선에 전화한다.)*
 

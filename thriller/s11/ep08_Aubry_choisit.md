@@ -106,7 +106,7 @@
 
 **Aubry** : Un traiteur vietnamien, rue de Rivoli. Ils livrent jusqu'à deux heures.
 
-**Clément** : Je prendrai ce que vous prenez. Je ne me sens pas de choisir.
+**Clément** : Je prendrai ce que vous prenez. Je ne me sens pas la force de choisir.
 
 **Aubry** : Allô ? Oui, bonsoir. Deux bo bun, un sans porc, et deux thés au jasmin.
 
@@ -116,7 +116,7 @@
 
 **Le traiteur** : Très bien, madame Berthier. Vingt minutes, environ. Vous payez par carte ou en espèces ?
 
-**Aubry** : En espèces. Le livreur n'aura pas à me demander ma pièce d'identité.
+**Aubry** : En espèces. Une carte laisse une trace, et dans cette maison, les traces ont des lecteurs.
 
 **Le traiteur** : Merci, madame. Bonne soirée, ou plutôt bonne nuit.
 
@@ -136,9 +136,9 @@
 
 **Clément** : Je descends vous payer. Voici vingt euros, gardez la monnaie.
 
-**Le livreur** : C'est trop, monsieur. Vous avez de la chance, il pleut dehors et mes freins sont mouillés.
+**Le livreur** : C'est trop, monsieur. Mais merci : avec cette pluie, un pourboire réchauffe.
 
-**Clément** : Alors vous avez bien mérité le pourboire. Rentrez doucement.
+**Clément** : Vous l'avez bien mérité. Rentrez doucement.
 
 **Le livreur** : Vous travaillez toute la nuit, ici ? Je vous vois souvent, de dehors, par les fenêtres.
 
@@ -307,11 +307,11 @@
 | 3 | la douceur du ton | C1 | 어조의 부드러움 (위협의 완곡한 형태) | 장면 2 |
 | 4 | se terminer d'elles-mêmes | C1 | 저절로 끝나다 (수사의 완곡한 중단) | 장면 2 |
 | 5 | un nom d'emprunt | B2 | 가명 | 장면 4 |
-| 6 | ne pas se sentir de + 동사 | C1 | ~할 기분이 아니다 | 장면 4 |
+| 6 | ne pas se sentir la force de + 동사 | C1 | ~할 기운이 없다 | 장면 4 |
 | 7 | Je note, je ne discute pas | B2 | 적을 뿐 따지지 않는다 | 장면 1 |
 | 8 | être favorable à | B2 | ~에 찬성하다 | 장면 6 |
 | 9 | une clôture définitive | C1 | 최종 폐쇄, 영구 봉인 | 장면 6 |
-| 10 | Je constate, je ne reproche pas | C1 | 탓하는 게 아니라 확인한다 (완곡한 평가) | 장면 6 |
+| 10 | je ne vous le reproche pas, je constate | C1 | 탓하는 게 아니라 확인한다 (완곡한 평가) | 장면 6 |
 | 11 | tolérer / profiter | C1 | 묵인하다 / 이득을 보다 (책임 정도의 구분) | 장면 7 |
 | 12 | reviendrait à détruire les deux | C1 | ~하는 것은 둘 다 부수는 셈이다 (조건법) | 장면 7 |
 | 13 | un marchandage | C1 | 흥정 | 장면 7 |
@@ -418,7 +418,7 @@
 
 **Aubry** : 리볼리 거리의 베트남 음식점이요. 두 시까지 배달해요.
 
-**Clément** : 국장님이 드시는 걸로 먹겠습니다. 고를 기분이 아니라서요.
+**Clément** : 국장님이 드시는 걸로 먹겠습니다. 고를 기운이 없어서요.
 
 **Aubry** : 여보세요? 네, 안녕하세요. 보분 두 개, 하나는 돼지고기 빼고, 그리고 자스민차 둘이요.
 
@@ -428,7 +428,7 @@
 
 **Le traiteur** : 알겠습니다, 베르티에 부인. 이십 분쯤 걸립니다. 카드로 하시겠어요, 현금으로 하시겠어요?
 
-**Aubry** : 현금으로요. 배달원이 신분증을 요구할 일은 없겠죠.
+**Aubry** : 현금으로요. 카드는 흔적을 남기고, 이 건물에서는 흔적을 읽는 사람이 있으니까요.
 
 **Le traiteur** : 감사합니다, 부인. 좋은 저녁, 아니 좋은 밤 되세요.
 
@@ -448,9 +448,9 @@
 
 **Clément** : 제가 내려가서 계산하겠습니다. 20유로예요, 잔돈은 가지세요.
 
-**Le livreur** : 너무 많아요, 손님. 운 좋으시네요, 밖에는 비가 오고 제 브레이크가 젖었거든요.
+**Le livreur** : 너무 많아요, 손님. 그래도 고맙습니다. 이런 빗속에선 팁이 몸을 데워 주죠.
 
-**Clément** : 그럼 팁을 받으실 만하군요. 천천히 돌아가세요.
+**Clément** : 받으실 만합니다. 천천히 돌아가세요.
 
 **Le livreur** : 여기서 밤새 일하세요? 밖에서 창문으로 자주 보이던데요.
 

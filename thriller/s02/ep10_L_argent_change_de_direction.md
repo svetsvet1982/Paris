@@ -8,7 +8,7 @@
 | 난이도 | A2~B1 |
 | 분량 | 대사 144턴 · 장면 10개 · 핵심 표현 20개 |
 
-> 들로름의 회사로 들어온 돈이 룩셈부르크 자매 회사를 거쳐 우라늄 개발 회사 오렐리스로 흘러간다. 클레망은 금액, 날짜, 계좌 명목, 국가를 표로 읽는 법을 쓰며 반도체와 우라늄이 한 줄이라는 것을 확인한다. 아우브리는 니아메 출장을 승인한다.
+> 들로름의 회사로 들어온 돈이 룩셈부르크 자매 회사를 거쳐 우라늄 개발 회사 오렐리스로 흘러간다. 클레망은 금액, 날짜, 계좌 명목, 국가를 표로 읽는 법을 쓰며 반도체와 우라늄이 한 줄이라는 것을 확인한다. 오브리는 니아메 출장을 승인한다.
 
 ---
 
@@ -50,7 +50,7 @@
 
 **La conseillère** : Bonjour monsieur. Que puis-je faire pour vous ?
 
-**Clément** : Bonjour. J'ai un déplacement à l'étranger la semaine prochaine. Je voudrais des francs CFA.
+**Clément** : Bonjour. J'ai peut-être un déplacement à l'étranger la semaine prochaine. Je voudrais des francs CFA.
 
 **La conseillère** : Pour quelle somme ? Nous devons déclarer au-delà d'un certain montant.
 
@@ -104,13 +104,13 @@
 
 **L'analyste** : D'une société enregistrée à Chypre. Libellé : « fourniture de composants ».
 
-**Clément** : Pour des composants que le laboratoire n'a jamais commandés.
+**Clément** : Pour des composants dont je n'ai vu aucun bon de livraison.
 
 **L'analyste** : Je note la remarque, mais je ne la mets pas dans le rapport.
 
 ### 장면 4. La première étape — 지하 2층 열람실, 오후 1시 반
 
-**L'analyste** : Maintenant, la sortie. Dans les quarante-huit heures, Delorme verse tout à sa société sœur.
+**L'analyste** : Maintenant, la sortie. Dans les quarante-huit heures, Delorme verse presque tout à sa société sœur.
 
 **Clément** : Au Luxembourg ?
 
@@ -160,9 +160,9 @@
 
 **Clément** : Donnez-moi l'adresse, ce sera mon fil conducteur.
 
-**L'analyste** : Rue des Banques, troisième étage. Ça ne s'invente pas.
+**L'analyste** : Rue des Banques, troisième étage, porte de droite.
 
-**Clément** : Je l'invente peut-être, mais je le vérifierai.
+**Clément** : Une adresse précise vaut mieux qu'un nom : je la vérifierai.
 
 **L'analyste** : Faites. Je vous envoie une version propre ce soir.
 
@@ -345,13 +345,13 @@
 | 9 | verser à | B1 | ~에게 지급하다·송금하다 | 장면 4 |
 | 10 | société sœur | B1 | 자매 회사 | 장면 4 |
 | 11 | une commission de dix pour cent | B1 | 10퍼센트 수수료 | 장면 4 |
-| 12 | les titres d'un tableau : date, montant, source | B1 | 표의 열 이름 | 장면 5 |
+| 12 | perdre le fil | B1 | 맥락을 잃다 | 장면 5 |
 | 13 | Un tableau sans source, c'est un roman | B2 | 출처 없는 표는 소설이다 | 장면 5 |
 | 14 | le fil conducteur | B2 | 실마리, 일관된 맥락 | 장면 5 |
 | 15 | un café allongé | A2 | 길게 뽑은 커피 (롱 블랙) | 장면 6 |
 | 16 | penser à voix haute | B1 | 소리 내어 생각하다 | 장면 7 |
 | 17 | les points de recoupement | B2 | 교차 확인되는 지점 | 장면 7 |
-| 18 | un schéma de financement | B1 | 자금 조달 구조 | 장면 7·9 |
+| 18 | un schéma de financement | B1 | 자금 조달 구조 | 장면 7 |
 | 19 | le dernier maillon | B2 | 마지막 고리 | 장면 9 |
 | 20 | sous couverture | B1 | 위장 신분으로 | 장면 9 |
 
@@ -395,7 +395,7 @@
 
 **La conseillère** : 안녕하세요. 무엇을 도와드릴까요?
 
-**Clément** : 안녕하세요. 다음 주에 해외 출장이 있습니다. 세파프랑이 필요합니다.
+**Clément** : 안녕하세요. 다음 주에 해외 출장이 있을지도 모릅니다. 세파프랑이 필요합니다.
 
 **La conseillère** : 얼마나요? 일정 금액을 넘으면 신고해야 합니다.
 
@@ -449,13 +449,13 @@
 
 **L'analyste** : 키프로스에 등록된 회사요. 적요는 "부품 공급"입니다.
 
-**Clément** : 연구소가 한 번도 주문한 적 없는 부품에 대해서요.
+**Clément** : 납품서를 한 장도 본 적 없는 부품에 대해서요.
 
 **L'analyste** : 말씀은 적어 두지만 보고서에는 넣지 않겠습니다.
 
 ### 장면 4. La première étape — 지하 2층 열람실, 오후 1시 반
 
-**L'analyste** : 이제 출금입니다. 48시간 안에 들로름이 전액을 자매 회사로 보냅니다.
+**L'analyste** : 이제 출금입니다. 48시간 안에 들로름이 거의 전부를 자매 회사로 보냅니다.
 
 **Clément** : 룩셈부르크로요?
 
@@ -505,9 +505,9 @@
 
 **Clément** : 주소를 주세요. 그게 제 실마리가 될 겁니다.
 
-**L'analyste** : 방크 거리 3층입니다. 지어낼 수 없는 이름이죠.
+**L'analyste** : 방크 거리 3층, 오른쪽 문입니다.
 
-**Clément** : 어쩌면 지어낸 걸 수도 있지만, 확인은 해 보겠습니다.
+**Clément** : 정확한 주소가 이름보다 낫죠. 확인해 보겠습니다.
 
 **L'analyste** : 그러세요. 오늘 밤 깔끔한 버전을 보내 드리겠습니다.
 

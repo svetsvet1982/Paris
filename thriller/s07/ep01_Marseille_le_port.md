@@ -16,7 +16,7 @@
 
 ### 장면 1. Un appel avant Lyon — 파리발 TGV 안, 이른 아침
 
-**Aubry** : Clément, vous m'entendez ? Le réseau est mauvais après Dijon.
+**Aubry** : Clément, vous m'entendez ? Le réseau est mauvais sur cette ligne.
 
 **Clément** : Je vous entends, madame la directrice. Je suis seul dans la voiture.
 
@@ -118,7 +118,7 @@
 
 **Rey** : Vous ne la citerez pas. Je tiens à ma retraite.
 
-### 장면 5. La réunion de coordination — 구항 인근 합동 청사, 오후 1시 반 전
+### 장면 5. La réunion de coordination — 구항 인근 합동 청사, 낮 12시
 
 *(Une salle sans fenêtre. Autour de la table : le commandant Rey, le colonel Vidal de la gendarmerie maritime, une magistrate, Clément.)*
 
@@ -182,7 +182,7 @@
 
 **Collègue** : Arrête, tu ne vas pas recommencer avec tes complots.
 
-**Docker** : Ce n'est pas un complot, c'est un calendrier. Ces conteneurs-là ne sont jamais déplacés par les mêmes équipes. Toujours les mêmes, ils choisissent.
+**Docker** : Ce n'est pas un complot, c'est un calendrier. Ces conteneurs-là, ce sont toujours les mêmes équipes qui les déplacent, et ce sont elles qui choisissent.
 
 **Clément** : Pardon de vous déranger. Je n'ai pas pu m'empêcher d'écouter, c'est votre voix qui porte.
 
@@ -232,7 +232,7 @@
 
 ### 장면 9. Un second rendez-vous — 레이의 사무실, 오후 6시
 
-**Rey** : Voici le tableau de suivi. Quarante lignes, six semaines, et un nom en trop.
+**Rey** : Voici le tableau des arrivées des Antilles sur douze mois. Quarante lignes, et un nom en trop.
 
 **Clément** : Quel nom ?
 
@@ -244,7 +244,7 @@
 
 **Clément** : Je comprends. Et pourquoi me le montrez-vous, à moi ?
 
-**Rey** : Parce que vous avez dit « j'écoute ». Dans cette maison, personne ne dit cela.
+**Rey** : Parce que vous avez dit : « Je viens écouter. » Dans cette maison, personne ne dit cela.
 
 **Clément** : Je ne ferai rien sans vous prévenir. Si je dois poser une question dans votre port, vous serez le premier à la connaître.
 
@@ -266,7 +266,7 @@
 
 **Samir** : C'est mon métier. Demain, neuf heures, un café près des Goudes. Je choisirai la table.
 
-**Clément** : Pourquoi pas le Vieux-Port ? Il y a plus de monde, donc moins de visages.
+**Clément** : Pourquoi pas le Vieux-Port ? Dans la foule, on passe inaperçu.
 
 **Samir** : Justement. À Marseille, trop de monde, c'est trop de gens qui se connaissent. Aux Goudes, personne ne connaît personne.
 
@@ -352,7 +352,7 @@
 
 ### 장면 1. Un appel avant Lyon — 파리발 TGV 안, 이른 아침
 
-**Aubry** : 클레망, 들립니까? 디종을 지나면 신호가 나쁩니다.
+**Aubry** : 클레망, 들립니까? 이 노선은 신호가 나쁩니다.
 
 **Clément** : 들립니다, 국장님. 객차에 저 혼자입니다.
 
@@ -454,7 +454,7 @@
 
 **Rey** : 인용하진 마십시오. 저는 제 연금이 아깝습니다.
 
-### 장면 5. La réunion de coordination — 구항 인근 합동 청사, 오후 1시 반 전
+### 장면 5. La réunion de coordination — 구항 인근 합동 청사, 낮 12시
 
 *(창 없는 회의실. 탁자에는 레이 사령관, 해양 헌병대의 비달 대령, 여성 검사, 클레망이 앉아 있다.)*
 
@@ -518,7 +518,7 @@
 
 **Collègue** : 그만해, 또 음모론 시작하지 말고.
 
-**Docker** : 음모가 아니라 일정이야. 그 컨테이너들은 같은 조가 옮기는 일이 없어. 늘 같은 사람들, 그쪽에서 골라.
+**Docker** : 음모가 아니라 일정이야. 그 컨테이너들은 늘 같은 조가 옮기고, 고르는 것도 그쪽이야.
 
 **Clément** : 방해해서 죄송합니다. 목소리가 커서 안 들을 수가 없었네요.
 
@@ -568,7 +568,7 @@
 
 ### 장면 9. Un second rendez-vous — 레이의 사무실, 오후 6시
 
-**Rey** : 추적표입니다. 사십 줄, 육 주, 그리고 이름 하나가 남습니다.
+**Rey** : 최근 열두 달 앤틸리스발 입항표입니다. 사십 줄, 그리고 이름 하나가 남습니다.
 
 **Clément** : 어떤 이름입니까?
 
@@ -580,7 +580,7 @@
 
 **Clément** : 이해합니다. 그런데 왜 저에게는 보여 주십니까?
 
-**Rey** : 당신이 '듣겠다'고 했으니까요. 이 건물에서 그런 말을 하는 사람은 없습니다.
+**Rey** : 당신이 '들으러 왔다'고 했으니까요. 이 건물에서 그런 말을 하는 사람은 없습니다.
 
 **Clément** : 사령관님께 알리지 않고는 아무것도 하지 않겠습니다. 이 항구에서 질문을 해야 한다면 가장 먼저 아시게 될 겁니다.
 
@@ -602,7 +602,7 @@
 
 **Samir** : 제 일입니다. 내일 아홉 시, 구드 근처 카페에서 보시죠. 탁자는 제가 고르겠습니다.
 
-**Clément** : 구항은 안 됩니까? 사람이 많으면 얼굴이 덜 보이니까요.
+**Clément** : 구항은 안 됩니까? 군중 속에서는 눈에 띄지 않습니다.
 
 **Samir** : 바로 그 때문에요. 마르세유에서 사람이 많다는 건 서로 아는 사람이 많다는 뜻입니다. 구드에서는 아무도 서로를 모릅니다.
 

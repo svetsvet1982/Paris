@@ -14,7 +14,7 @@
 
 ## 1. 원어 대사
 
-### 장면 1. À l'entrée de la base — 비리디 항구 기지, 오전 7시 30분
+### 장면 1. À l'entrée de la base — 아비장 항구 기지, 오전 7시 30분
 
 *(Un portail métallique, deux gardiens, un registre posé sur un pupitre.)*
 
@@ -92,7 +92,7 @@
 
 **Diallo** : Peu de temps ? J'avais réservé la journée entière, d'après mon ordre de mission.
 
-**Le responsable** : Une inspection du jeudi, trois heures, c'est dans le planning révisé.
+**Le responsable** : Une inspection du jeudi, deux heures, c'est dans le planning révisé.
 
 **Diallo** : Je n'ai pas reçu ce planning. Qui l'a signé ?
 
@@ -140,9 +140,9 @@
 
 **Clément** : Donc la règle annuelle n'est pas suivie. Note-le, mentalement.
 
-**Lucie** : Et le troisième ?
+**Lucie** : Le troisième n'a pas de date du tout. Pas même une étiquette.
 
-**Clément** : Sans étiquette. Quelqu'un l'a retirée, ou n'en a jamais posé.
+**Clément** : Quelqu'un l'a retirée, ou n'en a jamais posé. Dans les deux cas, c'est grave.
 
 **Diallo** : Vous avez de bons yeux, monsieur Dubois. Moi, je compte les chaloupes.
 
@@ -160,7 +160,7 @@
 
 **Diallo** : Voici la liste de contrôle de l'inspection. Tout est déjà rempli, je vois.
 
-**Le responsable** : Par mesure de gain de temps. Nous préparons le dossier avant l'arrivée de l'inspecteur.
+**Le responsable** : Pour gagner du temps. Nous préparons le dossier avant l'arrivée de l'inspecteur.
 
 **Diallo** : Vous le préparez ou vous le remplissez ? Ce n'est pas la même chose.
 
@@ -178,13 +178,13 @@
 
 **Clément** : Même la case « essai d'étanchéité des vannes principales » ?
 
-**Le responsable** : Elle est cochée, oui. L'essai est prévu demain.
+**Le responsable** : Elle est cochée, oui. L'essai est prévu samedi.
 
-**Diallo** : L'essai est prévu demain, mais la case est déjà cochée aujourd'hui ?
+**Diallo** : L'essai est prévu samedi, mais la case est déjà cochée aujourd'hui ?
 
 **Le responsable** : C'est une façon de planifier. Le résultat sera confirmé après coup.
 
-**Diallo** : Je vois. Je vous demande de ne rien effacer, je ferai une photocopie de la page.
+**Diallo** : Alors ne touchez à rien. Je ferai une photocopie de la page.
 
 **Le responsable** : Une photocopie ? C'est contraire au règlement interne.
 
@@ -210,7 +210,7 @@
 
 **Diallo** : Je ne me souviens pas de vous. Vous êtes ?
 
-**Bastien** : Bastien Roux, technicien du sous-traitant. Nous nous sommes seulement croisés.
+**Bastien** : Bastien Roux, ingénieur de maintenance du sous-traitant. Nous nous sommes seulement croisés.
 
 **Diallo** : Eh bien, monsieur Roux, je vous demanderai plus tard de répondre à quelques questions.
 
@@ -220,7 +220,7 @@
 
 **Lucie** : Je suis désolée, c'est comme si je lui avais ouvert la porte.
 
-**Clément** : Ce n'est plus utile d'y penser. Regarde son camion, il n'a pas de plaque.
+**Clément** : Inutile d'y penser maintenant. Regarde par la fenêtre : son camion n'a pas de plaque.
 
 ### 장면 7. Le déjeuner au port — 항구 식당 "마키", 낮 12시 40분
 
@@ -248,9 +248,9 @@
 
 **Diallo** : La compagnie, mais il faut mon certificat avant de commencer.
 
-**Clément** : Donc votre signature d'aujourd'hui est une condition pour demain.
+**Clément** : Donc votre signature d'aujourd'hui est une condition pour l'essai.
 
-**Diallo** : Précisément. Et c'est pour cela que la date a été avancée.
+**Diallo** : Précisément. Je crois que c'est pour cela que la date a été avancée.
 
 **Lucie** : Pourquoi une telle hâte ? Quel est l'intérêt ?
 
@@ -258,7 +258,7 @@
 
 ### 장면 8. Ce que dit le calendrier — 항구 식당, 오후 1시 30분
 
-*(Diallo sort de son sac un petit calendrier de poche, déjà couvert de rature.)*
+*(Diallo sort de son sac un petit calendrier de poche, déjà couvert de ratures.)*
 
 **Diallo** : Regardez, mes dates. Jeudi, c'est aujourd'hui : signature. Vendredi : chargement.
 
@@ -284,7 +284,7 @@
 
 **Clément** : Pas de nom, mais une date. Combien de jours avant l'essai ?
 
-**Diallo** : Deux jours exactement. Un délai très court pour une telle décision.
+**Diallo** : Datée de mardi : quatre jours avant l'essai, deux avant mon inspection. Un délai très court pour une telle décision.
 
 **Lucie** : Un délai très court, ou un délai calculé ?
 
@@ -342,7 +342,7 @@
 
 **Lucie** : Tu crois qu'il va se passer quelque chose ?
 
-**Clément** : Je crois qu'il y a trop de coïncidences : date avancée, liste cochée, essai le lendemain.
+**Clément** : Je crois qu'il y a trop de coïncidences : date avancée, liste cochée, essai deux jours après.
 
 **Lucie** : Et Bastien, avec son camion sans plaque ?
 
@@ -393,7 +393,7 @@
 
 ## 3. 한글 번역
 
-### 장면 1. À l'entrée de la base — 비리디 항구 기지, 오전 7시 30분
+### 장면 1. À l'entrée de la base — 아비장 항구 기지, 오전 7시 30분
 
 *(금속 정문, 경비원 둘, 연단 위에 놓인 출입 명부.)*
 
@@ -471,7 +471,7 @@
 
 **Diallo** : 시간이 많지 않다고요? 임무 명령서에는 하루 종일로 되어 있었는데요.
 
-**Le responsable** : 목요일 점검은 3시간입니다, 수정 일정표에 있습니다.
+**Le responsable** : 목요일 점검은 2시간입니다, 수정 일정표에 있습니다.
 
 **Diallo** : 저는 그 일정표를 받은 적이 없습니다. 누가 서명했죠?
 
@@ -519,9 +519,9 @@
 
 **Clément** : 그러니 연 1회 규정이 안 지켜지고 있어. 머릿속으로 적어 둬.
 
-**Lucie** : 세 번째는?
+**Lucie** : 세 번째는 날짜가 아예 없어. 라벨조차 없고.
 
-**Clément** : 라벨이 없어. 누군가 뗐거나, 아예 붙인 적이 없거나.
+**Clément** : 누군가 뗐거나, 아예 붙인 적이 없겠지. 어느 쪽이든 심각해.
 
 **Diallo** : 눈이 좋으시군요, 뒤부아 씨. 저는 구명정을 세고 있어요.
 
@@ -557,13 +557,13 @@
 
 **Clément** : "주 밸브 기밀 시험" 칸도요?
 
-**Le responsable** : 표시돼 있습니다, 네. 시험은 내일 예정입니다.
+**Le responsable** : 표시돼 있습니다, 네. 시험은 토요일 예정입니다.
 
-**Diallo** : 시험은 내일인데 칸은 오늘 이미 표시돼 있다고요?
+**Diallo** : 시험은 토요일인데 칸은 오늘 이미 표시돼 있다고요?
 
 **Le responsable** : 일정을 잡는 한 방식입니다. 결과는 사후에 확정됩니다.
 
-**Diallo** : 알겠습니다. 아무것도 지우지 마십시오, 이 쪽을 복사하겠습니다.
+**Diallo** : 그렇다면 아무것도 건드리지 마십시오. 이 쪽을 복사하겠습니다.
 
 **Le responsable** : 복사요? 사내 규정에 어긋납니다.
 
@@ -589,7 +589,7 @@
 
 **Diallo** : 저는 기억이 안 나는데요. 누구시죠?
 
-**Bastien** : 바스티앵 루, 하청업체 기술자입니다. 그저 마주쳤을 뿐이에요.
+**Bastien** : 바스티앵 루, 하청업체 유지보수 엔지니어입니다. 그저 마주쳤을 뿐이에요.
 
 **Diallo** : 그럼 루 씨, 나중에 몇 가지 질문에 답해 주셔야겠습니다.
 
@@ -599,7 +599,7 @@
 
 **Lucie** : 미안해, 내가 문을 열어 준 것 같아.
 
-**Clément** : 이제 생각해 봐야 소용없어. 그의 트럭을 봐, 번호판이 없어.
+**Clément** : 지금 그 생각해 봐야 소용없어. 창밖을 봐, 그의 트럭엔 번호판이 없어.
 
 ### 장면 7. Le déjeuner au port — 항구 식당 "마키", 낮 12시 40분
 
@@ -627,9 +627,9 @@
 
 **Diallo** : 회사가 정합니다만, 시작 전에 제 증명서가 있어야 합니다.
 
-**Clément** : 그러니 오늘의 서명이 내일을 위한 조건이군요.
+**Clément** : 그러니 오늘의 서명이 시험을 위한 조건이군요.
 
-**Diallo** : 정확합니다. 그래서 날짜가 앞당겨진 거예요.
+**Diallo** : 정확합니다. 아마 그래서 날짜가 앞당겨진 걸 거예요.
 
 **Lucie** : 왜 이렇게 서두르죠? 무슨 이득이 있어요?
 
@@ -663,7 +663,7 @@
 
 **Clément** : 이름은 없고 날짜는 있군요. 시험 며칠 전입니까?
 
-**Diallo** : 정확히 이틀 전입니다. 이런 결정치고는 아주 짧은 기간이죠.
+**Diallo** : 화요일자입니다. 시험 나흘 전, 제 점검 이틀 전이죠. 이런 결정치고는 아주 짧은 기간이에요.
 
 **Lucie** : 아주 짧은 기간, 아니면 계산된 기간?
 
@@ -721,7 +721,7 @@
 
 **Lucie** : 무슨 일이 일어날 거라고 생각해?
 
-**Clément** : 우연이 너무 많다고 생각해. 앞당겨진 날짜, 미리 표시된 목록, 다음 날의 시험.
+**Clément** : 우연이 너무 많다고 생각해. 앞당겨진 날짜, 미리 표시된 목록, 이틀 뒤의 시험.
 
 **Lucie** : 번호판 없는 트럭을 탄 바스티앵은?
 
@@ -739,4 +739,4 @@
 
 **Lucie** : 일부러 이 플랫폼으로 우리를 보낸다는 거야?
 
-**Clément** : 아무 말도 안 하고 싶어. 자. 토요일 5시에 승선하게 될 거야.
+**Clément** : 아무 말도 하지 않겠어. 자. 토요일 5시에 승선하게 될 거야.

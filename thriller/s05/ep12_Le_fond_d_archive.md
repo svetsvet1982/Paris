@@ -16,7 +16,7 @@
 
 ### 장면 1. La clé du sous-sol — 별관 입구, 아침 아홉 시
 
-**Le gardien** : Bonjour. Vos badges, messieurs, et le bon de sortie du fonds ancien.
+**Le gardien** : Bonjour. Vos badges, messieurs, et le bon d'accès au fonds ancien.
 
 **Clément** : Voici le mien. Monsieur Morisse est mon accompagnateur, il est retraité.
 
@@ -180,7 +180,7 @@
 
 **Clément** : Qui ?
 
-**Morisse** : Un jeune homme qui est entré à l'archive en quatre-vingt-quinze. Rémi Bastide.
+**Morisse** : Un jeune homme qui est entré aux archives en quatre-vingt-quinze. Rémi Bastide.
 
 **Clément** : Votre ancien subordonné.
 
@@ -224,9 +224,9 @@
 
 **Morisse** : Je me protège de ce que je pourrais découvrir. Ce n'est pas pareil.
 
-**Clément** : Je comprends.
+**Clément** : Vous protéger de quoi, exactement ?
 
-**Morisse** : Non, tu ne comprends pas encore. Mais tu comprendras, et ce jour-là, tu me pardonneras.
+**Morisse** : Tu ne comprends pas encore. Mais tu comprendras, et ce jour-là, tu me pardonneras.
 
 ### 장면 8. Les témoins — 지하 보관소, 오후 세 시 사십
 
@@ -244,7 +244,7 @@
 
 **Clément** : Si quelqu'un ouvre le dossier...
 
-**Morisse** : La bandelette tombera ou sera remise autrement. On saura qu'on est passé avant nous.
+**Morisse** : La bandelette tombera ou sera remise autrement. On saura que quelqu'un est passé avant nous.
 
 **Clément** : C'est ingénieux et très simple.
 
@@ -322,7 +322,7 @@
 
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
-| 1 | un bon de sortie | B1 | 출입증, 반출 허가서 | 장면 1 |
+| 1 | un bon d'accès | B1 | 출입 허가서 | 장면 1 |
 | 2 | valable une journée | B1 | 하루 동안 유효한 | 장면 1 |
 | 3 | pour le décor | B2 | 장식으로, 겉치레로 | 장면 1 |
 | 4 | la cote | C1 | 분류 번호 | 장면 2 |
@@ -349,7 +349,7 @@
 
 ### 장면 1. La clé du sous-sol — 별관 입구, 아침 아홉 시
 
-**Le gardien** : 안녕하세요. 두 분 배지와 옛 기록 보관소 출입증을 보여 주세요.
+**Le gardien** : 안녕하세요. 두 분 배지와 옛 기록 보관소 출입 허가서를 보여 주세요.
 
 **Clément** : 제 배지입니다. 모리스 씨는 제 동행인이고 퇴직자입니다.
 
@@ -557,9 +557,9 @@
 
 **Morisse** : 내가 알게 될지도 모르는 것에서 나를 보호하는 거야. 같은 일이 아니지.
 
-**Clément** : 이해합니다.
+**Clément** : 정확히 무엇으로부터요?
 
-**Morisse** : 아니, 아직은 몰라. 하지만 알게 될 거고, 그날 나를 용서하게 될 걸세.
+**Morisse** : 아직은 모르겠지. 하지만 알게 될 거고, 그날 나를 용서하게 될 걸세.
 
 ### 장면 8. Les témoins — 지하 보관소, 오후 세 시 사십
 

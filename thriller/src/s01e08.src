@@ -8,15 +8,15 @@
 @summary: 클레망은 호텔을 떠나 니아메 공항과 기내, 파리 공항에서 같은 얼굴을 두 번, 세 번 마주친다. 그는 서점, 화장실, 환승 통로를 이용해 일부러 길을 돌고, 마지막으로 택시 기사에게 경로를 지시해 미행을 확인한다. 집에 돌아와 어머니에게 전화한다.
 
 ## 1. Le départ de l'hôtel — 호텔 프런트, 아침 7시
-Le réceptionniste: Bonjour monsieur Marchal. Vous nous quittez déjà ? || 안녕하세요, 마르샬 씨. 벌써 떠나십니까?
+Le réceptionniste: Bonjour monsieur Maurel. Vous nous quittez déjà ? || 안녕하세요, 모렐 씨. 벌써 떠나십니까?
 Clément: Oui, mon vol est à dix heures. Je voudrais régler ma note. || 네, 비행기가 10시입니다. 숙박비를 계산하고 싶어요.
-Le réceptionniste: Cinq nuits, chambre trois cent douze, avec les petits déjeuners. Voici la facture. || 닷새 밤, 312호, 아침 식사 포함입니다. 청구서 여기 있습니다.
+Le réceptionniste: Quatre nuits, chambre trois cent douze, avec les petits déjeuners. Voici la facture. || 나흘 밤, 312호, 아침 식사 포함입니다. 청구서 여기 있습니다.
 Clément: Il y a une erreur : je n'ai pris le minibar qu'une fois. || 잘못된 게 있네요. 미니바는 한 번밖에 안 썼어요.
-Le réceptionniste: Vous avez raison, je corrige. Voilà, c'est cent douze mille francs. || 맞습니다, 수정하겠습니다. 자, 11만2천 프랑입니다.
+Le réceptionniste: Vous avez raison, je corrige. Voilà, c'est quatre-vingt-dix mille francs CFA. || 맞습니다, 수정하겠습니다. 자, 9만 CFA프랑입니다.
 Clément: Je paie par carte. Et je voudrais un reçu détaillé, s'il vous plaît. || 카드로 내겠습니다. 상세 영수증도 부탁합니다.
 Le réceptionniste: Bien sûr. Voulez-vous aussi une facture au nom de votre cabinet ? || 물론이죠. 소속 사무소 명의의 청구서도 필요하세요?
 Clément: Oui, Delmas Conseil, avec l'adresse de Paris. || 네, 델마 컨설팅, 파리 주소로요.
-Le réceptionniste: Voilà. J'ai gardé votre passeport en sécurité, le voici. || 여기 있습니다. 여권은 안전하게 보관했어요, 돌려드립니다.
+Le réceptionniste: Voilà. Vérifiez bien que vous n'avez rien oublié dans le coffre de la chambre. || 여기 있습니다. 방 금고에 두고 가신 물건이 없는지 잘 확인하세요.
 Clément: Merci pour tout. Le personnel a été très aimable. || 모든 게 고맙습니다. 직원분들이 아주 친절했어요.
 Le réceptionniste: Votre voiture vous attend devant. Moussa est déjà là. || 차가 앞에서 기다립니다. 무사가 이미 와 있어요.
 Moussa: Bonjour, monsieur. Je mets la valise dans le coffre. Vous êtes prêt ? || 안녕하세요, 손님. 가방을 트렁크에 싣겠습니다. 준비되셨나요?
@@ -25,7 +25,7 @@ Moussa: Pas de souci. À cette heure, la route est vide. || 걱정 마세요. �
 
 ## 2. Le hall de départ — 니아메 공항, 오전 8시
 L'agent: Bonjour. Passeport et billet, s'il vous plaît. || 안녕하세요. 여권과 항공권 부탁드립니다.
-Clément: Voici. Marchal, Niamey-Paris. J'ai une valise à enregistrer. || 여기요. 마르샬, 니아메-파리. 부칠 가방이 하나 있습니다.
+Clément: Voici. Maurel, Niamey-Paris. J'ai une valise à enregistrer. || 여기요. 모렐, 니아메-파리. 부칠 가방이 하나 있습니다.
 L'agent: Posez-la sur la balance. Dix-neuf kilos. C'est bon. || 저울에 올려 주세요. 19킬로. 괜찮습니다.
 Clément: Je peux avoir une place près d'un hublot ? Cette fois, je veux voir le désert. || 창가 쪽 자리 가능할까요? 이번엔 사막을 보고 싶어요.
 L'agent: Il reste le siège quatorze A. Voilà votre carte d'embarquement. || 14A 좌석이 남았습니다. 탑승권 드립니다.
@@ -55,11 +55,11 @@ Clément: Voilà. Je vous remercie. Je paie en espèces. || 그렇군요. 감사
 La vendeuse: Merci. Voici votre sac. Bon voyage ! || 감사합니다. 쇼핑백 여기 있습니다. 즐거운 여행 되세요!
 
 ## 4. À la porte d'embarquement — 게이트 2
-Clément: Pardon, mademoiselle, c'est bien la porte pour Paris ? || 실례합니다, 아가씨. 여기가 파리행 게이트가 맞나요?
+Clément: Pardon, madame, c'est bien la porte pour Paris ? || 실례합니다, 부인. 여기가 파리행 게이트가 맞나요?
 Mme Lefèvre: Oui, mais l'embarquement est retardé de vingt minutes. || 네, 그런데 탑승이 20분 지연됐어요.
 Clément: Quel dommage. Je peux m'asseoir à côté de vous ? || 아쉽네요. 옆에 앉아도 될까요?
 Mme Lefèvre: Je vous en prie. Appelez-moi Claire, ce sera plus simple. || 앉으세요. 클레르라고 불러 주세요, 그게 더 간단해요.
-Clément: Julien. Vous rentrez en France pour longtemps ? || 쥘리앵입니다. 프랑스에는 오래 계실 건가요?
+Clément: Loïc. Vous rentrez en France pour longtemps ? || 로이크입니다. 프랑스에는 오래 계실 건가요?
 Mme Lefèvre: Je pars voir mes petits-enfants à Bordeaux. Je suis professeure retraitée. || 보르도의 손주들을 보러 갑니다. 퇴직 교사예요.
 Clément: Quelle matière enseigniez-vous ? || 어떤 과목을 가르치셨어요?
 Mme Lefèvre: L'histoire. J'ai passé trente ans à raconter des guerres que personne ne voulait écouter. || 역사요. 30년 동안 아무도 듣고 싶어 하지 않는 전쟁 이야기를 했죠.
@@ -76,7 +76,7 @@ L'hôtesse: Mesdames et messieurs, bienvenue à bord. Rangez vos bagages. || 승
 Clément: Pardon, je peux mettre mon sac ici ? || 실례합니다, 제 가방을 여기 넣어도 될까요?
 L'hôtesse: Oui, dans le compartiment au-dessus. Voulez-vous de l'aide ? || 네, 머리 위 선반에요. 도와드릴까요?
 Clément: Non, merci. Je me retourne un instant. Pardon. || 괜찮습니다. 잠깐 뒤를 돌아볼게요. 실례합니다.
-> Il compte les rangs. L'homme à la veste beige est assis en vingt-deux D, quatre rangées derrière. || 그는 열을 센다. 베이지 재킷의 남자는 네 줄 뒤 22D에 앉아 있다.
+> Il compte les rangs. L'homme à la veste beige est assis en vingt-deux D, huit rangées derrière. || 그는 열을 센다. 베이지 재킷의 남자는 여덟 줄 뒤 22D에 앉아 있다.
 L'hôtesse: Vous cherchez quelqu'un, monsieur ? || 누구를 찾으세요, 손님?
 Clément: Non, je cherche la sortie de secours, par habitude. || 아니요, 습관적으로 비상구를 찾았어요.
 L'hôtesse: Elle est ici, devant et derrière. Asseyez-vous, nous allons décoller. || 앞과 뒤 여기 있습니다. 앉으세요, 이륙합니다.
@@ -89,14 +89,14 @@ Clément: Je dors un peu, si cela ne vous dérange pas. Réveillez-moi au repas.
 
 ## 6. L'arrivée — 파리 샤를 드 골 공항, 오후 3시
 Le policier: Passeport, s'il vous plaît. Vous arrivez de Niamey ? || 여권 주세요. 니아메에서 오셨습니까?
-Clément: Oui, après cinq jours de voyage d'affaires. || 네, 닷새 출장 후입니다.
+Clément: Oui, après quatre jours de voyage d'affaires. || 네, 나흘 출장 후입니다.
 Le policier: Vous n'avez rien à déclarer ? || 신고할 물품 없습니까?
 Clément: Un foulard et un tissu, c'est tout. || 스카프 하나와 천 한 장뿐입니다.
-Le policier: Très bien. Bon retour en France, monsieur Marchal. || 좋습니다. 프랑스에 돌아오신 걸 환영합니다, 마르샬 씨.
-Clément: Merci. Le passeport est bon pour cette fois, n'est-ce pas ? || 감사합니다. 이번엔 여권에 문제없죠?
+Le policier: Très bien. Bon retour en France, monsieur Maurel. || 좋습니다. 프랑스에 돌아오신 걸 환영합니다, 모렐 씨.
+Clément: Merci. Tout est en ordre, n'est-ce pas ? || 감사합니다. 다 정상이죠?
 Le policier: Pourquoi, il y aurait un problème ? Non, tout est en règle. Passez. || 왜요, 문제가 있어야 하나요? 아니요, 다 정상입니다. 지나가세요.
 > Clément sourit : c'est la première fois qu'il répond à un faux nom sans y penser. || 클레망은 미소 짓는다. 가짜 이름에 생각 없이 대답한 건 처음이다.
-Mme Lefèvre: Au revoir, monsieur Marchal. Faites attention à vos contrats. || 안녕히 가세요, 마르샬 씨. 계약서 조심하세요.
+Mme Lefèvre: Au revoir, monsieur Maurel. Faites attention à vos contrats. || 안녕히 가세요, 모렐 씨. 계약서 조심하세요.
 Clément: Au revoir, madame. Embrassez vos petits-enfants. || 안녕히 가세요, 부인. 손주들을 안아 주세요.
 > Au tapis à bagages, la veste beige est de nouveau là, à quinze mètres : troisième fois, ce n'est plus un hasard. || 수하물 벨트에서 베이지 재킷이 다시 열다섯 걸음 떨어진 곳에 있다. 세 번째, 더는 우연이 아니다.
 
@@ -119,7 +119,7 @@ Clément: Oui. Je paie en carte et je pars. || 네. 카드로 계산하고 가�
 ## 8. Le train — RER B, 오후 4시 반
 > Dans la rame, Clément s'assied face à la porte, lit son guide de Lyon et surveille le reflet de la vitre. || 객차 안에서 클레망은 문을 마주 보고 앉아 리옹 안내서를 읽으며 유리창 속 반사를 살핀다.
 Le contrôleur: Contrôle des titres de transport, messieurs dames ! || 승차권 검사입니다, 여러분!
-Clément: Voici mon billet. Je descends à Gare du Nord. || 여기 제 표입니다. 북역에서 내립니다.
+Clément: Voici mon billet. Je descends à Châtelet. || 여기 제 표입니다. 샤틀레에서 내립니다.
 Le contrôleur: C'est bon. Mais vous êtes monté à l'aéroport, n'est-ce pas ? || 괜찮습니다. 하지만 공항에서 타셨죠?
 Clément: Oui, cela fait vingt minutes que je suis dans le train. || 네, 기차에 탄 지 20분 됐어요.
 Le contrôleur: Bon retour à Paris, monsieur. Il fait plus frais qu'au Niger ? || 파리에 돌아오신 걸 환영합니다. 니제르보다 시원한가요?
@@ -169,11 +169,11 @@ La mère: Qui voudrait m'appeler pour parler de toi ? || 누가 나한테 전화
 Clément: Personne, j'espère. C'est une simple précaution. || 아무도 없을 거예요. 단순한 조심입니다.
 La mère: Tu me fais peur, Clément. Tu travailles toujours dans les bureaux ? || 겁주는구나, 클레망. 여전히 사무실에서 일하는 거지?
 Clément: Oui, maman, dans les bureaux. Je t'embrasse. À dimanche. || 네, 엄마, 사무실에서요. 사랑해요. 일요일에 봐요.
-> Il pose le téléphone, ferme la porte à double tour, et vérifie la fenêtre. Le fil blanc tendu entre la porte et le mur est intact : personne n'est entré. || 그는 전화를 내려놓고 문을 이중으로 잠그고 창문을 확인한다. 머리카락은 아직 옷장 위에 있다.
+> Il pose le téléphone, ferme la porte à double tour, et vérifie la fenêtre. Le fil blanc tendu entre la porte et le mur est intact : personne n'est entré. || 그는 전화를 내려놓고 문을 이중으로 잠그고 창문을 확인한다. 문과 벽 사이에 팽팽히 건 흰 실은 그대로다. 아무도 들어오지 않았다.
 
 @expressions
 régler sa note | B1 | 숙박·식사비를 계산하다 | 장면 1
-une facture détaillée | B1 | 상세 청구서 | 장면 1
+un reçu détaillé | B1 | 상세 영수증 | 장면 1
 Pas de souci | A2 | 걱정 마세요 | 장면 1
 une carte d'embarquement | A2 | 탑승권 | 장면 2
 près du hublot | A2 | 창가 쪽 | 장면 2

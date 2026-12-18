@@ -50,7 +50,7 @@
 
 ### 장면 2. Le taxi — 루안다 거리, 오전 9시 15분
 
-**Clément** : Bonjour monsieur. Vous allez à l'avenue de la Liberté ?
+**Clément** : Bonjour monsieur. Vous êtes libre ? Nous allons dans le centre.
 
 **Le chauffeur** : Je vais partout, patron. Où voulez-vous aller exactement ?
 
@@ -66,13 +66,13 @@
 
 **Le chauffeur** : Quinze ? Madame, avec l'essence, les embouteillages, la famille…
 
-**Clément** : Vingt, et je vous donne un pourboire si nous arrivons avant dix heures.
+**Clément** : Vingt, et je vous donnerai un pourboire si nous arrivons avant dix heures.
 
 **Le chauffeur** : Vingt-cinq, et je prends les petites rues. Vous ne verrez pas la mer.
 
 **Clément** : Vingt-cinq, d'accord. La mer, je l'ai déjà vue.
 
-*(Le taxi démarre sur un chemin de terre bordé de petits étals.)*
+*(Le taxi démarre dans une ruelle bordée de petits étals.)*
 
 **Le chauffeur** : Vous êtes ici pour le pétrole, comme tous les étrangers ?
 
@@ -136,11 +136,11 @@
 
 **Clément** : Oui. Passons au partage. Tu connais le principe du « cost oil » ?
 
-**Lucie** : Vaguement. Explique-moi comme à Mercier le premier jour.
+**Lucie** : Vaguement. Explique-moi comme Mercier le ferait le premier jour.
 
 **Clément** : La société investit d'abord. Elle récupère ses dépenses sur la production : c'est le recouvrement des coûts.
 
-**Lucie** : Et ensuite ?
+**Lucie** : Et quand tout est récupéré, qui touche quoi ?
 
 **Clément** : Ce qui reste, le « profit », se partage entre l'État et la société.
 
@@ -214,7 +214,7 @@
 
 ### 장면 7. Le déjeuner sur le pouce — 사무실 근처 길가 식당, 오후 1시
 
-**Lucie** : Je n'ai rien mangé depuis hier soir. Prenons un sandwich, vite.
+**Lucie** : Je n'ai rien mangé depuis le petit déjeuner. Prenons un sandwich, vite.
 
 **Clément** : Il y a un petit restaurant de l'autre côté de la rue.
 
@@ -254,7 +254,7 @@
 
 **Clément** : Forage, ça va. Pipelines, ça va. Sécurité, c'est loin de la fourchette.
 
-**Lucie** : Cinq à huit pour cent d'habitude. Ici, moins de un.
+**Lucie** : Cinq à huit pour cent d'habitude. Ici, moins d'un.
 
 **Clément** : Tu es sûre de tes chiffres ? Ils viennent d'où ?
 
@@ -308,7 +308,7 @@
 
 ### 장면 10. Le retour en taxi — 루안다 거리, 저녁 7시
 
-*(Ils sont montés dans un autre taxi, un vieux modèle sans climatisation.)*
+*(Ils sont dans un autre taxi, un vieux modèle sans climatisation.)*
 
 **Le chauffeur** : Bonsoir. Vous allez à l'hôtel de la baie, c'est bien ça ?
 
@@ -334,7 +334,7 @@
 
 **Lucie** : Les adjectifs, c'est ce qui fait peur aux directeurs.
 
-**Clément** : Au contraire, c'est ce qui les fait sourire. Demain, nous cherchons la version B.
+**Clément** : Et c'est ce qui les endort. Sans adjectifs, ils lisent jusqu'au bout. Demain, nous cherchons la version B.
 
 **Lucie** : Comment ? On ne connaît même pas son existence officielle.
 
@@ -379,7 +379,7 @@
 
 **Clément** : 전혀요, 의원님. 전화를 기다리고 있었습니다.
 
-**Dos Santos** : 알메이다가 선생이 귀가 밝다고 하더군요. 작은 일을 하나 맡기고 싶습니다.
+**Dos Santos** : 알메이다가 선생님이 귀가 밝다고 하더군요. 작은 일을 하나 맡기고 싶습니다.
 
 **Clément** : 말씀하십시오. 무슨 일입니까?
 
@@ -407,7 +407,7 @@
 
 ### 장면 2. Le taxi — 루안다 거리, 오전 9시 15분
 
-**Clément** : 안녕하세요. 자유 대로로 가십니까?
+**Clément** : 안녕하세요. 손님 받으십니까? 시내 중심으로 가려는데요.
 
 **Le chauffeur** : 어디든 갑니다, 사장님. 정확히 어디로 가시려고요?
 
@@ -429,7 +429,7 @@
 
 **Clément** : 25달러, 좋습니다. 바다는 이미 봤어요.
 
-*(택시가 작은 노점들이 늘어선 흙길로 출발한다.)*
+*(택시가 작은 노점들이 늘어선 골목으로 출발한다.)*
 
 **Le chauffeur** : 다른 외국인들처럼 석유 때문에 오셨습니까?
 
@@ -493,11 +493,11 @@
 
 **Clément** : 응. 배분으로 넘어가자. "코스트 오일" 개념 알지?
 
-**Lucie** : 어렴풋이. 메르시에의 첫날처럼 설명해 줘.
+**Lucie** : 어렴풋이. 메르시에가 첫날 했을 법하게 설명해 줘.
 
 **Clément** : 회사가 먼저 투자해. 그다음 생산물에서 지출을 회수하는데, 그게 비용 회수야.
 
-**Lucie** : 그다음엔?
+**Lucie** : 다 회수하고 나면 누가 얼마를 받아?
 
 **Clément** : 남는 것, 즉 "이익"은 국가와 회사가 나눠 가져.
 
@@ -511,7 +511,7 @@
 
 **Clément** : 후한 편이지만 비정상은 아니야. 계속해.
 
-**Lucie** : 시추비, 케이블, 송유관, 인건비, 보험. 전부 상세해.
+**Lucie** : 시추비, 케이블, 가스관, 인건비, 보험. 전부 상세해.
 
 **Clément** : 각 항목의 상한은 누가 정해?
 
@@ -571,7 +571,7 @@
 
 ### 장면 7. Le déjeuner sur le pouce — 사무실 근처 길가 식당, 오후 1시
 
-**Lucie** : 어젯밤부터 아무것도 못 먹었어. 샌드위치 먹자, 빨리.
+**Lucie** : 아침 이후로 아무것도 못 먹었어. 샌드위치 먹자, 빨리.
 
 **Clément** : 길 건너편에 작은 식당이 있어.
 
@@ -583,7 +583,7 @@
 
 **Clément** : 오늘의 요리와 물 한 병 주세요.
 
-**Lucie** : 저도 같은 걸로, 단 고추는 빼 주세요.
+**Lucie** : 저도 같은 걸로, 단, 고추는 빼 주세요.
 
 **La serveuse** : 알겠습니다. 두 분이 12달러입니다.
 
@@ -609,7 +609,7 @@
 
 **Lucie** : 맞아. 오른쪽은 각 항목의 통상 범위를 백분율로 적었어.
 
-**Clément** : 시추는 괜찮고 송유관도 괜찮아. 안전은 통상 범위에서 멀어.
+**Clément** : 시추는 괜찮고 가스관도 괜찮아. 안전은 통상 범위에서 멀어.
 
 **Lucie** : 보통은 5~8퍼센트야. 여기선 1퍼센트 미만이고.
 
@@ -661,11 +661,11 @@
 
 **Lucie** : 혹은 올바른 방향으로 잘못 읽어 주길 바라거나.
 
-**Clément** : 쪽수와 부록 번호만 기억하자. 나머지는 없어.
+**Clément** : 쪽수와 부록 번호만 기억하자. 그 외엔 아무것도 적지 말고.
 
 ### 장면 10. Le retour en taxi — 루안다 거리, 저녁 7시
 
-*(에어컨 없는 낡은 모델의 다른 택시를 탔다.)*
+*(그들은 에어컨 없는 낡은 모델의 다른 택시에 타 있다.)*
 
 **Le chauffeur** : 안녕하세요. 만 쪽 호텔로 가시는 거 맞죠?
 
@@ -691,7 +691,7 @@
 
 **Lucie** : 형용사가 국장들을 겁먹게 하지.
 
-**Clément** : 오히려 웃게 만드는 게 형용사야. 내일은 B판을 찾자.
+**Clément** : 그리고 잠들게도 하지. 형용사가 없으면 끝까지 읽어. 내일은 B판을 찾자.
 
 **Lucie** : 어떻게? 공식적으로 존재하는지조차 모르는데.
 

@@ -16,7 +16,7 @@
 
 ### 장면 1. Deux noms sur une feuille — 오브리의 집무실, 오전 8시
 
-**Aubry** : Asseyez-vous, Laporte. Je n'ai pas beaucoup de temps, mais vous en aurez besoin de plus que moi.
+**Aubry** : Asseyez-vous, Laporte. Je n'ai pas beaucoup de temps, mais vous aurez besoin de plus de temps que moi.
 
 **Clément** : Je vous écoute, madame la directrice.
 
@@ -104,7 +104,7 @@
 
 **L'archiviste** : Quatre colonnes pour deux hommes ? Vous êtes méthodique.
 
-**Clément** : Il vaut mieux être méthodique que injuste.
+**Clément** : Il vaut mieux être méthodique qu'injuste.
 
 ### 장면 4. Le déjeuner — 브라스리 르 샤틀렝, 낮 12시 반
 
@@ -198,9 +198,9 @@
 
 **Clément** : Premier critère : l'accès. Garnier voit les originaux, Roy ne reçoit que des copies certifiées.
 
-**L'analyste** : Je vous suis. Continuez.
+**L'analyste** : Et les copies certifiées, c'est la Direction qui les certifie ?
 
-**Clément** : Deuxième critère : le mobile. Roy a des dettes, Garnier n'en a pas, ce qui est plus troublant.
+**Clément** : Oui, ce qui limite Roy. Deuxième critère : le mobile. Roy a des dettes, Garnier n'en a pas, ce qui est plus troublant.
 
 **L'analyste** : Pourquoi plus troublant ? Une absence de dette, ce n'est pas un indice.
 
@@ -326,7 +326,7 @@
 | 4 | Un alibi n'est qu'une absence | C1 | 알리바이는 부재일 뿐 (관용적 경구) | 장면 1 |
 | 5 | une grille de critères | B2 | 평가 기준표 | 장면 1·7 |
 | 6 | Tu me flattes | B2 | 과찬이다 | 장면 2 |
-| 7 | Tu me dois un café | B1 | 커피 한 잔 빚졌어 | 장면 2·8 |
+| 7 | Tu me dois un café | B1 | 커피 한 잔 빚졌어 | 장면 2 |
 | 8 | Je consulte sur place | B2 | 현장에서 열람하다 | 장면 3 |
 | 9 | les relevés d'accès | B2 | 접근 기록 | 장면 3 |
 | 10 | Il vaut mieux être méthodique | B2 | 체계적인 편이 낫다 | 장면 3 |
@@ -530,9 +530,9 @@
 
 **Clément** : 첫째 기준, 접근. Garnier는 원본을 보고 Roy는 인증 사본만 받는다.
 
-**L'analyste** : 따라가고 있어요. 계속하세요.
+**L'analyste** : 인증 사본은 본청이 인증하는 건가요?
 
-**Clément** : 둘째 기준, 동기. Roy에겐 빚이 있고 Garnier에겐 없다. 그쪽이 더 수상쩍다.
+**Clément** : 그렇죠, 그래서 Roy의 폭이 좁아집니다. 둘째 기준, 동기. Roy에겐 빚이 있고 Garnier에겐 없다. 그쪽이 더 수상쩍다.
 
 **L'analyste** : 왜 더 수상하죠? 빚이 없다는 건 단서가 아닌데요.
 

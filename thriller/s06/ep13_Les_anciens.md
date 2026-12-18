@@ -6,7 +6,7 @@
 | 첩보 기술 | 은퇴자 모임 활용 (구실 만들기, 경청, 반복되는 문구 포착) |
 | 일상 장면 | 연회·오찬 식탁 대화 |
 | 난이도 | B2 중심 |
-| 분량 | 대사 143턴 · 장면 10개 · 핵심 표현 20개 |
+| 분량 | 대사 145턴 · 장면 10개 · 핵심 표현 20개 |
 
 > 클레망은 발몽 전 직원들의 연례 오찬에 "회사 역사서를 준비하는 사람"으로 초대받는다. 식탁에서 회계부 시절 이야기가 이어지는 가운데 제라르 르무안이라는 이름이 처음 나오고, 모두가 그를 "좋은 사람"이라는 똑같은 말로 묘사한다. 그 일치 자체가 클레망에게는 하나의 단서가 된다.
 
@@ -110,7 +110,7 @@
 
 ### 장면 4. Le plan de table — 마로니에 홀, 낮 1시
 
-*(Quatre-vingts couverts, des nappes blanches, des menus calligraphiés posés sur les assiettes.)*
+*(Soixante couverts, des nappes blanches, des menus calligraphiés posés sur les assiettes.)*
 
 **Bertin** : Mesdames, messieurs, je vous prie de vous asseoir. Le chef a préparé une jolie surprise.
 
@@ -194,9 +194,13 @@
 
 **Clément** : Un sept barré. Voilà un détail charmant. Vous vous en souvenez bien.
 
-**Le vieux Roger** : Je corrigeais ses notes de service. Impossible d'oublier cette graphie.
+**Le vieux Roger** : Je relisais ses notes de service. Impossible d'oublier cette graphie.
 
-**Madame Garnaud** : Roger, vous bavardez. Laissez ce jeune homme manger son fromage.
+**Clément** : Vous en avez gardé quelques-unes ? Pour un livre, ce serait un trésor.
+
+**Le vieux Roger** : Dans une boîte à chaussures, au grenier. Donnez-moi votre adresse, je vous les enverrai.
+
+**Madame Garnaud** : Roger, tu bavardes. Laisse ce jeune homme manger son fromage.
 
 **Clément** : Au contraire, je trouve que c'est très instructif.
 
@@ -252,7 +256,7 @@
 
 **Bertin** : Vous êtes quelqu'un de bien, monsieur Laporte. Je le sens.
 
-**Clément** : Vous avez dit la même chose de Lemoine. Il doit être une référence.
+**Clément** : Tout le monde dit la même chose de Lemoine. Il doit être une référence.
 
 **Bertin** : Prenez-le comme un éloge, ne l'analysez pas.
 
@@ -290,7 +294,7 @@
 
 **Clément** : Fatigue. Un mot très pratique.
 
-**Madame Garnaud** : Comme « bon garçon ». Les mots qu'on dit pour ne pas avoir à en dire d'autres.
+**Madame Garnaud** : Comme « un homme bien ». Les mots qu'on dit pour ne pas avoir à en dire d'autres.
 
 **Clément** : Vous êtes plus fine que vous ne le laissez paraître, madame.
 
@@ -298,7 +302,7 @@
 
 ### 장면 10. Le bilan — 생제르맹 대로, 오후 4시
 
-*(Sur le trottoir, Clément compte sur ses doigts, puis reprend son carnet.)*
+*(Sur le trottoir, Clément compte sur ses doigts, puis reprend son carnet. Son téléphone sonne : Aubry.)*
 
 *(« Un homme bien », onze fois, par sept personnes différentes. À aucun moment le mot « talentueux ».)*
 
@@ -341,7 +345,7 @@
 | 5 | pourvu que + 접속법 | B2 | ~하기만 한다면, ~이길 바란다 | 장면 4 |
 | 6 | un velouté de potiron | B1 | 단호박 수프 | 장면 4 |
 | 7 | les petites mains | B2 | 눈에 띄지 않는 실무진, 작은 일손들 | 장면 4 |
-| 8 | un homme bien | B1 | 좋은 사람 (사회적 평판의 표현) | 장면 5·10 |
+| 8 | un homme bien | B1 | 좋은 사람 (사회적 평판의 표현) | 장면 5·7 |
 | 9 | jamais un mot plus haut que l'autre | C1 | 한 번도 언성을 높이지 않다 | 장면 5 |
 | 10 | un plateau de fromages | A2 | 치즈 플래터 | 장면 6 |
 | 11 | une croûte cendrée | C1 | 재를 입힌 껍질 (염소 치즈) | 장면 6 |
@@ -350,9 +354,9 @@
 | 14 | mot pour mot | B1 | 한 글자도 틀리지 않고, 그대로 | 장면 7 |
 | 15 | chercher le motif derrière le motif | C1 | 사유 뒤에 숨은 사유를 찾다 | 장면 7 |
 | 16 | lever son verre à | B1 | ~를 위해 건배하다 | 장면 8 |
-| 17 | un faisceau d'indices | C1 | 정황 증거의 묶음 | 장면 10 |
-| 18 | Ce n'est pas une formule, c'est vrai. | B2 | 상투어가 아니라 사실이다 | 장면 5 |
-| 19 | plus fin(e) que l'on ne le croit | C1 | 보기보다 훨씬 예리하다 | 장면 9 |
+| 17 | tenir les livres | B2 | 장부를 맡아 기장하다 | 장면 9 |
+| 18 | ce n'est pas une formule | B2 | 상투어가 아니라 사실이다 | 장면 5 |
+| 19 | plus fin(e) que vous ne le laissez paraître | C1 | 보기보다 훨씬 예리하다 | 장면 9 |
 | 20 | une consigne | B2 | 지침, 방침 | 장면 10 |
 
 ---
@@ -401,7 +405,7 @@
 
 **Clément** : 직업병으로 시간을 잘 지킵니다. 사람이 많이 왔나요?
 
-**Bertin** : 등록자는 쉰여덟 명, 불참 사유서는 두 명입니다. 세월이 흐르는군요.
+**Bertin** : 등록자는 쉰여덟 명, 불참 통보는 두 명입니다. 세월이 흐르는군요.
 
 **Clément** : 제 이름의 명찰이 있나요?
 
@@ -455,7 +459,7 @@
 
 ### 장면 4. Le plan de table — 마로니에 홀, 낮 1시
 
-*(팔십 인분의 식기, 흰 식탁보, 접시 위에 놓인 붓글씨 메뉴판.)*
+*(육십 인분의 식기, 흰 식탁보, 접시 위에 놓인 붓글씨 메뉴판.)*
 
 **Bertin** : 신사 숙녀 여러분, 앉아 주십시오. 요리사가 근사한 깜짝 메뉴를 준비했습니다.
 
@@ -539,9 +543,13 @@
 
 **Clément** : 가로획 있는 7이라. 매력적인 디테일이네요. 잘 기억하시는군요.
 
-**Le vieux Roger** : 제가 그 사람 업무 메모를 교정했거든. 그 글씨는 잊을 수가 없어.
+**Le vieux Roger** : 내가 그 사람 업무 메모를 검토했거든. 그 글씨는 잊을 수가 없어.
 
-**Madame Garnaud** : 로제, 수다가 많아요. 이 젊은이가 치즈 좀 먹게 둬요.
+**Clément** : 그중 몇 장을 보관하고 계십니까? 책에는 보물일 텐데요.
+
+**Le vieux Roger** : 다락방 구두 상자에 있소. 주소를 주면 보내 드리지.
+
+**Madame Garnaud** : 로제, 수다가 많아. 이 젊은이가 치즈 좀 먹게 둬.
 
 **Clément** : 오히려 아주 유익합니다.
 
@@ -573,7 +581,7 @@
 
 **Clément** : 최근에 만나셨나요?
 
-**Bertin** : 이 년 넘게요. 오찬에도 안 오고 카드도 안 써요.
+**Bertin** : 이 년째 못 봤어요. 오찬에도 안 오고 카드도 안 써요.
 
 **Clément** : 아픕니까?
 
@@ -597,7 +605,7 @@
 
 **Bertin** : 당신은 좋은 사람이군요, 라포르트 씨. 느껴집니다.
 
-**Clément** : 르무안에게도 같은 말씀을 하셨죠. 하나의 기준이 되나 봅니다.
+**Clément** : 르무안에 대해서도 다들 같은 말을 하죠. 하나의 기준이 되나 봅니다.
 
 **Bertin** : 칭찬으로 받아들이시고 분석하진 마세요.
 
@@ -643,7 +651,7 @@
 
 ### 장면 10. Le bilan — 생제르맹 대로, 오후 4시
 
-*(인도에서 클레망은 손가락으로 세어 본 뒤 수첩을 다시 꺼낸다.)*
+*(인도에서 클레망은 손가락으로 세어 본 뒤 수첩을 다시 꺼낸다. 전화가 울린다. 오브리다.)*
 
 *("좋은 사람"이 일곱 명에게서 열한 번. "유능하다"는 말은 한 번도 없었다.)*
 

@@ -202,13 +202,13 @@
 
 **Clément** : Le rapport concerne le riser trois d'une plateforme en eaux profondes.
 
-**Mercier** : Continuez.
+**Mercier** : Allez à l'essentiel : quel est le chiffre qui compte ?
 
 **Clément** : L'épaisseur nominale est de vingt-quatre millimètres, la limite admissible de dix-huit.
 
 *(Lucie écrit un chiffre sur sa main, puis s'arrête et l'efface.)*
 
-**Mercier** : Oui ?
+**Mercier** : Brandt, vous aurez votre tour. Laporte, les mesures ?
 
 **Clément** : Les mesures de A à D sont cohérentes avec une corrosion de zéro virgule deux par an.
 
@@ -232,7 +232,7 @@
 
 **Lucie** : Je me concentre sur les dates et les signatures. L'inspection du douze a eu lieu en deux temps.
 
-**Mercier** : Et alors ?
+**Mercier** : En deux temps ? Que voulez-vous dire ?
 
 **Lucie** : Une partie est postérieure au délai réglementaire. Le contrôle est donc suspect sur la forme.
 
@@ -346,21 +346,21 @@
 
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
-| 1 | un ouvrage technique | B1 | 기술 서적 | 장면 1 |
+| 1 | un ouvrage sur | B1 | ~에 관한 책 | 장면 1 |
 | 2 | un papier cadeau | A2 | 선물 포장지 | 장면 1 |
 | 3 | Assez réel pour être gênant | B2 | 불편할 만큼 사실적인 | 장면 2 |
 | 4 | ne pas se contredire mais ne pas s'additionner | B2 | 모순되진 않지만 합쳐지지 않다 | 장면 2 |
 | 5 | l'épaisseur nominale | B2 | 공칭 두께 | 장면 3 |
 | 6 | la limite admissible | B2 | 허용 한계 | 장면 3 |
-| 7 | un déjeuner sur le pouce | B1 | 간단히 때우는 점심 | 장면 4 |
+| 7 | manger sur place | A2 | 매장에서 먹다 | 장면 4 |
 | 8 | à emporter | A2 | 포장해 가는 | 장면 4 |
 | 9 | une note de bas de page | B1 | 각주 | 장면 5 |
 | 10 | sous la limite | B1 | 한계 아래 | 장면 5 |
-| 11 | reconstituer / une signature qui se cache | B2 | 서명이 몸을 숨기다 (비유) | 장면 6 |
+| 11 | quinze jours d'écart | B1 | 보름 차이 | 장면 6 |
 | 12 | une réserve | B2 | 단서, 유보 의견 | 장면 7 |
 | 13 | Je propose / Je recommande | B1 | 제안합니다 / 권고합니다 | 장면 7 |
 | 14 | faire partie de | B1 | ~의 일부이다 | 장면 8 |
-| 15 | le terrain | B1 | 현장 | 장면 8 |
+| 15 | le terrain | B1 | 현장 | 장면 10 |
 | 16 | être rattaché à l'ambassade | B2 | 대사관 소속이다 | 장면 9 |
 | 17 | Passez-moi Lucie | B1 | 뤼시를 바꿔 주세요 (전화) | 장면 9 |
 | 18 | maquiller un chiffre | B2 | 숫자를 분칠하다·조작하다 | 장면 10 |
@@ -413,7 +413,7 @@
 
 **Lucie** : 몇 쪽입니까?
 
-**Mercier** : 40쪽이고 영어와 프랑스어가 섞여 있습니다.
+**Mercier** : 40쪽이고 영어와 프랑스어가 섞여 있습니다. 내부 보고서와 기술 메모가 뒤섞인 문서예요.
 
 **Clément** : 시간은 얼마나 됩니까?
 
@@ -557,13 +557,13 @@
 
 **Clément** : 이 보고서는 심해 플랫폼의 3번 라이저에 관한 것입니다.
 
-**Mercier** : 계속하세요.
+**Mercier** : 핵심으로 가세요. 중요한 수치는 무엇입니까?
 
 **Clément** : 공칭 두께는 24밀리미터, 허용 한계는 18입니다.
 
 *(뤼시가 손에 숫자를 쓰려다 멈추고 지운다.)*
 
-**Mercier** : 네?
+**Mercier** : 브란트, 곧 차례가 옵니다. 라포르트, 측정값은요?
 
 **Clément** : A에서 D까지의 측정값은 연간 0.2 부식과 일치합니다.
 
@@ -587,7 +587,7 @@
 
 **Lucie** : 날짜와 서명에 집중하겠습니다. 12일 점검은 두 번에 나뉘어 이뤄졌습니다.
 
-**Mercier** : 그래서요?
+**Mercier** : 두 번에 나뉘었다니, 무슨 뜻입니까?
 
 **Lucie** : 일부는 규정 기한 이후입니다. 그래서 점검은 형식만으로도 의심스럽습니다.
 

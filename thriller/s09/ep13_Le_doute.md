@@ -54,7 +54,7 @@
 
 **Inspectrice** : Il nous reste un faisceau de signes. Premièrement : la recommandation de Garnier.
 
-**Clément** : Elle date de trente ans. À l'époque, il n'y avait aucune raison de se méfier.
+**Clément** : Elle date de plus de vingt-cinq ans. À l'époque, il n'y avait aucune raison de se méfier.
 
 **Inspectrice** : Deuxièmement : Garnier cite M. Morisse comme référence dans son interrogatoire.
 
@@ -64,7 +64,7 @@
 
 **Clément** : Un vieil homme qui s'ennuie invite son ancien élève. Cela s'est déjà vu.
 
-**Inspectrice** : Un vieil homme qui s'ennuie n'envoie pas un message de six mots le soir où son protégé est interrogé.
+**Inspectrice** : Un vieil homme qui s'ennuie n'envoie pas un message le soir même où son protégé passe aux aveux.
 
 **Clément** : Vous avez lu mon téléphone.
 
@@ -152,7 +152,7 @@
 
 **Clément** : Tu m'as appelé pour me dire quoi ?
 
-**Hélène** : Que l'Inspection a posé des questions sur Morisse au Quai d'Orsay.
+**Hélène** : Que l'Inspection a posé des questions sur Morisse au Quai.
 
 **Clément** : Elle avance vite.
 
@@ -210,7 +210,7 @@
 
 *(Une cantine presque vide, des chaises empilées. Garnier est seul à une table, un plateau devant lui.)*
 
-**Garnier** : Tu veux t'asseoir ? Je ne mords pas, même les jours de retard.
+**Garnier** : Tu veux t'asseoir ? Je ne mords pas, même quand on m'ignore.
 
 **Clément** : Je prends un café et je repars.
 
@@ -254,9 +254,9 @@
 
 **Roy** : Quelle phrase ?
 
-**Clément** : « Je préfère te laisser la dire d'abord. » Un innocent ne laisse rien à personne.
+**Clément** : « Je préfère que tu me le dises d'abord. » Un innocent aurait posé la question lui-même.
 
-**Roy** : Ou alors un maître laisse son élève conclure. C'est de la confiance, pas de la ruse.
+**Roy** : Ou alors un maître laisse son élève parler le premier. C'est de la confiance, pas de la ruse.
 
 **Clément** : Vous plaidez pour lui ?
 
@@ -268,7 +268,7 @@
 
 *(Clément compose le numéro, écoute quatre sonneries. Roy attend, discret, près de la porte.)*
 
-**Répondeur** : Vous êtes bien au domicile de Maurice Morisse. Laissez un message, ou n'en laissez pas.
+**Répondeur** : Vous êtes bien chez monsieur Morisse. Laissez un message, ou n'en laissez pas.
 
 **Clément** : Il a gardé ce message. Il le gardera jusqu'à sa mort.
 
@@ -319,10 +319,10 @@
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
 | 1 | par porteur | C1 | 인편으로 | 장면 9 |
-| 2 | convoquer / une convocation | B2 | 소환하다 / 소환 | 장면 1 |
+| 2 | convoquer / une convocation | B2 | 소환하다 / 소환 | 장면 7 |
 | 3 | un compte rendu | B2 | 보고서, 경과 보고 | 장면 3 |
 | 4 | un faisceau de signes | C1 | 징후의 다발 (여러 정황 증거) | 장면 2 |
-| 5 | méfiez-vous de | B2 | 경계하다 | 장면 2 |
+| 5 | méfiez-vous de | B2 | 경계하다 | 장면 6 |
 | 6 | témoigne contre lui | B2 | ~에게 불리하게 증언하다 | 장면 2 |
 | 7 | Une charge se discute. | C1 | 고발은 논박될 수 있다 | 장면 3 |
 | 8 | ne regarde plus | C1 | 의심은 더는 보지 않는다 | 장면 3 |
@@ -337,7 +337,7 @@
 | 17 | lise à l'envers | B2 | 거꾸로 읽다 | 장면 6 |
 | 18 | ce qui plaide pour / contre | C1 | ~에게 유리한 / 불리한 점 | 장면 8 |
 | 19 | tourne autour de | B2 | ~의 주위를 맴돌다 | 장면 8 |
-| 20 | raccroche | B1 | 전화를 끊다 | 장면 8 |
+| 20 | n'a pas envie d'avoir raison | B2 | 옳기를 바라지 않는다 | 장면 8 |
 | 21 | en observateur | B2 | 참관인 자격으로 | 장면 9 |
 | 22 | mis d'accord | B2 | 말을 맞추다 | 장면 9 |
 
@@ -385,7 +385,7 @@
 
 **Inspectrice** : 남는 것은 징후의 다발입니다. 첫째, 가르니에의 추천입니다.
 
-**Clément** : 삼십 년 전 일입니다. 그때는 의심할 이유가 없었습니다.
+**Clément** : 이십오 년도 더 전 일입니다. 그때는 의심할 이유가 없었습니다.
 
 **Inspectrice** : 둘째, 가르니에가 심문에서 모리스 씨를 참고인으로 언급했습니다.
 
@@ -395,7 +395,7 @@
 
 **Clément** : 심심한 노인이 옛 제자를 초대한 겁니다. 흔한 일이죠.
 
-**Inspectrice** : 심심한 노인은 피보호자가 심문받은 날 저녁에 여섯 단어짜리 메시지를 보내지 않습니다.
+**Inspectrice** : 심심한 노인은 피보호자가 자백한 바로 그날 저녁에 메시지를 보내지 않습니다.
 
 **Clément** : 제 전화를 읽으셨군요.
 
@@ -541,7 +541,7 @@
 
 *(거의 빈 구내식당, 쌓아 올린 의자들. 가르니에가 쟁반을 앞에 두고 혼자 앉아 있다.)*
 
-**Garnier** : 앉을래? 난 안 물어, 마감 늦은 날에도.
+**Garnier** : 앉을래? 난 안 물어, 무시당해도.
 
 **Clément** : 커피 한 잔 받아서 갈 거야.
 
@@ -585,9 +585,9 @@
 
 **Roy** : 어떤 문장이죠?
 
-**Clément** : "네가 먼저 말하게 하려는 거다." 결백한 사람은 누구에게도 아무것도 맡기지 않아요.
+**Clément** : "네가 먼저 말해 주길 바라서다." 결백한 사람이라면 직접 물었을 겁니다.
 
-**Roy** : 아니면 스승이 제자에게 결론을 맡기는 거죠. 책략이 아니라 신뢰입니다.
+**Roy** : 아니면 스승이 제자에게 먼저 말하게 하는 거죠. 책략이 아니라 신뢰입니다.
 
 **Clément** : 그분을 변호하시는 겁니까?
 
@@ -599,7 +599,7 @@
 
 *(클레망은 번호를 눌러 신호음 네 번을 듣는다. 로이는 문가에서 조용히 기다린다.)*
 
-**Répondeur** : 모리스 모리스 씨 댁입니다. 메시지를 남기시든가, 남기지 않으셔도 됩니다.
+**Répondeur** : 모리스 씨 댁입니다. 메시지를 남기시든가, 남기지 않으셔도 됩니다.
 
 **Clément** : 이 메시지를 그대로 두었네요. 죽을 때까지 두겠죠.
 

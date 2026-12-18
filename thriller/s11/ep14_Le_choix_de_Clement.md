@@ -40,7 +40,7 @@
 
 **La voisine** : Il en avait pour tout sauf pour lui-même. Voilà, la clé. Elle ferme mal, la porte de la cave.
 
-**Clément** : Je ferai venir quelqu'un pour la graisse. Merci, madame Pichon.
+**Clément** : Je ferai venir quelqu'un pour la graisser. Merci, madame Pichon.
 
 **La voisine** : Mangez un peu. Vous avez les joues creuses. Une vraie mère vous le dirait.
 
@@ -58,7 +58,7 @@
 
 **Clément** : La clause de scellement. Vous aviez posé vos conditions, je m'en souviens.
 
-**Aubry** : Une partie des archives doit être scellée pour trente ans. C'est la condition de notre ministre.
+**Aubry** : Une partie des archives doit être scellée de façon permanente. C'est la condition de notre ministre.
 
 **Clément** : Dont la pièce quarante-deux.
 
@@ -86,7 +86,7 @@
 
 **Clément** : Et ses inconvénients ?
 
-**Aubry** : Un secret qui dure trente ans est un secret qui retombe sur la génération suivante. Sur vous, ou sur vos enfants.
+**Aubry** : Un secret scellé pour toujours est un secret qui retombe sur la génération suivante. Sur vous, ou sur vos enfants.
 
 **Clément** : Je n'ai pas d'enfants, madame.
 
@@ -122,11 +122,11 @@
 
 **Hélène** : Cherche la lettre qui date de l'année du contrat. Elle doit être sur le dessus, si l'on s'en tient à l'ordre chronologique.
 
-**Clément** : Mille neuf cent soixante-dix-huit... Voilà. Une enveloppe bleue, à mon nom, mais jamais envoyée.
+**Clément** : Mille neuf cent quatre-vingt-un... Voilà. Une enveloppe bleue, à mon nom, mais jamais envoyée.
 
-**Hélène** : À ton nom ? Il l'a écrite avant ta naissance ?
+**Hélène** : À ton nom ? Tu avais onze ans, en quatre-vingt-un.
 
-**Clément** : Non. L'encre est plus récente. Il a dû la réécrire plusieurs fois, jusqu'à ses derniers mois.
+**Clément** : Justement. L'encre est plus récente. Il a dû la réécrire plusieurs fois, jusqu'à ses derniers mois.
 
 **Hélène** : Tu veux que je sorte ?
 
@@ -146,7 +146,7 @@
 
 **Hélène** : Continue.
 
-**Henri (lettre)** : « J'ai signé un contrat en soixante-dix-huit. Je croyais servir un pays. J'ai servi des hommes qui se servaient. »
+**Henri (lettre)** : « J'ai signé un contrat en quatre-vingt-un. Je croyais servir un pays. J'ai servi des hommes qui se servaient. »
 
 **Clément** : « Des hommes qui se servaient. » C'est un jeu de mots. Il en faisait toujours.
 
@@ -198,7 +198,7 @@
 
 **Clément** : Je l'ignorais. Tu aurais dû me le dire.
 
-**Hélène** : Je te le dis maintenant. Ne me juge pas, pas à cette hauteur.
+**Hélène** : Je te le dis maintenant. Ne me juge pas, pas ce soir.
 
 **Clément** : Je ne juge personne. Je compte. C'est ma façon de ne pas juger.
 
@@ -222,7 +222,7 @@
 
 **Clément** : Tu peux me passer la crème ? Elle est dans le frigo, en haut à gauche.
 
-**Hélène** : Voilà. Il y a presque rien dans ton frigo, Clément. Une bouteille de vin et un citron.
+**Hélène** : Voilà. Il n'y a presque rien dans ton frigo, Clément. Une bouteille de vin et un citron.
 
 **Clément** : C'est le frigo d'un homme qui n'attend personne. Ou qui n'attendait pas.
 
@@ -238,7 +238,7 @@
 
 *(Hélène est partie. Clément s'assied devant une feuille blanche, un stylo, une carafe d'eau. Le téléphone vibre : Aubry.)*
 
-**Aubry** : Je ne vous dérange pas ? Je voulais seulement entendre votre voix avant de dormir.
+**Aubry** : Je ne vous dérange pas ? Je voulais seulement savoir où vous en étiez avant de dormir.
 
 **Clément** : Vous ne me dérangez pas. Je dresse une liste, cela m'occupe les mains.
 
@@ -318,17 +318,17 @@
 
 **Clément** : Un conseiller sans mission, c'est un fantôme poli.
 
-**Aubry** : Un fantôme qui connaît la maison. Vous l'avez dit vous-même à Genève.
+**Aubry** : Un fantôme qui connaît la maison. La formule est de vous, je me contente de la reprendre.
 
-**Clément** : Je ne me souviens pas d'avoir employé ce mot devant vous.
+**Clément** : Ma propre formule, retournée contre moi. Rien ne se perd, dans cette maison.
 
-**Aubry** : Vous l'avez dit à Hélène, et je l'ai appris. Rien ne se perd, dans cette maison non plus.
+**Aubry** : Rien, en effet. Pas même vos bons mots.
 
 **Clément** : Je crois que c'est la dernière leçon de ma carrière.
 
-**Aubry** : Pas la dernière. Il reste Méridien, et vous ne l'avez pas encore mentionné.
+**Aubry** : Pas la dernière. Il reste un mot que vous avez déjà croisé : Méridien.
 
-**Clément** : Méridien ? Je ne connais pas ce mot, madame.
+**Clément** : Méridien ? Il figurait dans un procès-verbal, il y a longtemps. Personne n'a su me dire ce qu'il recouvrait.
 
 **Aubry** : Alors on ne vous l'a pas encore montré. Ce sera pour demain.
 
@@ -403,7 +403,7 @@
 
 **Clément** : 봉인 조항이죠. 조건을 거셨던 것 기억합니다.
 
-**Aubry** : 기록 일부는 30년간 봉인되어야 합니다. 우리 장관의 조건이에요.
+**Aubry** : 기록 일부는 영구 봉인되어야 합니다. 우리 장관의 조건이에요.
 
 **Clément** : 42번 증거도 포함해서요.
 
@@ -431,7 +431,7 @@
 
 **Clément** : 단점은요?
 
-**Aubry** : 30년 지속된 비밀은 다음 세대에게 되돌아옵니다. 당신이나 당신 자식에게요.
+**Aubry** : 영구히 봉인된 비밀은 다음 세대에게 되돌아옵니다. 당신이나 당신 자식에게요.
 
 **Clément** : 저는 자식이 없습니다, 국장님.
 
@@ -467,11 +467,11 @@
 
 **Hélène** : 계약이 있던 해의 편지를 찾아봐. 연대순이라면 맨 위에 있을 거야.
 
-**Clément** : 1978... 여기 있다. 파란 봉투, 내 이름 앞인데 부쳐진 적은 없어.
+**Clément** : 1981... 여기 있다. 파란 봉투, 내 이름 앞인데 부쳐진 적은 없어.
 
-**Hélène** : 네 이름 앞? 네가 태어나기 전에 썼다는 거야?
+**Hélène** : 네 이름 앞? 81년이면 넌 열한 살이었잖아.
 
-**Clément** : 아니, 잉크가 더 최근이야. 마지막 몇 달까지 여러 번 고쳐 썼겠지.
+**Clément** : 그래서야. 잉크가 더 최근이야. 마지막 몇 달까지 여러 번 고쳐 썼겠지.
 
 **Hélène** : 내가 나갈까?
 
@@ -485,13 +485,13 @@
 
 ### 장면 5. La lettre d'Henri — 다락
 
-**Henri (lettre)** : "사랑하는 클레망, 이 글을 읽는다면 마침내 트렁크를 열었다는 뜻이구나. 네가 영영 열지 않기를 바랐단다."
+**Henri (lettre)** : "꼬마 클레망, 이 글을 읽는다면 마침내 트렁크를 열었다는 뜻이구나. 네가 영영 열지 않기를 바랐단다."
 
 **Clément** : 모리스 선생님처럼 나를 "꼬마"라고 부르시네. 두 분은 오래 아는 사이였던 거야.
 
 **Hélène** : 계속해.
 
-**Henri (lettre)** : "나는 78년에 계약서에 서명했다. 나라를 위해 일한다고 믿었다. 사실은 제 잇속을 챙기는 사람들을 섬겼지."
+**Henri (lettre)** : "나는 81년에 계약서에 서명했다. 나라를 위해 일한다고 믿었다. 사실은 제 잇속을 챙기는 사람들을 섬겼지."
 
 **Clément** : "제 잇속을 챙기는 사람들." 말장난이네. 늘 하시던 거야.
 
@@ -543,7 +543,7 @@
 
 **Clément** : 몰랐어. 말해 줬어야지.
 
-**Hélène** : 지금 말하잖아. 날 판단하지 마, 이 정도 높이에서는.
+**Hélène** : 지금 말하잖아. 날 판단하지 마, 오늘 밤은.
 
 **Clément** : 아무도 판단하지 않아. 세고 있어. 그게 판단하지 않는 내 방식이야.
 
@@ -583,7 +583,7 @@
 
 *(엘렌은 떠났다. 클레망이 흰 종이와 펜, 물병 앞에 앉는다. 전화가 울린다. 아브리다.)*
 
-**Aubry** : 방해되나요? 자기 전에 목소리를 듣고 싶었을 뿐이에요.
+**Aubry** : 방해되나요? 자기 전에 어디까지 왔는지 알고 싶었을 뿐이에요.
 
 **Clément** : 방해 아닙니다. 목록을 작성하는 중이고 손이 바빠서요.
 
@@ -663,16 +663,16 @@
 
 **Clément** : 임무 없는 자문관은 예의 바른 유령이죠.
 
-**Aubry** : 집을 잘 아는 유령이죠. 제네바에서 직접 말씀하셨잖아요.
+**Aubry** : 집을 잘 아는 유령이죠. 그 표현은 당신 것이고, 저는 되풀이할 뿐이에요.
 
-**Clément** : 국장님 앞에서 그 단어를 쓴 기억은 없는데요.
+**Clément** : 제 표현이 제게 되돌아오네요. 이 집에서는 아무것도 사라지지 않죠.
 
-**Aubry** : 엘렌에게 했고, 제가 들었죠. 이 집에서도 아무것도 사라지지 않아요.
+**Aubry** : 그렇죠. 당신의 재담조차도요.
 
 **Clément** : 제 경력의 마지막 교훈인 것 같습니다.
 
-**Aubry** : 마지막은 아니에요. 메리디앵이 남았는데 아직 언급하지 않으셨군요.
+**Aubry** : 마지막은 아니에요. 이미 한 번 마주친 단어가 남았어요. 메리디언.
 
-**Clément** : 메리디앵? 그 단어는 모릅니다, 국장님.
+**Clément** : 메리디언? 오래전 회의록에 있던 단어죠. 그게 무엇을 가리키는지 아무도 말해 주지 못했습니다.
 
 **Aubry** : 그럼 아직 보여 주지 않은 거군요. 내일 보게 될 겁니다.

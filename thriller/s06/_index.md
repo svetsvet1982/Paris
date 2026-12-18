@@ -1,6 +1,6 @@
 # S6 · Les Archives — A–Z 색인
 
-핵심 표현 282개 (화 번호는 등장 화)
+핵심 표현 281개 (화 번호는 등장 화)
 
 | 표현 | 레벨 | 뜻 | 화 |
 |---|---|---|---|
@@ -47,14 +47,13 @@
 | la caisse commune | B1 | 공용 상자·공동 경비 | 5 |
 | capricieux (éclairage) | B2 | 변덕스러운 | 15 |
 | une carte de lecteur | B1 | 열람자 카드 | 4 |
-| Ce n'est pas une formule, c'est vrai. | B2 | 상투어가 아니라 사실이다 | 13 |
+| ce n'est pas une formule | B2 | 상투어가 아니라 사실이다 | 13 |
 | Cela ne me regarde pas | B2 | 내가 상관할 일이 아니다 | 11 |
 | Cela revient au même | B2 | 결국 마찬가지다 | 15 |
 | Cela vous perdra ou vous sauvera | C1 | 그것이 당신을 망치거나 구할 것이다 | 14 |
 | censé(e) + 동사원형 | B2 | ~하는 것으로 되어 있다, ~해야 한다 | 10 |
 | certifié(e) conforme | B2 | 원본과 일치함이 인증된 | 12 |
 | C'est la moindre des choses | B2 | 그 정도는 당연한 일이다 | 5 |
-| une chaîne de possession | C1 | 증거물 관리·보관 연쇄 | 14 |
 | un chèque sans montant | C1 | 금액 없는 수표 (비유) | 14 |
 | chercher le motif derrière le motif | C1 | 사유 뒤에 숨은 사유를 찾다 | 13 |
 | le chiffre d'affaires | B1 | 매출액 | 9 |
@@ -83,6 +82,7 @@
 | Dans un texte de cinquante pages, un oubli, c'est une décision | C1 | 쉰 쪽 문서에서 누락은 곧 결정이다 | 2 |
 | un dateur | C1 | 날짜 도장 | 8 |
 | de bon augure | B2 | 좋은 징조의 | 13 |
+| avoir de l'esprit | B2 | 재치가 있다 | 7 |
 | de visu | C1 | 직접 눈으로 | 8 |
 | un décalage | B2 | 시차·어긋남 | 5 |
 | déformation de métier | B2 | 직업병 | 13 |
@@ -92,17 +92,17 @@
 | Une dette se paie par morceaux | C1 | 빚은 나눠서 갚는 것이다 | 15 |
 | une dignité de bouilloire | C1 | 주전자의 품위 (익살스러운 자기 비하) | 7 |
 | dire plus que | B2 | ~보다 더 많은 것을 말해 주다 | 10 |
-| la domiciliation | B2 | 사업장 주소 대행 (본점 소재지 등록) | 9 |
 | domicilié à | B2 | ~에 소재한, 주소지를 둔 | 3 |
 | Les dos ont bon dos | C1 | 허리가 좋은 핑계가 되어 준다 (말놀이) | 7 |
 | un dossier ancien | B1 | 오래된 서류철 (묵은 사안) | 1 |
 | avoir droit à ses oublis | C1 | 잊을 권리가 있다 | 15 |
-| le droit propre, sans reproche | C1 | 흠잡을 데 없는 법 (자기방어 수사) | 2 |
+| du droit sans reproche | C1 | 흠잡을 데 없는 법 (자기방어 수사) | 2 |
 | **E** | | | |
 | une ébréchure | C1 | (작은) 깨진 자국 | 8 |
 | un écart | B2 | 차이, 어긋남 | 5, 14 |
 | écrire pour un autre | B2 | 남을 대신해 쓰다 | 15 |
 | une écriture sans pièce | C1 | 증빙 없는 회계 전표 | 3 |
+| effacer ses traces | B1 | 흔적을 지우다 | 9 |
 | éléments invariants | C1 | 불변 요소 (필적 감정) | 12 |
 | un empattement | C1 | 글자 받침(세리프) | 12 |
 | en cas de litige | B2 | 분쟁이 생길 경우 | 8 |
@@ -111,8 +111,8 @@
 | en principe / en pratique | B1 | 원칙적으로 / 실제로는 | 11 |
 | en recommandé | B1 | 등기로 | 12 |
 | en somme | B2 | 요컨대 | 1 |
+| encore en poste | B2 | 아직 재직 중인 | 7 |
 | Entre les deux, il y a souvent un déjeuner | C1 | 둘 사이에는 흔히 점심 한 끼가 있다 (접대로 눈감음) | 5 |
-| un entretien feutré | C1 | 조용하고 은근한 면담 | 7 |
 | entrouvert | B2 | 반쯤 열린 | 7 |
 | une enveloppe à bulles | B1 | 에어캡 봉투 | 14 |
 | une erreur de plume | C1 | 기재상의 실수, 오기 | 10 |
@@ -126,20 +126,19 @@
 | faire expertiser | B2 | 감정을 맡기다 | 5 |
 | **F** | | | |
 | se faire pardonner | B2 | 용서를 구하다 | 3 |
-| un faisceau d'indices | C1 | 정황 증거의 묶음 | 13 |
 | les faits établis | B2 | 확정된 사실 | 1 |
 | la feuille de présence | B2 | 출석표 | 10 |
 | une feuille vierge | B2 | 백지 | 14 |
+| un feuillet abîmé | B2 | 훼손된 장 | 4 |
 | le feutre | C1 | 펠트 (소리를 흡수하는 직물) | 7 |
 | faire foi | B2 | 증거가 되다, 효력이 있다 | 8 |
-| un fonds d'archives | C1 | (기록관의) 문서군 | 4 |
+| un fonds | C1 | (기록관의) 문서군 | 4 |
 | une forme de survie | B2 | 생존 방식 | 4 |
 | fortement en faveur d'un scripteur commun | C1 | 동일 필자 쪽으로 강하게 기우는 (감정 용어) | 14 |
 | les frais d'intermédiation | B2 | 중개 비용·수수료 | 1 |
 | **G** | | | |
 | Gardez la monnaie | A2 | 잔돈은 가지세요 | 11 |
 | un gérant de fait | C1 | 사실상의 대표(법적 지위 없이 실권을 행사하는 사람) | 10 |
-| le greffe | B2 | (상업) 등기소 | 9 |
 | **H** | | | |
 | une habitude constante | B2 | 일관된 습관 | 12 |
 | harceler | B2 | 몰아세우다, 괴롭히다 | 6 |
@@ -154,18 +153,18 @@
 | irréprochable | B2 | 흠잡을 데 없는 | 11 |
 | **J** | | | |
 | jamais un mot plus haut que l'autre | C1 | 한 번도 언성을 높이지 않다 | 13 |
-| Je constate, c'est tout | B2 | 확인할 뿐입니다 | 10 |
+| je constate | B2 | (추측이 아니라) 확인한다 | 10 |
 | Je défends la précision d'une phrase | C1 | 한 문장의 정밀함을 옹호한다 | 14 |
 | Je n'affirme pas | B2 | 단언하지 않는다 | 7 |
 | Je ne dirais rien de plus | B2 | 더는 말하지 않겠습니다 (완곡한 거절) | 6 |
 | Je ne fais que + 동사 | B2 | 단지 ~할 뿐이다 | 4 |
 | Je ne joue pas, je lis. | B2 | 나는 놀이를 하는 게 아니라 읽는다 | 11 |
 | je ne le jurerai pas | B2 | 맹세하진 않겠다 | 7 |
+| je ne suis pas franche, je suis exacte | B2 | 솔직한 게 아니라 정확한 것이다 | 12 |
 | je ne tire aucune conclusion | C1 | 아무 결론도 내리지 않는다 | 8 |
 | Je ne vous ai rien dit. | B2 | (말했지만) 나는 아무것도 말하지 않았다 — 책임 회피 | 9 |
 | je n'insiste pas | B1 | 더 캐묻지 않겠다 | 1, 7 |
 | je réserve le droit de | C1 | ~할 권리를 보유한다 | 12 |
-| Je suis exacte, pas franche | B2 | 저는 솔직한 게 아니라 정확한 것이다 | 12 |
 | Je suis fatigué des lectures | B2 | 읽는 일에 지쳤다 | 15 |
 | je vous dois un déjeuner | B1 | 점심 한 번 빚졌습니다 | 3 |
 | un justificatif | B2 | 증빙 서류 | 3 |
@@ -198,7 +197,6 @@
 | mon oncle / ma nièce | A2 | 삼촌 / 조카 | 15 |
 | mon petit | B1 | 젊은이, 얘야 (친근한 호칭) | 14 |
 | mot pour mot | B1 | 한 글자도 틀리지 않고, 그대로 | 13 |
-| un mot sous pli | C1 | 봉한 쪽지 | 4 |
 | les moules marinière | A2 | 홍합 와인찜 (주문) | 10 |
 | **N** | | | |
 | Ne bougez pas | A2 | 움직이지 마세요 | 15 |
@@ -225,7 +223,7 @@
 | piégé(e) | B2 | 함정에 빠진 | 14 |
 | le plat du jour | A2 | 오늘의 요리 | 11 |
 | un plateau de fromages | A2 | 치즈 플래터 | 13 |
-| plus fin(e) que l'on ne le croit | C1 | 보기보다 훨씬 예리하다 | 13 |
+| plus fin(e) que vous ne le laissez paraître | C1 | 보기보다 훨씬 예리하다 | 13 |
 | la poésie des bureaucrates | C1 | 관료들의 시 (도장을 두고 한 말) | 8 |
 | un poireau | A2 | 대파 | 15 |
 | un portrait par défaut | C1 | 윤곽만으로 그린 초상(소거법적 인물상) | 12 |
@@ -241,12 +239,12 @@
 | prendre garde | B2 | 조심하다 | 6 |
 | prendre garde à ne pas + 동사 | B2 | ~하지 않도록 조심하다 | 2 |
 | prendre quelqu'un pour un enfant | B1 | ~를 어린애 취급하다 | 11 |
-| prendre soin de ne rien laisser derrière soi | B2 | 아무 흔적도 남기지 않으려 신경 쓰다 | 9 |
 | la prescription | C1 | (공소) 시효 | 3 |
 | la pression du trait | C1 | 획의 필압 | 5 |
 | prévoir quarante minutes | B1 | 40분을 잡다, 예상하다 | 7 |
 | procès-verbal d'assemblée générale | B2 | 총회 의사록 | 10 |
 | une procuration | B2 | 위임장 | 10 |
+| la provenance | B2 | 출처, 입수 경위 | 14 |
 | **R** | | | |
 | raccourci | B2 | 줄임, 지름길 | 7 |
 | un rapprochement | C1 | (회계) 대사, 대조 | 6 |
@@ -254,9 +252,11 @@
 | un recommandé avec accusé de réception | B1 | 배달 증명 등기 우편 | 8 |
 | recouper une information | C1 | 정보를 교차 확인하다 | 15 |
 | recourir à | B2 | ~을 이용하다·에 의지하다 | 2 |
+| la réexpédition du courrier | B2 | 우편물 전달 서비스 | 9 |
 | le registre de lecture | B2 | 열람 대장 | 4 |
 | la règle d'or | B2 | 황금률 | 8 |
 | se relayer | B2 | 번갈아 맡다 | 10 |
+| relever le courrier | B1 | 우편물을 수거하다 | 9 |
 | un résultat intermédiaire | B2 | 중간 결과 | 14 |
 | un retour ouvert | B2 | 귀환일 오픈 (날짜 미정) 왕복표 | 8 |
 | une revue documentaire | B2 | 문서 점검 | 1 |
@@ -275,12 +275,11 @@
 | si j'ai bonne mémoire | B2 | 기억이 맞다면 | 7 |
 | le silence est de rigueur | B2 | 정숙이 원칙이다 | 4 |
 | Le silence est un produit de luxe | C1 | 침묵은 사치품이다 (비유) | 2 |
-| société boîte aux lettres | B2 | 페이퍼컴퍼니, 우편함 회사 | 9 |
+| société à responsabilité limitée | B2 | 유한책임회사 | 9 |
 | Les souhaits n'engagent à rien | C1 | 바람은 아무것도 약속하지 않는다 (완곡한 경고) | 2 |
-| sous pli | C1 | 봉인한 서신으로 | 3 |
+| sous pli | C1 | 봉인한 서신으로 | 3, 4 |
 | sous vos airs de | C1 | ~같은 겉모습 뒤에 | 2 |
 | suivre l'argent | B2 | 돈의 흐름을 따라가다 | 9 |
-| un support de mousse | B2 | 스펀지 받침 | 4 |
 | sur demande | B1 | 요청 시에 | 10 |
 | **T** | | | |
 | tâcher de + 동사 | B2 | ~하려고 노력하다 | 6 |
@@ -288,8 +287,8 @@
 | tendre le répertoire | B2 | 목록을 건네다 | 4 |
 | tenir debout | B2 | (논리가) 성립하다, 말이 되다 | 1 |
 | tenir des registres | B2 | 장부를 기록하다 | 15 |
+| tenir les livres | B2 | 장부를 맡아 기장하다 | 13 |
 | tenir parole | B1 | 약속을 지키다 | 5 |
-| toujours à son poste | B2 | 여전히 재직 중인 | 7 |
 | traîner | B2 | 아무 데나 놓여 있다 | 5 |
 | un traitement simultané | B2 | 동시 처리 | 8 |
 | un trou noir | B1 | 블랙홀, 완전히 알 수 없는 상태 | 9 |

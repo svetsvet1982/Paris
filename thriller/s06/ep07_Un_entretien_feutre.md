@@ -278,15 +278,13 @@
 
 ### 장면 10. Sur le quai — 파르디외 역 승강장, 오후 6시 30분
 
-*(Clément attend sur le quai, le carnet sorti, et écrit vite.)*
-
-*(Sur le quai, Clément note vite : le dernier jeudi du mois, seize heures, vingt minutes, un homme timide en veste grise avec un cartable de cuir. Après le « mais » de Bastide, tout est vrai. La « personne de confiance » qui apportait les registres est peut-être toujours à son poste : ce n'est pas encore un nom, mais déjà une silhouette.)*
+*(Sur le quai, Clément sort son carnet et note vite : le dernier jeudi du mois, seize heures, vingt minutes, un homme timide en veste grise avec un cartable de cuir. Après le « mais » de Bastide, tout est vrai. La « personne de confiance » qui apportait les registres est peut-être toujours à son poste : ce n'est pas encore un nom, mais déjà une silhouette.)*
 
 *(L'annonce du train retentit. Il referme le carnet et monte.)*
 
 **Le contrôleur** : Contrôle des billets, mesdames et messieurs. Votre billet, monsieur ?
 
-**Clément** : Le voici. Voiture quatre, place trente-deux.
+**Clément** : Le voici. Voiture six, place onze.
 
 **Le contrôleur** : Parfait. Vous avez une correspondance à Paris ?
 
@@ -300,11 +298,11 @@
 
 **Clément** : Je m'en souviendrai. Bonne soirée.
 
-**Le contrôleur** : Vous avez l'air de quelqu'un qui cherche une loge de gardien.
+**Le contrôleur** : Vous avez l'air de quelqu'un qui revient d'une longue conversation.
 
 **Clément** : Comment savez-vous cela ?
 
-**Le contrôleur** : Je plaisante. Mais quarante ans de train, on lit les gens. Bonne nuit.
+**Le contrôleur** : Je l'ai lu sur votre visage. Quarante ans de train, on lit les gens. Bonne nuit.
 
 **Clément** : Bonne nuit. Et merci pour le sommeil.
 
@@ -318,7 +316,7 @@
 | 2 | prévoir quarante minutes | B1 | 40분을 잡다, 예상하다 | 장면 1 |
 | 3 | un café serré | B1 | 진한 커피(에스프레소) | 장면 2 |
 | 4 | le feutre | C1 | 펠트 (소리를 흡수하는 직물) | 장면 3 |
-| 5 | un entretien feutré | C1 | 조용하고 은근한 면담 | 장면 3 |
+| 5 | avoir de l'esprit | B2 | 재치가 있다 | 장면 4 |
 | 6 | une dignité de bouilloire | C1 | 주전자의 품위 (익살스러운 자기 비하) | 장면 3 |
 | 7 | Les dos ont bon dos | C1 | 허리가 좋은 핑계가 되어 준다 (말놀이) | 장면 4 |
 | 8 | si j'ai bonne mémoire | B2 | 기억이 맞다면 | 장면 5 |
@@ -331,7 +329,7 @@
 | 15 | raccourci | B2 | 줄임, 지름길 | 장면 7 |
 | 16 | je n'insiste pas | B1 | 더 캐묻지 않겠다 | 장면 8 |
 | 17 | ne parlez à personne de | B1 | ~에 대해 아무에게도 말하지 마세요 | 장면 9 |
-| 18 | toujours à son poste | B2 | 여전히 재직 중인 | 장면 10 |
+| 18 | encore en poste | B2 | 아직 재직 중인 | 장면 6 |
 
 ---
 
@@ -601,15 +599,13 @@
 
 ### 장면 10. Sur le quai — 파르디외 역 승강장, 오후 6시 30분
 
-*(클레망은 승강장에서 수첩을 꺼내 빠르게 쓴다.)*
-
-*(승강장에서 클레망은 빠르게 적는다. 매달 마지막 목요일, 오후 네 시, 20분, 회색 재킷에 가죽 가방을 든 소심한 남자. 바스티드의 "하지만" 뒤는 모두 사실이다. 장부를 가져오던 "믿을 만한 사람"은 아직 자리에 있을지도 모른다. 아직 이름은 아니지만 이미 윤곽이다.)*
+*(승강장에서 클레망은 수첩을 꺼내 빠르게 적는다. 매달 마지막 목요일, 오후 네 시, 20분, 회색 재킷에 가죽 가방을 든 소심한 남자. 바스티드의 "하지만" 뒤는 모두 사실이다. 장부를 가져오던 "믿을 만한 사람"은 아직 자리에 있을지도 모른다. 아직 이름은 아니지만 이미 윤곽이다.)*
 
 *(열차 안내 방송이 울린다. 그는 수첩을 덮고 객차에 오른다.)*
 
 **Le contrôleur** : 승차권 검사입니다, 여러분. 승차권 보여 주시겠습니까, 손님?
 
-**Clément** : 여기 있습니다. 4호 차 32번 좌석입니다.
+**Clément** : 여기 있습니다. 6호 차 11번 좌석입니다.
 
 **Le contrôleur** : 좋습니다. 파리에서 환승하십니까?
 
@@ -623,10 +619,10 @@
 
 **Clément** : 기억해 두겠습니다. 좋은 저녁 되세요.
 
-**Le contrôleur** : 수위실을 찾는 사람 같은 얼굴이시네요.
+**Le contrôleur** : 긴 대화를 마치고 돌아오는 사람 같은 얼굴이시네요.
 
 **Clément** : 어떻게 아세요?
 
-**Le contrôleur** : 농담입니다. 하지만 기차 일 40년이면 사람 얼굴이 읽혀요. 안녕히 주무세요.
+**Le contrôleur** : 얼굴에 쓰여 있어요. 기차 일 40년이면 사람 얼굴이 읽혀요. 안녕히 주무세요.
 
 **Clément** : 안녕히 주무세요. 잠을 챙겨 주셔서 감사합니다.

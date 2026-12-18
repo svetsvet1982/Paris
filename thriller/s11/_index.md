@@ -12,6 +12,7 @@
 | à qui de droit | C1 | 권한 있는 사람에게 | 7 |
 | à titre de conseil | C1 | 자문 자격으로 | 6 |
 | à titre personnel | C1 | 개인 자격으로 | 14 |
+| à voix basse | B2 | 낮은 목소리로 | 15 |
 | abdication | C1 | 퇴위, 포기 | 15 |
 | l'absolution | C1 | 사면, 용서 | 15 |
 | absoudre | C1 | 사면하다 | 15 |
@@ -22,7 +23,6 @@
 | apurement du passif | C1 | 부채 정리 | 13 |
 | assorti de | C1 | ~이 딸린, ~을 곁들인 | 7 |
 | au même titre que | C1 | ~와 똑같이 | 12 |
-| au plus grand des hasards | C1 | 순전한 우연으로 (반어) | 2 |
 | au titre de | C1 | ~의 명목으로 | 11 |
 | audition libre | C1 | 임의 청취 | 12 |
 | authentification | C1 | 진본 인증 | 10 |
@@ -38,12 +38,10 @@
 | un café allongé | B2 | 물을 더 넣은 연한 커피 | 7 |
 | un canal discret, sans mémoire | C1 | 기억이 남지 않는 은밀한 통로 | 7 |
 | Le Carnet du jour | B2 | (신문의) 인사·부고란 | 3 |
-| ce n'est pas de la morale, c'est de l'administration | C1 | 도덕이 아니라 관리의 문제 (냉소적 정당화) | 4 |
 | ce qu'on suppose connu | C1 | 이미 안다고 여겨지는 것 (전제의 화법) | 1 |
 | certifié conforme | C1 | 원본 대조 확인된 | 10 |
 | cesser d'être une personne pour devenir une fonction | C1 | 사람이기를 그치고 기능이 되다 | 6 |
 | cesser d'être utile | C1 | 쓸모를 다하다 | 2 |
-| c'est la solution la plus confortable, donc la plus suspecte | C1 | 가장 편한 가설이라 가장 의심스럽다 | 1 |
 | c'est le propre de | C1 | ~의 고유한 속성 | 14 |
 | c'est touchant, et calculé | C1 | 감동적이면서도 계산된 것 | 5 |
 | ceux qui lisent leur montre / ceux qui la subissent | C1 | 시계를 읽는 자와 시계에 시달리는 자 | 7 |
@@ -65,6 +63,7 @@
 | contresigner | C1 | 부서하다, 연서하다 | 10 |
 | couper l'appétit | B2 | 식욕을 잃게 하다 | 5 |
 | **D** | | | |
+| de bonne tenue | B2 | 단정하다, 품위 있다 | 3 |
 | avoir de la finesse | B2 | 감각·섬세함이 있다 | 3 |
 | de pure forme | C1 | 순전히 형식상의 | 5 |
 | de son plein gré | C1 | 자유 의사로 | 9 |
@@ -83,7 +82,6 @@
 | du bruit couvre les confidences | C1 | 소음이 속삭임을 덮는다 (대화 장소 선택의 원리) | 5 |
 | dûment daté | C1 | 날짜가 정식으로 기재된 | 15 |
 | **E** | | | |
-| s'éclipser | C1 | 슬며시 사라지다 | 12 |
 | l'élève finit par avoir raison | C1 | 결국 제자가 옳아지게 된다 | 3 |
 | s'en accommoder | C1 | 그것에 적응해 견디다 | 4 |
 | en connaissance de cause | C1 | 사정을 알고서 | 8, 15 |
@@ -93,12 +91,11 @@
 | s'en laver les mains | C1 | 손을 씻다, 책임을 회피하다 | 12 |
 | en l'occurrence | C1 | 이 경우에, 이번에는 | 12 |
 | en main propre | B2 | 본인에게 직접 (전달하다) | 1 |
-| en sourdine | C1 | 낮은 소리로, 조용히 | 12 |
+| en vertu de | C1 | ~에 근거하여 | 12 |
 | s'engouffrer | C1 | (틈으로) 파고들다, 밀려들다 | 10 |
 | l'enquêteur devient l'objet de ce qu'il cherche | C1 | 수사관이 자신이 찾던 대상이 된다 | 7 |
 | entre mentir et trahir | C1 | 거짓말과 배신 사이 | 2 |
 | faire entrer quelqu'un | B2 | 들여보내다, 들어가게 하다 | 9 |
-| être de bonne tenue | B2 | 단정하다, 품위 있다 | 3 |
 | être en mesure de | C1 | ~할 수 있는 입장에 있다 | 6 |
 | être favorable à | B2 | ~에 찬성하다 | 8 |
 | expertise contradictoire | C1 | 대립 감정 | 13 |
@@ -114,16 +111,17 @@
 | gracieusement concédé | C1 | 호의로 허락된 | 11 |
 | **H** | | | |
 | une heure indue | C1 | 부적절한 시각 | 15 |
+| l'hypothèse la plus confortable, donc la plus suspecte | C1 | 가장 편한 가설이라 가장 의심스럽다 | 1 |
 | **I** | | | |
 | Il le faut bien | B2 | 어쩔 수 없다, 그래야만 한다 | 1 |
-| il sent le renfermé | B2 | 곰팡내·퀴퀴한 냄새가 난다 | 3 |
 | indissociable | C1 | 분리할 수 없는 | 14 |
 | faire injure à | C1 | ~을 모욕하다 | 2 |
 | **J** | | | |
-| Je constate, je ne reproche pas | C1 | 탓하는 게 아니라 확인한다 (완곡한 평가) | 8 |
 | Je n'aime pas les cas délicats | B2 | 까다로운 사안은 질색입니다 (의뢰 전 거리 두기) | 1 |
 | Je ne dirais pas cela au téléphone | C1 | 전화로는 그 말을 하지 않겠다 (조건법으로 완곡하게 거절) | 3 |
 | je ne les ai jamais eus | B2 | 처음부터 가진 적이 없다 (원본 부인) | 7 |
+| je ne parle pas de morale, je parle d'administration | C1 | 도덕이 아니라 관리의 문제 (냉소적 정당화) | 4 |
+| je ne vous le reproche pas, je constate | C1 | 탓하는 게 아니라 확인한다 (완곡한 평가) | 8 |
 | je ne vous y envoie pas | C1 | 제가 거기로 보내는 것은 아닙니다 (책임 거리 두기) | 1 |
 | Je note, je ne discute pas | B2 | 적을 뿐 따지지 않는다 | 8 |
 | je te préviens | B2 | 미리 말해 두는데 | 5 |
@@ -149,13 +147,11 @@
 | la mémoire est un meuble, pas un tiroir | C1 | 기억은 서랍이 아니라 가구 (은유) | 3 |
 | mettre à l'épreuve | B2 | 시험하다 | 2 |
 | mettre quelqu'un en état de + 동사 | C1 | ~할 수 있는 상태에 놓다 | 5 |
-| mettre sous scellé | C1 | 봉인하다 | 9 |
 | mettre sur l'ardoise | B2 | 외상장부에 달아 두다 | 5 |
 | mis à disposition de la justice | C1 | 사법당국에 인계하다 | 12 |
 | mise en demeure | C1 | 이행 최고, 독촉 | 13 |
 | mise en liquidation | C1 | 청산 개시 | 13 |
 | mise hors de circulation à titre conservatoire | C1 | 보전 목적의 유통 제외 (법률 완곡어법) | 8 |
-| mon dernier autographe | C1 | 마지막 서명 (수사) | 15 |
 | faire monter | B2 | 객실로 올려 보내게 하다 | 3 |
 | mourir sans dettes | B2 | 빚 없이 죽다 | 4 |
 | un moyen de pression | B2 | 압박 수단 | 9 |
@@ -164,7 +160,7 @@
 | ne pas être en mesure de | C1 | ~할 수 있는 위치에 있지 않다 (격식) | 2 |
 | ne pas s'attarder | B2 | 오래 머물지 않다 | 1 |
 | ne pas se précipiter | B2 | 서두르지 않다 | 7 |
-| ne pas se sentir de + 동사 | C1 | ~할 기분이 아니다 | 8 |
+| ne pas se sentir la force de + 동사 | C1 | ~할 기운이 없다 | 8 |
 | ne pas trancher si vite | C1 | 그렇게 빨리 단정하지 않다 | 1 |
 | ne plus promettre les saisons | C1 | 더는 계절을 약속하지 않는다 (남은 시간이 짧다는 완곡) | 3 |
 | ne répondre de rien | C1 | 책임지지 않다 | 15 |
@@ -177,12 +173,13 @@
 | l'objet de la soirée | B2 | 저녁(모임)의 취지 | 2 |
 | offrir une porte de sortie | C1 | 빠져나갈 문을 열어 주다 | 5 |
 | on mange pour consentir | C1 | 동의하기 위해 먹는다 (식탁의 암묵적 합의) | 4 |
-| on ne convainc personne de ce qu'on a soi-même cru | C1 | 자기가 믿었던 것을 두고 남을 설득할 수는 없다 | 5 |
+| on ne détourne personne de ce qu'il a lui-même cru | C1 | 스스로 믿어 온 것에서 남을 돌려세울 수는 없다 | 5 |
 | on ne se refait pas, on se rend | C1 | 사람은 고쳐 쓰는 게 아니라 투항하는 것 | 5 |
 | où dort l'argent | C1 | 돈이 어디서 잠자는가 (자금의 은닉처) | 5 |
 | **P** | | | |
 | papier vergé / filigrane | C1 | 격자무늬 종이 / 워터마크 | 1 |
 | par cooptation | C1 | 천거(동료 추천)로 | 3 |
+| par le plus grand des hasards | C1 | 순전한 우연으로 (반어) | 2 |
 | par procuration | B2 | 위임으로, 대리로 | 11 |
 | parquet | C1 | 검찰 | 10 |
 | partie intéressée | C1 | 이해관계자 | 10 |
@@ -216,6 +213,7 @@
 | **R** | | | |
 | radiation | C1 | (등기 등의) 말소 | 13 |
 | se rallier | C1 | 합류하다, 가담하다 | 4 |
+| recevable | C1 | 증거로 받아들일 수 있는 | 12 |
 | la reconduction | C1 | 연임, 갱신 | 11 |
 | se recouper | C1 | (정보·증거가) 서로 겹치다, 교차 확인되다 | 3 |
 | recueillir des mots | C1 | 말을 수집하다, 받아 적다 | 5 |
@@ -248,7 +246,9 @@
 | sans tarder | C1 | 지체 없이 | 3 |
 | faire semblant | B2 | ~인 척하다 | 7 |
 | semer quelqu'un | C1 | 미행자를 따돌리다 | 7 |
+| sentir le renfermé | B2 | 곰팡내·퀴퀴한 냄새가 난다 | 3 |
 | si je ne m'abuse | C1 | 제가 착각하는 게 아니라면 | 2 |
+| un signe de validation | C1 | 승인 표시(도장) | 7 |
 | le silence est un loyer | C1 | 침묵은 집세다 (결국 상대가 낸다) | 5 |
 | solde excédentaire | C1 | 흑자 잔액 | 11 |
 | une somme dérisoire | C1 | 하찮은 액수 | 7 |
@@ -256,10 +256,10 @@
 | sous contrainte | C1 | 강압 아래, 강요에 의해 | 9 |
 | sous pli fermé | C1 | 봉인된 봉투로 | 8, 11 |
 | sous réserve de | C1 | ~을 유보하고, 단서 하에 | 13 |
+| sous scellés | C1 | 봉인된 상태로, 봉인하여 | 9 |
 | un successeur de signature | C1 | 서명의 후계자 (고인의 서명을 이어 쓰는 사람) | 7 |
 | sur la foi de | C1 | ~만 믿고, ~을 근거로 | 9 |
 | **T** | | | |
-| un tampon de validation | C1 | 승인 도장 | 7 |
 | témoin assisté | C1 | 조력 증인 (피의자와 증인의 중간 지위) | 13 |
 | tenir à ses silences | C1 | 자신의 침묵을 아끼다 | 5 |
 | tenir compte de | B2 | ~을 참작하다, 고려하다 | 9 |

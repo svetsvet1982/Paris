@@ -6,7 +6,7 @@
 | 첩보 기술 | 침묵 읽기 |
 | 일상 장면 | 병원 접수 |
 | 난이도 | A2 중심 + B1 (일부 B2) |
-| 분량 | 대사 131턴 · 장면 10개 · 핵심 표현 17개 |
+| 분량 | 대사 130턴 · 장면 10개 · 핵심 표현 17개 |
 
 > 바이양과 점심을 함께한 지 3주가 지나도록 바이양에게서 아무 연락이 없다. 클레망은 침묵이 무엇을 뜻하는지 가르니에와 따져 보고, 부인 오데트에게 전화를 건 끝에 바이양이 입원했다는 소식을 듣는다. 병원 접수를 거쳐 병실을 찾아가지만 바이양은 겨우 한마디만 한다.
 
@@ -14,7 +14,7 @@
 
 ## 1. 원어 대사
 
-### 장면 1. Dix jours sans nouvelles — 클레망의 자리, 월요일 아침
+### 장면 1. Trois semaines sans nouvelles — 클레망의 자리, 월요일 아침
 
 *(Clément regarde son téléphone, puis le calendrier posé sur son bureau.)*
 
@@ -104,13 +104,13 @@
 
 **Clément** : Il est à quel hôpital, madame ? Je voudrais lui apporter des fleurs.
 
-**Odette** : À Saint-Antoine, au quatrième étage. Mais les visites sont courtes.
+**Odette** : À Saint-Aubin, au quatrième étage. Mais les visites sont courtes.
 
-**Clément** : Je viendrai discrètement. Quel est votre nom, pour que je me présente ?
+**Clément** : Je viendrai discrètement. Comment vous reconnaîtrai-je, madame ?
 
-**Odette** : Odette Vaillant. Et vous ?
+**Odette** : Une dame en gris, près de la chambre. Je m'appelle Odette. Et vous ?
 
-**Clément** : Laporte. Clément Laporte. Il ne m'a sans doute pas parlé de vous.
+**Clément** : Laporte. Clément Laporte. Il ne vous a sans doute jamais parlé de moi.
 
 **Odette** : Non, monsieur. Mais merci d'appeler.
 
@@ -118,7 +118,7 @@
 
 *(Clément quitte le métro et cherche son chemin.)*
 
-**Clément** : Excusez-moi, madame. L'hôpital Saint-Antoine, c'est de quel côté ?
+**Clément** : Excusez-moi, madame. L'hôpital Saint-Aubin, c'est de quel côté ?
 
 **La passante** : Vous êtes tout près. Prenez cette rue, puis tournez à gauche au feu.
 
@@ -152,7 +152,7 @@
 
 **L'hôtesse** : Vous pouvez épeler le nom ?
 
-**Clément** : V, A, deux I, L, L, A, N, T.
+**Clément** : V, A, I, deux L, A, N, T.
 
 **L'hôtesse** : Un instant... Je le trouve. Chambre quatre cent douze, service de cardiologie.
 
@@ -182,7 +182,7 @@
 
 **Clément** : Monsieur Vaillant, chambre quatre cent douze. Je suis un ami.
 
-**L'infirmière** : Il vient de se réveiller. Il est très fatigué, vous restez cinq minutes.
+**L'infirmière** : Il vient de se réveiller. Il est très fatigué, ne restez que cinq minutes.
 
 **Clément** : Il a mangé aujourd'hui ?
 
@@ -266,9 +266,9 @@
 
 ### 장면 9. La cafétéria — 병원 1층, 오후 4시 30분
 
-**Odette** : Vous prendrez un thé ? Il est tellement mauvais ici que je n'en bois plus.
+**Odette** : Vous prendrez un café ? Le thé est tellement mauvais ici que je n'en bois plus.
 
-**Clément** : Alors un café. Je vous en apporte un aussi.
+**Clément** : Un café, volontiers. Je vous en apporte un aussi.
 
 **Odette** : Merci. Vous êtes quelqu'un de bien. Vous me rappelez un peu ma fille.
 
@@ -280,7 +280,7 @@
 
 **Odette** : Je l'ai appelée hier. Elle arrive de Lyon demain par le train.
 
-**Clément** : Il a eu des visites cette semaine ?
+**Clément** : Il a eu des visites depuis jeudi ?
 
 **Odette** : Une seule. Un monsieur très poli, qui n'a pas laissé son nom.
 
@@ -302,7 +302,7 @@
 
 *(Clément sort de l'hôpital. Le soir tombe.)*
 
-*(Clément pense : « Il a dit « pas ici ». Pas « je ne sais rien », pas « laissez-moi ». »)*
+*(Clément pense : « Il a dit "pas ici". Pas "je ne sais rien", pas "laissez-moi". »)*
 
 *(Clément pense : « Il a regardé la porte avant de me regarder. Il a peur d'être écouté. »)*
 
@@ -324,7 +324,7 @@
 
 *(Elle raccroche. Clément reste un moment immobile devant l'entrée de l'hôpital.)*
 
-**Clément** : Elle n'a pas demandé le numéro de la chambre. Elle le savait peut-être déjà.
+*(Clément pense : « Elle n'a pas demandé le numéro de la chambre. Elle le savait peut-être déjà. »)*
 
 ---
 
@@ -354,7 +354,7 @@
 
 ## 3. 한글 번역
 
-### 장면 1. Dix jours sans nouvelles — 클레망의 자리, 월요일 아침
+### 장면 1. Trois semaines sans nouvelles — 클레망의 자리, 월요일 아침
 
 *(클레망은 전화기를 보고, 책상 위 달력을 본다.)*
 
@@ -434,7 +434,7 @@
 
 **Odette** : 지금 안 계세요. 목요일부터 병원에 있습니다.
 
-**Clément** : 병원에요? 이런, 마음이 아픕니다. 무슨 일이 있었습니까?
+**Clément** : 병원에요? 이런, 유감입니다. 무슨 일이 있었습니까?
 
 **Odette** : 길에서 어지러움이 와서 쓰러졌어요. 응급실로 데려갔죠.
 
@@ -444,13 +444,13 @@
 
 **Clément** : 어느 병원입니까, 부인? 꽃을 가져다 드리고 싶습니다.
 
-**Odette** : 생앙투안 병원 4층이에요. 하지만 면회 시간이 짧아요.
+**Odette** : 생토뱅 병원 4층이에요. 하지만 면회 시간이 짧아요.
 
-**Clément** : 조용히 가겠습니다. 소개하려면 부인 성함을 알려 주시겠어요?
+**Clément** : 조용히 가겠습니다. 부인을 어떻게 알아볼 수 있을까요?
 
-**Odette** : 오데트 바이양입니다. 당신은요?
+**Odette** : 회색 옷 입은 여자예요, 병실 근처에. 오데트라고 해요. 당신은요?
 
-**Clément** : 라포르트, 클레망 라포르트입니다. 아마 남편분은 제 얘기를 안 하셨을 겁니다.
+**Clément** : 라포르트, 클레망 라포르트입니다. 아마 남편분이 부인께 제 얘기를 하신 적은 없을 겁니다.
 
 **Odette** : 네, 안 하셨어요. 하지만 전화 주셔서 고맙습니다.
 
@@ -458,7 +458,7 @@
 
 *(클레망은 지하철에서 나와 길을 찾는다.)*
 
-**Clément** : 실례합니다. 생앙투안 병원이 어느 쪽입니까?
+**Clément** : 실례합니다. 생토뱅 병원이 어느 쪽입니까?
 
 **La passante** : 아주 가까워요. 이 길로 가다가 신호등에서 왼쪽으로 도세요.
 
@@ -492,7 +492,7 @@
 
 **L'hôtesse** : 이름 철자를 불러 주시겠어요?
 
-**Clément** : V, A, I 두 개, L 두 개, A, N, T입니다.
+**Clément** : V, A, I, L 두 개, A, N, T입니다.
 
 **L'hôtesse** : 잠시만요... 찾았습니다. 412호, 심장내과 병동입니다.
 
@@ -606,9 +606,9 @@
 
 ### 장면 9. La cafétéria — 병원 1층, 오후 4시 30분
 
-**Odette** : 차 드시겠어요? 여기 차는 너무 맛없어서 저는 이제 안 마셔요.
+**Odette** : 커피 드시겠어요? 여기 차는 너무 맛없어서 저는 이제 안 마셔요.
 
-**Clément** : 그럼 커피로요. 부인 것도 가져오겠습니다.
+**Clément** : 커피 좋습니다. 부인 것도 가져오겠습니다.
 
 **Odette** : 고마워요. 좋은 분이시군요. 제 딸이 조금 생각나요.
 
@@ -620,7 +620,7 @@
 
 **Odette** : 어제 전화했어요. 내일 기차로 리옹에서 올 거예요.
 
-**Clément** : 이번 주에 면회객이 있었습니까?
+**Clément** : 목요일 이후 면회객이 있었습니까?
 
 **Odette** : 한 분요. 아주 공손한 신사였는데, 이름은 남기지 않았어요.
 
@@ -664,4 +664,4 @@
 
 *(그녀가 전화를 끊는다. 클레망은 병원 입구 앞에서 잠시 꼼짝 않고 서 있다.)*
 
-**Clément** : 그녀는 병실 번호를 묻지 않았다. 이미 알고 있었던 건지도 모른다.
+*(클레망은 생각한다. "그녀는 병실 번호를 묻지 않았다. 이미 알고 있었던 건지도 모른다.")*

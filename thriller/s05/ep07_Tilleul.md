@@ -6,7 +6,7 @@
 | 첩보 기술 | 행적 대조 |
 | 일상 장면 | 카페 |
 | 난이도 | B1~B2 |
-| 분량 | 대사 136턴 · 장면 9개 · 핵심 표현 16개 |
+| 분량 | 대사 134턴 · 장면 9개 · 핵심 표현 16개 |
 
 > 모리스는 루앙행을 말리고 먼저 Tilleul의 행적부터 대조하라고 한다. 출장 명령서, 경비 정산, 근무표를 나란히 놓자 서류상으로는 존재하는 사람의 서명이 몇 해 전부터 끊겨 있다. 그런데 월급은 한 번도 멈추지 않았다. Aubry가 일러 준 급여 내역이 질문을 더 무겁게 만든다.
 
@@ -204,7 +204,7 @@
 
 **Hélène** : Tu as une mine épouvantable. Tu dors ?
 
-**Clément** : Peu. Je lis des archives, c'est pire qu'un somnifère à l'envers.
+**Clément** : Peu. Je lis des archives. Ça devrait endormir, et ça tient éveillé.
 
 **Hélène** : Parle-moi d'autre chose. La réunion de promotion a lieu le dix du mois prochain.
 
@@ -218,7 +218,7 @@
 
 **Clément** : Je l'ai croisé dans un dossier. Un vacataire, il y a longtemps.
 
-**Hélène** : Alors c'est un fantôme. N'aime pas les fantômes, Clément.
+**Hélène** : Alors c'est un fantôme. Ne t'attache pas aux fantômes, Clément.
 
 **Clément** : Pourquoi pas ? Ils sont discrets et fidèles.
 
@@ -266,15 +266,11 @@
 
 **Clément** : Merci. Je signe tout de suite.
 
-**Garnier** : Au fait, j'ai vu ton F-12 passer dans le circuit. Tu as eu ton visa ?
+**Garnier** : Au fait, j'ai vu ton F-12 revenir dans le circuit avec son tampon. Tu es donc allé à l'annexe ?
 
-**Clément** : Oui, hier. C'était rapide.
+**Clément** : Il y a quelques jours. Beaucoup de poussière, peu d'idées.
 
-**Garnier** : Tu es allé à l'annexe ? On n'y met presque plus les pieds, paraît-il.
-
-**Clément** : Un après-midi. Beaucoup de poussière, peu d'idées.
-
-**Garnier** : Et les tableaux de service, ils t'ont plu ?
+**Garnier** : On n'y met presque plus les pieds, paraît-il. Et les tableaux de service, ils t'ont plu ?
 
 **Clément** : Comment sais-tu que j'ai demandé les tableaux de service ?
 
@@ -547,7 +543,7 @@
 
 **Hélène** : 얼굴이 엉망이야. 자고는 있어?
 
-**Clément** : 조금. 기록을 읽는데 거꾸로 된 수면제 같아.
+**Clément** : 조금. 기록을 읽는데 졸릴 법한데 오히려 잠이 깨.
 
 **Hélène** : 다른 얘기를 해 줘. 동기 모임이 다음 달 10일이야.
 
@@ -561,7 +557,7 @@
 
 **Clément** : 서류에서 마주쳤어. 오래전 시간제 직원이야.
 
-**Hélène** : 그럼 유령이네. 유령을 좋아하지 마, 클레망.
+**Hélène** : 그럼 유령이네. 유령에게 정 붙이지 마, 클레망.
 
 **Clément** : 왜 안 돼? 조용하고 충실하잖아.
 
@@ -609,15 +605,11 @@
 
 **Clément** : 고마워. 지금 바로 서명할게.
 
-**Garnier** : 참, 네 F-12가 결재 라인에 지나가는 걸 봤어. 결재 받았어?
+**Garnier** : 참, 네 F-12가 도장 찍혀서 결재 라인으로 돌아오는 걸 봤어. 그럼 별관에 갔었어?
 
-**Clément** : 응, 어제. 빨랐어.
+**Clément** : 며칠 전에. 먼지는 많고 아이디어는 적더군.
 
-**Garnier** : 별관에 갔었어? 거긴 이제 거의 아무도 안 간다던데.
-
-**Clément** : 오후 한나절. 먼지는 많고 아이디어는 적더군.
-
-**Garnier** : 그리고 근무표는, 마음에 들었어?
+**Garnier** : 거긴 이제 거의 아무도 안 간다던데. 그리고 근무표는, 마음에 들었어?
 
 **Clément** : 근무표를 요청한 걸 어떻게 알아?
 

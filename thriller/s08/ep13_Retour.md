@@ -66,9 +66,9 @@
 
 **Aubry** : J'ai lu le rapport de la consule. Elle est consciencieuse.
 
-**Clément** : Elle n'était pas présente à ce moment-là.
+**Clément** : Donc elle a tout entendu. Je l'avais oubliée dans ce salon.
 
-**Aubry** : Elle était dans la pièce. Vous l'avez oublié, c'est tout.
+**Aubry** : On oublie toujours le témoin qui se tait.
 
 **Clément** : Possible. Je n'étais pas au meilleur de ma forme.
 
@@ -98,7 +98,7 @@
 
 **Voisine** : Pâtes à l'ail ? Ou votre fameuse omelette aux herbes ?
 
-**Clément** : Un poulet rôti, avec des pommes de terre. Je vais passer au marché ce midi.
+**Clément** : Un poulet rôti, avec des pommes de terre. Je vais passer au marché en fin d'après-midi.
 
 **Voisine** : Si vous avez trop de poulet, vous savez où je loge.
 
@@ -106,7 +106,7 @@
 
 **Voisine** : Allez vous reposer. Vous avez une tête à ne plus savoir quel jour on est.
 
-**Clément** : Vous êtes la deuxième à qui je ressemble à un revenant.
+**Clément** : Vous êtes la deuxième, ce matin, à me trouver une tête de revenant.
 
 ### 장면 4. La salle de débriefing — 본부 보고실, 오전 열 시
 
@@ -118,7 +118,7 @@
 
 **Aubry** : Un compte rendu d'arrestation suit toujours le même ordre : chronologie, contacts, déclarations, objets, risques.
 
-**Clément** : Je commence par la chronologie. Arrestation à onze heures quarante, mardi, chez Keïta.
+**Clément** : Je commence par la chronologie. Arrestation à onze heures quarante, lundi, chez Keïta.
 
 **Garnier** : Heure locale ?
 
@@ -176,11 +176,11 @@
 
 ### 장면 6. Une heure qui ne colle pas — 같은 방, 정오
 
-**Clément** : Madame Perrin m'a dit qu'on l'avait prévenue de mon arrestation « une heure seulement » avant sa première visite.
+**Clément** : Madame Perrin m'a dit qu'on l'avait prévenue de mon arrestation « une heure seulement » avant sa première visite, donc vers huit heures, le deuxième matin.
 
 **Aubry** : Oui. Les autorités maliennes sont lentes.
 
-**Clément** : Pourtant, le message de l'ambassade qu'elle m'a transmis, le soir du premier jour, disait : « La maison ne ferme jamais avant minuit. »
+**Clément** : Pourtant, le message de l'ambassade qu'elle m'a transmis le soir de ce même jour disait : « La maison ne ferme jamais avant minuit. »
 
 **Aubry** : Une formule de politesse.
 
@@ -188,7 +188,7 @@
 
 **Aubry** : Je m'en souviens.
 
-**Clément** : Et pour qu'elle me parvienne le soir du premier jour, il a fallu l'envoyer le matin de l'arrestation, au plus tard.
+**Clément** : Et l'en-tête qu'elle m'a lu portait l'heure d'émission : cinq heures du matin, trois heures avant que l'ambassade apprenne quoi que ce soit.
 
 **Aubry** : Votre raisonnement est impeccable.
 
@@ -296,7 +296,7 @@
 
 *(Une odeur de thym et de beurre remplit la cuisine. Le téléphone sonne.)*
 
-**Mère** : Allô, Clément ? C'est maman. Aubry m'a appelée, je ne sais pas pourquoi.
+**Mère** : Allô, Clément ? C'est maman. Une certaine madame Aubry m'a appelée, je ne sais pas pourquoi.
 
 **Clément** : Bonsoir, maman. Elle a appelé chez toi ?
 
@@ -310,9 +310,9 @@
 
 **Mère** : Je ne crois pas. Il avait un cahier noir, mais ton père l'a emporté, je ne sais où.
 
-**Clément** : Un cahier noir. D'accord.
+**Clément** : Un cahier noir ? Tu te rappelles à quoi il ressemblait ?
 
-**Mère** : Qu'est-ce qui te prend ? Ta voix est étrange.
+**Mère** : Une couverture de toile, avec un élastique rouge. Qu'est-ce qui te prend ? Ta voix est étrange.
 
 **Clément** : Rien, maman. Je suis rentré d'un voyage fatigant, c'est tout. Je passerai dimanche.
 
@@ -401,9 +401,9 @@
 
 **Aubry** : 부영사의 보고서를 읽었어요. 성실한 사람이더군요.
 
-**Clément** : 그 순간에는 그분이 자리에 없었는데요.
+**Clément** : 그럼 다 들었군요. 그 응접실에 그분이 있다는 걸 잊고 있었습니다.
 
-**Aubry** : 방 안에 있었어요. 당신이 잊은 것뿐입니다.
+**Aubry** : 입 다문 증인은 늘 잊히는 법이지요.
 
 **Clément** : 그럴 수 있죠. 제 컨디션이 최상은 아니었으니까요.
 
@@ -433,7 +433,7 @@
 
 **Voisine** : 마늘 파스타요? 아니면 그 유명한 허브 오믈렛?
 
-**Clément** : 로스트 치킨에 감자요. 낮에 시장에 들를 겁니다.
+**Clément** : 로스트 치킨에 감자요. 오후 늦게 시장에 들를 겁니다.
 
 **Voisine** : 닭이 남으면 제가 어디 사는지 아시죠.
 
@@ -441,7 +441,7 @@
 
 **Voisine** : 가서 쉬세요. 오늘이 며칠인지도 모를 얼굴이에요.
 
-**Clément** : 제가 유령 같다는 말씀을 하신 두 번째 분입니다.
+**Clément** : 오늘 아침 제게 유령 같은 얼굴이라고 하신 두 번째 분입니다.
 
 ### 장면 4. La salle de débriefing — 본부 보고실, 오전 열 시
 
@@ -453,7 +453,7 @@
 
 **Aubry** : 체포 보고는 항상 같은 순서입니다. 연대기, 접촉, 진술, 물품, 위험 요소.
 
-**Clément** : 연대기부터 말씀드리겠습니다. 화요일 열한 시 사십 분, 케이타의 집에서 체포되었습니다.
+**Clément** : 연대기부터 말씀드리겠습니다. 월요일 열한 시 사십 분, 케이타의 집에서 체포되었습니다.
 
 **Garnier** : 현지 시각이야?
 
@@ -511,11 +511,11 @@
 
 ### 장면 6. Une heure qui ne colle pas — 같은 방, 정오
 
-**Clément** : 페랭 부영사는 첫 면회 "한 시간 전에야" 제 체포를 통보받았다고 했습니다.
+**Clément** : 페랭 부영사는 첫 면회 "한 시간 전에야" 제 체포를 통보받았다고 했습니다. 그러니까 이튿날 아침 여덟 시쯤이지요.
 
 **Aubry** : 네. 말리 당국은 느리니까요.
 
-**Clément** : 그런데 첫날 저녁 그분이 전해 준 대사관 메시지는 이랬습니다. "집은 자정 전에는 결코 닫히지 않는다."
+**Clément** : 그런데 같은 날 저녁 그분이 전해 준 대사관 메시지는 이랬습니다. "집은 자정 전에는 결코 닫히지 않는다."
 
 **Aubry** : 인사치레 문구지요.
 
@@ -523,7 +523,7 @@
 
 **Aubry** : 기억합니다.
 
-**Clément** : 첫날 저녁에 도착하려면 늦어도 체포 당일 아침에는 발송되어야 했지요.
+**Clément** : 그분이 읽어 준 머리글에는 발신 시각이 있었습니다. 오전 다섯 시, 대사관이 아무것도 알지 못하던 세 시간 전이지요.
 
 **Aubry** : 추론이 흠잡을 데 없군요.
 
@@ -631,7 +631,7 @@
 
 *(타임과 버터 냄새가 부엌에 가득하다. 전화가 울린다.)*
 
-**Mère** : 여보세요, 클레망? 엄마다. 오브리 씨가 전화를 했더구나, 이유는 모르겠지만.
+**Mère** : 여보세요, 클레망? 엄마다. 오브리라는 분이 전화를 했더구나, 이유는 모르겠지만.
 
 **Clément** : 안녕하세요, 엄마. 엄마 집으로 전화했어요?
 
@@ -645,7 +645,7 @@
 
 **Mère** : 없는 것 같구나. 검은 공책 하나가 있었는데 네 아버지가 어딘가로 가져갔단다.
 
-**Clément** : 검은 공책이요. 알겠어요.
+**Clément** : 검은 공책이요? 어떻게 생겼는지 기억나세요?
 
 **Mère** : 왜 그러니? 목소리가 이상하구나.
 
@@ -653,6 +653,6 @@
 
 **Mère** : 빵 좀 가져오렴, 수프를 끓일 테니.
 
-**Clément** : 그럴게요. 안아 드려요.
+**Clément** : 그럴게요. 사랑해요, 엄마.
 
 **Mère** : 그리고 먹어라, 클레망. 돌아올 때마다 너무 말랐더구나.

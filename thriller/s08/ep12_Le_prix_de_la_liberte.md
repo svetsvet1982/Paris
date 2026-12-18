@@ -34,7 +34,7 @@
 
 **Diakité** : À une condition, bien sûr. Il y en a toujours une.
 
-**Clément** : Je vous écoute.
+**Clément** : Laquelle, monsieur le conseiller ?
 
 **Diakité** : Asseyons-nous. J'ai fait préparer un café. Je ne suis pas homme à négocier debout.
 
@@ -156,7 +156,7 @@
 
 **Diakité** : Continuez.
 
-**Clément** : Vingt et un, vingt-deux. Il y a une page raturée au vingt-trois. Je le consigne.
+**Clément** : Vingt et un, vingt-deux. Il y a une rature à la page vingt-trois. Je le consigne.
 
 **Diakité** : Cette rature était déjà là ?
 
@@ -166,7 +166,7 @@
 
 *(Il tourne les pages d'un geste régulier, sans s'arrêter. Chacune reste devant ses yeux exactement le temps d'un battement de cœur.)*
 
-**Clément** : Quarante, quarante et un. Les dernières pages sont d'une autre main, plus petite.
+**Clément** : Soixante, soixante et un. Les dernières pages sont d'une autre main, plus petite.
 
 **Diakité** : Cela ne vous concerne pas.
 
@@ -264,7 +264,7 @@
 
 **Clément** : Et que vous a-t-il dit d'autre ?
 
-**Traoré** : Qu'il valait mieux que vous sortiez avant jeudi. Il avait l'air de savoir.
+**Traoré** : Qu'il valait mieux que vous sortiez avant le week-end. Il avait l'air de savoir.
 
 ### 장면 9. La salle d'attente — 프랑스 영사관 대기실, 오후 한 시
 
@@ -342,7 +342,7 @@
 | 10 | Le compte est bon. | B1 | 숫자가 맞다 | 장면 5 |
 | 11 | un départ volontaire | B2 | 자발적 출국 | 장면 2 |
 | 12 | à ses côtés | B2 | 그의 곁에서 | 장면 4 |
-| 13 | régler la sortie d'un dossier | B2 | 서류 처리를 마무리하다 | 장면 9 |
+| 13 | prier qqn de patienter | B1 | ~에게 잠시 기다려 달라고 청하다 | 장면 9 |
 | 14 | de vive voix | B2 | 직접 만나서, 구두로 | 장면 10 |
 | 15 | s'user à force d'être relu | C1 | 자꾸 되풀이해 읽다 보면 닳다 | 장면 10 |
 | 16 | Bonne route | A2 | 안녕히 가세요 (여행길) | 장면 7 |
@@ -371,7 +371,7 @@
 
 **Diakité** : 물론 조건이 하나 있습니다. 늘 있으니까요.
 
-**Clément** : 듣겠습니다.
+**Clément** : 무엇입니까, 고문님?
 
 **Diakité** : 앉으시지요. 커피를 준비시켰습니다. 서서 협상하는 사람이 아니라서요.
 
@@ -503,7 +503,7 @@
 
 *(그는 일정한 손놀림으로 멈추지 않고 쪽을 넘긴다. 각 쪽은 정확히 심장이 한 번 뛰는 시간만큼 눈앞에 머문다.)*
 
-**Clément** : 마흔, 마흔하나. 마지막 쪽들은 다른 필적이고 더 작군요.
+**Clément** : 예순, 예순하나. 마지막 쪽들은 다른 필적이고 더 작군요.
 
 **Diakité** : 당신이 상관할 일이 아닙니다.
 
@@ -601,7 +601,7 @@
 
 **Clément** : 그리고 또 무슨 말을 하던가요?
 
-**Traoré** : 목요일 전에 나가는 게 좋겠다고 했어요. 아는 사람 같았습니다.
+**Traoré** : 주말 전에 나가는 게 좋겠다고 했어요. 아는 사람 같았습니다.
 
 ### 장면 9. La salle d'attente — 프랑스 영사관 대기실, 오후 한 시
 
