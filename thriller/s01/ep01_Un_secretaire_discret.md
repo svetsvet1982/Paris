@@ -154,7 +154,7 @@
 
 **Clément** : Merci, je regarde. Il est quelle heure, s'il vous plaît ?
 
-**Le serveur** : Dix heures cinquante. Votre ami est en avance ou en retard ?
+**Le serveur** : Dix heures cinquante. Votre ami arrive à quelle heure ?
 
 **Clément** : Il a rendez-vous à onze heures. Il sera sans doute à l'heure.
 
@@ -490,7 +490,7 @@
 
 **Clément** : 감사합니다, 볼게요. 지금 몇 시인가요?
 
-**Le serveur** : 10시 50분입니다. 친구분은 일찍 오시나요, 늦게 오시나요?
+**Le serveur** : 10시 50분입니다. 친구분은 몇 시에 오시나요?
 
 **Clément** : 11시 약속입니다. 아마 정시에 오실 겁니다.
 

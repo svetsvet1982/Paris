@@ -126,13 +126,13 @@
 
 **Clément** : Un faussaire imite la forme, rarement le mouvement. Il dessine au lieu d'écrire.
 
-**Madame Peeters** : Il dessine... Et quel est le quatrième critère ?
+**Madame Peeters** : Il dessine... Et à part la vitesse, qu'est-ce qui trahit le mouvement ?
 
 **Clément** : L'ordre des traits. Où commence le paraphe, où la plume se lève, où elle revient.
 
-**Madame Peeters** : Et le cinquième ?
+**Madame Peeters** : Vous en annonciez cinq. Que reste-t-il, après le tracé lui-même ?
 
-**Clément** : L'environnement. La même signature sur le même papier peut changer selon la table, la fatigue, la date.
+**Clément** : Le contexte. La même signature sur le même papier peut changer selon la table, la fatigue, la date.
 
 **Madame Peeters** : Donc une différence ne prouve pas toujours une fraude.
 
@@ -158,7 +158,7 @@
 
 **Madame Peeters** : Mayonnaise, bien sûr. Nous ne sommes pas à Paris ici.
 
-**Clément** : Vous ne m'avez rien demandé sur ce que je cherche. C'est rare.
+**Clément** : Vous ne m'avez pas demandé ce que je cherche. C'est rare.
 
 **Madame Peeters** : Une archiviste ne demande pas. Elle répond quand on lui pose la bonne question.
 
@@ -188,7 +188,7 @@
 
 **Clément** : La dixième est lente, comme quelqu'un qui dessine une signature qu'il a apprise.
 
-**Madame Peeters** : Mais ne soyons pas trop sûrs. Il peut avoir vieilli, ou s'être blessé la main.
+**Madame Peeters** : Mais ne soyons pas trop sûrs. Il a pu vieillir, ou se blesser la main.
 
 **Clément** : Possible. Alors regardons la quatorzième, la dix-septième, la vingtième.
 
@@ -250,7 +250,7 @@
 
 **Garnier** : Je les ai envoyées il y a dix minutes. Tu ne regardes pas ta messagerie ?
 
-**Clément** : Je suis dans une cave sans réseau. Je les ouvre dès que je remonte.
+**Clément** : Je sors d'une cave sans réseau. Je les ouvre dès que j'ai une connexion stable.
 
 **Garnier** : Une dernière chose. Roy t'a laissé un message, il aimerait te parler.
 
@@ -467,13 +467,13 @@
 
 **Clément** : 위조범은 형태를 흉내 내지 움직임은 거의 못 흉내 냅니다. 쓰지 않고 그리니까요.
 
-**Madame Peeters** : 그린다... 네 번째 기준은 뭐죠?
+**Madame Peeters** : 그린다... 속도 말고 움직임을 드러내는 건 또 뭐가 있죠?
 
 **Clément** : 획순입니다. 서명 꼬리가 어디서 시작하고 펜이 어디서 떼어지고 어디로 돌아오는지요.
 
-**Madame Peeters** : 다섯 번째는요?
+**Madame Peeters** : 다섯 가지라고 하셨잖아요. 글씨 자체 말고 또 뭐가 남죠?
 
-**Clément** : 환경입니다. 같은 종이에 쓴 같은 서명도 탁자나 피로, 날짜에 따라 달라질 수 있어요.
+**Clément** : 주변 조건입니다. 같은 종이에 쓴 같은 서명도 탁자나 피로, 날짜에 따라 달라질 수 있어요.
 
 **Madame Peeters** : 그러니 차이가 있다고 언제나 부정을 뜻하진 않네요.
 
@@ -499,7 +499,7 @@
 
 **Madame Peeters** : 마요네즈로요, 물론이죠. 여기는 파리가 아니니까요.
 
-**Clément** : 제가 뭘 찾는지 한 번도 안 물으셨네요. 드문 일입니다.
+**Clément** : 제가 뭘 찾는지 안 물으시네요. 드문 일입니다.
 
 **Madame Peeters** : 문서 담당자는 묻지 않아요. 제대로 된 질문이 오면 답할 뿐이죠.
 
@@ -591,7 +591,7 @@
 
 **Garnier** : 십 분 전에 보냈어. 메일 안 보고 있었어?
 
-**Clément** : 지하 보관실에 있어서 신호가 안 잡혀. 올라가면 바로 열어 볼게.
+**Clément** : 방금 신호 안 잡히는 지하실에서 나왔어. 연결이 안정되면 바로 열어 볼게.
 
 **Garnier** : 마지막으로, 루아가 너한테 메시지를 남겼어. 얘기하고 싶대.
 

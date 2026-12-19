@@ -49,7 +49,7 @@ Clément: Non, merci. Les rubans, ça se remarque. || 아니요, 괜찮습니다
 La vendeuse: Comme vous voulez. Cela fera trente-huit euros. || 원하시는 대로요. 38유로입니다.
 Clément: Voici. Dites-moi, il y a un bon endroit pour déjeuner près d'ici ? || 여기요. 그런데 이 근처에 점심 먹기 좋은 곳이 있나요?
 La vendeuse: Si vous aimez les moules, essayez la brasserie au coin de la place. || 홍합을 좋아하신다면 광장 모퉁이의 브라스리에 가 보세요.
-Clément: Je vais plutôt chez un ami. Il a choisi un restaurant rue des Sablons. || 저는 친구 집 쪽으로 갑니다. 그가 사블롱 거리에 있는 식당을 골랐어요.
+Clément: Je vais plutôt chez un ami. Il a choisi un restaurant rue des Sablons. || 저는 친구와 점심 약속이 있습니다. 그가 사블롱 거리에 있는 식당을 골랐어요.
 La vendeuse: Ah, chez Marguerite ! Dites-lui bonjour de ma part. || 아, 마르그리트네요! 제 안부도 전해 주세요.
 Clément: Je n'y manquerai pas. Bonne journée, madame. || 꼭 그러겠습니다. 좋은 하루 보내세요.
 
@@ -107,7 +107,7 @@ Delmas: Officiellement, ils conseillent des collectionneurs privés. Pour achete
 Clément: Je connais ce nom. Il figure sur une liste de garanties bancaires jointe à un dossier d'enchères. || 그 이름을 압니다. 경매 서류에 첨부된 은행 보증 목록에 있었어요.
 Delmas: Voilà qui est joli. Donc la société qui achète vos tableaux possède celle qui loue des soldats. || 아주 멋진데요. 그러니까 당신네 그림을 사는 회사가 병사를 빌려주는 회사를 소유한 겁니다.
 Clément: Ou l'inverse. Je dois vérifier dans quel sens va l'argent. || 아니면 반대죠. 돈이 어느 방향으로 흐르는지 확인해야 합니다.
-Delmas: Vous voulez un dessert ? Le moelleux au chocolat est sérieux. || 디저트 드시겠어요? 초콜릿 무스케이크가 제법입니다.
+Delmas: Vous voulez un dessert ? Le moelleux au chocolat est sérieux. || 디저트 드시겠어요? 촉촉한 초콜릿 케이크가 제법입니다.
 Clément: Un café suffira. Je ne veux pas m'endormir devant un client. || 커피면 충분합니다. 고객 앞에서 졸고 싶지 않아서요.
 Delmas: Vous avez l'air d'un homme qui dort peu et qui compte beaucoup. || 잠은 적게 자고 계산은 많이 하는 사람 같으시네요.
 Clément: C'est le portrait de la moitié de mes clients. || 제 고객의 절반이 그런 모습이죠.
@@ -117,9 +117,9 @@ Clément: Non. Laissez-le-moi. Une serviette peut se brûler, une copie propre p
 ## 8. Lire un organigramme — 식당 앞, 오후 1시 15분
 Delmas: Vous savez lire ce genre de schéma ? || 이런 도식은 읽을 줄 아세요?
 Clément: Je commence à comprendre. Chaque flèche est une promesse, chaque case un écran. || 이해가 되기 시작합니다. 화살표 하나가 약속이고, 상자 하나가 가림막이죠.
-Delmas: Premier conseil : ne cherchez pas le propriétaire au sommet. Cherchez qui paie les factures. || 첫 번째 조언입니다. 소유자를 맨 위에서 찾지 마세요. 청구서를 누가 내는지 찾으세요.
-Clément: Deuxième conseil ? || 두 번째 조언은요?
-Delmas: Regardez les dates. Une société qui naît le même mois qu'un contrat n'a pas d'histoire, seulement un but. || 날짜를 보세요. 계약과 같은 달에 태어난 회사에는 역사가 없고 목적만 있습니다.
+Delmas: Un conseil : ne cherchez pas le propriétaire au sommet. Cherchez qui paie les factures. || 조언 하나 하죠. 소유자를 맨 위에서 찾지 마세요. 청구서를 누가 내는지 찾으세요.
+Clément: Les factures, je les trouve où ? Pas dans un registre public. || 청구서는 어디서 찾죠? 공개 등기부에는 없을 텐데요.
+Delmas: Non. Alors regardez au moins les dates. Une société qui naît le même mois qu'un contrat n'a pas d'histoire, seulement un but. || 그렇죠. 그러면 최소한 날짜라도 보세요. 계약과 같은 달에 태어난 회사에는 역사가 없고 목적만 있습니다.
 Clément: Sablier est née un mois avant la date du contrat de Bamako. || Sablier는 바마코 계약일보다 한 달 먼저 생겼습니다.
 Delmas: Vous voyez ? Vous lisez déjà mieux que mes stagiaires. || 보세요? 벌써 제 인턴들보다 잘 읽으시네요.
 Clément: Je vous rappellerai dans trois jours, depuis une cabine, si j'en trouve une. || 사흘 뒤에 공중전화에서 전화드리겠습니다. 있다면요.
@@ -133,7 +133,7 @@ Odile: Vous voilà, Julien. Alors, cet encadreur ? || 왔군요, 쥘리앵. 그�
 Clément: Il fait quinze pour cent de remise au-delà de dix cadres. Je vous ai noté ses conditions. || 액자 열 개가 넘으면 15퍼센트를 깎아 준대요. 조건은 적어 왔습니다.
 Odile: Très bien. Et les pralines ? || 좋아요. 프랄린은요?
 Clément: Une boîte pour vous, une pour Inès. Je n'ai pas mis de ruban. || 한 상자는 대표님, 한 상자는 이네스 몫입니다. 리본은 달지 않았어요.
-Inès: Merci, Julien. Tu as pensé à moi, c'est gentil. || 고마워요, 쥘리앵. 날 생각해 줬다니 다정하네.
+Inès: Merci, Julien. Tu as pensé à moi, c'est gentil. || 고마워요, 쥘리앵. 나를 생각해 줬다니 다정하네요.
 Clément: Ce n'est pas grand-chose. Comment s'est passée la matinée ? || 별것 아니에요. 오전은 어땠나요?
 Inès: Calme. Un collectionneur belge a demandé le prix du grand format. || 조용했어요. 벨기에 수집가 한 분이 대형 작품 가격을 물었고요.
 Odile: Il reviendra. Les Belges négocient toujours trois fois avant d'acheter. || 다시 올 거예요. 벨기에 사람들은 사기 전에 꼭 세 번 흥정하거든요.

@@ -126,7 +126,7 @@
 
 **Clément** : Il avait de la famille là-bas ?
 
-**Hélène** : Une veuve, partie à Dakar, et des dettes que personne n'a voulu hériter.
+**Hélène** : Une veuve, partie à Dakar, et des dettes dont personne n'a voulu hériter.
 
 **Clément** : Des dettes d'argent ?
 
@@ -431,7 +431,7 @@
 
 **Clément** : 네. 시끄러우면 잠을 잘 못 자서요.
 
-**Le réceptionniste** : 그럼 제대로 겪으시겠군요. 안뜰은 조용합니다, 발전기가 돌기 전까지는요.
+**Le réceptionniste** : 그럼 만족하시겠군요. 안뜰은 조용합니다, 발전기가 돌기 전까지는요.
 
 **Clément** : 자주 돌아갑니까?
 
@@ -515,7 +515,7 @@
 
 **Clément** : 누가 목록을 작성했습니까?
 
-**Dembélé** : 공증인입니다. 시소코 변호사요. 작년에 은퇴했습니다.
+**Dembélé** : 공증인입니다. 시소코 공증인입니다. 작년에 은퇴했습니다.
 
 ### 장면 6. Un café de la rumeur — 마르셰 드 메디나 근처, 정오
 

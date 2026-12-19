@@ -104,7 +104,7 @@
 
 **Clément** : Et moi, ou plutôt vous ?
 
-**Samir** : Moi, je fume une cigarette près d'un lampadaire, sans l'allumer. Pas de réponse verbale avant dix secondes.
+**Samir** : Moi, je tiens une cigarette près d'un lampadaire, sans l'allumer. Pas de réponse verbale avant dix secondes.
 
 **Clément** : Deuxième signal ?
 
@@ -186,7 +186,7 @@
 
 **Samir** : Vous avez gardé tout cela en tête en un quart d'heure ?
 
-**Clément** : Je l'ai appris par les trous. Là où j'hésite, c'est que la règle n'est pas claire.
+**Clément** : Je l'ai appris par les trous. Je n'hésite que là où la règle n'est pas claire.
 
 **Samir** : Où hésitez-vous ?
 
@@ -210,7 +210,7 @@
 
 *(Ils descendent séparément, à cinq minutes d'intervalle. Clément attend dans l'escalier.)*
 
-**Voisine** : Vous cherchez quelqu'un, monsieur ? Je n'ai pas souvent des visites au troisième.
+**Voisine** : Vous cherchez quelqu'un, monsieur ? On n'a pas souvent de visites au troisième.
 
 **Clément** : Un ami m'a prêté l'appartement quelques jours. Je pars déjà.
 
@@ -276,7 +276,7 @@
 
 **Clément** : Parce que si c'est facile pour moi, ce l'est aussi pour quelqu'un d'autre, et que je ne le saurais pas.
 
-### 장면 11. Un café de fin de journée — 올드포트 카페, 오후 6시
+### 장면 11. Un café de fin de journée — 구항 카페, 오후 6시
 
 **Serveur** : Deux cafés ? Ou plutôt une bière, avec cette chaleur ?
 
@@ -626,7 +626,7 @@
 
 **Clément** : 제게 쉬우면 다른 누구에게도 쉬울 것이고, 저는 그걸 알지 못할 테니까요.
 
-### 장면 11. Un café de fin de journée — 올드포트 카페, 오후 6시
+### 장면 11. Un café de fin de journée — 구항 카페, 오후 6시
 
 **Serveur** : 커피 두 잔요? 이 더위에는 맥주가 낫지 않을까요?
 
@@ -646,7 +646,7 @@
 
 **Clément** : 마르세유 출신이십니까, 베날리 씨?
 
-**Samir** : 어디든 출신이고 어디도 아닙니다. 부모님은 오랑에서 오셨고, 오바뉴에서 자랐고, 입 다무는 법은 파리에서 배웠습니다.
+**Samir** : 저는 어디 출신이기도 하고, 어디 출신도 아닙니다. 부모님은 오랑에서 오셨고, 오바뉴에서 자랐고, 입 다무는 법은 파리에서 배웠습니다.
 
 **Clément** : 오바뉴요. 그럼 잘 아시겠군요.
 

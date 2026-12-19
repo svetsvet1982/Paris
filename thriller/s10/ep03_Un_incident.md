@@ -194,7 +194,7 @@
 
 **Inès** : J'ai reçu les en-têtes du courriel par Fatouma. L'envoi vient d'un serveur à Lomé.
 
-**Clément** : Lomé, soit à plus de mille kilomètres de la frontière. Pourquoi ce détour ?
+**Clément** : Lomé, soit à plus de mille kilomètres d'Aghélal. Pourquoi ce détour ?
 
 **Paul** : Parce que c'est une adresse jetable, probablement routée par un service gratuit.
 
@@ -222,7 +222,7 @@
 
 **Clément** : Un : le poste a été trouvé vide et intact à neuf heures par une équipe de l'armée.
 
-**Aubry** : Deux ?
+**Aubry** : Un poste vide peut signifier une fausse alerte comme une évacuation. Quoi d'autre ?
 
 **Clément** : Deux : le message initial a été envoyé en même temps à trois rédactions, depuis un serveur à Lomé.
 
@@ -511,7 +511,7 @@
 
 **Inès** : 파투마가 이메일 헤더를 보내 줬어요. 발송 서버는 로메에 있습니다.
 
-**Clément** : 로메라면 국경에서 천 킬로미터도 더 먼 곳이군요. 왜 우회했을까요?
+**Clément** : 로메라면 아겔랄에서 천 킬로미터도 더 먼 곳이군요. 왜 우회했을까요?
 
 **Paul** : 일회용 주소라서죠. 아마 무료 서비스를 경유했을 겁니다.
 
@@ -539,7 +539,7 @@
 
 **Clément** : 하나. 초소는 아홉 시에 군 팀이 빈 상태로 이상 없이 발견했습니다.
 
-**Aubry** : 둘은요?
+**Aubry** : 빈 초소는 오보일 수도, 철수일 수도 있죠. 또 뭐가 있습니까?
 
 **Clément** : 둘. 최초 메시지는 로메 서버에서 세 편집국에 동시에 발송되었습니다.
 

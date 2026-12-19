@@ -275,7 +275,7 @@
 | la table des matières | B1 | 목차 | 11 |
 | la taille unique | B1 | 프리 사이즈 | 13 |
 | un témoin qui devine | B2 | 짐작하는 증인 | 5 |
-| se tenir | B1 | 버티다, 몸가짐을 지키다 | 2 |
+| tenir bon | B1 | 버티다, 굴하지 않다 | 2 |
 | tenir (sur un homme fatigué) | B2 | (신분 등이) 유지되다 | 2 |
 | tenue de ville | B1 | 단정한 외출복(정장에 준하는 복장) | 9 |
 | le terrain | B1 | 현장 | 7 |

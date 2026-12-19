@@ -208,7 +208,7 @@
 
 *(Clément pense : « Il est entré dans le même passage que moi. Le hasard ne grimpe pas des marches à ma vitesse. »)*
 
-### 장면 6. Le changement d'apparence — 소품 가게, 오전 10시 30분
+### 장면 6. Le changement d'apparence — 중고 옷가게, 오전 10시 30분
 
 *(Clément entre dans une petite boutique de vêtements d'occasion.)*
 
@@ -248,7 +248,7 @@
 
 *(Un deuxième suiveur, une jeune femme au sac rouge, s'arrête à l'angle de la rue.)*
 
-*(Clément pense : « Il y a deux équipes. L'homme a dû prévenir sa collègue par radio. »)*
+*(Clément pense : « Ils sont deux. L'homme a dû prévenir sa collègue par radio. »)*
 
 *(Clément pense : « Elle regarde sa montre. Elle attend que je sorte pour me reprendre. »)*
 
@@ -352,11 +352,11 @@
 
 ### 장면 10. Le verdict — 같은 카페, 낮 12시 10분
 
-**Mercier** : Laporte, vous êtes arrivé à midi cinq. Brandt, à midi moins le quart.
+**Mercier** : Laporte, vous êtes arrivé à midi moins cinq. Brandt, à midi moins le quart.
 
 **Clément** : Alors Lucie a gagné.
 
-**Mercier** : Elle a gagné le temps. Vous, vous avez gagné la preuve. Vous avez repéré les deux équipes.
+**Mercier** : Elle a gagné le temps. Vous, vous avez gagné la preuve. Vous avez repéré les deux suiveurs.
 
 **Lucie** : Moi, je n'en ai repéré aucune. J'ai simplement évité les rues pleines.
 
@@ -455,7 +455,7 @@
 
 **Clément** : 미행자 중 한 명이 말을 걸면요?
 
-**Mercier** : 여기 지도에 경로가 있습니다. 외우세요, 그다음 태워 버리겠습니다.
+**Mercier** : 아무에게나 하듯 공손히 대답하세요. 여기 지도에 경로가 있습니다. 외우세요, 그다음 태워 버리겠습니다.
 
 **Clément** : 정오에는 어디에 있어야 합니까?
 
@@ -615,7 +615,7 @@
 
 *(클레망은 속으로 생각한다. "그도 같은 통로로 들어섰다. 우연이 내 속도로 계단을 오르진 않는다.")*
 
-### 장면 6. Le changement d'apparence — 소품 가게, 오전 10시 30분
+### 장면 6. Le changement d'apparence — 중고 옷가게, 오전 10시 30분
 
 *(클레망이 작은 중고 옷가게에 들어간다.)*
 
@@ -655,7 +655,7 @@
 
 *(두 번째 미행자인 빨간 가방의 젊은 여자가 길 모퉁이에 멈춘다.)*
 
-*(클레망은 속으로 생각한다. "팀이 둘이다. 남자가 동료에게 무전으로 알린 게 틀림없다.")*
+*(클레망은 속으로 생각한다. "미행자가 둘이다. 남자가 동료에게 무전으로 알린 게 틀림없다.")*
 
 *(클레망은 속으로 생각한다. "시계를 본다. 내가 나오기를 기다렸다가 다시 따라붙으려는 거다.")*
 
@@ -739,7 +739,7 @@
 
 **Lucie** : 정확한 시간 좀 알려 주시겠어요? 제 시계가 멈췄어요.
 
-**Le serveur** : 커피와 크루아상 나왔습니다. 4유로 20센트예요.
+**Le serveur** : 정확히 12시 10분 전이에요. 커피와 크루아상 나왔습니다. 4유로 20센트예요.
 
 **Lucie** : 감사합니다. 거스름돈은 가지세요.
 
@@ -759,11 +759,11 @@
 
 ### 장면 10. Le verdict — 같은 카페, 낮 12시 10분
 
-**Mercier** : 라포르트, 12시 5분에 도착했군요. 브란트는 12시 15분 전이고요.
+**Mercier** : 라포르트, 12시 5분 전에 도착했군요. 브란트는 12시 15분 전이고요.
 
 **Clément** : 그럼 뤼시가 이겼네요.
 
-**Mercier** : 시간은 그녀가 이겼습니다. 라포르트는 증거를 얻었죠. 두 팀을 모두 알아냈으니까요.
+**Mercier** : 시간은 그녀가 이겼습니다. 라포르트는 증거를 얻었죠. 두 미행자를 모두 알아냈으니까요.
 
 **Lucie** : 저는 한 팀도 못 알아냈어요. 사람 많은 길만 피했을 뿐이에요.
 

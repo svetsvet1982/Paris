@@ -18,7 +18,7 @@
 
 **Aubry** : Asseyez-vous, Laporte. Je n'ai pas beaucoup de temps, mais vous aurez besoin de plus de temps que moi.
 
-**Clément** : Je vous écoute, madame la directrice.
+**Clément** : Je viens vous parler de la liste, madame la directrice.
 
 **Aubry** : Vous m'aviez promis une liste réduite avant la fin du mois. Nous y sommes.
 
@@ -52,7 +52,7 @@
 
 **Clément** : Un dossier qui traîne. Rien de grave.
 
-**Garnier** : Rien de grave, ça fait toujours très grave dans ta bouche.
+**Garnier** : Un dossier qui traîne ? Chez toi, même la paresse ressemble à un travail de précision.
 
 **Clément** : Tu me flattes. Tu montes à quel étage ?
 
@@ -66,7 +66,7 @@
 
 **Garnier** : On ne peut pas tous être les vedettes de la maison. Tiens, tu veux un café ? Le distributeur est en panne, mais j'ai une capsule.
 
-**Clément** : Volontiers. Mais pas ce matin, j'ai une réunion.
+**Clément** : Merci, mais pas ce matin, j'ai une réunion.
 
 **Garnier** : Tu me dois un café, alors. Je note.
 
@@ -78,7 +78,7 @@
 
 ### 장면 3. La salle de lecture — 기록실, 오전 10시
 
-**L'archiviste** : Monsieur Laporte, vous avez de nouveau une demande de consultation. Le registre est à votre disposition.
+**L'archiviste** : Monsieur Laporte, encore une demande de consultation ? Le registre est à votre disposition.
 
 **Clément** : Merci. Je voudrais les relevés d'accès de ces trois dernières années, service par service.
 
@@ -100,7 +100,7 @@
 
 **L'archiviste** : Les documents ne dorment pas, monsieur. Ni ceux qui les gardent.
 
-**Clément** : Je vais dresser un tableau : accès, motif, occasion, comportement.
+**Clément** : Je vais dresser un tableau : accès, mobile, occasion, comportement.
 
 **L'archiviste** : Quatre colonnes pour deux hommes ? Vous êtes méthodique.
 
@@ -120,7 +120,7 @@
 
 **Clément** : Je pense prendre la sole meunière. Et vous ?
 
-**Morisse** : Un steak tartare, pas trop assaisonné. Et une demi-bouteille de saint-émilion.
+**Morisse** : Un steak tartare, pas trop assaisonné. Et une demi-bouteille de Saint-Émilion.
 
 **Clément** : Le médecin vous autorise encore le vin ?
 
@@ -206,9 +206,9 @@
 
 **Clément** : Un homme sans besoin d'argent a besoin d'autre chose. Reste à savoir de quoi.
 
-**L'analyste** : Troisième critère ?
+**L'analyste** : Et côté fuites elles-mêmes ? Lequel était sur place ?
 
-**Clément** : L'occasion. Garnier était présent lors de huit fuites sur onze. Roy, lors de cinq.
+**Clément** : Troisième critère, l'occasion. Garnier était présent lors de huit fuites sur onze. Roy, lors de cinq.
 
 **L'analyste** : Cinq, c'est déjà beaucoup. Et le comportement ?
 
@@ -224,7 +224,7 @@
 
 **L'analyste** : Je préparerai la note de synthèse pour demain matin.
 
-**Clément** : Merci. Laissez la colonne « comportement » en pointillé. Elle est la plus fragile.
+**Clément** : Merci. Laissez la colonne « comportement » en pointillé. C'est la plus fragile.
 
 ### 장면 8. Un verre au Vieux Colombier — 바, 저녁 7시
 
@@ -236,7 +236,7 @@
 
 **Clément** : Un verre de rouge, simplement. Je dois encore travailler ce soir.
 
-**Garnier** : Toujours le devoir. Moi, j'ai fini de vivre pour le devoir il y a longtemps.
+**Garnier** : Toujours le devoir. Moi, j'ai cessé de vivre pour le devoir il y a longtemps.
 
 **Clément** : Et pour quoi vis-tu, maintenant ?
 
@@ -350,7 +350,7 @@
 
 **Aubry** : 앉으세요, 라포르트. 내겐 시간이 많지 않지만, 당신에게는 나보다 더 필요할 겁니다.
 
-**Clément** : 듣고 있습니다, 국장님.
+**Clément** : 명단 건으로 왔습니다, 국장님.
 
 **Aubry** : 월말 전에 압축된 명단을 주겠다고 하셨죠. 그 시점입니다.
 
@@ -384,7 +384,7 @@
 
 **Clément** : 질질 끄는 서류 때문에. 별일 아니야.
 
-**Garnier** : 네 입에서 나오는 "별일 아니야"는 늘 아주 심각하게 들려.
+**Garnier** : 질질 끈다고? 너한테는 게으름조차 정밀 작업처럼 보여.
 
 **Clément** : 과찬이네. 몇 층까지 가?
 
@@ -410,7 +410,7 @@
 
 ### 장면 3. La salle de lecture — 기록실, 오전 10시
 
-**L'archiviste** : 라포르트 씨, 또 열람 신청이 있으시군요. 열람부는 준비되어 있습니다.
+**L'archiviste** : 라포르트 씨, 또 열람 신청이시군요. 열람부는 준비되어 있습니다.
 
 **Clément** : 감사합니다. 최근 삼 년간의 접근 기록을 부서별로 보고 싶습니다.
 
@@ -532,13 +532,13 @@
 
 **L'analyste** : 인증 사본은 본청이 인증하는 건가요?
 
-**Clément** : 그렇죠, 그래서 로이의 폭이 좁아집니다. 둘째 기준, 동기. 로이에겐 빚이 있고 가르니에에겐 없다. 그쪽이 더 수상쩍다.
+**Clément** : 그렇죠, 그래서 로이의 접근이 제한됩니다. 둘째 기준, 동기. 로이에겐 빚이 있고 가르니에에겐 없다. 그쪽이 더 수상쩍다.
 
 **L'analyste** : 왜 더 수상하죠? 빚이 없다는 건 단서가 아닌데요.
 
 **Clément** : 돈이 필요 없는 사람은 다른 무언가가 필요한 법이죠. 그게 무엇인지가 문제입니다.
 
-**L'analyste** : 세 번째 기준은요?
+**L'analyste** : 유출 건 자체는요? 누가 현장에 있었죠?
 
 **Clément** : 기회. 가르니에는 열한 건 중 여덟 건에, 로이는 다섯 건에 있었습니다.
 

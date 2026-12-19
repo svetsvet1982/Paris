@@ -108,7 +108,7 @@
 
 **Clément** : « J.B. ». Jacques Brisson, professeur, université de Paris.
 
-**La documentaliste** : Vous le connaissez ? Vous avez changé de tête.
+**La documentaliste** : Vous le connaissez ? Vous avez changé de couleur.
 
 **Clément** : Un moment. C'est mon ancien professeur de droit international.
 
@@ -124,7 +124,7 @@
 
 **Clément** : Non. Un homonyme peut avoir le même métier, la même ville.
 
-**La documentaliste** : Cherchez alors quelque chose qui est unique : une adresse, une publication.
+**La documentaliste** : Cherchez alors quelque chose d'unique : une adresse, une publication.
 
 **Clément** : Il a publié un livre. Je me souviens du titre : « Les clauses silencieuses ».
 
@@ -206,7 +206,7 @@
 
 **Garnier** : Salut, c'est moi. J'ai cherché « Comité de Concertation » dans nos bases ouvertes.
 
-**Clément** : Et alors ?
+**Clément** : Tu as trouvé quelque chose ?
 
 **Garnier** : Rien. Pas une ligne. Ni dans les journaux, ni dans les annuaires.
 
@@ -298,7 +298,7 @@
 
 **Clément** : Très bien. Merci, Antoine. Tu as vraiment tout organisé.
 
-**Garnier** : C'est mon travail. Et toi, tu rentres avec quoi ?
+**Garnier** : C'est mon travail. Et toi, tu rapportes quoi ?
 
 **Clément** : Avec une liste de quarante-deux noms et un doute.
 
@@ -431,7 +431,7 @@
 
 **Clément** : "J.B." 자크 브리송, 교수, 파리의 대학.
 
-**La documentaliste** : 아는 분이세요? 얼굴빛이 바뀌셨어요.
+**La documentaliste** : 아는 분이세요? 안색이 변하셨어요.
 
 **Clément** : 잠깐만요. 제 국제법 은사님입니다.
 
@@ -529,7 +529,7 @@
 
 **Garnier** : 안녕, 나야. 우리 공개 데이터베이스에서 "협의 위원회"를 찾아봤어.
 
-**Clément** : 그래서?
+**Clément** : 뭔가 찾았어?
 
 **Garnier** : 아무것도 없어. 한 줄도. 신문에도 연감에도 없어.
 
@@ -563,7 +563,7 @@
 
 **La documentaliste** : 저도 즐거웠어요. 이렇게 체계적인 독자는 드물거든요.
 
-**Clément** : 좋은 방법을 가지고 계셨고, 저는 따라가기만 했습니다.
+**Clément** : 좋은 방법이 있으시니 따라가기만 하면 됐습니다.
 
 **La documentaliste** : 또 오실 건가요?
 
@@ -621,7 +621,7 @@
 
 **Clément** : 좋아. 고마워, 앙투안. 정말 모든 걸 준비했구나.
 
-**Garnier** : 그게 내 일이니까. 그런데 너는 뭘 갖고 와?
+**Garnier** : 그게 내 일이니까. 그런데 너는 뭘 들고 와?
 
 **Clément** : 마흔두 명의 명단과 의심 하나를 갖고.
 

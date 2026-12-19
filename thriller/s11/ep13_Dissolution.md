@@ -52,15 +52,15 @@
 
 **Clément** : Première étape : la fondation de Genève est mise en liquidation, sous l'autorité d'un liquidateur désigné.
 
-**Aubry** : Deuxième étape ?
+**Aubry** : Et pendant que le liquidateur travaille, que devient l'argent ?
 
 **Clément** : L'inventaire des actifs, avec gel provisoire des comptes. Aucun virement sans signature du liquidateur.
 
-**Aubry** : Troisième ?
+**Aubry** : Et les créanciers, comment les prévient-on ?
 
 **Clément** : Publication au journal officiel et mise en demeure aux créanciers de se déclarer.
 
-**Aubry** : Un délai de soixante jours, au minimum. Et quatrième ?
+**Aubry** : Un délai de soixante jours, au minimum. Et une fois ce délai écoulé ?
 
 **Clément** : Apurement du passif, répartition de l'actif net, puis clôture des opérations.
 
@@ -150,7 +150,7 @@
 
 **Le liquidateur** : Maître Ferrand, liquidateur désigné par ordonnance du tribunal. Enchanté, monsieur Laporte.
 
-**Clément** : Enchanté. J'ai déposé hier la demande de publication au greffe.
+**Clément** : Enchanté. J'ai déposé ce matin la demande de publication au greffe.
 
 **Le liquidateur** : Je l'ai reçue, merci. Je vous remets l'état des lieux provisoire des actifs.
 
@@ -394,15 +394,15 @@
 
 **Clément** : 첫째 단계, 제네바 재단이 지정된 청산인의 권한 아래 청산에 들어갑니다.
 
-**Aubry** : 둘째 단계는요?
+**Aubry** : 청산인이 일하는 동안 돈은 어떻게 됩니까?
 
 **Clément** : 자산 목록 작성과 계좌 임시 동결입니다. 청산인 서명 없이는 이체가 안 됩니다.
 
-**Aubry** : 셋째는요?
+**Aubry** : 채권자들에게는 어떻게 알립니까?
 
 **Clément** : 관보 공시와 채권자 신고 최고입니다.
 
-**Aubry** : 최소 60일의 기간이죠. 넷째는요?
+**Aubry** : 최소 60일의 기간이죠. 그 기간이 지나면요?
 
 **Clément** : 부채 정리, 순자산 분배, 그리고 청산 종결입니다.
 
@@ -430,7 +430,7 @@
 
 **Hélène** : 미리 말씀드리지만 8개월간 이 금고를 만지지 않았어요. 혼자 비워질까 봐 겁이 났거든요.
 
-**Aubry** : 금고는 저절로 비워지지 않습니다, 바쇠르 양. 누가 비우거나, 잊혀지는 거죠.
+**Aubry** : 금고는 저절로 비워지지 않습니다, 바쇠르 양. 누가 비우거나, 잊어버리는 거죠.
 
 **Clément** : 열쇠가 잘 돌아갑니다. 국장님이 여시겠습니까?
 
@@ -492,7 +492,7 @@
 
 **Le liquidateur** : 페랑 변호사입니다, 법원 결정으로 지정된 청산인입니다. 반갑습니다, 라포르트 씨.
 
-**Clément** : 반갑습니다. 어제 서기과에 공시 신청을 제출했습니다.
+**Clément** : 반갑습니다. 오늘 아침 서기과에 공시 신청을 제출했습니다.
 
 **Le liquidateur** : 받았습니다, 고맙습니다. 자산 잠정 현황표를 드립니다.
 
@@ -538,7 +538,7 @@
 
 **Clément** : 오늘 배신한 느낌이 들었어?
 
-**Hélène** : 아니. 빌려 받은 걸 돌려주는 느낌이었어. 더 가볍지만 더 비었어.
+**Hélène** : 아니. 내게 빌려줬던 걸 돌려주는 느낌이었어. 더 가볍지만 더 비었어.
 
 **Clément** : 그 공허함 알아. 제네바 이후로 쭉 있어.
 
@@ -586,7 +586,7 @@
 
 ### 장면 8. Ce que le juge a promis — 같은 면회실
 
-**Garnier** : 협조하면 감형된 형을 줄 수 있다고 하던데. 사실이야?
+**Garnier** : 협조하면 형을 조정해 줄 수 있다고 하던데. 사실이야?
 
 **Clément** : 판사는 아무것도 약속하지 않아. 하지만 강압은 정상 참작 사유로 인정될 거야.
 

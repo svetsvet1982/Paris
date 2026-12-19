@@ -134,7 +134,7 @@
 
 **Le livreur** : Elle a dit de laisser au gardien. Mais il faut que quelqu'un me règle.
 
-**Clément** : Je descends vous payer. Voici vingt euros, gardez la monnaie.
+**Clément** : Je m'en occupe. Voici vingt euros, gardez la monnaie.
 
 **Le livreur** : C'est trop, monsieur. Mais merci : avec cette pluie, un pourboire réchauffe.
 
@@ -352,7 +352,7 @@
 
 **Clément** : 살살 다루겠습니다. 수고하세요.
 
-**Le gardien** : 안녕히 가세요. 국장님께 힘내시라고요. 하루 종일 웃지 않으셨어요.
+**Le gardien** : 안녕히 가세요. 국장님 상대하시려면 힘내세요. 하루 종일 웃지 않으셨어요.
 
 ### 장면 2. La machine à café — 4층 휴게실, 12시 40분
 
@@ -446,7 +446,7 @@
 
 **Le livreur** : 경비원에게 맡기라고 했는데, 누가 계산은 해 주셔야죠.
 
-**Clément** : 제가 내려가서 계산하겠습니다. 20유로예요, 잔돈은 가지세요.
+**Clément** : 제가 계산하겠습니다. 20유로예요, 잔돈은 가지세요.
 
 **Le livreur** : 너무 많아요, 손님. 그래도 고맙습니다. 이런 빗속에선 팁이 몸을 데워 주죠.
 
@@ -588,7 +588,7 @@
 
 **Le gardien** : 커피는 따뜻합니다, 국장님. 그리고 라포르트 씨, 안색이 끔찍하십니다.
 
-**Clément** : 알아요. 두 시간 자고 돌아오겠습니다.
+**Clément** : 알고 있습니다. 두 시간 자고 돌아오겠습니다.
 
 **Aubry** : 아니요, 오늘 아침은 집에 있어요. 모리스가 깨어나면 바로 만나 줘요.
 

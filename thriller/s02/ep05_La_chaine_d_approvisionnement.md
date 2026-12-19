@@ -56,7 +56,7 @@
 
 **Perrin** : Moi, jusqu'à dix mille euros. Au-delà, le directeur adjoint.
 
-**Clément** : Ensuite ?
+**Clément** : Et à la livraison ?
 
 **Perrin** : Le fournisseur livre. On reçoit un bon de livraison, signé à la réception.
 
@@ -214,7 +214,7 @@
 
 **Clément** : Deux comptes chez la même société ?
 
-**Perrin** : Non. Le premier, c'est celui d'Altimask à Lyon. Le second est à l'étranger.
+**Perrin** : Oui, sous le même nom. Le premier, c'est celui d'Altimask à Lyon. Le second est à l'étranger.
 
 **Clément** : Quel pays ?
 
@@ -294,7 +294,7 @@
 
 **Clément** : Avec plaisir. Merci pour votre gentillesse.
 
-**Serveuse** : C'est normal. Vous avez l'air d'avoir une longue journée.
+**Serveuse** : C'est normal. Vous avez l'air d'avoir eu une longue journée.
 
 **Clément** : Très longue. Mais pas inutile.
 
@@ -308,13 +308,13 @@
 
 **Aubry** : Et la personne qui a parlé ?
 
-**Clément** : Un employé de bureau, effrayé, honnête. Il a donné de lui-même.
+**Clément** : Un employé de bureau, effrayé, honnête. Il est venu me parler de lui-même.
 
 **Aubry** : Pas de pression de votre part ?
 
 **Clément** : Aucune. Je lui ai demandé de ne rien changer. C'est tout.
 
-**Aubry** : Bien. Il vous faut le registre bancaire du fournisseur. Je demande à la cellule financière.
+**Aubry** : Bien. Il vous faut les relevés bancaires du fournisseur. Je demande à la cellule financière.
 
 **Clément** : Ils auront le nom de la société et le numéro du compte à l'étranger ?
 
@@ -399,7 +399,7 @@
 
 **Perrin** : 만 유로까지는 저, 그 이상은 부사무총장입니다.
 
-**Clément** : 그다음은요?
+**Clément** : 납품 때는요?
 
 **Perrin** : 업체가 납품합니다. 납품서를 받고 입고 때 서명합니다.
 
@@ -557,7 +557,7 @@
 
 **Clément** : 한 회사 이름에 계좌가 둘이라고요?
 
-**Perrin** : 아니요. 첫 번째는 리옹의 알티마스크 계좌입니다. 두 번째는 해외 계좌예요.
+**Perrin** : 네, 같은 이름으로요. 첫 번째는 리옹의 알티마스크 계좌입니다. 두 번째는 해외 계좌예요.
 
 **Clément** : 어느 나라입니까?
 
@@ -657,7 +657,7 @@
 
 **Clément** : 전혀요. 아무것도 바꾸지 말라고만 했습니다.
 
-**Aubry** : 좋아요. 납품업체의 은행 기록이 필요하군요. 금융팀에 요청하겠습니다.
+**Aubry** : 좋아요. 납품업체의 은행 거래 내역이 필요하군요. 금융팀에 요청하겠습니다.
 
 **Clément** : 회사명과 해외 계좌 번호를 받게 됩니까?
 

@@ -292,11 +292,11 @@
 
 **Paul** : Troisième ligne : « Cinq heures, deux caisses descendues, deux autres montées. »
 
-**Clément** : Deux caisses en échange de deux autres. Un échange en pleine mer. Quatrième ligne ?
+**Clément** : Deux caisses en échange de deux autres. Un échange en pleine mer. Qu'a-t-il noté après cela ?
 
-**Paul** : « Jour seize, midi : on m'a dit que le reste attend trois jours. »
+**Paul** : « Jour seize, midi : le capitaine a passé une heure au téléphone satellite, porte fermée. »
 
-**Inès** : « Le reste attend trois jours. » Le reste de quoi ? Et jusqu'à quand ?
+**Inès** : Un appel de plus d'une heure, à midi, au milieu de l'océan. Avec qui ? Et pour dire quoi ?
 
 **Clément** : Ne conjecturons pas. Nous verrons demain si Samuel précise la phrase de vive voix.
 
@@ -476,7 +476,7 @@
 
 **Clément** : 왜입니까?
 
-**Joseph** : 크레인으로 들면 흔들리거든. 똑바로 잡아 줄 무게가 없으니까.
+**Joseph** : 크레인으로 들면 흔들리오. 똑바로 잡아 줄 무게가 없으니까.
 
 **Clément** : 하역 중에 다른 이상한 점은 없었습니까?
 
@@ -506,7 +506,7 @@
 
 **Clément** : 군인입니까, 퇴역 군인입니까?
 
-**Joseph** : 자세가 아주 곧았고 한 사람은 멈추기 전에 걸음 수를 세었소. 알겠지.
+**Joseph** : 자세가 아주 곧았고 한 사람은 멈추기 전에 걸음 수를 세었소. 짐작이 가시오?
 
 **Inès** : 어디로 가는지 말했습니까?
 
@@ -514,7 +514,7 @@
 
 **Clément** : 몸바사 북쪽 음트와파요. 공단 방향이 아니군요.
 
-**Joseph** : 그래서 기억하오. 안 맞는 디테일은 신발 속 모래처럼 따갑거든.
+**Joseph** : 그래서 기억하오. 안 맞는 디테일은 신발 속 모래처럼 따갑소.
 
 **Clément** : 조셉, 허락하시면 다시 찾아뵙겠습니다.
 
@@ -620,11 +620,11 @@
 
 **Paul** : 세 번째 줄입니다. "5시, 상자 둘 내려감, 다른 둘 올라옴."
 
-**Clément** : 상자 둘을 다른 둘과 교환했군요. 바다 한복판의 교환입니다. 네 번째 줄은요?
+**Clément** : 상자 둘을 다른 둘과 교환했군요. 바다 한복판의 교환입니다. 그 뒤에는 뭐라고 적었습니까?
 
-**Paul** : "16일째 정오. 나머지는 사흘을 기다린다고 들었다."
+**Paul** : "16일째 정오. 선장이 위성전화로 한 시간 통화, 문을 닫음."
 
-**Inès** : "나머지는 사흘을 기다린다." 무엇의 나머지입니까? 그리고 언제까지입니까?
+**Inès** : 한낮에 바다 한복판에서 한 시간 넘는 통화라니요. 누구와, 무슨 말을 했을까요?
 
 **Clément** : 추측하지 맙시다. 내일 사무엘이 직접 그 문장을 구체화해 주는지 봅시다.
 

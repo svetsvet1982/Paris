@@ -44,7 +44,7 @@
 
 **Maïga** : Ce sera prêt cet après-midi, une copie papier, quarante pages.
 
-**Clément** : Je vous remercie. Combien dois-je pour le service ?
+**Clément** : Je vous remercie. Combien vous dois-je pour ce service ?
 
 **Maïga** : Rien. Nous verrons cela plus tard, entre amis.
 
@@ -100,13 +100,13 @@
 
 **Clément** : Pouvez-vous le faire en un jour, avec un supplément ?
 
-**La traductrice** : Avec vingt pour cent de supplément, oui. Vous passez demain à seize heures.
+**La traductrice** : Avec vingt pour cent de supplément, oui. Vous pouvez passer demain à seize heures.
 
 **Clément** : Parfait. Je règle un acompte maintenant ?
 
 **La traductrice** : La moitié, s'il vous plaît. Vous avez une pièce d'identité ? Pour le reçu.
 
-**Clément** : Un passeport au nom de Marc Duret. Je vous donne aussi mon numéro d'hôtel.
+**Clément** : Un passeport au nom de Marc Duret. Je vous donne aussi le numéro de mon hôtel.
 
 **La traductrice** : C'est tout ce qu'il me faut. Confidentialité garantie, monsieur.
 
@@ -150,7 +150,7 @@
 
 **Clément** : Non, j'ai une petite demande, entre nous.
 
-**La traductrice** : Je vous écoute.
+**La traductrice** : Une demande entre nous ? Laquelle ?
 
 **Clément** : J'ai ici un texte recopié de mémoire, d'un ancien contrat. Pouvez-vous le comparer à l'article quatorze ?
 
@@ -304,11 +304,11 @@
 
 **Clément** : Oui. Je vous résume l'objet : concordance de clause entre un ancien contrat et le cahier des charges d'Orelys.
 
-**Le collègue** : Le constat ?
+**Le collègue** : Concrètement, qu'avez-vous constaté ?
 
 **Clément** : L'article quatorze reprend, au mot près, la formule « ajustement spécial ».
 
-**Le collègue** : Votre source de comparaison ?
+**Le collègue** : Et sur quoi vous appuyez-vous pour comparer ?
 
 **Clément** : La note d'un officier de liaison, qui confirme ma mémoire.
 
@@ -316,11 +316,11 @@
 
 **Clément** : Il désigne des tiers, dont une société du Luxembourg liée au flux.
 
-**Le collègue** : Votre évaluation ?
+**Le collègue** : Vous en concluez quoi, sur l'auteur de la clause ?
 
 **Clément** : Même rédacteur, probable. Même donneur d'ordre, possible. Je n'écris aucun nom propre.
 
-**Le collègue** : Votre proposition ?
+**Le collègue** : Et vous recommandez quoi, pour la suite ?
 
 **Clément** : Poursuivre la comparaison avec d'autres contrats du même cabinet.
 
@@ -395,7 +395,7 @@
 
 **Maïga** : 오늘 오후에 준비됩니다. 종이 사본이고 40쪽입니다.
 
-**Clément** : 감사합니다. 수고비는 얼마입니까?
+**Clément** : 감사합니다. 수고비는 얼마를 드려야 합니까?
 
 **Maïga** : 아닙니다. 그건 나중에 친구 사이에 정하죠.
 
@@ -451,7 +451,7 @@
 
 **Clément** : 추가 요금을 내면 하루 안에 가능합니까?
 
-**La traductrice** : 20퍼센트 할증이면 가능합니다. 내일 4시에 오세요.
+**La traductrice** : 20퍼센트 할증이면 가능합니다. 내일 4시에 오시면 됩니다.
 
 **Clément** : 좋습니다. 지금 선금을 낼까요?
 
@@ -501,7 +501,7 @@
 
 **Clément** : 아니요, 사적인 작은 부탁이 하나 있습니다.
 
-**La traductrice** : 말씀하세요.
+**La traductrice** : 사적인 부탁이요? 어떤 거죠?
 
 **Clément** : 오래된 계약서에서 기억으로 옮겨 적은 글이 있습니다. 14조와 비교해 주실 수 있나요?
 
@@ -655,11 +655,11 @@
 
 **Clément** : 네. 주제는 이전 계약서와 오렐리스 사양서의 조항 일치입니다.
 
-**Le collègue** : 확인 사항은요?
+**Le collègue** : 구체적으로 무엇을 확인하셨습니까?
 
 **Clément** : 14조가 "특별 조정" 문구를 한 글자도 안 틀리고 그대로 가져왔습니다.
 
-**Le collègue** : 비교 출처는요?
+**Le collègue** : 비교는 무엇에 근거했습니까?
 
 **Clément** : 연락관의 메모입니다. 제 기억을 확인해 주죠.
 
@@ -667,11 +667,11 @@
 
 **Clément** : 제3자를 지정하는데, 그중 흐름과 연결된 룩셈부르크 회사가 있습니다.
 
-**Le collègue** : 평가는요?
+**Le collègue** : 조항 작성자에 대해 어떤 결론을 내리셨습니까?
 
 **Clément** : 같은 작성자는 개연적, 같은 의뢰인은 가능성 있음. 고유명사는 쓰지 않았습니다.
 
-**Le collègue** : 제안은요?
+**Le collègue** : 그럼 다음 단계로 무엇을 권하십니까?
 
 **Clément** : 같은 사무소의 다른 계약서와 비교를 계속하는 겁니다.
 

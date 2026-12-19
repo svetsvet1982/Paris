@@ -66,7 +66,7 @@
 
 **L'employée** : Le douze mars mille neuf cent quatre-vingt-dix-neuf. Un vendredi.
 
-**Clément** : Il avait donc vingt-trois ans, au moment de renaître.
+**Clément** : Il avait donc vingt-deux ans, au moment de renaître.
 
 **L'employée** : Renaître ? Vous avez de drôles d'expressions, monsieur.
 
@@ -84,7 +84,7 @@
 
 **Le secrétaire** : Vous avez l'identité ?
 
-**L'employée** : Garnier, Antoine. Né à Troyes le douze mars mille neuf cent soixante-seize.
+**L'employée** : Garnier, Antoine. Né à Troyes le dix-sept juin mille neuf cent soixante-seize.
 
 **Le secrétaire** : Un instant, je regarde dans le registre des décès. C'est un réflexe.
 
@@ -96,7 +96,7 @@
 
 **L'employée** : Je vous en prie.
 
-**Clément** : Monsieur, je vous écoute. Y a-t-il un Antoine Garnier mort en bas âge ?
+**Clément** : Monsieur, je suis un collègue de Paris. Y a-t-il un Antoine Garnier mort en bas âge ?
 
 **Le secrétaire** : Non, justement. Rien. Aucun Antoine Garnier n'est né, mort ni enterré à Troyes.
 
@@ -172,7 +172,7 @@
 
 **Clément** : Quatrième pilier : l'empreinte de Tilleul. Quatre piliers qui ne se connaissent pas.
 
-**L'analyste** : Chacun se suffirait pour un soupçon, aucun pour une condamnation.
+**L'analyste** : Chacun suffirait pour un soupçon, aucun pour une condamnation.
 
 **Clément** : Ensemble, ils font une voûte. Et une voûte tient par toutes ses pierres, pas par une seule.
 
@@ -206,9 +206,9 @@
 
 **Clément** : Le dossier de recrutement est incomplet. Il manque la page des références.
 
-**Aubry** : Ah. Continuez.
+**Aubry** : Ah. Et qui a signé à la place ?
 
-**Clément** : Le dossier de Tilleul a été clos par un visa, « M. M. ». Je ne vous dis pas qui c'est.
+**Clément** : Je l'ignore. En revanche, le dossier de Tilleul a été clos par un visa, « M. M. ». Je ne vous dis pas qui c'est.
 
 **Aubry** : Vous n'avez pas à le dire. Je sais lire des initiales.
 
@@ -224,7 +224,7 @@
 
 ### 장면 8. Le nom connu — 오브리의 집무실, 오후 7시 30분
 
-**Aubry** : Daniel Revel, dit Tilleul. Cela fait longtemps que je n'avais pas entendu ce nom.
+**Aubry** : Daniel Revel, dit Tilleul. Cela faisait longtemps que je n'avais pas entendu ce nom.
 
 **Clément** : Vous le connaissiez ?
 
@@ -365,7 +365,7 @@
 
 **L'employée** : 출생한 시·읍은 아십니까?
 
-**Clément** : 오브의 트루아입니다. 오십 년쯤 전이고요.
+**Clément** : 오브 지방의 트루아입니다. 오십 년쯤 전이고요.
 
 **L'employée** : 검색을 돌리겠습니다. 십오 분 걸려요. 커피 드시겠어요?
 
@@ -401,7 +401,7 @@
 
 **L'employée** : 1999년 3월 12일, 금요일입니다.
 
-**Clément** : 태어난 걸 다시 증명할 때 스물세 살이었군요.
+**Clément** : 다시 태어날 때 스물두 살이었군요.
 
 **L'employée** : 다시 태어나다니요? 표현이 독특하시네요.
 
@@ -419,7 +419,7 @@
 
 **Le secrétaire** : 신원 정보는 있으신가요?
 
-**L'employée** : 가르니에, 앙투안. 1976년 3월 12일 트루아 출생입니다.
+**L'employée** : 가르니에, 앙투안. 1976년 6월 17일 트루아 출생입니다.
 
 **Le secrétaire** : 잠시만요, 사망 대장을 봅니다. 습관이에요.
 
@@ -431,7 +431,7 @@
 
 **L'employée** : 그러세요.
 
-**Clément** : 선생님, 말씀하세요. 어려서 죽은 앙투안 가르니에가 있습니까?
+**Clément** : 선생님, 파리의 동료입니다. 어려서 죽은 앙투안 가르니에가 있습니까?
 
 **Le secrétaire** : 아니요, 바로 그게 문제입니다. 없어요. 트루아에서 태어나지도 죽지도 묻히지도 않았습니다.
 
@@ -541,9 +541,9 @@
 
 **Clément** : 채용 서류가 불완전합니다. 추천인 페이지가 없습니다.
 
-**Aubry** : 아. 계속하세요.
+**Aubry** : 아. 그럼 대신 누가 서명했죠?
 
-**Clément** : 틸욀 서류는 "M. M."이라는 확인 도장으로 종결됐습니다. 그게 누군지는 말씀드리지 않겠습니다.
+**Clément** : 모릅니다. 다만 틸욀 서류는 "M. M."이라는 확인 도장으로 종결됐습니다. 그게 누군지는 말씀드리지 않겠습니다.
 
 **Aubry** : 말씀하실 필요 없습니다. 이니셜은 읽을 줄 압니다.
 

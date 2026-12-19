@@ -146,7 +146,7 @@
 
 **Clément** : Page un, deux, trois. Je compte à voix haute, pour que madame la consule l'entende.
 
-**Perrin** : J'entends. Continuez.
+**Perrin** : J'entends bien. Les numéros sont-ils tous lisibles ?
 
 **Clément** : Quatre, cinq. Les pages sont numérotées au coin, en rouge. Je vérifie la suite des numéros.
 
@@ -154,9 +154,9 @@
 
 **Clément** : Je ne lis pas, monsieur le conseiller. Je compte. La différence est capitale.
 
-**Diakité** : Continuez.
+**Diakité** : Alors comptez, et gardez vos remarques pour vous.
 
-**Clément** : Vingt et un, vingt-deux. Il y a une rature à la page vingt-trois. Je le consigne.
+**Clément** : Vingt et un, vingt-deux. Il y a une rature à la page vingt-trois. Je la consigne.
 
 **Diakité** : Cette rature était déjà là ?
 
@@ -180,7 +180,7 @@
 
 **Diakité** : Vous avez l'air de quelqu'un qui récite une leçon.
 
-**Clément** : Je suis fatigué, monsieur le conseiller. Deux nuits sans sommeil.
+**Clément** : Je suis fatigué, monsieur le conseiller. Trois nuits sans sommeil.
 
 **Diakité** : Un homme fatigué oublie vite. C'est plutôt rassurant.
 
@@ -314,13 +314,13 @@
 
 **Clément** : Vous semblez peu surprise de mon séjour.
 
-**Aubry** : Nous en parlerons de vive voix. Votre vol part demain à dix heures. Quelqu'un vous attendra.
+**Aubry** : Nous en parlerons de vive voix. Votre vol part ce soir, vers vingt-deux heures. Quelqu'un vous attendra.
 
 **Clément** : Qui ?
 
 **Aubry** : Moi. Je viendrai moi-même. C'est la meilleure façon de ne pas répondre aux questions au téléphone.
 
-**Clément** : À demain, Directrice.
+**Clément** : À bientôt, Directrice.
 
 **Aubry** : Dormez, Clément. Et reposez-vous surtout de ce que vous avez retenu. Il est des choses qui s'usent à force d'être relues.
 
@@ -483,7 +483,7 @@
 
 **Clément** : 한 쪽, 두 쪽, 세 쪽. 부영사님이 들으시도록 소리 내어 세겠습니다.
 
-**Perrin** : 듣고 있어요. 계속하세요.
+**Perrin** : 잘 들립니다. 번호는 전부 읽을 수 있나요?
 
 **Clément** : 넷, 다섯. 쪽수는 모서리에 붉은 글씨로 매겨져 있군요. 번호가 이어지는지 확인합니다.
 
@@ -491,7 +491,7 @@
 
 **Clément** : 읽지 않습니다, 고문님. 세고 있습니다. 차이가 결정적이지요.
 
-**Diakité** : 계속하십시오.
+**Diakité** : 그럼 세기만 하세요. 소감은 혼자 간직하시고요.
 
 **Clément** : 스물하나, 스물둘. 스물셋째 쪽에 삭제 흔적이 있습니다. 기록합니다.
 
@@ -517,7 +517,7 @@
 
 **Diakité** : 암송하는 사람 같은 표정이시군요.
 
-**Clément** : 피곤합니다, 고문님. 이틀 밤을 못 잤어요.
+**Clément** : 피곤합니다, 고문님. 사흘 밤을 못 잤어요.
 
 **Diakité** : 피곤한 사람은 빨리 잊지요. 오히려 안심이 되는군요.
 
@@ -527,7 +527,7 @@
 
 **Diakité** : 없습니다. 라포르트 씨가 "복사본도 발췌본도 가져가지 않았다"고만 되어 있어요.
 
-**Clément** : "가져간다"라는 말은 서명하겠습니다. 정확한 단어입니다.
+**Clément** : "가져갔다"라는 말이라면 서명하겠습니다. 정확한 단어입니다.
 
 **Diakité** : 동사를 두고 트집을 잡으시는군요.
 
@@ -567,7 +567,7 @@
 
 **Clément** : 그럴 취향이 아닙니다. 게다가 리 그라를 대접해 주셨지요.
 
-**Sidibé** : 귀하의 본부에 말리는 손님 대접을 할 줄 안다고 전하십시오.
+**Sidibé** : 당신네 본부에 말리는 손님 대접을 할 줄 안다고 전하십시오.
 
 **Clément** : 어느 본부를 말씀하시는지 모르겠습니다. 저는 광물 컨설턴트입니다.
 
@@ -651,12 +651,12 @@
 
 **Clément** : 제 체류를 별로 놀라워하지 않으시는군요.
 
-**Aubry** : 직접 만나서 이야기하죠. 비행기는 내일 열 시에 뜹니다. 누군가 마중 나갈 거예요.
+**Aubry** : 직접 만나서 이야기하죠. 비행기는 오늘 밤 열 시쯤 뜹니다. 누군가 마중 나갈 거예요.
 
 **Clément** : 누구입니까?
 
 **Aubry** : 접니다. 제가 직접 가죠. 전화로 질문에 답하지 않는 가장 좋은 방법이니까요.
 
-**Clément** : 내일 뵙겠습니다, 국장님.
+**Clément** : 곧 뵙겠습니다, 국장님.
 
 **Aubry** : 주무세요, 클레망. 특히 기억해 둔 것으로부터 쉬세요. 자꾸 되짚으면 닳는 것들이 있으니까요.

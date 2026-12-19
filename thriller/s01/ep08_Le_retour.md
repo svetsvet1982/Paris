@@ -68,7 +68,7 @@
 
 **Clément** : Merci, c'est aimable. Vous partez aussi pour Paris ?
 
-**L'homme** : Non, je raccompagne un parent. Bonne route.
+**L'homme** : Non, j'accompagne un parent. Bonne route.
 
 *(Clément mémorise : veste beige, serviette bleue, une cicatrice à l'oreille gauche.)*
 
@@ -210,11 +210,11 @@
 
 **Le libraire** : Non, monsieur. La porte du fond mène aux toilettes, c'est tout.
 
-**Clément** : Alors j'y vais. Je reviens dans cinq minutes pour votre caisse.
+**Clément** : Alors j'y vais. Je reviens dans cinq minutes pour payer.
 
 *(Aux toilettes, Clément retourne sa veste réversible : elle passe du gris au bleu marine, puis il remet son chapeau de Niamey.)*
 
-**Le libraire** : Ah, vous avez changé de veste ! Vous êtes monsieur du guide ?
+**Le libraire** : Ah, vous avez changé de veste ! Vous êtes le monsieur du guide ?
 
 **Clément** : Oui. Je paie en carte et je pars.
 
@@ -419,7 +419,7 @@
 
 **La vendeuse** : 이것은 기하학 무늬예요. 1만2천 프랑입니다.
 
-*(진열창 속 반사에, 열 걸음 떨어져 읽지도 않는 잡지를 넘기는 베이지 재킷의 남자가 보인다.)*
+*(진열창 속 반사에, 10미터 떨어져 읽지도 않는 잡지를 넘기는 베이지 재킷의 남자가 보인다.)*
 
 **Clément** : 예쁘네요. 천천히 포장해 주시면 좋겠습니다.
 
@@ -521,7 +521,7 @@
 
 **Clément** : 안녕히 가세요, 부인. 손주들을 안아 주세요.
 
-*(수하물 벨트에서 베이지 재킷이 다시 열다섯 걸음 떨어진 곳에 있다. 세 번째, 더는 우연이 아니다.)*
+*(수하물 벨트에서 베이지 재킷이 다시 15미터 떨어진 곳에 있다. 세 번째, 더는 우연이 아니다.)*
 
 ### 장면 7. Le détour — 공항 터미널 안
 
@@ -545,7 +545,7 @@
 
 **Le libraire** : 아니요, 손님. 안쪽 문은 화장실로 이어질 뿐이에요.
 
-**Clément** : 그럼 거기로 가겠습니다. 5분 뒤에 계산대로 돌아오죠.
+**Clément** : 그럼 거기로 가겠습니다. 5분 뒤에 계산하러 돌아오죠.
 
 *(화장실에서 클레망은 리버서블 재킷을 뒤집어 회색에서 감색으로 바꾸고, 니아메에서 산 모자를 쓴다.)*
 
@@ -647,7 +647,7 @@
 
 **La mère** : 누가 나한테 전화해서 네 얘기를 하겠니?
 
-**Clément** : 아무도 없을 거예요. 단순한 조심입니다.
+**Clément** : 아무도 없을 거예요. 단순한 조심이에요.
 
 **La mère** : 겁주는구나, 클레망. 여전히 사무실에서 일하는 거지?
 

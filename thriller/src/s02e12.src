@@ -44,7 +44,7 @@ Clément: Je travaille pour une société française de Lyon. Mon patron m'a don
 Maïga: Excusez-moi, un appel que je dois prendre. Une minute, monsieur Duret. || 실례합니다, 받아야 할 전화입니다. 잠깐만요, 뒤레 씨.
 Clément: Je vous en prie. Je regarde vos photos au mur. || 천천히 하세요. 벽의 사진을 보고 있겠습니다.
 > Maïga parle vite, en zarma, d'un ton souriant et rassurant. || 마이가는 자르마어로 웃음 띤 안심시키는 어조로 빠르게 말한다.
-> Il rit beaucoup et baisse la voix à la fin. Clément remarque que ce n'est pas la même chose qu'à lui. || 그는 많이 웃고 끝에서는 목소리를 낮춘다. 클레망은 자신에게 한 말과 같지 않음을 알아챈다.
+> Il rit beaucoup et baisse la voix à la fin. Clément remarque que ce n'est pas le ton qu'il a eu avec lui. || 그는 많이 웃고 끝에서는 목소리를 낮춘다. 클레망은 그 어조가 자신에게 썼던 어조와 다르다는 것을 알아챈다.
 Maïga: Voilà, c'est fait. Un ancien client, très bavard. || 끝났습니다. 아주 수다스러운 옛 고객이에요.
 Clément: Vous parlez plusieurs langues ? || 여러 언어를 하시는군요?
 Maïga: Quatre, dont deux couramment. Le français pour les contrats, le zarma pour la confiance. || 넷입니다, 그중 둘은 유창하고요. 프랑스어는 계약용, 자르마어는 신뢰용이죠.
@@ -64,8 +64,8 @@ Clément: Le poulet, avec un peu de piment, mais pas trop. || 닭으로요, 고�
 Le serveur: Et comme boisson ? De l'eau minérale, du jus de bissap ? || 음료는요? 생수나 비삽 주스는 어떠세요?
 Clément: Du bissap, je veux goûter. || 비삽으로요, 마셔 보고 싶어요.
 Maïga: Bon choix. Alors, monsieur Duret, parlons affaires pendant que l'on nous prépare le repas. || 좋은 선택입니다. 자, 뒤레 씨, 음식이 나오는 동안 사업 얘기를 합시다.
-Clément: Je vous écoute. || 듣고 있습니다.
-Maïga: Une société qui s'appelle Orelys cherche des terrains, dans le nord. Vous en avez entendu parler ? || 오렐리스라는 회사가 북쪽에서 땅을 찾고 있습니다. 들어 보셨나요?
+Clément: Quelles affaires ? Moi, je ne cherche que des pompes. || 무슨 사업이요? 저는 펌프만 찾고 있는데요.
+Maïga: Justement : une société qui s'appelle Orelys cherche des terrains, dans le nord. Vous en avez entendu parler ? || 바로 그 얘기입니다. 오렐리스라는 회사가 북쪽에서 땅을 찾고 있습니다. 들어 보셨나요?
 Clément: Non, jamais. C'est une entreprise d'eau ? || 아니요, 처음 듣습니다. 물 관련 회사입니까?
 Maïga: Pas exactement. Mais elle a besoin de pompes, de camions, de beaucoup de matériel. || 정확히는 아닙니다. 하지만 펌프, 트럭, 많은 장비가 필요하죠.
 Clément: Donc de bons clients pour moi. || 그럼 저한테는 좋은 고객이겠군요.
@@ -82,7 +82,7 @@ Le fonctionnaire: Enchanté. Je travaille au ministère, au département des min
 Clément: Enchanté. Je suis dans les pompes, rien de très noble. || 반갑습니다. 저는 펌프 쪽 일이라 대단할 것은 없죠.
 Le fonctionnaire: Les pompes, c'est ce qui nous manque le plus. || 펌프야말로 우리에게 가장 부족한 겁니다.
 Maïga: Je lui parlais d'Orelys, justement. Une entreprise qui cherche à s'installer. || 마침 오렐리스 얘기를 하고 있었습니다. 자리 잡으려는 기업이죠.
-Le fonctionnaire: Orelys ? Ces gens-là ne m'ont rien envoyé. Un petit dossier, très léger. || 오렐리스요? 그쪽에서는 제게 보낸 게 없습니다. 아주 가벼운 서류 하나뿐이에요.
+Le fonctionnaire: Orelys ? Ces gens-là ne m'ont envoyé qu'un petit dossier, très léger. || 오렐리스요? 그쪽에서 제게 보낸 건 아주 가벼운 서류 하나뿐입니다.
 Maïga: C'est justement pour ça que je les aide. Ils sont discrets, mais pas riches. || 그래서 제가 돕고 있는 겁니다. 조용하긴 하지만 부자는 아니에요.
 Clément: Pas riches ? Je croyais qu'ils avaient de gros moyens. || 부자가 아니라고요? 자금력이 크다고 들었는데요.
 Maïga: Chacun voit ce qu'il veut voir, monsieur Duret. || 누구나 보고 싶은 것을 보는 법이죠, 뒤레 씨.
@@ -194,7 +194,7 @@ un carnet d'adresses | B1 | 주소록, 인맥 | 장면 6
 évaluer (un intermédiaire) | B2 | (중개인을) 평가하다 | 장면 7
 Une bonne source ne ment pas, elle choisit | B2 | 좋은 정보원은 거짓말하지 않고 선택한다 | 장면 7
 Je m'en méfie | B1 | 나는 그것을 경계한다 | 장면 9
-rendre un service | B1 | 부탁을 들어주다 | 장면 9
+demander un service | A2 | 부탁하다 | 장면 9
 en main propre | B1 | 직접 전달하여 | 장면 9
 une méthode d'approche | B2 | 접근 수법 | 장면 10
 le brouillon | B1 | 초안 | 장면 10

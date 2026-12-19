@@ -206,7 +206,7 @@
 
 **Mère** : Ou se protéger de toi. Chez les hommes de cette famille, ce n'est pas toujours différent.
 
-**Clément** : Maman, pourquoi Aubry t'a-t-elle appelée la veille de mon retour ?
+**Clément** : Maman, pourquoi Aubry t'a-t-elle appelée juste après mon retour ?
 
 **Mère** : Pour savoir si je gardais encore les photos. Elle n'a pas dit pourquoi.
 
@@ -565,7 +565,7 @@
 
 **Mère** : 아니면 너에게서 자신을 지키려 했거나. 이 집안 남자들은 그 둘이 늘 다르진 않았단다.
 
-**Clément** : 엄마, 왜 오브리 씨가 제가 돌아오기 전날 전화를 했을까요?
+**Clément** : 엄마, 왜 오브리 씨가 제가 돌아온 직후에 전화를 했을까요?
 
 **Mère** : 사진을 아직 갖고 있는지 알고 싶어 했어. 이유는 말하지 않았지.
 

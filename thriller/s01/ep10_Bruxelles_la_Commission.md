@@ -120,7 +120,7 @@
 
 **La voisine** : Près de la place du Luxembourg, il y a de petits restaurants pour les employés.
 
-**Clément** : Merci, c'est exactement la zone de mon travail.
+**Clément** : Merci, c'est exactement le quartier où je vais travailler.
 
 **La voisine** : Alors bonne chance avec vos recherches !
 
@@ -190,7 +190,7 @@
 
 **Clément** : Vous avez raison. Je commence par l'index de l'année la plus ancienne.
 
-### 장면 7. Un nom qui revient — 같은 열람실, 오후
+### 장면 7. Un nom qui revient — 같은 열람실, 정오 무렵
 
 *(Deux heures passent. Clément tourne les pages en silence.)*
 
@@ -440,7 +440,7 @@
 
 **La voisine** : 룩셈부르크 광장 근처에 직장인들을 위한 작은 식당들이 있어요.
 
-**Clément** : 감사합니다, 정확히 제가 일할 지역이에요.
+**Clément** : 감사합니다, 정확히 제가 일하러 갈 동네예요.
 
 **La voisine** : 그럼 조사 잘되시길 바랄게요!
 
@@ -510,7 +510,7 @@
 
 **Clément** : 맞는 말씀입니다. 가장 오래된 연도의 색인부터 시작하겠습니다.
 
-### 장면 7. Un nom qui revient — 같은 열람실, 오후
+### 장면 7. Un nom qui revient — 같은 열람실, 정오 무렵
 
 *(두 시간이 흐른다. 클레망은 말없이 쪽을 넘긴다.)*
 
@@ -550,7 +550,7 @@
 
 **Le vendeur** : 여기서 드시나요, 가져가시나요?
 
-**Clément** : 가져갈게요. 밖의 벤치에서 간단히 급히 먹을 겁니다.
+**Clément** : 가져갈게요. 밖의 벤치에서 간단히 때울 겁니다.
 
 **Le vendeur** : 겨자 좀 드릴까요? 우리 집 특선이에요.
 
@@ -608,7 +608,7 @@
 
 **Clément** : 15개월에 걸쳐 "협의 위원회" 언급이 세 번 있습니다. 위원 이름은 하나도 없고요.
 
-**Aubry** : 그 이름은 저에게 아무것도 떠오르게 하지 않습니다. 정말 아무것도요.
+**Aubry** : 그 이름은 전혀 짚이는 데가 없습니다. 정말 아무것도요.
 
 **Clément** : 내일 계속하겠습니다. 확인할 명단이 하나 남았습니다.
 

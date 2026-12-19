@@ -42,9 +42,9 @@
 
 **Samir** : Monsieur Laporte. Pardonnez-moi d'avoir observé la salle avant d'entrer. C'est une habitude.
 
-**Clément** : Je l'ai remarqué. Vous avez gardé le même chemin que moi, deux fois.
+**Clément** : Je l'ai remarqué. Vous avez pris deux fois le même chemin que moi.
 
-**Samir** : Je vérifie qu'on ne suit pas les gens qui viennent me voir. Vous, c'était pour vous seul.
+**Samir** : Je vérifie qu'on ne suit pas les gens qui viennent me voir. Vous, vous n'étiez pas suivi.
 
 **Clément** : Et vous ? Vous avez été suivi ?
 
@@ -60,7 +60,7 @@
 
 **Clément** : Faites. Je vous laisse la carte.
 
-**Samir** : Un thé à la menthe, madame, bien chaud. Et des croissants pour monsieur, s'il vous plaît.
+**Samir** : Un thé à la menthe, madame, bien chaud. Et des croissants pour deux, s'il vous plaît.
 
 **Serveuse** : Tout de suite. Vous êtes amis ?
 
@@ -82,7 +82,7 @@
 
 **Clément** : Non. J'ai seulement besoin de savoir ce qu'on attend de moi. Je suis votre supérieur sur ce dossier ?
 
-**Samir** : Vous êtes le destinataire. Moi, je suis le seul à voir Colibri, et c'est une règle. Vous me la demanderez de lever, je dirai non.
+**Samir** : Vous êtes le destinataire. Moi, je suis le seul à voir Colibri, et c'est une règle. Si vous me demandez de la lever, je dirai non.
 
 **Clément** : Alors je ne la demande pas. Je demande seulement qu'on m'explique pourquoi.
 
@@ -104,7 +104,7 @@
 
 **Clément** : La fierté est dangereuse. Elle pousse à rapporter plus que ce qu'on sait.
 
-**Samir** : C'est pourquoi je vérifie chaque détail.
+**Samir** : C'est pourquoi je vérifie chaque détail. Mes deux dernières années avec lui me l'ont appris.
 
 **Clément** : Deuxième question : l'accès. Que voit Colibri par lui-même et que lui a-t-on raconté ?
 
@@ -156,19 +156,19 @@
 
 **Clément** : Vous avez dit « pris avec une charge qui valait dix ans ». Il y a donc eu une arrestation, il y a trois ans.
 
-**Samir** : Oui. Une affaire sans publicité. Le parquet a classé, en échange de la collaboration.
+**Samir** : Oui. Une affaire sans publicité. Le parquet a classé, en échange de sa collaboration.
 
 **Clément** : Quel parquet ? Quelle année ?
 
 **Samir** : Je vous donnerai les références plus tard. Je ne les ai pas en tête.
 
-**Clément** : Un instant. Vous avez dit trois ans, puis, tout à l'heure à la porte, vous avez parlé de « mes deux dernières années avec lui ».
+**Clément** : Un instant. Vous avez dit trois ans, puis, tout à l'heure, à propos des détails, vous avez parlé de « mes deux dernières années avec lui ».
 
-**Samir** : J'ai dit cela ? Alors j'ai dû faire une confusion. Trois ans de contact, deux ans de travail actif.
+**Samir** : J'ai dit cela ? Alors j'ai dû confondre. Trois ans de contact, deux ans de travail actif.
 
 **Clément** : Cela se tient. Je ne dis pas que c'est faux.
 
-**Samir** : Vous dites que vous le notez.
+**Samir** : Vous le notez quand même ?
 
 **Clément** : Je le note, simplement. Un écart de dates n'est pas une faute, c'est un point de départ.
 
@@ -268,7 +268,7 @@
 
 **Aubry** : Un écart d'un an, c'est un détail.
 
-**Clément** : Dans une conversation d'une heure, il en fait un. Mais sur trois ans, c'est un hasard possible.
+**Clément** : Dans une conversation d'une heure, un an d'écart, ce n'est pas rien. Sur trois ans de contact, c'est peut-être un hasard.
 
 **Aubry** : Ne vous lancez pas dans les théories. Vous avez noté la source ?
 
@@ -390,9 +390,9 @@
 
 **Samir** : 라포르트 씨. 들어오기 전에 홀을 살핀 것을 용서하십시오. 습관입니다.
 
-**Clément** : 알아챘습니다. 저와 같은 길을 두 번 걸어 보셨더군요.
+**Clément** : 알아챘습니다. 저와 같은 길을 두 번 지나셨더군요.
 
-**Samir** : 저를 만나러 오는 사람이 미행당하지 않는지 확인합니다. 당신은 당신 혼자를 위한 거였고요.
+**Samir** : 저를 만나러 오는 사람이 미행당하지 않는지 확인합니다. 당신은 미행이 없었습니다.
 
 **Clément** : 당신은요? 미행당했습니까?
 
@@ -408,7 +408,7 @@
 
 **Clément** : 그러세요. 메뉴는 맡기겠습니다.
 
-**Samir** : 민트차 부탁합니다, 뜨겁게요. 그리고 이분께 크루아상 주세요.
+**Samir** : 민트차 부탁합니다, 뜨겁게요. 그리고 크루아상은 둘이 먹을 만큼 주세요.
 
 **Serveuse** : 곧 가져다드릴게요. 두 분은 친구세요?
 
@@ -452,7 +452,7 @@
 
 **Clément** : 자부심은 위험합니다. 아는 것보다 더 많이 보고하게 만드니까요.
 
-**Samir** : 그래서 저는 세부 하나하나를 검증합니다.
+**Samir** : 그래서 저는 세부 하나하나를 검증합니다. 그와 보낸 최근 이 년이 그걸 가르쳐 줬죠.
 
 **Clément** : 두 번째는 접근성입니다. 콜리브리가 직접 본 것은 무엇이고, 전해 들은 것은 무엇입니까?
 
@@ -510,13 +510,13 @@
 
 **Samir** : 참조 번호는 나중에 드리겠습니다. 지금 기억나지 않습니다.
 
-**Clément** : 잠시만요. 삼 년이라고 하셨는데, 아까 입구에서는 '그와 보낸 최근 이 년'이라고 하셨습니다.
+**Clément** : 잠시만요. 삼 년이라고 하셨는데, 아까 세부 사항 얘기를 하며 '그와 보낸 최근 이 년'이라고 하셨습니다.
 
 **Samir** : 제가 그렇게 말했습니까? 혼동했나 봅니다. 접촉은 삼 년, 활동적인 작업은 이 년입니다.
 
 **Clément** : 말이 되는군요. 거짓이라는 건 아닙니다.
 
-**Samir** : 적어 두신다는 거군요.
+**Samir** : 그래도 적어 두시는군요.
 
 **Clément** : 그냥 적어 둡니다. 날짜 차이는 잘못이 아니라 출발점입니다.
 
@@ -532,7 +532,7 @@
 
 **Clément** : 저는 정보원에게 정을 붙이지 않습니다. 결과에 붙입니다.
 
-**Samir** : 그렇다면 잘 모셔질 겁니다. 콜리브리는 잘 들을 줄 압니다.
+**Samir** : 그렇다면 충분히 만족하실 겁니다. 콜리브리는 잘 들을 줄 압니다.
 
 **Clément** : 그는 저에 대해 무엇을 압니까?
 
@@ -584,7 +584,7 @@
 
 **Samir** : 손글씨 문서는 전산 검색으로 찾을 수 없습니다. 오래된 원칙이죠.
 
-**Clément** : 이 문서를 읽은 사람은 누구뿐입니까?
+**Clément** : 이 문서를 읽은 유일한 사람은 누굽니까?
 
 **Samir** : 저, 그리고 이제 당신입니다. 읽은 뒤 태우시든, 제가 모르는 곳에 보관하시든 하십시오.
 
@@ -616,7 +616,7 @@
 
 **Aubry** : 일 년 차이는 사소한 일입니다.
 
-**Clément** : 한 시간 대화에서는 하나의 사실이고, 삼 년이라는 기간에서는 우연일 수도 있죠.
+**Clément** : 한 시간 대화에서 일 년 차이는 작지 않습니다. 삼 년 접촉 기간으로 보면 우연일 수도 있고요.
 
 **Aubry** : 이론에 빠지지 마십시오. 정보원은 평가해 두었습니까?
 

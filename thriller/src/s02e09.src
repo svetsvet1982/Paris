@@ -44,7 +44,7 @@ Clément: Devant le pont, merci. Gardez la monnaie. || 다리 앞에서 부탁�
 ## 3. Le briefing de la directrice — 본부 국장실, 오전 11시
 Aubry: Asseyez-vous, Laporte. Résumez-moi la situation en cinq minutes. || 앉으세요, 라포르트. 5분 안에 상황을 요약해 보세요.
 Clément: Un : une clé USB trouvée dans un tiroir du laboratoire. Deux : elle est scellée et tracée. || 첫째, 연구소 서랍에서 USB 메모리가 발견됐습니다. 둘째, 봉인되어 이력이 관리되고 있습니다.
-Aubry: Trois ? || 셋째는요?
+Aubry: Jusque-là, rien de surprenant. Où est le point intéressant ? || 거기까진 놀랍지 않군요. 흥미로운 대목이 어디죠?
 Clément: Trois : le numéro de série mène à un lot vendu au fournisseur du laboratoire. || 셋째, 제조 번호는 연구소 협력사에 판매된 로트로 이어집니다.
 Aubry: Et ce lot comprend dix-neuf unités sans facture ? || 그리고 그 로트에 청구서 없는 열아홉 개가 있다는 거죠?
 Clément: Oui. Je ne peux pas dire pour l'instant où sont les dix-huit autres. || 네. 나머지 열여덟 개가 어디 있는지는 지금은 말씀드릴 수 없습니다.
@@ -88,7 +88,7 @@ Clément: Tout le monde doit lire le schéma de la même manière, même dans si
 Garnier: Écris une légende dans un coin. || 구석에 범례를 적어 둬.
 Clément: Je l'écris : trait plein égale fait établi, pointillé égale hypothèse, rouge égale à vérifier. || 적었어. 실선은 확정 사실, 점선은 가설, 빨강은 확인 필요.
 Garnier: Et les dates ? || 날짜는?
-Clément: En petit sur chaque flèche. Un mardi, vingt et une heures, c'est notre première date. || 화살표마다 작게 적어 넣어. 화요일 밤 9시가 첫 번째 날짜야.
+Clément: En petit sur chaque flèche. Un mardi, vingt et une heures, c'est notre première date. || 화살표마다 작게 적을 거야. 화요일 밤 9시가 첫 번째 날짜야.
 Garnier: Il manque la personne qui a copié. || 복사한 사람이 빠졌어.
 Clément: Je ne la mets pas encore. Je n'écris pas de nom sans deux sources. || 아직 안 넣을래. 출처가 둘 있기 전에는 이름을 쓰지 않아.
 
@@ -129,8 +129,8 @@ La serveuse: Sur la table, à côté du poivre. || 테이블에 후추 옆에 �
 Clément: L'analyste m'a envoyé une deuxième note. Les trois fichiers effacés portent un même identifiant. || 분석관이 두 번째 메모를 보냈어. 삭제된 파일 세 개에 같은 식별자가 있어.
 Garnier: Un identifiant de quoi ? || 무슨 식별자?
 Clément: De clé. Il correspond à une clé du lot sans facture, la numéro quinze. || USB 식별자야. 청구서 없는 로트의 열다섯 번째 USB와 일치해.
-Garnier: Donc la clé trouvée par Nadia n'est pas la clé qui a servi au transfert ? || 그럼 나디아가 찾은 건 전송에 쓰인 키가 아니란 거야?
-Clément: Si, c'est la même. Mais elle a d'abord servi à copier, ensuite à être jetée. || 아니, 같은 키야. 먼저 복사에 쓰였고, 그다음 버려진 거지.
+Garnier: Donc la clé trouvée par Nadia n'est pas la clé qui a servi au transfert ? || 그럼 나디아가 찾은 건 전송에 쓰인 USB가 아니란 거야?
+Clément: Si, c'est la même. Mais elle a d'abord servi à copier, ensuite à être jetée. || 아니, 같은 USB야. 먼저 복사에 쓰였고, 그다음 버려진 거지.
 Garnier: Jetée dans un tiroir du laboratoire. C'est maladroit. || 연구소 서랍에 버렸다고. 어설프네.
 Clément: Ou c'est un message. Je ne sais pas encore. J'écris « maladresse ou signal » en rouge. || 아니면 신호일 수도 있어. 아직 몰라. "실수 또는 신호"라고 빨강으로 적어 둘게.
 Garnier: Qui avait accès à ce tiroir ? || 그 서랍에 접근할 수 있던 사람은?

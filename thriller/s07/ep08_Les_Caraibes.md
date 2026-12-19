@@ -26,7 +26,7 @@
 
 **Aubry** : Parce que votre épouse est morte il y a deux ans et que vous avez décidé de naviguer. Cela ne se discute pas.
 
-**Clément** : Un veuvage inventé, c'est un risque. Si on me pose une question, je dois savoir la répondre.
+**Clément** : Un veuvage inventé, c'est un risque. Si on me pose une question, je dois savoir y répondre.
 
 **Aubry** : Elle s'appelait Claire Rivière, un prénom que vous n'aimez pas prononcer. Voilà votre réponse.
 
@@ -42,7 +42,7 @@
 
 **Aubry** : Quatre cent mille euros, pas un de plus. Vous marchandez, vous hésitez, vous ne payez jamais le premier prix.
 
-**Clément** : Je jouerai l'acheteur méfiant. C'est presque un rôle de composition.
+**Clément** : Je jouerai l'acheteur méfiant. Ce ne sera presque pas un rôle de composition.
 
 ### 장면 2. L'hôtel de Marigot — 마리고 호텔 프런트, 오후 4시
 
@@ -102,7 +102,7 @@
 
 ### 장면 4. La marina — 선착장, 다음 날 오전 9시
 
-*(Des centaines de mâts se balancent dans la lumière. Une femme aux lunettes de soleil en haut du front attend devant un bureau vitré.)*
+*(Des centaines de mâts se balancent dans la lumière. Une femme aux lunettes de soleil relevées sur le front attend devant un bureau vitré.)*
 
 **Verhoeven** : Monsieur Rivière ? Je suis Anke Verhoeven. L'hôtel m'a prévenue de votre visite.
 
@@ -186,7 +186,7 @@
 
 ### 장면 7. Le choix du vêtement — 호텔 방, 오후 4시
 
-*(Clément est assis devant le miroir. À côté de lui, le réceptionniste a laissé un dossier de presse sur l'île.)*
+*(Clément est assis devant le miroir. On frappe : le réceptionniste apporte des serviettes.)*
 
 **Réceptionniste** : Pardon, monsieur Rivière. Je vous apporte les serviettes demandées.
 
@@ -200,7 +200,7 @@
 
 **Clément** : Je n'ai pas de chaussures de pont.
 
-**Réceptionniste** : Il y a une boutique en bas, à côté du pharmacien. Elle ferme à dix-sept heures.
+**Réceptionniste** : Il y a une boutique en bas, à côté de la pharmacie. Elle ferme à dix-sept heures.
 
 **Clément** : Je pars tout de suite. Je ne veux pas avoir l'air d'un homme qui ne connaît pas les bateaux.
 
@@ -208,7 +208,7 @@
 
 **Clément** : Volontiers.
 
-**Réceptionniste** : Ne faites pas trop attention à ce que vous portez. Les gens qui paient comptent surtout votre chéquier.
+**Réceptionniste** : Ne faites pas trop attention à ce que vous portez. Les vendeurs regardent surtout votre chéquier.
 
 ### 장면 8. Le ponton numéro six — 선착장 육 번 부두, 저녁 6시
 
@@ -381,7 +381,7 @@
 
 **Aubry** : 사십만 유로, 한 푼도 넘으면 안 됩니다. 흥정하고, 망설이고, 첫 가격으로는 절대 사지 않습니다.
 
-**Clément** : 의심 많은 구매자를 연기하겠습니다. 거의 꾸밀 필요가 없는 역이네요.
+**Clément** : 의심 많은 구매자를 연기하겠습니다. 거의 꾸밀 필요가 없는 역이겠네요.
 
 ### 장면 2. L'hôtel de Marigot — 마리고 호텔 프런트, 오후 4시
 
@@ -417,7 +417,7 @@
 
 **Clément** : 숙성 럼 하나, 얼음 없이요. 그리고 물 한 잔요.
 
-**Barman** : 감별하시는 분이군요. 마르티니크산 십오 년산을 드리죠.
+**Barman** : 잘 아시는 분이군요. 마르티니크산 십오 년산을 드리죠.
 
 **Clément** : 감사합니다. 이곳 분이십니까?
 
@@ -525,7 +525,7 @@
 
 ### 장면 7. Le choix du vêtement — 호텔 방, 오후 4시
 
-*(클레망이 거울 앞에 앉아 있다. 옆에는 프런트 직원이 두고 간 섬 소개 자료가 있다.)*
+*(클레망이 거울 앞에 앉아 있다. 노크 소리가 나고, 프런트 직원이 수건을 가져온다.)*
 
 **Réceptionniste** : 실례합니다, 리비에르 씨. 요청하신 수건을 가져왔습니다.
 
@@ -547,7 +547,7 @@
 
 **Clément** : 좋죠.
 
-**Réceptionniste** : 옷차림에 너무 신경 쓰지 마세요. 돈 쓰는 사람들은 수표책을 봅니다.
+**Réceptionniste** : 옷차림에 너무 신경 쓰지 마세요. 파는 사람들은 수표책을 봅니다.
 
 ### 장면 8. Le ponton numéro six — 선착장 육 번 부두, 저녁 6시
 
@@ -627,7 +627,7 @@
 
 **Dumas** : 저에게요. 바보 취급당하는 게 싫어서요.
 
-**Clément** : 그럴 생각은 없습니다. 상식이 너무 풍부하시니까요.
+**Clément** : 그럴 생각은 없습니다. 분별력이 너무 있으시니까요.
 
 **Dumas** : 상식이란 두려울 때 갖게 되는 겁니다. 건배.
 

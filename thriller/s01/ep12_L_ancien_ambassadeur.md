@@ -150,7 +150,7 @@
 
 **Rochefort** : Six ans. J'y ai appris la patience, et le goût du thé très sucré.
 
-**Clément** : Le thé très sucré, c'est un souvenir que j'ai aussi.
+**Clément** : Le thé très sucré, j'en garde aussi le souvenir.
 
 **Rochefort** : Vous y êtes allé récemment, n'est-ce pas ?
 
@@ -486,7 +486,7 @@
 
 **Rochefort** : 6년이요. 거기서 인내심과 아주 단 차의 맛을 배웠습니다.
 
-**Clément** : 아주 단 차는 저에게도 기억이 있습니다.
+**Clément** : 아주 단 차, 저도 그 기억이 남아 있습니다.
 
 **Rochefort** : 최근에 다녀오셨죠, 그렇지 않습니까?
 
@@ -616,7 +616,7 @@
 
 **Rochefort** : 기억나지 않습니다. 오래된 일이에요.
 
-*(클레망은 로슈포르가 찻잔 속 숟가락을 너무 오래 젓는 것을 알아차린다.)*
+*(클레망은 로슈포르가 커피잔 속 숟가락을 너무 오래 젓는 것을 알아차린다.)*
 
 **Clément** : 이해합니다. 사소한 일은 쉽게 잊죠.
 

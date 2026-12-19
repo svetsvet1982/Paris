@@ -18,7 +18,7 @@
 
 **Aubry** : Garnier a demandé à me voir. Il se dit « disponible pour une explication ».
 
-**Clément** : Il a compris. Depuis l'ascenseur, je le soupçonne.
+**Clément** : Il a compris. Depuis l'ascenseur, je m'en doutais.
 
 **Aubry** : Ou il feint d'avoir compris pour vous faire parler. Les deux hypothèses se valent.
 
@@ -78,7 +78,7 @@
 
 **Clément** : Commençons par le début. Votre nom, votre date de naissance.
 
-**Garnier** : Antoine Garnier, né à Troyes, le douze mars mille neuf cent soixante-seize. Vous le savez déjà.
+**Garnier** : Antoine Garnier, né à Troyes, le dix-sept juin mille neuf cent soixante-seize. Vous le savez déjà.
 
 **Clément** : Je sais ce qui figure sur le papier. Je vous demande ce qui est vrai.
 
@@ -204,7 +204,7 @@
 
 **Garnier** : J'ai accès à tout, par fonction. Cela ne fait pas de moi un voleur.
 
-**Clément** : Le jour de la disparition, votre badge est entré à vingt et une heures dix.
+**Clément** : Le jour de la disparition, votre badge a été enregistré à vingt et une heures dix.
 
 **Garnier** : Je travaillais tard. Je travaille toujours tard.
 
@@ -228,7 +228,7 @@
 
 **Garnier** : Permettez-moi de vous retourner une question, Clément.
 
-**Clément** : Je vous en prie. Mais vous vouvoyez encore.
+**Clément** : Je vous en prie. Vous tenez bien au vouvoiement, finalement.
 
 **Garnier** : Par politesse. Pour qui travaillez-vous, exactement ?
 
@@ -304,7 +304,7 @@
 
 **Aubry** : C'est une phrase de Garnier. Pas la mienne.
 
-*(Il rouvre son carnet, écrit « Morisse » puis, dessous, un point d'interrogation.)*
+*(Clément rouvre son carnet, écrit « Morisse » puis, dessous, un point d'interrogation.)*
 
 **Clément** : Je le raye. Je ne veux pas voir ce mot à côté de ce nom.
 
@@ -408,7 +408,7 @@
 
 **Clément** : 처음부터 시작하죠. 이름과 생년월일을 말씀해 주십시오.
 
-**Garnier** : 앙투안 가르니에, 1976년 3월 12일 트루아 출생입니다. 이미 아시잖습니까.
+**Garnier** : 앙투안 가르니에, 1976년 6월 17일 트루아 출생입니다. 이미 아시잖습니까.
 
 **Clément** : 서류에 적힌 건 압니다. 저는 무엇이 진실인지 묻는 겁니다.
 
@@ -506,7 +506,7 @@
 
 **Clément** : 우리가 무엇을 알고 무엇을 모르는지 보려고 기다리는 거죠.
 
-**Aubry** : 그게 피심문자의 일입니다. 당신의 일은 당신이 더 모른다고 믿게 해 주는 것이고요.
+**Aubry** : 그게 피심문자의 일입니다. 당신의 일은 실제보다 당신이 더 모른다고 그가 믿게 두는 것이고요.
 
 **Clément** : 그럼 베이루트 보고서는 감춰야 합니까?
 
@@ -558,7 +558,7 @@
 
 **Garnier** : 제가 한 가지 되물어도 되겠습니까, 클레망.
 
-**Clément** : 그러세요. 그런데 아직 존댓말을 쓰시는군요.
+**Clément** : 그러세요. 결국 존댓말이 마음에 드신 모양이군요.
 
 **Garnier** : 예의상이죠. 당신은 정확히 누구를 위해 일합니까?
 
@@ -566,7 +566,7 @@
 
 **Garnier** : 신분증은 종이쪽지죠. 저는 당신이 누구 때문에 잠을 못 이루는지 묻는 겁니다.
 
-**Clément** : 몇 해 동안 나를 속인 친구 때문입니다. 충분합니까?
+**Clément** : 몇 해 동안 저를 속인 친구 때문입니다. 충분합니까?
 
 **Garnier** : 솔직하시군요. 여기선 드문 일입니다.
 
@@ -634,7 +634,7 @@
 
 **Aubry** : 가르니에의 문장입니다. 제 것이 아니고요.
 
-*(그는 수첩을 다시 펼쳐 "모리스"라고 쓰고, 그 아래에 물음표를 붙인다.)*
+*(클레망은 수첩을 다시 펼쳐 "모리스"라고 쓰고, 그 아래에 물음표를 붙인다.)*
 
 **Clément** : 지우겠습니다. 이 이름 옆에 그 단어가 있는 걸 보고 싶지 않아요.
 

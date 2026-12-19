@@ -220,7 +220,7 @@
 
 ### 장면 8. Le déjeuner au bord du fleuve — 레스토랑 르 카피텐, 오후 1시 반
 
-**Moussa** : Je vous ai garé la voiture sous l'arbre. Vous avez l'air épuisé.
+**Moussa** : J'ai garé la voiture sous l'arbre. Vous avez l'air épuisé.
 
 **Clément** : Un peu. Vous déjeunez avec moi, Moussa ? C'est moi qui invite.
 
@@ -429,7 +429,7 @@
 
 **Clément** : 14조를 열 번 읽었어요. 거의 외웠습니다.
 
-**Aïssata** : 거의로는 법률가에겐 충분하지 않아요.
+**Aïssata** : '거의'로는 법률가에게 충분하지 않아요.
 
 **Clément** : 그래서 단계별로 합니다. 먼저 구조. 항이 몇 개죠?
 

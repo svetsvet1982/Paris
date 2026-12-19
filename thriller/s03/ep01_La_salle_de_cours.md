@@ -112,7 +112,7 @@
 
 **La gestionnaire** : Pas de quoi. Posez vos affaires, la réunion est à onze heures.
 
-### 장면 4. Une voisine de palier — 2층 복도, 짐을 푸는 중
+### 장면 4. Une voisine de palier — 3층 복도, 짐을 푸는 중
 
 **Lucie** : Excusez-moi, vous êtes mon voisin ? Je suis dans la chambre dix-huit.
 
@@ -342,7 +342,7 @@
 
 *(Clément pense : « Mercier dit que le mensonge bavard est le plus dangereux. Aubry, elle, ne parle jamais trop. »)*
 
-*(Clément pense : « Alors, laquelle des deux me ment le plus ? »)*
+*(Clément pense : « Alors, lequel des deux me ment le plus ? »)*
 
 *(Clément pense : « Sept semaines. Je dois apprendre à écouter avant de comprendre. »)*
 
@@ -477,7 +477,7 @@
 
 **La gestionnaire** : 별말씀을요. 짐을 풀어 두세요, 회의는 11시입니다.
 
-### 장면 4. Une voisine de palier — 2층 복도, 짐을 푸는 중
+### 장면 4. Une voisine de palier — 3층 복도, 짐을 푸는 중
 
 **Lucie** : 실례합니다, 이웃이세요? 저는 18호실이에요.
 
@@ -573,7 +573,7 @@
 
 **Clément** : 그럼 서투르게 거짓말하느니 입을 다무는 게 낫습니까?
 
-**Mercier** : 좋은 거짓말은 짧고 단순하며 진실을 닮았습니다.
+**Mercier** : 침묵도 눈에 띕니다. 좋은 거짓말은 짧고 단순하며 진실을 닮았습니다.
 
 **Lucie** : 그러니 최선의 가공 신분은 지어낸 것이 가장 적은 신분이군요.
 

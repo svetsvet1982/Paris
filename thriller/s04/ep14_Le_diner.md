@@ -102,7 +102,7 @@
 
 **Madame Bréval** : Il compte même les bouchées de ses invités, ne vous y trompez pas.
 
-**Étienne** : Ne l'écoutez pas, madame exagère toujours quand elle a bu mon porto.
+**Étienne** : Ne l'écoutez pas : madame exagère toujours quand elle a bu mon porto.
 
 *(La voix de l'hôte est grave, légèrement nasale, avec un « r » roulé qu'il ne contrôle pas.)*
 
@@ -288,7 +288,7 @@
 
 **Le majordome** : Je n'ai jamais osé regarder de près, monsieur.
 
-**Clément** : Et monsieur a-t-il des habitudes, des manies ?
+**Clément** : Et monsieur Marchand a-t-il des habitudes, des manies ?
 
 **Le majordome** : Il épluche les oranges d'un seul geste. Il tapote les verres. Il ne supporte pas qu'on le regarde manger.
 
@@ -552,7 +552,7 @@
 
 **Clément** : 지름길이요. 지도에 나오지 않는 오솔길들이죠.
 
-**Étienne** : 걷는 사람이군요. 구두를 보면 알아요. 살아 있는 구두입니다.
+**Étienne** : 걷는 사람이군요. 구두를 보면 알아요. 세월이 밴 구두입니다.
 
 **Clément** : 오늘 아침 정성껏 닦았어요. 선생님이 구두를 본다고 들었습니다.
 
@@ -646,7 +646,7 @@
 
 **Le majordome** : 가까이서 본 적은 없습니다, 선생님.
 
-**Clément** : 선생님께는 버릇이나 습관이 있습니까?
+**Clément** : 마르샹 선생님께는 버릇이나 습관이 있습니까?
 
 **Le majordome** : 오렌지를 한 번에 벗기십니다. 잔을 두드리시고요. 식사하는 모습을 누가 보는 건 못 견디십니다.
 

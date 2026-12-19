@@ -52,9 +52,9 @@
 
 **Le gardien** : Je ne vois pas votre nom sur ma liste.
 
-**Clément** : Il y a probablement une erreur de transcription. Mon assistante a dû écrire « Obert », sans le A.
+**Clément** : Il y a probablement une erreur de transcription. Mon assistante a dû écrire « Obert » au lieu de « Aubert ».
 
-**Le gardien** : Obert, sans le A ? Ah, le voilà. Obert, huit heures, cabinet de Lyon.
+**Le gardien** : Obert ? Ah, le voilà. Obert, huit heures, cabinet de Lyon.
 
 **Clément** : Je suis en retard, pardonnez-moi. La route est ce qu'elle est.
 
@@ -216,7 +216,7 @@
 
 **Clément** : Une heure suffit pour trois flacons et une photographie du ruisseau.
 
-**Mintsa** : Pas de photographie. Je vous l'ai dit à l'entrée.
+**Mintsa** : Pas de photographie. On vous l'a dit à l'entrée.
 
 **Clément** : Alors un croquis, à main levée. Cela se pratique aussi.
 
@@ -385,9 +385,9 @@
 
 **Le gardien** : 제 명단에 성함이 없는데요.
 
-**Clément** : 아마 표기 오류일 겁니다. 제 비서가 "Aubert"를 A 없이 "Obert"로 썼을 거예요.
+**Clément** : 아마 표기 오류일 겁니다. 제 비서가 "Aubert" 대신 "Obert"로 썼을 거예요.
 
-**Le gardien** : A 없는 Obert요? 아, 있네요. Obert, 여덟 시, 리옹 사무소.
+**Le gardien** : Obert요? 아, 있네요. Obert, 여덟 시, 리옹 사무소.
 
 **Clément** : 늦어서 죄송합니다. 길 사정이 그렇죠.
 
@@ -549,7 +549,7 @@
 
 **Clément** : 세 병과 개울 사진 한 장에는 한 시간이면 충분합니다.
 
-**Mintsa** : 사진은 안 됩니다. 입구에서 말씀드렸죠.
+**Mintsa** : 사진은 안 됩니다. 입구에서 들으셨을 텐데요.
 
 **Clément** : 그럼 손으로 개략도를 그리겠습니다. 그것도 통용됩니다.
 

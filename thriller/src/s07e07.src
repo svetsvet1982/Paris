@@ -8,7 +8,7 @@
 @summary: 와지 사령관의 관찰자가 부잔교에서 이상한 새벽 입항을 보고한다. 해군 장교와 함께 선박 위치 신호의 공백을 대조하자 '앙스 마리'가 바다 위에서 어선 한 척을 만나는 패턴이 드러난다. 클레망은 그 어선 이름을 사미르에게 일부러 흘려 콜리브리가 아는지 시험한다.
 
 ## 1. La buvette du port — 데그라 데 칸 항 카페, 오전 6시
-Serveur: Bonjour ! Qu'est-ce que je vous sers, mesdames, messieurs ? || 안녕하세요! 뭘 드릴까요?
+Serveur: Bonjour ! Qu'est-ce que je vous sers, madame, monsieur ? || 안녕하세요! 뭘 드릴까요?
 Ouanzi: Un café noir, sans sucre. Et un pain au chocolat, s'il en reste. || 블랙커피, 설탕 없이요. 그리고 남았으면 초콜릿 빵도요.
 Clément: Pour moi, un café au lait et deux tartines de beurre. || 저는 카페오레와 버터 바른 빵 두 쪽 주세요.
 Serveur: Du pain frais, il vient de sortir. Vous voulez de la confiture de goyave ? || 갓 나온 빵이에요. 구아바 잼 드릴까요?
@@ -71,12 +71,12 @@ Greffière: Voilà. Mais ne tournez pas les pages trop vite, elles sont fragiles
 ## 5. Le vieux pêcheur — 항구 카페, 낮 12시 30분
 > Un homme âgé, la peau tannée, joue aux dominos avec un voisin. Clément s'assoit près d'eux. || 피부가 그을린 노인이 이웃과 도미노를 하고 있다. 클레망이 옆자리에 앉는다.
 Serveuse: Qu'est-ce que je vous apporte ? Un ti-punch ? || 뭘 가져다드릴까요? 티펀치요?
-Clément: Pas à midi. Un jus de citron vert et une assiette de accras, s'il vous plaît. || 낮에는 안 마십니다. 라임 주스와 아크라 한 접시 부탁합니다.
+Clément: Pas à midi. Un jus de citron vert et une assiette d'accras, s'il vous plaît. || 낮에는 안 마십니다. 라임 주스와 아크라 한 접시 부탁합니다.
 Serveuse: C'est pour un étranger, alors je mets moins de piment. Compris ? || 외지 손님이니 고추는 덜 넣을게요. 알겠죠?
 Clément: Compris, merci. Et un verre pour monsieur, de ma part. || 알겠습니다, 감사합니다. 그리고 이 어르신께 제가 한 잔 대접하겠습니다.
 Pêcheur: Je ne bois pas avec les gens que je ne connais pas. || 모르는 사람과는 안 마십니다.
 Clément: Alors je me présente : Laporte, de passage. Je m'intéresse aux bateaux de la côte. || 그럼 소개하죠. 라포르트, 지나가는 사람입니다. 연안 배에 관심이 있습니다.
-Pêcheur: Moi, je m'appelle Anselme. J'ai pêché trente ans, je n'ai rien gagné, j'ai tout vu. || 앤젤름이오. 삼십 년 고기를 잡고 번 건 없지만 다 봤소.
+Pêcheur: Moi, je m'appelle Anselme. J'ai pêché trente ans, je n'ai rien gagné, j'ai tout vu. || 앙셀름이오. 삼십 년 고기를 잡고 번 건 없지만 다 봤소.
 Clément: Que pensez-vous du « Mahury II » ? || '마위리 투'는 어떻게 생각하십니까?
 Pêcheur: Un beau bateau, trop beau pour ce qu'il rapporte. Il sort la nuit, il revient avant le jour. || 아름다운 배요, 번 돈에 비해 너무 좋아. 밤에 나가서 날이 밝기 전에 돌아오지.
 Clément: Et le poisson ? || 생선은요?
@@ -144,13 +144,13 @@ Samir: Vous êtes à Cayenne ? Je croyais que vous étiez retourné à Marseille
 Clément: Je voulais dire : ne lui dites rien de mes déplacements. || 제 이동에 대해서는 아무 말도 하지 말라는 뜻이었습니다.
 
 ## 10. Le doute d'Aubry — 호텔 방, 오후 2시
-Aubry: Vous m'avez fait réveiller pour un bateau de pêche ? || 어선 하나 때문에 저를 깨우셨습니까?
+Aubry: Vous m'avez fait quitter une réunion pour un bateau de pêche ? || 어선 하나 때문에 저를 회의에서 빠져나오게 하셨습니까?
 Clément: Pour un bateau qui rencontre un cargo en pleine mer, et qui décharge onze caisses la nuit. || 먼바다에서 화물선을 만나, 밤에 상자 열한 개를 내리는 배입니다.
 Aubry: Et vous n'avez rien arrêté ? || 아무것도 막지 않으셨습니까?
 Clément: Non. Je préfère comprendre la chaîne avant de la couper. || 네. 사슬을 끊기 전에 이해하는 편이 낫습니다.
 Aubry: Bonne décision. Et Benali ? || 좋은 판단입니다. 베날리는요?
 Clément: Il prétend ne pas connaître le « Mahury II ». Je lui ai demandé de questionner Colibri. || '마위리 투'를 모른다고 합니다. 콜리브리에게 물어봐 달라고 했습니다.
-Aubry: Pourquoi cette précaution ? Colibri est sensé connaître la chaîne entière. || 왜 굳이 그러십니까? 콜리브리는 사슬 전체를 안다고 되어 있는데요.
+Aubry: Pourquoi cette précaution ? Colibri est censé connaître la chaîne entière. || 왜 굳이 그러십니까? 콜리브리는 사슬 전체를 안다고 되어 있는데요.
 Clément: Justement. Il vous a donné la date de l'« Anse Marie », mais jamais la rencontre en mer. || 바로 그 점이죠. '앙스 마리'의 날짜는 줬지만 바다에서의 만남은 말한 적이 없습니다.
 Aubry: Ce n'est pas une preuve. Une source ne sait pas tout. || 증거는 아닙니다. 정보원이 모든 걸 알 수는 없으니까요.
 Clément: Non. C'est une absence. Et je commence à lire les absences. || 아니요. 부재입니다. 저는 부재를 읽기 시작했습니다.
@@ -161,7 +161,7 @@ Clément: C'est précisément le métier, madame la directrice. || 바로 그게
 Ouanzi: Mon mari a cuisiné un poisson. Un vrai, pêché par un homme qui rentre avec de la glace fondue. || 남편이 생선을 요리했습니다. 녹은 얼음으로 돌아오는 사람이 잡은 진짜 생선이죠.
 Clément: Je suis honoré. Il sent merveilleusement bon. || 영광입니다. 냄새가 정말 좋군요.
 Ouanzi: Alors, que faisons-nous du « Mahury II » ? || 그래서 마위리 투는 어떻게 합니까?
-Clément: Nous le suivons trois semaines, avec le lieutenante Hoarau et votre observateur. || 오아로 중위와 관찰자와 함께 삼 주간 따라갑니다.
+Clément: Nous le suivons trois semaines, avec la lieutenante Hoarau et votre observateur. || 오아로 중위와 관찰자와 함께 삼 주간 따라갑니다.
 Ouanzi: Sans rien arrêter ? Mes hommes vont m'en vouloir. || 아무것도 막지 않고요? 부하들이 저를 원망할 겁니다.
 Clément: Dites-leur que c'est un ordre de Paris. Cela fait toujours plaisir de blâmer Paris. || 파리의 명령이라고 하세요. 파리를 탓하는 건 늘 기분 좋은 일이니까요.
 Ouanzi: Ils vont me croire sans difficulté. Et si le bateau disparaît ? || 쉽게 믿을 겁니다. 배가 사라지면요?

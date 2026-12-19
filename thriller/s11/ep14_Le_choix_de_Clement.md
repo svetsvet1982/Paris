@@ -112,7 +112,7 @@
 
 *(Clément monte au grenier. Une malle en cuir fendillé, une étiquette jaunie : « H. L. — correspondance ». Hélène le suit.)*
 
-**Hélène** : Tu n'avais pas ouvert cette malle ? Elle est là depuis ton arrivée ?
+**Hélène** : Tu n'as jamais ouvert cette malle ? Elle est là depuis ton arrivée ?
 
 **Clément** : Depuis le déménagement. Je l'ai toujours jugée trop lourde pour être sincère.
 

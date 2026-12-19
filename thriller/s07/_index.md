@@ -35,7 +35,7 @@
 | ça se gâte | B2 | 상황이 나빠지다 | 10 |
 | un cadeau empoisonné | B2 | 독이 든 선물 (받으면 곤란한 호의) | 1 |
 | la cale vide | B2 | 빈 선창 | 7 |
-| le canal est compromis | B2 | 오염된 통로 | 12 |
+| le canal est compromis | B2 | 통로가 뚫리다(보안이 침해되다) | 12 |
 | ce genre de calendrier est censé rester confidentiel | B2 | 그런 일정은 기밀이어야 한다 (être censé) | 9 |
 | Ce n'est pas à toi de décider | B1 | 결정은 네 몫이 아니다 | 13 |
 | Ce n'est pas encore une preuve | B2 | 아직 증거는 아니다 | 7 |

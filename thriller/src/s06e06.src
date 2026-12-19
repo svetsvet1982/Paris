@@ -27,8 +27,8 @@ Le guichetier: Au kiosque, à droite. Prenez celui qui n'a pas de photo en premi
 La voisine: Excusez-moi, vous pouvez baisser un peu votre table ? J'ai mon thé qui bouge. || 실례지만 테이블을 조금 내려 주실 수 있나요? 차가 자꾸 흔들려서요.
 Clément: Bien sûr, madame. Voilà. Mieux ainsi ? || 물론이죠, 부인. 됐습니다. 이제 낫나요?
 La voisine: Merci. Vous allez à Lyon pour le travail ? || 고마워요. 일 때문에 리옹 가세요?
-Clément: Pour un déjeuner. Un déjeuner important, d'après ce que je crois. || 점심 약속이 있어서요. 중요한 점심인 것 같아요.
-La voisine: À Lyon, on ne prend jamais un déjeuner à la légère. Vous irez où ? || 리옹에서 점심을 가볍게 먹는 사람은 없죠. 어디로 가시나요?
+Clément: Pour un déjeuner. Un déjeuner important, je crois. || 점심 약속이 있어서요. 중요한 점심인 것 같아요.
+La voisine: À Lyon, on ne prend jamais un déjeuner à la légère. Où allez-vous manger ? || 리옹에서 점심을 가볍게 먹는 사람은 없죠. 어디로 가시나요?
 Clément: Dans un bouchon, près de la Saône. Le nom m'échappe. || 손 강 근처 부숑이요. 이름이 생각 안 나네요.
 La voisine: Prenez la quenelle, et ne refusez pas le fromage blanc. || 크넬을 드시고 프로마주 블랑도 거절하지 마세요.
 Clément: Je tâcherai de suivre ce conseil. || 그 조언을 따르도록 노력하겠습니다.
@@ -70,7 +70,7 @@ Clément: À ceux-là aussi. || 그들을 위해서도요.
 Bastide: Alors, que voulez-vous savoir ? Vous avez l'air d'un jeune homme patient. || 그래, 뭘 알고 싶습니까? 참을성 있는 젊은이 같은데.
 Clément: Rien de précis. Je prépare une étude sur la comptabilité de l'État à cette époque. || 특별한 건 없습니다. 그 시절 국가 회계에 관한 연구를 준비하고 있습니다.
 Bastide: Une étude. Il y en a eu beaucoup, des études, et peu de lecteurs. || 연구라. 연구는 많았고 독자는 적었죠.
-Clément: Je vous écoute, si vous voulez bien me raconter votre quotidien de l'époque. || 괜찮으시다면 그 시절 일상을 말씀해 주시는 걸 듣겠습니다.
+Clément: Racontez-moi plutôt votre quotidien de l'époque, si vous le voulez bien. || 괜찮으시다면 그 시절 일상을 들려주십시오.
 Bastide: Un quotidien très ennuyeux : des colonnes, des totaux, des signatures. || 아주 따분한 일상이었죠. 열, 합계, 서명.
 Clément: Beaucoup de signatures ? || 서명이 많았습니까?
 Bastide: Il fallait tout signer. Un paiement, un virement, un rapprochement. Tout. || 전부 서명해야 했습니다. 지급, 송금, 대사. 전부요.
@@ -105,7 +105,7 @@ Le patron: Attention, les assiettes sont brûlantes. Bon appétit. || 접시가 
 Clément: Merci. Elle sent merveilleusement bon. || 감사합니다. 냄새가 정말 좋습니다.
 Bastide: Mangez, laissez-moi avaler ma première bouchée tranquillement. || 드세요, 첫 입은 조용히 삼키게 해 주시고요.
 Clément: Je ne vous presse pas. || 재촉하지 않습니다.
-> Pendant deux minutes, ils mangent en silence. On entend seulement les verres et les voix de la salle. || 두 분은 2분 동안 말없이 식사한다. 잔 소리와 홀의 말소리만 들린다.
+> Pendant deux minutes, ils mangent en silence. On entend seulement les verres et les voix de la salle. || 두 사람은 2분 동안 말없이 식사한다. 잔 소리와 홀의 말소리만 들린다.
 Bastide: Vous êtes un drôle de jeune homme. Vous ne me harcelez pas. || 별난 청년이로군. 나를 몰아세우지 않다니.
 Clément: On harcèle les gens qui mentent. Vous, vous répétez la vérité. || 몰아세우는 건 거짓말하는 사람이죠. 선생님은 진실을 되풀이하고 계십니다.
 Bastide: Voilà une distinction que personne ne m'a jamais faite. || 지금까지 아무도 내게 해 주지 않은 구분이군요.

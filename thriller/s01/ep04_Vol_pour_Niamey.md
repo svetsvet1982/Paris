@@ -28,7 +28,7 @@
 
 **Clément** : Justement, je ne voyagerai pas comme fonctionnaire.
 
-**Aubry** : Je vous écoute.
+**Aubry** : Alors, comme quoi ?
 
 **Clément** : Consultant indépendant, spécialisé dans les marchés des minerais.
 
@@ -178,7 +178,7 @@
 
 *(Clément range son vrai passeport dans une enveloppe, puis ouvre celui de Loïc Maurel.)*
 
-### 장면 6. Le taxi — 로시 공항으로 가는 길, 목요일 아침
+### 장면 6. Le taxi — 루아시 공항으로 가는 길, 목요일 아침
 
 **Le chauffeur** : Bonjour monsieur. Roissy, terminal deux ?
 
@@ -204,7 +204,7 @@
 
 *(Clément a répondu naturellement : la légende a tenu devant un inconnu.)*
 
-### 장면 7. Le comptoir d'enregistrement — 로시 공항 2터미널
+### 장면 7. Le comptoir d'enregistrement — 루아시 공항 2터미널
 
 **L'agent** : Bonjour monsieur. Votre passeport et votre billet, s'il vous plaît.
 
@@ -388,7 +388,7 @@
 
 **Clément** : 그래서 공무원으로는 가지 않을 겁니다.
 
-**Aubry** : 말씀해 보세요.
+**Aubry** : 그럼 어떤 신분으로요?
 
 **Clément** : 광물 시장 전문 독립 컨설턴트로 가겠습니다.
 
@@ -538,9 +538,9 @@
 
 *(클레망은 진짜 여권을 봉투에 넣고 로이크 모렐의 여권을 연다.)*
 
-### 장면 6. Le taxi — 로시 공항으로 가는 길, 목요일 아침
+### 장면 6. Le taxi — 루아시 공항으로 가는 길, 목요일 아침
 
-**Le chauffeur** : 안녕하세요. 로시 공항, 2터미널이죠?
+**Le chauffeur** : 안녕하세요. 루아시 공항, 2터미널이죠?
 
 **Clément** : 네, 부탁합니다. 비행기는 11시 40분입니다.
 
@@ -564,7 +564,7 @@
 
 *(클레망은 자연스럽게 대답했다. 위장은 낯선 사람 앞에서 통했다.)*
 
-### 장면 7. Le comptoir d'enregistrement — 로시 공항 2터미널
+### 장면 7. Le comptoir d'enregistrement — 루아시 공항 2터미널
 
 **L'agent** : 안녕하세요. 여권과 항공권 부탁드립니다.
 
@@ -596,7 +596,7 @@
 
 **L'agent** : 즐거운 여행 되세요, 모렐 씨.
 
-*("모렐 씨"라는 말에 클레망은 1초도 지체하지 않고 반응한다.)*
+*("모렐 씨"라는 말에 클레망은 필요 이상으로 1초도 고개를 돌리지 않는다.)*
 
 ### 장면 8. La police aux frontières — 출국 심사
 

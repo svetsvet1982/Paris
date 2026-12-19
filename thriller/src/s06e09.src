@@ -5,7 +5,7 @@
 @skill: 중개자 평가 (실체 있는 회사인가, 우편함뿐인가)
 @daily: 호텔 조식
 @level: B2 중심
-@summary: 클레망은 중개료가 흘러든 브뤼셀의 회사를 찾아간다. 주소에 있는 것은 이름이 붙은 우편함 열 몇 개뿐이다. 그는 이웃 가게와 등기소, 사무실 대행업체를 차례로 돌며 "실체가 있는 중개자"의 기준을 확인하고, 이 주소가 S5에서 연락관 Roy의 빈 시간대에 방문한 곳과 같다는 사실을 수첩에서 발견한다.
+@summary: 클레망은 중개료가 흘러든 브뤼셀의 회사를 찾아간다. 주소에 있는 것은 이름이 붙은 우편함 스무 개 남짓뿐이다. 그는 이웃 가게와 등기소, 사무실 대행업체를 차례로 돌며 "실체가 있는 중개자"의 기준을 확인하고, 이 주소가 S5에서 연락관 Roy의 빈 시간대에 방문한 곳과 같다는 사실을 수첩에서 발견한다.
 
 ## 1. Le petit-déjeuner — 호텔 식당, 오전 7시 반
 Le serveur: Bonjour monsieur. Café, thé, ou chocolat chaud ? || 안녕하세요, 손님. 커피, 차, 아니면 핫초코로 하시겠습니까?
@@ -34,8 +34,8 @@ Aubry: Vous avez toujours aimé les formules. Gardez-les pour vos rapports. || �
 Clément: Je prépare une grille d'évaluation des intermédiaires. Je vous l'enverrai ce soir. || 중개자 평가 기준표를 만들고 있습니다. 오늘 저녁에 보내 드리겠습니다.
 Aubry: Une grille, pour des gens qui ne sont peut-être même pas là. || 어쩌면 그곳에 있지도 않은 사람들을 위한 기준표군요.
 Clément: Justement. C'est la première question : quelqu'un est-il là, oui ou non ? || 바로 그 점입니다. 첫 번째 질문이 "거기에 누가 있는가, 없는가"니까요.
-Aubry: Et la deuxième ? || 두 번째는요?
-Clément: Qui a décidé de payer une commission à quelqu'un qui n'y est pas. || 거기 없는 사람에게 수수료를 주기로 누가 결정했는가입니다.
+Aubry: Et si la réponse est non ? || 그 답이 "없다"라면요?
+Clément: Alors la deuxième question se pose : qui a décidé de payer une commission à quelqu'un qui n'y est pas ? || 그럼 두 번째 질문이 생깁니다. 거기 없는 사람에게 수수료를 주기로 누가 결정했는가.
 Aubry: Voilà une question pour un déjeuner, pas pour un téléphone. Rappelez-moi. || 전화가 아니라 점심 식사에 어울리는 질문이군요. 다시 연락 주세요.
 Clément: Je vous rappelle avant le dîner. || 저녁 전에 다시 전화드리겠습니다.
 
@@ -129,13 +129,13 @@ Le barman: Vous préparez un examen, monsieur ? Je vous sers autre chose ? || �
 Clément: Un verre d'eau gazeuse, merci. Et si possible un peu de silence. || 탄산수 한 잔 부탁합니다. 가능하면 약간의 정적도요.
 Le barman: Le silence est offert par la maison, le soir en semaine. Et vos critères ? || 평일 저녁엔 정적은 가게에서 서비스입니다. 그 기준이란 건 뭡니까?
 Clément: Deuxième critère : une activité vérifiable. Des clients, des factures, des litiges. || 둘째 기준은 확인 가능한 활동입니다. 고객, 청구서, 분쟁.
-Le barman: Les litiges, ça, on en a tous. Et le troisième ? || 분쟁이야 다들 있죠. 셋째는요?
-Clément: Une histoire. Qui a fondé la société, pourquoi, avec quel argent ? || 이력입니다. 누가, 왜, 어떤 돈으로 회사를 세웠는가.
+Le barman: Les litiges, ça, on en a tous. Et une société sans passé, ça vous gêne ? || 분쟁이야 다들 있죠. 그럼 내력이 없는 회사는 문제가 됩니까?
+Clément: Beaucoup. Troisième critère : une histoire. Qui a fondé la société, pourquoi, avec quel argent ? || 이력입니다. 누가, 왜, 어떤 돈으로 회사를 세웠는가.
 Le barman: Vous parlez d'une société, ou d'un mariage ? || 회사 얘기입니까, 결혼 얘기입니까?
 Clément: Presque la même chose. Quatrième critère : la cohérence du prix. Que paie-t-on, à quel tarif ? || 거의 같죠. 넷째 기준은 가격의 일관성입니다. 무엇에, 어떤 요율로 지불하는가.
 Le barman: Et la société que vous examinez, elle passe l'examen ? || 살펴보시는 그 회사는 시험을 통과합니까?
 Clément: Elle échoue aux deux premiers. Pour le troisième, c'est un trou noir, un gérant sans nom propre. || 첫 두 개에서 떨어집니다. 셋째는 블랙홀이에요, 개인 이름 없는 대표요.
-Le barman: Et le quatrième ? || 넷째는요?
+Le barman: Et côté prix, ça donne quoi ? || 가격 쪽은 어떻습니까?
 Clément: Trois pour cent du contrat, alors que la norme est d'un pour cent. Un vrai intermédiaire sert à quelque chose. || 계약액의 3퍼센트인데 표준은 1퍼센트입니다. 진짜 중개인은 쓸모가 있죠.
 Le barman: Et celui-ci ? Je vous apporte votre eau, avec un peu de citron ? || 이 회사는요? 물 가져다 드릴 때 레몬 조금 넣을까요?
 Clément: Volontiers. Celui-ci sert surtout à ne rien faire apparaître. Le citron, au moins, se voit. || 좋죠. 이 회사는 무엇보다 아무것도 드러나지 않게 하는 데 쓰입니다. 그래도 레몬은 눈에 보이니까요.

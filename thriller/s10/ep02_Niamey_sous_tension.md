@@ -86,7 +86,7 @@
 
 **Inès** : Rien ne bouge. Même le ventilateur est resté sur la même vitesse depuis qu'on est entrés.
 
-**Clément** : Alors la pièce paraît propre, ce qui ne signifie pas qu'elle l'est.
+**Clément** : Alors la pièce paraît propre, ce qui ne signifie pas qu'elle le soit.
 
 **Inès** : Vous êtes agréable à vivre, comme collègue.
 
@@ -266,7 +266,7 @@
 
 **Moussa** : Je peux l'écouter ce soir, au calme, avec un casque ?
 
-**Clément** : Volontiers. Mais ne l'écoutez pas à voix haute, et ne prenez aucune note ailleurs que sur ce carnet.
+**Clément** : Volontiers. Mais gardez le volume bas, et ne prenez aucune note ailleurs que sur ce carnet.
 
 **Moussa** : Je suis un professionnel, monsieur. Mon silence est facturé à l'heure.
 
@@ -511,7 +511,7 @@
 
 ### 장면 7. Le déjeuner du conseiller — 대사관 식당, 13시 00분
 
-**Delmas** : 라포르트 씨, 내 정무 참사관 레미 파브르을 소개하겠소.
+**Delmas** : 라포르트 씨, 내 정무 참사관 레미 파브르를 소개하겠소.
 
 **Fabre** : 반갑습니다. 국경 때문에 오셨다고 들었는데, 이상한 발상이군요.
 
@@ -587,7 +587,7 @@
 
 **Moussa** : 오늘 밤 조용히 헤드폰으로 들어 봐도 될까요?
 
-**Clément** : 물론입니다. 하지만 소리를 키워 듣지 마시고, 이 수첩 외에는 어디에도 메모하지 마십시오.
+**Clément** : 물론입니다. 하지만 볼륨을 낮게 유지하시고, 이 수첩 외에는 어디에도 메모하지 마십시오.
 
 **Moussa** : 저는 전문가입니다, 선생님. 제 침묵은 시간당으로 청구됩니다.
 

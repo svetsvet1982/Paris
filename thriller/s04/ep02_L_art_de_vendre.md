@@ -42,7 +42,7 @@
 
 **Inès** : Vous apprenez vite, monsieur Marchal. Un peu trop vite.
 
-**Clément** : Je n'ai pas le choix : on m'a promis de ne pas être renvoyé avant ma première vente.
+**Clément** : Je n'ai pas le choix : on m'a promis qu'on ne me renverrait pas avant ma première vente.
 
 ### 장면 2. Trois adjectifs — 화랑, 오전 중반
 
@@ -158,7 +158,7 @@
 
 *(La porte se referme. Clément écrit mentalement : société luxembourgeoise, au nom d'Aurélia Holding.)*
 
-**Odile** : Eh bien, voilà notre journée faite. Sourire, monsieur Marchal.
+**Odile** : Eh bien, voilà notre journée faite. Souriez, monsieur Marchal.
 
 **Clément** : Je souris. Mais je me demande pourquoi il n'a pas demandé le prix.
 
@@ -272,7 +272,7 @@
 
 **Odile** : Vous êtes cynique, Julien. Cela me plaît.
 
-**Clément** : Je préfère l'appeler lucide.
+**Clément** : Je préfère dire lucide.
 
 **Odile** : Venez, je vous présente le grand tableau, celui du fond. Il est presque réservé.
 
@@ -608,7 +608,7 @@
 
 **Odile** : 냉소적이시네요, 쥘리앵. 마음에 들어요.
 
-**Clément** : 저는 명철하다고 부르겠어요.
+**Clément** : 저는 명철하다고 하겠어요.
 
 **Odile** : 오세요, 안쪽 큰 그림을 소개할게요. 거의 예약된 상태죠.
 
@@ -638,7 +638,7 @@
 
 **Inès** : 진지한 학생이네요. 오달이 알아챘어요.
 
-**Clément** : 아직도 이해 못 하는 단어가 있어요. "자리를 잡은". 이네스가 "팔린"의 동의어라고 했잖아요.
+**Clément** : 아직도 이해 못 하는 단어가 있어요. "자리를 잡은". 이네스 씨가 "팔린"의 동의어라고 했잖아요.
 
 **Inès** : 네, 하지만 더 미묘해요. 작품을 놓는다는 건 곧바로 되팔지 않을 사람에게 두는 거예요.
 

@@ -126,7 +126,7 @@
 
 **Le serveur** : Vous verrez, les gens sont accueillants. Surtout si vous parlez français.
 
-**Clément** : Je ferai de mon mieux. L'addition sera sur la chambre.
+**Clément** : Ça tombe bien, c'est ma langue. L'addition sera sur la chambre.
 
 ### 장면 5. Les mots convenus — 호텔 테라스, 다음 날 아침 7시
 
@@ -469,7 +469,7 @@
 
 **Le serveur** : 보시면 알겠지만 사람들이 다정합니다. 특히 프랑스어를 하시면요.
 
-**Clément** : 최선을 다하죠. 계산은 방으로 달아 주세요.
+**Clément** : 잘됐네요, 제 모국어니까요. 계산은 방으로 달아 주세요.
 
 ### 장면 5. Les mots convenus — 호텔 테라스, 다음 날 아침 7시
 

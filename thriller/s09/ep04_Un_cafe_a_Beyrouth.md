@@ -108,7 +108,7 @@
 
 **Clément** : Je me suis trompé de pays, alors. Asseyez-vous, je vous en prie.
 
-**Haddad** : Vous avez choisi la table du fond. Elle donne sur la porte. Vous êtes un homme prudent.
+**Haddad** : Vous avez choisi la table du fond. Elle fait face à la porte. Vous êtes un homme prudent.
 
 **Clément** : Je suis surtout un homme qui aime voir arriver ses invités.
 
@@ -212,9 +212,9 @@
 
 **Haddad** : Le vôtre s'appelle Morin, ou Mortier. Quelque chose avec un M.
 
-**Clément** : Vous vous trompez. Je n'ai jamais connu personne de ce nom.
+**Clément** : Ces noms ne me disent rien. Je n'ai jamais connu personne de ce genre.
 
-**Haddad** : Tant mieux. Je voulais simplement voir si vous corrigeriez, ou si vous protégeriez.
+**Haddad** : Voilà. Je voulais simplement voir si vous corrigeriez, ou si vous protégeriez.
 
 **Clément** : Et qu'avez-vous vu ?
 
@@ -302,7 +302,7 @@
 
 **Le correspondant** : Donc les deux versions ont quitté Paris.
 
-**Clément** : Peut-être par deux voies. Ou par une seule, qui a ouvert deux enveloppes.
+**Clément** : Peut-être par deux voies. Ou par une seule, qui connaît les deux versions.
 
 **Le correspondant** : Cela ne vous avance guère.
 
@@ -554,9 +554,9 @@
 
 **Haddad** : 당신 스승은 Morin이거나 Mortier이거나, M으로 시작하는 이름이죠.
 
-**Clément** : 틀리셨습니다. 그런 이름은 알지 못합니다.
+**Clément** : 그런 이름들은 모릅니다. 그런 사람은 만난 적 없습니다.
 
-**Haddad** : 다행이군요. 바로잡을지 아니면 감쌀지 보고 싶었을 뿐입니다.
+**Haddad** : 그렇군요. 바로잡을지 아니면 감쌀지 보고 싶었을 뿐입니다.
 
 **Clément** : 무엇을 보셨습니까?
 
@@ -644,7 +644,7 @@
 
 **Le correspondant** : 그럼 두 판본 다 파리를 떠났다는 거군요.
 
-**Clément** : 아마 두 경로로요. 아니면 봉투 두 개를 연 한 경로로요.
+**Clément** : 아마 두 경로로요. 아니면 두 판본을 모두 아는 한 경로로요.
 
 **Le correspondant** : 그다지 진전은 없네요.
 

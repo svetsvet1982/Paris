@@ -168,7 +168,7 @@
 
 **Clément** : Le vrai maître, donc. Qui est-ce ?
 
-**Keller** : Une personne morale encore : un comité consultatif, composé de trois noms, qu'on tient dans une enveloppe.
+**Keller** : Une personne morale encore : un comité consultatif, composé de trois noms, que l'on garde dans une enveloppe.
 
 **Clément** : Une enveloppe ? Dans un coffre ?
 
@@ -228,7 +228,7 @@
 
 **Clément** : Une frontière mince, tout de même.
 
-**Keller** : Toute ma profession tient sur cette frontière. Je la marche chaque jour avec des talons.
+**Keller** : Toute ma profession tient sur cette frontière. Je marche dessus chaque jour, en talons hauts.
 
 **Clément** : Que risquez-vous, concrètement ?
 
@@ -546,7 +546,7 @@
 
 **Clément** : 그래도 얇은 경계로군요.
 
-**Keller** : 제 직업 전체가 그 경계 위에 있습니다. 매일 굽 높은 구두로 걷죠.
+**Keller** : 제 직업 전체가 그 경계 위에 있습니다. 매일 하이힐을 신고 그 위를 걷죠.
 
 **Clément** : 구체적으로 무엇을 감수하시는 겁니까?
 

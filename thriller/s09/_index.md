@@ -38,7 +38,6 @@
 | se braque | C1 | 반발하다, 완강해지다 | 11 |
 | le but de votre séjour | B1 | 체류 목적 | 5 |
 | **C** | | | |
-| Ça fait du monde à convaincre | B2 | 설득할 사람이 많다 | 2 |
 | Ça restera entre nous | B2 | 우리끼리만 아는 걸로 할게 | 2 |
 | un cadeau empoisonné | B2 | 독이 든 선물 (받으면 곤란한 호의) | 9 |
 | un camouflage | B2 | 위장 | 7 |
@@ -89,6 +88,7 @@
 | d'irréparable | C1 | 돌이킬 수 없는 (rien d'irréparable) | 9 |
 | La discrétion y est une politesse, pas une protection | C1 | 신중함은 보호가 아니라 예의다 | 3 |
 | un dispositif | C1 | (감시) 대형, 배치 | 8 |
+| du monde à convaincre | B2 | 설득할 사람이 많다 | 2 |
 | d'une cabine | B2 | 공중전화 부스에서 | 7 |
 | **E** | | | |
 | un échange à valeur égale | B2 | 등가 교환 | 5 |

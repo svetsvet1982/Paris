@@ -176,7 +176,7 @@
 
 **Clément** : Pourquoi cette lumière jaune ?
 
-**Madame Roche** : Les plaques de silicium sont sensibles à la lumière bleue.
+**Madame Roche** : Les plaquettes de silicium sont sensibles à la lumière bleue.
 
 **Clément** : Tout ce qui se fait ici est donc invisible depuis l'extérieur ?
 
@@ -310,7 +310,7 @@
 
 **Clément** : Un : quarante accès au réseau des plans. Deux : un changement de fournisseur de masques.
 
-**Aubry** : Et trois ?
+**Aubry** : Le fournisseur, c'est déjà intéressant. Quoi d'autre ?
 
 **Clément** : Un visiteur du mardi soir, signature illisible, après la fermeture.
 
@@ -417,7 +417,7 @@
 
 ### 장면 3. Le secrétaire général — 사무총장실, 오전 9시
 
-**Berthier** : 라포르트 씨, 반갑습니다. 조금 초조하게 기다렸어요.
+**Berthier** : 라포르트 씨, 반갑습니다. 조금 조바심 내며 기다렸어요.
 
 **Clément** : 맞이해 주셔서 감사합니다. 간단히 말씀드리겠습니다.
 
@@ -539,7 +539,7 @@
 
 **Clément** : 비난하는 게 아닙니다. 그저 묻는 것뿐이에요.
 
-**Madame Roche** : 제 직업에서는 질문하는 사람이 순진한 경우가 드물죠.
+**Madame Roche** : 제 직업에서는 질문하는 사람이 결백한 경우가 드물죠.
 
 **Clément** : 제 직업도 그렇습니다. 서로 이해하네요.
 
@@ -559,7 +559,7 @@
 
 *(두 사람이 자리를 잡는다. 옆 테이블에서 한 연구원이 동료에게 큰 소리로 말한다.)*
 
-**Un chercheur** : 제 말은, 보안 회의 때문에 몇 달씩 낭비한다는 겁니다.
+**Un chercheur** : 내 말은, 보안 회의 때문에 몇 달씩 낭비한다니까.
 
 **Son collègue** : 마스크 공급업체를 바꾼 뒤로는 특히 그렇지.
 
@@ -649,7 +649,7 @@
 
 **Clément** : 하나, 도면 네트워크 접근자 마흔 명. 둘, 마스크 공급업체 교체.
 
-**Aubry** : 셋은요?
+**Aubry** : 공급업체 교체는 이미 흥미롭군요. 또 있습니까?
 
 **Clément** : 화요일 밤 방문자, 알아볼 수 없는 서명, 폐관 후 시간대입니다.
 

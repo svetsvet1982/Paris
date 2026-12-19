@@ -118,7 +118,7 @@
 
 **Clément** : Non, mais elle sait choisir un vin. C'est suffisant.
 
-**Samir** : Tu as réservé un dîner un soir de semaine. C'est suspect.
+**Samir** : Tu as réservé une table un soir de semaine. C'est suspect.
 
 **Clément** : Je voulais te remercier de ton aide pendant mon absence.
 
@@ -378,7 +378,7 @@
 
 **Aubry** : 기간은요?
 
-**Clément** : 12일, 그 이상은 안 됩니다. 그 너머는 오염 위험이 너무 커집니다.
+**Clément** : 12일, 그 이상은 안 됩니다. 그보다 길어지면 오염 위험이 너무 커집니다.
 
 **Aubry** : 출구는요? 게임이 잘못되면?
 
@@ -438,7 +438,7 @@
 
 **Clément** : 아니, 하지만 와인 고르는 안목은 있어. 그거면 충분해.
 
-**Samir** : 평일 저녁에 저녁 식사를 예약했다니. 수상한데.
+**Samir** : 평일 저녁에 자리를 예약했다니. 수상한데.
 
 **Clément** : 내가 없는 동안 도와준 것에 고마움을 전하고 싶었어.
 

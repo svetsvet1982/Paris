@@ -92,7 +92,7 @@
 
 **Lucie** : Et le contrat, c'est vous qui l'avez rédigé ?
 
-**Dos Santos** : Non, c'est un cabinet de Londres, avec les équipes de Hydrane.
+**Dos Santos** : Non, c'est un cabinet de Londres, avec les équipes d'Hydrane.
 
 **Clément** : Et on vous demande de le valider ?
 
@@ -128,7 +128,7 @@
 
 **Clément** : Regarde la page quatre. Il y a une quatrième partie, une société à Maurice.
 
-**Lucie** : Une filiale de Hydrane ?
+**Lucie** : Une filiale d'Hydrane ?
 
 **Clément** : Le contrat ne le dit pas. Il écrit seulement « un partenaire technique ».
 
@@ -268,7 +268,7 @@
 
 **Lucie** : Dans un contrat de deux cent quarante pages, avec Londres ? Je ne le crois pas.
 
-**Clément** : Moi non plus. Mais je préfère dire « je ne sais pas » aujourd'hui qu'inventer.
+**Clément** : Moi non plus. Mais je préfère dire « je ne sais pas » aujourd'hui plutôt que d'inventer.
 
 **Lucie** : Tu as appris ça de Mercier ?
 
@@ -290,7 +290,7 @@
 
 **Clément** : La page de titre ne le dit pas. Regarde le bas de page.
 
-**Lucie** : « Projet, tiré le douze mars, quatorze heures. » Aucune lettre.
+**Lucie** : « Projet, imprimé le douze mars, quatorze heures. » Aucune lettre.
 
 **Clément** : Donc personne ne veut dire laquelle est la bonne.
 
@@ -336,7 +336,7 @@
 
 **Clément** : Et c'est ce qui les endort. Sans adjectifs, ils lisent jusqu'au bout. Demain, nous cherchons la version B.
 
-**Lucie** : Comment ? On ne connaît même pas son existence officielle.
+**Lucie** : Comment ? On ne sait même pas si elle existe officiellement.
 
 **Clément** : Quelqu'un à Abidjan a peut-être une autre copie. Aubry le sait sûrement.
 
@@ -387,7 +387,7 @@
 
 **Clément** : 기술적 의견입니까, 법률적 의견입니까? 저희는 변호사가 아닙니다.
 
-**Dos Santos** : 그래서 좋은 겁니다. 변호사는 법을 보지만 선생들은 숫자를 볼 테니까요.
+**Dos Santos** : 그래서 좋은 겁니다. 변호사는 법을 보지만 두 분은 숫자를 볼 테니까요.
 
 **Clément** : 언제 읽어 보길 원하십니까?
 

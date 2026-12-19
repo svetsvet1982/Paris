@@ -84,7 +84,7 @@
 
 **Clément** : Un : une clé USB trouvée dans un tiroir du laboratoire. Deux : elle est scellée et tracée.
 
-**Aubry** : Trois ?
+**Aubry** : Jusque-là, rien de surprenant. Où est le point intéressant ?
 
 **Clément** : Trois : le numéro de série mène à un lot vendu au fournisseur du laboratoire.
 
@@ -427,7 +427,7 @@
 
 **Clément** : 첫째, 연구소 서랍에서 USB 메모리가 발견됐습니다. 둘째, 봉인되어 이력이 관리되고 있습니다.
 
-**Aubry** : 셋째는요?
+**Aubry** : 거기까진 놀랍지 않군요. 흥미로운 대목이 어디죠?
 
 **Clément** : 셋째, 제조 번호는 연구소 협력사에 판매된 로트로 이어집니다.
 
@@ -511,7 +511,7 @@
 
 **Garnier** : 날짜는?
 
-**Clément** : 화살표마다 작게 적어 넣어. 화요일 밤 9시가 첫 번째 날짜야.
+**Clément** : 화살표마다 작게 적을 거야. 화요일 밤 9시가 첫 번째 날짜야.
 
 **Garnier** : 복사한 사람이 빠졌어.
 
@@ -587,9 +587,9 @@
 
 **Clément** : USB 식별자야. 청구서 없는 로트의 열다섯 번째 USB와 일치해.
 
-**Garnier** : 그럼 나디아가 찾은 건 전송에 쓰인 키가 아니란 거야?
+**Garnier** : 그럼 나디아가 찾은 건 전송에 쓰인 USB가 아니란 거야?
 
-**Clément** : 아니, 같은 키야. 먼저 복사에 쓰였고, 그다음 버려진 거지.
+**Clément** : 아니, 같은 USB야. 먼저 복사에 쓰였고, 그다음 버려진 거지.
 
 **Garnier** : 연구소 서랍에 버렸다고. 어설프네.
 

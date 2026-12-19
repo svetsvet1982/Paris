@@ -30,7 +30,7 @@ Clément: Bonjour. J'ai peut-être un déplacement à l'étranger la semaine pro
 La conseillère: Pour quelle somme ? Nous devons déclarer au-delà d'un certain montant. || 얼마나요? 일정 금액을 넘으면 신고해야 합니다.
 Clément: Environ cinq cents euros. Pas davantage. || 500유로쯤입니다. 그 이상은 아니에요.
 La conseillère: Cinq cents euros, c'est tout à fait possible. Vous avez une pièce d'identité ? || 500유로면 전혀 문제없습니다. 신분증 있으세요?
-Clément: Voici mon passeport. Je pourrais aussi ouvrir une carte de paiement internationale ? || 여기 여권입니다. 국제 결제용 카드도 만들 수 있을까요?
+Clément: Voici mon passeport. Je pourrais aussi obtenir une carte de paiement internationale ? || 여기 여권입니다. 국제 결제용 카드도 만들 수 있을까요?
 La conseillère: Votre carte actuelle fonctionne à l'étranger, mais il faut activer l'option. || 현재 카드가 해외에서 작동하지만 옵션을 켜야 합니다.
 Clément: Vous pouvez l'activer maintenant ? || 지금 켜 주실 수 있나요?
 La conseillère: Bien sûr. Pour quelle durée ? Dix jours, un mois ? || 물론이죠. 기간은 어떻게 할까요? 열흘, 한 달?
@@ -46,7 +46,7 @@ Clément: Expliquez-moi les colonnes. Je n'ai pas votre habitude. || 열 설명�
 L'analyste: Première colonne, la date. Deuxième, le libellé, c'est-à-dire la raison donnée par le client. || 첫째 열은 날짜. 둘째는 적요, 곧 고객이 적은 명목입니다.
 Clément: Et le libellé peut être faux ? || 적요가 거짓일 수도 있나요?
 L'analyste: Il peut être vague, ce qui revient presque au même. « Honoraires de conseil », par exemple. || 모호할 수는 있죠, 거의 같은 거예요. 예를 들어 "자문 수수료".
-Clément: Troisième colonne ? || 셋째 열은요?
+Clément: Et l'argent lui-même, où est-il indiqué ? || 그럼 돈 자체는 어디에 나와 있죠?
 L'analyste: Le montant et la devise. Puis le pays de la banque de la contrepartie. || 금액과 통화입니다. 그리고 상대 은행의 국가.
 Clément: Le pays de la contrepartie, c'est la clé ? || 상대 은행의 국가가 핵심인가요?
 L'analyste: Souvent. Un argent qui traverse trois frontières en deux jours, ça mérite un regard. || 자주 그렇습니다. 이틀 만에 국경을 세 개 건너는 돈은 눈여겨볼 만하죠.
@@ -148,7 +148,7 @@ Aubry: Allez-y. || 말씀하세요.
 Clément: Les deux flux, puces et uranium, ne sont plus deux enquêtes. C'est une seule ligne. || 칩과 우라늄 두 흐름은 더 이상 두 사건이 아닙니다. 하나의 선입니다.
 Aubry: Pas si vite. Il y a aussi des sociétés qui reçoivent des fonds de plusieurs clients. || 너무 서두르지 마세요. 여러 고객에게서 돈을 받는 회사도 있죠.
 Clément: Je sais. Mais ces fonds sont arrivés en neuf jours, par étapes, avec des libellés presque identiques. || 압니다. 하지만 이 돈은 9일 동안 단계별로, 거의 같은 적요로 도착했습니다.
-Aubry: Un schéma de lavage, vous croyez ? || 세탁 구조라고 보십니까?
+Aubry: Un schéma de blanchiment, vous croyez ? || 자금세탁 구조라고 보십니까?
 Clément: Je crois que quelqu'un évite qu'on voie d'où l'argent vient. || 누군가 돈의 출처가 보이지 않게 한다고 봅니다.
 Aubry: Et vous voulez aller à Niamey pour voir qui reçoit la dernière tranche. || 그리고 마지막 몫을 누가 받는지 보러 니아메에 가고 싶은 거죠.
 Clément: Exactement. Le cabinet « Conseil et médiation » est le dernier maillon connu. || 정확합니다. "자문 및 중개" 사무소가 알려진 마지막 고리입니다.
@@ -159,7 +159,7 @@ Aubry: Vous avez trois jours. Pas un de plus. || 사흘 드립니다. 하루도 
 ## 10. La dernière phrase du rapport — 사무실, 오전 11시
 Garnier: Tu rédiges quoi ? || 뭘 쓰는 거야?
 Clément: Le résumé du flux, une page, pour le dossier de la direction. || 흐름 요약. 본부 서류용으로 한 쪽이야.
-Garnier: Lis-le moi. || 읽어 줘 봐.
+Garnier: Lis-le-moi. || 읽어 봐 줘.
 Clément: « De janvier à juin, un million deux cent mille euros entrent dans la société Delorme. » || "1월에서 6월 사이 120만 유로가 들로름 회사로 들어온다."
 Garnier: Ça, c'est le début. || 거기까진 시작이네.
 Clément: « Quarante-huit heures plus tard, un million cent mille euros sont transférés à Luxembourg. » || "48시간 후 110만 유로가 룩셈부르크로 이체된다."

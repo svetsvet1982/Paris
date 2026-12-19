@@ -30,7 +30,7 @@
 
 **Lucie** : Faut-il aussi noter l'heure d'entrée ?
 
-**Le gardien** : Oui, madame. Sept heures trente-deux. Et celle de sortie en partant.
+**Le gardien** : Oui, madame. Sept heures trente-deux. Et vous noterez celle de sortie en partant.
 
 **Clément** : Vous gardez les registres combien de temps ?
 
@@ -68,7 +68,7 @@
 
 **L'employé** : Madame, je n'ai pas dit ça. Mais si vous êtes pressés, vous le dites vous-mêmes.
 
-*(Le film dure en réalité à peine quatre minutes ; la voix du narrateur est lassée.)*
+*(Le film dure en réalité à peine quatre minutes ; la voix du narrateur est lasse.)*
 
 **Clément** : Quatre minutes. Il était annoncé pour six.
 
@@ -330,7 +330,7 @@
 
 ### 장면 10. Le soir — 호텔 방, 밤 9시
 
-*(Le soleil est tombé. Sur la table, trois verres d'eau et une feuille blanche vierge.)*
+*(Le soleil est tombé. Sur la table, deux verres d'eau et une feuille vierge.)*
 
 **Lucie** : Elle a signé, avec trois lignes de réserves. Elle a tenu bon.
 
@@ -551,7 +551,7 @@
 
 *(클레망이 만지지 않고 몸을 숙인다. 뤼시는 숨을 죽인다.)*
 
-**Clément** : 모든 칸이 같은 검은 볼펜으로 같은 손에 의해 표시되어 있어요.
+**Clément** : 모든 칸이 같은 검은 볼펜으로, 같은 손으로 표시되어 있어요.
 
 **Le responsable** : 당연하죠, 제 조수가 처리했습니다.
 
@@ -655,7 +655,7 @@
 
 **Lucie** : 그렇다면 시험도 3주를 기다렸어야 했겠네요.
 
-**Diallo** : 이론상은요. 본부가 점검을 세부 사항이라고 판단하지 않는 한.
+**Diallo** : 이론상은요. 본부가 점검을 사소한 절차로 취급하기로 한 경우만 빼고요.
 
 **Clément** : 점검을 앞당기라고 요청한 사람이 누구입니까? 아십니까?
 
@@ -709,7 +709,7 @@
 
 ### 장면 10. Le soir — 호텔 방, 밤 9시
 
-*(해가 졌다. 탁자 위에는 물 세 잔과 아무것도 쓰이지 않은 흰 종이.)*
+*(해가 졌다. 탁자 위에는 물 두 잔과 아무것도 쓰이지 않은 흰 종이.)*
 
 **Lucie** : 서명하셨어, 유보 사항을 세 줄 달고. 버텨 내셨어.
 

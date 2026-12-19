@@ -238,7 +238,7 @@
 
 **Clément** : Un rapport pédagogique, mais qui vous laisse un goût amer.
 
-**Rolland** : Ce qui me gêne, ce n'est pas le retard. C'est qui a demandé de le repousser.
+**Rolland** : Ce qui me gêne, ce n'est pas le retard. C'est celui qui a demandé de le repousser.
 
 **Clément** : Qui l'a demandé, alors ?
 
@@ -314,9 +314,9 @@
 
 **Mercier** : Combien de questions avez-vous posées ?
 
-**Clément** : Trois, selon mon décompte. Les trois en toute fin de repas.
+**Clément** : Trois, selon mon décompte. Je n'ai compté que les questions ouvertes.
 
-**Mercier** : Quatre. Vous avez dit « Qui l'a demandé, alors ? ». C'est la plus dangereuse.
+**Mercier** : Six. Vous avez dit « Qui l'a demandé, alors ? ». C'est la plus dangereuse.
 
 **Clément** : Il n'a pas répondu.
 
@@ -595,7 +595,7 @@
 
 **Clément** : 교육적인 보고서지만 뒷맛이 씁쓸하시군요.
 
-**Rolland** : 거슬리는 건 지연이 아닙니다. 누가 연기를 요구했느냐죠.
+**Rolland** : 거슬리는 건 지연이 아닙니다. 연기를 요구한 사람이죠.
 
 **Clément** : 그럼 누가 요구했습니까?
 
@@ -671,9 +671,9 @@
 
 **Mercier** : 질문은 몇 개 하셨습니까?
 
-**Clément** : 제 셈으로는 세 개입니다. 모두 식사 막바지에 했습니다.
+**Clément** : 제 셈으로는 세 개입니다. 열린 질문만 셌습니다.
 
-**Mercier** : 네 개입니다. "그럼 누가 요구했습니까?"도 있었죠. 가장 위험한 질문입니다.
+**Mercier** : 여섯 개입니다. "그럼 누가 요구했습니까?"도 있었죠. 가장 위험한 질문입니다.
 
 **Clément** : 대답하지 않았습니다.
 

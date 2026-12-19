@@ -29,7 +29,7 @@ Clément: Expliquez-moi votre circuit, depuis le début. || 처음부터 절차�
 Perrin: D'abord, un chercheur fait une demande. Je la transforme en bon de commande. || 먼저 연구원이 요청하면 제가 그걸 주문서로 만듭니다.
 Clément: Qui signe ce bon ? || 누가 그 주문서에 서명합니까?
 Perrin: Moi, jusqu'à dix mille euros. Au-delà, le directeur adjoint. || 만 유로까지는 저, 그 이상은 부사무총장입니다.
-Clément: Ensuite ? || 그다음은요?
+Clément: Et à la livraison ? || 납품 때는요?
 Perrin: Le fournisseur livre. On reçoit un bon de livraison, signé à la réception. || 업체가 납품합니다. 납품서를 받고 입고 때 서명합니다.
 Clément: Puis la facture. || 그다음 청구서고요.
 Perrin: Exactement. Quatre pièces : commande, livraison, facture, paiement. || 맞아요. 네 가지 서류입니다. 주문, 납품, 청구, 지급.
@@ -113,7 +113,7 @@ Perrin: Il y a pire. J'ai regardé le virement hier soir. || 더 나쁜 게 있�
 Clément: Dites-moi. || 말씀하세요.
 Perrin: Les deux paiements sont partis vers deux comptes différents. Pour le même nom de société. || 두 지급이 서로 다른 두 계좌로 나갔어요. 같은 회사 이름으로요.
 Clément: Deux comptes chez la même société ? || 한 회사 이름에 계좌가 둘이라고요?
-Perrin: Non. Le premier, c'est celui d'Altimask à Lyon. Le second est à l'étranger. || 아니요. 첫 번째는 리옹의 알티마스크 계좌입니다. 두 번째는 해외 계좌예요.
+Perrin: Oui, sous le même nom. Le premier, c'est celui d'Altimask à Lyon. Le second est à l'étranger. || 네, 같은 이름으로요. 첫 번째는 리옹의 알티마스크 계좌입니다. 두 번째는 해외 계좌예요.
 Clément: Quel pays ? || 어느 나라입니까?
 Perrin: Je n'ai vu que les premières lettres de l'identifiant bancaire. Un pays du Nord. || 은행 식별 코드 앞 글자만 봤어요. 북쪽 나라입니다.
 Clément: Vous avez une copie de cet écran ? || 그 화면 사본 있습니까?
@@ -155,7 +155,7 @@ Clément: Quatre pièces, deux comptes. Une seule marchandise légère. || 서�
 > Il écrit en dessous : « Marchandise ou information ? » Puis il barre les deux mots, par prudence. || 그는 아래에 쓴다. "물품인가, 정보인가?" 그리고 조심스레 두 단어를 지운다.
 Serveuse: Je vous apporte le dessert ? Une tarte aux noix, c'est la maison qui offre. || 후식 가져다드릴까요? 호두 타르트, 서비스입니다.
 Clément: Avec plaisir. Merci pour votre gentillesse. || 기꺼이요. 친절에 감사합니다.
-Serveuse: C'est normal. Vous avez l'air d'avoir une longue journée. || 당연하죠. 긴 하루를 보내신 얼굴이에요.
+Serveuse: C'est normal. Vous avez l'air d'avoir eu une longue journée. || 당연하죠. 긴 하루를 보내신 얼굴이에요.
 Clément: Très longue. Mais pas inutile. || 아주 길었죠. 하지만 헛되지는 않았어요.
 
 ## 10. Demander sans révéler — 호텔 방, 밤 10시
@@ -163,10 +163,10 @@ Clément: Très longue. Mais pas inutile. || 아주 길었죠. 하지만 헛되�
 Aubry: Qu'avez-vous trouvé aujourd'hui ? || 오늘 무엇을 찾았습니까?
 Clément: Une anomalie dans la chaîne : une commande doublée, deux paiements, un colis trop léger. || 공급망에 이상이 있습니다. 이중 주문, 지급 두 번, 지나치게 가벼운 소포.
 Aubry: Et la personne qui a parlé ? || 말해 준 사람은요?
-Clément: Un employé de bureau, effrayé, honnête. Il a donné de lui-même. || 겁먹은 정직한 사무직원입니다. 스스로 털어놓았습니다.
+Clément: Un employé de bureau, effrayé, honnête. Il est venu me parler de lui-même. || 겁먹은 정직한 사무직원입니다. 스스로 털어놓았습니다.
 Aubry: Pas de pression de votre part ? || 당신이 압박하지는 않았습니까?
 Clément: Aucune. Je lui ai demandé de ne rien changer. C'est tout. || 전혀요. 아무것도 바꾸지 말라고만 했습니다.
-Aubry: Bien. Il vous faut le registre bancaire du fournisseur. Je demande à la cellule financière. || 좋아요. 납품업체의 은행 기록이 필요하군요. 금융팀에 요청하겠습니다.
+Aubry: Bien. Il vous faut les relevés bancaires du fournisseur. Je demande à la cellule financière. || 좋아요. 납품업체의 은행 거래 내역이 필요하군요. 금융팀에 요청하겠습니다.
 Clément: Ils auront le nom de la société et le numéro du compte à l'étranger ? || 회사명과 해외 계좌 번호를 받게 됩니까?
 Aubry: Le nom suffira. Les comptes à l'étranger, c'est l'affaire de la cellule. || 이름이면 충분합니다. 해외 계좌는 금융팀 몫입니다.
 Clément: Je propose de me rendre chez ce fournisseur, à Lyon. || 그 납품업체가 있는 리옹으로 가겠습니다.

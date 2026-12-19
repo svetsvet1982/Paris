@@ -20,9 +20,9 @@
 
 **Contrôleur** : Votre billet, s'il vous plaît, monsieur.
 
-**Clément** : Le voici. Je descends à Meudon. C'est bien le bon sens ?
+**Clément** : Le voici. Je descends à Meudon. C'est bien la bonne direction ?
 
-**Contrôleur** : C'est le bon sens. Il y a quatre arrêts. Vous y allez pour la journée ?
+**Contrôleur** : C'est la bonne direction. Il y a quatre arrêts. Vous y allez pour la journée ?
 
 **Clément** : Pour une visite à un ami d'autrefois. Il ne m'attend pas.
 
@@ -256,7 +256,7 @@
 
 **Morisse** : Vous le faites déjà. Vous ne vous en rendez pas compte.
 
-**Clément** : Pour bien utiliser un retraité, il faut peut-être lui laisser son rythme.
+**Clément** : Alors je vous laisserai parler à votre rythme, et je recouperai ensuite.
 
 **Morisse** : Vous apprenez vite. Je note : c'est inquiétant pour un jeune homme.
 
@@ -592,7 +592,7 @@
 
 **Morisse** : 이미 하고 계세요. 모르고 계실 뿐이죠.
 
-**Clément** : 은퇴자를 잘 쓰려면 그 사람의 리듬을 존중해야 할지도 모르겠습니다.
+**Clément** : 그럼 편하신 속도로 말씀하시게 두고, 나중에 대조하겠습니다.
 
 **Morisse** : 빨리 배우시네요. 적어 둡니다. 젊은 사람치고 걱정스럽군요.
 

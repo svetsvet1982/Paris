@@ -22,7 +22,7 @@
 
 **Clément** : Merci. Ce métro est toujours plein à cette heure-ci.
 
-**La passagère** : Surtout le lundi. Tout le monde est de mauvaise humeur.
+**La passagère** : Surtout quand il pleut. Tout le monde est de mauvaise humeur.
 
 **Clément** : Vous descendez où ? Je voudrais savoir combien de stations il reste.
 
@@ -332,7 +332,7 @@
 
 **Clément** : Tout le monde me le dit aujourd'hui. Bonne nuit, madame Roux.
 
-*(Au sommet de l'escalier, Clément s'arrête : il pense à Garnier et à ses questions sur la clé. Il demande toujours les procédures, c'est normal, n'est-ce pas ?)*
+*(Au sommet de l'escalier, Clément s'arrête : il pense à Garnier et à ses questions sur la clé. Il pose toujours des questions sur les procédures, c'est normal, n'est-ce pas ?)*
 
 ---
 
@@ -371,7 +371,7 @@
 
 **Clément** : 감사합니다. 이 시간엔 지하철이 늘 만원이네요.
 
-**La passagère** : 특히 월요일엔요. 다들 기분이 안 좋죠.
+**La passagère** : 특히 비 오는 날엔요. 다들 기분이 안 좋죠.
 
 **Clément** : 어디서 내리세요? 몇 정거장 남았는지 알고 싶어서요.
 
@@ -585,7 +585,7 @@
 
 **Aubry** : 제 승인 없이 대사관과 접촉하지 마세요. 알겠죠?
 
-**Clément** : 알겠습니다. 그 쪽 사람과는 누구도 접촉하지 않겠습니다.
+**Clément** : 알겠습니다. 그쪽 사람과는 누구도 접촉하지 않겠습니다.
 
 **Aubry** : 앙투안, 중립적인 이름으로 서류철을 만드세요.
 

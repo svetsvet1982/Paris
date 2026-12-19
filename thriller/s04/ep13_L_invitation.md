@@ -106,7 +106,7 @@
 
 **Le serveur** : Il sera content, il n'entend jamais de compliments.
 
-**Clément** : Une belle carte, n'est-ce pas ? Une invitation, que je ne sais pas encore comment prendre.
+**Clément** : Une belle carte, n'est-ce pas ? C'est une invitation, et je ne sais pas encore comment la prendre.
 
 **Le serveur** : On répond toujours, monsieur. Ne serait-ce que pour dire non.
 
@@ -258,7 +258,7 @@
 
 **Le cordonnier** : Ça se voit à l'usure. Et quelqu'un a dû cacher quelque chose dans ce talon. Un billet, un papier...
 
-**Clément** : Une vieille habitude de gamin : je cachais mon argent de poche. Je préfère le boucher.
+**Clément** : Une vieille habitude de gamin : je cachais mon argent de poche. Je préfère qu'on le bouche.
 
 **Le cordonnier** : Je vais le combler. Trente-cinq euros en tout, ça vous va ?
 
@@ -318,7 +318,7 @@
 
 **Aubry** : Rien. Vous sourirez comme à un inconnu, et vous me le direz après.
 
-**Clément** : Alors gardez-la bien, j'en aurai peut-être besoin. Bonne nuit.
+**Clément** : Compris. Et gardez bien cette intuition, j'en aurai peut-être besoin. Bonne nuit.
 
 **Aubry** : Bonne nuit, Clément. Dormez, si vous le pouvez.
 
@@ -444,7 +444,7 @@
 
 **Le serveur** : 좋아하실 거예요. 칭찬은 한 번도 못 들어 보셨거든요.
 
-**Clément** : 멋진 카드죠? 초대장인데 아직 어떻게 받아들여야 할지 모르겠네요.
+**Clément** : 멋진 카드죠? 초대장인데, 아직 어떻게 받아들여야 할지 모르겠네요.
 
 **Le serveur** : 답은 늘 하는 법이죠, 손님. 아니라고 말하더라도요.
 
@@ -560,7 +560,7 @@
 
 **Odile** : 제 이름으로는 아무것도 가져가지 마세요. 화랑이 당신 편을 든다고 생각하게 하고 싶지 않아요.
 
-**Clément** : 알겠습니다. 이 말이 맞다면, 제 이름으로 가는 거군요. 토요일을 위한 조언이 있나요, 대표님? 그분 취향을 아시나요?
+**Clément** : 알겠습니다. 그렇게 말할 수 있다면, 제 이름으로 가는 거군요. 토요일을 위한 조언이 있나요, 대표님? 그분 취향을 아시나요?
 
 **Odile** : 비위를 맞추려 하지 않는 사람을 좋아해요. 예의 바르되 아첨은 하지 마세요.
 
@@ -596,7 +596,7 @@
 
 **Le cordonnier** : 닳은 걸 보면 알죠. 그리고 이 굽에 누가 뭘 숨겼던 모양이네요. 지폐나 종이 같은 걸요.
 
-**Clément** : 어릴 적 버릇이에요. 용돈을 숨겼거든요. 막아 버리고 싶습니다.
+**Clément** : 어릴 적 버릇이에요. 용돈을 숨겼거든요. 이제는 막아 주셨으면 합니다.
 
 **Le cordonnier** : 메우겠습니다. 전부 35유로, 괜찮으세요?
 
@@ -606,7 +606,7 @@
 
 **Le caviste** : 안녕하세요. 도와드릴까요?
 
-**Clément** : 모르는 초대자께 드릴 와인을 찾고 있어요. 취향이 높고 혼자 사는 분이라고 들었습니다.
+**Clément** : 모르는 초대자께 드릴 와인을 찾고 있어요. 안목이 높고 혼자 사는 분이라고 들었습니다.
 
 **Le caviste** : 예산은 어느 정도 생각하세요?
 
@@ -656,7 +656,7 @@
 
 **Aubry** : 아무것도 하지 마세요. 모르는 사람에게 하듯 웃고, 끝난 뒤에 말해 주세요.
 
-**Clément** : 그럼 잘 간직해 두세요, 제가 필요할지도 모르니까요. 안녕히 주무세요.
+**Clément** : 알겠습니다. 그 직감 잘 간직해 두세요, 제게 필요할지도 모르니까요. 안녕히 주무세요.
 
 **Aubry** : 잘 자요, 클레망. 잘 수 있다면 자도록 해요.
 

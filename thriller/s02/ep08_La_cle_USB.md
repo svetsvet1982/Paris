@@ -82,7 +82,7 @@
 
 **Clément** : Asseyez-vous. Respirez. Vous n'avez rien fait de mal.
 
-**Nadia** : Pourquoi vous n'avez pas voulu que je la prenne ?
+**Nadia** : Pourquoi n'avez-vous pas voulu que je la prenne ?
 
 **Clément** : Parce qu'une preuve ne doit jamais être modifiée. Chaque geste laisse une trace.
 
@@ -190,7 +190,7 @@
 
 **Aubry** : Dans une chambre d'hôtel ? Ce n'est pas très élégant.
 
-**Clément** : Le coffre de l'hôtel serait plus ouvert qu'on ne le pense. Je la garde sur moi.
+**Clément** : Le coffre de l'hôtel est moins sûr qu'on ne le pense. Je la garde sur moi.
 
 **Aubry** : Soit. Mais notez chaque transfert, avec la signature de la personne qui reçoit.
 
@@ -531,7 +531,7 @@
 
 **Aubry** : 호텔 방에요? 별로 세련되지 못한 방법이군요.
 
-**Clément** : 호텔 금고는 생각보다 더 열려 있을 수 있습니다. 몸에 지니고 있겠습니다.
+**Clément** : 호텔 금고는 생각보다 안전하지 않습니다. 몸에 지니고 있겠습니다.
 
 **Aubry** : 좋습니다. 단, 모든 인계를 기록하고 받는 사람의 서명을 받으세요.
 

@@ -246,7 +246,7 @@
 
 **Clément** : Dites-moi où va le million trente mille euros du vendeur.
 
-**Aubry** : Sur le compte de l'Atelier Veyrac, comme vous l'avez deviné, déduction faite des frais. Puis sept cent mille euros ressortent, dans les quarante-huit heures.
+**Aubry** : Sur le compte de l'Atelier Veyrac, comme prévu, déduction faite des frais. Puis sept cent mille euros ressortent, dans les quarante-huit heures.
 
 **Clément** : Vers qui ?
 
@@ -280,7 +280,7 @@
 
 **Aubry** : Disons-le comme un historien, dans trente ans. En attendant, vous continuez à accrocher des cadres.
 
-**Clément** : Julien Marchal ne sait pas lire un virement, je m'en souviens. Il apprend, c'est tout.
+**Clément** : Julien Marchal ne comprend rien aux virements, bien sûr. Il apprend, c'est tout.
 
 **Aubry** : Un élève appliqué, mais discret.
 
@@ -300,7 +300,7 @@
 
 **Clément** : Un verre de rouge. Et toi ?
 
-**Inès** : La même chose. Garçon, deux verres de côtes-du-rhône, s'il vous plaît ! Alors, la banque, c'était comment ? Madame Hanin t'a fait tenir la pochette, je suppose ?
+**Inès** : La même chose. Monsieur, deux verres de côtes-du-rhône, s'il vous plaît ! Alors, la banque, c'était comment ? Madame Hanin t'a fait tenir la pochette, je suppose ?
 
 **Clément** : Oui. Et elle m'a dit de ne rien te dire.
 
@@ -579,7 +579,7 @@
 
 **Clément** : 판매자의 103만 유로가 어디로 가는지 말해 주세요.
 
-**Aubry** : 짐작하신 대로, 수수료를 공제하고 아틀리에 베이락 계좌로 들어갑니다. 그리고 48시간 안에 70만 유로가 나갑니다.
+**Aubry** : 예상대로, 수수료를 공제하고 아틀리에 베이락 계좌로 들어갑니다. 그리고 48시간 안에 70만 유로가 나갑니다.
 
 **Clément** : 누구에게요?
 
@@ -613,7 +613,7 @@
 
 **Aubry** : 30년 뒤의 역사가처럼 말해 두죠. 그때까지 당신은 계속 액자를 거세요.
 
-**Clément** : 쥘리앵 마르샬은 이체 내역을 읽을 줄 모르죠, 기억하고 있습니다. 배우는 중일 뿐이에요.
+**Clément** : 쥘리앵 마르샬은 물론 이체 내역 같은 건 전혀 모르죠. 배우는 중일 뿐입니다.
 
 **Aubry** : 성실하지만 조용한 학생이죠.
 

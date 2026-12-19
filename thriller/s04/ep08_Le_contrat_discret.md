@@ -130,7 +130,7 @@
 
 **Madame Pirson** : Les deux habitent au même étage. Ils se saluent dans l'escalier.
 
-**Clément** : Je dois avouer que je ne sais pas lire un document juridique sérieusement.
+**Clément** : Je dois avouer que je ne sais pas lire sérieusement un document juridique.
 
 ### 장면 5. La méthode de madame Pirson — 열차 안
 
@@ -144,7 +144,7 @@
 
 **Madame Pirson** : Exactement. Étape deux : l'objet. À quoi sert réellement le contrat ? Pas ce qu'il dit, ce qu'il fait.
 
-**Clément** : Et ensuite ?
+**Clément** : Comme pour un tableau : regarder ce qu'il fait, pas ce qu'il dit. Et l'argent, dans tout ça ?
 
 **Madame Pirson** : Étape trois : le prix. L'argent est toujours le meilleur indice. Qui paie, combien, comment.
 
@@ -152,7 +152,7 @@
 
 **Madame Pirson** : Souvent. Un paiement en espèces, en nature, ou par compensation, dit bien plus qu'un montant.
 
-**Clément** : Et enfin ?
+**Clément** : Et quand tout cela paraît en règle ?
 
 **Madame Pirson** : Étape quatre : la fin. Comment on rompt, qui est protégé, quelle loi s'applique.
 
@@ -162,7 +162,7 @@
 
 **Clément** : Je note cette image, elle est excellente.
 
-**Madame Pirson** : Et dernier conseil : lisez toujours le verso. C'est là qu'on cache ce qu'on n'ose pas imprimer.
+**Madame Pirson** : Dernier conseil : lisez toujours le verso. C'est là qu'on cache ce qu'on n'ose pas imprimer.
 
 **Clément** : Je vais le faire immédiatement.
 
@@ -244,7 +244,7 @@
 
 **Garnier** : À cette heure-ci ? Tu es à Paris ?
 
-**Clément** : Gare du Nord, depuis dix minutes. Où te retrouve-t-on ?
+**Clément** : Gare du Nord, depuis dix minutes. Où est-ce qu'on se retrouve ?
 
 **Garnier** : Brasserie en face de la gare, côté rue de Dunkerque. Dans vingt minutes.
 
@@ -474,7 +474,7 @@
 
 **Madame Pirson** : 맞아요. 2단계, 목적. 계약이 실제로 뭘 위한 건가? 말하는 것이 아니라 하는 것을요.
 
-**Clément** : 그다음은요?
+**Clément** : 그림처럼요. 말하는 게 아니라 하는 걸 보라는 거군요. 그럼 돈은요?
 
 **Madame Pirson** : 3단계, 대금. 돈이 항상 최고의 단서예요. 누가, 얼마를, 어떻게 지불하는지.
 
@@ -482,7 +482,7 @@
 
 **Madame Pirson** : 자주요. 현금, 현물, 상계 지급은 금액보다 훨씬 많은 걸 말해요.
 
-**Clément** : 마지막은요?
+**Clément** : 그리고 전부 문제없어 보이면요?
 
 **Madame Pirson** : 4단계, 종료. 어떻게 해지하고, 누가 보호되고, 어떤 법이 적용되는지요.
 
@@ -626,7 +626,7 @@
 
 **Aubry** : 방금요. 계약서 없는 부속서, 현물 결제. 당신은 무엇을 결론짓습니까?
 
-**Clément** : 50만 유로짜리 그림 한 점이 200명을 일 년간 먹일 수 있다는 겁니다.
+**Clément** : 50만 유로짜리 그림 한 점이 200명의 일 년 치 보수를 치를 수 있다는 겁니다.
 
 **Aubry** : 부풀린 가격은 곧 환율이군요.
 

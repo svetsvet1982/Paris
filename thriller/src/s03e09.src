@@ -10,7 +10,7 @@
 ## 1. Le carton d'invitation — 호텔 객실, 오후 4시
 Lucie: Regarde, le carton vient d'arriver. Dîner chez monsieur Dos Santos, ce soir, à vingt heures. || 봐, 방금 초대장이 왔어. 오늘 저녁 8시, 도스 산투스 씨 댁 만찬이야.
 Clément: Déjà ce soir ? Nous pensions avoir encore deux jours. || 벌써 오늘 저녁이라고? 이틀은 더 있을 줄 알았는데.
-Lucie: Les gens importants envoient l'invitation le jour même. Ils veulent voir si vous êtes libre pour eux. || 중요한 사람들은 초대장을 당일에 보내. 자기를 위해 시간을 비워 두는 사람인지 보려는 거지.
+Lucie: Les gens importants envoient l'invitation le jour même. Ils veulent voir si l'on est libre pour eux. || 중요한 사람들은 초대장을 당일에 보내. 자기를 위해 시간을 비워 두는 사람인지 보려는 거지.
 Clément: Il y a une mention au dos ? || 뒷면에 적힌 게 있어?
 Lucie: Oui, « tenue de ville, cravate non obligatoire ». Ça veut dire cravate. || 응, "단정한 복장, 넥타이는 선택"이래. 그건 넥타이 매라는 뜻이야.
 Clément: Tu connais bien les codes d'ici. || 여기 관습을 잘 아네.
@@ -36,7 +36,7 @@ Clément: Pourquoi dans l'heure ? || 왜 한 시간 안에요?
 Aubry: Après une heure, la mémoire embellit. Après une nuit, elle invente. || 한 시간이 지나면 기억은 미화합니다. 하룻밤이 지나면 지어냅니다.
 Clément: Compris. Et mademoiselle Brandt ? || 알겠습니다. 브란트 양은요?
 Aubry: Elle observe la moitié gauche de la table, vous la moitié droite. || 그녀는 식탁의 왼쪽 절반, 당신은 오른쪽 절반을 관찰합니다.
-Clément: Nous nous parlerons pendant le dîner ? || 만찬 중에 서로 말을 해도 됩니까?
+Clément: Pourrons-nous nous parler pendant le dîner ? || 만찬 중에 서로 말을 해도 됩니까?
 Aubry: Normalement, non. Vous échangerez après, dans la voiture, et jamais à l'hôtel. || 원칙적으로 안 됩니다. 끝난 후 차 안에서 하고, 호텔에서는 절대 안 합니다.
 Clément: Je note. Autre chose ? || 알겠습니다. 다른 건요?
 Aubry: Une seule. Ne soyez ni trop intéressant, ni trop ennuyeux. On oublie les deux. || 하나 더 있습니다. 너무 흥미로운 사람도, 너무 지루한 사람도 되지 마십시오. 둘 다 곧 잊힙니다.
@@ -48,11 +48,11 @@ Joaquim: Il fait toujours ainsi pour ses invités étrangers. Les rues sont comp
 Lucie: Il y a beaucoup de circulation ce soir ? || 오늘 저녁은 차가 많나요?
 Joaquim: Il y en a tous les soirs, madame. Mais nous prendrons la route de la baie. || 매일 저녁 많습니다, 부인. 하지만 만 쪽 길로 가겠습니다.
 Clément: C'est plus beau, je suppose. || 더 아름답겠지요.
-Joaquim: Plus beau, oui, et plus long. Monsieur Dos Santos aime que ses invités voient la mer. || 더 아름답고, 맞습니다, 더 깁니다. 도스 산투스 씨는 손님들이 바다를 보기를 좋아하십니다.
-Lucie: Vous travaillez pour lui depuis longtemps ? || 오래전부터 그분 밑에서 일하셨나요?
+Joaquim: Plus beau, oui, et plus long. Monsieur Dos Santos aime que ses invités voient la mer. || 더 아름답지요. 그리고 더 깁니다. 도스 산투스 씨는 손님들이 바다를 보기를 좋아하십니다.
+Lucie: Vous travaillez pour lui depuis longtemps ? || 오래전부터 그분 밑에서 일하고 계신가요?
 Joaquim: Onze ans. Avant, je conduisais un camion pour une société pétrolière. || 11년입니다. 그전에는 석유 회사 트럭을 몰았어요.
 Clément: Un métier difficile, je crois. || 힘든 일이었겠군요.
-Joaquim: On voyage beaucoup. Mais on ne parle à personne. Ici, on parle. || 많이 다니지요. 하지만 아무와도 말을 못 했습니다. 여기서는 이야기를 합니다.
+Joaquim: On voyage beaucoup. Mais on ne parle à personne. Ici, on parle. || 많이 다니지요. 하지만 아무하고도 말을 하지 못하지요. 여기서는 이야기를 합니다.
 > Lucie regarde Clément dans le rétroviseur : il fait semblant de ne pas voir. || 뤼시가 백미러 속의 클레망을 쳐다본다. 그는 보지 못한 척한다.
 Clément: Monsieur Dos Santos reçoit souvent ? || 도스 산투스 씨는 자주 손님을 맞습니까?
 Joaquim: Une fois par mois, le jeudi. Mais ce soir, c'est un dîner à part. || 한 달에 한 번, 목요일에요. 하지만 오늘 저녁은 특별한 만찬입니다.
@@ -73,7 +73,7 @@ Clément: Vos amis sont donc aussi des marins ? || 그럼 친구분들도 선원
 Dos Santos: Voici monsieur Rocha, banquier. Et le général Tavares, qui a connu trois présidents. || 이쪽은 은행가 로샤 씨. 그리고 대통령 세 분을 겪으신 타바레스 장군입니다.
 Général Tavares: Quatre, jeune homme. Mais je ne compte pas les premiers. || 넷일세, 젊은이. 하지만 처음 둘은 세지 않지.
 Clément: Enchanté, mon général. Vous avez dû voir beaucoup de choses. || 만나 뵙게 되어 영광입니다, 장군님. 많은 것을 보셨겠군요.
-Général Tavares: Surtout des repas. Un homme comme moi survit par ses dîners. || 주로 식사를 봤지. 나 같은 사람은 만찬으로 살아남는다네.
+Général Tavares: Surtout des repas. Un homme comme moi survit grâce à ses dîners. || 주로 식사를 봤지. 나 같은 사람은 만찬으로 살아남는다네.
 Dos Santos: Et voici monsieur Almeida, de chez Hydrane. Vous avez sûrement des amis communs. || 그리고 이분은 Hydrane의 알메이다 씨입니다. 공통 지인이 분명 계실 겁니다.
 Almeida: Je connais le métier, pas forcément les mêmes personnes. Enchanté. || 업계는 압니다만 같은 사람들을 아는 건 아닐 겁니다. 반갑습니다.
 

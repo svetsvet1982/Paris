@@ -56,11 +56,11 @@
 
 **Inspectrice** : « Considérant que l'intéressé a recommandé M. Garnier sans réserve ;
 
-**Clément** : Continuez.
+**Clément** : Il l'a écrit lui-même, noir sur blanc.
 
 **Inspectrice** : Considérant qu'il a nourri, de son propre aveu, des inquiétudes qu'il n'a pas signalées ;
 
-**Clément** : Et enfin ?
+**Clément** : Deux motifs, jusqu'ici. Quel est le dernier ?
 
 **Inspectrice** : Considérant qu'il a refusé de répondre à la question essentielle ;
 
@@ -226,7 +226,7 @@
 
 **Clément** : On vous attendra peut-être demain.
 
-*(Il poinçonne le billet sans un regard et s'assoit en face, comme pour souffler.)*
+*(Le contrôleur poinçonne le billet sans un regard et s'assoit en face, comme pour souffler.)*
 
 **Contrôleur** : Pardonnez-moi, vous avez l'air d'un monsieur qui hésite. J'en vois tous les soirs.
 
@@ -308,7 +308,7 @@
 
 **Clément** : Qu'est-ce que c'est ?
 
-*(Il pousse vers lui une petite enveloppe jaunie, cachetée de cire.)*
+*(Morisse pousse vers Clément une petite enveloppe jaunie, cachetée de cire.)*
 
 **Morisse** : N'ouvre pas cela avant d'en avoir besoin. Tu sauras quand.
 
@@ -338,7 +338,7 @@
 
 **Morisse** : Je n'ai pas appris à le faire moi-même. Je ne pouvais pas te l'enseigner.
 
-**Clément** : Au revoir, Maurice.
+**Clément** : Au revoir, Morisse.
 
 **Morisse** : Au revoir, mon garçon. Le verre est brisé, maintenant. On y voit plus clair, et on s'y coupe.
 
@@ -421,11 +421,11 @@
 
 **Inspectrice** : "당사자가 가르니에 씨를 유보 없이 추천했음을 고려하고,
 
-**Clément** : 계속하십시오.
+**Clément** : 본인이 직접 그렇게 적었지요.
 
 **Inspectrice** : 당사자가 스스로 인정하듯 보고하지 않은 우려를 품고 있었음을 고려하며,
 
-**Clément** : 그리고 마지막은요?
+**Clément** : 지금까지 사유가 둘이군요. 마지막은 뭡니까?
 
 **Inspectrice** : 당사자가 핵심 질문에 답하기를 거부했음을 고려하여,
 
@@ -441,7 +441,7 @@
 
 **Inspectrice** : 잘 아시는군요.
 
-**Clément** : 심판이 이미 정해졌을 때는 변론하지 말라고 가르치셨죠.
+**Clément** : 판결이 이미 정해졌을 때는 변론하지 말라고 가르치셨죠.
 
 **Inspectrice** : 정확한 보고서를 쓰는 법도 가르치셨죠. 그 점에 감사드립니다.
 
@@ -591,7 +591,7 @@
 
 **Clément** : 내일은 누가 기다릴지도 모르죠.
 
-*(그는 쳐다보지도 않고 표에 구멍을 낸 뒤, 숨 돌리려는 듯 맞은편에 앉는다.)*
+*(검표원은 쳐다보지도 않고 표에 구멍을 낸 뒤, 숨 돌리려는 듯 맞은편에 앉는다.)*
 
 **Contrôleur** : 실례지만 망설이는 분처럼 보이십니다. 저녁마다 그런 분들을 봅니다.
 
@@ -673,7 +673,7 @@
 
 **Clément** : 이게 뭡니까?
 
-*(그는 누렇게 바랜 작은 봉투를 그에게 밀어 놓는다. 밀랍으로 봉해져 있다.)*
+*(모리스는 누렇게 바랜 작은 봉투를 클레망 쪽으로 밀어 놓는다. 밀랍으로 봉해져 있다.)*
 
 **Morisse** : 필요해지기 전에는 열지 마라. 언제인지는 알게 될 거다.
 
@@ -691,7 +691,7 @@
 
 **Clément** : 그럼 그냥 말씀드리겠습니다. 돌아오겠습니다.
 
-**Morisse** : 좋다. 그리고 거기서는 조심해라. 네 생각보다 널 덜 좋아한다.
+**Morisse** : 좋다. 그리고 거기서는 조심해라. 사람들은 네 생각만큼 널 좋아하지 않는다.
 
 **Clément** : 누가요?
 

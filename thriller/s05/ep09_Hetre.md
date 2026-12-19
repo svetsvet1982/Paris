@@ -136,7 +136,7 @@
 
 **Clément** : Vous logez où, à Bruxelles ?
 
-**Roy** : Près de la Grand-Place, comme toujours. Quelle coïncidence : nous dînerons ensemble ?
+**Roy** : Près de la Grand-Place, comme toujours. Nous pourrions dîner ensemble ce soir ?
 
 **Clément** : Volontiers, si votre agenda vous le permet.
 
@@ -296,7 +296,7 @@
 
 **Roy** : Vous parlez comme un philosophe. Ou comme quelqu'un qui a passé trop de temps aux archives.
 
-**Clément** : Un peu des deux. D'ailleurs, vous êtes-vous déjà senti observé, ici ?
+**Clément** : Les archives m'ont appris que tout laisse des traces. D'ailleurs, vous êtes-vous déjà senti observé, ici ?
 
 **Roy** : Observé ? Par qui ? Les Belges sont trop polis pour cela.
 
@@ -501,7 +501,7 @@
 
 **Clément** : 브뤼셀에서는 어디에 묵으세요?
 
-**Roy** : 늘 그랑플라스 근처예요. 우연이네요. 저녁도 같이 할까요?
+**Roy** : 늘 그랑플라스 근처예요. 오늘 저녁 같이 할까요?
 
 **Clément** : 좋죠, 일정이 허락한다면요.
 
@@ -661,7 +661,7 @@
 
 **Roy** : 철학자처럼 말씀하시네요. 아니면 기록실에 너무 오래 있었거나.
 
-**Clément** : 둘 다일 겁니다. 그건 그렇고, 여기서 감시당한다고 느낀 적 있으세요?
+**Clément** : 기록실에서 배운 게 있다면 모든 건 흔적을 남긴다는 거죠. 그건 그렇고, 여기서 감시당한다고 느낀 적 있으세요?
 
 **Roy** : 감시요? 누구한테요? 벨기에 사람들은 그러기엔 너무 예의 발라요.
 

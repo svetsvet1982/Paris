@@ -66,7 +66,7 @@
 
 **Aubry** : Je crains beaucoup de choses, ce matin. La vue en fait partie.
 
-**Clément** : Je vous écoute, madame la directrice.
+**Clément** : Vous m'avez fait venir sans aucune trace écrite, madame la directrice. Pourquoi ?
 
 **Aubry** : Ceci n'est pas une réunion. Il n'y aura pas de compte rendu.
 
@@ -400,7 +400,7 @@
 
 **Aubry** : 오늘 아침엔 걱정되는 게 많아요. 시야도 그중 하나고요.
 
-**Clément** : 듣겠습니다, 국장님.
+**Clément** : 서면 흔적 하나 없이 저를 부르셨습니다, 국장님. 왜입니까?
 
 **Aubry** : 이건 회의가 아닙니다. 회의록도 없을 거예요.
 

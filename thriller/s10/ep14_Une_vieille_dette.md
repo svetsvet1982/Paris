@@ -30,7 +30,7 @@
 
 **Assistant** : Compris. Vous avez reçu à quatre heures dix un message chiffré de Mombasa.
 
-**Aubry** : Je l'ai lu : « Refus. Porte entrouverte. Je rentre. » Quatre mots, et pourtant ils pèsent.
+**Aubry** : Je l'ai lu : « Refus. Porte entrouverte. Je rentre. » Cinq mots, et pourtant ils pèsent.
 
 **Assistant** : Voulez-vous que je prépare la salle sécurisée ?
 
@@ -184,7 +184,7 @@
 
 **Clément** : Et vous l'avez abandonné.
 
-**Aubry** : Je l'ai utilisé, ce qui revient presque au même. Je lui dois sa vie, et je lui ai pris sa carrière.
+**Aubry** : Je l'ai utilisé, ce qui revient presque au même. Je lui dois la vie de cet homme, et je lui ai pris sa carrière.
 
 **Clément** : Une vieille dette doublée d'une dette récente.
 
@@ -366,7 +366,7 @@
 
 **Assistant** : 알겠습니다. 4시 10분에 몸바사에서 암호화된 메시지가 왔습니다.
 
-**Aubry** : 읽었습니다. "거절. 문은 반쯤 열림. 돌아감." 네 마디인데도 무겁군요.
+**Aubry** : 읽었습니다. "거절. 문은 반쯤 열림. 돌아감." 다섯 단어인데도 무겁군요.
 
 **Assistant** : 보안실을 준비할까요?
 
@@ -520,7 +520,7 @@
 
 **Clément** : 그런데 국장님은 그를 버리셨고요.
 
-**Aubry** : 이용했습니다, 거의 같은 거죠. 그의 목숨을 빚졌는데 그의 경력을 빼앗았어요.
+**Aubry** : 이용했습니다, 거의 같은 거죠. 그 사람의 목숨을 그에게 빚졌는데 그의 경력을 빼앗았어요.
 
 **Clément** : 오래된 빚에 새로운 빚이 얹혔군요.
 

@@ -170,7 +170,7 @@
 
 **Fabre** : Excusez-moi. Je dois répondre. Ne bougez pas. Allô ?
 
-*(Dans l'appareil, une voix d'homme, très polie, qu'on entend à peine.)*
+*(Au bout du fil, une voix d'homme, très polie, qu'on entend à peine.)*
 
 **La voix** : Bonsoir, Irène. Toujours à l'hôpital, chambre quatre cent douze ?
 
@@ -242,7 +242,7 @@
 
 **Clément** : Oui. Elle affirme avoir effacé des lignes de lecture pour un inconnu.
 
-**Aubry** : Alors c'est une coupable. Je dois la faire suspendre.
+**Aubry** : Alors elle est coupable. Je dois la faire suspendre.
 
 **Clément** : Elle est aussi une victime. Si vous la suspendez, vous prévenez le maître chanteur.
 
@@ -306,7 +306,7 @@
 
 **Clément** : Je vous crois. Qui d'autre a la clé de la salle trois ?
 
-**Fabre** : Le gardien, le chef du service, et la direction. Quatre clés en tout.
+**Fabre** : Le gardien, le chef du service, la direction, et moi. Quatre clés en tout.
 
 **Clément** : Donc quelqu'un lit ce que je lis.
 
@@ -481,7 +481,7 @@
 
 **Clément** : 그럼 짐작했나 봅니다. 아니면 어디선가 읽었거나. 죄송합니다.
 
-**Fabre** : 저를 조사하신 건가요? 솔직히 말해 주세요.
+**Fabre** : 저를 미행시키셨나요? 솔직히 말해 주세요.
 
 **Clément** : 네, 일부는요. 적어도 여기서는 진실을 말씀드려야죠.
 
@@ -647,7 +647,7 @@
 
 **Clément** : 믿습니다. 3번 열람실 열쇠는 또 누가 갖고 있죠?
 
-**Fabre** : 경비원, 부서장, 그리고 국장실이요. 모두 네 개예요.
+**Fabre** : 경비원, 부서장, 국장실, 그리고 저요. 모두 네 개예요.
 
 **Clément** : 그럼 누군가가 제가 읽는 걸 읽고 있군요.
 

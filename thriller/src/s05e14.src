@@ -5,7 +5,7 @@
 @skill: 사망 기록 검증
 @daily: 행정 창구
 @level: B1~B2
-@summary: 클레망은 구청 호적 창구에서 Tilleul(다니엘 르벨)의 1998년 사망 기록을 확인한다. 사망증명서의 양식과 의사 서명은 몇 년 뒤에야 존재한 것이고, 그가 죽었다는 날짜 이후에도 그의 서명이 매달 나온다. 같은 문서를 일주일 전 누군가 먼저 열람했다는 사실까지 드러난다.
+@summary: 클레망은 구청 호적 창구에서 Tilleul(다니엘 르벨)의 1998년 사망 기록을 확인한다. 사망증명서의 양식과 의사 서명은 몇 년 뒤에야 존재한 것이고, 그가 죽었다는 날짜 이후에도 그의 서명이 분기마다 나온다. 같은 문서를 일주일 전 누군가 먼저 열람했다는 사실까지 드러난다.
 
 ## 1. Le numéro de la mairie — 파리, 클레망의 사무실, 월요일 아침
 Clément: Bonjour madame, je voudrais des renseignements sur l'état civil. || 안녕하세요, 호적 관련 문의를 하고 싶습니다.
@@ -59,7 +59,7 @@ L'agente: Allez-y. C'est la procédure, il y a toujours trois éléments à conf
 Clément: Lesquels ? || 어떤 건가요?
 L'agente: L'acte lui-même, les pièces annexes, et la mention portée en marge. || 증서 자체, 첨부 서류, 그리고 여백에 적힌 기재 사항이에요.
 Clément: « Revel, Daniel Jean, né à Rouen le douze mars mil neuf cent cinquante-deux. » || "르벨, 다니엘 장, 1952년 3월 12일 루앙 출생."
-L'agente: Décédé à Paris, domicile, trente et un rue de Charenton. Déclarant : un voisin, monsieur Perrin. || 파리 자택 사망, 샤랑통 거리 31번지입니다. 신고인은 이웃 페랭 씨고요.
+L'agente: Décédé à Paris, à son domicile, trente et un rue de Charenton. Déclarant : un voisin, monsieur Perrin. || 파리 자택 사망, 샤랑통 거리 31번지입니다. 신고인은 이웃 페랭 씨고요.
 Clément: Heure du décès : trois heures vingt. Il y a un témoin supplémentaire ? || 사망 시각은 세 시 이십 분이네요. 증인이 한 명 더 있습니까?
 L'agente: Non. Un seul. Cela arrive pour les personnes isolées. || 아니요, 한 명뿐입니다. 혼자 사는 분들에겐 흔한 일이에요.
 Clément: Et la mention en marge ? || 여백 기재 사항은요?
@@ -154,7 +154,7 @@ Clément: Ce que vous ne savez pas, c'est que son certificat a été fabriqué a
 Aubry: Fabriqué ? Prouvez-le. || 만들어졌다고요? 증명해 보세요.
 Clément: Un modèle de formulaire qui n'existait pas, un médecin qui n'était pas inscrit. Voici les pièces. || 존재하지 않던 양식, 등록 전이던 의사입니다. 여기 서류가 있습니다.
 Aubry: Je regarde. Cela ressemble à ce que je craignais. || 보겠어요. 제가 우려하던 모습이군요.
-Clément: Et surtout, quelqu'un continue de signer en son nom, chaque trimestre, jusqu'à il y a trois semaines. || 무엇보다 누군가 그의 이름으로 분기마다 서명을 계속해 왔어요. 삼 주 전까지도요.
+Clément: Et surtout, quelqu'un continue de signer en son nom, chaque trimestre, jusqu'il y a trois semaines. || 무엇보다 누군가 그의 이름으로 분기마다 서명을 계속해 왔어요. 삼 주 전까지도요.
 Aubry: Quelqu'un d'ici ? Dans cette maison ? || 이 조직 안의 누군가요?
 Clément: Un employé de la maison a accès aux bordereaux. Oui, probablement. || 직원이 지급 명세서에 접근할 수 있죠. 네, 아마도요.
 Aubry: Et Morisse, que pense-t-il ? || 모리스는 어떻게 생각합니까?

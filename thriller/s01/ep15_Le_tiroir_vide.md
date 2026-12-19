@@ -218,7 +218,7 @@
 
 **Clément** : Une inspection de trente minutes, c'est long, non ?
 
-**L'agent de la salle** : Pas forcément. Et un inventaire de quarante minutes passe inaperçu.
+**L'agent de la salle** : Pas forcément. En revanche, un inventaire de quarante minutes passe inaperçu.
 
 **Clément** : Un registre ne dit pas qui est coupable. Il dit qui était présent.
 
@@ -508,7 +508,7 @@
 
 **L'agent de la salle** : 모두 네 줄입니다. 세 번째 줄은 이렇습니다. "수요일 19시. 라포르트, 존재 확인."
 
-**Clément** : 바이양 씨가 사망한 날 저녁의 저예요. 마지막 줄은요?
+**Clément** : 바이양 씨가 사망한 날 저녁, 그건 접니다. 마지막 줄은요?
 
 **L'agent de la salle** : 여기 있습니다. 목요일 19시 50분.
 
@@ -562,7 +562,7 @@
 
 **Clément** : 30분짜리 점검이면 긴 편이죠, 아닙니까?
 
-**L'agent de la salle** : 꼭 그렇진 않습니다. 40분짜리 재고 조사는 눈에 띄지 않고요.
+**L'agent de la salle** : 꼭 그렇진 않습니다. 반면 40분짜리 재고 조사는 눈에 띄지 않죠.
 
 **Clément** : 대장은 누가 범인인지 말해 주지 않습니다. 누가 있었는지만 말해 주죠.
 

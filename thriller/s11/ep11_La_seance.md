@@ -302,7 +302,7 @@
 
 **Le président** : Une proposition ? Vous n'êtes pas membre.
 
-**Clément** : Je ne propose pas un vote. Je demande qu'on verse au procès-verbal de cette séance une pièce.
+**Clément** : Je ne propose pas un vote. Je demande qu'on verse une pièce au procès-verbal de cette séance.
 
 **Brisson** : Une pièce ? Quel genre de pièce, mon cher ?
 
@@ -508,11 +508,11 @@
 
 **Marchetti** : 질문했을 때 의장 얼굴 봤어? 해시계 같더라.
 
-**Clément** : 왜 해시계요?
+**Clément** : 왜 해시계야?
 
 **Marchetti** : 움직이진 않는데 그림자를 옮기는 게 보이거든. 설탕 넣을래?
 
-**Clément** : 하나만요, 고마워요. 우유도 가능하면요.
+**Clément** : 하나만, 고마워. 우유도 가능하면.
 
 **Marchetti** : 귀리 우유뿐이야. 여기 사람들은 진보에 항복했거든.
 
@@ -534,7 +534,7 @@
 
 **Marchetti** : 충고 하나. 복도에선 아무 말도 하지 마, 귀 달린 벽이 있으니까.
 
-**Clément** : 벽은 이 집의 전통이군요.
+**Clément** : 벽은 이 집의 전통이지.
 
 ### 장면 7. Dans le couloir — 복도 창가, 오후 5시 25분
 

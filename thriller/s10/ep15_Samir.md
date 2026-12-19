@@ -88,7 +88,7 @@
 
 **Clément** : J'y ai écrit que tu avais été retourné. Je n'avais aucune preuve.
 
-**Samir** : Et ensuite ?
+**Samir** : Tu n'as même pas cherché à vérifier ?
 
 **Clément** : Je n'ai pas essayé de te joindre. J'ai préféré un récit cohérent à un homme réel.
 
@@ -216,7 +216,7 @@
 
 **Samir** : Oui, monsieur. Dans un hall d'hôtel, vous m'aviez demandé l'heure, et je vous avais donné la mauvaise.
 
-**Attaché** : Je m'en souviens. Vous aviez raison, j'avais déjà un rendez-vous.
+**Attaché** : Je m'en souviens. Votre erreur m'a épargné un mauvais rendez-vous.
 
 **Samir** : Voici un carnet daté et un communiqué officiel. Comparez les trois détails.
 
@@ -439,7 +439,7 @@
 
 **Clément** : 거기에 네가 포섭됐다고 썼어. 증거는 하나도 없었어.
 
-**Samir** : 그다음엔?
+**Samir** : 확인조차 안 해 봤어?
 
 **Clément** : 너에게 연락하려 하지 않았어. 실제 사람보다 일관된 이야기를 택했지.
 
@@ -567,7 +567,7 @@
 
 **Samir** : 네, 무관님. 호텔 로비에서 시간을 물으셨고 저는 틀린 시각을 알려 드렸습니다.
 
-**Attaché** : 기억합니다. 당신이 옳았어요, 저는 이미 약속이 있었죠.
+**Attaché** : 기억합니다. 당신의 착오 덕에 나쁜 약속을 피했죠.
 
 **Samir** : 날짜가 적힌 수첩과 공식 성명입니다. 세 가지 세부를 비교해 보십시오.
 

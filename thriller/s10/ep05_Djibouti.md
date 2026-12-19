@@ -238,7 +238,7 @@
 
 **Clément** : Et qui a la responsabilité de l'envoi de cette page ?
 
-**Aden** : Mon collègue du service des douanes, mais il est en congé depuis quinze jours.
+**Aden** : Mon collègue du service des douanes, mais il est en congé depuis une semaine.
 
 **Clément** : Quinze jours : depuis le départ du navire. Quel hasard.
 
@@ -357,7 +357,7 @@
 
 **Moussa** : 제가 아랍어로 말해 볼게요. 값을 더 내릴지도 모릅니다.
 
-**Le chauffeur** : 원하시는 대로요. 지부티는 처음이십니까?
+**Le chauffeur** : 그러실 필요 없어요, 이게 마지막 가격입니다! 원하시는 대로요. 지부티는 처음이십니까?
 
 **Clément** : 저는 처음입니다. 동료는 와 본 적이 있고요.
 
@@ -559,7 +559,7 @@
 
 **Clément** : 그 쪽을 보낼 책임은 누구에게 있습니까?
 
-**Aden** : 세관 부서의 제 동료인데, 십오 일째 휴가 중입니다.
+**Aden** : 세관 부서의 제 동료인데, 일주일째 휴가 중입니다.
 
 **Clément** : 십오 일이라, 배가 떠난 날부터군요. 참 공교롭습니다.
 

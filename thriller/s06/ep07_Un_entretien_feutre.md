@@ -32,7 +32,7 @@
 
 **L'hôtesse** : Oui, il est valable une heure pour le trajet et les correspondances.
 
-**Clément** : Merci. Et pour le retour, je dois m'y prendre combien de temps à l'avance ?
+**Clément** : Merci. Et pour le retour, je dois arriver combien de temps à l'avance ?
 
 **L'hôtesse** : Prévoyez quarante minutes avant le départ de votre train. Les contrôles sont longs.
 
@@ -136,7 +136,7 @@
 
 **Clément** : Quelque chose, c'est-à-dire ?
 
-**Bastide** : Un homme venait. Je ne saurais pas dire son nom.
+**Bastide** : Un homme venait. Je ne saurais vous dire son nom.
 
 **Clément** : Un homme que vous aviez déjà vu ?
 
@@ -182,7 +182,7 @@
 
 **Bastide** : Et « une personne de confiance » ?
 
-**Clément** : Cela veut dire : quelqu'un qui est encore en poste, ou ne devrait pas être nommé.
+**Clément** : Cela veut dire : quelqu'un qui est encore en poste, ou qui ne devrait pas être nommé.
 
 **Bastide** : Vous devriez écrire un dictionnaire.
 
@@ -353,7 +353,7 @@
 
 **L'hôtesse** : 네, 한 시간 동안 이동과 환승에 유효해요.
 
-**Clément** : 감사합니다. 돌아올 때는 얼마나 일찍 서둘러야 합니까?
+**Clément** : 감사합니다. 돌아올 때는 얼마나 일찍 도착해야 합니까?
 
 **L'hôtesse** : 열차 출발 40분 전에는 도착하세요. 검표가 오래 걸려요.
 

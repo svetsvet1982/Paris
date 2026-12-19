@@ -92,7 +92,7 @@
 
 **Clément** : J'ai regardé. Je n'ai vu personne de suspect.
 
-**Nadia** : Et vous, vous avez eu un bon voyage ? Vous êtes revenu de voyage, non ?
+**Nadia** : Et vous ? Vous rentrez d'un voyage, non ?
 
 **Clément** : Comment savez-vous que j'étais en voyage ?
 
@@ -410,7 +410,7 @@
 
 **Clément** : 살펴봤습니다. 수상한 사람은 못 봤어요.
 
-**Nadia** : 그쪽은 여행 잘 다녀오셨어요? 여행에서 돌아오셨죠?
+**Nadia** : 그쪽은요? 여행에서 막 돌아오신 거죠?
 
 **Clément** : 제가 여행 중이었던 걸 어떻게 아세요?
 

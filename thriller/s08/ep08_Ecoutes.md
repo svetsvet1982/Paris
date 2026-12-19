@@ -114,7 +114,7 @@
 
 **Awa** : C'est un pêcheur qui attend la marée. Les vrais suiveurs ne regardent pas l'heure.
 
-**Clément** : Qu'ils regardent quoi, alors ?
+**Clément** : Que regardent-ils, alors ?
 
 **Awa** : Vous. Toujours vous, jamais le paysage. Un suiveur ne profite jamais de la vue.
 
@@ -226,9 +226,9 @@
 
 **Clément** : Alors ? Vous avez trouvé un micro dans le téléphone ?
 
-**Dembélé** : Rien dans l'appareil. Mais la ligne sort de la chambre avec un doublon, au sous-sol.
+**Dembélé** : Rien dans l'appareil. Mais la ligne sort de la chambre avec une dérivation, au sous-sol.
 
-**Clément** : Un doublon ? Expliquez-moi comme à un client de l'hôtel.
+**Clément** : Une dérivation ? Expliquez-moi comme à un client de l'hôtel.
 
 **Dembélé** : Le fil du standard est dédoublé, avec un petit boîtier gris, sans étiquette.
 
@@ -330,7 +330,7 @@
 | 14 | Tu me caches quelque chose | B2 | 뭔가 숨기고 있네 | 장면 6 |
 | 15 | sans prévenir | B2 | 예고 없이 | 장면 7 |
 | 16 | un murmure de couloir | C1 | 복도의 속삭임 (소문) | 장면 7 |
-| 17 | un doublon | C1 | 이중 배선·중복 | 장면 8 |
+| 17 | une dérivation | B2 | (회선의) 분기선 | 장면 8 |
 | 18 | remettre comme on a trouvé | B2 | 찾은 대로 원위치하다 | 장면 8 |
 | 19 | Ceux qui écoutent ne savent pas se faire inviter | C1 | 엿듣는 이는 초대받을 줄 모른다 | 장면 9 |
 | 20 | l'encre raconte moins que la rature | C1 | 잉크보다 지운 자국이 더 많은 것을 말한다 | 장면 9 |
@@ -496,7 +496,7 @@
 
 **Hélène** : 들을게. 하지만 짧게, 회의 중이야.
 
-**Clément** : 야오 영감이 리브르빌의 공증인을 추천했어. 에캉 변호사라는 사람.
+**Clément** : 야오 영감이 리브르빌의 공증인을 추천했어. 에캉 공증인라는 사람.
 
 **Hélène** : 에캉? 그 이름은 처음 들어. 왜 추천했대?
 
@@ -514,13 +514,13 @@
 
 **Clément** : 저녁 시간만 숨기는 거야. 곧 보자.
 
-*(그가 수화기를 내려놓는다. 에캉 변호사는 존재하지 않는다. 이 이름이 돌아오면 어디로 새는지 알게 될 것이다.)*
+*(그가 수화기를 내려놓는다. 에캉 공증인는 존재하지 않는다. 이 이름이 돌아오면 어디로 새는지 알게 될 것이다.)*
 
 ### 장면 7. Le déjeuner chez le chef de cabinet — 식당 테라스, 이튿날 점심
 
 **Le chef de cabinet** : 라포르트 씨, 뜻밖이군요! 예고 없이 점심 드시러 오셨습니까?
 
-**Clément** : 근처를 지나던 길입니다. 여기가 당신의 단골집인 줄은 몰랐네요.
+**Clément** : 근처를 지나던 길입니다. 여기가 비서실장님 단골집인 줄은 몰랐네요.
 
 **Le chef de cabinet** : 여기서는 결국 서로 마주칩니다. 앉으시죠.
 
@@ -530,9 +530,9 @@
 
 **Clément** : 리브르빌이요? 나흘 전에 떠났는데요.
 
-**Le chef de cabinet** : 하지만 곧 공증인을 만나러 돌아가신다죠. 에캉 변호사였나요?
+**Le chef de cabinet** : 하지만 곧 공증인을 만나러 돌아가신다죠. 에캉 공증인였나요?
 
-**Clément** : 누가 에캉 변호사 이야기를 했습니까?
+**Clément** : 누가 에캉 공증인 이야기를 했습니까?
 
 **Le chef de cabinet** : 아무도요. 소문, 복도의 속삭임입니다. 사람들이 당신의 동선에 관심을 갖죠.
 
@@ -542,7 +542,7 @@
 
 **Clément** : 걱정하지 않습니다. 그저 적어 둘 뿐입니다.
 
-**Le chef de cabinet** : 에캉 변호사가 요즘 아주 바쁘다는 것도 적어 두시죠.
+**Le chef de cabinet** : 에캉 공증인가 요즘 아주 바쁘다는 것도 적어 두시죠.
 
 **Clément** : 적어 두겠습니다. 존재하지 않는 사람에 대한 첫 증언이 되겠군요.
 
@@ -552,9 +552,9 @@
 
 **Clément** : 그래서요? 전화기에서 마이크를 찾았습니까?
 
-**Dembélé** : 기기에는 없습니다. 하지만 회선이 지하에서 복선으로 갈라져 나갑니다.
+**Dembélé** : 기기에는 없습니다. 하지만 회선이 지하에서 분기선으로 갈라져 나갑니다.
 
-**Clément** : 복선이요? 호텔 손님에게 설명하듯 말해 주세요.
+**Clément** : 분기선이요? 호텔 손님에게 설명하듯 말해 주세요.
 
 **Dembélé** : 교환대 선이 둘로 나뉘고, 라벨 없는 작은 회색 상자가 달려 있습니다.
 

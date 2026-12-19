@@ -182,9 +182,9 @@
 
 **Delmas** : Il y a vingt ans, un cabinet de la rue Saint-Honoré m'a demandé un faux avis de décès. J'ai refusé.
 
-**Clément** : Et ensuite ?
+**Clément** : Vous l'avez payé cher, ce refus ?
 
-**Delmas** : Ensuite, j'ai perdu un client, gagné de l'insomnie, et appris que le refus coûte plus cher qu'on ne l'imagine.
+**Delmas** : Oui. J'ai perdu un client, gagné de l'insomnie, et appris que le refus coûte plus cher qu'on ne l'imagine.
 
 **Clément** : Je m'en souviendrai. Que dois-je savoir avant de revenir ?
 
@@ -320,7 +320,7 @@
 |---|---|---|---|---|
 | 1 | prier de bien vouloir | C1 | ~해 주시기를 정중히 청하다 (격식 문어) | 장면 2 |
 | 2 | tracer à la plume | B2 | 펜으로 (정성 들여) 쓰다 | 장면 2 |
-| 3 | papier vergé / filigrane | C1 | 격자무늬 종이 / 워터마크 | 장면 2 |
+| 3 | papier vergé / filigrane | C1 | 줄무늬 결 종이 / 워터마크 | 장면 2 |
 | 4 | ce qu'on suppose connu | C1 | 이미 안다고 여겨지는 것 (전제의 화법) | 장면 2 |
 | 5 | l'hypothèse la plus confortable, donc la plus suspecte | C1 | 가장 편한 가설이라 가장 의심스럽다 | 장면 3 |
 | 6 | à défaut | C1 | 그것이 안 되면, 부재 시 | 장면 1 |
@@ -382,7 +382,7 @@
 
 **Perrin** : 열어 보실 건가요, 아니면 정오까지 바라만 보실 건가요?
 
-**Clément** : 잠깐만요. 먼저 종이를 보죠. 두껍고 격자무늬가 있고, 처음 보는 워터마크가 있습니다.
+**Clément** : 잠깐만요. 먼저 종이를 보죠. 두껍고 가는 줄무늬 결이 있고, 처음 보는 워터마크가 있습니다.
 
 **Perrin** : 골동품상처럼 말씀하시네요.
 
@@ -510,7 +510,7 @@
 
 **Delmas** : 이십 년 전, 생토노레 거리의 사무소가 가짜 부고장을 의뢰했습니다. 거절했죠.
 
-**Clément** : 그다음은요?
+**Clément** : 그 거절의 대가가 컸습니까?
 
 **Delmas** : 그 뒤로 고객 하나를 잃었고, 불면을 얻었고, 거절이 상상보다 비싸다는 걸 배웠습니다.
 

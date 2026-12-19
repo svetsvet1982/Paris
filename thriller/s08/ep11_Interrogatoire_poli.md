@@ -148,11 +148,11 @@
 
 *(Un plat de riz au poulet fume sur une table basse. Trois assiettes, une seule carafe d'eau.)*
 
-**Sidibé** : Servez-vous. C'est le riz gras de ma mère. Elle m'en envoie tous les mardis.
+**Sidibé** : Servez-vous. C'est le riz gras de ma mère. Elle m'en envoie tous les mercredis.
 
 **Clément** : Aujourd'hui, c'est mardi ?
 
-**Sidibé** : Vous voyez, on perd vite la notion des jours. Je vous la rends gratuitement.
+**Sidibé** : Mercredi. Vous voyez, on perd vite la notion des jours. Je vous la rends gratuitement.
 
 **Clément** : Merci. Cela sent merveilleusement bon.
 
@@ -314,7 +314,7 @@
 
 **Clément** : Merci. C'est un message utile.
 
-**Perrin** : Il ne veut rien dire pour moi. L'en-tête indique seulement une émission à cinq heures ce matin.
+**Perrin** : Il ne veut rien dire pour moi. L'en-tête indique seulement une émission à cinq heures hier matin.
 
 **Clément** : Il veut dire que quelqu'un à Paris a fini par se rappeler mon existence.
 
@@ -493,11 +493,11 @@
 
 *(낮은 탁자 위에 닭고기 쌀밥이 김을 올린다. 접시 셋에 물병은 하나.)*
 
-**Sidibé** : 드십시오. 우리 어머니의 리 그라입니다. 매주 화요일마다 보내 주시지요.
+**Sidibé** : 드십시오. 우리 어머니의 리 그라입니다. 매주 수요일마다 보내 주시지요.
 
 **Clément** : 오늘이 화요일입니까?
 
-**Sidibé** : 보십시오, 날짜 감각은 금세 잃지요. 공짜로 돌려 드립니다.
+**Sidibé** : 수요일입니다. 보십시오, 날짜 감각은 금세 잃지요. 공짜로 돌려 드립니다.
 
 **Clément** : 감사합니다. 냄새가 정말 좋군요.
 
@@ -659,7 +659,7 @@
 
 **Clément** : 감사합니다. 유용한 메시지군요.
 
-**Perrin** : 제게는 아무 뜻도 아닌데요. 머리글에는 오늘 아침 다섯 시 발신이라고만 적혀 있어요.
+**Perrin** : 제게는 아무 뜻도 아닌데요. 머리글에는 어제 아침 다섯 시 발신이라고만 적혀 있어요.
 
 **Clément** : 파리의 누군가가 마침내 제 존재를 기억해 냈다는 뜻입니다.
 

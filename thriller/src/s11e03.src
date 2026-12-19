@@ -17,7 +17,7 @@ Clément: À l'écart me convient très bien. Une table assez grande, je suppose
 La réceptionniste: Un bureau d'acajou, tout à fait confortable pour travailler. Vous payez par carte ? || 마호가니 책상이라 일하기에 아주 편안하세요. 카드로 결제하시나요?
 Clément: Oui, en fin de séjour. Pourriez-vous faire monter du papier et un jeu de crayons ? || 네, 체류 마지막에요. 종이랑 연필 한 세트를 올려 보내 주실 수 있나요?
 La réceptionniste: Du papier à lettres de l'hôtel, ou du papier ordinaire ? || 호텔 편지지로 드릴까요, 일반 용지로 드릴까요?
-Clément: Du papier ordinaire. Des fiches, si vous en avez, ou des cartes de visite vierges. || 일반 용지로요. 있으면 카드 형태, 아니면 빈 명함 같은 것도요.
+Clément: Du papier ordinaire. Des fiches, si vous en avez, ou des cartes de visite vierges. || 일반 용지로요. 있으면 색인 카드, 아니면 빈 명함도요.
 La réceptionniste: Je dois avouer que c'est la première fois qu'on me demande cela. || 솔직히 그런 부탁은 처음 받아 봅니다.
 Clément: Je prépare une conférence, et j'ai la mémoire des mots, pas celle des noms. || 강연을 준비 중인데, 저는 낱말은 잘 외우고 이름은 못 외워서요.
 La réceptionniste: Je vous fais porter cela avec votre valise. Bon séjour, monsieur Laporte. || 가방과 함께 올려 드리겠습니다. 즐거운 체류 되세요, 라포르트 씨.
@@ -122,7 +122,7 @@ Clément: Au contraire, entrez. Mais je vous demanderai de ne pas déplacer les 
 La femme de chambre: Ne vous en faites pas, j'ai l'habitude. Les gens laissent des choses bizarres, vous savez. || 걱정 마세요, 익숙해요. 사람들이 이상한 걸 많이 놓고 가거든요.
 Clément: Par exemple ? || 예를 들면요?
 La femme de chambre: Des dents de lait, des lettres d'amour déchirées, un jour même un dentier dans un verre. || 젖니, 찢어진 연애편지, 한번은 컵 속에 틀니까지요.
-Clément: Je tâcherai de ne pas vous gâter la journée. Vous restez longtemps dans cet hôtel ? || 오늘 하루를 망치지 않도록 하겠습니다. 이 호텔에서 오래 일하셨나요?
+Clément: Je tâcherai de ne pas vous gâter la journée. Vous travaillez ici depuis longtemps ? || 오늘 하루를 망치지 않도록 하겠습니다. 이 호텔에서 오래 일하셨나요?
 La femme de chambre: Vingt-deux ans, monsieur. J'ai vu passer des ministres, des chanteurs et des gens qui ne sont jamais repartis. || 22년째예요, 손님. 장관들, 가수들, 그리고 끝내 떠나지 않은 사람들을 봤죠.
 Clément: Des gens qui ne sont jamais repartis ? || 끝내 떠나지 않은 사람들이요?
 La femme de chambre: Enfin, je veux dire qu'ils restent dans la mémoire. Je n'ai pas dit autre chose. || 그러니까 기억 속에 남는다는 말이에요. 다른 뜻은 없었어요.
@@ -143,7 +143,7 @@ Clément: Sans glace. Et une carafe d'eau, pour le choc. || 얼음은 빼고요.
 Le barman: Le choc de quoi, si je peux me permettre ? || 무슨 충격인지 여쭤도 될까요?
 Clément: Le choc de lire son nom écrit de la main de quelqu'un qu'on croyait connaître. || 안다고 믿었던 사람 손으로 쓴 자기 이름을 읽는 충격이죠.
 Le barman: Voilà, monsieur. Si vous voulez parler, je suis le meilleur confident de la maison. || 여기 있습니다, 손님. 이야기하고 싶으시면 제가 이 호텔 최고의 고해 상대입니다.
-Clément: Je vous remercie. Mais parler, c'est précisément ce que je ne peux pas faire ce soir. || 감사합니다. 하지만 오늘 밤은 말하는 것만큼은 할 수 없는 일입니다.
+Clément: Je vous remercie. Mais parler, c'est précisément ce que je ne peux pas faire ce soir. || 감사합니다. 하지만 오늘 밤 제가 절대 할 수 없는 일이 바로 말하는 겁니다.
 Le barman: Alors je ferai ce que je sais faire le mieux : me taire en vous servant. || 그럼 제가 제일 잘하는 걸 하죠. 입 다물고 서빙하는 것요.
 
 ## 10. La carte de H. — 호텔 바, 밤 9시 반

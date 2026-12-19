@@ -30,7 +30,7 @@
 
 **Le gardien** : Le sous-sol n'a pas de téléphone. Si vous avez un problème, vous appuyez sur le bouton rouge.
 
-**Morisse** : Je connais le bouton rouge. Il fonctionne depuis mil neuf cent quatre-vingt-dix.
+**Morisse** : Je connais le bouton rouge. Il est là depuis mil neuf cent quatre-vingt-dix.
 
 **Le gardien** : Il ne fonctionne plus, monsieur. On l'a gardé pour le décor.
 
@@ -218,7 +218,7 @@
 
 **Clément** : Vous voulez que j'arrête de poser des questions ?
 
-**Morisse** : Non. Pose-les. Mais accepte que je n'y réponde pas tous.
+**Morisse** : Non. Pose-les. Mais accepte que je ne réponde pas à toutes.
 
 **Clément** : Vous protégez quelqu'un ?
 
@@ -298,7 +298,7 @@
 
 **Hélène** : Presque tout le monde. Pascal Orme-Durand, Camille Roy, quelques autres.
 
-**Clément** : Les cinq noms sont presque tous dans la même salle. Voilà qui m'intéresse.
+**Clément** : Les cinq noms de ma liste, presque tous dans la même salle. Voilà qui m'intéresse.
 
 **Hélène** : Cinq noms ? De quoi parles-tu ?
 
@@ -306,7 +306,7 @@
 
 **Hélène** : Tu as une drôle de voix. Tu as passé la journée dans un sous-sol ?
 
-**Clément** : Trois étages sous terre. Je sors à peine. J'ai froid et faim.
+**Clément** : Trois étages sous terre. Je viens à peine d'en sortir. J'ai froid et faim.
 
 **Hélène** : Alors viens samedi. Il y aura du vin et de la chaleur humaine.
 
@@ -363,7 +363,7 @@
 
 **Le gardien** : 지하에는 전화가 없어요. 문제가 생기면 빨간 버튼을 누르세요.
 
-**Morisse** : 빨간 버튼 알죠. 1990년부터 작동했을 겁니다.
+**Morisse** : 빨간 버튼 알죠. 1990년부터 있었으니까요.
 
 **Le gardien** : 지금은 안 됩니다. 장식으로 남겨 뒀어요.
 

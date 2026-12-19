@@ -46,7 +46,7 @@
 
 **Garnier** : Premier point : les bulletins de nuit. Rien de notable, hormis une grève à Abidjan.
 
-**Aubry** : Bien. Deuxième point ?
+**Aubry** : Bien. Et la Cour, que réclame-t-elle cette semaine ?
 
 **Garnier** : Les demandes de communication de la Cour. Trois dossiers à instruire avant vendredi.
 
@@ -114,7 +114,7 @@
 
 **Aubry** : C'est la première règle de la maison, Laporte.
 
-**Clément** : Et la seconde ?
+**Clément** : Je m'en doutais. Y en a-t-il une autre que je risque d'enfreindre par ignorance ?
 
 **Aubry** : Ce que l'on trouve, on le garde pour soi tant que l'on ne l'a pas compris.
 
@@ -302,7 +302,7 @@
 
 **Clément** : Le contrat dont je vous parle ne comporte aucune lettre de mission. Une telle commission, ça ne tient pas debout. Qu'en pensez-vous ?
 
-**Morisse** : Oui. Que celui qui a payé n'a jamais voulu écrire pourquoi.
+**Morisse** : Que celui qui a payé n'a jamais voulu écrire pourquoi.
 
 **Clément** : Et celui qui a touché ?
 
@@ -358,7 +358,7 @@
 
 **Clément** : 맞는 말씀이에요. 한 주 잘 보내세요.
 
-**La boulangère** : 선생님도요. 너무 무리하지 마시고요!
+**La boulangère** : 손님도요. 너무 무리하지 마시고요!
 
 ### 장면 2. Le point du matin — 회의실, 8시 30분
 
@@ -368,7 +368,7 @@
 
 **Garnier** : 첫째 안건, 야간 보고입니다. 아비장의 파업 말고는 특이 사항이 없습니다.
 
-**Aubry** : 좋습니다. 두 번째는요?
+**Aubry** : 좋습니다. 감사원은 이번 주에 무엇을 요구했습니까?
 
 **Garnier** : 감사원의 자료 제출 요구입니다. 금요일 전에 처리할 서류철이 세 건입니다.
 
@@ -436,7 +436,7 @@
 
 **Aubry** : 그게 이 집의 첫 번째 규칙입니다, 라포르트.
 
-**Clément** : 두 번째는요?
+**Clément** : 그럴 것 같았습니다. 제가 모르고 어길 만한 다른 규칙도 있습니까?
 
 **Aubry** : 찾은 것은 이해하기 전까지 혼자 간직한다는 겁니다.
 
@@ -624,7 +624,7 @@
 
 **Clément** : 제가 말한 계약에는 업무 위임서가 전혀 없어요. 그런 수수료는 말이 안 되죠. 어떻게 보세요?
 
-**Morisse** : 있지. 돈을 낸 사람이 왜 냈는지 끝내 쓰고 싶어 하지 않았다는 것.
+**Morisse** : 돈을 낸 사람이 왜 냈는지 끝내 쓰고 싶어 하지 않았다는 거지.
 
 **Clément** : 그럼 돈을 받은 사람은요?
 

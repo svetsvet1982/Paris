@@ -8,7 +8,7 @@
 | 난이도 | B2 중심 |
 | 분량 | 대사 141턴 · 장면 10개 · 핵심 표현 21개 |
 
-> 클레망은 중개료가 흘러든 브뤼셀의 회사를 찾아간다. 주소에 있는 것은 이름이 붙은 우편함 열 몇 개뿐이다. 그는 이웃 가게와 등기소, 사무실 대행업체를 차례로 돌며 "실체가 있는 중개자"의 기준을 확인하고, 이 주소가 S5에서 연락관 Roy의 빈 시간대에 방문한 곳과 같다는 사실을 수첩에서 발견한다.
+> 클레망은 중개료가 흘러든 브뤼셀의 회사를 찾아간다. 주소에 있는 것은 이름이 붙은 우편함 스무 개 남짓뿐이다. 그는 이웃 가게와 등기소, 사무실 대행업체를 차례로 돌며 "실체가 있는 중개자"의 기준을 확인하고, 이 주소가 S5에서 연락관 Roy의 빈 시간대에 방문한 곳과 같다는 사실을 수첩에서 발견한다.
 
 ---
 
@@ -66,9 +66,9 @@
 
 **Clément** : Justement. C'est la première question : quelqu'un est-il là, oui ou non ?
 
-**Aubry** : Et la deuxième ?
+**Aubry** : Et si la réponse est non ?
 
-**Clément** : Qui a décidé de payer une commission à quelqu'un qui n'y est pas.
+**Clément** : Alors la deuxième question se pose : qui a décidé de payer une commission à quelqu'un qui n'y est pas ?
 
 **Aubry** : Voilà une question pour un déjeuner, pas pour un téléphone. Rappelez-moi.
 
@@ -244,9 +244,9 @@
 
 **Clément** : Deuxième critère : une activité vérifiable. Des clients, des factures, des litiges.
 
-**Le barman** : Les litiges, ça, on en a tous. Et le troisième ?
+**Le barman** : Les litiges, ça, on en a tous. Et une société sans passé, ça vous gêne ?
 
-**Clément** : Une histoire. Qui a fondé la société, pourquoi, avec quel argent ?
+**Clément** : Beaucoup. Troisième critère : une histoire. Qui a fondé la société, pourquoi, avec quel argent ?
 
 **Le barman** : Vous parlez d'une société, ou d'un mariage ?
 
@@ -256,7 +256,7 @@
 
 **Clément** : Elle échoue aux deux premiers. Pour le troisième, c'est un trou noir, un gérant sans nom propre.
 
-**Le barman** : Et le quatrième ?
+**Le barman** : Et côté prix, ça donne quoi ?
 
 **Clément** : Trois pour cent du contrat, alors que la norme est d'un pour cent. Un vrai intermédiaire sert à quelque chose.
 
@@ -410,9 +410,9 @@
 
 **Clément** : 바로 그 점입니다. 첫 번째 질문이 "거기에 누가 있는가, 없는가"니까요.
 
-**Aubry** : 두 번째는요?
+**Aubry** : 그 답이 "없다"라면요?
 
-**Clément** : 거기 없는 사람에게 수수료를 주기로 누가 결정했는가입니다.
+**Clément** : 그럼 두 번째 질문이 생깁니다. 거기 없는 사람에게 수수료를 주기로 누가 결정했는가.
 
 **Aubry** : 전화가 아니라 점심 식사에 어울리는 질문이군요. 다시 연락 주세요.
 
@@ -588,7 +588,7 @@
 
 **Clément** : 둘째 기준은 확인 가능한 활동입니다. 고객, 청구서, 분쟁.
 
-**Le barman** : 분쟁이야 다들 있죠. 셋째는요?
+**Le barman** : 분쟁이야 다들 있죠. 그럼 내력이 없는 회사는 문제가 됩니까?
 
 **Clément** : 이력입니다. 누가, 왜, 어떤 돈으로 회사를 세웠는가.
 
@@ -600,7 +600,7 @@
 
 **Clément** : 첫 두 개에서 떨어집니다. 셋째는 블랙홀이에요, 개인 이름 없는 대표요.
 
-**Le barman** : 넷째는요?
+**Le barman** : 가격 쪽은 어떻습니까?
 
 **Clément** : 계약액의 3퍼센트인데 표준은 1퍼센트입니다. 진짜 중개인은 쓸모가 있죠.
 

@@ -324,7 +324,7 @@
 
 **Garnier** : Quelqu'un sait déjà ce que tu regardes. N'y va pas seul.
 
-**Clément** : Je n'irai pas seul. Préviens la directrice avant ce soir.
+**Clément** : Je n'irai pas seul. Préviens la directrice avant demain matin.
 
 **Garnier** : Tu voulais que personne ne le sache, non ?
 
@@ -673,7 +673,7 @@
 
 **Garnier** : 누군가 이미 네가 뭘 보는지 아는군. 혼자 가지 마.
 
-**Clément** : 혼자 안 갈 거야. 오늘 밤 안에 국장님께 알려 줘.
+**Clément** : 혼자 안 갈 거야. 내일 아침 전에 국장님께 알려 줘.
 
 **Garnier** : 아무도 몰라야 한다고 하지 않았어?
 

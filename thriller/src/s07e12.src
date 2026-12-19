@@ -7,7 +7,7 @@
 @level: B2
 @summary: 23일 밤 클레망은 카옌에서 가짜 정보가 현실이 되는지 지켜본다. 새벽 1시, 정확히 그 부두에 어선이 들어오고 누군가 그 화물을 기다리고 있었다. 클레망은 정보가 거쳐 간 사람들을 하나씩 지워 가며 누설 경로를 좁히고, 그 경로의 한가운데에 사미르가 서 있음을 확인한다.
 
-## 1. L'enregistrement — 호텔 로비, 22일 저녁
+## 1. L'enregistrement — 호텔 로비, 23일 저녁
 Réceptionniste: Bonsoir, monsieur. Bienvenue à l'hôtel. Vous avez réservé ? || 안녕하세요, 손님. 호텔에 오신 걸 환영합니다. 예약하셨습니까?
 Clément: Oui, au nom de Laporte. Une chambre simple, pour trois nuits. || 네, 라포르트 이름으로 1인실 3박입니다.
 Réceptionniste: Je vérifie. Oui, chambre deux cent douze, sur la cour. || 확인하겠습니다. 네, 212호, 안뜰 쪽입니다.
@@ -20,8 +20,8 @@ Réceptionniste: Bien sûr. Je note la demande. Voici votre clé. || 물론입�
 Clément: Y a-t-il un restaurant ouvert tard dans le quartier ? || 이 동네에 늦게까지 여는 식당이 있습니까?
 Réceptionniste: Au coin de la rue, jusqu'à minuit. La cuisine est créole. || 길모퉁이에 있고 자정까지 합니다. 크레올 요리입니다.
 Clément: Merci. Je ressortirai tout à l'heure. || 고맙습니다. 이따 다시 나가겠습니다.
-Réceptionniste: Votre ascenseur est à droite, monsieur. Bonne soirée. || 엘리베이터는 오른쪽입니다, 손님. 좋은 저녁 보내세요.
-Clément: Bonne soirée à vous. || 안녕히 계십시오.
+Réceptionniste: L'ascenseur est à votre droite, monsieur. Bonne soirée. || 엘리베이터는 오른쪽입니다, 손님. 좋은 저녁 보내세요.
+Clément: Bonne soirée à vous. || 좋은 저녁 되세요.
 Réceptionniste: Ah, monsieur ! Un capitaine a appelé : il vous rappellera à onze heures. || 아, 손님! 대위라는 분이 전화하셨습니다. 11시에 다시 걸겠다고 하셨어요.
 
 ## 2. Le dispositif — 호텔 방, 밤 11시
@@ -55,7 +55,7 @@ Capitaine: Peut-être un gardien. Ou quelqu'un qui attend. || 경비일 수도 �
 Clément: Surveillez cette lumière, et rien d'autre. || 그 불빛만 감시하세요, 다른 건 말고.
 Capitaine: Elle s'est éteinte, puis rallumée, et elle clignote. Un signal ? || 꺼졌다가 다시 켜지고, 깜빡입니다. 신호일까요?
 Clément: Combien de clignotements ? Notez-les. || 몇 번 깜빡입니까? 기록해 두세요.
-Capitaine: Trois. Puis une longue pause. || 세 번입니다. 그다음에 긴 휴지가 있습니다.
+Capitaine: Trois. Puis une longue pause. || 세 번입니다. 그다음에 긴 멈춤이 있습니다.
 Clément: C'est une reconnaissance. Quelqu'un attend une réponse. || 확인 신호입니다. 누군가 응답을 기다립니다.
 Capitaine: Il est une heure moins cinq. || 1시 5분 전입니다.
 Clément: Alors silence radio, sauf pour ce qui bouge. || 그럼 움직이는 것 말고는 무전 침묵입니다.
@@ -69,7 +69,7 @@ Capitaine: Une heure, pile. Il accoste au quai numéro trois. || 정각 1시입�
 Clément: Une heure, pile. Ce n'est pas deux heures. || 정각 1시. 2시가 아니군요.
 Capitaine: Non, monsieur. Une heure. Je le répète, une heure. || 아닙니다, 선생님. 1시입니다. 거듭 말씀드립니다, 1시.
 Clément: Je l'ai entendu. Continuez à décrire. || 들었습니다. 계속 설명하세요.
-Capitaine: Deux hommes descendent sur le quai. Ils portent des lampes frontales. || 두 사람이 부두로 내립니다. 이마 등을 쓰고 있습니다.
+Capitaine: Deux hommes descendent sur le quai. Ils portent des lampes frontales. || 두 사람이 부두로 내립니다. 헤드랜턴을 쓰고 있습니다.
 Clément: Et du côté du hangar ? || 창고 쪽은요?
 Capitaine: Un camion démarre, sans phares, il s'approche. || 트럭이 시동을 걸고 전조등 없이 접근합니다.
 Clément: Quelqu'un était donc là pour recevoir quelque chose. || 그러니까 누군가 뭔가를 받으려고 거기 있었군요.
@@ -114,7 +114,7 @@ Serveur: Je vous en prie, monsieur. Bon appétit. || 별말씀을요, 손님. �
 
 ## 7. La visite de Roux — 호텔 로비, 아침 9시
 Roux: Monsieur Laporte ! Quelle agréable surprise de vous trouver ici. || 라포르트 씨! 여기서 뵙다니 반가운 놀라움입니다.
-Clément: Monsieur Roux. Je ne vous attendais pas si tôt. || 루 씨. 이렇게 일찍 오실 줄은 몰랐습니다.
+Clément: Monsieur Roux. Quelle coïncidence, à cette heure-ci. || 루 씨. 이 시간에 우연이군요.
 Roux: J'avais à passer dans le quartier. L'hôtel est sur mon chemin. || 이 동네에 볼일이 있었습니다. 호텔이 가는 길에 있더군요.
 Clément: Vous prenez un café avec moi ? || 저와 커피 한 잔 하시겠습니까?
 Roux: Volontiers. Une nuit agitée, au port, vous avez entendu ? || 기꺼이요. 항구에서 밤사이 소란이 있었는데, 들으셨습니까?
@@ -155,7 +155,7 @@ Clément: Une heure. Le mot a voyagé sans une erreur. || 1시입니다. 그 말
 Aubry: Donc l'information a bien quitté Samir. || 그러니까 정보는 사미르에게서 확실히 나갔군요.
 Clément: Elle est sortie de ses mains, du moins. Pas forcément de son plein gré. || 적어도 그의 손에서는 나갔습니다. 반드시 본인 뜻이었다고 할 수는 없지만요.
 Aubry: Soyez précis, Clément. Qu'affirmez-vous ? || 정확히 하세요, 클레망. 무엇을 단언합니까?
-Clément: Que le canal est compromis. Rien de plus, pour l'instant. || 통로가 오염됐다는 것입니다. 지금은 그 이상은 없습니다.
+Clément: Que le canal est compromis. Rien de plus, pour l'instant. || 통로가 뚫렸다는 것입니다. 지금은 그 이상은 없습니다.
 Aubry: Rien d'autre à signaler ? || 그 밖에 보고할 건 없습니까?
 Clément: Roux, de la douane, est passé à l'hôtel ce matin. Il en savait plus que la police portuaire. || 세관의 루가 오늘 아침 호텔에 들렀습니다. 항만경찰보다 더 많이 알고 있더군요.
 Aubry: Ce n'est pas un crime d'être bien informé. || 정보에 밝은 것은 범죄가 아니죠.
@@ -172,7 +172,7 @@ une fuite accidentelle | B2 | 우연한 누설 | 장면 5
 après coup | B2 | 사후에, 뒤늦게 | 장면 8
 raye | B2 | 지우다, 제외하다 (rayer) | 장면 8
 départager | C1 | 우열·진위를 가리다, 구분하다 | 장면 8
-le canal est compromis | B2 | 오염된 통로 | 장면 9
+le canal est compromis | B2 | 통로가 뚫리다(보안이 침해되다) | 장면 9
 dormi comme une pierre | B2 | 돌처럼 깊이 자다 | 장면 7
 sur mon chemin | B1 | 가는 길에 있는 | 장면 7
 Je vous en prie | A2 | 별말씀을요 | 장면 6

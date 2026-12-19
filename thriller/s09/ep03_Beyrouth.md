@@ -52,7 +52,7 @@
 
 **Clément** : Je vais à l'hôtel Cèdre-et-Mer, sur la Corniche. Vous connaissez ?
 
-**Le chauffeur** : Bien sûr, tout le monde connaît. Quinze dollars, ou vingt mille livres, comme vous voulez.
+**Le chauffeur** : Bien sûr, tout le monde connaît. Quinze dollars, ou vingt-deux mille livres, comme vous voulez.
 
 **Clément** : Quinze dollars. Mais allumez le compteur, s'il vous plaît.
 
@@ -393,7 +393,7 @@
 
 **Clément** : 코르니시의 세드르 에 메르 호텔로 가려는데, 아세요?
 
-**Le chauffeur** : 물론이죠, 모르는 사람 없습니다. 15달러, 아니면 2만 리라, 편하신 대로요.
+**Le chauffeur** : 물론이죠, 모르는 사람 없습니다. 15달러, 아니면 2만 2천 리라, 편하신 대로요.
 
 **Clément** : 15달러로 하죠. 그래도 미터기는 켜 주세요.
 
@@ -421,7 +421,7 @@
 
 **La réceptionniste** : 세드르 에 메르 호텔에 오신 것을 환영합니다. 예약하셨나요?
 
-**Clément** : 네, 라포르트라는 이름으로 사 박이요.
+**Clément** : 네, 라포르트라는 이름으로 4박이요.
 
 **La réceptionniste** : 라포르트, 클레망. 712호, 바다 전망입니다. 여권을 보여 주세요.
 
@@ -493,7 +493,7 @@
 
 **Clément** : 콘센트부터 보고 그다음 천장등을 보겠습니다.
 
-**Le correspondant** : 아마추어는 꽃병을 보고 전문가는 나사를 봅니다.
+**Le correspondant** : 아마추어는 꽃을 보고 전문가는 나사를 봅니다.
 
 **Clément** : 연기 감지기의 이 나사는 다른 것들과 색이 다르네요.
 

@@ -182,7 +182,7 @@
 
 **Clément** : Oui, au nom de Duret, pour dix nuits.
 
-**Le réceptionniste** : Duret, D-U-R-E-T. Je trouve. Chambre quatre cent douze, au quatrième.
+**Le réceptionniste** : Duret, D-U-R-E-T. Voilà, je vous ai trouvé. Chambre quatre cent douze, au quatrième.
 
 **Clément** : Elle donne sur le fleuve ?
 
@@ -298,7 +298,7 @@
 
 ### 장면 10. Le chauffeur de onze heures — 호텔 프런트, 아침 9시
 
-*(Clément a relu sept règles dans son carnet, puis déchiré la page. Une légende se vit, elle ne se récite pas.)*
+*(Clément a relu ses sept points dans son carnet, puis déchiré la page. Une légende se vit, elle ne se récite pas.)*
 
 **Le réceptionniste** : Bonjour monsieur Duret. Vous avez bien dormi ?
 
@@ -645,7 +645,7 @@
 
 ### 장면 10. Le chauffeur de onze heures — 호텔 프런트, 아침 9시
 
-*(클레망은 수첩의 일곱 가지 규칙을 읽고 그 장을 찢었다. 신분은 외우는 게 아니라 사는 것이다.)*
+*(클레망은 수첩의 일곱 가지 항목을 읽고 그 장을 찢었다. 신분은 외우는 게 아니라 사는 것이다.)*
 
 **Le réceptionniste** : 안녕하세요, 뒤레 씨. 잘 주무셨습니까?
 

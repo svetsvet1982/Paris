@@ -216,7 +216,7 @@
 
 **Aubry** : Je connais seulement les habitudes de cette maison. Ne le remerciez pas trop.
 
-**Clément** : Je l'ai déjà remercié, ce matin. J'ai fait semblant de le faire sincèrement.
+**Clément** : Je l'ai déjà remercié, ce matin. En faisant semblant d'être sincère.
 
 **Aubry** : C'est le plus difficile, en effet. Vous vous en sortez bien.
 
@@ -228,7 +228,7 @@
 
 **Aubry** : Non. Seulement à ce que je suis obligée de savoir.
 
-### 장면 8. Une question de Hélène — 파리 시내 카페, 저녁
+### 장면 8. Une question d'Hélène — 파리 시내 카페, 저녁
 
 *(Hélène Vasseur l'a convoqué par un simple message.)*
 
@@ -477,7 +477,7 @@
 
 **Aubry** : 클레망, 바마코 납품업체 건은 어떻게 됐습니까?
 
-**Clément** : 천천히 진행 중입니다. 위장 회사 두 곳과, 연락이 끊긴 관리인 한 명이 있습니다.
+**Clément** : 천천히 진행 중입니다. 위장 회사 두 곳과, 연락이 끊긴 대표 한 명이 있습니다.
 
 **Garnier** : 예전 계약서들을 뽑아 줄까? 오후에 올려 보낼 수 있는데.
 
@@ -575,7 +575,7 @@
 
 **Aubry** : 아니요. 제가 알아야 하는 것에만요.
 
-### 장면 8. Une question de Hélène — 파리 시내 카페, 저녁
+### 장면 8. Une question d'Hélène — 파리 시내 카페, 저녁
 
 *(엘렌 바쇠르가 짧은 메시지로 그를 불러냈다.)*
 
@@ -655,7 +655,7 @@
 
 **Clément** : 그 사람은 웃기기 어려운 사람인데. 날짜는 적어 둘게.
 
-**Garnier** : 좋아. 좋은 병을 따지. 큰 일이 있을 때 쓰려고 하나 아껴 뒀어.
+**Garnier** : 좋아. 좋은 와인을 따지. 큰일 있을 때 쓰려고 한 병 아껴 뒀어.
 
 **Clément** : 이번엔 무슨 일이길래?
 

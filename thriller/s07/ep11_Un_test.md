@@ -80,7 +80,7 @@
 
 **Analyste** : Je vous l'imprime, et je détruis le brouillon devant vous.
 
-### 장면 3. Les règles du jeu — 클레망의 사무실, 정오
+### 장면 3. Les règles du jeu — 클레망의 사무실, 오전 10시 반
 
 **Clément** : Merci. Maintenant, le plus délicat : la façon de s'en servir.
 
@@ -99,6 +99,8 @@
 **Analyste** : Un déjeuner banal, des sujets banals, une information banale.
 
 **Clément** : Le piège qui marche est celui qu'on oublie qu'on a posé. Passez-moi le téléphone.
+
+*(Clément compose le numéro de Samir.)*
 
 **Samir** : Allô, Clément ? Tu m'appelles de bonne heure, pour un jeudi.
 
@@ -280,7 +282,7 @@
 
 ### 장면 9. Le signal — 클레망의 사무실, 다음 날 아침
 
-**Samir** : Message envoyé à huit heures dix : Colibri a reçu la note. Quatre mots, rien de plus.
+**Samir** : Message envoyé à huit heures dix : Colibri a reçu la note. Cinq mots, rien de plus.
 
 **Clément** : C'est conforme. Tu n'as rien ajouté, aucun détail ?
 
@@ -383,7 +385,7 @@
 
 **Analyste** : 검증 가능해야 누군가 믿는 곳에서 사실이 되고요.
 
-**Clément** : 보죠. 카옌의 데그라 데 칸 항에서의 야간 이적입니다.
+**Clément** : 보죠. 카옌의 데그라 데 칸 항에서의 야간 환적입니다.
 
 **Analyste** : 날짜는요?
 
@@ -403,7 +405,7 @@
 
 **Analyste** : 인쇄해 드리고 초안은 앞에서 파기하겠습니다.
 
-### 장면 3. Les règles du jeu — 클레망의 사무실, 정오
+### 장면 3. Les règles du jeu — 클레망의 사무실, 오전 10시 반
 
 **Clément** : 고맙습니다. 이제 가장 까다로운 부분, 그걸 어떻게 쓰느냐입니다.
 
@@ -422,6 +424,8 @@
 **Analyste** : 평범한 점심, 평범한 화제, 평범한 정보로군요.
 
 **Clément** : 통하는 함정은 놓았다는 사실마저 잊게 되는 함정입니다. 전화기 좀 주세요.
+
+*(클레망이 사미르의 번호를 누른다.)*
 
 **Samir** : 여보세요, 클레망? 목요일치고는 일찍 전화하네.
 
@@ -481,7 +485,7 @@
 
 **Samir** : 카옌 정보라고? 뭐 하러?
 
-**Clément** : 그 사람의 조직망을 확인하려고. 다른 데서 교차 확인이 되면 믿을 만한 거지.
+**Clément** : 그 사람의 조직망을 확인하려고. 그 사람이 그걸 다른 쪽과 교차 확인해 내면 믿을 만한 거지.
 
 **Samir** : 그 사람? 방금 "그녀"라고 했어.
 
@@ -491,7 +495,7 @@
 
 **Clément** : 바로 그게 마음에 걸려. 넘어가자. 이게 메모야.
 
-**Samir** : 읽어 볼게. 23일에서 24일 사이 야간 이적.
+**Samir** : 읽어 볼게. 23일에서 24일 사이 야간 환적.
 
 **Clément** : 새벽 1시에 3번 부두에 접안하는 어선.
 
@@ -575,7 +579,7 @@
 
 **Clément** : 여보세요, 엘렌? 방해되지 않아?
 
-**Hélène** : 전혀. 네가 전화하는 일은 드물어서 큰일이야.
+**Hélène** : 전혀. 네가 전화하는 일은 드물어서 하나의 사건이지.
 
 **Clément** : 보고서를 요구하지 않는 목소리가 듣고 싶었어.
 
@@ -603,7 +607,7 @@
 
 ### 장면 9. Le signal — 클레망의 사무실, 다음 날 아침
 
-**Samir** : 8시 10분에 보냈어. 콜리브리가 메모를 받았다. 네 단어, 그게 전부야.
+**Samir** : 8시 10분에 보냈어. 콜리브리가 메모를 받았다. 다섯 단어, 그게 전부야.
 
 **Clément** : 규정대로군. 덧붙인 건 없어? 세부 사항도?
 

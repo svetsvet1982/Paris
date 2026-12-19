@@ -220,11 +220,11 @@
 
 **Clément** : Je commence à comprendre. Chaque flèche est une promesse, chaque case un écran.
 
-**Delmas** : Premier conseil : ne cherchez pas le propriétaire au sommet. Cherchez qui paie les factures.
+**Delmas** : Un conseil : ne cherchez pas le propriétaire au sommet. Cherchez qui paie les factures.
 
-**Clément** : Deuxième conseil ?
+**Clément** : Les factures, je les trouve où ? Pas dans un registre public.
 
-**Delmas** : Regardez les dates. Une société qui naît le même mois qu'un contrat n'a pas d'histoire, seulement un but.
+**Delmas** : Non. Alors regardez au moins les dates. Une société qui naît le même mois qu'un contrat n'a pas d'histoire, seulement un but.
 
 **Clément** : Sablier est née un mois avant la date du contrat de Bamako.
 
@@ -410,7 +410,7 @@
 
 **La vendeuse** : 홍합을 좋아하신다면 광장 모퉁이의 브라스리에 가 보세요.
 
-**Clément** : 저는 친구 집 쪽으로 갑니다. 그가 사블롱 거리에 있는 식당을 골랐어요.
+**Clément** : 저는 친구와 점심 약속이 있습니다. 그가 사블롱 거리에 있는 식당을 골랐어요.
 
 **La vendeuse** : 아, 마르그리트네요! 제 안부도 전해 주세요.
 
@@ -518,7 +518,7 @@
 
 **Clément** : 아니면 반대죠. 돈이 어느 방향으로 흐르는지 확인해야 합니다.
 
-**Delmas** : 디저트 드시겠어요? 초콜릿 무스케이크가 제법입니다.
+**Delmas** : 디저트 드시겠어요? 촉촉한 초콜릿 케이크가 제법입니다.
 
 **Clément** : 커피면 충분합니다. 고객 앞에서 졸고 싶지 않아서요.
 
@@ -536,11 +536,11 @@
 
 **Clément** : 이해가 되기 시작합니다. 화살표 하나가 약속이고, 상자 하나가 가림막이죠.
 
-**Delmas** : 첫 번째 조언입니다. 소유자를 맨 위에서 찾지 마세요. 청구서를 누가 내는지 찾으세요.
+**Delmas** : 조언 하나 하죠. 소유자를 맨 위에서 찾지 마세요. 청구서를 누가 내는지 찾으세요.
 
-**Clément** : 두 번째 조언은요?
+**Clément** : 청구서는 어디서 찾죠? 공개 등기부에는 없을 텐데요.
 
-**Delmas** : 날짜를 보세요. 계약과 같은 달에 태어난 회사에는 역사가 없고 목적만 있습니다.
+**Delmas** : 그렇죠. 그러면 최소한 날짜라도 보세요. 계약과 같은 달에 태어난 회사에는 역사가 없고 목적만 있습니다.
 
 **Clément** : Sablier는 바마코 계약일보다 한 달 먼저 생겼습니다.
 
@@ -566,7 +566,7 @@
 
 **Clément** : 한 상자는 대표님, 한 상자는 이네스 몫입니다. 리본은 달지 않았어요.
 
-**Inès** : 고마워요, 쥘리앵. 날 생각해 줬다니 다정하네.
+**Inès** : 고마워요, 쥘리앵. 나를 생각해 줬다니 다정하네요.
 
 **Clément** : 별것 아니에요. 오전은 어땠나요?
 

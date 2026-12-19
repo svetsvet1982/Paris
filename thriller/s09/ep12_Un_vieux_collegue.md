@@ -54,7 +54,7 @@
 
 **Morisse** : Tu es en avance de deux minutes. Tu as toujours été ponctuel à l'excès.
 
-**Clément** : Bonjour, Maurice. Vous avez maigri.
+**Clément** : Bonjour, Morisse. Vous avez maigri.
 
 **Morisse** : C'est le médecin qui m'a rendu ce service. Entre donc, tu laisses entrer le froid.
 
@@ -102,7 +102,7 @@
 
 **Clément** : Voilà, il est ouvert. Je sers ?
 
-*(Clément ouvre la bouteille, sert deux verres.)*
+*(Clément sert deux verres.)*
 
 **Morisse** : À ta santé, mon garçon.
 
@@ -152,7 +152,7 @@
 
 **Morisse** : Je le raconte volontiers. Il y a longtemps que personne ne me le demande.
 
-**Clément** : Je vous écoute.
+**Clément** : Comment l'avez-vous repéré, au départ ?
 
 **Morisse** : Un concours interne, un jeune candidat sans appui, des notes brillantes.
 
@@ -276,7 +276,7 @@
 
 **Clément** : Qu'il y a eu un déjeuner, dans une atmosphère cordiale.
 
-**Morisse** : C'est exact. Et ensuite ?
+**Morisse** : C'est exact. Et sur Garnier, qu'écris-tu ?
 
 **Clément** : Que vous avez reconnu avoir recommandé Garnier il y a plus de vingt-cinq ans.
 
@@ -316,7 +316,7 @@
 
 **Agent de gare** : Les vieux, c'est ainsi. Vous avez l'air de quelqu'un qui a reçu une mauvaise nouvelle.
 
-**Clément** : Pas encore. Mais je viens d'apprendre qu'on peut aimer quelqu'un et lui écrire un rapport.
+**Clément** : Pas encore. Mais je viens d'apprendre qu'on peut aimer quelqu'un et écrire un rapport sur lui.
 
 **Agent de gare** : Moi, je remplis des fiches d'incident. Ça n'a jamais fait pleurer personne.
 
@@ -443,7 +443,7 @@
 
 **Clément** : 제가 썰까요?
 
-**Morisse** : 아니. 너는 너무 두껍게 썰 거다. 내가 썰 테니 너는 와인을 따라.
+**Morisse** : 아니. 너는 너무 두껍게 썰 거다. 내가 썰 테니 너는 와인을 열어라.
 
 **Clément** : 코르크 따개는 아직 왼쪽 서랍에 있습니까?
 
@@ -451,7 +451,7 @@
 
 **Clément** : 땄습니다. 따를까요?
 
-*(클레망은 병을 따서 두 잔을 따른다.)*
+*(클레망이 두 잔을 따른다.)*
 
 **Morisse** : 건강을 위해, 얘야.
 
@@ -501,7 +501,7 @@
 
 **Morisse** : 기꺼이 하지. 오래전부터 아무도 묻지 않았거든.
 
-**Clément** : 듣겠습니다.
+**Clément** : 처음에 어떻게 알아보셨습니까?
 
 **Morisse** : 내부 시험이었다, 후원자 없는 젊은 응시자, 뛰어난 성적.
 
@@ -531,7 +531,7 @@
 
 **Clément** : 그는 죽은 사람의 이름으로 살았습니다. 모르셨습니까?
 
-**Morisse** : 모르지 않았다고는 못 하지. 알지는 못했던 거다. 차이가 있다.
+**Morisse** : 모르지는 않았다. 하지만 안 것도 아니다. 차이가 있지.
 
 **Clément** : 그 차이가 선배님께 유리하군요.
 
@@ -625,7 +625,7 @@
 
 **Clément** : 화기애애한 분위기에서 점심을 했다고요.
 
-**Morisse** : 맞는 말이다. 그다음은?
+**Morisse** : 맞는 말이다. 가르니에에 대해선 뭐라고 쓰지?
 
 **Clément** : 이십오 년도 더 전에 가르니에를 추천했다고 인정하셨다는 것.
 
@@ -675,7 +675,7 @@
 
 **Clément** : 오늘 밤 보고서를 한 글자도 다르지 않게 쓰겠습니다. 형용사 하나 더하지 않고요.
 
-**Aubry** : 진실을 쓰세요. 누군가가 그에게 불리하게 쓰겠지만, 당신은 아닙니다.
+**Aubry** : 진실을 쓰세요. 누군가가 그에게 불리하게 이용하겠지만, 당신은 아닙니다.
 
 **Clément** : 저일 겁니다, 국장님. 다른 사람의 손이라 해도요.
 

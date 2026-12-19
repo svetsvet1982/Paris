@@ -9,7 +9,7 @@
 
 ## 1. L'arrivée — 히스로 공항 입국 심사, 오전 7시
 L'agent: Good morning. Bonjour, plutôt. Vous parlez français ? || 굿모닝. 아니, 본주르가 낫겠네요. 프랑스어 하십니까?
-Clément: Un peu d'anglais, beaucoup de français. Je vous écoute. || 영어는 조금, 프랑스어는 많이요. 말씀하세요.
+Clément: Un peu d'anglais, beaucoup de français. Comme vous préférez. || 영어는 조금, 프랑스어는 많이요. 편하신 대로 하세요.
 L'agent: Quel est le but de votre séjour au Royaume-Uni ? || 영국 방문 목적이 무엇입니까?
 Clément: Affaires. Une réunion avec des consultants, deux jours. || 업무입니다. 컨설턴트들과 회의, 이틀입니다.
 L'agent: Vous logez où ? || 어디에 묵으시죠?
@@ -61,14 +61,14 @@ Crane: Je n'ai pas encore décidé. L'accident, sans doute. || 아직 정하지 
 Crane: Parlons un peu de méthode. Chez nous, un échange repose sur trois principes. || 방법에 대해 조금 말해 봅시다. 우리 쪽에선 교환이 세 원칙 위에 서 있습니다.
 Clément: Je note mentalement. || 머릿속으로 적겠습니다.
 Crane: Un : nous échangeons de l'information, jamais de la source. || 하나, 우리는 정보를 교환하지 출처를 교환하지 않습니다.
-Clément: Deux ? || 둘은요?
-Crane: Deux : ce que l'on donne doit coûter autant que ce que l'on reçoit. Pas plus, pas moins. || 둘, 주는 것은 받는 것만큼 값이 나가야 합니다. 더도 덜도 아닙니다.
+Clément: Donc je peux vous demander ce que vous savez, mais pas qui vous l'a dit. || 그럼 무엇을 아시는지는 물어도, 누가 말했는지는 못 묻겠군요.
+Crane: Exactement. Deux : ce que l'on donne doit coûter autant que ce que l'on reçoit. Pas plus, pas moins. || 둘, 주는 것은 받는 것만큼 값이 나가야 합니다. 더도 덜도 아닙니다.
 Clément: Pourquoi pas plus ? La générosité est une vertu. || 왜 더는 안 됩니까? 관대함은 미덕인데요.
 Crane: En espionnage, c'est un aveu de faiblesse. Celui qui donne trop espère quelque chose. || 첩보에서 그건 약점의 고백입니다. 너무 많이 주는 사람은 뭔가를 바라는 법이죠.
-Clément: Et trois ? || 셋은요?
-Crane: Trois : on ne prétend jamais ignorer ce que l'autre sait déjà. Cela évite des silences coûteux. || 셋, 상대가 이미 아는 것을 모르는 척하지 않습니다. 값비싼 침묵을 피할 수 있죠.
-Clément: Je vous ai donc déjà fait perdre trois minutes. || 그렇다면 벌써 삼 분을 낭비하게 했군요.
-Crane: Pas du tout. Vous venez de me faire gagner votre confiance. || 전혀요. 당신은 방금 제게 당신의 신뢰를 벌어 주셨습니다.
+Clément: Et si l'on ignore ce que vaut une information ? || 정보의 값을 모르면요?
+Crane: Alors on se tait. Et trois : on ne prétend jamais ignorer ce que l'autre sait déjà. Cela évite des silences coûteux. || 셋, 상대가 이미 아는 것을 모르는 척하지 않습니다. 값비싼 침묵을 피할 수 있죠.
+Clément: Alors je ne ferai pas semblant : je sais que ce déjeuner est un interrogatoire déguisé. || 그럼 모르는 척하지 않겠습니다. 이 점심이 위장된 심문이라는 걸 압니다.
+Crane: Tant mieux. Vous venez de gagner un peu de ma confiance. || 다행이군요. 방금 제 신뢰를 조금 얻으셨습니다.
 Clément: Que souhaitez-vous savoir ? || 무엇을 알고 싶으십니까?
 Crane: Rien encore. Je préfère que vous me disiez ce que vous cherchez. || 아직은 없습니다. 무엇을 찾으시는지 먼저 말씀해 주세요.
 Clément: Quelqu'un, à Paris, fait fuiter des informations vers Beyrouth. Je veux savoir par quel chemin. || 파리의 누군가가 베이루트로 정보를 흘리고 있습니다. 어떤 경로인지 알고 싶습니다.
@@ -103,7 +103,7 @@ Le barman: Vingt-neuf livres cinquante. On paie au comptoir. || 29파운드 50�
 Clément: Laissez-moi payer. C'est moi qui vous dois cette soirée. || 제가 내겠습니다. 이 저녁은 제가 빚진 거니까요.
 Crane: Je vous le déconseille. Chez nous, c'est celui qui paie qui se met en position de demander. || 말리겠습니다. 우리 쪽에선 돈을 내는 사람이 부탁하는 위치에 서게 되거든요.
 Clément: Alors à chacun sa tournée. Le sort décidera. || 그럼 번갈아 사죠. 운에 맡기고요.
-Crane: Pile ou face ? Face, je prends. || 동전 던지기요? 앞면이면 제가 사죠.
+Crane: Pile ou face ? Face, je paie. || 동전 던지기요? 앞면이면 제가 사죠.
 Clément: Pile. Je paie. Bien joué. || 뒷면이네요. 제가 냅니다. 솜씨 좋으시군요.
 Crane: Je ne gagne jamais aux jeux de hasard. Seulement dans ceux où je triche. || 우연의 게임에선 절대 못 이깁니다. 속임수를 쓰는 게임에서만 이기죠.
 
@@ -144,7 +144,7 @@ Clément: Une demi-pinte. J'ai surtout bu des mots. || 하프 파인트요. 주�
 Le chef de poste: Cela se digère moins bien. Que contient la note ? || 그건 소화가 더 안 되죠. 메모에 뭐가 있습니까?
 Clément: Deux horodatages et deux appareils prépayés. Vingt-cinq minutes d'écart, un seul arrondissement. || 타임스탬프 둘과 선불 기기 둘입니다. 이십오 분 간격에 같은 구입니다.
 Le chef de poste: Dans quel secteur de Paris ? || 파리의 어느 구역입니까?
-Clément: Le septième, à quatre cents mètres près. Notre siège est dans le rayon, et un café où nous allons tous aussi. || 7구, 사백 미터 반경입니다. 우리 본청이 그 안에 있고, 우리가 모두 가는 카페도 있죠.
+Clément: Le septième, à quatre cents mètres près. Notre siège est dans le rayon, ainsi qu'un café où nous allons tous. || 7구, 사백 미터 반경입니다. 우리 본청이 그 안에 있고, 우리가 모두 가는 카페도 있죠.
 Le chef de poste: Un café ? Lequel ? || 카페요? 어디입니까?
 Clément: Je préfère ne pas le dire à voix haute. Je ne suis pas sûr de ce mur. || 소리 내어 말하고 싶지 않습니다. 이 벽을 확신할 수 없어서요.
 Le chef de poste: Vous êtes devenu méfiant en vingt-quatre heures. || 스물네 시간 만에 의심이 많아지셨군요.

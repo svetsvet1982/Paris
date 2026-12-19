@@ -130,7 +130,7 @@
 
 **Lucie** : Et celui qui disait « Je propose de suspendre » ?
 
-**Clément** : Pereira. Il dit l'avoir répété trois fois, il l'a dit à Diallo sur le bateau.
+**Clément** : Pereira. Il dit l'avoir répété trois fois ; il l'a dit à Diallo sur le bateau.
 
 **Lucie** : Pour la chaîne, cet enregistrement vaut quoi ?
 
@@ -669,7 +669,7 @@
 
 *(긴 침묵. 선반 위 시계의 째깍거림만 들린다.)*
 
-**Clément** : 그럼 한 가지만요. 제가 본 것을 보게 될 거라고 예상하셨습니까?
+**Clément** : 그럼 한 가지만요. 제가 본 것을 보도록 되어 있었습니까?
 
 **Aubry** : 당신은 보도록 되어 있었습니다. 무엇이 보일지는 제가 고른 게 아닙니다.
 

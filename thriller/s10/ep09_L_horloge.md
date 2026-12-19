@@ -6,7 +6,7 @@
 | 첩보 기술 | 시간표 작성(역산 일정표) |
 | 일상 장면 | 호텔 야간 (체크인·룸서비스·불면) |
 | 난이도 | B2~C1 |
-| 분량 | 대사 134턴 · 장면 10개 · 핵심 표현 16개 |
+| 분량 | 대사 135턴 · 장면 10개 · 핵심 표현 16개 |
 
 > 선원 증인의 기억을 바탕으로 클레망은 호텔 방에서 가짜 사건의 시간표를 역산해 짠다. 두 번째 연출이 사흘 뒤 새벽, 지역 정상회의 개막 직전에 예정되어 있음이 드러난다. 클레망은 오브리에게 시한을 보고하고, 밤새 팀을 소집할 준비를 한다.
 
@@ -108,7 +108,7 @@
 
 **Nora** : Très bien. Commençons par la durée du trajet depuis le port.
 
-**Clément** : Tu estimes combien pour un convoi lourd, sur piste, en saison sèche ?
+**Clément** : Tu estimes combien d'heures pour un convoi lourd, sur piste, en saison sèche ?
 
 **Nora** : Cent dix-huit heures, haltes comprises, d'après mon modèle, si personne ne tombe en panne.
 
@@ -117,6 +117,8 @@
 **Nora** : Samedi, vers quatre heures et demie du matin, au plus tôt. Et c'est le jour du sommet.
 
 ### 장면 4. Ce que le calendrier révèle — 206호, 밤 10시
+
+**Clément** : Alors, que dit le programme officiel du sommet ?
 
 **Nora** : J'ai recoupé avec le programme officiel : ouverture du sommet à dix heures, à Niamey.
 
@@ -166,7 +168,7 @@
 
 **Nora** : Ou des gens qui respectent un contrat, avec des pénalités de retard.
 
-**Clément** : Un contrat… Qui rédige des pénalités pour une mise en scène ?
+**Clément** : Un contrat… Qui prévoit des pénalités de retard pour une mise en scène ?
 
 **Nora** : Quelqu'un qui sous-traite. Quelqu'un qui ne veut pas que ses exécutants improvisent.
 
@@ -212,7 +214,7 @@
 
 **Aubry** : Vous êtes sûr de la date ? Une erreur d'un jour nous coûterait la crédibilité.
 
-**Clément** : Je suis sûr à quatre-vingt-cinq pour cent. Les quinze autres tiennent à la douane.
+**Clément** : Je suis sûr à quatre-vingt-cinq pour cent. Les quinze autres dépendent de la douane.
 
 **Aubry** : Je préfère un chiffre honnête à une certitude flatteuse. Qui d'autre le sait ?
 
@@ -246,7 +248,7 @@
 
 **Clément** : Je ne l'ai pas aimé, madame. Je lui ai fait confiance, ce qui est plus coûteux.
 
-**Aubry** : Ne vous précipitez pas dans vos jugements. L'horloge qui avance n'est pas forcément celle qui ment.
+**Aubry** : Ne jugez pas trop vite. L'horloge qui avance n'est pas forcément celle qui ment.
 
 **Clément** : Vous savez quelque chose que vous ne me dites pas.
 
@@ -353,7 +355,7 @@
 
 **Clément** : 감사합니다. 가능하다면 방도 바꾸고 싶습니다.
 
-**Réceptionniste** : 412호에 문제가 있나요? 에어컨이 문제일까요?
+**Réceptionniste** : 412호에 문제가 있나요? 에어컨 때문일까요?
 
 **Clément** : 아니요, 에어컨은 흠잡을 데 없습니다. 그저 한 층 아래가 좋겠어요.
 
@@ -442,6 +444,8 @@
 **Nora** : 빨라야 토요일 새벽 4시 반쯤. 그리고 정상회의가 열리는 날이야.
 
 ### 장면 4. Ce que le calendrier révèle — 206호, 밤 10시
+
+**Clément** : 그래서, 정상회의 공식 일정은 뭐라고 해?
 
 **Nora** : 공식 일정과 대조했어. 정상회의 개막은 10시, 니아메야.
 
@@ -583,7 +587,7 @@
 
 ### 장면 9. La tisane — 206호, 새벽 1시
 
-**Serveur** : 박하차 갖다드렸습니다, 선생님. 혹시 몰라 꿀도 같이요.
+**Serveur** : 박하차 가져왔습니다, 선생님. 혹시 몰라 꿀도 같이요.
 
 **Clément** : 감사합니다. 이 시각에도 인내심이 대단하시네요.
 
@@ -605,7 +609,7 @@
 
 **Serveur** : 조금 주무세요, 선생님. 결정은 잠을 자고 나서 더 잘 내려집니다.
 
-**Clément** : 그렇게들 말하죠. 확인해 본 적은 없지만요. 안녕히 가세요.
+**Clément** : 그렇게들 말하죠. 확인해 본 적은 없지만요. 안녕히 주무세요.
 
 ### 장면 10. Le calendrier à l'envers — 206호, 새벽 1시 30분
 

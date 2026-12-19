@@ -296,7 +296,7 @@
 
 **Moussa** : Une audience de cinq minutes. Le juge m'a demandé si je regrettais mon chèque. J'ai dit que je regrettais surtout mon voisin.
 
-**Clément** : Et alors ?
+**Clément** : Et que vous a répondu le juge ?
 
 **Moussa** : Il m'a ri au nez, et il m'a renvoyé ici. C'est sa façon de dire qu'il y réfléchit.
 
@@ -631,7 +631,7 @@
 
 **Moussa** : 오 분짜리 심리였어요. 판사가 수표를 후회하느냐고 묻더군요. 이웃이 더 후회된다고 했죠.
 
-**Clément** : 그래서요?
+**Clément** : 판사는 뭐라고 하던가요?
 
 **Moussa** : 코웃음을 치고 다시 여기로 보내더군요. 생각해 보겠다는 판사식 표현이죠.
 

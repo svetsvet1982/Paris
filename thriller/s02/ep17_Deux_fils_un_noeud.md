@@ -250,7 +250,7 @@
 
 **Clément** : Deux flux d'argent, l'un lié à la fuite du laboratoire, l'autre à Orelys.
 
-**Aubry** : Et alors ?
+**Aubry** : Il existe des centaines de flux comme ceux-là. Où est le lien ?
 
 **Clément** : Les deux aboutissent au même compte, aux Seychelles. Titulaire : Halden Holding.
 
@@ -561,7 +561,7 @@
 
 **Clément** : 자금 흐름이 둘입니다. 하나는 연구소 유출, 다른 하나는 오렐리스와 관련돼 있어요.
 
-**Aubry** : 그래서요?
+**Aubry** : 그런 흐름은 수백 개나 됩니다. 연결점이 어디죠?
 
 **Clément** : 둘 다 세이셸의 같은 계좌로 갑니다. 명의인은 할덴 홀딩이에요.
 
@@ -589,7 +589,7 @@
 
 **Bouquiniste** : 특별히 찾으시는 게 있나요?
 
-**Clément** : 매듭에 관한 책이요, 뱃사람 매듭 같은 거.
+**Clément** : 뱃사람 매듭에 관한 책이요, 있으시면요.
 
 **Bouquiniste** : 뱃사람 매듭이요? 드문데요. 오래된 항해 개론서가 하나 있어요.
 

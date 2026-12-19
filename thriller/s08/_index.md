@@ -65,18 +65,17 @@
 | de confiance | B1 | 믿을 만한 | 13 |
 | avoir de la repartie | B2 | 말대꾸·응수에 능하다 | 9 |
 | de la veille | B1 | 전날의 | 13 |
-| de mémoire | B2 | 기억에 의지해 | 3 |
 | de son plein gré | B2 | 자진해서 | 9 |
 | de vive voix | B2 | 직접 만나서, 구두로 | 12 |
 | de vous-même | B2 | 스스로, 자발적으로 | 5 |
 | décanter | C1 | (불순물을) 가라앉히다, 침전시키다 | 7 |
 | un départ volontaire | B2 | 자발적 출국 | 12 |
+| une dérivation | B2 | (회선의) 분기선 | 8 |
 | un détenu | B2 | 피구금자 | 10 |
 | une dette à échéance indéterminée | C1 | 만기가 정해지지 않은 빚 | 11 |
 | Une dette bien conduite n'a pas de fin | C1 | 잘 운용된 빚에는 끝이 없다 | 5 |
 | une dette d'honneur | B2 | 명예의 빚 | 1 |
 | une dette que l'on préfère ne pas rembourser | C1 | 갚지 않는 편을 택하는 빚 | 3 |
-| un doublon | C1 | 이중 배선·중복 | 8 |
 | un droit sans date | C1 | 기한 없는 권리 | 2 |
 | Dû : silence | C1 | 갚을 것: 침묵 (장부 문체) | 3 |
 | d'une traite | C1 | 단숨에, 쉬지 않고 | 14 |
@@ -170,6 +169,7 @@
 | un mandataire | C1 | 위임을 받은 사람·회사 | 6 |
 | se méfier des raisons qui suffisent trop bien | C1 | 지나치게 충분한 이유를 경계하다 | 2 |
 | Méfiez-vous des gens qui lisent si bien | C1 | 그렇게 잘 읽는 사람들을 조심하라 | 3 |
+| une mémoire à utiliser vite | C1 | 빨리 써야 할 기억 | 3 |
 | la méthode des lieux | C1 | 장소법 (기억술) | 14 |
 | mettre de côté | B1 | 따로 두다 | 14 |
 | mettre en relation | B2 | 연결해 주다 | 8 |

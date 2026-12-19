@@ -8,7 +8,7 @@
 @summary: 카리브에서 돌아온 클레망은 밤새 사무실에 남아 콜리브리의 보고서 열두 건과 실제 결과를 나란히 놓는다. 앞의 네 건은 맞고 그 뒤부터 어긋난다는 사실이 표로 드러난다. 사미르가 자정 무렵 들러 설명을 내놓지만, 클레망은 앞의 네 건을 검증한 자료조차 사미르가 건넨 것이었음을 깨닫는다.
 
 ## 1. Le retour — 사무실 복도, 저녁 7시
-Clément: Il y a encore de la lumière chez vous ? || 아직 불이 켜져 있습니까?
+Clément: Il y a encore de la lumière à l'étage ? || 위층에 아직 불이 켜져 있습니까?
 Gardien: Toujours, monsieur. Le bâtiment ne dort jamais vraiment. || 늘 그렇습니다, 선생님. 이 건물은 진짜로 잠든 적이 없습니다.
 Clément: Je vais travailler tard. Pouvez-vous me prévenir avant la ronde de minuit ? || 늦게까지 일할 겁니다. 자정 순찰 전에 알려 주시겠어요?
 Gardien: Je passerai par votre porte, comme d'habitude. || 평소처럼 선생님 방 앞으로 지나가겠습니다.
@@ -46,7 +46,7 @@ Analyste: Rapport cinq : un cargo attendu le douze au quai des Docks. || 보고 
 Clément: Il est arrivé le dix, à Fos. Écart : deux jours et un port. || 10일에 포스에 입항했습니다. 차이는 이틀과 항구 하나.
 Analyste: Rapport six : trois conteneurs de bananes à contrôler. || 보고 6번, 검사할 바나나 컨테이너 세 개.
 Clément: Nous les avons ouverts. Des bananes, rien que des bananes. || 모두 열어 봤습니다. 바나나, 오직 바나나뿐이었죠.
-Analyste: Rapport sept : un transfert nocturne entre deux navires, au large de l'île. || 보고 7번, 섬 앞바다에서 두 선박 사이 야간 이적.
+Analyste: Rapport sept : un transfert nocturne entre deux navires, au large de l'île. || 보고 7번, 섬 앞바다에서 두 선박 사이 야간 환적.
 Clément: La mer était vide cette nuit-là. Écart : total. || 그날 밤 바다는 비어 있었습니다. 차이: 전면적.
 Analyste: Huit, c'est la source douanière. Neuf, le transitaire corrompu. || 8번은 세관 정보원, 9번은 매수됐다는 통관업자입니다.
 Clément: La source nie tout. Le transitaire a vingt ans de métier propre et un avocat. || 정보원은 전부 부인하고, 통관업자는 20년 깨끗한 경력에 변호사까지 있습니다.
@@ -107,11 +107,11 @@ Clément: Tant mieux. Je reprends mon tableau. || 다행입니다. 표로 돌아
 Gardien: Et si le colis non signé vous inquiète, je peux le faire examiner. || 서명 안 된 소포가 걱정되시면 검사받게 할 수 있습니다.
 Clément: Laissez-le dans le coffre. Je l'ouvrirai en plein jour. || 금고에 그대로 두세요. 대낮에 열어 보겠습니다.
 Gardien: Comme vous voulez. Bonne nuit. || 원하시는 대로. 좋은 밤 되세요.
-Clément: Bonne nuit. || 안녕히 가세요.
+Clément: Bonne nuit. || 좋은 밤 되세요.
 
 ## 7. La visite de Samir — 사무실, 자정 직전
 Samir: Je savais que je te trouverais ici. La lumière se voit depuis la rue. || 여기 있을 줄 알았어. 불빛이 길에서도 보이더군.
-Clément: Tu rentres tard toi aussi, Samir. Tiens, je te tutoie : après ces semaines, le « vous » ne sert plus à rien. || 너도 늦게 들어가는구나, 사미르. 말 놓을게. 이 몇 주를 보내고 나니 존댓말은 더는 쓸모가 없어.
+Clément: Tu ne dors pas non plus, Samir. Tiens, je te tutoie : après ces semaines, le « vous » ne sert plus à rien. || 너도 안 자는구나, 사미르. 말 놓을게. 이 몇 주를 보내고 나니 존댓말은 더는 쓸모가 없어.
 Samir: J'avais un rendez-vous avec Colibri, il y a une heure. Un contact bref. || 한 시간 전에 콜리브리와 약속이 있었어. 짧은 접촉이었지.
 Clément: Un contact ? Tu ne m'avais pas prévenu. || 접촉이라고? 미리 말하지 않았잖아.
 Samir: C'était imprévu. Colibri a demandé à me voir en urgence. || 예정에 없었어. 콜리브리가 급히 보자고 했거든.

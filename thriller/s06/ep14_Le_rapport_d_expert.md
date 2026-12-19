@@ -68,7 +68,7 @@
 
 **Clément** : Voilà, je vous libère. Dix-neuf feuillets, une seule signature : « G. Lemoine ».
 
-**Une cliente** : Bonne chance avec votre historique, monsieur.
+**Une cliente** : Bonne chance avec vos recherches, monsieur.
 
 **Clément** : Merci. Il faudra que j'aille voir madame Rossignol, rue de Rennes.
 
@@ -138,13 +138,13 @@
 
 **La secrétaire** : Madame vous attend, monsieur.
 
-**Clément** : Déjà ? Elle a tenu moins que ses vingt minutes.
+**Clément** : Déjà ? Elle n'a pas pris ses vingt minutes.
 
 ### 장면 5. Le rapport — 감정사 연구실, 오전 11시 45분
 
 **Madame Rossignol** : Je les ai comparés à l'échantillon de la deuxième et de la troisième période.
 
-**Clément** : Et alors ?
+**Clément** : Et qu'est-ce que cela donne ?
 
 **Madame Rossignol** : Les ressemblances sont nombreuses, indépendantes, et affectent des éléments rares.
 
@@ -290,7 +290,7 @@
 
 **Aubry** : Et s'il refuse de vous répondre, vous l'accepterez ?
 
-**Clément** : Ce soir, oui. Pas demain. Je reviendrai le voir.
+**Clément** : Le premier soir, oui. Pas le lendemain. Je reviendrai le voir.
 
 **Aubry** : Vous êtes têtu, Laporte. Cela vous perdra, ou cela vous sauvera.
 
@@ -415,7 +415,7 @@
 
 **Clément** : 자, 비켜 드립니다. 열아홉 장에 서명은 하나, "G. Lemoine"입니다.
 
-**Une cliente** : 그 이력 조사 잘되길 빌어요, 선생님.
+**Une cliente** : 조사 잘되길 빌어요, 선생님.
 
 **Clément** : 감사합니다. 렌 거리의 로시뇰 선생님께 가 봐야 합니다.
 
@@ -491,7 +491,7 @@
 
 **Madame Rossignol** : 두 번째와 세 번째 시기 견본과 비교했습니다.
 
-**Clément** : 그래서요?
+**Clément** : 그래서 결과가 어떻습니까?
 
 **Madame Rossignol** : 닮은 점이 많고 서로 독립적이며 드문 요소에 걸쳐 있어요.
 
@@ -637,7 +637,7 @@
 
 **Aubry** : 대답을 거부하면 받아들일 겁니까?
 
-**Clément** : 오늘 저녁엔요. 내일은 아니고요. 다시 찾아가겠습니다.
+**Clément** : 첫날 저녁엔요. 다음 날은 아니고요. 다시 찾아가겠습니다.
 
 **Aubry** : 고집이 세군요, 라포르트. 그게 당신을 망치거나 구하겠죠.
 

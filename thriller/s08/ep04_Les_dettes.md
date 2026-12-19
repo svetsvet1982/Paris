@@ -186,7 +186,7 @@
 
 **Clément** : Un personnage que je connais bien. Il a un nom ?
 
-**Awa** : Mon père. Les flèches vont dans les deux sens, regardez. Ma tante lui doit, il lui doit.
+**Awa** : Mon père. Les flèches vont dans les deux sens, regardez. Ma tante lui doit quelque chose, et lui aussi lui doit quelque chose.
 
 **Clément** : Donc une dette peut en neutraliser une autre.
 
@@ -260,7 +260,7 @@
 
 **Joël** : Le style de quelqu'un qui sait que l'hospitalité est un instrument.
 
-**Clément** : Et quelle fut votre réponse ?
+**Clément** : Et qu'avez-vous répondu ?
 
 **Joël** : Que je prenais mes décisions en famille, à table, et jamais devant un café.
 
@@ -274,11 +274,11 @@
 
 **Clément** : Cissé. Ministre des Mines, ivoirien. Père notable, mort. Fils à Paris en 1989.
 
-**Hélène** : Je connais son parcours. L'École des mines, puis des années de dîners au Quai d'Orsay.
+**Hélène** : Je connais son parcours. Le droit, la banque, puis des années de dîners au Quai d'Orsay.
 
 **Clément** : Qui était son parrain, à Paris ?
 
-**Hélène** : Je regarderai. Mais je te préviens, c'est le genre de nom que l'on vérifie avec les gants.
+**Hélène** : Je regarderai. Mais je te préviens, c'est le genre de nom que l'on vérifie avec des gants.
 
 **Clément** : Pourquoi des gants ?
 
@@ -432,7 +432,7 @@
 
 **Clément** : 부인, 큰 영광입니다. 변변찮은 선물을 가져왔습니다.
 
-**Fanta** : 콜라 열매? 빨리 배웠네. 아버지가 잘 키웠구먼.
+**Fanta** : 콜라 열매? 빨리 배웠네요. 아버지가 잘 키우셨나 보네.
 
 **Clément** : 아버지 덕분은 아닌 것 같습니다.
 
@@ -440,7 +440,7 @@
 
 **Awa** : 이모, 이분은 라포르트 씨예요. 말보다 듣는 편이시죠.
 
-**Fanta** : 잘 듣는 남자는 위험하거나 불행하죠. 자네는 어느 쪽인가?
+**Fanta** : 잘 듣는 남자는 위험하거나 불행하죠. 당신은 어느 쪽이죠?
 
 **Clément** : 불행한 쪽이라고 하겠지만, 위험에도 어느 정도 소질이 있습니다.
 
@@ -448,7 +448,7 @@
 
 **Clément** : 오른쪽이요? 큰 영광이군요. 큰 위험도 보입니다.
 
-**Fanta** : 누가 그러던가? 이 아이? 나이에 비해 머리가 너무 좋아.
+**Fanta** : 누가 그러던가요? 이 아이가요? 나이에 비해 머리가 너무 좋아.
 
 **Awa** : 이모, 거짓인 말은 하나도 안 했어요.
 
@@ -498,7 +498,7 @@
 
 **Clément** : 장관이 부인께 빚을 졌었다고요? 무엇을, 여쭤도 된다면요?
 
-**Fanta** : 방 한 칸, 하루 한 끼, 그리고 장래 아내를 마음을 얻는 법에 대한 조언이요.
+**Fanta** : 방 한 칸, 하루 한 끼, 그리고 장래 아내의 마음을 얻는 법에 대한 조언이요.
 
 **Clément** : 그리고 도자기로 감사를 표했군요.
 
@@ -534,7 +534,7 @@
 
 **Clément** : 잘 아는 인물이로군요. 이름이 있습니까?
 
-**Awa** : 제 아버지예요. 보세요, 화살표는 양방향이에요. 이모가 빚지고 아버지도 빚졌죠.
+**Awa** : 제 아버지예요. 보세요, 화살표는 양방향이에요. 이모도 아버지에게 빚지고, 아버지도 이모에게 빚졌죠.
 
 **Clément** : 그러니 빚 하나가 다른 빚을 상쇄할 수 있군요.
 
@@ -590,7 +590,7 @@
 
 **Clément** : 그분께 해가 될 일은 하지 않을 겁니다, 확신하셔도 좋습니다.
 
-**Joël** : 제가 걱정하는 건 그녀가 아닙니다. 당신이 찾는 것이 그녀를 해칠 수 있다는 겁니다.
+**Joël** : 제가 걱정하는 건 그녀가 아닙니다. 선생님이 찾는 것이 그녀를 해칠 수 있다는 겁니다.
 
 **Clément** : 공책 말씀이군요.
 
@@ -622,7 +622,7 @@
 
 **Clément** : 시세. 코트디부아르 광업부 장관. 아버지는 유지였고 사망. 아들은 1989년 파리에.
 
-**Hélène** : 그의 이력은 알아. 광산학교, 그리고 외무부에서 이어진 숱한 만찬.
+**Hélène** : 그의 이력은 알아. 법학, 은행, 그리고 외무부에서 이어진 숱한 만찬.
 
 **Clément** : 파리에서 그의 후견인은 누구였어?
 

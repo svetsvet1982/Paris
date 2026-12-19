@@ -16,7 +16,7 @@
 
 ### 장면 1. La buvette du port — 데그라 데 칸 항 카페, 오전 6시
 
-**Serveur** : Bonjour ! Qu'est-ce que je vous sers, mesdames, messieurs ?
+**Serveur** : Bonjour ! Qu'est-ce que je vous sers, madame, monsieur ?
 
 **Ouanzi** : Un café noir, sans sucre. Et un pain au chocolat, s'il en reste.
 
@@ -134,7 +134,7 @@
 
 **Serveuse** : Qu'est-ce que je vous apporte ? Un ti-punch ?
 
-**Clément** : Pas à midi. Un jus de citron vert et une assiette de accras, s'il vous plaît.
+**Clément** : Pas à midi. Un jus de citron vert et une assiette d'accras, s'il vous plaît.
 
 **Serveuse** : C'est pour un étranger, alors je mets moins de piment. Compris ?
 
@@ -270,7 +270,7 @@
 
 ### 장면 10. Le doute d'Aubry — 호텔 방, 오후 2시
 
-**Aubry** : Vous m'avez fait réveiller pour un bateau de pêche ?
+**Aubry** : Vous m'avez fait quitter une réunion pour un bateau de pêche ?
 
 **Clément** : Pour un bateau qui rencontre un cargo en pleine mer, et qui décharge onze caisses la nuit.
 
@@ -282,7 +282,7 @@
 
 **Clément** : Il prétend ne pas connaître le « Mahury II ». Je lui ai demandé de questionner Colibri.
 
-**Aubry** : Pourquoi cette précaution ? Colibri est sensé connaître la chaîne entière.
+**Aubry** : Pourquoi cette précaution ? Colibri est censé connaître la chaîne entière.
 
 **Clément** : Justement. Il vous a donné la date de l'« Anse Marie », mais jamais la rencontre en mer.
 
@@ -302,7 +302,7 @@
 
 **Ouanzi** : Alors, que faisons-nous du « Mahury II » ?
 
-**Clément** : Nous le suivons trois semaines, avec le lieutenante Hoarau et votre observateur.
+**Clément** : Nous le suivons trois semaines, avec la lieutenante Hoarau et votre observateur.
 
 **Ouanzi** : Sans rien arrêter ? Mes hommes vont m'en vouloir.
 
@@ -481,7 +481,7 @@
 
 **Clément** : 그럼 소개하죠. 라포르트, 지나가는 사람입니다. 연안 배에 관심이 있습니다.
 
-**Pêcheur** : 앤젤름이오. 삼십 년 고기를 잡고 번 건 없지만 다 봤소.
+**Pêcheur** : 앙셀름이오. 삼십 년 고기를 잡고 번 건 없지만 다 봤소.
 
 **Clément** : '마위리 투'는 어떻게 생각하십니까?
 
@@ -607,7 +607,7 @@
 
 ### 장면 10. Le doute d'Aubry — 호텔 방, 오후 2시
 
-**Aubry** : 어선 하나 때문에 저를 깨우셨습니까?
+**Aubry** : 어선 하나 때문에 저를 회의에서 빠져나오게 하셨습니까?
 
 **Clément** : 먼바다에서 화물선을 만나, 밤에 상자 열한 개를 내리는 배입니다.
 

@@ -90,6 +90,7 @@
 | de vous-même | B1 | 스스로, 자발적으로 | 5 |
 | déclarer une approche | B2 | 접근 사실을 신고하다 | 15 |
 | déjeuner sur le pouce | B1 | 간단히 서서/급히 점심을 먹다 | 17 |
+| demander un service | A2 | 부탁하다 | 12 |
 | se dérégler | B2 | 틀어지다, 이상해지다 | 5 |
 | le dernier maillon | B2 | 마지막 고리 | 10 |
 | deux sources | B1 | 출처 두 곳 (교차 확인) | 9 |
@@ -298,7 +299,6 @@
 | se rendre chez | B1 | ~에 가다, 찾아가다 | 5 |
 | rendre compte à | B1 | ~에게 보고하다 | 1 |
 | rendre service | B1 | 도와주다 | 13 |
-| rendre un service | B1 | 부탁을 들어주다 | 12 |
 | répondre de manière exacte | B2 | 정확하게 답하다 | 3 |
 | la réservation au nom de | A2 | ~ 이름으로 된 예약 | 11 |
 | Résumez-moi la situation | B1 | 상황을 요약해 보세요 | 9 |

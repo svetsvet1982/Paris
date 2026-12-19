@@ -80,7 +80,7 @@
 
 ### 장면 3. Chez soi — 클레망의 아파트, 오전 여덟 시 반
 
-**Voisine** : Monsieur Laporte ! Quelle surprise. On ne vous avait pas vu depuis des semaines.
+**Voisine** : Monsieur Laporte ! Quelle surprise. Ça fait des semaines qu'on ne vous a pas vu.
 
 **Clément** : Bonjour, madame Lefèvre. Un voyage professionnel un peu long.
 
@@ -94,7 +94,7 @@
 
 **Voisine** : Vous avez maigri, dites donc. Vous mangez bien, au moins ?
 
-**Clément** : Pas toujours. Ce soir, je ferai une vraie cuisine.
+**Clément** : Pas toujours. Ce soir, je cuisinerai pour de vrai.
 
 **Voisine** : Pâtes à l'ail ? Ou votre fameuse omelette aux herbes ?
 
@@ -180,7 +180,7 @@
 
 **Aubry** : Oui. Les autorités maliennes sont lentes.
 
-**Clément** : Pourtant, le message de l'ambassade qu'elle m'a transmis le soir de ce même jour disait : « La maison ne ferme jamais avant minuit. »
+**Clément** : Pourtant, le message de l'ambassade qu'elle m'a transmis le troisième soir disait : « La maison ne ferme jamais avant minuit. »
 
 **Aubry** : Une formule de politesse.
 
@@ -188,7 +188,7 @@
 
 **Aubry** : Je m'en souviens.
 
-**Clément** : Et l'en-tête qu'elle m'a lu portait l'heure d'émission : cinq heures du matin, trois heures avant que l'ambassade apprenne quoi que ce soit.
+**Clément** : Et l'en-tête qu'elle m'a lu portait l'heure d'émission : cinq heures du matin le deuxième jour, trois heures avant que le consulat apprenne quoi que ce soit. Ça ne colle pas.
 
 **Aubry** : Votre raisonnement est impeccable.
 
@@ -647,7 +647,7 @@
 
 **Clément** : 검은 공책이요? 어떻게 생겼는지 기억나세요?
 
-**Mère** : 왜 그러니? 목소리가 이상하구나.
+**Mère** : 천 표지에 붉은 고무줄이 달려 있었어. 왜 그러니? 목소리가 이상하구나.
 
 **Clément** : 아무것도 아니에요, 엄마. 힘든 출장에서 돌아와 피곤할 뿐이에요. 일요일에 들를게요.
 

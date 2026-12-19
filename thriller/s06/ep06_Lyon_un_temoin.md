@@ -52,9 +52,9 @@
 
 **La voisine** : Merci. Vous allez à Lyon pour le travail ?
 
-**Clément** : Pour un déjeuner. Un déjeuner important, d'après ce que je crois.
+**Clément** : Pour un déjeuner. Un déjeuner important, je crois.
 
-**La voisine** : À Lyon, on ne prend jamais un déjeuner à la légère. Vous irez où ?
+**La voisine** : À Lyon, on ne prend jamais un déjeuner à la légère. Où allez-vous manger ?
 
 **Clément** : Dans un bouchon, près de la Saône. Le nom m'échappe.
 
@@ -132,7 +132,7 @@
 
 **Bastide** : Une étude. Il y en a eu beaucoup, des études, et peu de lecteurs.
 
-**Clément** : Je vous écoute, si vous voulez bien me raconter votre quotidien de l'époque.
+**Clément** : Racontez-moi plutôt votre quotidien de l'époque, si vous le voulez bien.
 
 **Bastide** : Un quotidien très ennuyeux : des colonnes, des totaux, des signatures.
 
@@ -463,7 +463,7 @@
 
 **Bastide** : 연구라. 연구는 많았고 독자는 적었죠.
 
-**Clément** : 괜찮으시다면 그 시절 일상을 말씀해 주시는 걸 듣겠습니다.
+**Clément** : 괜찮으시다면 그 시절 일상을 들려주십시오.
 
 **Bastide** : 아주 따분한 일상이었죠. 열, 합계, 서명.
 
@@ -529,7 +529,7 @@
 
 **Clément** : 재촉하지 않습니다.
 
-*(두 분은 2분 동안 말없이 식사한다. 잔 소리와 홀의 말소리만 들린다.)*
+*(두 사람은 2분 동안 말없이 식사한다. 잔 소리와 홀의 말소리만 들린다.)*
 
 **Bastide** : 별난 청년이로군. 나를 몰아세우지 않다니.
 

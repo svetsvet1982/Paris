@@ -88,7 +88,7 @@
 
 **Clément** : « Soixante, quatre, K, trente, moins. »
 
-**Sorel** : 60, 4, K, 30, −. Une structure en cinq éléments. Continuez.
+**Sorel** : 60, 4, K, 30, −. Cinq éléments par ligne. Donnez-moi les deux suivantes.
 
 **Clément** : « Soixante et un, cinq, K, cinq, plus. » Puis : « Soixante-deux, quatre, D, quarante, cercle. »
 
@@ -417,7 +417,7 @@
 
 **Clément** : "육십, 사, K, 삼십, 빼기."
 
-**Sorel** : 60, 4, K, 30, −. 다섯 요소 구조군요. 계속하세요.
+**Sorel** : 60, 4, K, 30, −. 줄마다 다섯 요소군요. 다음 두 줄을 불러 주세요.
 
 **Clément** : "육십일, 오, K, 오, 더하기." 그다음 "육십이, 사, D, 사십, 동그라미."
 
@@ -425,7 +425,7 @@
 
 **Clément** : 저도 그렇게 생각했지만 확인하기엔 늦었습니다.
 
-**Sorel** : 전혀 늦지 않았어요. 적용해 보죠. 59년, 이번 지명은 세구. 60년, 사번 지명은 프랑스빌.
+**Sorel** : 전혀 늦지 않았어요. 적용해 보죠. 59년, 2번 지명은 세구. 60년, 4번 지명은 프랑스빌.
 
 **Clément** : 한 해 사이에 세구에서 프랑스빌로 사업이 옮겨 가는 사람, 혹은 집안이군요.
 

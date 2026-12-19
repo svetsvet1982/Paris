@@ -22,7 +22,7 @@
 
 **Moussa** : Votre rendez-vous au ministère, c'est à quelle heure ?
 
-**Clément** : À onze heures. J'ai deux heures devant moi.
+**Clément** : À onze heures. J'ai encore le temps.
 
 **Moussa** : Alors vous avez le temps d'aller au grand marché.
 
@@ -106,7 +106,7 @@
 
 **Le directeur** : Oui, le premier est fort comme la vie, le deuxième doux comme l'amour, le troisième léger comme la mort.
 
-**Clément** : Une belle façon de dire que le temps compte ici.
+**Clément** : Une belle façon de dire qu'ici, on prend son temps.
 
 **Le directeur** : Ici, on ne se presse pas pour parler d'affaires. D'abord les nouvelles de la famille.
 
@@ -363,7 +363,7 @@
 
 **Moussa** : 부처 면담은 몇 시입니까?
 
-**Clément** : 11시입니다. 두 시간 여유가 있어요.
+**Clément** : 11시입니다. 아직 시간이 있어요.
 
 **Moussa** : 그럼 큰 시장에 가실 시간이 있겠네요.
 
@@ -447,7 +447,7 @@
 
 **Le directeur** : 네, 첫 잔은 삶처럼 진하고, 둘째는 사랑처럼 달고, 셋째는 죽음처럼 가볍지요.
 
-**Clément** : 이곳에서는 시간이 중요하다는 아름다운 표현이군요.
+**Clément** : 이곳에서는 시간을 들인다는 걸 아름답게 말하는군요.
 
 **Le directeur** : 여기서는 사업 얘기를 서두르지 않습니다. 먼저 가족 안부를 묻죠.
 
@@ -471,7 +471,7 @@
 
 **Clément** : 지역 광물 계약의 안정성을 이해하고 싶어 합니다.
 
-**Le directeur** : 안정성은 야심찬 단어군요. 누구에게요? 국가입니까, 투자자입니까?
+**Le directeur** : 안정성이라니 거창한 단어군요. 누구에게요? 국가입니까, 투자자입니까?
 
 **Clément** : 둘 다였으면 합니다. 불안정한 계약은 누구에게도 득이 안 됩니다.
 

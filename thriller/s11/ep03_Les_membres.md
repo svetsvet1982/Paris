@@ -230,7 +230,7 @@
 
 **La femme de chambre** : Des dents de lait, des lettres d'amour déchirées, un jour même un dentier dans un verre.
 
-**Clément** : Je tâcherai de ne pas vous gâter la journée. Vous restez longtemps dans cet hôtel ?
+**Clément** : Je tâcherai de ne pas vous gâter la journée. Vous travaillez ici depuis longtemps ?
 
 **La femme de chambre** : Vingt-deux ans, monsieur. J'ai vu passer des ministres, des chanteurs et des gens qui ne sont jamais repartis.
 
@@ -352,7 +352,7 @@
 
 **La réceptionniste** : 호텔 편지지로 드릴까요, 일반 용지로 드릴까요?
 
-**Clément** : 일반 용지로요. 있으면 카드 형태, 아니면 빈 명함 같은 것도요.
+**Clément** : 일반 용지로요. 있으면 색인 카드, 아니면 빈 명함도요.
 
 **La réceptionniste** : 솔직히 그런 부탁은 처음 받아 봅니다.
 
@@ -588,7 +588,7 @@
 
 **Le barman** : 여기 있습니다, 손님. 이야기하고 싶으시면 제가 이 호텔 최고의 고해 상대입니다.
 
-**Clément** : 감사합니다. 하지만 오늘 밤은 말하는 것만큼은 할 수 없는 일입니다.
+**Clément** : 감사합니다. 하지만 오늘 밤 제가 절대 할 수 없는 일이 바로 말하는 겁니다.
 
 **Le barman** : 그럼 제가 제일 잘하는 걸 하죠. 입 다물고 서빙하는 것요.
 

@@ -98,7 +98,7 @@
 
 **Clément** : Merci de me recevoir si vite, commandante. Je sais que votre agenda est chargé.
 
-**Ouanzi** : Il l'est toujours. Mais un officier de Paris qui demande un entretien sans me convoquer à Paris, c'est assez rare pour mériter une heure.
+**Ouanzi** : Il l'est toujours. Mais un officier de Paris qui demande un entretien au lieu de me convoquer, c'est assez rare pour mériter une heure.
 
 **Clément** : J'ai pensé qu'il valait mieux venir que convoquer.
 
@@ -284,7 +284,7 @@
 
 ### 장면 11. Un rapport de liaison — 호텔 바, 저녁 8시
 
-*(Ouanzi arrive au bar de l'hôtel avec un cahier à couverture toile sous le bras. Elle le pose sur la table, fermé.)*
+*(Ouanzi arrive au bar de l'hôtel avec un cahier à couverture de toile sous le bras. Elle le pose sur la table, fermé.)*
 
 **Ouanzi** : Voici le cahier de liaison. Trois colonnes : « confirmé », « probable », « hypothèse ».
 
@@ -448,7 +448,7 @@
 
 **Clément** : 이렇게 빨리 만나 주셔서 감사합니다, 사령관님. 일정이 빠듯하실 텐데요.
 
-**Ouanzi** : 늘 그렇죠. 하지만 파리 장교가 저를 파리로 소환하지 않고 면담을 청하는 건 한 시간 낼 만큼 드문 일입니다.
+**Ouanzi** : 늘 그렇죠. 하지만 파리 장교가 저를 소환하는 대신 면담을 청하는 건 한 시간 낼 만큼 드문 일입니다.
 
 **Clément** : 부르기보다 찾아오는 편이 낫다고 생각했습니다.
 
@@ -602,7 +602,7 @@
 
 *(탁자에 다섯 명이 앉아 있다. 와지, 루, 국경 경찰 대위, 해군 여군 장교, 클레망이다.)*
 
-**Capitaine** : 우리 부서는 이 모임 창설에 의견을 구받지 못했다는 점을 분명히 하고 싶습니다.
+**Capitaine** : 우리 부서는 이 모임을 만들면서 의견을 요청받지 못했다는 점을 분명히 하고 싶습니다.
 
 **Clément** : 맞습니다, 대위님, 유감입니다. 이 자리에 계신 건 귀 부서가 다른 부서가 보지 못하는 승객들을 보기 때문입니다.
 
@@ -654,7 +654,7 @@
 
 **Ouanzi** : 완벽하게요. 하지만 오늘 밤은 이것만 말씀드리죠. 그 사람은 서명하는 데 익숙하지 않습니다.
 
-**Clément** : 찾아낼 수 있다 해도 두려워하지 않고 명령할 수 있는 사람이군요.
+**Clément** : 추적당할 걱정 없이 명령을 내릴 수 있는 사람이군요.
 
 **Ouanzi** : 아니면 명령할 권한이 없는 사람이죠. 두 가설이 같은 공책에 들어갑니다.
 

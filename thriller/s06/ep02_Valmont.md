@@ -138,7 +138,7 @@
 
 **Clément** : Un peu des deux. Disons un lecteur patient de vieux documents.
 
-**Dufresne** : Un métier d'avenir, c'est ce que l'on dit des vieux papiers.
+**Dufresne** : Les vieux papiers, un métier d'avenir : c'est ce que l'on dit.
 
 **Clément** : On le dit surtout à ceux qui n'ont pas d'autre métier.
 
@@ -148,9 +148,9 @@
 
 **Dufresne** : Avec méthode, monsieur Laporte. Un contrat, c'est d'abord une relation de confiance.
 
-**Clément** : Et ensuite ?
+**Clément** : Une relation de confiance entre qui, exactement ?
 
-**Dufresne** : Ensuite, c'est du droit. Du droit propre, du droit sans reproche.
+**Dufresne** : Entre les signataires. Et au-delà, c'est du droit. Du droit propre, du droit sans reproche.
 
 **Clément** : Vous citez volontiers le droit.
 
@@ -238,7 +238,7 @@
 
 **Dufresne** : Un mot qui revient n'est pas un mot qui ment.
 
-**Clément** : Non. Mais il a parfois été répété pour qu'on ne cherche plus ailleurs.
+**Clément** : Non. Mais il est parfois répété pour qu'on ne cherche plus ailleurs.
 
 **Dufresne** : Vous êtes un homme inquiétant, monsieur Laporte, sous vos airs de professeur.
 
@@ -258,7 +258,7 @@
 
 **Dufresne** : Un catalogue public ? Ce contrat n'y figure pas, à ma connaissance.
 
-**Clément** : Alors à ma connaissance, il y a des catalogues que vous ne connaissez pas.
+**Clément** : Alors il existe des catalogues que vous ne connaissez pas.
 
 **Dufresne** : C'est possible. Le monde est vaste, et les bibliothèques sont mal tenues.
 
@@ -284,7 +284,7 @@
 
 **Garnier** : Alors, ce déjeuner ? Tu as appris quelque chose ?
 
-**Clément** : Qu'on peut déjeuner pendant trois heures sans prononcer le mot essentiel.
+**Clément** : Qu'on peut déjeuner pendant deux heures sans prononcer le mot essentiel.
 
 **Garnier** : Poétique. Tu rentres au bureau ?
 
@@ -457,7 +457,7 @@
 
 **Clément** : 두 가지를 조금씩요. 오래된 문서를 끈기 있게 읽는 독자라고 해 두죠.
 
-**Dufresne** : 오래된 문서 읽는 일을 두고 미래가 있는 직업이라고들 하죠.
+**Dufresne** : 오래된 문서라, 미래가 있는 직업이라고들 하죠.
 
 **Clément** : 달리 직업이 없는 사람들에게 주로 하는 말이지요.
 
@@ -467,9 +467,9 @@
 
 **Dufresne** : 방법을 갖고서요, 라포르트 씨. 계약은 무엇보다 신뢰 관계니까요.
 
-**Clément** : 그다음은요?
+**Clément** : 정확히 누구와 누구 사이의 신뢰 관계입니까?
 
-**Dufresne** : 그다음은 법이죠. 깨끗한 법, 흠잡을 데 없는 법.
+**Dufresne** : 서명 당사자들 사이죠. 그 너머는 법이고요. 깨끗한 법, 흠잡을 데 없는 법.
 
 **Clément** : 법을 즐겨 인용하시는군요.
 
@@ -577,7 +577,7 @@
 
 **Dufresne** : 공개 목록이요? 제가 아는 한 그 계약은 거기 없습니다.
 
-**Clément** : 그렇다면 제가 아는 한, 당신이 모르는 목록이 있는 겁니다.
+**Clément** : 그렇다면 당신이 모르는 목록도 있는 거겠죠.
 
 **Dufresne** : 그럴 수 있죠. 세상은 넓고 도서관은 관리가 허술하니까요.
 
@@ -603,7 +603,7 @@
 
 **Garnier** : 그래서 점심은 어땠어? 뭔가 알아냈어?
 
-**Clément** : 세 시간을 점심 먹으면서도 핵심 단어를 한 번도 말하지 않을 수 있다는 것.
+**Clément** : 두 시간을 점심 먹으면서도 핵심 단어를 한 번도 말하지 않을 수 있다는 것.
 
 **Garnier** : 시적이네. 사무실로 돌아와?
 

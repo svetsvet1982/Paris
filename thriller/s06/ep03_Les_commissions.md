@@ -20,9 +20,9 @@
 
 **Clément** : Les voici : un taxi, un déjeuner, et deux tickets de métro.
 
-**La comptable** : Un déjeuner à quatre-vingt-douze euros ? Avenue Hoche ?
+**La comptable** : Un déjeuner avenue Hoche ? Le ticket indique quatre-vingt-douze euros pour deux.
 
-**Clément** : Mon hôte a réglé l'addition, mais j'ai gardé le détail de ma part : mon plat, mon kir et le pourboire.
+**Clément** : Mon hôte a réglé l'addition, mais j'ai gardé la note : je ne déclare que ma part, mon plat et mon kir.
 
 **La comptable** : Il faut un justificatif détaillé, avec la mention « repas de travail ».
 
@@ -114,7 +114,7 @@
 
 **Clément** : Pour brouiller les pistes. Chaque société est dans un pays différent.
 
-**Garnier** : Le Luxembourg, Malte, la Belgique. Et alors ?
+**Garnier** : Le Luxembourg, Malte, la Belgique. En quoi est-ce gênant ?
 
 **Clément** : Trois autorités, trois délais, trois secrets. Qui veut reconstituer la chaîne attend trois fois.
 
@@ -296,7 +296,7 @@
 
 **Clément** : Rien d'important. Une invitation à un colloque.
 
-**Garnier** : Un colloque sur quoi ? Je m'inscrirais volontiers à n'importe quoi qui sort du bureau.
+**Garnier** : Un colloque sur quoi ? Je m'inscrirais volontiers à n'importe quoi, pourvu que ça me sorte du bureau.
 
 **Clément** : L'histoire des coopérations. Tu ne t'ennuierais pas, il y a un buffet.
 
@@ -341,9 +341,9 @@
 
 **Clément** : 여기요. 택시 한 건, 점심 한 건, 지하철 표 두 장입니다.
 
-**La comptable** : 점심이 92유로요? 아브뉘 오슈에서요?
+**La comptable** : 아브뉘 오슈에서 점심이요? 영수증엔 두 사람에 92유로로 돼 있네요.
 
-**Clément** : 상대가 계산을 했지만 제 몫의 내역은 챙겨 뒀어요. 제 요리, 키르, 팁입니다.
+**Clément** : 상대가 계산을 했지만 계산서는 챙겨 뒀어요. 제 몫인 요리와 키르만 청구합니다.
 
 **La comptable** : 항목별 영수증이 필요하고 "업무 식사"라고 적혀 있어야 합니다.
 
@@ -435,7 +435,7 @@
 
 **Clément** : 흔적을 흐리려고. 회사마다 나라가 달라.
 
-**Garnier** : 룩셈부르크, 몰타, 벨기에. 그래서?
+**Garnier** : 룩셈부르크, 몰타, 벨기에. 그게 왜 문제야?
 
 **Clément** : 당국 셋, 기한 셋, 비밀 셋. 사슬을 복원하려면 세 번 기다려야 해.
 
@@ -595,7 +595,7 @@
 
 **Clément** : 말 없는 커피 한 잔, 약속합니다. 안녕히 주무세요, 모리스.
 
-**Morisse** : 잘 자. 다시 읽기 전에 불을 꺼, 더 잘 보일 거다.
+**Morisse** : 잘 자. 다시 읽기 전에 불을 꺼, 더 잘 보일 거야.
 
 **Clément** : 더 잘 보려고 끈다. 오래된 책처럼 말씀하시네요, 모리스.
 

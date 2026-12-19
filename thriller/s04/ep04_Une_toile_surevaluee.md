@@ -88,7 +88,7 @@
 
 **Clément** : Pour te dire pourquoi il l'est. J'applique quatre critères.
 
-**Garnier** : Je t'écoute. Tu veux un sandwich ?
+**Garnier** : Quatre ? Je ne m'en connais que deux. Tu veux un sandwich ?
 
 **Clément** : Volontiers, jambon-beurre. Premier critère : l'historique de prix.
 
@@ -96,11 +96,11 @@
 
 **Clément** : Deuxième critère : la comparaison avec des pairs. Les prix de ses pairs sont presque vingt fois plus bas.
 
-**Garnier** : Troisième ?
+**Garnier** : Vingt fois, c'est un gouffre. Mais un jeune peintre peut être soutenu par des gens qui comptent.
 
-**Clément** : Le réseau. Qui parle de lui ? Aucun critique sérieux, aucun musée, aucune foire.
+**Clément** : Justement, troisième critère, le réseau. Aucun critique sérieux, aucun musée, aucune foire ne parle de lui.
 
-**Garnier** : Et le quatrième ?
+**Garnier** : Un réseau vide et un prix vingt fois trop haut. Qu'est-ce qui t'inquiète encore ?
 
 **Clément** : Le vendeur anonyme et la rapidité du circuit : en dix-huit mois, de l'inconnu au catalogue.
 
@@ -118,7 +118,7 @@
 
 ### 장면 4. Au sous-sol — 화랑 지하 서류고
 
-**Inès** : Voici la boîte. Elle est sous « Propositions refusées ».
+**Inès** : Voici la boîte. Elle est rangée sous « Propositions refusées ».
 
 **Clément** : Merci. Vous m'accompagnez ou je lis seul ?
 
@@ -430,7 +430,7 @@
 
 **Clément** : 왜 높은지 말하려고. 내가 적용하는 기준이 네 가지 있어.
 
-**Garnier** : 들어 볼게. 샌드위치 먹을래?
+**Garnier** : 네 가지? 난 둘밖에 모르는데. 샌드위치 먹을래?
 
 **Clément** : 좋지, 잠봉뵈르로. 첫 번째 기준은 가격 이력.
 
@@ -438,11 +438,11 @@
 
 **Clément** : 두 번째는 동료 작가와의 비교. 동료들의 가격이 거의 스무 배나 낮아.
 
-**Garnier** : 세 번째는?
+**Garnier** : 스무 배면 깊은 골이지. 하지만 젊은 화가라도 영향력 있는 사람들이 밀어줄 수는 있어.
 
-**Clément** : 연결망. 누가 그를 이야기하나? 진지한 비평가도, 미술관도, 아트페어도 없어.
+**Clément** : 그래서 세 번째 기준이 연결망이야. 진지한 비평가도, 미술관도, 아트페어도 그를 말하지 않아.
 
-**Garnier** : 네 번째는?
+**Garnier** : 텅 빈 연결망에 스무 배 높은 가격이라. 아직도 뭐가 걸려?
 
 **Clément** : 익명의 판매자와 유통 속도. 18개월 만에 무명에서 카탈로그까지.
 
@@ -460,7 +460,7 @@
 
 ### 장면 4. Au sous-sol — 화랑 지하 서류고
 
-**Inès** : 상자 여기 있어요. "거절한 제안" 아래에 있었어요.
+**Inès** : 상자 여기 있어요. "거절한 제안" 항목에 있었어요.
 
 **Clément** : 고마워요. 같이 계실래요, 혼자 읽을까요?
 

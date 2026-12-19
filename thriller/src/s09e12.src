@@ -28,7 +28,7 @@ Boulangère: Il dit que vous êtes son meilleur élève et son plus grand regret
 ## 2. Le portillon — 모리스 집 앞, 정오
 > Un pavillon en meulière, un jardin sans prétention, un portillon qui grince. || 맷돌석으로 지은 단독주택, 소박한 정원, 삐걱거리는 쪽문.
 Morisse: Tu es en avance de deux minutes. Tu as toujours été ponctuel à l'excès. || 이 분 일찍 왔구나. 넌 늘 지나치게 시간을 잘 지켰지.
-Clément: Bonjour, Maurice. Vous avez maigri. || 안녕하세요, 모리스 선배님. 야위셨네요.
+Clément: Bonjour, Morisse. Vous avez maigri. || 안녕하세요, 모리스 선배님. 야위셨네요.
 Morisse: C'est le médecin qui m'a rendu ce service. Entre donc, tu laisses entrer le froid. || 의사가 해 준 서비스지. 어서 들어와, 찬바람이 들어온다.
 Clément: Je vous ai apporté du pain et une bouteille de Chinon. || 빵과 시농 와인 한 병을 가져왔습니다.
 Morisse: Un Chinon. Tu te souviens de mes goûts. Très bien. Pose tout sur la table. || 시농이라. 내 취향을 기억하는구나. 좋아. 전부 식탁에 놓아라.
@@ -49,11 +49,11 @@ Morisse: Le poulet est trop cuit. Je te l'avais dit. || 닭이 너무 익었다.
 Clément: Il a l'air parfait. Doré, juteux. || 완벽해 보이는데요. 노릇하고 촉촉합니다.
 Morisse: Tu mens avec politesse. C'est un progrès. || 예의 바르게 거짓말을 하는구나. 발전이다.
 Clément: Je tranche ? || 제가 썰까요?
-Morisse: Non. Tu couperais trop épais. Je tranche, tu ouvres le vin. || 아니. 너는 너무 두껍게 썰 거다. 내가 썰 테니 너는 와인을 따라.
+Morisse: Non. Tu couperais trop épais. Je tranche, tu ouvres le vin. || 아니. 너는 너무 두껍게 썰 거다. 내가 썰 테니 너는 와인을 열어라.
 Clément: Le tire-bouchon est toujours dans le tiroir de gauche ? || 코르크 따개는 아직 왼쪽 서랍에 있습니까?
 Morisse: Il y est depuis vingt ans. Les choses bougent moins que les gens. || 이십 년째 거기 있다. 물건은 사람보다 덜 움직이지.
 Clément: Voilà, il est ouvert. Je sers ? || 땄습니다. 따를까요?
-> Clément ouvre la bouteille, sert deux verres. || 클레망은 병을 따서 두 잔을 따른다.
+> Clément sert deux verres. || 클레망이 두 잔을 따른다.
 Morisse: À ta santé, mon garçon. || 건강을 위해, 얘야.
 Clément: À la vôtre. À ce qui reste. || 선배님 건강을 위해. 남은 것을 위해.
 Morisse: Qu'est-ce que tu veux dire, « ce qui reste » ? || "남은 것"이라니, 무슨 뜻이냐?
@@ -80,7 +80,7 @@ Morisse: Les réponses sont des énigmes qu'on a cessé de se poser. || 답이�
 > Ils se sont mis à table. Morisse reprend du poulet, Clément à peine. || 두 사람은 식탁에 앉았다. 모리스는 닭고기를 더 덜고, 클레망은 거의 손대지 않는다.
 Clément: Racontez-moi comment vous l'avez recruté. || 그를 어떻게 채용하셨는지 말씀해 주십시오.
 Morisse: Je le raconte volontiers. Il y a longtemps que personne ne me le demande. || 기꺼이 하지. 오래전부터 아무도 묻지 않았거든.
-Clément: Je vous écoute. || 듣겠습니다.
+Clément: Comment l'avez-vous repéré, au départ ? || 처음에 어떻게 알아보셨습니까?
 Morisse: Un concours interne, un jeune candidat sans appui, des notes brillantes. || 내부 시험이었다, 후원자 없는 젊은 응시자, 뛰어난 성적.
 Clément: Et vous avez pris le risque de le recommander ? || 그런데 위험을 무릅쓰고 추천하셨습니까?
 Morisse: J'ai écrit trois lignes. « Candidat sûr. Discret. À employer sans réserve. » || 세 줄을 썼다. "믿을 만한 응시자. 신중함. 유보 없이 채용할 것."
@@ -96,7 +96,7 @@ Morisse: Ou cela. Tu as toujours su finir mes phrases. || 아니면 그렇겠지
 
 ## 6. Le faux nom — 식탁, 오후 두 시
 Clément: Il avait vécu sous le nom d'un mort. Vous l'ignoriez ? || 그는 죽은 사람의 이름으로 살았습니다. 모르셨습니까?
-Morisse: Je ne l'ignorais pas. Je ne le savais pas. Il y a une différence. || 모르지 않았다고는 못 하지. 알지는 못했던 거다. 차이가 있다.
+Morisse: Je ne l'ignorais pas. Je ne le savais pas. Il y a une différence. || 모르지는 않았다. 하지만 안 것도 아니다. 차이가 있지.
 Clément: Cette différence vous arrange. || 그 차이가 선배님께 유리하군요.
 Morisse: Elle m'arrange, oui. Elle m'accuse aussi. Les deux. || 유리하지. 동시에 나를 고발하기도 한다. 둘 다야.
 Clément: Quand avez-vous commencé à soupçonner ? || 언제부터 의심하기 시작하셨습니까?
@@ -146,7 +146,7 @@ Morisse: Alors nous avons eu le même maître : le silence. || 그럼 우리는 
 ## 9. Ce que tu diras — 정원 문 앞, 오후 네 시
 Morisse: Qu'est-ce que tu vas mettre dans ton rapport ? || 보고서에 뭐라고 쓸 거냐?
 Clément: Qu'il y a eu un déjeuner, dans une atmosphère cordiale. || 화기애애한 분위기에서 점심을 했다고요.
-Morisse: C'est exact. Et ensuite ? || 맞는 말이다. 그다음은?
+Morisse: C'est exact. Et sur Garnier, qu'écris-tu ? || 맞는 말이다. 가르니에에 대해선 뭐라고 쓰지?
 Clément: Que vous avez reconnu avoir recommandé Garnier il y a plus de vingt-cinq ans. || 이십오 년도 더 전에 가르니에를 추천했다고 인정하셨다는 것.
 Morisse: C'est exact aussi. Rien d'autre ? || 그것도 맞다. 다른 건?
 Clément: Que vous ne m'avez pas demandé le destinataire de la copie. || 사본의 수령인을 제게 묻지 않으셨다는 것.
@@ -167,12 +167,12 @@ Clément: Il le prenait, autrefois. Pour aller travailler. || 예전에는 타�
 Agent de gare: Il me dit toujours bonsoir, même quand il ne monte pas. Les gens polis se font rares. || 타지 않을 때도 꼭 인사하세요. 예의 바른 분이 드물어졌죠.
 Clément: Il a une façon de dire bonsoir qui ressemble à un adieu. || 그분의 인사는 작별처럼 들립니다.
 Agent de gare: Les vieux, c'est ainsi. Vous avez l'air de quelqu'un qui a reçu une mauvaise nouvelle. || 어르신들은 그렇죠. 손님은 나쁜 소식을 들은 사람 같으세요.
-Clément: Pas encore. Mais je viens d'apprendre qu'on peut aimer quelqu'un et lui écrire un rapport. || 아직은요. 하지만 누군가를 사랑하면서 그에 대한 보고서를 쓸 수 있다는 걸 방금 알았습니다.
+Clément: Pas encore. Mais je viens d'apprendre qu'on peut aimer quelqu'un et écrire un rapport sur lui. || 아직은요. 하지만 누군가를 사랑하면서 그에 대한 보고서를 쓸 수 있다는 걸 방금 알았습니다.
 Agent de gare: Moi, je remplis des fiches d'incident. Ça n'a jamais fait pleurer personne. || 저는 사고 기록지를 씁니다. 그걸로 운 사람은 없어요.
 > Le téléphone de Clément vibre. Aubry. || 클레망의 전화가 진동한다. 오브리다.
 Aubry: Vous êtes allé chez lui. Ne me répondez pas, je le sais. || 그분 댁에 가셨군요. 대답은 마세요, 압니다.
 Clément: Je rédigerai le rapport ce soir, mot pour mot. Pas un adjectif de plus. || 오늘 밤 보고서를 한 글자도 다르지 않게 쓰겠습니다. 형용사 하나 더하지 않고요.
-Aubry: Écrivez la vérité. Quelqu'un s'en servira contre lui, mais ce ne sera pas vous. || 진실을 쓰세요. 누군가가 그에게 불리하게 쓰겠지만, 당신은 아닙니다.
+Aubry: Écrivez la vérité. Quelqu'un s'en servira contre lui, mais ce ne sera pas vous. || 진실을 쓰세요. 누군가가 그에게 불리하게 이용하겠지만, 당신은 아닙니다.
 Clément: Ce sera moi, madame. Même si ce sont d'autres mains. || 저일 겁니다, 국장님. 다른 사람의 손이라 해도요.
 > Le train entre en gare. Il monte, s'assoit près d'une fenêtre sans rien voir. || 열차가 역에 들어온다. 그는 올라타 창가에 앉고, 아무것도 보지 않는다.
 

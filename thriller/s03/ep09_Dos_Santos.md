@@ -20,7 +20,7 @@
 
 **Clément** : Déjà ce soir ? Nous pensions avoir encore deux jours.
 
-**Lucie** : Les gens importants envoient l'invitation le jour même. Ils veulent voir si vous êtes libre pour eux.
+**Lucie** : Les gens importants envoient l'invitation le jour même. Ils veulent voir si l'on est libre pour eux.
 
 **Clément** : Il y a une mention au dos ?
 
@@ -70,7 +70,7 @@
 
 **Aubry** : Elle observe la moitié gauche de la table, vous la moitié droite.
 
-**Clément** : Nous nous parlerons pendant le dîner ?
+**Clément** : Pourrons-nous nous parler pendant le dîner ?
 
 **Aubry** : Normalement, non. Vous échangerez après, dans la voiture, et jamais à l'hôtel.
 
@@ -140,7 +140,7 @@
 
 **Clément** : Enchanté, mon général. Vous avez dû voir beaucoup de choses.
 
-**Général Tavares** : Surtout des repas. Un homme comme moi survit par ses dîners.
+**Général Tavares** : Surtout des repas. Un homme comme moi survit grâce à ses dîners.
 
 **Dos Santos** : Et voici monsieur Almeida, de chez Hydrane. Vous avez sûrement des amis communs.
 
@@ -443,15 +443,15 @@
 
 **Clément** : 더 아름답겠지요.
 
-**Joaquim** : 더 아름답고, 맞습니다, 더 깁니다. 도스 산투스 씨는 손님들이 바다를 보기를 좋아하십니다.
+**Joaquim** : 더 아름답지요. 그리고 더 깁니다. 도스 산투스 씨는 손님들이 바다를 보기를 좋아하십니다.
 
-**Lucie** : 오래전부터 그분 밑에서 일하셨나요?
+**Lucie** : 오래전부터 그분 밑에서 일하고 계신가요?
 
 **Joaquim** : 11년입니다. 그전에는 석유 회사 트럭을 몰았어요.
 
 **Clément** : 힘든 일이었겠군요.
 
-**Joaquim** : 많이 다니지요. 하지만 아무와도 말을 못 했습니다. 여기서는 이야기를 합니다.
+**Joaquim** : 많이 다니지요. 하지만 아무하고도 말을 하지 못하지요. 여기서는 이야기를 합니다.
 
 *(뤼시가 백미러 속의 클레망을 쳐다본다. 그는 보지 못한 척한다.)*
 

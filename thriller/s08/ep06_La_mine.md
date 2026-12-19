@@ -258,7 +258,7 @@
 
 **La sœur** : Les confesseurs appellent cela d'un autre nom. Mais passons. Voici votre lit.
 
-**Clément** : Je vous remercie. Une dernière question : qui finance ce dispensaire fermé, derrière la cour ?
+**Clément** : Je vous remercie. Une dernière question : qui finance ces murs de dispensaire sans toit, derrière la cour ?
 
 **La sœur** : Une fondation appelée Bakota. Elle a envoyé un chèque une fois, puis ses avocats.
 
@@ -602,7 +602,7 @@
 
 **La sœur** : 고해 사제들은 다른 이름으로 부르죠. 그건 넘어가요. 여기가 침대예요.
 
-**Clément** : 감사합니다. 마지막 질문인데, 마당 뒤의 문 닫힌 진료소는 누가 자금을 댔습니까?
+**Clément** : 감사합니다. 마지막 질문인데, 마당 뒤의 지붕 없는 진료소 벽체는 누가 자금을 댔습니까?
 
 **La sœur** : 바코타라는 재단입니다. 수표를 한 번 보내고, 그다음엔 변호사들을 보냈어요.
 

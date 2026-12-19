@@ -104,7 +104,7 @@
 
 **Madame Gaudin** : Nous allons bien nous entendre. Commençons par les questions classiques.
 
-**Clément** : Je vous écoute.
+**Clément** : Allez-y, je n'ai pas peur des classiques.
 
 ### 장면 4. Les questions classiques — 면접실, 오전 11시
 
@@ -164,7 +164,7 @@
 
 **Madame Gaudin** : C'est la direction commerciale qui a décidé. Moi, je ne pose pas de questions.
 
-**Clément** : Les bons candidats posent des questions, vous disiez.
+**Clément** : Poser des questions, c'est une qualité, disiez-vous tout à l'heure.
 
 **Madame Gaudin** : Les candidats, oui. Les salariés, c'est autre chose.
 
@@ -254,7 +254,7 @@
 
 **Clément** : Parfaitement. Je ne vous mettrai pas en difficulté.
 
-**Madame Gaudin** : Si on vous demande, je vous ai trouvé trop qualifié.
+**Madame Gaudin** : Si on me demande, je dirai que je vous ai trouvé trop qualifié.
 
 **Clément** : C'est une très bonne raison.
 
@@ -441,13 +441,13 @@
 
 **Madame Gaudin** : 우리는 잘 맞겠어요. 일반적인 질문부터 시작하죠.
 
-**Clément** : 듣겠습니다.
+**Clément** : 그러시죠, 뻔한 질문은 두렵지 않습니다.
 
 ### 장면 4. Les questions classiques — 면접실, 오전 11시
 
 **Madame Gaudin** : 5년 뒤에 어디에 계실 것 같습니까?
 
-**Clément** : 아직 문 닫지 않은 회사에 있겠죠. 그것만으로도 성공이겠죠.
+**Clément** : 아직 문 닫지 않은 회사에 있겠죠. 그것만으로도 성공일 테니까요.
 
 **Madame Gaudin** : 유머가 있으시군요, 좋습니다.
 
@@ -501,7 +501,7 @@
 
 **Madame Gaudin** : 영업 이사진이 결정했습니다. 저는 질문하지 않아요.
 
-**Clément** : 좋은 지원자는 질문한다고 하셨잖아요.
+**Clément** : 질문하는 건 장점이라고 아까 말씀하셨잖아요.
 
 **Madame Gaudin** : 지원자는 그렇죠. 직원은 다른 얘기예요.
 

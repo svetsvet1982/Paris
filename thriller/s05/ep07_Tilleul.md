@@ -24,7 +24,7 @@
 
 **Morisse** : À sept heures, un homme qui répond à la deuxième sonnerie fait ses bagages.
 
-**Clément** : Je vais à Rouen, voir le voisin d'Orme-Durand.
+**Clément** : Je vais à Rouen, voir le voisin de la mère d'Orme-Durand.
 
 **Morisse** : Non. Posez cette valise.
 
@@ -230,7 +230,7 @@
 
 **Morisse** : Je vous écoute. Pas de noms, vous le savez.
 
-**Clément** : Le tilleul est payé tous les mois, par un compte à Lyon. Un visa automatique.
+**Clément** : Le tilleul est payé tous les mois, sur un compte à Lyon. Un visa automatique.
 
 **Morisse** : Intéressant. Qui l'a recruté, à l'origine ?
 
@@ -274,7 +274,7 @@
 
 **Clément** : Comment sais-tu que j'ai demandé les tableaux de service ?
 
-**Garnier** : C'était sur le formulaire. Je te l'ai fait remplir, tu te souviens ?
+**Garnier** : C'était sur le formulaire. Je t'ai aidé à le remplir, tu te souviens ?
 
 **Clément** : C'est vrai. Pardon, je suis fatigué.
 
@@ -363,13 +363,13 @@
 
 **Morisse** : 아침 일곱 시에 두 번째 벨에야 받는 사람은 짐을 싸는 중이죠.
 
-**Clément** : 루앙에 갑니다, 오름뒤랑의 이웃을 만나러요.
+**Clément** : 루앙에 갑니다, 오름뒤랑 어머니의 이웃을 만나러요.
 
 **Morisse** : 아니요. 가방 내려놓으세요.
 
 **Clément** : 왜요? 그 알리바이는 한 사람에게만 달려 있습니다.
 
-**Morisse** : 바로 그래서요. 너무 일찍 가면 사람들이 그에게 관심 있다는 걸 알려 주는 셈입니다.
+**Morisse** : 바로 그래서요. 너무 일찍 가면 우리가 그에게 관심 있다는 걸 알려 주는 셈입니다.
 
 **Clément** : 그가 저보다 먼저 이웃에게 전화하면요?
 
@@ -409,7 +409,7 @@
 
 **Clément** : 커피를 보고 있습니다.
 
-**Morisse** : 좋아요. 당신 메모에서 제 기억으로 재구성한 겁니다.
+**Morisse** : 좋아요. 당신 메모를 바탕으로 제 기억에서 재구성한 겁니다.
 
 **Clément** : 제 메모요? 아무것도 드린 적이 없는데요.
 
@@ -513,7 +513,7 @@
 
 **Clément** : 뒷문의 정의 그대로군요.
 
-**Aubry** : 문이나 찾아보세요. 따라오지 마세요.
+**Aubry** : 그 뒷문들은 당신께 맡기죠. 따라오지 마세요.
 
 **Clément** : 마지막으로 하나요. 그의 채용에 누가 서명했습니까?
 
@@ -613,7 +613,7 @@
 
 **Clément** : 근무표를 요청한 걸 어떻게 알아?
 
-**Garnier** : 서식에 적혀 있었잖아. 내가 쓰게 해 줬고, 기억나?
+**Garnier** : 서식에 적혀 있었잖아. 쓰는 걸 내가 도와줬고, 기억나?
 
 **Clément** : 맞아. 미안, 피곤해서.
 

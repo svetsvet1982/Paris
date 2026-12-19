@@ -72,11 +72,11 @@
 
 **Standardiste** : C'est très bien conçu. Monsieur Benali pense à tout.
 
-**Clément** : Sauf à sa propre disparition. Cette page-là manque.
+**Clément** : Sauf sa propre disparition. Cette page-là manque.
 
 **Standardiste** : Un procédé parfait ne prévoit pas le départ de son auteur, alors ?
 
-**Clément** : Voilà. Appelez le téléphone de Samir, je veux l'entendre moi-même.
+**Clément** : Voilà. Appelez Samir sur son portable, je veux l'entendre moi-même.
 
 **Standardiste** : Ça ne sonne même pas, monsieur. Seulement une tonalité d'erreur.
 
@@ -450,7 +450,7 @@
 
 **Clément** : 그거면 충분합니다. 사용 중입니까?
 
-**Opératrice** : 어제 밤 10시부터 정지되었습니다.
+**Opératrice** : 어젯밤 10시부터 정지되었습니다.
 
 **Clément** : 가입자 요청으로 정지된 겁니까?
 
@@ -460,7 +460,7 @@
 
 **Opératrice** : 별말씀을요. 좋은 하루 되세요.
 
-**Clément** : 당신도 좋은 하루 되세요.
+**Clément** : 그쪽도 좋은 하루 되세요.
 
 ### 장면 5. Le point de repli — 파로 정원, 오후 2시 40분
 

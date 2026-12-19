@@ -84,7 +84,7 @@
 
 *(Maïga parle vite, en zarma, d'un ton souriant et rassurant.)*
 
-*(Il rit beaucoup et baisse la voix à la fin. Clément remarque que ce n'est pas la même chose qu'à lui.)*
+*(Il rit beaucoup et baisse la voix à la fin. Clément remarque que ce n'est pas le ton qu'il a eu avec lui.)*
 
 **Maïga** : Voilà, c'est fait. Un ancien client, très bavard.
 
@@ -122,9 +122,9 @@
 
 **Maïga** : Bon choix. Alors, monsieur Duret, parlons affaires pendant que l'on nous prépare le repas.
 
-**Clément** : Je vous écoute.
+**Clément** : Quelles affaires ? Moi, je ne cherche que des pompes.
 
-**Maïga** : Une société qui s'appelle Orelys cherche des terrains, dans le nord. Vous en avez entendu parler ?
+**Maïga** : Justement : une société qui s'appelle Orelys cherche des terrains, dans le nord. Vous en avez entendu parler ?
 
 **Clément** : Non, jamais. C'est une entreprise d'eau ?
 
@@ -156,7 +156,7 @@
 
 **Maïga** : Je lui parlais d'Orelys, justement. Une entreprise qui cherche à s'installer.
 
-**Le fonctionnaire** : Orelys ? Ces gens-là ne m'ont rien envoyé. Un petit dossier, très léger.
+**Le fonctionnaire** : Orelys ? Ces gens-là ne m'ont envoyé qu'un petit dossier, très léger.
 
 **Maïga** : C'est justement pour ça que je les aide. Ils sont discrets, mais pas riches.
 
@@ -355,7 +355,7 @@
 | 15 | évaluer (un intermédiaire) | B2 | (중개인을) 평가하다 | 장면 7 |
 | 16 | Une bonne source ne ment pas, elle choisit | B2 | 좋은 정보원은 거짓말하지 않고 선택한다 | 장면 7 |
 | 17 | Je m'en méfie | B1 | 나는 그것을 경계한다 | 장면 9 |
-| 18 | rendre un service | B1 | 부탁을 들어주다 | 장면 9 |
+| 18 | demander un service | A2 | 부탁하다 | 장면 9 |
 | 19 | en main propre | B1 | 직접 전달하여 | 장면 9 |
 | 20 | une méthode d'approche | B2 | 접근 수법 | 장면 10 |
 | 21 | le brouillon | B1 | 초안 | 장면 10 |
@@ -434,7 +434,7 @@
 
 *(마이가는 자르마어로 웃음 띤 안심시키는 어조로 빠르게 말한다.)*
 
-*(그는 많이 웃고 끝에서는 목소리를 낮춘다. 클레망은 자신에게 한 말과 같지 않음을 알아챈다.)*
+*(그는 많이 웃고 끝에서는 목소리를 낮춘다. 클레망은 그 어조가 자신에게 썼던 어조와 다르다는 것을 알아챈다.)*
 
 **Maïga** : 끝났습니다. 아주 수다스러운 옛 고객이에요.
 
@@ -472,9 +472,9 @@
 
 **Maïga** : 좋은 선택입니다. 자, 뒤레 씨, 음식이 나오는 동안 사업 얘기를 합시다.
 
-**Clément** : 듣고 있습니다.
+**Clément** : 무슨 사업이요? 저는 펌프만 찾고 있는데요.
 
-**Maïga** : 오렐리스라는 회사가 북쪽에서 땅을 찾고 있습니다. 들어 보셨나요?
+**Maïga** : 바로 그 얘기입니다. 오렐리스라는 회사가 북쪽에서 땅을 찾고 있습니다. 들어 보셨나요?
 
 **Clément** : 아니요, 처음 듣습니다. 물 관련 회사입니까?
 
@@ -506,7 +506,7 @@
 
 **Maïga** : 마침 오렐리스 얘기를 하고 있었습니다. 자리 잡으려는 기업이죠.
 
-**Le fonctionnaire** : 오렐리스요? 그쪽에서는 제게 보낸 게 없습니다. 아주 가벼운 서류 하나뿐이에요.
+**Le fonctionnaire** : 오렐리스요? 그쪽에서 제게 보낸 건 아주 가벼운 서류 하나뿐입니다.
 
 **Maïga** : 그래서 제가 돕고 있는 겁니다. 조용하긴 하지만 부자는 아니에요.
 

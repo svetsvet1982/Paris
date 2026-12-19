@@ -290,7 +290,7 @@
 
 **Clément** : Le fil mène ici, madame. À l'intérieur de ces murs. Probablement au quatrième étage.
 
-**Aubry** : Probablement. Vous n'avez pas écrit « certainement ».
+**Aubry** : Probablement. Vous n'avez pas dit « certainement ».
 
 **Clément** : Mon piège avait une porte dérobée. Le bordereau passe par Garnier. Le résultat ne prouve donc pas grand-chose.
 
@@ -627,7 +627,7 @@
 
 **Clément** : 실은 여기로 이어집니다, 국장님. 이 벽 안쪽, 아마 4층으로요.
 
-**Aubry** : "아마도"군요. "분명히"라고 쓰지 않으셨네요.
+**Aubry** : "아마도"군요. "분명히"라고 하지 않으셨네요.
 
 **Clément** : 제 함정에는 비밀 통로가 있었습니다. 송장은 가르니에를 거치죠. 그래서 결과가 크게 증명하는 건 없습니다.
 
@@ -635,7 +635,7 @@
 
 **Clément** : 감찰이 말하는 걸 듣기보다 제가 직접 인정하는 편이 낫습니다.
 
-**Aubry** : 그럼 다시 합시다. 봉투 없이, 한 사람에게만 구두로 한 정보로요.
+**Aubry** : 그럼 다시 합시다. 봉투 없이, 한 사람에게만 구두로 주는 정보로요.
 
 **Clément** : 가르니에에게만, 구두로요. 그게 베이루트에 나타나면 더 이상 의심할 여지가 없습니다.
 

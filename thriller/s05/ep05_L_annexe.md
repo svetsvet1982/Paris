@@ -324,7 +324,7 @@
 
 **Voisine** : Bonsoir, monsieur Laporte. Vous avez reçu du courrier ?
 
-**Clément** : Oui, une carte postale de Meudon. Le tampon date de ce matin.
+**Clément** : Oui, une carte postale de Meudon. Le tampon date d'hier.
 
 **Voisine** : Vous avez l'air soucieux, ce soir.
 
@@ -348,7 +348,7 @@
 
 **Clément** : Merci, madame. À demain.
 
-*(Il monte l'escalier, la carte contre sa poitrine. Morisse a écrit cela ce matin, par prudence, ou parce qu'il sait déjà. Demain, je lui parlerai de vive voix.)*
+*(Il monte l'escalier, la carte contre sa poitrine. Morisse a écrit cela hier, par prudence, ou parce qu'il sait déjà. Demain, je lui parlerai de vive voix.)*
 
 ---
 
@@ -419,7 +419,7 @@
 
 **Clément** : 더 정확히는 말할 수 없어. 원칙 알잖아.
 
-**Orme** : 누구보다 잘 알지. 매주 월요일에 내가 상기시키는걸.
+**Orme** : 누구보다 잘 알지. 매주 월요일에 내가 상기시키잖아.
 
 *(그가 약식 서명을 하고 도장을 찍기 전에 주저한다.)*
 
@@ -501,7 +501,7 @@
 
 **Clément** : 동의하지 않으십니까?
 
-**Fabre** : 아니요, 그럼요. 지하 저장고처럼 조용하죠. 농담이에요, 용서하세요.
+**Fabre** : 아뇨, 그렇죠. 지하 저장고처럼 조용하죠. 농담이에요, 용서하세요.
 
 **Clément** : 지하 저장고도 나름의 매력이 있죠, 파브르 씨.
 
@@ -685,7 +685,7 @@
 
 **Voisine** : 안녕하세요, 라포르트 씨. 우편물 받으셨나요?
 
-**Clément** : 네, 뫼동에서 온 엽서요. 소인은 오늘 아침이에요.
+**Clément** : 네, 뫼동에서 온 엽서요. 소인은 어제 날짜예요.
 
 **Voisine** : 오늘 저녁은 걱정스러워 보이세요.
 
@@ -709,4 +709,4 @@
 
 **Clément** : 고마워요, 부인. 내일 봬요.
 
-*(그는 엽서를 가슴에 대고 계단을 오른다. 모리스가 오늘 아침 신중해서 쓴 것이거나 이미 알고 있는 것이다. 내일 직접 이야기해야 한다.)*
+*(그는 엽서를 가슴에 대고 계단을 오른다. 모리스가 어제 이것을 쓴 건 신중해서이거나 이미 알고 있어서다. 내일 직접 이야기해야 한다.)*

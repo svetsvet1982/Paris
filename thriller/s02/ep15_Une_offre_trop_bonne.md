@@ -104,7 +104,7 @@
 
 **Clément** : Non, merci. Une carte reste une preuve : je la garde sur moi, dans une enveloppe.
 
-**Réceptionniste** : Comme vous voulez. Vous aviez donné votre nom à quelqu'un d'autre que nous ?
+**Réceptionniste** : Comme vous voulez. Vous avez donné votre nom à quelqu'un d'autre que nous ?
 
 **Clément** : Non. Alors il l'a lu sur votre registre, ou quelqu'un le lui a donné.
 
@@ -220,9 +220,9 @@
 
 **Kessler** : Deux thés à la menthe, s'il vous plaît ! Voici donc ma proposition.
 
-**Clément** : Je vous écoute.
+**Clément** : Voyons ça. Quelle mission, exactement ?
 
-**Kessler** : Un contrat de douze mois, renouvelable. Dix mille euros par mois.
+**Kessler** : Une mission de douze mois, renouvelable. Dix mille euros par mois.
 
 **Clément** : Dix mille euros par mois pour une analyse de marché ?
 
@@ -549,9 +549,9 @@
 
 **Kessler** : 민트 차 두 잔 주세요! 자, 제 제안은 이렇습니다.
 
-**Clément** : 듣겠습니다.
+**Clément** : 어디 봅시다. 정확히 어떤 임무입니까?
 
-**Kessler** : 12개월 계약, 갱신 가능. 월 만 유로입니다.
+**Kessler** : 12개월 임무, 갱신 가능. 월 만 유로입니다.
 
 **Clément** : 시장 분석에 월 만 유로요?
 

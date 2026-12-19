@@ -118,7 +118,7 @@
 
 **Clément** : Voici les annotations des copies : le « six » du conteneur, le « dix-huit » du transporteur.
 
-**Expert** : Les boucles sont identiques, la barre du sept aussi.
+**Expert** : Les boucles sont identiques, la queue du six aussi.
 
 **Clément** : Et voici un vieux bordereau signé de Samir, de l'an dernier.
 
@@ -441,7 +441,7 @@
 
 **Clément** : 사본의 주석들입니다. 컨테이너의 "6", 운송업체의 "18"이죠.
 
-**Expert** : 고리 모양이 같고 7의 가로획도 같습니다.
+**Expert** : 고리 모양이 같고 6의 꼬리도 같습니다.
 
 **Clément** : 그리고 이건 작년 사미르가 서명한 오래된 전표입니다.
 
@@ -481,7 +481,7 @@
 
 **Clément** : 자리를 비웠다는 것까지만 말할 수 있어.
 
-**Collègue** : 그런데도 그렇게 성실하고 믿음직했는데.
+**Collègue** : 그렇게 성실하고 믿음직한 사람이었는데.
 
 **Clément** : 바로 그게 문제야. 믿음직한 사람은 좀처럼 의심하지 않으니까.
 
@@ -529,7 +529,7 @@
 
 **Clément** : 저에게는 그저 정확해 보입니다.
 
-**Aubry** : 아니면 그것이 정확해야만 하는 겁니다. 그런 일은 있습니다.
+**Aubry** : 아니면 당신에게는 그게 정확해야 하는 거겠죠. 그런 일은 있습니다.
 
 ### 장면 7. La nuance — 같은 방, 이어서
 

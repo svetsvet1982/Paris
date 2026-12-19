@@ -84,7 +84,7 @@
 
 **Clément** : Je ne suis rien de tel. Je suis un homme qui cherche, voilà tout.
 
-**Keïta** : Tu cherches un livre, et tu ne sais pas encore qu'on le trouve sur la bouche des gens.
+**Keïta** : Tu cherches un livre, et tu ne sais pas encore qu'on le trouve dans la bouche des gens.
 
 **Clément** : J'aimerais le trouver ailleurs, sur une table, par exemple.
 
@@ -160,7 +160,7 @@
 
 **Clément** : Alors apprenez-moi à les lire.
 
-**Keïta** : La clef est dans les verbes. Vernay n'écrit jamais « il a donné », mais « il a permis ».
+**Keïta** : La clef est dans les verbes, quand il en emploie. Plus loin, Vernay n'écrit jamais « il a donné », mais « il a permis ».
 
 **Clément** : Permettre, c'est ne pas empêcher. Donc l'autre avait déjà un pouvoir.
 
@@ -300,7 +300,7 @@
 
 **Le veilleur** : Tout Bamako la connaît. Peu de gens osent boire le troisième.
 
-**Clément** : Je le boirai. Pouvez-vous me laisser le briquet sur la table ?
+**Clément** : Je le boirai. Pouvez-vous ajouter des allumettes sur le plateau ?
 
 **Le veilleur** : Bien sûr. Vous brûlez des papiers ? Faites-le dans la cuvette, par prudence.
 
@@ -343,7 +343,7 @@
 | 17 | Je ne perds pas le contrôle, je perds le sommeil | C1 | 통제가 아니라 잠을 잃는다 | 장면 7 |
 | 18 | se faire attendre | B2 | 기다리게 하다 | 장면 8 |
 | 19 | Méfiez-vous des gens qui lisent si bien | C1 | 그렇게 잘 읽는 사람들을 조심하라 | 장면 9 |
-| 20 | de mémoire | B2 | 기억에 의지해 | 장면 10 |
+| 20 | une mémoire à utiliser vite | C1 | 빨리 써야 할 기억 | 장면 9 |
 
 ---
 
@@ -423,7 +423,7 @@
 
 **Clément** : 다른 곳에서, 이를테면 책상 위에서 찾고 싶습니다.
 
-**Keïta** : 그럼 따라오게. 다만 조건을 들어 두게. 한 쪽만 읽는다.
+**Keïta** : 그럼 따라오게. 다만 조건을 들어 두게. 한 쪽만 읽게.
 
 **Clément** : 사진은 찍지 않고요?
 
@@ -495,7 +495,7 @@
 
 **Clément** : 그럼 읽는 법을 가르쳐 주십시오.
 
-**Keïta** : 열쇠는 동사에 있네. 베르네는 "주었다"라고 쓰지 않고 "허락했다"라고 쓰지.
+**Keïta** : 열쇠는 동사에 있네, 그가 동사를 쓸 때는. 뒤쪽에서 베르네는 "주었다"라고 쓰지 않고 "허락했다"라고 쓰지.
 
 **Clément** : 허락한다는 건 막지 않았다는 뜻이죠. 상대에게 이미 권력이 있었다는 말이고요.
 
@@ -543,7 +543,7 @@
 
 **Clément** : 그럼 왜 이 쪽을 보여 주셨습니까?
 
-**Keïta** : 공책이 존재한다는 걸 알려 주려고. 내가 그 있는 곳을 안다는 것도. 그리고 나 없이는 찾지 못한다는 것도.
+**Keïta** : 공책이 존재한다는 걸 알려 주려고. 그게 어디 있는지 내가 안다는 것도. 그리고 나 없이는 찾지 못한다는 것도.
 
 **Clément** : 제안입니까?
 
@@ -589,7 +589,7 @@
 
 **Awa** : 아버지, 또 식탁에서 저희를 짝지어 주시려는 건 아니죠.
 
-**Keïta** : 아무도 짝지어 주지 않는다. 셈하는 사람답게 지켜볼 뿐이지.
+**Keïta** : 아무도 짝지어 주지 않네. 셈하는 사람답게 지켜볼 뿐이지.
 
 ### 장면 9. Le fil qu'on tire — 호텔 정원, 밤 열한 시
 
@@ -635,9 +635,9 @@
 
 **Le veilleur** : 바마코 사람은 다 압니다. 셋째 잔을 감히 마시는 사람은 드물지만요.
 
-**Clément** : 마시겠습니다. 라이터를 탁자 위에 두고 가 주시겠어요?
+**Clément** : 마시겠습니다. 쟁반에 성냥도 좀 얹어 주시겠어요?
 
-**Le veilleur** : 물론이죠. 종이를 태우시나요? 조심하시게 세면대에서 하세요.
+**Le veilleur** : 물론이죠. 종이를 태우시나요? 안전하게 세면대에서 하세요.
 
 **Clément** : 조언 감사합니다. 손님들의 습관을 잘 아시는군요.
 

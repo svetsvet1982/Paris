@@ -18,7 +18,7 @@
 
 **L'agent** : Good morning. Bonjour, plutôt. Vous parlez français ?
 
-**Clément** : Un peu d'anglais, beaucoup de français. Je vous écoute.
+**Clément** : Un peu d'anglais, beaucoup de français. Comme vous préférez.
 
 **L'agent** : Quel est le but de votre séjour au Royaume-Uni ?
 
@@ -116,21 +116,21 @@
 
 **Crane** : Un : nous échangeons de l'information, jamais de la source.
 
-**Clément** : Deux ?
+**Clément** : Donc je peux vous demander ce que vous savez, mais pas qui vous l'a dit.
 
-**Crane** : Deux : ce que l'on donne doit coûter autant que ce que l'on reçoit. Pas plus, pas moins.
+**Crane** : Exactement. Deux : ce que l'on donne doit coûter autant que ce que l'on reçoit. Pas plus, pas moins.
 
 **Clément** : Pourquoi pas plus ? La générosité est une vertu.
 
 **Crane** : En espionnage, c'est un aveu de faiblesse. Celui qui donne trop espère quelque chose.
 
-**Clément** : Et trois ?
+**Clément** : Et si l'on ignore ce que vaut une information ?
 
-**Crane** : Trois : on ne prétend jamais ignorer ce que l'autre sait déjà. Cela évite des silences coûteux.
+**Crane** : Alors on se tait. Et trois : on ne prétend jamais ignorer ce que l'autre sait déjà. Cela évite des silences coûteux.
 
-**Clément** : Je vous ai donc déjà fait perdre trois minutes.
+**Clément** : Alors je ne ferai pas semblant : je sais que ce déjeuner est un interrogatoire déguisé.
 
-**Crane** : Pas du tout. Vous venez de me faire gagner votre confiance.
+**Crane** : Tant mieux. Vous venez de gagner un peu de ma confiance.
 
 **Clément** : Que souhaitez-vous savoir ?
 
@@ -196,7 +196,7 @@
 
 **Clément** : Alors à chacun sa tournée. Le sort décidera.
 
-**Crane** : Pile ou face ? Face, je prends.
+**Crane** : Pile ou face ? Face, je paie.
 
 **Clément** : Pile. Je paie. Bien joué.
 
@@ -272,7 +272,7 @@
 
 **Le chef de poste** : Dans quel secteur de Paris ?
 
-**Clément** : Le septième, à quatre cents mètres près. Notre siège est dans le rayon, et un café où nous allons tous aussi.
+**Clément** : Le septième, à quatre cents mètres près. Notre siège est dans le rayon, ainsi qu'un café où nous allons tous.
 
 **Le chef de poste** : Un café ? Lequel ?
 
@@ -356,7 +356,7 @@
 
 **L'agent** : 굿모닝. 아니, 본주르가 낫겠네요. 프랑스어 하십니까?
 
-**Clément** : 영어는 조금, 프랑스어는 많이요. 말씀하세요.
+**Clément** : 영어는 조금, 프랑스어는 많이요. 편하신 대로 하세요.
 
 **L'agent** : 영국 방문 목적이 무엇입니까?
 
@@ -454,7 +454,7 @@
 
 **Crane** : 하나, 우리는 정보를 교환하지 출처를 교환하지 않습니다.
 
-**Clément** : 둘은요?
+**Clément** : 그럼 무엇을 아시는지는 물어도, 누가 말했는지는 못 묻겠군요.
 
 **Crane** : 둘, 주는 것은 받는 것만큼 값이 나가야 합니다. 더도 덜도 아닙니다.
 
@@ -462,13 +462,13 @@
 
 **Crane** : 첩보에서 그건 약점의 고백입니다. 너무 많이 주는 사람은 뭔가를 바라는 법이죠.
 
-**Clément** : 셋은요?
+**Clément** : 정보의 값을 모르면요?
 
 **Crane** : 셋, 상대가 이미 아는 것을 모르는 척하지 않습니다. 값비싼 침묵을 피할 수 있죠.
 
-**Clément** : 그렇다면 벌써 삼 분을 낭비하게 했군요.
+**Clément** : 그럼 모르는 척하지 않겠습니다. 이 점심이 위장된 심문이라는 걸 압니다.
 
-**Crane** : 전혀요. 당신은 방금 제게 당신의 신뢰를 벌어 주셨습니다.
+**Crane** : 다행이군요. 방금 제 신뢰를 조금 얻으셨습니다.
 
 **Clément** : 무엇을 알고 싶으십니까?
 

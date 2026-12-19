@@ -8,7 +8,7 @@
 | 난이도 | B1~B2 |
 | 분량 | 대사 131턴 · 장면 10개 · 핵심 표현 20개 |
 
-> 클레망은 구청 호적 창구에서 Tilleul(다니엘 르벨)의 1998년 사망 기록을 확인한다. 사망증명서의 양식과 의사 서명은 몇 년 뒤에야 존재한 것이고, 그가 죽었다는 날짜 이후에도 그의 서명이 매달 나온다. 같은 문서를 일주일 전 누군가 먼저 열람했다는 사실까지 드러난다.
+> 클레망은 구청 호적 창구에서 Tilleul(다니엘 르벨)의 1998년 사망 기록을 확인한다. 사망증명서의 양식과 의사 서명은 몇 년 뒤에야 존재한 것이고, 그가 죽었다는 날짜 이후에도 그의 서명이 분기마다 나온다. 같은 문서를 일주일 전 누군가 먼저 열람했다는 사실까지 드러난다.
 
 ---
 
@@ -112,7 +112,7 @@
 
 **Clément** : « Revel, Daniel Jean, né à Rouen le douze mars mil neuf cent cinquante-deux. »
 
-**L'agente** : Décédé à Paris, domicile, trente et un rue de Charenton. Déclarant : un voisin, monsieur Perrin.
+**L'agente** : Décédé à Paris, à son domicile, trente et un rue de Charenton. Déclarant : un voisin, monsieur Perrin.
 
 **Clément** : Heure du décès : trois heures vingt. Il y a un témoin supplémentaire ?
 
@@ -290,7 +290,7 @@
 
 **Aubry** : Je regarde. Cela ressemble à ce que je craignais.
 
-**Clément** : Et surtout, quelqu'un continue de signer en son nom, chaque trimestre, jusqu'à il y a trois semaines.
+**Clément** : Et surtout, quelqu'un continue de signer en son nom, chaque trimestre, jusqu'il y a trois semaines.
 
 **Aubry** : Quelqu'un d'ici ? Dans cette maison ?
 

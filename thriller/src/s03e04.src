@@ -21,7 +21,7 @@ Mercier: Au marché des Capucins. Je veux vous voir marcher dans la foule. || �
 Lucie: Qu'est-ce que nous allons apprendre, aujourd'hui ? || 오늘은 무엇을 배웁니까?
 Mercier: Le brossage. Comment passer un objet à quelqu'un sans que personne le remarque. || 스쳐 가기입니다. 아무도 눈치채지 못하게 물건을 건네는 법이죠.
 Clément: Comme un pickpocket, mais à l'envers. || 소매치기 같은데 반대로 하는 거군요.
-Mercier: Exactement. Un pickpocket prend, l'agent donne. La technique est identique. || 정확합니다. 소매치기는 가져가고 요원은 줍니다. 기술은 같죠.
+Mercier: Exactement. Un pickpocket prend, l'agent donne. La technique est identique. || 정확합니다. 소매치기는 가져가고 요원은 건넵니다. 기술은 같죠.
 Lucie: Avec les mains ? Ou avec des sacs ? || 손으로요? 가방으로요?
 Mercier: Vous verrez. Finissez votre café, madame Brandt. || 보시면 압니다. 커피 마저 드세요, 브란트 양.
 
@@ -86,7 +86,7 @@ Le marchand d'épices: Du safran, monsieur ? Du curry ? Du piment d'Espelette ? 
 Clément: Je regarde seulement, merci. Combien coûte le safran ? || 구경만 하는 중이에요, 감사합니다. 사프란은 얼마인가요?
 Le marchand d'épices: Dix euros le gramme. C'est le prix de l'or rouge. || 1그램에 10유로입니다. 붉은 금값이죠.
 Lucie: Pardon, monsieur. Je passe. || 실례합니다, 지나갈게요.
-> Lucie frôle Clément. Il lâche le sac pour attraper le paquet, mais le paquet tombe. || 뤼시가 클레망을 스친다. 그가 가방을 놓고 꾸러미를 건네려다 꾸러미를 떨어뜨린다.
+> Lucie frôle Clément. Il lâche le sac pour attraper le paquet, mais le paquet tombe. || 뤼시가 클레망을 스친다. 그가 가방을 놓고 꾸러미를 꺼내려다 떨어뜨린다.
 Le marchand d'épices: Monsieur, vous avez perdu quelque chose ! Ça roule par terre ! || 손님, 뭘 떨어뜨리셨어요! 바닥으로 굴러가요!
 Clément: Oh, merci. Excusez-moi, c'est mon savon. || 아, 감사합니다. 죄송해요, 제 비누예요.
 Le marchand d'épices: Du savon ? Au marché ? Vous êtes drôle, vous ! || 비누요? 시장에서요? 재미있는 분이네요!

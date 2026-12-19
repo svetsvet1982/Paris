@@ -232,7 +232,7 @@
 
 **Aubry** : C'est une occasion. Mais je ne vous la rends pas facile.
 
-**Clément** : Je vous écoute.
+**Clément** : Une occasion de quoi, exactement ?
 
 **Aubry** : Asseyez-vous. Vous allez comprendre pourquoi vous, et pas un autre.
 
@@ -250,7 +250,7 @@
 
 **Clément** : Quel est le soupçon ?
 
-**Aubry** : Un plan de circuit, propre à un composant destiné aux satellites, a été proposé à l'étranger.
+**Aubry** : Le plan de circuit d'un composant destiné aux satellites a été proposé à l'étranger.
 
 **Clément** : Proposé par qui ?
 
@@ -284,7 +284,7 @@
 
 **Aubry** : Personne, au début. Vous arrivez comme visiteur officiel et vous observez.
 
-**Clément** : Je rends compte à vous seule ?
+**Clément** : Je ne rends compte qu'à vous ?
 
 **Aubry** : À moi seule. Pas à Garnier, pas au bureau des affaires internes.
 
@@ -326,7 +326,7 @@
 
 **Clément** : Merci. Je m'en souviendrai.
 
-*(Clément finit sa soupe. Il pense à la règle d'Aubry : pas de collègue, pas d'ami. Il sourit quand même.)*
+*(Clément finit sa soupe. Il pense à la règle d'Aubry : pas d'amis, seulement des collègues. Il sourit quand même.)*
 
 **Garnier** : Déjà fini ? Tu manges comme tu parles : vite et peu.
 
@@ -531,7 +531,7 @@
 
 **Clément** : 맞습니다.
 
-**La greffière** : "질문: 당신 생각에는 누가 가져갔습니까? 답변: 가설은 말하지 않겠다."
+**La greffière** : "질문: 당신 생각에는 누가 가져갔습니까? 답변: 가설은 말하지 않는 편이 좋겠습니다."
 
 **Clément** : 고발에 관한 문장이 빠졌습니다.
 
@@ -569,7 +569,7 @@
 
 **Clément** : 징계를 예상해야 합니까?
 
-**Aubry** : 아니요. 아니, 당신이 생각하는 형태로는 아닙니다.
+**Aubry** : 아니요. 정확히는, 당신이 생각하는 형태로는 아닙니다.
 
 **Clément** : 이해가 안 됩니다.
 
@@ -579,7 +579,7 @@
 
 **Aubry** : 기회예요. 하지만 쉽게 만들어 주지는 않을 겁니다.
 
-**Clément** : 듣겠습니다.
+**Clément** : 정확히 무엇을 위한 기회입니까?
 
 **Aubry** : 앉아요. 왜 다른 사람이 아니라 당신인지 이해하게 될 겁니다.
 
@@ -661,7 +661,7 @@
 
 **Clément** : 읽을 자료 하나. 그게 다야.
 
-**Garnier** : 거짓말을 잘하네, 나한테만 빼고.
+**Garnier** : 거짓말 잘하네. 하지만 나한테는 안 통해.
 
 **Clément** : 거짓말 아니야. 난 그 사무실에 없었어.
 
@@ -673,7 +673,7 @@
 
 **Clément** : 고마워. 기억해 둘게.
 
-*(클레망은 수프를 비운다. 오브리의 규칙을 떠올린다. 동료도 친구도 없다. 그래도 그는 웃는다.)*
+*(클레망은 수프를 비운다. 오브리의 규칙을 떠올린다. 친구는 없고 동료만 있다. 그래도 그는 웃는다.)*
 
 **Garnier** : 벌써 다 먹었어? 먹는 것도 말하는 것처럼 빠르고 적게 하네.
 

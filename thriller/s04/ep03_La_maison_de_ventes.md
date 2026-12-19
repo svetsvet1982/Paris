@@ -154,7 +154,7 @@
 
 **Odile** : Oui, l'incrément est fixé à l'avance. Cela évite les surprises.
 
-**Maître Guérin** : Un dernier mot pour cinquante-cinq ? Adjugé ! Au numéro quarante-six.
+**Maître Guérin** : Cinquante-cinq, une fois, deux fois... Adjugé ! Au numéro quarante-six.
 
 **Clément** : Adjugé. Ce mot est presque une cérémonie.
 
@@ -292,11 +292,11 @@
 
 **Garnier** : Pivoine, c'est moi. Tu as pu noter quelque chose à la vente ?
 
-**Clément** : Lot cent douze, Théo Brandel, première vente publique. Estimation de quatre cent à six cent mille euros.
+**Clément** : Lot cent douze, Théo Brandel, première vente publique. Estimation de quatre cent mille à six cent mille euros.
 
 **Garnier** : Quatre cent mille pour un inconnu ? Qui vend ?
 
-**Clément** : « Collection particulière », donc anonyme. Mais le numéro de dossier ressemble à la commande de Rouvière.
+**Clément** : « Collection particulière », donc anonyme. Mais le numéro de dossier ressemble à celui de la commande de Rouvière.
 
 **Garnier** : Ressemble comment ?
 
@@ -356,7 +356,7 @@
 
 **Clément** : 눈에 띄는 것도 하나의 독립된 업무군요.
 
-**Odile** : 이 바닥에선 그래요. 금요일엔 모두가 베르디에 경매사에 들러요.
+**Odile** : 이 바닥에선 그래요. 금요일엔 모두가 베르디에 경매 하우스에 들러요.
 
 **Clément** : 이름은 압니다. 아주 오래된 곳이죠?
 
@@ -442,7 +442,7 @@
 
 **Claire** : 아냉 대표님! 72번 작품 보러 오셨어요?
 
-**Odile** : 그중 하나요. 경매사 전문가 클레르 오뱅이에요. 이쪽은 쥘리앵 마르샬.
+**Odile** : 그중 하나요. 이 하우스의 전문가 클레르 오뱅이에요. 이쪽은 쥘리앵 마르샬.
 
 **Claire** : 반갑습니다. 표면을 더 가까이 보시겠어요? 확대경 여기 있어요.
 
@@ -486,7 +486,7 @@
 
 **Odile** : 네, 증가폭은 사전에 정해져 있어요. 놀랄 일을 막아 주죠.
 
-**Maître Guérin** : 5만 5천 마지막 한 번? 낙찰! 46번 응찰자에게요.
+**Maître Guérin** : 5만 5천, 한 번, 두 번... 낙찰! 46번 응찰자에게요.
 
 **Clément** : 낙찰. 이 단어는 거의 의식이군요.
 
@@ -524,7 +524,7 @@
 
 **Clément** : 걸린 금액이 막대해도요?
 
-**Odile** : 특히요. 가요, 이 그림 앞에 서 있지 마세요, 우리가 탐내는 것처럼 보이겠어요.
+**Odile** : 특히요. 가요, 이 그림 앞에 계속 서 있지 말죠. 우리가 탐내는 것처럼 보이겠어요.
 
 *(클레망은 마지막으로 돌아본다. 라벨의 작은 파일 번호가 전에 본 다른 번호들과 닮아 있다.)*
 
@@ -628,7 +628,7 @@
 
 **Garnier** : 무명 작가에 40만이라고? 판매자는 누구야?
 
-**Clément** : "개인 소장"이라 익명이야. 하지만 파일 번호가 루비에르 주문서와 비슷해.
+**Clément** : "개인 소장"이라 익명이야. 하지만 파일 번호가 루비에르 주문서 번호와 비슷해.
 
 **Garnier** : 어떻게 비슷한데?
 

@@ -52,7 +52,7 @@
 
 **Clément** : À Nantes, en mille neuf cent quatre-vingt-neuf. Mon père était pharmacien.
 
-**Garnier** : Pas de « tu » dans ta tête, Clément. Il n'y a plus de Clément. Réponds comme à un entretien.
+**Garnier** : Plus de Clément dans ta tête. Il n'y a que Julien. Réponds comme à un entretien.
 
 **Clément** : Pardon. Je suis né à Nantes. Mon père tenait une pharmacie près de la gare.
 
@@ -70,7 +70,7 @@
 
 **Garnier** : Bien. Et ensuite, il y a un trou de deux ans. Que dis-tu ?
 
-**Clément** : J'ai travaillé à Lisbonne pour un courtier indépendant. Je ne conseille que sur de l'art contemporain portugais.
+**Clément** : J'ai travaillé à Lisbonne pour un courtier indépendant. Je ne conseillais que sur l'art contemporain portugais.
 
 **Garnier** : Tu connais un artiste portugais ?
 
@@ -260,7 +260,7 @@
 
 **Clément** : Alors je serai attentif à ce qu'ils voient.
 
-**Odile** : Demain, un client vient à seize heures. Vous assisterez, sans parler.
+**Odile** : Demain, un client vient à seize heures. Vous y assisterez, sans parler.
 
 **Clément** : Sans parler ? Je suis payé pour me taire ?
 
@@ -268,7 +268,7 @@
 
 ### 장면 9. Le premier soir — 센 강변, 저녁
 
-**Garnier** : Alors, comment s'est passé le jour un de Julien Marchal ?
+**Garnier** : Alors, comment s'est passé le premier jour de Julien Marchal ?
 
 **Clément** : Elle a lu mon dossier trois fois. Elle m'a posé une seule question piège.
 
@@ -306,7 +306,7 @@
 
 **Clément** : Oui, maman. J'ai déjeuné avec une collègue, un poulet rôti.
 
-**Garnier** : Et ton frère ? Tu es allé au cimetière le mois dernier ?
+**Garnier** : Et ton frère ? Tu es allé au cimetière ?
 
 **Clément** : Pas encore, maman. Je irai le premier dimanche du mois prochain.
 
@@ -398,7 +398,7 @@
 
 **Clément** : 낭트에서, 1989년에요. 아버지는 약사였습니다.
 
-**Garnier** : 머릿속에서 "너"는 없어, 클레망. 이제 클레망은 없어. 면접처럼 대답해.
+**Garnier** : 머릿속에 클레망은 없어. 쥘리앵뿐이야. 면접처럼 대답해.
 
 **Clément** : 미안. 낭트에서 태어났습니다. 아버지는 역 근처에서 약국을 하셨어요.
 
@@ -492,7 +492,7 @@
 
 **Inès** : 안녕하세요! 새로 오신 분이죠? 판매 담당 이네스예요. 제가 안을 한 바퀴 안내해 드릴게요.
 
-**Clément** : 쥘리앵 마르샬입니다. 반갑습니다. 아냉 대표님이 전부 보여 주실 거라고 하셨어요.
+**Clément** : 쥘리앵 마르샬입니다. 반갑습니다. 아냉 대표님이 이네스 씨가 전부 보여 주실 거라고 하셨어요.
 
 **Inès** : 전부는 좀 과한 말이고요. 여기가 안내 데스크, 칸막이 뒤가 오달의 사무실이에요.
 
@@ -574,7 +574,7 @@
 
 **Clément** : 소리 지르는 상사보다는 낫네요.
 
-**Inès** : 네, 하지만 소리 지르는 사람은 적어도 어디까지 왔는지는 알 수 있죠.
+**Inès** : 네, 하지만 소리 지르는 사람은 적어도 지금 어떤 상황인지는 알 수 있죠.
 
 **Clément** : 채용을 자주 하나요?
 
@@ -652,7 +652,7 @@
 
 **Clément** : 네, 엄마. 동료와 점심 먹었어요, 로스트 치킨요.
 
-**Garnier** : 그리고 네 형은? 지난달에 묘지에 갔니?
+**Garnier** : 그리고 네 형은? 묘지에는 갔니?
 
 **Clément** : 아직요, 엄마. 다음 달 첫 일요일에 갈게요.
 

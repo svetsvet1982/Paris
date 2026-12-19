@@ -10,8 +10,8 @@
 ## 1. Les notes de frais — 경리과 창구, 오전 9시
 La comptable: Bonjour, monsieur Laporte. Vous avez vos justificatifs de la semaine ? || 안녕하세요, 라포르트 씨. 이번 주 증빙 서류 가져오셨나요?
 Clément: Les voici : un taxi, un déjeuner, et deux tickets de métro. || 여기요. 택시 한 건, 점심 한 건, 지하철 표 두 장입니다.
-La comptable: Un déjeuner à quatre-vingt-douze euros ? Avenue Hoche ? || 점심이 92유로요? 아브뉘 오슈에서요?
-Clément: Mon hôte a réglé l'addition, mais j'ai gardé le détail de ma part : mon plat, mon kir et le pourboire. || 상대가 계산을 했지만 제 몫의 내역은 챙겨 뒀어요. 제 요리, 키르, 팁입니다.
+La comptable: Un déjeuner avenue Hoche ? Le ticket indique quatre-vingt-douze euros pour deux. || 아브뉘 오슈에서 점심이요? 영수증엔 두 사람에 92유로로 돼 있네요.
+Clément: Mon hôte a réglé l'addition, mais j'ai gardé la note : je ne déclare que ma part, mon plat et mon kir. || 상대가 계산을 했지만 계산서는 챙겨 뒀어요. 제 몫인 요리와 키르만 청구합니다.
 La comptable: Il faut un justificatif détaillé, avec la mention « repas de travail ». || 항목별 영수증이 필요하고 "업무 식사"라고 적혀 있어야 합니다.
 Clément: Je peux l'écrire de ma main ? || 제가 손으로 적어도 되나요?
 La comptable: Je préfère le tampon du restaurant. Sinon, j'imprime un état sur l'honneur. || 식당 도장이 있는 게 좋아요. 아니면 서약서 양식을 출력해 드릴게요.
@@ -60,7 +60,7 @@ Garnier: Me revoilà, avec ton café. Tu dessines quoi ? || 나 왔어, 커피 �
 Clément: Une chaîne : Valmont au départ, un compte à l'arrivée, trois relais entre les deux. || 사슬이야. 출발은 발몽, 도착은 계좌, 그 사이에 중계 셋.
 Garnier: Pourquoi trois, quand un seul suffirait ? || 하나로 충분한데 왜 셋이야?
 Clément: Pour brouiller les pistes. Chaque société est dans un pays différent. || 흔적을 흐리려고. 회사마다 나라가 달라.
-Garnier: Le Luxembourg, Malte, la Belgique. Et alors ? || 룩셈부르크, 몰타, 벨기에. 그래서?
+Garnier: Le Luxembourg, Malte, la Belgique. En quoi est-ce gênant ? || 룩셈부르크, 몰타, 벨기에. 그게 왜 문제야?
 Clément: Trois autorités, trois délais, trois secrets. Qui veut reconstituer la chaîne attend trois fois. || 당국 셋, 기한 셋, 비밀 셋. 사슬을 복원하려면 세 번 기다려야 해.
 Garnier: Pendant ce temps, l'argent est déjà ailleurs. || 그동안 돈은 벌써 다른 곳에 가 있겠네.
 Clément: Exactement. Et les petites retenues, tu les vois ? Cinq cent mille, quatre cent mille, trois cent mille. || 바로 그거야. 작은 공제들 보여? 50만, 40만, 30만.
@@ -145,7 +145,7 @@ Morisse: Va lentement. Dans les archives, ceux qui courent perdent leurs lunette
 Clément: Je vous raconterai ce que j'aurai trouvé. || 찾은 것을 말씀드리겠습니다.
 Morisse: Ne me raconte rien. Apporte-moi un café, un jour, et tais-toi. || 아무것도 말하지 마. 언제 커피나 한 잔 가져오고 입은 다물어.
 Clément: Un café sans un mot, c'est promis. Bonne nuit, Maurice. || 말 없는 커피 한 잔, 약속합니다. 안녕히 주무세요, 모리스.
-Morisse: Bonne nuit. Éteins la lumière avant de relire, tu verras mieux. || 잘 자. 다시 읽기 전에 불을 꺼, 더 잘 보일 거다.
+Morisse: Bonne nuit. Éteins la lumière avant de relire, tu verras mieux. || 잘 자. 다시 읽기 전에 불을 꺼, 더 잘 보일 거야.
 Clément: Éteindre pour mieux voir. Vous parlez comme un vieux livre, Maurice. || 더 잘 보려고 끈다. 오래된 책처럼 말씀하시네요, 모리스.
 
 ## 10. Le pli — 우편물실, 다음 날 아침 8시 40분
@@ -157,7 +157,7 @@ Le préposé: Le cahier de réception, ici. Et la date, s'il vous plaît. || 수
 Clément: Voilà. Le cachet est intact, c'est déjà une bonne nouvelle. || 됐습니다. 봉인이 멀쩡하니 일단 좋은 소식이네요.
 Garnier: Salut. Tu reçois du courrier, maintenant ? Moi, je n'en reçois que du syndicat. || 안녕. 이제 우편물도 받아? 나는 노조 쪽에서밖에 안 오는데.
 Clément: Rien d'important. Une invitation à un colloque. || 별것 아냐. 학술 대회 초대장이야.
-Garnier: Un colloque sur quoi ? Je m'inscrirais volontiers à n'importe quoi qui sort du bureau. || 무슨 주제야? 사무실에서 벗어날 수만 있으면 뭐든 등록하고 싶은데.
+Garnier: Un colloque sur quoi ? Je m'inscrirais volontiers à n'importe quoi, pourvu que ça me sorte du bureau. || 무슨 주제야? 사무실에서 벗어날 수만 있으면 뭐든 등록하고 싶은데.
 Clément: L'histoire des coopérations. Tu ne t'ennuierais pas, il y a un buffet. || 협력의 역사야. 뷔페도 있으니 지루하진 않을 거야.
 Garnier: Ah, l'histoire des coopérations. Ça sonne comme un enterrement. || 아, 협력의 역사라. 장례식처럼 들리네.
 Clément: Les deux ont du buffet, du moins. || 적어도 둘 다 뷔페는 있잖아.

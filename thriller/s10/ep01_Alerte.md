@@ -138,7 +138,7 @@
 
 **Paul** : À moitié. Vous m'attrapez entre la douche et le café, et votre voix grave est inquiétante.
 
-**Clément** : Je vous veux au service avant neuf heures, avec votre matériel d'analyse d'images.
+**Clément** : Je vous attends au service avant neuf heures, avec votre matériel d'analyse d'images.
 
 **Paul** : Pour quelle zone ? Que je sache quelles cartes emporter.
 
@@ -276,7 +276,7 @@
 
 **Inès** : Je n'arrive pas à croire que nous partons pour de bon.
 
-**Clément** : Croyez-le, c'est plus économe en forces que d'en douter.
+**Clément** : Croyez-le, ça coûte moins d'énergie que d'en douter.
 
 **Paul** : J'ai laissé trois messages à mon voisin pour qu'il nourrisse le chat.
 

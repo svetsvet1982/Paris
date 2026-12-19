@@ -166,7 +166,7 @@
 
 **Clément** : Je n'aime pas les dettes, même petites. Surtout petites.
 
-**Sandrine** : À propos : avez-vous préparé votre rapport pour Aubry ?
+**Sandrine** : À propos : avez-vous préparé votre rapport pour la directrice ?
 
 ### 장면 6. Les trois paragraphes — 분석실, 오후 3시
 
@@ -208,7 +208,7 @@
 
 **Clément** : Oui, directrice. Trois pages. Je commence par les faits.
 
-**Aubry** : Je vous écoute.
+**Aubry** : Allez-y, mais soyez concis. Je n'ai pas toute la soirée.
 
 **Clément** : Le laboratoire partenaire est financé par une fondation, elle-même financée par une fiducie luxembourgeoise.
 
@@ -504,7 +504,7 @@
 
 **Sandrine** : 십 분 뒤에 올게요. 아무에게도 문 열어 주지 마세요.
 
-*(상드린가 젖은 채 종이봉투를 들고 돌아온다.)*
+*(상드린이 젖은 채 종이봉투를 들고 돌아온다.)*
 
 **Clément** : 벌써 돌아왔어요? 흠뻑 젖었네요.
 
@@ -558,7 +558,7 @@
 
 **Clément** : 네, 국장님. 세 쪽입니다. 사실부터 말씀드리겠습니다.
 
-**Aubry** : 듣겠습니다.
+**Aubry** : 하세요, 간결하게요. 저녁 내내 시간이 있는 건 아니에요.
 
 **Clément** : 협력 연구소는 재단의 지원을 받고, 그 재단은 룩셈부르크 신탁의 지원을 받습니다.
 
@@ -574,7 +574,7 @@
 
 **Aubry** : 정관은 갖고 있나요?
 
-**Clément** : 사본이 있습니다. 상드린가 오늘 아침 받았어요.
+**Clément** : 사본이 있습니다. 상드린이 오늘 아침 받았어요.
 
 **Aubry** : 그것을 원합니다, 초안도 전부요.
 

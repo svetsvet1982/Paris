@@ -44,7 +44,7 @@
 
 **Morisse** : Si vous dites « Roy a menti » et que quelqu'un vous entend, Roy est déjà condamnée.
 
-**Clément** : Alors il faut ne jamais dire les noms.
+**Clément** : Alors il ne faut jamais dire les noms.
 
 **Morisse** : Exactement. Il faut une langue à nous.
 
@@ -54,7 +54,7 @@
 
 **Morisse** : Je vais vous donner trois règles pour les noms de code, et vous les respecterez.
 
-**Clément** : Je vous écoute.
+**Clément** : Des règles, pour de simples surnoms ?
 
 **Morisse** : Première règle : le nom de code ne doit rien dire de la personne.
 
@@ -392,7 +392,7 @@
 
 **Morisse** : 별칭에 관한 규칙 세 가지를 드릴 테니 지키세요.
 
-**Clément** : 듣겠습니다.
+**Clément** : 단순한 별명에 규칙까지 필요합니까?
 
 **Morisse** : 첫째 규칙. 별칭은 그 사람에 대해 아무것도 말해선 안 됩니다.
 

@@ -58,7 +58,7 @@
 
 **La conseillère** : Cinq cents euros, c'est tout à fait possible. Vous avez une pièce d'identité ?
 
-**Clément** : Voici mon passeport. Je pourrais aussi ouvrir une carte de paiement internationale ?
+**Clément** : Voici mon passeport. Je pourrais aussi obtenir une carte de paiement internationale ?
 
 **La conseillère** : Votre carte actuelle fonctionne à l'étranger, mais il faut activer l'option.
 
@@ -88,7 +88,7 @@
 
 **L'analyste** : Il peut être vague, ce qui revient presque au même. « Honoraires de conseil », par exemple.
 
-**Clément** : Troisième colonne ?
+**Clément** : Et l'argent lui-même, où est-il indiqué ?
 
 **L'analyste** : Le montant et la devise. Puis le pays de la banque de la contrepartie.
 
@@ -280,7 +280,7 @@
 
 **Clément** : Je sais. Mais ces fonds sont arrivés en neuf jours, par étapes, avec des libellés presque identiques.
 
-**Aubry** : Un schéma de lavage, vous croyez ?
+**Aubry** : Un schéma de blanchiment, vous croyez ?
 
 **Clément** : Je crois que quelqu'un évite qu'on voie d'où l'argent vient.
 
@@ -300,7 +300,7 @@
 
 **Clément** : Le résumé du flux, une page, pour le dossier de la direction.
 
-**Garnier** : Lis-le moi.
+**Garnier** : Lis-le-moi.
 
 **Clément** : « De janvier à juin, un million deux cent mille euros entrent dans la société Delorme. »
 
@@ -433,7 +433,7 @@
 
 **L'analyste** : 모호할 수는 있죠, 거의 같은 거예요. 예를 들어 "자문 수수료".
 
-**Clément** : 셋째 열은요?
+**Clément** : 그럼 돈 자체는 어디에 나와 있죠?
 
 **L'analyste** : 금액과 통화입니다. 그리고 상대 은행의 국가.
 
@@ -625,7 +625,7 @@
 
 **Clément** : 압니다. 하지만 이 돈은 9일 동안 단계별로, 거의 같은 적요로 도착했습니다.
 
-**Aubry** : 세탁 구조라고 보십니까?
+**Aubry** : 자금세탁 구조라고 보십니까?
 
 **Clément** : 누군가 돈의 출처가 보이지 않게 한다고 봅니다.
 
@@ -645,7 +645,7 @@
 
 **Clément** : 흐름 요약. 본부 서류용으로 한 쪽이야.
 
-**Garnier** : 읽어 줘 봐.
+**Garnier** : 읽어 봐 줘.
 
 **Clément** : "1월에서 6월 사이 120만 유로가 들로름 회사로 들어온다."
 

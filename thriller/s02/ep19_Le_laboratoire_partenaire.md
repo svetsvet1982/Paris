@@ -312,7 +312,7 @@
 
 **Aubry** : Bien. Que comptez-vous écrire dans votre rapport ?
 
-**Clément** : Pas « le Conseil finance le laboratoire ». Plutôt « un fil conduit à Halden ».
+**Clément** : Pas « Halden finance le laboratoire ». Plutôt « un fil conduit à Halden ».
 
 **Aubry** : Pourquoi cette prudence ?
 
@@ -568,7 +568,7 @@
 
 **Clément** : 접니다. 급한 질문인데, 표에 룩셈부르크 신탁이 있나요?
 
-**Sandrine** : 잠시만요. 네요: "피뒤시 아르콜", 칠 년 전에 등록됐어요.
+**Sandrine** : 잠시만요. 네, 있어요: "피뒤시 아르콜", 칠 년 전에 등록됐어요.
 
 **Clément** : 주주나 위탁자는 누구죠?
 
@@ -634,7 +634,7 @@
 
 ### 장면 9. Une vérification de plus — 호텔 방, 밤 10시
 
-*(클레망은 회선을 확인한 뒤 호텔 전화로 Aubry에게 전화한다.)*
+*(클레망은 회선을 확인한 뒤 호텔 전화로 오브리에게 전화한다.)*
 
 **Clément** : 국장님, 늦은 시간에 죄송합니다. 돌아가기 전에 한 가지를 확인하고 싶었습니다.
 
@@ -652,7 +652,7 @@
 
 **Aubry** : 좋아요. 보고서에는 무엇을 쓸 생각이죠?
 
-**Clément** : "르 콩세유가 연구소에 자금을 댄다"가 아니라 "한 가닥이 할덴으로 이어진다"고요.
+**Clément** : "할덴이 연구소에 자금을 댄다"가 아니라 "한 가닥이 할덴으로 이어진다"고요.
 
 **Aubry** : 왜 그렇게 신중하죠?
 

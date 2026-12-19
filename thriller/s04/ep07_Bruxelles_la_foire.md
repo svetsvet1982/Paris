@@ -64,17 +64,17 @@
 
 **Odile** : Deuxième règle : on ne dit jamais « combien » avant la fin de la conversation.
 
-**Clément** : Je l'avais compris à Paris. Troisième ?
+**Clément** : Je l'avais compris à Paris. Et l'argent, comment circule-t-il ?
 
-**Odile** : La commission. Un intermédiaire touche dix pour cent, et personne ne demande qui il est.
+**Odile** : Par la commission. Un intermédiaire touche dix pour cent, et personne ne demande qui il est.
 
 **Clément** : Même quand la somme est considérable ?
 
 **Odile** : Surtout quand elle est considérable. On appelle cela « la discrétion d'usage ».
 
-**Clément** : Quatrième règle ?
+**Clément** : Et les inconnus qui viennent vous parler sans rien acheter ?
 
-**Odile** : Ne jamais rester seul avec un étranger plus de dix minutes. Sinon, il croit qu'on lui doit quelque chose.
+**Odile** : Ne jamais rester seul avec un inconnu plus de dix minutes. Sinon, il croit qu'on lui doit quelque chose.
 
 **Clément** : Je m'en souviendrai. Et si c'est lui qui insiste ?
 
@@ -84,7 +84,7 @@
 
 **Le technicien** : Madame Hanin ? Stand B vingt-sept, c'est ici. Les cimaises sont prêtes.
 
-**Odile** : Merci. Julien, aidez monsieur à placer les trois grands formats au fond.
+**Odile** : Merci. Julien, aidez ce monsieur à placer les trois grands formats au fond.
 
 **Clément** : Quelle hauteur d'accrochage utilisez-vous ?
 
@@ -304,7 +304,7 @@
 
 **Garnier** : Je vérifie le nom ce soir. Autre chose ?
 
-**Clément** : Rouvière veut un notaire belge pour une danoise vendue à Paris. Ce n'est pas à sa place.
+**Clément** : Rouvière veut un notaire belge pour une danoise vendue à Paris. Cela n'a aucun sens.
 
 **Garnier** : Un certificat qui voyage, c'est un certificat qui cache. Demain, tu le regardes.
 
@@ -397,17 +397,17 @@
 
 **Odile** : 둘째, 대화가 끝나기 전엔 절대 "얼마"라고 묻지 않아요.
 
-**Clément** : 파리에서 이해했습니다. 셋째는요?
+**Clément** : 파리에서 이해했습니다. 그럼 돈은 어떻게 오가나요?
 
-**Odile** : 수수료요. 중개인은 10퍼센트를 받고 누구도 그가 누군지 묻지 않아요.
+**Odile** : 수수료로요. 중개인은 10퍼센트를 받고 누구도 그가 누군지 묻지 않아요.
 
 **Clément** : 금액이 막대해도요?
 
 **Odile** : 특히 막대할 때요. "관례상의 신중함"이라고 부르죠.
 
-**Clément** : 넷째 규칙은요?
+**Clément** : 아무것도 안 사면서 말을 거는 낯선 사람들은요?
 
-**Odile** : 외국인과 10분 넘게 단둘이 있지 않기. 안 그러면 뭘 빚졌다고 생각하거든요.
+**Odile** : 낯선 사람과 10분 넘게 단둘이 있지 않기. 안 그러면 뭘 빚졌다고 생각하거든요.
 
 **Clément** : 기억하겠습니다. 상대가 계속 붙잡으면요?
 
@@ -613,7 +613,7 @@
 
 **Desmet** : 보세 창고로 배송해 주세요. 상세 내용은 이 카드에 있어요.
 
-**Clément** : 다른 건처럼 룩셈부르크 창고군요. 우연이겠죠.
+**Clément** : 다른 건들처럼 룩셈부르크 창고군요. 우연이겠죠.
 
 **Desmet** : 우연은 좋아하지 않습니다. 하지만 창고는 좋아하죠.
 
@@ -637,7 +637,7 @@
 
 **Garnier** : 오늘 밤 이름을 확인할게. 다른 건?
 
-**Clément** : 루비에르는 파리에서 판 덴마크 작품에 벨기에 공증인을 원해. 이상해.
+**Clément** : 루비에르는 파리에서 판 덴마크 작품에 벨기에 공증인을 원해. 말이 안 돼.
 
 **Garnier** : 이동하는 증명서는 뭔가 숨기는 증명서야. 내일 살펴봐.
 

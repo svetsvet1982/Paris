@@ -86,7 +86,7 @@
 
 **Clément** : Qui est-ce ?
 
-**Le chef de cabinet** : Monsieur Anselme Yao. Il fut ministre des Mines avant monsieur Cissé. Il vit à Bingerville.
+**Le chef de cabinet** : Monsieur Anselme Yao. Il a été ministre des Mines avant monsieur Cissé. Il vit à Bingerville.
 
 **Clément** : Pourquoi me le recommander ?
 
@@ -184,13 +184,13 @@
 
 **Yao** : Il rendait service aux deux bords. L'un lui devait un visa, l'autre un silence. Il établissait l'équilibre.
 
-**Clément** : Un équilibre qui profitait à lui d'abord.
+**Clément** : Un équilibre qui lui profitait d'abord.
 
 **Yao** : Qui ne profite pas d'un équilibre ? Même moi, je le confesse.
 
 **Clément** : Alors vous figurez dans le cahier.
 
-**Yao** : Sans doute. Je ne l'ai pas lu, et je dors bien. Ce sont les seuls qui n'ont pas lu qui dorment.
+**Yao** : Sans doute. Je ne l'ai pas lu, et je dors bien. Il n'y a que ceux qui ne l'ont pas lu qui dorment.
 
 **Clément** : Je ne dors pas très bien en ce moment.
 
@@ -216,7 +216,7 @@
 
 **Clément** : Quelle signature le jeune Cissé a-t-il donnée en retour ?
 
-**Yao** : Celle d'une concession, des années plus tard, quand il fut conseiller au ministère.
+**Yao** : Celle d'une concession, des années plus tard, quand il était conseiller au ministère.
 
 **Clément** : Une concession à qui ?
 
@@ -296,7 +296,7 @@
 
 **Aubry** : Les deux vous ont dit la même chose ?
 
-**Clément** : Ni l'un ni l'autre n'a rien dit, ce qui est précisément ce qu'ils avaient à dire.
+**Clément** : Ni l'un ni l'autre n'a rien dit de net, ce qui est précisément ce qu'ils avaient à dire.
 
 **Aubry** : Et le fruit de ce silence ?
 
@@ -406,13 +406,13 @@
 
 **Clément** : 제 국장님은 무례함이 때로 존경의 한 형태라고 합니다.
 
-**Cissé** : 국장님께서 취향이 좋은 분이시군요. 비서실장이 배웅해 드릴 겁니다.
+**Cissé** : 그쪽 국장님은 취향이 좋은 분이시군요. 비서실장이 배웅해 드릴 겁니다.
 
 ### 장면 3. Le couloir — 광업부 복도, 오후 세 시
 
 **Le chef de cabinet** : 라포르트 씨, 잠시만요. 장관님은 모든 걸 말씀하시지는 않았습니다.
 
-**Clément** : 그러시지 않겠죠. 직책의 본성이니까요.
+**Clément** : 원래 그러시는 법이 없겠죠. 직책의 속성이니까요.
 
 **Le chef de cabinet** : 규칙이 있습니다. 지나가는 손님 앞에서는 과거를 말하지 않는다는 것.
 
@@ -526,7 +526,7 @@
 
 **Clément** : 그럼 어르신도 공책에 올라 계시겠군요.
 
-**Yao** : 아마도. 나는 읽지 않았고 잘 잔다오. 읽지 않은 사람들만이 잠을 자지.
+**Yao** : 아마도. 나는 읽지 않았고 잘 잔다오. 읽지 않은 사람만이 잠을 잔다오.
 
 **Clément** : 저는 요즘 잘 못 잡니다.
 
@@ -632,7 +632,7 @@
 
 **Aubry** : 두 사람이 같은 말을 했습니까?
 
-**Clément** : 둘 다 아무 말도 안 했고, 정확히 그게 그들이 하고 싶은 말이었습니다.
+**Clément** : 둘 다 분명한 말은 하나도 안 했고, 정확히 그게 그들이 하고 싶은 말이었습니다.
 
 **Aubry** : 그 침묵의 열매는요?
 

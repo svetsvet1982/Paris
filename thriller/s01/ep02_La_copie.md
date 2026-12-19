@@ -102,7 +102,7 @@
 
 **La marchande** : Vous aussi, monsieur.
 
-### 장면 4. Face à la porte — 슈 미레유, 12시 20분
+### 장면 4. Face à la porte — 셰 미레유, 12시 20분
 
 **Mireille** : Bonjour monsieur. Vous avez réservé ?
 
@@ -124,7 +124,7 @@
 
 **Clément** : Je prendrai ça, alors. Avec un verre d'eau gazeuse.
 
-**Mireille** : Très bien. J'attends votre ami pour commander ?
+**Mireille** : Très bien. J'attends votre ami pour prendre la commande ?
 
 **Clément** : Oui, c'est mieux. Merci, madame.
 
@@ -204,7 +204,7 @@
 
 **Clément** : Disparu depuis quand ?
 
-**Vaillant** : Je l'ai remarqué il y a six mois, en préparant mon départ.
+**Vaillant** : Je l'ai su il y a six mois, par un ancien collègue qui l'a cherché en vain.
 
 **Clément** : Et cette copie, comment l'avez-vous obtenue ?
 
@@ -357,7 +357,7 @@
 
 **Clément** : 점심이요? 좋습니다. 어디서 만날까요?
 
-**Vaillant** : 알리그르 시장 근처의 작은 식당 "슈 미레유"입니다. 아시나요?
+**Vaillant** : 알리그르 시장 근처의 작은 식당 "셰 미레유"입니다. 아시나요?
 
 **Clément** : 아니요, 하지만 찾아가겠습니다. 정확한 주소가 어떻게 되죠?
 
@@ -435,7 +435,7 @@
 
 **La marchande** : 선생님도요.
 
-### 장면 4. Face à la porte — 슈 미레유, 12시 20분
+### 장면 4. Face à la porte — 셰 미레유, 12시 20분
 
 **Mireille** : 안녕하세요. 예약하셨나요?
 
@@ -537,7 +537,7 @@
 
 **Clément** : 언제부터 없어졌습니까?
 
-**Vaillant** : 6개월 전, 은퇴 준비를 하다가 알았습니다.
+**Vaillant** : 6개월 전, 옛 동료가 찾다가 못 찾았다고 알려 줬습니다.
 
 **Clément** : 그럼 이 사본은 어떻게 구하셨죠?
 

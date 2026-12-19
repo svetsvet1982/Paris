@@ -146,9 +146,9 @@
 
 **Hélène** : Valmont. Tiens. Je croyais ce chapitre clos depuis longtemps.
 
-**Clément** : Les chapitres ne se ferment jamais, ils se rangent. J'aurais besoin de la note de cadrage.
+**Clément** : Les chapitres ne se ferment jamais, ils se rangent. J'aurais besoin d'une pièce de ton ministère, antérieure à la signature.
 
-**Hélène** : Celle d'avant la signature, rédigée par la direction juridique ?
+**Hélène** : La note de cadrage, rédigée par la direction juridique ?
 
 **Clément** : Tu sais très bien de laquelle je parle. Je ne t'en ai même pas dit le titre.
 
@@ -160,9 +160,9 @@
 
 **Clément** : Trois « pas ». Tu les avais préparés ?
 
-**Hélène** : Je réponds avec méthode, c'est tout. Tu me pardonneras si je suis claire.
+**Hélène** : Je réponds avec méthode, c'est tout. Tu me pardonneras d'être claire.
 
-**Clément** : Je te pardonne toujours. C'est même pour ça que je viens.
+**Clément** : Je te pardonne d'avance. Un refus clair vaut mieux qu'une promesse vague.
 
 **Hélène** : Ne sois pas charmant. Cela me rend méfiante.
 
@@ -182,9 +182,9 @@
 
 **Hélène** : Pour les relations avec un pays partenaire. Et je n'en dirai pas plus.
 
-**Clément** : Troisième raison ?
+**Clément** : C'est tout ? Ou bien autre chose t'empêche de me la donner ?
 
-**Hélène** : Le temps. Les archives de cette année-là ont été déménagées, elles sont en cours de reclassement.
+**Hélène** : Il y a aussi le temps. Les archives de cette année-là ont été déménagées, elles sont en cours de reclassement.
 
 **Clément** : Elles ont été déménagées quand ?
 
@@ -485,9 +485,9 @@
 
 **Hélène** : 발몽이라. 그 장은 오래전에 닫힌 줄 알았는데.
 
-**Clément** : 장은 닫히는 게 아니라 정리될 뿐이지. 기본 방침 문서가 필요해.
+**Clément** : 장은 닫히는 게 아니라 정리될 뿐이지. 서명 이전에 네 부처에서 만든 문서가 필요해.
 
-**Hélène** : 서명 전, 법무국에서 작성한 거?
+**Hélène** : 기본 방침 문서 말이지, 법무국에서 작성한 거?
 
 **Clément** : 어느 건지 아주 잘 아는구나. 제목도 말 안 했는데.
 
@@ -499,9 +499,9 @@
 
 **Clément** : "안"이 세 개네. 미리 준비해 둔 거야?
 
-**Hélène** : 방법대로 답할 뿐이야. 명확해도 용서해 줘.
+**Hélène** : 방법대로 답할 뿐이야. 분명하게 말하는 건 이해해 줘.
 
-**Clément** : 나는 항상 용서해. 그래서 네게 오는 거기도 해.
+**Clément** : 미리 용서할게. 분명한 거절이 막연한 약속보다 낫지.
 
 **Hélène** : 매력적으로 굴지 마. 경계심이 생기니까.
 
@@ -521,9 +521,9 @@
 
 **Hélène** : 우호국과의 관계에서야. 그 이상은 말하지 않을게.
 
-**Clément** : 세 번째 이유는?
+**Clément** : 그게 다야? 아니면 나한테 주지 못하게 막는 다른 게 있어?
 
-**Hélène** : 시간이야. 그해 문서들은 이전돼서 재분류 중이야.
+**Hélène** : 시간도 문제야. 그해 문서들은 이전돼서 재분류 중이야.
 
 **Clément** : 언제 이전됐는데?
 

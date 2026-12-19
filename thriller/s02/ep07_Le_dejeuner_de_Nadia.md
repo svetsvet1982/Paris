@@ -96,9 +96,9 @@
 
 **Clément** : Un peu. Votre téléphone, face contre la table. C'est un réflexe de protection.
 
-**Nadia** : Je n'avais pas réalisé que je le faisais.
+**Nadia** : Je ne m'étais pas rendu compte que je le faisais.
 
-**Clément** : On ne réalise jamais. C'est ce que les gens trahissent sans le savoir.
+**Clément** : On ne s'en rend jamais compte. C'est ce que les gens trahissent sans le savoir.
 
 **Nadia** : Et vous, vous lisez les gens comme des puces ?
 
@@ -170,7 +170,7 @@
 
 *(Clément sent la tentation passer. Elle vient de lui donner exactement ce qu'un officier traitant cherche : une brèche.)*
 
-**Clément** : Je vous écoute, mais je ne veux rien en faire.
+**Clément** : Je vous ai entendue, mais je ne veux rien en faire.
 
 **Nadia** : C'est ce que dit tout le monde, au début.
 
@@ -286,7 +286,7 @@
 
 *(Clément marche une heure sans but. Il traverse un pont, longe une rivière, fait deux fois demi-tour.)*
 
-*(Dix mille euros de la fondation, deux mois avant l'alerte.)*
+*(Dix mille euros de la fondation, il y a deux mois.)*
 
 *(Elle les a pris, elle n'a rien dit. Elle ne sait peut-être pas d'où ils viennent.)*
 
@@ -342,7 +342,7 @@
 
 **Aubry** : Vous découvrirez que les prix sont toujours plus élevés qu'on ne l'imagine.
 
-**Clément** : Peut-être. Mais je préfère la payer moi-même.
+**Clément** : Peut-être. Mais je préfère les payer moi-même.
 
 **Aubry** : Très bien. Gardez votre ligne, nous verrons si elle tient. Demain, retournez sur les fournisseurs.
 
@@ -533,7 +533,7 @@
 
 *(클레망은 유혹이 스치는 것을 느낀다. 그녀는 접선 담당자가 찾는 바로 그것, 틈을 방금 내주었다.)*
 
-**Clément** : 듣고 있습니다만, 이걸 어떻게 쓸 생각은 없습니다.
+**Clément** : 들었습니다만, 이걸 어떻게 쓸 생각은 없습니다.
 
 **Nadia** : 다들 처음엔 그렇게 말하죠.
 
@@ -649,7 +649,7 @@
 
 *(클레망은 목적 없이 한 시간을 걷는다. 다리를 건너고 강변을 따라가다 두 번 되돌아선다.)*
 
-*(재단에서 나온 1만 유로, 경보가 오기 두 달 전.)*
+*(재단에서 나온 1만 유로, 두 달 전.)*
 
 *(그녀는 받았고 아무 말 안 했다. 어디서 온 돈인지 모를 수도 있다.)*
 

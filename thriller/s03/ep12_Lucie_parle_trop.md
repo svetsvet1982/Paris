@@ -38,7 +38,7 @@
 
 **Lucie** : C'est inhabituel ?
 
-**Diallo** : En vingt ans de métier, je n'ai jamais vu une date avancée, toujours repoussée.
+**Diallo** : En vingt ans de métier, je n'ai jamais vu une date avancée, seulement repoussée.
 
 **Clément** : Et pourquoi nous en parlez-vous ?
 
@@ -246,7 +246,7 @@
 
 **Clément** : C'est déjà quelque chose. Combien de fois as-tu dit « je ne devrais pas » ?
 
-**Lucie** : Aucune. J'ai dit « je ne dirai pas plus », deux fois, après avoir tout dit.
+**Lucie** : Pas une seule. J'ai dit « je ne dirai pas plus », deux fois, après avoir tout dit.
 
 **Clément** : Voilà le piège. On croit mettre un mur, mais on a déjà ouvert la porte.
 
@@ -342,7 +342,7 @@
 
 *(Lucie lui rend l'appareil et quitte la pièce sans bruit.)*
 
-**Clément** : Je vous écoute, Directrice.
+**Clément** : Je suis là, Directrice.
 
 **Aubry** : Clément, jeudi, vous assisterez à l'inspection. Quelqu'un tient à ce que cette inspection ait lieu vite.
 
@@ -356,7 +356,7 @@
 
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
-| 1 | une inspectrice | B1 | 여성 점검관 | 장면 7 |
+| 1 | une inspectrice | B1 | 여성 점검관 | 장면 1 |
 | 2 | Elle a été avancée | B1 | 일정이 앞당겨졌다 | 장면 1 |
 | 3 | Je cherche des témoins | B1 | 증인을 찾다 | 장면 1 |
 | 4 | la règle des trois cercles | B2 | 세 개의 원 규칙 | 장면 2 |
@@ -549,7 +549,7 @@
 
 ### 장면 6. Le retour de Clément — 바 창가 자리, 저녁 9시 30분
 
-*(클레망이 돌아와 탁자를 살핀다. 뤼시의 빈 잔 둘, 바스티앵의 얼굴.)*
+*(클레망이 돌아와 탁자를 살핀다. 뤼시의 잔 둘, 바스티앵의 얼굴.)*
 
 **Clément** : 실례했습니다, 사무실이었어요. 많이 놓치진 않았죠?
 
@@ -657,7 +657,7 @@
 
 **Lucie** : 난 "모로"라고 안 했어. "뒤부아"도, 다른 것도.
 
-**Clément** : 응. 걱정할 게 없어. 둘째, 임무. 그는 우리가 점검을 보고 있다는 걸 알아.
+**Clément** : 그럼 걱정할 게 없어. 둘째, 임무. 그는 우리가 점검을 보고 있다는 걸 알아.
 
 **Lucie** : 그건 내 잘못이야.
 
@@ -709,7 +709,7 @@
 
 *(뤼시가 전화기를 돌려주고 소리 없이 방을 나선다.)*
 
-**Clément** : 말씀하십시오, 국장님.
+**Clément** : 전화 바꿨습니다, 국장님.
 
 **Aubry** : 클레망, 목요일에는 점검에 입회하십시오. 누군가 이 점검이 서둘러 열리기를 바라고 있습니다.
 

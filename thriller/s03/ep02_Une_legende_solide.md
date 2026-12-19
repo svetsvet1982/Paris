@@ -286,7 +286,7 @@
 
 **Clément** : Non, vous avez dit Rouen parce que je disais Rouen. Vous m'avez suivi.
 
-**Lucie** : C'est encore plus grave. Je ne dois pas suivre. Je dois me tenir.
+**Lucie** : C'est encore plus grave. Je ne dois pas suivre. Je dois tenir bon.
 
 **Clément** : Au moins, j'ai rattrapé le coup avec la mutation.
 
@@ -365,7 +365,7 @@
 | 13 | la note de frais | B1 | 경비 정산서 | 장면 8 |
 | 14 | Gardez la monnaie | A2 | 거스름돈은 가지세요 | 장면 8 |
 | 15 | rattraper le coup | B2 | 사태를 수습하다 | 장면 9 |
-| 16 | se tenir | B1 | 버티다, 몸가짐을 지키다 | 장면 9 |
+| 16 | tenir bon | B1 | 버티다, 굴하지 않다 | 장면 9 |
 | 17 | Peu importe | B1 | 상관없다 | 장면 9 |
 | 18 | tenir (sur un homme fatigué) | B2 | (신분 등이) 유지되다 | 장면 10 |
 
@@ -447,7 +447,7 @@
 
 ### 장면 3. Camille Ferrier — 교실, 한 시간 뒤
 
-**Mercier** : 짝을 발표합니다. 라포르트는 브란트와. 말은 하지 마세요.
+**Mercier** : 짝을 발표합니다. 라포르트는 브란트와. 토 달지 마세요.
 
 **Lucie** : 다시 뵙게 되어 반가워요, 카르팡티에 씨. 아, 곧 그렇게 되실 거예요.
 
@@ -509,7 +509,7 @@
 
 **Clément** : 이름이... 라 미 도레, 생장 거리에 있었어요.
 
-**Lucie** : "있다"가 아니라 "있었다"라고 하셨어요. 문을 닫았나요?
+**Lucie** : 현재형 "s'appelle"가 아니라 "s'appelait", 과거형으로 말씀하셨어요. 문을 닫았나요?
 
 ### 장면 5. Les détails qui trahissent — 같은 책상, 역할 교대
 
@@ -557,7 +557,7 @@
 
 **Clément** : 무엇으로 통하는 열린 문입니까?
 
-**Mercier** : 페리에, 엘렌이라는 언니를 지어냈더군요. 왜입니까?
+**Mercier** : 나머지 전부로요. 문 닫은 빵집, 매각, 파산... 페리에, 엘렌이라는 언니를 지어냈더군요. 왜입니까?
 
 **Lucie** : 허를 찔렀거든요. 그 질문은 예상하지 못했어요.
 
@@ -615,7 +615,7 @@
 
 **Le serveur** : 그럼 집에서 멀리 오셨네요!
 
-**Lucie** : 그렇게까지는요. 같은 회사에서 루앙에서 일해요.
+**Lucie** : 그렇게까지는요. 같은 회사 소속이고 루앙에서 일해요.
 
 *(뤼시가 눈을 내리깐다. "루앙"이라고 말했지만 그녀의 가공 신분은 릴 사람이다.)*
 
@@ -701,4 +701,4 @@
 
 **Clément** : 옷 입겠습니다. 교실에서 뵙나요?
 
-**Mercier** : 7시에요. 그리고 내가 다녀갔다는 말은 아무에게도 하지 마십시오.
+**Mercier** : 7시에요. 그리고 제가 다녀갔다는 말은 아무에게도 하지 마십시오.

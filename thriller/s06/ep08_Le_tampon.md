@@ -272,7 +272,7 @@
 
 **Clément** : Parfait. Le départ est à quelle heure, exactement ?
 
-**Le guichetier** : Dix heures sept, arrivée à midi cinq, heure locale.
+**Le guichetier** : Dix heures sept, arrivée à onze heures trente-deux, heure locale.
 
 **Clément** : Merci. Je prendrai aussi un abonnement pour la semaine, si vous en avez un.
 
@@ -373,7 +373,7 @@
 
 **Garnier** : 말한 두 문서 찾았어. 부속 합의서 3호야.
 
-**Clément** : 두 부 다? 우편과 것과 비서실 것?
+**Clément** : 두 부 다? 우편과 쪽 것과 비서실 쪽 것?
 
 **Garnier** : 응. 각각 "4월 1일 접수" 도장이 찍혀 있고 시각도 있어.
 
@@ -397,7 +397,7 @@
 
 **Garnier** : 그럼 차로. 하지만 나도 같이 볼래, 궁금해.
 
-**Clément** : 있어. 내가 너무 오래 들여다보는 걸 너는 나보다 잘 보게 될 거야.
+**Clément** : 있어. 내가 너무 뚫어지게 보느라 놓치는 걸 네가 더 잘 볼 거야.
 
 ### 장면 3. L'examen — 클레망의 사무실, 오전 10시 45분
 
@@ -597,7 +597,7 @@
 
 **Clément** : 좋네요. 출발 시각은 정확히 몇 시입니까?
 
-**Le guichetier** : 10시 7분 출발, 현지 시각 12시 5분 도착입니다.
+**Le guichetier** : 10시 7분 출발, 현지 시각 11시 32분 도착입니다.
 
 **Clément** : 감사합니다. 한 주짜리 정기권도 있으면 하나 주세요.
 

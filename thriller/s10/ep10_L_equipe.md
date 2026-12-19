@@ -142,11 +142,11 @@
 
 **Clément** : Retenons-le. Passons à la communication : un point toutes les quatre heures, à heures fixes.
 
-**Bastien** : Et si quelqu'un manque un point ?
+**Bastien** : Et si quelqu'un rate un point ?
 
 **Clément** : Une heure de grâce. Au-delà, le plan de repli s'applique, sans discussion.
 
-### 장면 5. Les faiblesses, une à une — 빌라 옥상, 오후 4시
+### 장면 5. Les faiblesses, une à une — 빌라 거실, 오후 4시
 
 **Clément** : Reprenons les faiblesses, mais cette fois par écrit, sur le tableau.
 
@@ -226,7 +226,7 @@
 
 **Serveuse** : Et pour monsieur ?
 
-**Clément** : La même chose que madame, le skoudehkaris, mais moins épicé, je vous prie.
+**Clément** : Le skoudehkaris aussi, mais moins épicé, je vous prie.
 
 **Serveuse** : Très bien. Une carafe d'eau pour la table ?
 
@@ -236,7 +236,7 @@
 
 **Salomé** : Ce n'est pas vrai. Les plus grandes erreurs se font après le déjeuner.
 
-**Nora** : Ni les plus grandes décisions, d'ailleurs. Regardez les sommets diplomatiques.
+**Nora** : Les grandes décisions aussi, d'ailleurs. Regardez les sommets diplomatiques.
 
 **Serveuse** : Voilà vos boissons. Le plat arrive dans dix minutes.
 
@@ -268,7 +268,7 @@
 
 **Clément** : Je veux dire que nous le saurons dans quelques jours, et que je préfère ne pas conclure d'avance.
 
-**Nora** : Tu viens de dire « croire » sans faire de réserve. C'est inhabituel.
+**Nora** : Tu viens de dire que tu préfères ne pas conclure. Toi ? C'est inhabituel.
 
 **Clément** : Le skoudehkaris, probablement. Il a des vertus inattendues.
 
@@ -292,7 +292,7 @@
 
 **Salomé** : Et ce qu'on doit conserver, par exemple mes images ?
 
-**Clément** : Un seul disque, dans le coffre de la voiture de Bastien, jamais dans la villa.
+**Clément** : Un seul disque, dans le coffre du quatre-quatre, jamais dans la villa.
 
 **Bastien** : Je vous préviens, je vais être très tenté de vous en parler à longueur de journée.
 
@@ -488,7 +488,7 @@
 
 **Clément** : 한 시간 유예합니다. 그 이상 지나면 논의 없이 대피 계획이 적용됩니다.
 
-### 장면 5. Les faiblesses, une à une — 빌라 옥상, 오후 4시
+### 장면 5. Les faiblesses, une à une — 빌라 거실, 오후 4시
 
 **Clément** : 약점을 다시 보죠. 이번에는 표에 글로 적습니다.
 
@@ -568,7 +568,7 @@
 
 **Serveuse** : 선생님은요?
 
-**Clément** : 이분과 같은 걸로요. 스쿠데카리스인데 덜 맵게 부탁합니다.
+**Clément** : 저도 스쿠데카리스로요, 덜 맵게 부탁합니다.
 
 **Serveuse** : 알겠습니다. 물 한 병 같이 드릴까요?
 
@@ -610,7 +610,7 @@
 
 **Clément** : 며칠 뒤에 알게 될 거라는 뜻이고, 미리 결론 내리고 싶지 않다는 겁니다.
 
-**Nora** : 방금 "믿다"라는 말을 유보 없이 썼어. 평소와 다른데.
+**Nora** : 방금 결론 내리고 싶지 않다고 했어. 네가? 평소와 다른데.
 
 **Clément** : 스쿠데카리스 때문일 거야. 뜻밖의 효능이 있나 봐.
 
@@ -634,7 +634,7 @@
 
 **Salomé** : 보관해야 하는 건요? 예를 들어 제 영상들이요.
 
-**Clément** : 디스크 한 장을 바스티앵 차량 트렁크의 금고에 두고 빌라에는 절대 두지 않습니다.
+**Clément** : 디스크 한 장을 사륜구동 차 트렁크에 두고 빌라에는 절대 두지 않습니다.
 
 **Bastien** : 하루 종일 그 얘기를 하고 싶어질 것 같으니 미리 말씀드립니다.
 

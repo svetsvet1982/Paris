@@ -138,7 +138,7 @@
 
 **Morisse** : Alors ce soir, vous mettrez son nom dans la marge, au crayon. Une marge est un bon endroit pour un nom.
 
-### 장면 5. Cinq visages — 지하철, 오후 2시
+### 장면 5. Cinq visages — 지하철, 낮 12시
 
 *(Dans la rame, Clément relit mentalement la grille. Il tient la rampe, les yeux dans le vide.)*
 
@@ -268,7 +268,7 @@
 
 **Clément** : C'est Clément. Je ne te dérange pas ?
 
-**Hélène** : Pas du tout, au contraire. Je t'ai cherché la semaine dernière. Tu ne réponds jamais.
+**Hélène** : Pas du tout, au contraire. J'ai essayé de te joindre la semaine dernière. Tu ne réponds jamais.
 
 **Clément** : Je suis pris par un travail ingrat. Je voulais te proposer de dîner un soir.
 
@@ -310,7 +310,7 @@
 
 **Clément** : Un peu, oui. Bonne nuit, madame.
 
-**Gardienne** : Au fait, un monsieur âgé est passé ce matin pour vous.
+**Gardienne** : Au fait, un monsieur âgé est passé cet après-midi pour vous.
 
 **Clément** : Un monsieur âgé ? Il a laissé son nom ?
 
@@ -378,7 +378,7 @@
 | 12 | ne pas s'en mêler | B1 | 끼어들지 않다 | 장면 10 |
 | 13 | Je les connais depuis des années. | A2 | 몇 년 전부터 안다 | 장면 5 |
 | 14 | à des heures décalées | B2 | 일반적이지 않은 시간대에 | 장면 6 |
-| 15 | ça ne me regarde pas | B2 | 내가 상관할 바 아니다 | 장면 10 |
+| 15 | ça ne me regarde pas | B2 | 내가 상관할 바 아니다 | 장면 9 |
 
 ---
 
@@ -508,7 +508,7 @@
 
 **Morisse** : 그럼 오늘 밤 여백에 연필로 그 이름을 적으세요. 여백은 이름이 있기 좋은 곳이죠.
 
-### 장면 5. Cinq visages — 지하철, 오후 2시
+### 장면 5. Cinq visages — 지하철, 낮 12시
 
 *(열차 안에서 클레망은 머릿속으로 표를 복기한다. 난간을 잡고 시선은 허공을 향한다.)*
 
@@ -592,7 +592,7 @@
 
 **Salles** : 라포르트! 여전히 진지하군. 커피 한 잔 줄까?
 
-**Clément** : 고맙지만 방금 마셨어. 다카르엔 몇 시에 다시 떠나?
+**Clément** : 고맙지만 방금 마셨어. 다카르엔 언제 다시 떠나?
 
 **Salles** : 월요일 아침.
 
@@ -680,7 +680,7 @@
 
 **Clément** : 조금요, 네. 안녕히 주무세요, 부인.
 
-**Gardienne** : 참, 오늘 아침에 연세 있는 분이 찾아오셨어요.
+**Gardienne** : 참, 오늘 오후에 연세 있는 분이 찾아오셨어요.
 
 **Clément** : 연세 있는 분이요? 이름을 남겼습니까?
 

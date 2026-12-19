@@ -118,7 +118,7 @@
 
 ### 장면 4. Qui est Samir ? — 마당, 저녁 7시
 
-**Salomé** : Je ne connais pas Samir. Qui est-il, au juste, pour que vous ayez peur de l'appeler ?
+**Salomé** : Je ne connais de Samir que son nom. Qui est-il, au juste, pour que vous ayez peur de l'appeler ?
 
 **Clément** : Je n'ai pas peur. J'hésite, ce qui est plus honorable, mais pas beaucoup plus.
 
@@ -134,7 +134,7 @@
 
 **Clément** : Colibri, c'était son nom de code. Les quatre premiers renseignements se sont tous vérifiés.
 
-**Salomé** : Et ensuite ?
+**Salomé** : Et le cinquième ?
 
 **Clément** : Les suivants étaient faux. J'ai écrit un rapport qui concluait à une trahison ou à un retournement.
 
@@ -204,7 +204,7 @@
 
 **Clément** : Les rapports que tu m'as transmis, après le quatrième. J'aimerais savoir qui te les a fournis.
 
-**Samir** : Ah. Voilà donc le vrai motif. Cinq ans de silence, puis une question.
+**Samir** : Ah. Voilà donc le vrai motif. Des années de silence, puis une question.
 
 **Clément** : Tu peux dire non. Je comprendrai, et je ne rappellerai pas.
 
@@ -400,7 +400,7 @@
 
 **Nora** : 정부 공식 성명을 사미르의 보고서, 네 번째 이후 것들과 대조했어.
 
-**Clément** : 그래서? 겁나게 왜 그래.
+**Clément** : 그래서? 겁나는데.
 
 **Nora** : 두 문서에 공통으로 나오는 세부가 셋이야. 켈아만 창고, "푸른 덮개를 씌운 트럭", 그리고 어느 대위의 이름.
 
@@ -466,7 +466,7 @@
 
 ### 장면 4. Qui est Samir ? — 마당, 저녁 7시
 
-**Salomé** : 저는 사미르를 몰라요. 정확히 누구기에 전화하기를 두려워하시는 거죠?
+**Salomé** : 저는 사미르의 이름밖에 몰라요. 정확히 누구기에 전화하기를 두려워하시는 거죠?
 
 **Clément** : 두렵지 않습니다. 망설이는 거고, 그게 조금 더 명예로울 뿐 크게 다르진 않죠.
 
@@ -482,7 +482,7 @@
 
 **Clément** : 콜리브리는 그의 암호명이었습니다. 처음 네 가지 정보는 모두 사실로 확인됐죠.
 
-**Salomé** : 그다음은요?
+**Salomé** : 그럼 다섯 번째는요?
 
 **Clément** : 이후 것들은 틀렸습니다. 저는 배신이나 포섭을 결론으로 하는 보고서를 썼어요.
 
@@ -552,7 +552,7 @@
 
 **Clément** : 네 번째 이후로 네가 내게 넘긴 보고서들 말이야. 누가 너한테 준 건지 알고 싶어.
 
-**Samir** : 아. 그게 진짜 이유군. 5년 침묵 뒤에 질문 하나.
+**Samir** : 아. 그게 진짜 이유군. 수년간의 침묵 뒤에 질문 하나.
 
 **Clément** : 거절해도 돼. 이해할 거고 다시 전화하지도 않을게.
 
@@ -670,7 +670,7 @@
 
 **Clément** : 안다고 생각했습니다. 그의 보고서만 알았던 것 같아요.
 
-**Pilote** : 흔한 오류죠. 사람들은 자기에게 써 준 글 때문에 사람을 좋아하니까요.
+**Pilote** : 흔한 버릇이죠. 사람들은 자기에게 써 준 글 때문에 사람을 좋아하니까요.
 
 **Clément** : 맞습니다. 그리고 같은 이유로 좋아하기를 그만두기도 하고요.
 

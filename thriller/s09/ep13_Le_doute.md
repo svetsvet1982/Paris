@@ -22,7 +22,7 @@
 
 **Clément** : Je n'avais pas l'impression de pouvoir refuser.
 
-**Inspectrice** : Vous avez la bonne impression. Asseyez-vous. Voici votre note du dimanche.
+**Inspectrice** : Votre impression est la bonne. Asseyez-vous. Voici votre note du dimanche.
 
 **Clément** : Elle est arrivée jusqu'à vous plus vite que prévu.
 
@@ -160,7 +160,7 @@
 
 **Clément** : Je me demande si je suis en train de trahir un homme que j'aime.
 
-**Hélène** : Tu te le demandes déjà. C'est que tu ne le fais pas encore.
+**Hélène** : Si tu te le demandes, c'est que tu ne le fais pas encore.
 
 **Clément** : Tu as une façon rassurante de formuler les choses.
 
@@ -491,7 +491,7 @@
 
 **Clément** : 내가 사랑하는 사람을 배신하는 건 아닌지 자문하게 돼.
 
-**Hélène** : 벌써 자문한다는 건 아직 안 하고 있다는 뜻이야.
+**Hélène** : 그렇게 자문한다는 건 아직 배신하고 있지 않다는 뜻이야.
 
 **Clément** : 안심시키는 말솜씨가 있구나.
 
@@ -575,7 +575,7 @@
 
 *(로이가 철을 돌려주러 왔다. 클레망은 책상 위에 일요일 보고서, 복사한 전표, 열람 기록 목록을 나란히 놓는다.)*
 
-**Roy** : 여왕을 잃은 체스 기사 같은 얼굴이시네요.
+**Roy** : 여왕을 잃은 체스 선수 같은 얼굴이시네요.
 
 **Clément** : 그에게 유리한 것과 불리한 것을 세고 있어요.
 

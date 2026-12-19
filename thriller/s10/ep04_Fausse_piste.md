@@ -100,7 +100,7 @@
 
 **Clément** : Et un mensonge de cette qualité exige un commanditaire patient, doté de moyens.
 
-**Inès** : Quelqu'un qui sait que nous regarderions les ombres, et qui s'en moque.
+**Inès** : Quelqu'un qui sait que nous regarderons les ombres, et qui s'en moque.
 
 ### 장면 4. La fumée — 41호실, 11시 00분
 
@@ -202,7 +202,7 @@
 
 **Clément** : Et le ciel ? Aucun oiseau, aucun insecte ?
 
-**Paul** : Aucun. Au Sahel, au petit matin, c'est quasi impossible. Même à minuit, il y a des criquets.
+**Paul** : Aucun. Au Sahel, c'est quasi impossible. Même à minuit, il y a des criquets.
 
 **Clément** : Donc : voix de studio, boucle de moteur, absence de faune, ombre incompatible.
 
@@ -248,7 +248,7 @@
 
 **Clément** : Un : l'ombre est incompatible avec l'heure annoncée. Deux : la fumée contredit le vent mesuré.
 
-**Aubry** : Trois ?
+**Aubry** : Deux indices visuels, soit. Et du côté du son ?
 
 **Clément** : Trois : la bande-son contient une boucle de huit secondes. Quatre : la voix a une réverbération de studio.
 
@@ -515,7 +515,7 @@
 
 **Clément** : 하늘 소리는요? 새나 벌레 소리는요?
 
-**Paul** : 없어요. 사헬의 아침이라면 거의 불가능하죠. 한밤중에도 귀뚜라미는 있습니다.
+**Paul** : 없어요. 사헬에서는 거의 불가능하죠. 한밤중에도 귀뚜라미는 있습니다.
 
 **Clément** : 그러니까 스튜디오 목소리, 반복 엔진음, 야생동물 소리 부재, 그림자 불일치.
 
@@ -561,7 +561,7 @@
 
 **Clément** : 하나. 그림자가 알린 시각과 양립하지 않습니다. 둘. 연기가 측정된 바람과 어긋납니다.
 
-**Aubry** : 셋은요?
+**Aubry** : 시각 단서 둘은 알겠어요. 소리 쪽은요?
 
 **Clément** : 셋. 음원에 팔 초짜리 루프가 있습니다. 넷. 목소리에 스튜디오 잔향이 있습니다.
 

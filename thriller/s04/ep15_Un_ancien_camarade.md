@@ -42,7 +42,7 @@
 
 **Clément** : Vous faites erreur, monsieur. Je m'appelle Julien.
 
-**Étienne** : Bien sûr. Julien. Marchal, avec un « l », comme Marchand, avec un « d ».
+**Étienne** : Bien sûr. Julien. Marchal, avec un « l », et Marchand, avec un « d », comme moi.
 
 ### 장면 2. Les noms — 서재, 이어서
 
@@ -216,9 +216,9 @@
 
 **Le majordome** : Je n'y manquerai pas, monsieur. Bonne nuit.
 
-**Clément** : Bonne nuit. Vous direz aussi à monsieur que la photographie est un beau cadre.
+**Clément** : Bonne nuit. Vous direz aussi à monsieur que sa photographie est très bien encadrée.
 
-**Le majordome** : Monsieur l'entendra, monsieur.
+**Le majordome** : Monsieur sera informé, monsieur.
 
 *(La porte cochère se referme sur la rue de Varenne. La voiture sombre a disparu.)*
 
@@ -384,7 +384,7 @@
 
 **Clément** : 착각하셨습니다, 선생님. 저는 쥘리앵입니다.
 
-**Étienne** : 물론이죠. 쥘리앵. 마르샬, l로 끝나는. 마르샹, d로 끝나는 저와 같고요.
+**Étienne** : 물론이죠. 쥘리앵. 마르샬은 l로 끝나고, 저처럼 마르샹은 d로 끝나고요.
 
 ### 장면 2. Les noms — 서재, 이어서
 
@@ -558,7 +558,7 @@
 
 **Le majordome** : 꼭 전하겠습니다, 선생님. 안녕히 가십시오.
 
-**Clément** : 안녕히 계세요. 사진이 아름다운 액자였다고도 전해 주세요.
+**Clément** : 안녕히 계세요. 그분 사진이 액자에 아주 잘 들어 있더라고도 전해 주세요.
 
 **Le majordome** : 선생님께 그대로 전하겠습니다.
 
@@ -624,7 +624,7 @@
 
 **Clément** : 어젯밤 만찬이 그 얼굴을 떠올리게 했어. 그뿐이야.
 
-**Hélène** : 공직을 떠나 민간으로 갔다고 알아. 연락은 끊겼고.
+**Hélène** : 공직을 떠나 민간으로 갔다고 들었어. 연락은 끊겼고.
 
 **Clément** : 고마워, 엘렌. 다음 주에 점심 먹을까?
 

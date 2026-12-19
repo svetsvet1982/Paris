@@ -140,7 +140,7 @@
 
 **Le commissaire** : Lot quarante-sept, « Paysage de nuit », Lucas Veyrac. Je commence à trente mille.
 
-*(Deux employés se redressent d'un coup : celui qui tient la ligne numéro six et le courtier en gris.)*
+*(Deux hommes se redressent d'un coup : celui qui tient la ligne numéro six et le courtier en gris.)*
 
 **Clément** : Trente mille tout de suite. C'est rapide.
 
@@ -168,7 +168,7 @@
 
 ### 장면 6. Le marteau — 경매장 홀, 이어서
 
-**Le commissaire** : Deux cent cinquante mille, dans la salle. Je vous écoute, monsieur.
+**Le commissaire** : Deux cent cinquante mille, dans la salle. Merci, monsieur.
 
 **Clément** : Le courtier a levé la main, mais il n'a même pas regardé le lot.
 
@@ -200,7 +200,7 @@
 
 *(Le marteau tombe. Dans le silence, la salle applaudit sans conviction.)*
 
-**Le commissaire** : Adjugé, un million deux cent mille euros, à monsieur dans la salle. Numéro deux cent quatorze.
+**Le commissaire** : Adjugé, un million deux cent mille euros, à ce monsieur dans la salle. Numéro deux cent quatorze.
 
 ### 장면 7. Sortir pour respirer — 경매장 계단, 오후 4시
 
@@ -308,7 +308,7 @@
 
 *(On frappe à la porte. Une voisine tient un saladier.)*
 
-**La voisine** : Bonsoir, monsieur Marchal. Je fais trop de ratatouille, j'ai pensé à vous.
+**La voisine** : Bonsoir, monsieur Marchal. J'ai fait trop de ratatouille, j'ai pensé à vous.
 
 **Clément** : C'est très aimable, madame. Je vous rends le saladier demain.
 
@@ -489,7 +489,7 @@
 
 **Le commissaire** : 47번 로트, 뤼카 베이락의 「밤의 풍경」. 3만 유로로 시작합니다.
 
-*(두 직원이 동시에 몸을 일으킨다. 6번 회선을 맡은 직원과 회색 정장의 중개인이다.)*
+*(두 사람이 동시에 몸을 일으킨다. 6번 회선을 맡은 직원과 회색 정장의 중개인이다.)*
 
 **Clément** : 시작하자마자 3만이네요. 빠르군요.
 
@@ -517,7 +517,7 @@
 
 ### 장면 6. Le marteau — 경매장 홀, 이어서
 
-**Le commissaire** : 25만, 장내. 말씀하세요, 선생님.
+**Le commissaire** : 25만, 장내. 감사합니다, 선생님.
 
 **Clément** : 중개인이 손을 들었는데 작품은 쳐다보지도 않았습니다.
 
@@ -549,7 +549,7 @@
 
 *(망치가 떨어진다. 침묵 속에서 사람들이 마지못해 박수를 친다.)*
 
-**Le commissaire** : 낙찰, 120만 유로, 장내 신사분께. 214번.
+**Le commissaire** : 낙찰, 120만 유로, 장내의 저 신사분께. 214번.
 
 ### 장면 7. Sortir pour respirer — 경매장 계단, 오후 4시
 
@@ -657,7 +657,7 @@
 
 *(문 두드리는 소리가 난다. 이웃 여자가 샐러드 그릇을 들고 서 있다.)*
 
-**La voisine** : 안녕하세요, 마르샬 씨. 라타투이를 너무 많이 만들어서 생각났어요.
+**La voisine** : 안녕하세요, 마르샬 씨. 라타투이를 너무 많이 만들어서 생각이 났어요.
 
 **Clément** : 정말 친절하시네요. 그릇은 내일 돌려드릴게요.
 

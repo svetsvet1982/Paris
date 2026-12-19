@@ -208,7 +208,7 @@
 
 **Clément** : Je répète les noms trois fois à l'envers, comme on apprend un poème à rebours.
 
-**Roux** : Je vous ai pris une mangue. Elles sont à point. Vous ne tenez pas votre stylo comme un homme qui écrit, d'ailleurs.
+**Roux** : Je vous ai pris une mangue. Elles sont à point. Vous n'avez pas sorti votre stylo une seule fois, d'ailleurs.
 
 ### 장면 8. Une interrogation — 세관 사무실, 오후 3시
 
@@ -242,7 +242,7 @@
 
 **Agent** : Bonjour, monsieur. Bienvenue. Vous voulez voir comment on enregistre ?
 
-**Clément** : Volontiers. Montrez-moi seulement comme vous le feriez un jour ordinaire.
+**Clément** : Volontiers. Montrez-moi seulement comme vous le faites un jour ordinaire.
 
 **Agent** : On scanne le code, on vérifie le poids, on compare avec la fiche. C'est automatique.
 
@@ -282,11 +282,11 @@
 
 **Ouanzi** : Ne le soyez pas. Il vous a montré quelque chose ?
 
-**Clément** : Rien de officiel. Il m'a prêté cinq minutes d'une lecture. Je ne peux pas en dire davantage.
+**Clément** : Rien d'officiel. Il m'a prêté cinq minutes d'une lecture. Je ne peux pas en dire davantage.
 
 **Ouanzi** : Vous avez bien fait de ne pas le dire. Quelqu'un, dans nos bureaux, écoute aux portes.
 
-### 장면 11. Un appel de Samir — 호텔 로비, 저녁 6시
+### 장면 11. Un appel de Samir — 호텔 로비, 밤 9시
 
 **Samir** : Monsieur Laporte ? C'est Benali. Je vous dérange ?
 
@@ -568,7 +568,7 @@
 
 **Clément** : 이름을 거꾸로 세 번 되뇝니다. 시를 거꾸로 외우듯이요.
 
-**Roux** : 망고를 하나 샀습니다. 딱 익었어요. 그러고 보니 글 쓰는 사람처럼 펜을 쥐고 계시지도 않았죠.
+**Roux** : 망고를 하나 샀습니다. 딱 익었어요. 그러고 보니 펜을 한 번도 꺼내지 않으셨군요.
 
 ### 장면 8. Une interrogation — 세관 사무실, 오후 3시
 
@@ -646,7 +646,7 @@
 
 **Ouanzi** : 말하지 않은 건 잘하셨습니다. 우리 사무실에는 문가에서 엿듣는 사람이 있습니다.
 
-### 장면 11. Un appel de Samir — 호텔 로비, 저녁 6시
+### 장면 11. Un appel de Samir — 호텔 로비, 밤 9시
 
 **Samir** : 라포르트 씨? 베날리입니다. 방해됩니까?
 

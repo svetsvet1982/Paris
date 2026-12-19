@@ -73,13 +73,13 @@ Dufresne: Alors, votre institut, il travaille pour qui ? || 그래서 그 연구
 Clément: Pour personne en particulier. Nous publions des notes que lisent surtout les universitaires. || 특정한 누구를 위해서는 아닙니다. 주로 대학 사람들이 읽는 보고서를 냅니다.
 Dufresne: Et vous, vous êtes économiste ? Historien ? || 그럼 당신은 경제학자입니까? 역사학자입니까?
 Clément: Un peu des deux. Disons un lecteur patient de vieux documents. || 두 가지를 조금씩요. 오래된 문서를 끈기 있게 읽는 독자라고 해 두죠.
-Dufresne: Un métier d'avenir, c'est ce que l'on dit des vieux papiers. || 오래된 문서 읽는 일을 두고 미래가 있는 직업이라고들 하죠.
+Dufresne: Les vieux papiers, un métier d'avenir : c'est ce que l'on dit. || 오래된 문서라, 미래가 있는 직업이라고들 하죠.
 Clément: On le dit surtout à ceux qui n'ont pas d'autre métier. || 달리 직업이 없는 사람들에게 주로 하는 말이지요.
 Dufresne: Vous avez de l'humour. Cela change des études que je reçois. || 유머가 있으시군요. 제가 받는 연구서들과는 다르네요.
 Clément: Je vous remercie. Je voudrais comprendre comment Valmont aborde un grand contrat. || 감사합니다. 발몽이 대형 계약에 어떻게 접근하는지 이해하고 싶습니다.
 Dufresne: Avec méthode, monsieur Laporte. Un contrat, c'est d'abord une relation de confiance. || 방법을 갖고서요, 라포르트 씨. 계약은 무엇보다 신뢰 관계니까요.
-Clément: Et ensuite ? || 그다음은요?
-Dufresne: Ensuite, c'est du droit. Du droit propre, du droit sans reproche. || 그다음은 법이죠. 깨끗한 법, 흠잡을 데 없는 법.
+Clément: Une relation de confiance entre qui, exactement ? || 정확히 누구와 누구 사이의 신뢰 관계입니까?
+Dufresne: Entre les signataires. Et au-delà, c'est du droit. Du droit propre, du droit sans reproche. || 서명 당사자들 사이죠. 그 너머는 법이고요. 깨끗한 법, 흠잡을 데 없는 법.
 Clément: Vous citez volontiers le droit. || 법을 즐겨 인용하시는군요.
 Dufresne: Le droit est la seule chose qui nous protège de nos souvenirs. || 법은 우리를 우리 기억으로부터 지켜 주는 유일한 것입니다.
 Clément: Joli aphorisme. Je le noterai, avec votre permission. || 멋진 격언이네요. 허락해 주시면 적어 두겠습니다.
@@ -126,7 +126,7 @@ Clément: J'observe seulement que vous répétez le mot « conforme ». Cinq foi
 Dufresne: Vous les avez comptées ? || 세어 보셨습니까?
 Clément: C'est un vieux tic de lecteur. Je compte les mots qui reviennent. || 독자의 오랜 버릇입니다. 되풀이되는 말을 셉니다.
 Dufresne: Un mot qui revient n'est pas un mot qui ment. || 되풀이되는 말이 거짓말하는 말은 아니죠.
-Clément: Non. Mais il a parfois été répété pour qu'on ne cherche plus ailleurs. || 아니죠. 하지만 다른 곳을 찾지 말라고 되풀이될 때도 있습니다.
+Clément: Non. Mais il est parfois répété pour qu'on ne cherche plus ailleurs. || 아니죠. 하지만 다른 곳을 찾지 말라고 되풀이될 때도 있습니다.
 Dufresne: Vous êtes un homme inquiétant, monsieur Laporte, sous vos airs de professeur. || 교수 같은 겉모습 아래, 사람을 불안하게 하는 분이시군요, 라포르트 씨.
 Clément: Je vous présente mes excuses si j'en ai donné l'impression. || 그런 인상을 드렸다면 사과드립니다.
 Dufresne: Ne vous excusez pas. J'apprécie la franchise, quand elle est polie. || 사과하지 마세요. 정중한 솔직함은 높이 삽니다.
@@ -137,7 +137,7 @@ Clément: C'est moi qui devrais vous inviter. || 제가 대접해야 마땅한�
 Dufresne: Une autre fois. Dites-moi plutôt qui vous a parlé de ce contrat. || 다음에 하죠. 그보다 누가 그 계약 얘기를 했는지 말씀해 보세요.
 Clément: Personne. Je l'ai trouvé dans un catalogue public. || 아무도요. 공개 목록에서 찾았습니다.
 Dufresne: Un catalogue public ? Ce contrat n'y figure pas, à ma connaissance. || 공개 목록이요? 제가 아는 한 그 계약은 거기 없습니다.
-Clément: Alors à ma connaissance, il y a des catalogues que vous ne connaissez pas. || 그렇다면 제가 아는 한, 당신이 모르는 목록이 있는 겁니다.
+Clément: Alors il existe des catalogues que vous ne connaissez pas. || 그렇다면 당신이 모르는 목록도 있는 거겠죠.
 Dufresne: C'est possible. Le monde est vaste, et les bibliothèques sont mal tenues. || 그럴 수 있죠. 세상은 넓고 도서관은 관리가 허술하니까요.
 Clément: Je vous remercie pour ce déjeuner. J'ai beaucoup appris. || 점심 감사합니다. 많이 배웠습니다.
 Dufresne: Que voulez-vous dire ? Je n'ai rien dit. || 무슨 말씀이십니까? 저는 아무 말도 하지 않았는데요.
@@ -151,7 +151,7 @@ Dufresne: Un souhait. Les souhaits n'engagent à rien. || 바람입니다. 바�
 > Clément note dans sa tête les cinq « conforme », l'article neuf, l'article douze : Dufresne n'a jamais dit « commission », pas une seule fois. || 클레망은 "부합" 다섯 번, 제9조, 제12조를 머릿속에 적는다. 뒤프렌은 "수수료"라는 말을 단 한 번도 하지 않았다.
 > Le téléphone vibre. Garnier. || 전화가 진동한다. 가르니에다.
 Garnier: Alors, ce déjeuner ? Tu as appris quelque chose ? || 그래서 점심은 어땠어? 뭔가 알아냈어?
-Clément: Qu'on peut déjeuner pendant trois heures sans prononcer le mot essentiel. || 세 시간을 점심 먹으면서도 핵심 단어를 한 번도 말하지 않을 수 있다는 것.
+Clément: Qu'on peut déjeuner pendant deux heures sans prononcer le mot essentiel. || 두 시간을 점심 먹으면서도 핵심 단어를 한 번도 말하지 않을 수 있다는 것.
 Garnier: Poétique. Tu rentres au bureau ? || 시적이네. 사무실로 돌아와?
 Clément: Pas tout de suite. Je marche un peu, je dois mettre mes notes en ordre. || 바로는 아니야. 좀 걸으면서 메모를 정리해야 해.
 Garnier: Ne marche pas trop longtemps, la directrice demande de tes nouvelles. || 너무 오래 걷지는 마, 국장님이 네 소식을 물으셔.

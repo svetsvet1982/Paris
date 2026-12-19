@@ -116,7 +116,7 @@
 
 **Clément** : Je regarde surtout les numéros. Cent dix-sept, dix-huit, dix-neuf, cent vingt, vingt et un, vingt-deux.
 
-**Le doctorant** : Et alors ?
+**Le doctorant** : Ils se suivent bien, non ? Qu'est-ce qui vous gêne ?
 
 **Clément** : Puis cent vingt-quatre. Où est le cent vingt-trois ?
 
@@ -278,7 +278,7 @@
 
 ### 장면 10. La fiche du soir — 클레망의 사무실, 오후 8시
 
-*(Clément recopie ses notes au propre sur une fiche : sept dépêches manquent, un visa spécial, deux jours, un carton rendu un vendredi soir, un « reclassement administratif » sans signature. La question n'est plus « qu'y avait-il ? » mais « qui a eu le droit de ne pas le laisser ? » Il relira demain la dépêche cent vingt-quatre, qui finit sur « selon les modalités convenues » : convenues avec qui ?)*
+*(Clément recopie ses notes au propre sur une fiche : sept dépêches manquent, un visa spécial, deux jours, un carton rendu un vendredi soir, un « reclassement administratif » sans signature. La question n'est plus « qu'y avait-il ? » mais « qui a eu le droit de ne pas nous le laisser ? » Il relira demain la dépêche cent vingt-quatre, qui finit sur « selon les modalités convenues » : convenues avec qui ?)*
 
 **Le gardien** : Monsieur Laporte, il est vingt heures trente. Vous restez encore longtemps ?
 
@@ -441,7 +441,7 @@
 
 **Clément** : 번호를 주로 봅니다. 117, 118, 119, 120, 121, 122.
 
-**Le doctorant** : 그런데요?
+**Le doctorant** : 순서대로 잘 이어지는데요? 뭐가 이상하세요?
 
 **Clément** : 그다음이 124예요. 123은 어디 있죠?
 
@@ -603,7 +603,7 @@
 
 ### 장면 10. La fiche du soir — 클레망의 사무실, 오후 8시
 
-*(클레망은 메모를 카드에 정서한다. 일곱 건의 결번, 특별 승인, 이틀, 금요일 저녁에 반납된 상자, 서명 없는 "행정 재분류". 질문은 이제 "무엇이 있었나?"가 아니라 "누가 그것을 남기지 않을 권리를 가졌나?"이다. 내일 124호 전문을 다시 읽을 것이다. "합의된 방식에 따라"로 끝나는데, 누구와 합의됐다는 것일까?)*
+*(클레망은 메모를 카드에 정서한다. 일곱 건의 결번, 특별 승인, 이틀, 금요일 저녁에 반납된 상자, 서명 없는 "행정 재분류". 질문은 이제 "무엇이 있었나?"가 아니라 "누가 그것을 우리에게 남기지 않을 권리를 가졌나?"이다. 내일 124호 전문을 다시 읽을 것이다. "합의된 방식에 따라"로 끝나는데, 누구와 합의됐다는 것일까?)*
 
 **Le gardien** : 라포르트 씨, 8시 30분입니다. 아직 오래 계실 건가요?
 

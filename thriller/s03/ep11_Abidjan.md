@@ -72,7 +72,7 @@
 
 **Le chauffeur** : Plateau, d'accord. Vous descendez où, exactement ?
 
-**Clément** : À la rue du Commerce, près de la grande banque.
+**Clément** : Rue du Commerce, près de la grande banque.
 
 **Le chauffeur** : Je vous préviens quand on passe le pont. Il y a toujours du monde.
 
@@ -280,7 +280,7 @@
 
 ### 장면 9. Le rapport à la Directrice — 시장 근처 카페, 오후 3시
 
-*(Ils s'installent à une terrasse bruyante, loin du centre, devant deux jus de fruit.)*
+*(Ils s'installent à une terrasse bruyante, loin du centre.)*
 
 **Lucie** : Je commande ? Un jus de bissap pour moi.
 
@@ -292,7 +292,7 @@
 
 *(Clément compose le numéro sur son téléphone chiffré, un peu à l'écart.)*
 
-**Aubry** : J'attendais votre appel. Vous avez la deuxième version ?
+**Aubry** : J'attendais votre appel. Vous avez vu la deuxième version ?
 
 **Clément** : Oui, Directrice. Cachetée, mais sans signatures. Date du quinze mars.
 
@@ -328,7 +328,7 @@
 
 **Lucie** : Tu es insupportable quand tu as raison.
 
-**Clément** : Je préfère l'être que d'avoir tort. Quel est le programme demain ?
+**Clément** : Ça vaut mieux que d'avoir tort. Quel est le programme demain ?
 
 **Lucie** : Le réceptionniste m'a donné un petit mot : une inspectrice veut nous rencontrer.
 
@@ -641,7 +641,7 @@
 
 ### 장면 9. Le rapport à la Directrice — 시장 근처 카페, 오후 3시
 
-*(그들은 도심에서 떨어진 소란스러운 테라스에서 과일 주스 두 잔을 앞에 두고 앉는다.)*
+*(그들은 도심에서 떨어진 소란스러운 테라스에 자리를 잡는다.)*
 
 **Lucie** : 내가 주문할까? 난 비삽 주스.
 
@@ -683,7 +683,7 @@
 
 **Clément** : 매일 밤 놀러 다닐 시간은 아니야. 써야 할 메모가 있어.
 
-**Lucie** : 오늘 저녁만 한 잔만. 두 번째 판본을 축하하는 의미로?
+**Lucie** : 오늘 저녁엔 딱 한 잔만. 두 번째 판본을 축하하는 의미로?
 
 **Clément** : 이상 징후는 축하하는 게 아니야, 뤼시. 감시하는 거지.
 

@@ -326,7 +326,7 @@
 
 **Mercier** : Dix lignes, pas une de plus. Faits, impressions, risques.
 
-**Clément** : Dois-je mentionner l'homme du matin ?
+**Clément** : Dois-je mentionner l'homme de tout à l'heure ?
 
 **Mercier** : Évidemment. Un contact manqué est plus instructif qu'un contact réussi.
 
@@ -689,7 +689,7 @@
 
 **Mercier** : 열 줄이고 한 줄도 더 안 됩니다. 사실, 인상, 위험 요소입니다.
 
-**Clément** : 오전의 그 남자를 언급해야 합니까?
+**Clément** : 아까 그 남자를 언급해야 합니까?
 
 **Mercier** : 당연합니다. 놓친 접촉은 성공한 접촉보다 더 많은 걸 가르쳐 줍니다.
 

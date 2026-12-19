@@ -280,7 +280,7 @@
 
 **Clément** : Je mange mal quand je gagne. Je ne sais pas si c'est ça, gagner.
 
-**Hélène** : Si, c'est ça. Un goût de carton. Je te l'avais dit, avant.
+**Hélène** : Si, c'est ça. Une victoire, ça ne se goûte pas. Je te l'avais dit, avant.
 
 **Clément** : Tu m'avais dit que la victoire n'a pas de goût, seulement une température.
 
@@ -442,7 +442,7 @@
 
 **Rochefort** : 의무는 없소, 나이의 특권이지. 세 번째 장입니다, 간사님.
 
-**Hélène** : 세 번째 장입니다. "랑베르 선생 입회 하에 청취한 모리스 모리스의 진술."
+**Hélène** : 세 번째 장입니다. "랑베르 선생 입회 하에 청취한 모리스 씨의 진술."
 
 **Rochefort** : 이 사람을 압니다. 새끼손가락에 이 방 절반보다 더 많은 명예를 갖고 있죠.
 
@@ -566,7 +566,7 @@
 
 **Clément** : 좋습니다. 베개를 하나 더, 그리고 차를 마실 뜨거운 물을 부탁드려도 될까요?
 
-**Le réceptionniste** : 물론입니다. 룸서비스가 좋으시겠어요, 아니면 바로 오시겠습니까?
+**Le réceptionniste** : 물론입니다. 룸서비스가 좋으시겠어요, 아니면 바에 내려오시겠습니까?
 
 **Clément** : 방으로요. 이제 사람 얼굴 볼 기운이 없어요.
 
@@ -628,7 +628,7 @@
 
 **Clément** : 이기면 잘 못 먹어. 이게 이기는 건지도 모르겠지만.
 
-**Hélène** : 맞아, 이런 거야. 종이 맛. 전에 말했잖아.
+**Hélène** : 맞아, 이런 거야. 승리는 맛볼 수 있는 게 아니야. 전에 말했잖아.
 
 **Clément** : 승리에는 맛이 없고 온도만 있다고 했지.
 

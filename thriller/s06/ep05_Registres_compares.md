@@ -196,7 +196,7 @@
 
 **Aubry** : Vous avez le regard de quelqu'un qui a lu pendant trop longtemps.
 
-**Clément** : Trois écarts de dates, trois cent quarante mille euros. Et une signature imitée.
+**Clément** : Trois écarts à trois dates différentes, trois cent quarante mille euros. Et une signature imitée.
 
 **Aubry** : Imitée par qui ?
 
@@ -523,7 +523,7 @@
 
 **Aubry** : 너무 오래 읽은 사람의 눈빛이군요.
 
-**Clément** : 날짜 세 번의 어긋남, 34만 유로, 그리고 모방된 서명입니다.
+**Clément** : 서로 다른 세 날짜에 생긴 어긋남 셋, 합계 34만 유로, 그리고 모방된 서명입니다.
 
 **Aubry** : 누가 모방했습니까?
 

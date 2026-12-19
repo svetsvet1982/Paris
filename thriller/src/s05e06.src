@@ -9,7 +9,7 @@
 
 ## 1. Préparer l'entretien — 클레망의 아파트, 아침 8시
 > Sur la table de la cuisine, Clément a disposé quatre cartes blanches, comme un jeu de patience. Le téléphone sonne. || 부엌 식탁 위에 클레망이 흰 카드 넉 장을 인내 게임처럼 늘어놓았다. 전화가 울린다.
-Morisse: Vous préparez votre déjeuner de midi, je suppose. Pas de noms au téléphone. || 오늘 점심을 준비하고 계시겠군요. 전화로 이름은 빼죠.
+Morisse: Vous préparez votre déjeuner, je suppose. Pas de noms au téléphone. || 오늘 점심을 준비하고 계시겠군요. 전화로 이름은 빼죠.
 Clément: Comment... Peu importe. Oui, avec l'orme. Je n'ai pas dormi. || 어떻게... 아닙니다. 네, 느릅나무와요. 잠을 못 잤습니다.
 Morisse: Dites-moi votre plan. Quatre cartes ? || 계획을 말해 보세요. 카드 넉 장인가요?
 Clément: Un : l'accueil, on ne parle jamais du sujet avant le plat. || 하나, 맞이하기. 요리 전에는 주제를 꺼내지 않습니다.
@@ -47,7 +47,7 @@ Serveur: Très bien, monsieur. || 알겠습니다.
 Clément: Pouvez-vous m'indiquer où sont les toilettes ? || 화장실이 어디인지 알려 주시겠어요?
 Serveur: Au fond du couloir, à gauche. Il faut descendre quelques marches. || 복도 끝 왼쪽입니다. 계단을 몇 개 내려가셔야 해요.
 Clément: Merci. Je repère les sorties, par habitude. || 감사합니다. 습관이라 출구를 확인해 두는 거예요.
-> Clément choisit la chaise qui tourne le dos au mur, laissant à Orme celle qui fait face à la salle. || 클레망은 벽을 등지는 의자를 고르고 오름뒤랑에게는 홀을 마주하는 의자를 남긴다.
+> Clément choisit la chaise qui tourne le dos à la salle, laissant à Orme celle qui lui fait face. || 클레망은 홀을 등지는 의자를 고르고 오름뒤랑에게는 홀을 마주하는 의자를 남긴다.
 > Il aura la lumière dans les yeux, et moi, tous ses gestes. || 그는 눈에 빛을 받고 나는 그의 모든 동작을 본다.
 
 ## 3. L'accueil — 브라스리, 낮 12시 40분
@@ -90,7 +90,7 @@ Orme: Évidemment, c'est normal. Voyons... la veille de l'opération, j'étais �
 Clément: À Rouen ? Pour quelle raison ? || 루앙? 무슨 일로?
 Orme: Chez ma mère. Elle a quatre-vingt-sept ans et elle refuse de quitter sa maison. || 어머니 댁에. 여든일곱이신데 집을 떠나길 거부하셔.
 Clément: Quelqu'un t'y a vu ? || 거기서 널 본 사람이 있어?
-Orme: Mon voisin de palier, monsieur Girard. Nous avons pris un café tous les trois. || 옆집 이웃 지라르 씨. 셋이서 커피를 마셨어.
+Orme: Le voisin de palier de ma mère, monsieur Girard. Nous avons pris un café tous les trois. || 어머니 옆집 이웃 지라르 씨. 셋이서 커피를 마셨어.
 Clément: Et ta mère ? Elle pourrait confirmer. || 어머니는? 확인해 주실 수 있지 않아?
 Orme: Elle oublie tout depuis deux ans. Un seul témoin, donc, mais un bon. Un honnête homme. || 이 년 전부터 다 잊으셔. 증인은 한 명뿐이지만 훌륭한 사람이야. 정직한 분이지.
 Clément: Je note : monsieur Girard. Tu as son numéro ? || 적어 둘게. 지라르 씨. 번호 있어?
@@ -165,11 +165,11 @@ Orme: Ne te méprends pas, je ne suis pas ton ennemi. Je te préviens : on t'obs
 Clément: Qui, « on » ? || "누군가"가 누구야?
 Orme: Comme d'habitude : tout le monde et personne. || 늘 그렇듯 모두이면서 아무도 아니지.
 Clément: Merci de ta franchise. Je te revaudrai cela. || 솔직히 말해 줘서 고마워. 갚을게.
-Orme: Tu me dois déjà un déjeuner. Ça ne fait pas cher la franchise. || 이미 점심 한 번 빚졌잖아. 솔직함치고 싸게 먹히네.
+Orme: Ce déjeuner suffira. Pour une franchise, c'est donné. || 이 점심이면 충분해. 솔직함치고는 거저지.
 
 ## 10. Le bilan — 센 강변, 오후 3시 30분
 > Sur le pont, Clément s'est arrêté dans une cabine. Il appelle Meudon. || 다리 위에서 클레망이 공중전화 부스에 들어가 뫼동에 전화를 건다.
-Morisse: Je vous écoute. Comment était la sole ? || 말씀하세요. 솔은 어땠습니까?
+Morisse: Allô. Alors, comment était ce déjeuner ? || 여보세요. 그래, 그 점심은 어땠습니까?
 Clément: Impeccable, comme lui. Pas une hésitation, pas une contradiction. || 그 사람처럼 흠잡을 데 없었습니다. 망설임도 모순도 없었어요.
 Morisse: Aucune faille ? Cherchez bien. || 틈이 전혀 없었나요? 잘 찾아보세요.
 Clément: Une seule : il a dit « trois échecs », alors que je n'avais parlé que de deux. || 하나 있습니다. 제가 두 건만 말했는데 "세 번 실패"라고 했어요.

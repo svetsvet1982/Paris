@@ -258,7 +258,7 @@
 
 **Une dame** : Bonsoir. Vous êtes nouveaux ici ? Je ne vous ai jamais vus.
 
-**Lucie** : Oui, nous sommes arrivés avant-hier. Lucie Moreau, et voici mon associé, Clément Dubois.
+**Lucie** : Oui, nous sommes arrivés hier. Lucie Moreau, et voici mon associé, Clément Dubois.
 
 **Madame Pinto** : Je m'appelle Pinto, je suis du cabinet de monsieur Dos Santos. Enchantée.
 
@@ -589,7 +589,7 @@
 
 **Une dame** : 안녕하세요. 이곳이 처음이신가요? 뵌 적이 없는데요.
 
-**Lucie** : 네, 그저께 도착했어요. 뤼시 모로예요, 이쪽은 동업자 클레망 뒤부아입니다.
+**Lucie** : 네, 어제 도착했어요. 뤼시 모로예요, 이쪽은 동업자 클레망 뒤부아입니다.
 
 **Madame Pinto** : 도스 산투스 의원실의 핀투입니다. 반갑습니다.
 

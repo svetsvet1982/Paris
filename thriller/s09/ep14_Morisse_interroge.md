@@ -206,9 +206,9 @@
 
 **Inspectrice** : Reprenons. Nous avons retrouvé, de notre côté, un bordereau portant la signature de M. Garnier.
 
-**Morisse** : Je vous écoute.
+**Morisse** : Un bordereau de quelle époque ?
 
-**Inspectrice** : À côté, un paraphe. Un « M ». Est-ce le vôtre ?
+**Inspectrice** : Il date de dix-sept ans. À côté, un paraphe. Un « M ». Est-ce le vôtre ?
 
 **Morisse** : Peut-être.
 
@@ -501,7 +501,7 @@
 
 **Inspectrice** : 그에게서 정보를 얻기를 기대하셨습니까?
 
-**Morisse** : 아니요. 오히려 제가 주기를 바랐습니다.
+**Morisse** : 아니요. 오히려 제가 정보를 주고 싶었습니다.
 
 *(클레망이 소리 없이 몸을 곧추세운다. 그는 탁자를 응시한다.)*
 
@@ -545,7 +545,7 @@
 
 **Inspectrice** : 재개하겠습니다. 저희 쪽에서도 가르니에 씨의 서명이 있는 전표를 찾았습니다.
 
-**Morisse** : 듣겠습니다.
+**Morisse** : 어느 시기의 전표입니까?
 
 **Inspectrice** : 옆에 약식 서명이 있습니다. "M"이요. 선생님 것입니까?
 

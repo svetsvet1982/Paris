@@ -20,7 +20,7 @@
 
 **Clément** : Pas moi, mais une dame m'attend, je crois. Vasseur.
 
-**Le patron** : Madame Vasseur est arrivée depuis vingt minutes. Elle a demandé la table du fond.
+**Le patron** : Madame Vasseur est arrivée il y a vingt minutes. Elle a demandé la table du fond.
 
 **Clément** : Une table du fond, naturellement. On y voit tout sans être vu.
 
@@ -58,7 +58,7 @@
 
 **Clément** : Que me conseillez-vous, côté plat de poisson ?
 
-**Le serveur** : Le waterzooi de poisson du jour, au fumet de légumes. C'est notre spécialité.
+**Le serveur** : Le waterzooi de poisson du jour, au bouillon de légumes. C'est notre spécialité.
 
 **Hélène** : Deux waterzooi, donc. Et en entrée, des croquettes de crevettes grises.
 
@@ -456,7 +456,7 @@
 
 **Clément** : 맛있네. 하지만 먹는다고 잊히는 건 아니라고 말하겠지.
 
-**Hélène** : 우리는 동의하려고 먹는 거야. 다르지. 평의회에는 이념이 있었던 적이 없어.
+**Hélène** : 사람은 동의하려고 먹는 거야. 다르지. 평의회에는 이념이 있었던 적이 없어.
 
 **Clément** : 이념 없는 아주 강력한 사람들의 모임이라니, 오히려 더 무서워.
 

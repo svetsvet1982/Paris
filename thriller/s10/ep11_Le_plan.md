@@ -82,13 +82,13 @@
 
 **Clément** : Premier temps, jeudi, de huit heures à dix-huit heures : établir que le premier événement est monté.
 
-**Salomé** : Je commence par la vidéo du poste-frontière. L'ombre du mât projette un angle incompatible avec l'heure annoncée.
+**Salomé** : Je commence par la vidéo du poste-frontière. L'ombre du mât donne un angle de soleil incompatible avec l'heure annoncée.
 
 **Clément** : Quelle marge d'erreur ?
 
 **Salomé** : Quarante minutes. Insuffisant pour un tribunal, largement suffisant pour douter.
 
-**Clément** : Il faut mieux. Il faut une preuve qu'un technicien pourra refaire, pas seulement croire.
+**Clément** : Il faut faire mieux. Il faut une preuve qu'un technicien pourra refaire, pas seulement croire.
 
 **Salomé** : Alors j'ai besoin de la position exacte du mât et d'une image satellite datée.
 
@@ -144,7 +144,7 @@
 
 **Clément** : Dans cet ordre, et jamais en même temps. L'attaché de défense d'abord, à seize heures.
 
-**Salomé** : Pourquoi lui ? Un attaché de défense a plutôt tendance à vouloir une guerre qu'à la refuser.
+**Salomé** : Pourquoi lui ? Un attaché de défense pense plus volontiers à la guerre qu'à la paix.
 
 **Clément** : Un attaché de défense sait ce qu'une guerre coûte. Il a vu les listes de noms après coup.
 
@@ -172,7 +172,7 @@
 
 **Salomé** : Votre ancien contact, c'est ça ? Je commence à saisir.
 
-**Clément** : Samir Benali a transmis des rapports dont certains détails sont fictifs. Je pense qu'ils sont repris dans le scénario du convoi.
+**Clément** : Samir Benali a transmis des rapports dont certains détails sont fictifs. Je pense que ces détails ont été repris dans le scénario du convoi.
 
 **Nora** : Attends : tu dis que les mensonges de Samir sont des empreintes digitales ?
 
@@ -310,7 +310,7 @@
 
 **Nora** : Et toi ? Tu es en dehors du tour ?
 
-**Clément** : Oui, mais. Je veux vous revoir tous les quatre, ici, à dix-huit heures, sans exception.
+**Clément** : Oui, mais. Je veux vous revoir tous les trois, ici, à dix-huit heures, sans exception.
 
 ---
 
@@ -408,13 +408,13 @@
 
 **Clément** : 1단계, 목요일 8시부터 18시까지, 첫 번째 사건이 연출이었음을 입증합니다.
 
-**Salomé** : 국경 검문소 영상부터 시작할게요. 깃대 그림자 각도가 발표된 시각과 맞지 않아요.
+**Salomé** : 국경 검문소 영상부터 시작할게요. 깃대 그림자가 가리키는 태양 각도가 발표된 시각과 맞지 않아요.
 
 **Clément** : 오차 범위는요?
 
 **Salomé** : 40분입니다. 법정에는 부족하지만 의심하기에는 충분하죠.
 
-**Clément** : 더 나아야 합니다. 기술자가 믿는 데 그치지 않고 재현할 수 있는 증거여야 해요.
+**Clément** : 더 잘해야 합니다. 기술자가 믿는 데 그치지 않고 재현할 수 있는 증거여야 해요.
 
 **Salomé** : 그럼 깃대의 정확한 위치와 날짜가 찍힌 위성 사진이 필요해요.
 
@@ -470,7 +470,7 @@
 
 **Clément** : 이 순서로, 절대 동시에는 안 됩니다. 먼저 16시에 국방 무관입니다.
 
-**Salomé** : 왜 그분이에요? 국방 무관은 전쟁을 막기보다는 원하는 쪽 아닌가요?
+**Salomé** : 왜 그분이에요? 국방 무관은 평화보다 전쟁을 먼저 떠올리는 사람 아닌가요?
 
 **Clément** : 국방 무관은 전쟁의 대가를 알아요. 사후에 명단을 본 사람이니까요.
 
@@ -498,7 +498,7 @@
 
 **Salomé** : 예전 연락책 말이죠? 이제 이해가 돼 가요.
 
-**Clément** : 사미르 베날리는 일부 세부 사항이 허구인 보고서를 전달했습니다. 그게 호송대 시나리오에 그대로 쓰였을 거라고 봐요.
+**Clément** : 사미르 베날리는 일부 세부 사항이 허구인 보고서를 전달했습니다. 그 세부 사항이 호송대 시나리오에 그대로 쓰였을 거라고 봐요.
 
 **Nora** : 잠깐, 사미르의 거짓말이 지문이라는 거야?
 
@@ -514,7 +514,7 @@
 
 **Nora** : 그를 설득할 계획은 있어?
 
-**Clément** : 계획은 없어. 규칙 하나뿐이야. 누락을 통해서라도 그에게 거짓말하지 않는 것.
+**Clément** : 계획은 없어. 규칙 하나뿐이야. 말하지 않고 넘어가는 식으로라도 그에게 거짓말하지 않는 것.
 
 **Bastien** : 오늘 아침 들은 규칙 중 가장 값비싼 규칙이네요.
 
@@ -524,7 +524,7 @@
 
 **Bastien** : 차 나왔습니다, 10분 늦었네요. 제가 제재받아야겠어요.
 
-**Nora** : 회의를 준비하기 전에 물을 끓여야죠, 도중에 끓이면 안 돼요.
+**Nora** : 회의를 열기 전에 물을 끓여 둬야죠, 도중에 끓이면 안 돼요.
 
 **Bastien** : 적어 둘게요, 프로젝트 팀장님. 일단 드세요, 식고 있어요.
 

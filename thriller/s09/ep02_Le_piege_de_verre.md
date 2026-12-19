@@ -194,7 +194,7 @@
 
 **Clément** : Je ne sais pas encore. Il parle de quatre cent mille euros.
 
-**Garnier** : Quatre cent mille. Ça fait du monde à convaincre.
+**Garnier** : Quatre cent mille. Il y aura du monde à convaincre pour débloquer ça.
 
 **Clément** : Garde ça pour toi, je t'en prie. J'avais besoin d'en parler à quelqu'un de sûr.
 
@@ -212,7 +212,7 @@
 
 **Roy** : Libanaise ? Dans quel genre d'affaire ?
 
-**Clément** : Un dossier d'argent, plusieurs centaines de milliers d'euros. Il s'appelle Walid.
+**Clément** : Un dossier d'argent, trois cent quatre-vingt mille euros. Il s'appelle Walid.
 
 **Roy** : Walid. Je prends note. Où est le rendez-vous ?
 
@@ -240,7 +240,7 @@
 
 **Morisse** : Je suis toujours chez moi. C'est une des rares libertés de l'âge.
 
-**Clément** : J'ai acheté quelque chose pour votre anniversaire. Il reste six semaines, je sais.
+**Clément** : J'ai acheté quelque chose pour votre anniversaire. C'est dans six semaines, je sais.
 
 **Morisse** : Tu es en avance. Chez toi, c'est le signe d'une mauvaise conscience.
 
@@ -262,7 +262,7 @@
 
 ### 장면 9. La salle d'écoute — 베이루트 현지 기지와의 연결 회의, 다음 날 오전
 
-**Clément** : Je vous envoie par la valise trois enveloppes. Vous les ouvrirez seulement sur mon ordre.
+**Clément** : Je vous envoie trois enveloppes par la valise. Vous les ouvrirez seulement sur mon ordre.
 
 **Le correspondant** : Reçu. Que dois-je surveiller exactement ?
 
@@ -316,7 +316,7 @@
 
 **Clément** : Ceux-là, on ne les voit pas. C'est tout le problème.
 
-**L'analyste** : Rentrez dormir. Je ferme la salle.
+**L'analyste** : Rentrez dormir. Je m'occupe du reste.
 
 **Clément** : Bonne nuit. Et merci de ne pas m'avoir demandé si je suis fier.
 
@@ -342,7 +342,7 @@
 | 14 | dans quelle main elle a dormi | C1 | 어느 손안에서 잠들었는지 (비유) | 장면 4 |
 | 15 | reprenons | B1 | 다시 합시다 | 장면 5 |
 | 16 | On trahit un secret que l'on croit détenir à deux | C1 | 둘만 안다고 믿는 비밀을 배신하는 법 | 장면 5 |
-| 17 | Ça fait du monde à convaincre | B2 | 설득할 사람이 많다 | 장면 6 |
+| 17 | du monde à convaincre | B2 | 설득할 사람이 많다 | 장면 6 |
 | 18 | Tu peux compter sur moi | B1 | 나를 믿어도 돼 | 장면 6 |
 | 19 | Garde ça pour toi | B1 | 비밀로 해 줘 | 장면 6·7 |
 | 20 | Ça restera entre nous | B2 | 우리끼리만 아는 걸로 할게 | 장면 7 |
@@ -536,7 +536,7 @@
 
 **Clément** : 아직 몰라. 사십만 유로 얘기를 하더라.
 
-**Garnier** : 사십만이라. 설득해야 할 사람이 많겠네.
+**Garnier** : 사십만이라. 그걸 풀려면 설득해야 할 사람이 많겠네.
 
 **Clément** : 제발 비밀로 해 줘. 믿을 만한 사람한테 말하고 싶었어.
 
@@ -554,7 +554,7 @@
 
 **Roy** : 레바논이라고? 무슨 종류의 사건이야?
 
-**Clément** : 돈 문제야, 수십만 유로. 이름은 Walid.
+**Clément** : 돈 문제야, 삼십팔만 유로. 이름은 Walid.
 
 **Roy** : Walid. 적어 둘게. 약속 장소는 어디야?
 
@@ -658,6 +658,6 @@
 
 **Clément** : 그들은 보이지 않죠. 그게 모든 문제입니다.
 
-**L'analyste** : 들어가 주무세요. 제가 방을 닫을게요.
+**L'analyste** : 들어가 주무세요. 나머지는 제가 처리할게요.
 
 **Clément** : 안녕히 가세요. 자랑스럽냐고 묻지 않아 줘서 고맙습니다.

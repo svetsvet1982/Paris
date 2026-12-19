@@ -152,7 +152,7 @@
 
 **Clément** : Fatiguée de quoi, exactement ?
 
-**Hélène** : Du fait que personne ne comprenne qu'on peut vouloir l'ordre sans aimer les puissants.
+**Hélène** : De voir que personne ne comprend qu'on peut vouloir l'ordre sans aimer les puissants.
 
 **Clément** : Je comprends. Ce n'est pas la même chose que d'être d'accord.
 
@@ -222,7 +222,7 @@
 
 **Clément** : Elle suffira dans mon rapport, pas ailleurs. Je suis honnête sur la limite.
 
-**Hélène** : Cette limite-là, tu l'as toujours marchée en funambule. Je la connais.
+**Hélène** : Cette limite-là, tu y as toujours marché en funambule. Je la connais.
 
 **Clément** : Et toi, tu l'as toujours tracée à la craie. Une craie s'efface.
 
@@ -528,13 +528,13 @@
 
 **Le serveur** : 오늘의 요리는 구운 대구입니다, 부인. 주문하시겠어요?
 
-**Hélène** : 아니요, 괜찮아요. 입맛이 없어졌어요. 입맛을 잘라 내는 점심도 있죠.
+**Hélène** : 아니요, 괜찮아요. 입맛이 없어졌어요. 입맛을 뚝 떨어뜨리는 점심도 있죠.
 
 **Clément** : 그럼 물병 하나와 커피 두 잔 주세요.
 
 **Le serveur** : 바로 가져오겠습니다. 땅콩도 가져올게요, 누구에게도 방해가 안 되니까요.
 
-**Hélène** : 네가 해냈어, 클레망. 하고 싶지 않던 말까지 하게 놔뒀잖아.
+**Hélène** : 네게 당했어, 클레망. 하고 싶지 않던 말까지 하게 놔뒀잖아.
 
 **Clément** : 내가 정확히 뭘 들은 거지?
 

@@ -86,7 +86,7 @@
 
 **Clément** : Il y a peut-être des papiers de l'ambassade. Ils sont confidentiels et doivent être classés correctement.
 
-**Odette** : Je comprends. Ma fille voulait ranger sa chambre, mais je lui dirai d'attendre.
+**Odette** : Je comprends. Ma fille voulait ranger son bureau, mais je lui dirai d'attendre.
 
 **Clément** : Merci. Et si quelqu'un se présente en disant venir de l'ambassade, appelez-moi avant de lui ouvrir.
 
@@ -428,7 +428,7 @@
 
 **Clément** : 대사관 서류가 있을지도 모릅니다. 기밀이라 제대로 분류되어야 합니다.
 
-**Odette** : 알겠어요. 딸이 방을 정리하고 싶어 했지만 기다리라고 할게요.
+**Odette** : 알겠어요. 딸이 서재를 정리하고 싶어 했지만 기다리라고 할게요.
 
 **Clément** : 감사합니다. 그리고 대사관에서 왔다고 하는 사람이 오면 문을 열기 전에 저에게 전화해 주세요.
 

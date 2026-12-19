@@ -14,7 +14,7 @@ Réceptionniste: Rien, monsieur, mais on a appelé deux fois de Paris sans laiss
 Clément: Sans laisser de nom, vous dites ? À quelle heure, exactement ? || 이름을 남기지 않았다고요? 정확히 몇 시였죠?
 Réceptionniste: À quinze heures dix, puis à seize heures quarante, si mes notes sont exactes. || 제 메모가 맞다면 15시 10분, 그리고 16시 40분입니다.
 Clément: Merci. Je voudrais aussi changer de chambre, si c'est possible. || 감사합니다. 가능하다면 방도 바꾸고 싶습니다.
-Réceptionniste: Un problème avec la 412 ? La climatisation, peut-être ? || 412호에 문제가 있나요? 에어컨이 문제일까요?
+Réceptionniste: Un problème avec la 412 ? La climatisation, peut-être ? || 412호에 문제가 있나요? 에어컨 때문일까요?
 Clément: Non, la climatisation est irréprochable. Je préférerais simplement un étage plus bas. || 아니요, 에어컨은 흠잡을 데 없습니다. 그저 한 층 아래가 좋겠어요.
 Réceptionniste: Je dois vérifier… Il me reste la 206, côté cour, plus calme mais sans vue sur la mer. || 확인해 보겠습니다… 206호가 남아 있습니다. 안뜰 쪽이라 더 조용하지만 바다는 안 보입니다.
 Clément: Sans vue sur la mer, c'est parfait. Je ne suis pas venu ici pour admirer le paysage. || 바다가 안 보여도 완벽합니다. 경치를 보러 온 건 아니니까요.
@@ -56,12 +56,13 @@ Clément: Et une cinquième : ce qui doit être vrai pour que l'hypothèse tienn
 Nora: Tu me demandes de chercher ce qui contredirait notre propre théorie. || 우리 이론을 반박할 만한 걸 찾아 달라는 거네.
 Clément: C'est le seul moyen de ne pas tomber amoureux de nos hypothèses. || 우리 가설과 사랑에 빠지지 않는 유일한 방법이야.
 Nora: Très bien. Commençons par la durée du trajet depuis le port. || 좋아. 항구에서 출발하는 이동 시간부터 시작하자.
-Clément: Tu estimes combien pour un convoi lourd, sur piste, en saison sèche ? || 건기에 비포장도로로 중량 호송대가 가면 얼마나 걸릴 것 같아?
+Clément: Tu estimes combien d'heures pour un convoi lourd, sur piste, en saison sèche ? || 건기에 비포장도로로 중량 호송대가 가면 얼마나 걸릴 것 같아?
 Nora: Cent dix-huit heures, haltes comprises, d'après mon modèle, si personne ne tombe en panne. || 내 모델로는 정차 포함 118시간, 아무도 고장 나지 않는다면.
 Clément: Lundi, six heures quarante, plus cent dix-huit heures, cela nous mène à samedi à l'aube. || 월요일 6시 40분에 118시간을 더하면 토요일 새벽이 돼.
 Nora: Samedi, vers quatre heures et demie du matin, au plus tôt. Et c'est le jour du sommet. || 빨라야 토요일 새벽 4시 반쯤. 그리고 정상회의가 열리는 날이야.
 
 ## 4. Ce que le calendrier révèle — 206호, 밤 10시
+Clément: Alors, que dit le programme officiel du sommet ? || 그래서, 정상회의 공식 일정은 뭐라고 해?
 Nora: J'ai recoupé avec le programme officiel : ouverture du sommet à dix heures, à Niamey. || 공식 일정과 대조했어. 정상회의 개막은 10시, 니아메야.
 Clément: Donc cinq heures et demie entre l'événement et la séance d'ouverture. || 그러면 사건과 개막 사이가 다섯 시간 반이군.
 Nora: C'est le temps qu'il faut à une image pour faire le tour du monde, et à un ministre pour changer son discours. || 영상 한 장이 세계를 한 바퀴 돌고, 장관이 연설을 바꾸기에 딱 필요한 시간이지.
@@ -87,7 +88,7 @@ Clément: Alors son départ est confirmé. Et pour la rotation précédente ? ||
 Nora: Le trois, quatre heures dix, c'était la marée basse. Le chargement de nuit s'explique. || 3일 4시 10분은 간조였어. 야간 선적이 설명돼.
 Clément: On charge à marée basse, on part à marée haute. Des gens qui respectent le rythme de l'eau. || 간조에 싣고 만조에 떠난다. 물의 리듬을 존중하는 사람들이군.
 Nora: Ou des gens qui respectent un contrat, avec des pénalités de retard. || 아니면 지연 위약금이 있는 계약을 존중하는 사람들이거나.
-Clément: Un contrat… Qui rédige des pénalités pour une mise en scène ? || 계약이라… 연출에 위약금 조항을 쓰는 사람이 누굴까?
+Clément: Un contrat… Qui prévoit des pénalités de retard pour une mise en scène ? || 계약이라… 연출에 위약금 조항을 쓰는 사람이 누굴까?
 Nora: Quelqu'un qui sous-traite. Quelqu'un qui ne veut pas que ses exécutants improvisent. || 하청을 주는 사람이겠지. 실행자들이 즉흥적으로 움직이는 걸 원치 않는 사람.
 Clément: On touche à la structure de commandement, et cela me préoccupe davantage que le camion. || 지휘 구조를 건드리는 거야. 트럭보다 그게 더 신경 쓰이네.
 Nora: Tu veux que je remonte les paiements ? || 지급 내역을 거슬러 추적해 줄까?
@@ -112,7 +113,7 @@ Clément: Non, madame la directrice. Je viens de finir un rétroplanning avec No
 Aubry: Alors vous allez me dire quelque chose que je n'ai pas envie d'entendre. || 그럼 내가 듣고 싶지 않은 이야기를 하겠군요.
 Clément: Le deuxième acte aura lieu samedi, vers quatre heures trente, quelques heures avant le sommet. || 두 번째 연출은 토요일 새벽 4시 30분경, 정상회의 몇 시간 전에 있을 겁니다.
 Aubry: Vous êtes sûr de la date ? Une erreur d'un jour nous coûterait la crédibilité. || 날짜는 확실한가요? 하루만 틀려도 우리 신뢰도가 날아갑니다.
-Clément: Je suis sûr à quatre-vingt-cinq pour cent. Les quinze autres tiennent à la douane. || 85퍼센트 확신합니다. 나머지 15퍼센트는 세관에 달려 있습니다.
+Clément: Je suis sûr à quatre-vingt-cinq pour cent. Les quinze autres dépendent de la douane. || 85퍼센트 확신합니다. 나머지 15퍼센트는 세관에 달려 있습니다.
 Aubry: Je préfère un chiffre honnête à une certitude flatteuse. Qui d'autre le sait ? || 달콤한 확신보다 정직한 숫자가 낫습니다. 이걸 아는 사람이 또 있나요?
 Clément: Nora, et le marin, sans qu'il en mesure la portée. Personne d'autre. || 노라, 그리고 선원입니다. 그는 의미를 모르고 있고요. 다른 사람은 없습니다.
 Aubry: Gardons-le ainsi. Je ne veux pas que l'information remonte avant que nous ayons une preuve. || 그대로 둡시다. 증거를 잡기 전에는 정보가 위로 올라가길 원치 않습니다.
@@ -130,14 +131,14 @@ Aubry: Et vous en avez conclu quoi ? || 그래서 어떤 결론을 내렸죠?
 Clément: Que quelqu'un l'a retourné, ou qu'il a décidé de nous vendre du vent. || 누군가 그를 돌려세웠거나, 그가 우리에게 헛소문을 팔기로 했다고요.
 Aubry: Vous avez toujours été sévère avec vos sources, mais plus encore avec ceux que vous avez aimés. || 당신은 정보원에게 늘 엄격했지만, 아꼈던 사람에게는 더 엄격했죠.
 Clément: Je ne l'ai pas aimé, madame. Je lui ai fait confiance, ce qui est plus coûteux. || 아낀 게 아닙니다, 국장님. 신뢰했던 겁니다. 그게 더 값이 비싸죠.
-Aubry: Ne vous précipitez pas dans vos jugements. L'horloge qui avance n'est pas forcément celle qui ment. || 판단을 서두르지 마세요. 빨리 가는 시계가 꼭 거짓말하는 시계는 아닙니다.
+Aubry: Ne jugez pas trop vite. L'horloge qui avance n'est pas forcément celle qui ment. || 판단을 서두르지 마세요. 빨리 가는 시계가 꼭 거짓말하는 시계는 아닙니다.
 Clément: Vous savez quelque chose que vous ne me dites pas. || 제게 말씀하지 않으신 무언가를 알고 계시는군요.
 Aubry: Je sais beaucoup de choses que je ne dis pas. C'est mon métier, et ma pénitence. || 말하지 않는 건 많이 알고 있죠. 그게 내 직업이고, 내 속죄입니다.
 Clément: Je m'en souviendrai le jour où vous voudrez que je vous croie. || 국장님이 믿어 달라고 하실 날을 기억해 두겠습니다.
 Aubry: Faites-le. Allez dormir deux heures, ensuite appelez Nora. Bonne nuit. || 그러세요. 두 시간만 자고 노라에게 연락하세요. 잘 자요.
 
 ## 9. La tisane — 206호, 새벽 1시
-Serveur: Votre tisane à la menthe, monsieur, et du miel, au cas où. || 박하차 갖다드렸습니다, 선생님. 혹시 몰라 꿀도 같이요.
+Serveur: Votre tisane à la menthe, monsieur, et du miel, au cas où. || 박하차 가져왔습니다, 선생님. 혹시 몰라 꿀도 같이요.
 Clément: Merci. Vous avez de la patience, à cette heure-là. || 감사합니다. 이 시각에도 인내심이 대단하시네요.
 Serveur: C'est mon quart de nuit, monsieur. Les clients nerveux, j'en vois chaque semaine. || 제 야간 근무예요, 선생님. 예민한 손님은 매주 봅니다.
 Clément: Je suis nerveux ? Cela se voit tant que ça ? || 제가 예민해 보입니까? 그렇게 티가 나나요?
@@ -148,7 +149,7 @@ Clément: Sage décision. Dites-moi, à quelle heure se lève le soleil, ici ? |
 Serveur: Vers six heures trente, monsieur. Mais l'aube arrive plus tôt, vers six heures. || 6시 30분경이죠, 선생님. 하지만 새벽빛은 더 일찍, 6시쯤 옵니다.
 Clément: L'aube arrive avant le soleil, donc. Je m'en doutais. || 새벽이 해보다 먼저 온다는 거군요. 짐작하고 있었습니다.
 Serveur: Dormez un peu, monsieur. Les décisions se prennent mieux après le sommeil. || 조금 주무세요, 선생님. 결정은 잠을 자고 나서 더 잘 내려집니다.
-Clément: On le dit. Je ne l'ai jamais vérifié. Bonne nuit. || 그렇게들 말하죠. 확인해 본 적은 없지만요. 안녕히 가세요.
+Clément: On le dit. Je ne l'ai jamais vérifié. Bonne nuit. || 그렇게들 말하죠. 확인해 본 적은 없지만요. 안녕히 주무세요.
 
 ## 10. Le calendrier à l'envers — 206호, 새벽 1시 30분
 > Clément accroche au mur une feuille avec les heures écrites à rebours, puis rappelle Nora. || 클레망은 거꾸로 적은 시각표를 벽에 붙이고 노라에게 다시 전화한다.

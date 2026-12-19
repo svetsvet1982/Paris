@@ -18,7 +18,7 @@
 
 *(Sur la table de la cuisine, Clément a disposé quatre cartes blanches, comme un jeu de patience. Le téléphone sonne.)*
 
-**Morisse** : Vous préparez votre déjeuner de midi, je suppose. Pas de noms au téléphone.
+**Morisse** : Vous préparez votre déjeuner, je suppose. Pas de noms au téléphone.
 
 **Clément** : Comment... Peu importe. Oui, avec l'orme. Je n'ai pas dormi.
 
@@ -92,7 +92,7 @@
 
 **Clément** : Merci. Je repère les sorties, par habitude.
 
-*(Clément choisit la chaise qui tourne le dos au mur, laissant à Orme celle qui fait face à la salle.)*
+*(Clément choisit la chaise qui tourne le dos à la salle, laissant à Orme celle qui lui fait face.)*
 
 *(Il aura la lumière dans les yeux, et moi, tous ses gestes.)*
 
@@ -172,7 +172,7 @@
 
 **Clément** : Quelqu'un t'y a vu ?
 
-**Orme** : Mon voisin de palier, monsieur Girard. Nous avons pris un café tous les trois.
+**Orme** : Le voisin de palier de ma mère, monsieur Girard. Nous avons pris un café tous les trois.
 
 **Clément** : Et ta mère ? Elle pourrait confirmer.
 
@@ -314,13 +314,13 @@
 
 **Clément** : Merci de ta franchise. Je te revaudrai cela.
 
-**Orme** : Tu me dois déjà un déjeuner. Ça ne fait pas cher la franchise.
+**Orme** : Ce déjeuner suffira. Pour une franchise, c'est donné.
 
 ### 장면 10. Le bilan — 센 강변, 오후 3시 30분
 
 *(Sur le pont, Clément s'est arrêté dans une cabine. Il appelle Meudon.)*
 
-**Morisse** : Je vous écoute. Comment était la sole ?
+**Morisse** : Allô. Alors, comment était ce déjeuner ?
 
 **Clément** : Impeccable, comme lui. Pas une hésitation, pas une contradiction.
 
@@ -457,7 +457,7 @@
 
 **Clément** : 감사합니다. 습관이라 출구를 확인해 두는 거예요.
 
-*(클레망은 벽을 등지는 의자를 고르고 오름뒤랑에게는 홀을 마주하는 의자를 남긴다.)*
+*(클레망은 홀을 등지는 의자를 고르고 오름뒤랑에게는 홀을 마주하는 의자를 남긴다.)*
 
 *(그는 눈에 빛을 받고 나는 그의 모든 동작을 본다.)*
 
@@ -537,7 +537,7 @@
 
 **Clément** : 거기서 널 본 사람이 있어?
 
-**Orme** : 옆집 이웃 지라르 씨. 셋이서 커피를 마셨어.
+**Orme** : 어머니 옆집 이웃 지라르 씨. 셋이서 커피를 마셨어.
 
 **Clément** : 어머니는? 확인해 주실 수 있지 않아?
 
@@ -679,13 +679,13 @@
 
 **Clément** : 솔직히 말해 줘서 고마워. 갚을게.
 
-**Orme** : 이미 점심 한 번 빚졌잖아. 솔직함치고 싸게 먹히네.
+**Orme** : 이 점심이면 충분해. 솔직함치고는 거저지.
 
 ### 장면 10. Le bilan — 센 강변, 오후 3시 30분
 
 *(다리 위에서 클레망이 공중전화 부스에 들어가 뫼동에 전화를 건다.)*
 
-**Morisse** : 말씀하세요. 솔은 어땠습니까?
+**Morisse** : 여보세요. 그래, 그 점심은 어땠습니까?
 
 **Clément** : 그 사람처럼 흠잡을 데 없었습니다. 망설임도 모순도 없었어요.
 

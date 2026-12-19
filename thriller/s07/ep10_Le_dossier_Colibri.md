@@ -16,7 +16,7 @@
 
 ### 장면 1. Le retour — 사무실 복도, 저녁 7시
 
-**Clément** : Il y a encore de la lumière chez vous ?
+**Clément** : Il y a encore de la lumière à l'étage ?
 
 **Gardien** : Toujours, monsieur. Le bâtiment ne dort jamais vraiment.
 
@@ -210,7 +210,7 @@
 
 **Samir** : Je savais que je te trouverais ici. La lumière se voit depuis la rue.
 
-**Clément** : Tu rentres tard toi aussi, Samir. Tiens, je te tutoie : après ces semaines, le « vous » ne sert plus à rien.
+**Clément** : Tu ne dors pas non plus, Samir. Tiens, je te tutoie : après ces semaines, le « vous » ne sert plus à rien.
 
 **Samir** : J'avais un rendez-vous avec Colibri, il y a une heure. Un contact bref.
 
@@ -334,7 +334,7 @@
 
 ### 장면 1. Le retour — 사무실 복도, 저녁 7시
 
-**Clément** : 아직 불이 켜져 있습니까?
+**Clément** : 위층에 아직 불이 켜져 있습니까?
 
 **Gardien** : 늘 그렇습니다, 선생님. 이 건물은 진짜로 잠든 적이 없습니다.
 
@@ -406,7 +406,7 @@
 
 **Clément** : 모두 열어 봤습니다. 바나나, 오직 바나나뿐이었죠.
 
-**Analyste** : 보고 7번, 섬 앞바다에서 두 선박 사이 야간 이적.
+**Analyste** : 보고 7번, 섬 앞바다에서 두 선박 사이 야간 환적.
 
 **Clément** : 그날 밤 바다는 비어 있었습니다. 차이: 전면적.
 
@@ -522,13 +522,13 @@
 
 **Gardien** : 원하시는 대로. 좋은 밤 되세요.
 
-**Clément** : 안녕히 가세요.
+**Clément** : 좋은 밤 되세요.
 
 ### 장면 7. La visite de Samir — 사무실, 자정 직전
 
 **Samir** : 여기 있을 줄 알았어. 불빛이 길에서도 보이더군.
 
-**Clément** : 너도 늦게 들어가는구나, 사미르. 말 놓을게. 이 몇 주를 보내고 나니 존댓말은 더는 쓸모가 없어.
+**Clément** : 너도 안 자는구나, 사미르. 말 놓을게. 이 몇 주를 보내고 나니 존댓말은 더는 쓸모가 없어.
 
 **Samir** : 한 시간 전에 콜리브리와 약속이 있었어. 짧은 접촉이었지.
 

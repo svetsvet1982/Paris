@@ -78,11 +78,11 @@
 
 **La passagère** : Vous lisez avec une drôle de tête, jeune homme. C'est un roman policier ?
 
-**Clément** : Presque. Un courrier professionnel, mais mal écrit.
+**Clément** : Presque. Un courrier professionnel, mais curieusement tourné.
 
-**La passagère** : Mal écrit comment ?
+**La passagère** : Tourné comment ?
 
-**Clément** : Il dit « nous sommes intermédiaires ». Qui écrit « nous » quand il est seul ?
+**Clément** : Il dit « nous sommes des intermédiaires ». Qui écrit « nous » quand il est seul ?
 
 **La passagère** : Quelqu'un qui veut paraître plus important, ou plus protégé.
 
@@ -290,7 +290,7 @@
 
 **Réceptionniste** : Bien sûr. Vous avez des bagages à monter ?
 
-**Clément** : Non, je prends tout. Un dernier détail : une autre personne a demandé la chambre à mon nom ?
+**Clément** : Non, je prends tout. Un dernier détail : quelqu'un est venu demander après moi ?
 
 **Réceptionniste** : Personne, monsieur. Pourquoi ?
 
@@ -441,7 +441,7 @@
 
 **La passagère** : 표정이 묘하네요, 젊은이. 추리소설인가요?
 
-**Clément** : 비슷해요. 업무 서신인데 이상하게 쓰였습니다.
+**Clément** : 비슷해요. 업무 서신인데 문장이 묘하게 쓰였습니다.
 
 **La passagère** : 어떻게 이상한가요?
 
@@ -653,7 +653,7 @@
 
 **Réceptionniste** : 물론입니다. 올려 드릴 짐 있으세요?
 
-**Clément** : 아니요, 제가 다 들고 가겠습니다. 마지막으로, 다른 사람이 제 이름으로 방을 문의했습니까?
+**Clément** : 아니요, 제가 다 들고 가겠습니다. 마지막으로, 누가 저를 찾아와 물은 적 있습니까?
 
 **Réceptionniste** : 아무도요, 선생님. 왜 그러시죠?
 

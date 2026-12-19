@@ -60,7 +60,7 @@
 
 **Clément** : Je pensais que tu n'attendrais pas. Pourquoi être resté ?
 
-**Samir** : Parce que si je partais, tu aurais eu raison de me croire fuyant.
+**Samir** : Parce que si je partais, tu aurais raison de me croire fuyant.
 
 **Clément** : Je ne le croirais pas.
 
@@ -86,7 +86,7 @@
 
 **Vendeuse** : Les beignets sont tout chauds, je les ai sortis il y a une minute.
 
-**Clément** : Je prends la même chose, mais sans piment sur les brochettes, s'il vous plaît.
+**Clément** : C'est pour nous deux, mais sans piment sur mes brochettes, s'il vous plaît.
 
 **Vendeuse** : Sans piment ! Vous êtes un étranger, ça se voit tout de suite.
 
@@ -98,7 +98,7 @@
 
 **Vendeuse** : Merci, monsieur. Asseyez-vous sur la caisse, là-bas, il y a moins de vent.
 
-**Samir** : Tu ne payes toujours pas à la bonne personne. Je t'invitais.
+**Samir** : Tu paies toujours trop vite. Je t'invitais.
 
 **Clément** : Alors la prochaine fois, ce sera toi. Je prends cela pour une promesse.
 
@@ -426,7 +426,7 @@
 
 **Vendeuse** : 도넛은 막 꺼낸 거라 아주 따뜻해요.
 
-**Clément** : 저도 같은 걸로요, 꼬치에는 고추 빼 주세요.
+**Clément** : 둘이 먹을 거예요, 다만 제 꼬치에는 고추를 빼 주세요.
 
 **Vendeuse** : 고추 없이요! 외국분이시네요, 금방 알겠어요.
 
@@ -438,7 +438,7 @@
 
 **Vendeuse** : 고마워요, 선생님. 저쪽 상자에 앉으세요, 바람이 덜해요.
 
-**Samir** : 넌 여전히 엉뚱한 사람에게 돈을 내는구나. 내가 대접하려던 건데.
+**Samir** : 넌 여전히 계산이 너무 빠르구나. 내가 대접하려던 건데.
 
 **Clément** : 그럼 다음엔 네가 사. 약속으로 받아들일게.
 

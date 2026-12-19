@@ -90,7 +90,7 @@
 
 **La fleuriste** : Alors évitez les roses. Prenez plutôt des renoncules, c'est gai sans être exagéré.
 
-**Clément** : Vous les gardez combien de temps, ces fleurs ?
+**Clément** : Elles tiennent combien de temps, ces fleurs ?
 
 **La fleuriste** : Une dizaine de jours si vous changez l'eau.
 
@@ -248,7 +248,7 @@
 
 **Salles** : Évidemment. Je vous le dis quand même, pour que vous n'ayez plus à chercher.
 
-**Clément** : Je vous écoute.
+**Clément** : Alors, que cachent-ils, ces retraits ?
 
 **Salles** : Huit cents euros par mois, c'est le loyer d'un garde-meuble à Ivry.
 
@@ -322,7 +322,7 @@
 
 **Clément** : Il m'a dit autre chose : quelqu'un enquête sur moi.
 
-**Morisse** : Évidemment. Dans une maison qui se cherche un traître, tout le monde est un suspect.
+**Morisse** : Évidemment. Dans une maison qui cherche un traître, tout le monde est un suspect.
 
 **Clément** : Même moi. Même vous.
 
@@ -599,7 +599,7 @@
 
 **Salles** : 당연하죠. 그래도 말씀드립니다. 더 이상 찾지 않으셔도 되게요.
 
-**Clément** : 듣겠습니다.
+**Clément** : 그래서 그 인출이 뭘 숨기고 있습니까?
 
 **Salles** : 한 달 팔백 유로는 이브리에 있는 보관 창고 임대료입니다.
 
@@ -649,7 +649,7 @@
 
 **Clément** : 안녕히 주무세요, 살 과장님. 블랑케트 잘 먹었습니다.
 
-**Salles** : 너무 크림 맛이 진했지만 그렇게 말해 주셔서 고맙습니다.
+**Salles** : 크림이 너무 진했지만 그렇게 말해 주셔서 고맙습니다.
 
 ### 장면 10. La ligne qu'on ne voit pas — 파리, 공원 산책로, 다음 날 아침
 

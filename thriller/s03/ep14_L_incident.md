@@ -342,7 +342,7 @@
 
 **Lucie** : Pourquoi tu me dis ça maintenant ?
 
-**Clément** : Parce que personne ne nous a vus à bord comme des observateurs, mais comme des étrangers.
+**Clément** : Parce qu'on ne nous voit pas comme des observateurs, mais comme des étrangers.
 
 *(Une femme crie un prénom, inlassablement, contre une barrière.)*
 
@@ -722,7 +722,7 @@
 
 **Lucie** : 왜 지금 그 얘길 해?
 
-**Clément** : 우리를 참관인이 아니라 외국인으로 봤을 테니까.
+**Clément** : 사람들은 우리를 참관인이 아니라 외국인으로 보니까.
 
 *(한 여자가 울타리를 붙잡고 지칠 줄 모르고 어떤 이름을 부른다.)*
 
@@ -734,7 +734,7 @@
 
 **Clément** : 아니야. 보고서를 끝낸 뒤에 울 거야. 눈물은 나중에 오는 거야.
 
-*(전화기가 진동한다. 한 마디만 뜬다. "내일 일찍 전화하시오.")*
+*(전화기가 진동한다. 한 마디만 뜬다. "내일 일찍 전화 주십시오.")*
 
 **Lucie** : 국장님이야? 다른 말은 없어?
 

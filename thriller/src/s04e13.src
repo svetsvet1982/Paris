@@ -55,7 +55,7 @@ Clément: Merci encore pour le stylo. Il me sert déjà. || 펜 다시 한번 �
 Le serveur: Votre café, monsieur. Attention, c'est chaud. || 커피 나왔습니다. 뜨거우니 조심하세요.
 Clément: Merci. Vous direz à votre patron que vos cafés sont meilleurs que ceux des maisons de ventes. || 감사합니다. 사장님께 이 집 커피가 경매 회사들 것보다 낫다고 전해 주세요.
 Le serveur: Il sera content, il n'entend jamais de compliments. || 좋아하실 거예요. 칭찬은 한 번도 못 들어 보셨거든요.
-Clément: Une belle carte, n'est-ce pas ? Une invitation, que je ne sais pas encore comment prendre. || 멋진 카드죠? 초대장인데 아직 어떻게 받아들여야 할지 모르겠네요.
+Clément: Une belle carte, n'est-ce pas ? C'est une invitation, et je ne sais pas encore comment la prendre. || 멋진 카드죠? 초대장인데, 아직 어떻게 받아들여야 할지 모르겠네요.
 Le serveur: On répond toujours, monsieur. Ne serait-ce que pour dire non. || 답은 늘 하는 법이죠, 손님. 아니라고 말하더라도요.
 Clément: Vous avez raison. Je répondrai aujourd'hui. || 맞는 말씀입니다. 오늘 중에 답하겠습니다.
 Le serveur: Vous regardez cette carte comme si elle allait mordre. || 그 카드를 물기라도 할 것처럼 보시네요.
@@ -117,7 +117,7 @@ Clément: Je suis curieux. C'est moins grave. || 호기심이 있을 뿐이에�
 Odile: Pas dans cette maison. Ici, la curiosité est la forme la plus répandue d'ambition. || 이 집에서는 아니에요. 여기서 호기심은 가장 흔한 형태의 야심이니까요.
 Clément: Alors je suis en bonne compagnie. || 그럼 좋은 동료들 틈에 있는 셈이군요.
 Odile: N'apportez rien de ma part. Je ne veux pas qu'il croie que la galerie plaide votre cause. || 제 이름으로는 아무것도 가져가지 마세요. 화랑이 당신 편을 든다고 생각하게 하고 싶지 않아요.
-Clément: Compris. Je serai là en mon propre nom, si l'on peut dire. Un conseil pour samedi, madame ? Vous connaissez ses goûts ? || 알겠습니다. 이 말이 맞다면, 제 이름으로 가는 거군요. 토요일을 위한 조언이 있나요, 대표님? 그분 취향을 아시나요?
+Clément: Compris. Je serai là en mon propre nom, si l'on peut dire. Un conseil pour samedi, madame ? Vous connaissez ses goûts ? || 알겠습니다. 그렇게 말할 수 있다면, 제 이름으로 가는 거군요. 토요일을 위한 조언이 있나요, 대표님? 그분 취향을 아시나요?
 Odile: Il aime les gens qui ne cherchent pas à lui plaire. Soyez poli, jamais flatteur. || 비위를 맞추려 하지 않는 사람을 좋아해요. 예의 바르되 아첨은 하지 마세요.
 Clément: Je note. Et pour les vêtements ? || 알겠습니다. 복장은요?
 Odile: Costume sombre, cravate discrète. Et surtout, des chaussures cirées. Il regarde les chaussures. || 어두운 정장에 점잖은 넥타이요. 특히 구두를 닦아 오세요. 그 사람은 구두를 봐요.
@@ -136,13 +136,13 @@ Clément: Entendu. Et pour le talon ? Il y a un petit trou, là. || 알겠습니
 Le cordonnier: Je vois. Le cuir est de bonne qualité, il a tenu. Vous marchez beaucoup ? || 보이네요. 가죽이 좋아서 버텼어요. 많이 걸으시나요?
 Clément: Beaucoup, oui. Un vieux défaut : je ne prends jamais le taxi quand je peux marcher. || 네, 많이요. 오래된 버릇이죠. 걸을 수 있으면 택시를 안 탑니다.
 Le cordonnier: Ça se voit à l'usure. Et quelqu'un a dû cacher quelque chose dans ce talon. Un billet, un papier... || 닳은 걸 보면 알죠. 그리고 이 굽에 누가 뭘 숨겼던 모양이네요. 지폐나 종이 같은 걸요.
-Clément: Une vieille habitude de gamin : je cachais mon argent de poche. Je préfère le boucher. || 어릴 적 버릇이에요. 용돈을 숨겼거든요. 막아 버리고 싶습니다.
+Clément: Une vieille habitude de gamin : je cachais mon argent de poche. Je préfère qu'on le bouche. || 어릴 적 버릇이에요. 용돈을 숨겼거든요. 이제는 막아 주셨으면 합니다.
 Le cordonnier: Je vais le combler. Trente-cinq euros en tout, ça vous va ? || 메우겠습니다. 전부 35유로, 괜찮으세요?
 Clément: Très bien. À demain matin, donc. || 좋습니다. 그럼 내일 아침에 뵙죠.
 
 ## 9. Le vin et les fleurs — 와인 가게, 오후 6시 50분
 Le caviste: Bonjour. Je peux vous aider ? || 안녕하세요. 도와드릴까요?
-Clément: Je cherche une bouteille à offrir à un hôte que je ne connais pas. Un homme de goût qui vit seul, d'après ce que j'ai compris. || 모르는 초대자께 드릴 와인을 찾고 있어요. 취향이 높고 혼자 사는 분이라고 들었습니다.
+Clément: Je cherche une bouteille à offrir à un hôte que je ne connais pas. Un homme de goût qui vit seul, d'après ce que j'ai compris. || 모르는 초대자께 드릴 와인을 찾고 있어요. 안목이 높고 혼자 사는 분이라고 들었습니다.
 Le caviste: Quel budget avez-vous en tête ? || 예산은 어느 정도 생각하세요?
 Clément: Autour de soixante euros. Je ne voudrais ni l'humilier, ni l'impressionner. || 60유로 안팎요. 무안하게 하고 싶지도, 압도하고 싶지도 않아요.
 Le caviste: Alors un bourgogne blanc, un Meursault, par exemple. Ça passe partout. || 그럼 부르고뉴 화이트, 예를 들어 뫼르소가 좋겠네요. 어디서나 무난합니다.
@@ -168,7 +168,7 @@ Clément: Qu'est-ce qui vous fait dire ça ? || 왜 그렇게 말씀하시죠?
 Aubry: Une intuition. Je n'en ai pas souvent. Quand j'en ai, je les garde. || 직감이에요. 자주 있진 않지만, 있을 땐 간직하죠.
 Clément: Une dernière question. Si je reconnais quelqu'un à ce dîner, que dois-je faire ? || 마지막 질문입니다. 만찬에서 아는 얼굴을 보면 어떻게 하죠?
 Aubry: Rien. Vous sourirez comme à un inconnu, et vous me le direz après. || 아무것도 하지 마세요. 모르는 사람에게 하듯 웃고, 끝난 뒤에 말해 주세요.
-Clément: Alors gardez-la bien, j'en aurai peut-être besoin. Bonne nuit. || 그럼 잘 간직해 두세요, 제가 필요할지도 모르니까요. 안녕히 주무세요.
+Clément: Compris. Et gardez bien cette intuition, j'en aurai peut-être besoin. Bonne nuit. || 알겠습니다. 그 직감 잘 간직해 두세요, 제게 필요할지도 모르니까요. 안녕히 주무세요.
 Aubry: Bonne nuit, Clément. Dormez, si vous le pouvez. || 잘 자요, 클레망. 잘 수 있다면 자도록 해요.
 > Il éteint la lumière, mais ne dort pas avant deux heures du matin. || 그는 불을 끄지만 새벽 두 시까지 잠들지 못한다.
 

@@ -104,7 +104,7 @@
 
 **Clément** : Et la seconde réponse ?
 
-**Rey** : Que cette information est publique, monsieur Laporte. Elle figure sur le planning des mouvements du port, accessible à tout armateur, tout transitaire, tout syndic.
+**Rey** : Que cette information est publique, monsieur Laporte. Elle figure sur le planning des mouvements du port, accessible à tout armateur, tout transitaire, tout consignataire.
 
 **Clément** : Je vois. Donc l'exactitude du renseignement ne prouve pas la qualité de la source.
 
@@ -198,7 +198,7 @@
 
 **Rey** : Le scanner commence. Premier marquage, vingt minutes.
 
-**Clément** : Nous attendons. Il ne faut pas regarder le quai trop fixement. Un homme qui observe fait un observateur.
+**Clément** : Nous attendons. Il ne faut pas regarder le quai trop fixement. Un homme qui fixe le quai finit par être observé.
 
 **Rey** : Café ?
 
@@ -252,7 +252,7 @@
 
 **Rey** : Votre source, qui qu'elle soit, vient de gagner un grade.
 
-**Clément** : Un grade provisoire. Le lundi suivant une saisie, tout le monde est un héros.
+**Clément** : Un grade provisoire. Le lendemain d'une saisie, tout le monde est un héros.
 
 ### 장면 10. Le retour de Samir — 아파트, 오후 5시
 
@@ -541,7 +541,7 @@
 
 **Rey** : 스캐너가 시작됩니다. 첫 표시까지 이십 분입니다.
 
-**Clément** : 기다립니다. 부두를 너무 뚫어지게 보면 안 됩니다. 지켜보는 사람이 곧 관찰자가 되니까요.
+**Clément** : 기다립니다. 부두를 너무 뚫어지게 보면 안 됩니다. 뚫어지게 보는 사람이 결국 관찰당합니다.
 
 **Rey** : 커피요?
 
@@ -595,7 +595,7 @@
 
 **Rey** : 정보원이 누구든, 한 계급 올랐습니다.
 
-**Clément** : 임시 계급이죠. 압수 다음 월요일에는 누구나 영웅입니다.
+**Clément** : 임시 계급이죠. 압수 다음 날에는 누구나 영웅입니다.
 
 ### 장면 10. Le retour de Samir — 아파트, 오후 5시
 

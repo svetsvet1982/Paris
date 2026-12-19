@@ -112,7 +112,7 @@
 
 **Clément** : Alors disons que je pose la question autrement : où regarderiez-vous si vous deviez regarder ailleurs ?
 
-**Rey** : Les rotations de petits navires. Un cargo régulier de quinze jours, toujours à la même date. Les habitudes, monsieur Laporte. Les habitudes sont ce que les services oublient d'écouter.
+**Rey** : Les rotations de petits navires. Un cargo qui passe tous les quinze jours, toujours à la même date. Les habitudes, monsieur Laporte. Les habitudes sont ce que les services oublient d'écouter.
 
 **Clément** : Je prends cette phrase. Elle vaut mieux que bien des rapports.
 
@@ -134,7 +134,7 @@
 
 **Magistrate** : Quel est le degré de fiabilité de ce renseignement ?
 
-**Clément** : Il n'est pas encore évalué. Je préfère vous le dire que vous laisser le supposer.
+**Clément** : Il n'est pas encore évalué. Je préfère vous le dire plutôt que de vous laisser le supposer.
 
 **Vidal** : Cela change tout. Nous ne mobilisons pas une vedette de nuit pour une rumeur.
 
@@ -228,7 +228,7 @@
 
 **Rey** : Une méthode d'artiste.
 
-**Clément** : Une méthode d'oublieux, plutôt. Je me méfie de ma mémoire, alors je la teste.
+**Clément** : Une méthode d'homme oublieux, plutôt. Je me méfie de ma mémoire, alors je la teste.
 
 ### 장면 9. Un second rendez-vous — 레이의 사무실, 오후 6시
 
@@ -502,7 +502,7 @@
 
 **Rey** : 사랑하거나 견디는 도시죠. 저는 날에 따라 둘 다 합니다.
 
-**Patron** : 수프 나왔습니다. 뜨거우니 조심하세요. 루이 소스 드릴까요?
+**Patron** : 수프 나왔습니다. 뜨거우니 조심하세요. 루이유 소스 드릴까요?
 
 **Clément** : 좋죠. 빵도 있으면 주세요.
 

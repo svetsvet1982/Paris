@@ -112,7 +112,7 @@
 
 **Clément** : On prend l'identité d'un homme sans famille, que personne ne réclame.
 
-**Morisse** : Une identité dormante. Le terme existe. Continue.
+**Morisse** : Une identité dormante. Le terme existe. Que garde-t-on de cet homme ?
 
 **Clément** : On garde l'acte de naissance, les titres, les droits. On supprime seulement la vie.
 
@@ -224,7 +224,7 @@
 
 **Clément** : Une semaine pendant laquelle un fantôme continuera de signer des ordres ?
 
-**Morisse** : Il a signé pendant vingt ans. Il peut attendre sept jours de plus.
+**Morisse** : Il a signé pendant plus de vingt ans. Il peut attendre sept jours de plus.
 
 ### 장면 8. Le fromage et la confiance — 식탁, 저녁 아홉 시 반
 
@@ -232,7 +232,7 @@
 
 **Clément** : Vous ne me demandez pas ce que je compte faire de votre semaine.
 
-**Morisse** : Je ne le demande pas. Tu respecteras ou non ta parole.
+**Morisse** : Je ne le demande pas. Tu tiendras ta parole ou non, c'est ton affaire.
 
 **Clément** : Je ne vous promets pas d'attendre. Je promets de ne rien faire de brutal.
 
@@ -449,7 +449,7 @@
 
 **Clément** : 가족도, 찾는 사람도 없는 남자의 신분을 가져오죠.
 
-**Morisse** : "잠든 신분"이지. 그런 용어가 있네. 계속하게.
+**Morisse** : "잠든 신분"이지. 그런 용어가 있네. 그 사람에게서 뭘 남기나?
 
 **Clément** : 출생증명서, 자격, 권리는 그대로 두고 삶만 지우는 거예요.
 
@@ -513,7 +513,7 @@
 
 **Clément** : 어떤 문장이요?
 
-**Morisse** : "파일은 거짓말을 안 해, 정리한 사람이 하지."
+**Morisse** : "서류는 거짓말을 안 해, 정리한 사람이 하지."
 
 **Clément** : 첫날 제게 하신 말씀이에요.
 
@@ -561,7 +561,7 @@
 
 **Clément** : 유령이 계속 명령서에 서명하는 일주일을요?
 
-**Morisse** : 이십 년 동안 서명했어. 칠 일쯤은 더 기다릴 수 있지.
+**Morisse** : 이십 년 넘게 서명했어. 칠 일쯤은 더 기다릴 수 있지.
 
 ### 장면 8. Le fromage et la confiance — 식탁, 저녁 아홉 시 반
 

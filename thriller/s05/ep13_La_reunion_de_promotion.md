@@ -26,11 +26,11 @@
 
 **Morisse** : Bon. Trois temps. Un : la ligne de base. Tu regardes comment chacun se comporte avant.
 
-**Clément** : Deux ?
+**Clément** : Et une fois la ligne de base établie ?
 
 **Morisse** : Le stimulus. Une phrase naturelle, que n'importe qui peut dire, avec le nom dedans.
 
-**Clément** : Et trois ?
+**Clément** : Et une fois le nom lâché, je regarde quoi ?
 
 **Morisse** : La réponse. Pas les mots : les mains, la respiration, le temps qu'on met à reprendre.
 
@@ -106,7 +106,7 @@
 
 ### 장면 4. À table — 레스토랑 홀, 저녁 아홉 시
 
-**Hélène** : On s'installe : Clément à côté de moi, Orme en face, Roy à ta gauche.
+**Hélène** : On s'installe : Clément à côté de moi, Orme en face de toi, Roy à côté d'Orme.
 
 **Orme** : Une disposition intelligente. Nous nous voyons tous.
 
@@ -258,7 +258,7 @@
 
 **Clément** : Tu sais quelque chose, Hélène ?
 
-**Hélène** : Je sais que deux des personnes à cette table sont de notre promotion. Et que tu les regardes.
+**Hélène** : Je sais que deux des personnes à cette table sont des amis de longue date. Et que tu les regardes.
 
 **Clément** : Je regarde tout le monde. C'est l'habitude.
 
@@ -347,11 +347,11 @@
 
 **Morisse** : 좋아. 세 단계야. 첫째, 기준선. 시작 전에 각자 어떻게 구는지 보게.
 
-**Clément** : 둘째는요?
+**Clément** : 기준선을 잡고 나면요?
 
 **Morisse** : 자극이지. 누구나 할 법한 자연스러운 문장 속에 이름을 넣는 거야.
 
-**Clément** : 셋째는요?
+**Clément** : 그 이름을 던진 뒤에는 뭘 보죠?
 
 **Morisse** : 반응이지. 말이 아니라 손, 호흡, 다시 말을 잇기까지 걸리는 시간.
 
@@ -413,7 +413,7 @@
 
 **Orme** : 고맙게 받을게. 넌 뭘 마실래?
 
-**Clément** : 키르요. 처음엔 소박한 걸로 하죠.
+**Clément** : 키르. 처음엔 소박한 걸로 할게.
 
 **Roy** : 클레망, 브뤼셀의 여행자 씨! 이리 와요, 소개할게요.
 
@@ -427,7 +427,7 @@
 
 ### 장면 4. À table — 레스토랑 홀, 저녁 아홉 시
 
-**Hélène** : 앉자. 클레망은 내 옆, 오름은 맞은편, 루아는 네 왼쪽이야.
+**Hélène** : 앉자. 클레망은 내 옆, 오름은 네 맞은편, 루아는 오름 옆이야.
 
 **Orme** : 현명한 배치군요. 모두가 서로 보이니까요.
 
@@ -579,7 +579,7 @@
 
 **Clément** : 뭔가 알고 있어, 엘렌?
 
-**Hélène** : 이 식탁의 두 사람이 우리 동기라는 건 알아. 그리고 네가 그들을 쳐다본다는 것도.
+**Hélène** : 이 식탁의 두 사람이 오랜 친구라는 건 알아. 그리고 네가 그들을 쳐다본다는 것도.
 
 **Clément** : 모두를 봐. 습관이야.
 

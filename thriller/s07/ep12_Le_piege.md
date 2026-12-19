@@ -14,7 +14,7 @@
 
 ## 1. 원어 대사
 
-### 장면 1. L'enregistrement — 호텔 로비, 22일 저녁
+### 장면 1. L'enregistrement — 호텔 로비, 23일 저녁
 
 **Réceptionniste** : Bonsoir, monsieur. Bienvenue à l'hôtel. Vous avez réservé ?
 
@@ -40,7 +40,7 @@
 
 **Clément** : Merci. Je ressortirai tout à l'heure.
 
-**Réceptionniste** : Votre ascenseur est à droite, monsieur. Bonne soirée.
+**Réceptionniste** : L'ascenseur est à votre droite, monsieur. Bonne soirée.
 
 **Clément** : Bonne soirée à vous.
 
@@ -216,7 +216,7 @@
 
 **Roux** : Monsieur Laporte ! Quelle agréable surprise de vous trouver ici.
 
-**Clément** : Monsieur Roux. Je ne vous attendais pas si tôt.
+**Clément** : Monsieur Roux. Quelle coïncidence, à cette heure-ci.
 
 **Roux** : J'avais à passer dans le quartier. L'hôtel est sur mon chemin.
 
@@ -323,7 +323,7 @@
 | 5 | après coup | B2 | 사후에, 뒤늦게 | 장면 8 |
 | 6 | raye | B2 | 지우다, 제외하다 (rayer) | 장면 8 |
 | 7 | départager | C1 | 우열·진위를 가리다, 구분하다 | 장면 8 |
-| 8 | le canal est compromis | B2 | 오염된 통로 | 장면 9 |
+| 8 | le canal est compromis | B2 | 통로가 뚫리다(보안이 침해되다) | 장면 9 |
 | 9 | dormi comme une pierre | B2 | 돌처럼 깊이 자다 | 장면 7 |
 | 10 | sur mon chemin | B1 | 가는 길에 있는 | 장면 7 |
 | 11 | Je vous en prie | A2 | 별말씀을요 | 장면 6 |
@@ -337,7 +337,7 @@
 
 ## 3. 한글 번역
 
-### 장면 1. L'enregistrement — 호텔 로비, 22일 저녁
+### 장면 1. L'enregistrement — 호텔 로비, 23일 저녁
 
 **Réceptionniste** : 안녕하세요, 손님. 호텔에 오신 걸 환영합니다. 예약하셨습니까?
 
@@ -365,7 +365,7 @@
 
 **Réceptionniste** : 엘리베이터는 오른쪽입니다, 손님. 좋은 저녁 보내세요.
 
-**Clément** : 안녕히 계십시오.
+**Clément** : 좋은 저녁 되세요.
 
 **Réceptionniste** : 아, 손님! 대위라는 분이 전화하셨습니다. 11시에 다시 걸겠다고 하셨어요.
 
@@ -429,7 +429,7 @@
 
 **Clément** : 몇 번 깜빡입니까? 기록해 두세요.
 
-**Capitaine** : 세 번입니다. 그다음에 긴 휴지가 있습니다.
+**Capitaine** : 세 번입니다. 그다음에 긴 멈춤이 있습니다.
 
 **Clément** : 확인 신호입니다. 누군가 응답을 기다립니다.
 
@@ -455,7 +455,7 @@
 
 **Clément** : 들었습니다. 계속 설명하세요.
 
-**Capitaine** : 두 사람이 부두로 내립니다. 이마 등을 쓰고 있습니다.
+**Capitaine** : 두 사람이 부두로 내립니다. 헤드랜턴을 쓰고 있습니다.
 
 **Clément** : 창고 쪽은요?
 
@@ -539,7 +539,7 @@
 
 **Roux** : 라포르트 씨! 여기서 뵙다니 반가운 놀라움입니다.
 
-**Clément** : 루 씨. 이렇게 일찍 오실 줄은 몰랐습니다.
+**Clément** : 루 씨. 이 시간에 우연이군요.
 
 **Roux** : 이 동네에 볼일이 있었습니다. 호텔이 가는 길에 있더군요.
 
@@ -617,7 +617,7 @@
 
 **Aubry** : 정확히 하세요, 클레망. 무엇을 단언합니까?
 
-**Clément** : 통로가 오염됐다는 것입니다. 지금은 그 이상은 없습니다.
+**Clément** : 통로가 뚫렸다는 것입니다. 지금은 그 이상은 없습니다.
 
 **Aubry** : 그 밖에 보고할 건 없습니까?
 

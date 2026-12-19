@@ -122,7 +122,7 @@
 
 **L'analyste** : Vous pensez que s'il le répète, on l'aura.
 
-**Clément** : Mot pour mot. Un menteur peut traduire un chiffre, pas une image.
+**Clément** : Mot pour mot. Un menteur peut transposer un chiffre, pas une image.
 
 **L'analyste** : Et si ce n'est pas lui ?
 
@@ -142,7 +142,7 @@
 
 ### 장면 5. L'attente — 오브리의 집무실, 다음 날 저녁
 
-**Aubry** : Deux jours ont passé. Rien ?
+**Aubry** : Vingt-quatre heures ont passé. Rien ?
 
 **Clément** : Rien encore. Beyrouth écoute, mais ne dit rien.
 
@@ -222,7 +222,7 @@
 
 **Clément** : Non, aucun. Seulement un jour, une rue, une couleur.
 
-**L'analyste** : Trois éléments. Et Haddad en rapporte deux, plus un nom.
+**L'analyste** : Trois éléments. Et Haddad les rapporte tous, avec un nom en plus.
 
 **Clément** : Il a déformé « Haddad » en « le Français ». Il s'est mis à ma place.
 
@@ -242,7 +242,7 @@
 
 **Haddad** : Un homme sérieux n'a jamais qu'un numéro. Le vôtre est dans toutes les poches.
 
-**Clément** : Je vous écoute.
+**Clément** : Soit. Pourquoi m'appelez-vous, alors ?
 
 **Haddad** : On m'a fait une proposition étrange. Un café, des stores verts, un jeudi. Cela vous dit quelque chose ?
 
@@ -252,13 +252,13 @@
 
 **Clément** : Pourquoi cette pudeur soudaine ?
 
-**Haddad** : Celui qui me l'a vendu ne m'a pas demandé un sou. Il me l'a offert. Un cadeau, c'est suspect.
+**Haddad** : Celui qui me l'a transmis ne m'a pas demandé un sou. Il me l'a offert. Un cadeau, c'est suspect.
 
 **Clément** : Il vous l'a donné par amitié ?
 
 **Haddad** : Par amitié pour moi, ou par haine de vous. À Beyrouth, on ne fait pas la différence.
 
-**Clément** : Je ne paierai pas dix mille dollars un nom que je connais déjà.
+**Clément** : Je ne paierai pas dix mille dollars pour un nom que je connais déjà.
 
 **Haddad** : Alors je vous le donne gratuitement : méfiez-vous du plus gai de vos amis.
 
@@ -469,7 +469,7 @@
 
 **L'analyste** : 푸른 차양 세부 사항은요?
 
-**Clément** : 어디에도 없습니다. 서류에도 메일에도 분석관 기억에도요.
+**Clément** : 어디에도 없습니다. 서류에도 메일에도 당신 기억에도요.
 
 **L'analyste** : 그가 되풀이하면 잡을 수 있다는 거군요.
 
@@ -493,7 +493,7 @@
 
 ### 장면 5. L'attente — 오브리의 집무실, 다음 날 저녁
 
-**Aubry** : 이틀이 지났습니다. 아무것도요?
+**Aubry** : 스물네 시간이 지났습니다. 아무것도요?
 
 **Clément** : 아직 없습니다. 베이루트는 듣고 있지만 말이 없습니다.
 
@@ -573,7 +573,7 @@
 
 **Clément** : 아니요, 하나도요. 요일, 거리, 색깔뿐이었죠.
 
-**L'analyste** : 세 요소인데, Haddad는 둘을 전하고 이름까지 붙였군요.
+**L'analyste** : 세 요소인데, Haddad는 전부 전하고 이름까지 하나 더 붙였군요.
 
 **Clément** : "Haddad"를 "프랑스인"으로 바꿔 말했어요. 제 자리에 자신을 둔 겁니다.
 
@@ -593,7 +593,7 @@
 
 **Haddad** : 진지한 사람은 번호가 하나뿐입니다. 당신 번호는 모든 주머니에 있죠.
 
-**Clément** : 듣고 있습니다.
+**Clément** : 좋습니다. 그런데 왜 전화하셨습니까?
 
 **Haddad** : 이상한 제안을 받았습니다. 카페, 푸른 차양, 목요일. 짚이는 게 있습니까?
 
@@ -603,7 +603,7 @@
 
 **Clément** : 왜 갑자기 부끄러워하십니까?
 
-**Haddad** : 제게 판 사람이 한 푼도 요구하지 않았어요. 선물로 줬죠. 선물은 수상합니다.
+**Haddad** : 제게 전한 사람이 한 푼도 요구하지 않았어요. 선물로 줬죠. 선물은 수상합니다.
 
 **Clément** : 우정으로 줬다고요?
 

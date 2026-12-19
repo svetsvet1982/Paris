@@ -94,7 +94,7 @@
 
 **Clément** : Comme trois témoins dans un procès.
 
-**Nadia** : Ha ! Oui, mais ils ne mentent pas, eux.
+**Nadia** : Ha ! Oui, mais mes circuits ne mentent pas, eux.
 
 **Clément** : Combien d'années pour concevoir ce circuit ?
 
@@ -106,7 +106,7 @@
 
 **Clément** : Vous pensez à quelqu'un en particulier ?
 
-**Nadia** : Non. Je pense seulement qu'une idée belle attire les voleurs.
+**Nadia** : Non. Je pense seulement qu'une belle idée attire les voleurs.
 
 ### 장면 4. Quelque chose dans la voix — 나디아의 사무실, 오전 10시
 
@@ -156,7 +156,7 @@
 
 **Camille Roche** : Alors, cette rencontre ? Elle ne vous a pas mangé ?
 
-**Clément** : Pas du tout. Elle est brillante, et c'est elle qui a fait le premier pas : elle m'a donné un horaire.
+**Clément** : Pas du tout. Elle est brillante et chaleureuse, et c'est elle qui a fait le premier pas : elle m'a donné un horaire.
 
 **Camille Roche** : Chaleureuse ? Vous parlez de la même Nadia ?
 
@@ -236,7 +236,7 @@
 
 **Clément** : Je n'avais jamais vu ça sous cet angle.
 
-*(Il a dit une vérité, petite, sur son passé. En échange, elle lui a donné la sienne. Il n'a rien demandé.)*
+*(Il a dit une petite vérité sur son passé. En échange, elle lui a donné la sienne. Il n'a rien demandé.)*
 
 ### 장면 8. Le prix du temps — 카페, 저녁 7시 30분
 
@@ -294,7 +294,7 @@
 
 **Clément** : Je note. Moi non plus.
 
-*(Elle s'est arrêtée. Quelques secondes passent. Elle regarde par la fenêtre, puis la montre.)*
+*(Elle s'arrête. Quelques secondes passent. Elle regarde par la fenêtre, puis la montre.)*
 
 **Nadia** : Il est tard. Je dois y aller.
 
@@ -312,7 +312,7 @@
 
 *(Elle a ralenti trois fois : au salaire, à la fondation, au téléphone.)*
 
-*(Trois fois, le même mot dans la bouche : « argent ». Sans qu'elle le dise.)*
+*(Trois fois, le même mot derrière ses phrases : « argent ». Sans qu'elle le dise.)*
 
 *(Il ouvre son carnet et écrit seulement : « Ne rien presser. Elle viendra. »)*
 
@@ -447,7 +447,7 @@
 
 **Clément** : 재판의 증인 세 명 같네요.
 
-**Nadia** : 하! 네, 하지만 얘들은 거짓말을 안 하죠.
+**Nadia** : 하! 네, 하지만 제 회로는 거짓말을 안 하죠.
 
 **Clément** : 이 회로를 설계하는 데 몇 년 걸렸습니까?
 
@@ -509,7 +509,7 @@
 
 **Camille Roche** : 그래, 만남은 어땠어요? 잡아먹지는 않던가요?
 
-**Clément** : 전혀요. 뛰어난 분이고, 먼저 다가와 주셨습니다. 시간까지 알려 줬어요.
+**Clément** : 전혀요. 뛰어나고 따뜻한 분이고, 먼저 다가와 주셨습니다. 시간까지 알려 줬어요.
 
 **Camille Roche** : 따뜻하다고요? 같은 나디아 얘기 맞아요?
 
@@ -665,7 +665,7 @@
 
 *(그녀는 세 번 느려졌다. 급여, 재단, 전화 이야기에서.)*
 
-*(세 번, 입 속에 같은 단어가 있었다. "돈." 그녀가 말하지 않은 채로.)*
+*(세 번, 그녀의 말 뒤에 같은 단어가 있었다. "돈." 그녀가 말하지 않은 채로.)*
 
 *(그는 수첩을 열고 이렇게만 적는다. "서두르지 말 것. 그녀가 올 것이다.")*
 

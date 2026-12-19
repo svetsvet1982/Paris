@@ -192,7 +192,7 @@
 
 **Brisson** : Rien de plus ! La modestie vous va comme un gant, mais elle ne trompe personne.
 
-**La voisine** : Vous avez eu raison de ne pas poser la question que tout le monde attend.
+**La voisine** : Vous avez eu raison de ne pas poser la question que tout le monde se pose.
 
 **Clément** : Laquelle ?
 
@@ -454,7 +454,7 @@
 
 **Clément** : 잠시 이야기를 나눠 주시겠습니까? 영광일 겁니다.
 
-**Rochefort** : 이곳에서는 아무것도 허락하지 않아요. 일어나게 둘 뿐이죠. 자네 조부께서도 미소 지으셨을 겁니다.
+**Rochefort** : 이곳에서는 아무것도 허락하지 않아요. 일어나게 둘 뿐이죠. 라포르트 씨 조부께서도 미소 지으셨을 겁니다.
 
 **Clément** : 조부를 아셨습니까?
 
@@ -510,7 +510,7 @@
 
 **Brisson** : 그 이상은 아니라니! 겸손이 장갑처럼 잘 맞지만 아무도 속이진 못하네.
 
-**La voisine** : 모두가 기다리는 질문을 던지지 않으신 건 잘하신 거예요.
+**La voisine** : 모두가 속으로 품는 질문을 던지지 않으신 건 잘하신 거예요.
 
 **Clément** : 어떤 질문이요?
 

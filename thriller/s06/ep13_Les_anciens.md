@@ -54,7 +54,7 @@
 
 **Bertin** : Laporte ! Ici ! Je vous cherchais. Vous êtes à l'heure, c'est de bon augure.
 
-**Clément** : Je suis ponctuel par déformation. Vous avez beaucoup de monde ?
+**Clément** : Je suis ponctuel, déformation de métier. Vous avez beaucoup de monde ?
 
 **Bertin** : Cinquante-huit inscrits, et deux excusés. Les années passent, hélas.
 
@@ -403,7 +403,7 @@
 
 **Bertin** : 라포르트! 여기요! 찾고 있었어요. 시간을 지키셨네요, 좋은 징조입니다.
 
-**Clément** : 직업병으로 시간을 잘 지킵니다. 사람이 많이 왔나요?
+**Clément** : 직업병이라 시간을 잘 지킵니다. 사람이 많이 왔나요?
 
 **Bertin** : 등록자는 쉰여덟 명, 불참 통보는 두 명입니다. 세월이 흐르는군요.
 

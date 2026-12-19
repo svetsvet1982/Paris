@@ -177,7 +177,7 @@
 | on ne se refait pas, on se rend | C1 | 사람은 고쳐 쓰는 게 아니라 투항하는 것 | 5 |
 | où dort l'argent | C1 | 돈이 어디서 잠자는가 (자금의 은닉처) | 5 |
 | **P** | | | |
-| papier vergé / filigrane | C1 | 격자무늬 종이 / 워터마크 | 1 |
+| papier vergé / filigrane | C1 | 줄무늬 결 종이 / 워터마크 | 1 |
 | par cooptation | C1 | 천거(동료 추천)로 | 3 |
 | par le plus grand des hasards | C1 | 순전한 우연으로 (반어) | 2 |
 | par procuration | B2 | 위임으로, 대리로 | 11 |

@@ -31,7 +31,7 @@ Clément: Une fausse information doit être crédible, précise et vérifiable. 
 Analyste: Crédible pour que Colibri la transmette sans hésiter, je suppose. || 콜리브리가 망설임 없이 전달하도록 믿을 만해야 하겠죠.
 Clément: Précise pour qu'on la reconnaisse si elle réapparaît ailleurs. || 구체적이어야 다른 곳에 다시 나타났을 때 알아봅니다.
 Analyste: Et vérifiable, pour qu'elle devienne un fait là où quelqu'un y croit. || 검증 가능해야 누군가 믿는 곳에서 사실이 되고요.
-Clément: Voyons. Un transfert de nuit, à Cayenne, au port de Dégrad-des-Cannes. || 보죠. 카옌의 데그라 데 칸 항에서의 야간 이적입니다.
+Clément: Voyons. Un transfert de nuit, à Cayenne, au port de Dégrad-des-Cannes. || 보죠. 카옌의 데그라 데 칸 항에서의 야간 환적입니다.
 Analyste: Quelle date ? || 날짜는요?
 Clément: La nuit du vingt-trois au vingt-quatre. Un chalutier accoste à une heure, quai numéro trois. || 23일에서 24일 사이 밤. 어선이 새벽 1시에 3번 부두에 접안합니다.
 Analyste: Pourquoi le quai trois ? Il est plus éloigné. || 왜 3번 부두죠? 더 멀리 있는데요.
@@ -42,7 +42,7 @@ Analyste: Si on entend « une heure » ailleurs, on saura d'où ça vient. || �
 Clément: Exactement. Et rien dans un fichier : une feuille, une lecture, un seul destinataire. || 맞습니다. 그리고 파일에는 아무것도 남기지 않습니다. 종이 한 장, 한 번의 열람, 단 한 명의 수신자.
 Analyste: Je vous l'imprime, et je détruis le brouillon devant vous. || 인쇄해 드리고 초안은 앞에서 파기하겠습니다.
 
-## 3. Les règles du jeu — 클레망의 사무실, 정오
+## 3. Les règles du jeu — 클레망의 사무실, 오전 10시 반
 Clément: Merci. Maintenant, le plus délicat : la façon de s'en servir. || 고맙습니다. 이제 가장 까다로운 부분, 그걸 어떻게 쓰느냐입니다.
 Analyste: Avant de commencer, fixons les règles, comme dans toute expérience. || 시작하기 전에 모든 실험처럼 규칙을 정하죠.
 Clément: Règle un : une seule variable à la fois. Règle deux : aucun autre canal ne connaît l'information. || 규칙 1, 한 번에 변수 하나. 규칙 2, 다른 경로는 이 정보를 알지 못한다.
@@ -52,6 +52,7 @@ Analyste: C'est la plus difficile. Un soupçon se voit dans la voix. || 그게 �
 Clément: C'est pourquoi je vais l'inviter à déjeuner, comme chaque semaine. || 그래서 매주 하듯이 점심에 초대할 겁니다.
 Analyste: Un déjeuner banal, des sujets banals, une information banale. || 평범한 점심, 평범한 화제, 평범한 정보로군요.
 Clément: Le piège qui marche est celui qu'on oublie qu'on a posé. Passez-moi le téléphone. || 통하는 함정은 놓았다는 사실마저 잊게 되는 함정입니다. 전화기 좀 주세요.
+> Clément compose le numéro de Samir. || 클레망이 사미르의 번호를 누른다.
 Samir: Allô, Clément ? Tu m'appelles de bonne heure, pour un jeudi. || 여보세요, 클레망? 목요일치고는 일찍 전화하네.
 Clément: Je t'invite à déjeuner, aujourd'hui, à la brasserie du Vieux-Port. || 오늘 점심 같이하자. 구항구 브라스리에서.
 Samir: Aujourd'hui ? Je devais voir quelqu'un, mais je peux décaler. || 오늘? 누구 만나기로 했는데, 미룰 수 있어.
@@ -83,12 +84,12 @@ Clément: Que tu avais raison : une source qui voit loin se trompe sur les déta
 Samir: Je suis heureux de te l'entendre dire. || 네 입에서 그 말을 들으니 기쁘네.
 Clément: Alors je lui donne sa chance. J'ai un renseignement de Cayenne à lui faire passer. || 그러니 기회를 주려고. 콜리브리에게 전달할 카옌발 정보가 하나 있어.
 Samir: Un renseignement de Cayenne ? Pour quoi faire ? || 카옌 정보라고? 뭐 하러?
-Clément: Pour confirmer son réseau. Si elle le recoupe, c'est qu'elle est fiable. || 그 사람의 조직망을 확인하려고. 다른 데서 교차 확인이 되면 믿을 만한 거지.
+Clément: Pour confirmer son réseau. Si elle le recoupe, c'est qu'elle est fiable. || 그 사람의 조직망을 확인하려고. 그 사람이 그걸 다른 쪽과 교차 확인해 내면 믿을 만한 거지.
 Samir: Elle ? Tu as dit « elle ». || 그 사람? 방금 "그녀"라고 했어.
 Clément: Un lapsus, une façon de parler. Je ne sais rien du sexe de Colibri. || 말실수야, 그냥 말버릇. 콜리브리의 성별은 몰라.
 Samir: Tu n'es pas censé le savoir, en effet. || 맞아, 네가 알면 안 되는 정보지.
 Clément: C'est justement ce qui me gêne. Passons. Voici la note. || 바로 그게 마음에 걸려. 넘어가자. 이게 메모야.
-Samir: Je la lis. Un transfert de nuit, du vingt-trois au vingt-quatre. || 읽어 볼게. 23일에서 24일 사이 야간 이적.
+Samir: Je la lis. Un transfert de nuit, du vingt-trois au vingt-quatre. || 읽어 볼게. 23일에서 24일 사이 야간 환적.
 Clément: Un chalutier qui accoste à une heure, quai numéro trois. || 새벽 1시에 3번 부두에 접안하는 어선.
 Samir: Pourquoi une heure ? Les autres notes disent plutôt deux heures. || 왜 1시지? 다른 메모들엔 보통 2시라고 되어 있던데.
 Clément: Mon informateur local affirme une heure. Il a vu le chalutier. || 현지 제보자는 1시라고 단언해. 어선을 직접 봤대.
@@ -133,7 +134,7 @@ Clément: Chaque soir, à vingt heures, par la ligne sécurisée. || 매일 저�
 
 ## 8. L'attente — 클레망의 아파트, 저녁
 Clément: Allô, Hélène ? Je ne te dérange pas ? || 여보세요, 엘렌? 방해되지 않아?
-Hélène: Jamais, Clément. Tu appelles rarement, alors c'est un événement. || 전혀. 네가 전화하는 일은 드물어서 큰일이야.
+Hélène: Jamais, Clément. Tu appelles rarement, alors c'est un événement. || 전혀. 네가 전화하는 일은 드물어서 하나의 사건이지.
 Clément: J'avais envie d'entendre une voix qui ne me demande pas de rapport. || 보고서를 요구하지 않는 목소리가 듣고 싶었어.
 Hélène: Tu es à Marseille ? Il fait beau ? || 마르세유에 있어? 날씨 좋아?
 Clément: Beau, chaud, et du mistral plein la tête. || 맑고 덥고, 머릿속에는 미스트랄이 가득해.
@@ -148,7 +149,7 @@ Clément: Je te le promets. Bonne nuit, Hélène. || 약속할게. 잘 자, 엘�
 Hélène: Bonne nuit. Dors un peu, toi aussi. || 잘 자. 너도 좀 자.
 
 ## 9. Le signal — 클레망의 사무실, 다음 날 아침
-Samir: Message envoyé à huit heures dix : Colibri a reçu la note. Quatre mots, rien de plus. || 8시 10분에 보냈어. 콜리브리가 메모를 받았다. 네 단어, 그게 전부야.
+Samir: Message envoyé à huit heures dix : Colibri a reçu la note. Cinq mots, rien de plus. || 8시 10분에 보냈어. 콜리브리가 메모를 받았다. 다섯 단어, 그게 전부야.
 Clément: C'est conforme. Tu n'as rien ajouté, aucun détail ? || 규정대로군. 덧붙인 건 없어? 세부 사항도?
 Samir: Rien. Tu m'as dit de transmettre telle quelle, je l'ai fait. || 없어. 그대로 전달하라고 했으니 그렇게 했지.
 Clément: Parfait. Tu peux retourner à ton bureau. || 좋아. 네 자리로 돌아가도 돼.

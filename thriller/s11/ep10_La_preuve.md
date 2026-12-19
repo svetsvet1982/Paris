@@ -218,7 +218,7 @@
 
 **Clément** : Une des signatures est celle d'un homme de ma famille.
 
-**Le magistrat** : Alors vous êtes partie intéressée. Vous devrez vous récuser de cette partie du dossier.
+**Le magistrat** : Alors vous êtes partie intéressée. Vous devrez vous récuser sur cette partie du dossier.
 
 **Clément** : Je préfère la verser moi-même et me retirer ensuite.
 
@@ -298,7 +298,7 @@
 
 **Aubry** : Laquelle ? J'ai relu l'inventaire trois fois.
 
-**Clément** : Celle que Morisse m'a dite à l'hôpital : le document qui n'a jamais été signé.
+**Clément** : Celle dont Morisse m'a parlé à l'hôpital : le document qui n'a jamais été signé.
 
 **Aubry** : Un document qui n'existe pas ne se verse pas au dossier.
 
