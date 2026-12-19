@@ -236,7 +236,7 @@
 
 **Garnier** : Je plaisante pour ne pas pleurer, tu le sais bien. Comment va-t-elle, ma fille ?
 
-**Clément** : Elle est protégée, par les soins d'Aubry. Elle ne sait rien, pour l'instant.
+**Clément** : Elle a trente-trois ans maintenant. Aubry la fait protéger discrètement. Elle ne sait rien, pour l'instant.
 
 **Garnier** : Elle devra savoir un jour. Je préfère qu'elle l'apprenne de toi que de la presse.
 
@@ -578,7 +578,7 @@
 
 **Garnier** : 울지 않으려고 농담하는 거야, 알잖아. 내 딸은 어때?
 
-**Clément** : 아브리 국장이 보호하고 있어. 아직은 아무것도 몰라.
+**Clément** : 이제 서른세 살이야. 아브리 국장이 눈에 띄지 않게 보호하고 있어. 아직은 아무것도 몰라.
 
 **Garnier** : 언젠간 알아야 하지. 신문에서 아는 것보다 네게서 듣는 게 나아.
 

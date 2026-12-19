@@ -156,7 +156,7 @@
 
 **Clément** : Et ensuite ?
 
-**Morisse** : Ensuite, une lettre est arrivée chez lui, sans timbre. Elle citait l'école de sa fille, l'heure de la sortie, la couleur du manteau.
+**Morisse** : Ensuite, une lettre est arrivée chez lui, sans timbre. Elle citait l'école de sa fille, l'heure de la sortie, la couleur du manteau. Elle avait sept ans.
 
 **Clément** : Aucune menace, donc, juste une description.
 
@@ -499,7 +499,7 @@
 
 **Clément** : 그 다음엔요?
 
-**Morisse** : 그 다음엔 우표 없는 편지가 그의 집에 왔네. 딸의 학교, 하교 시간, 외투 색깔까지 적혀 있었지.
+**Morisse** : 그 다음엔 우표 없는 편지가 그의 집에 왔네. 딸의 학교, 하교 시간, 외투 색깔까지 적혀 있었지. 딸은 일곱 살이었네.
 
 **Clément** : 협박은 없고, 묘사만 있었군요.
 
