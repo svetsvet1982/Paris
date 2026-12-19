@@ -164,6 +164,8 @@
 
 **Morisse** : On n'oublie pas ses erreurs. Ni ses réussites. Je n'ai pas encore décidé laquelle c'était.
 
+*(Clément hésite : Aubry lui a demandé de n'en parler à personne, pas même à l'Inspection. Mais Morisse est le seul à avoir connu Garnier avant Garnier. Il choisit de contourner la consigne, en sachant ce qu'il risque.)*
+
 **Clément** : Il a volé la copie du contrat du Niger.
 
 **Morisse** : Je m'en doutais. Cela ne m'étonne qu'à moitié.
@@ -510,6 +512,8 @@
 **Clément** : 외워서 인용하시는군요.
 
 **Morisse** : 실수는 잊지 않는 법이지. 성공도 그렇고. 어느 쪽이었는지는 아직 정하지 못했다.
+
+*(클레망은 망설인다. 오브리는 누구에게도, 감찰실에조차 말하지 말라고 했다. 그러나 모리스는 가르니에가 가르니에이기 전의 그를 아는 유일한 사람이다. 그는 위험을 알면서도 지시를 비켜 가기로 한다.)*
 
 **Clément** : 그는 니제르 계약서 사본을 훔쳤습니다.
 

@@ -16,195 +16,195 @@
 
 ### 장면 1. Un message avant l'aube — 파리, 클레망의 아파트, 새벽 6시
 
-**Camille** : Clément ? Excusez-moi, je sais qu'il est tôt.
+**Sandrine** : Clément ? Excusez-moi, je sais qu'il est tôt.
 
 **Clément** : Pas de problème. Vous avez du nouveau sur la fiducie ?
 
-**Camille** : Les statuts viennent d'arriver du Luxembourg. J'ai lu les cinq premières pages.
+**Sandrine** : Les statuts viennent d'arriver du Luxembourg. J'ai lu les cinq premières pages.
 
 **Clément** : Et les dix pour cent ?
 
-**Camille** : Ils appartiennent à une entité nommée « Le Conseil », sans autre précision.
+**Sandrine** : Ils appartiennent à une entité nommée « Le Conseil », sans autre précision.
 
 **Clément** : Le Conseil. Pas Méridien, pas Comité.
 
-**Camille** : Non. Avec une majuscule, et un mandataire : un notaire de Luxembourg.
+**Sandrine** : Non. Avec une majuscule, et un mandataire : un notaire de Luxembourg.
 
 **Clément** : Vous êtes sûre de la lecture ? Une erreur de traduction est possible.
 
-**Camille** : C'est le texte original, en français. Je ne me suis pas trompée.
+**Sandrine** : C'est le texte original, en français. Je ne me suis pas trompée.
 
 **Clément** : Je vous crois. Je viens au bureau immédiatement.
 
-**Camille** : Prenez au moins le temps d'un café.
+**Sandrine** : Prenez au moins le temps d'un café.
 
 **Clément** : Je le prendrai en route. Ne montrez ce texte à personne.
 
-**Camille** : Même pas à Garnier ? Il passe souvent à l'étage.
+**Sandrine** : Même pas à Garnier ? Il passe souvent à l'étage.
 
 **Clément** : À personne, pas même à lui. Pas aujourd'hui. Ce n'est pas de la méfiance, c'est de la méthode.
 
-**Camille** : D'accord. Je ferme la porte à clé.
+**Sandrine** : D'accord. Je ferme la porte à clé.
 
 ### 장면 2. Le mot « Conseil » — 분석실, 오전 8시
 
 **Clément** : Montrez-moi la page. Je veux voir moi-même la ligne.
 
-**Camille** : Article quatre : « Le capital est réparti entre Halden Holding et Le Conseil. »
+**Sandrine** : Article quatre : « Le capital est réparti entre Halden Holding et Le Conseil. »
 
 **Clément** : Quatre-vingt-dix et dix. Dix pour cent, ce n'est pas un détail.
 
-**Camille** : Surtout si ces dix pour cent détiennent un droit de veto.
+**Sandrine** : Surtout si ces dix pour cent détiennent un droit de veto.
 
 **Clément** : Un droit de veto ? Où le lisez-vous ?
 
-**Camille** : Article neuf. Toute modification des statuts exige l'accord du Conseil.
+**Sandrine** : Article neuf. Toute modification des statuts exige l'accord du Conseil.
 
 **Clément** : Exactement la même formule que dans les procès-verbaux de Halden : « sous réserve de l'accord ».
 
-**Camille** : Donc Méridien et le Conseil, c'est peut-être la même chose.
+**Sandrine** : Donc Méridien et le Conseil, c'est peut-être la même chose.
 
 **Clément** : Peut-être. Ou l'un est le nom, l'autre la fonction.
 
-**Camille** : Comme « le roi » et « Louis ».
+**Sandrine** : Comme « le roi » et « Louis ».
 
 **Clément** : Comparaison élégante, mais je ne l'écris pas dans le rapport.
 
-**Camille** : Je sais. Excusez-moi. J'ai un faible pour les métaphores.
+**Sandrine** : Je sais. Excusez-moi. J'ai un faible pour les métaphores.
 
 **Clément** : Gardez-les pour le café. Ici, nous n'écrivons que ce que nous pouvons prouver.
 
-**Camille** : Et maintenant, nous pouvons prouver quoi ?
+**Sandrine** : Et maintenant, nous pouvons prouver quoi ?
 
 **Clément** : Que l'argent du laboratoire vient, par trois étapes, d'une structure où « Le Conseil » a un droit de veto.
 
 ### 장면 3. La chaîne complète — 분석실, 오전 10시
 
-**Camille** : Je dessine la chaîne finale. Institut, Fondation, Fiducie, Halden, Conseil.
+**Sandrine** : Je dessine la chaîne finale. Institut, Fondation, Fiducie, Halden, Conseil.
 
 **Clément** : Mettez des flèches seulement là où nous avons un document.
 
-**Camille** : Institut vers Fondation : comptes publics. Flèche pleine.
+**Sandrine** : Institut vers Fondation : comptes publics. Flèche pleine.
 
 **Clément** : Fondation vers Fiducie : comptes publics aussi.
 
-**Camille** : Fiducie vers Halden : statuts. Flèche pleine.
+**Sandrine** : Fiducie vers Halden : statuts. Flèche pleine.
 
 **Clément** : Et Halden vers Conseil ?
 
-**Camille** : Pour cela, nous avons seulement le droit de veto. Pas de transfert d'argent.
+**Sandrine** : Pour cela, nous avons seulement le droit de veto. Pas de transfert d'argent.
 
 **Clément** : Alors ni plein ni pointillé. Un symbole nouveau : un trait double, « contrôle ».
 
-**Camille** : Je l'ajoute à la légende. Et pour la fuite des puces, on met quoi ?
+**Sandrine** : Je l'ajoute à la légende. Et pour la fuite des puces, on met quoi ?
 
 **Clément** : Le compte 7741 reçoit le paiement du fournisseur, et le verse à Halden.
 
-**Camille** : Donc Halden finance l'Institut avec l'argent de la fuite ?
+**Sandrine** : Donc Halden finance l'Institut avec l'argent de la fuite ?
 
 **Clément** : Pas nécessairement l'argent même. Mais il appartient au même portefeuille.
 
-**Camille** : Le laboratoire a été payé pour vendre, et payé pour se taire.
+**Sandrine** : Le laboratoire a été payé pour vendre, et payé pour se taire.
 
 **Clément** : Ou plutôt : le laboratoire a été acheté avant qu'il ne sache qu'il était à vendre.
 
-**Camille** : C'est ce que dira votre rapport ?
+**Sandrine** : C'est ce que dira votre rapport ?
 
 **Clément** : Il le dira autrement : « Le financement de l'Institut est contrôlé par un tiers non déclaré. »
 
 ### 장면 4. Que dire à la directrice ? — 분석실, 정오
 
-**Camille** : Vous restez silencieux depuis dix minutes.
+**Sandrine** : Vous restez silencieux depuis dix minutes.
 
 **Clément** : Je réfléchis à ce que je dois dire, et à ce que je dois taire.
 
-**Camille** : Taire ? Vous pensez cacher quelque chose à la directrice ?
+**Sandrine** : Taire ? Vous pensez cacher quelque chose à la directrice ?
 
 **Clément** : Non. Mais je dois choisir l'ordre et la mesure. Ce n'est pas la même chose.
 
-**Camille** : Quelle est la différence ?
+**Sandrine** : Quelle est la différence ?
 
 **Clément** : Cacher, c'est faire disparaître un fait. Choisir, c'est décider de ce qui sert l'action.
 
-**Camille** : Vous l'avez appris de la directrice ?
+**Sandrine** : Vous l'avez appris de la directrice ?
 
 **Clément** : Peut-être. Et d'une copie qui a disparu d'un tiroir.
 
-**Camille** : Vous n'avez pas à vous justifier pour le tiroir.
+**Sandrine** : Vous n'avez pas à vous justifier pour le tiroir.
 
 **Clément** : Je ne me justifie pas. J'explique pourquoi je pèse mes phrases.
 
-**Camille** : Alors, que pèse la présence du Conseil dans votre rapport ?
+**Sandrine** : Alors, que pèse la présence du Conseil dans votre rapport ?
 
 **Clément** : Beaucoup. Parce qu'un nom ancien est revenu : celui que j'avais lu en Belgique.
 
-**Camille** : Vous parlez du Comité de Concertation, l'an dernier ?
+**Sandrine** : Vous parlez du Comité de Concertation, l'an dernier ?
 
 **Clément** : Oui. Dans les documents publics, il y avait presque la même idée.
 
-**Camille** : Alors cela devient un seul dossier, deux années de travail.
+**Sandrine** : Alors cela devient un seul dossier, deux années de travail.
 
 **Clément** : Et c'est cela que je dois annoncer avec prudence.
 
 ### 장면 5. Un déjeuner à emporter — 분석실, 오후 1시
 
-**Camille** : Je descends à la boulangerie chercher un déjeuner à emporter. Vous voulez quelque chose ?
+**Sandrine** : Je descends à la boulangerie chercher un déjeuner à emporter. Vous voulez quelque chose ?
 
 **Clément** : Un sandwich jambon-beurre, s'il vous plaît. Et une bouteille d'eau.
 
-**Camille** : Je reviens dans dix minutes, avec le parapluie. N'ouvrez à personne.
+**Sandrine** : Je reviens dans dix minutes, avec le parapluie. N'ouvrez à personne.
 
-*(Camille revient, humide, avec un sac en papier.)*
+*(Sandrine revient, humide, avec un sac en papier.)*
 
 **Clément** : Déjà de retour ? Vous êtes trempée.
 
-**Camille** : Voilà : sandwich, eau, café. Et j'ai pris un éclair quand même.
+**Sandrine** : Voilà : sandwich, eau, café. Et j'ai pris un éclair quand même.
 
 **Clément** : Vous êtes incorrigible. Combien je vous dois ?
 
-**Camille** : Neuf euros quarante. Je vous le noterai.
+**Sandrine** : Neuf euros quarante. Je vous le noterai.
 
 **Clément** : Je n'aime pas les dettes, même petites. Surtout petites.
 
-**Camille** : À propos : avez-vous préparé votre rapport pour Aubry ?
+**Sandrine** : À propos : avez-vous préparé votre rapport pour Aubry ?
 
 ### 장면 6. Les trois paragraphes — 분석실, 오후 3시
 
 **Clément** : Je rédige trois paragraphes. Le premier, les faits.
 
-**Camille** : Le deuxième ?
+**Sandrine** : Le deuxième ?
 
 **Clément** : Les inférences, clairement marquées comme telles. Le troisième, les limites.
 
-**Camille** : Et ce que vous ne direz pas ?
+**Sandrine** : Et ce que vous ne direz pas ?
 
 **Clément** : Il est dans le quatrième paragraphe, celui que je n'écris pas.
 
-**Camille** : Je ne comprends pas. Il y a donc un paragraphe secret ?
+**Sandrine** : Je ne comprends pas. Il y a donc un paragraphe secret ?
 
 **Clément** : Un paragraphe de doutes. Si je les écris tous, la directrice ne lira que cela.
 
-**Camille** : Et si elle apprend que vous avez des doutes sans les avoir dits ?
+**Sandrine** : Et si elle apprend que vous avez des doutes sans les avoir dits ?
 
 **Clément** : Alors je les dirai à voix haute. L'oral laisse moins de traces, mais plus de comptes à rendre.
 
-**Camille** : Un doute de quoi, précisément ?
+**Sandrine** : Un doute de quoi, précisément ?
 
 **Clément** : Du moment où le mot « Méridien » est apparu. Il m'a semblé que la directrice n'était pas surprise.
 
-**Camille** : Elle ne vous a jamais parlé de ce nom ?
+**Sandrine** : Elle ne vous a jamais parlé de ce nom ?
 
 **Clément** : Jamais. Mais l'autre soir, j'ai parlé d'un organe de validation, hors de la société. Elle a complété ma phrase, du bout des lèvres.
 
-**Camille** : Et elle a dit quoi ?
+**Sandrine** : Et elle a dit quoi ?
 
 **Clément** : « Un organe qui n'apparaît dans aucun registre. » Je n'avais pas prononcé le mot « registre ».
 
-**Camille** : Alors vous avez tout, sauf la preuve que c'est un lien.
+**Sandrine** : Alors vous avez tout, sauf la preuve que c'est un lien.
 
 ### 장면 7. L'entretien final — DGSE 국장실, 오후 5시
 
-**Aubry** : Entrez. Camille Faure m'a prévenue que vous aviez un rapport.
+**Aubry** : Entrez. Sandrine Faure m'a prévenue que vous aviez un rapport.
 
 **Clément** : Oui, directrice. Trois pages. Je commence par les faits.
 
@@ -224,7 +224,7 @@
 
 **Aubry** : Vous avez les statuts ?
 
-**Clément** : Une copie, oui. Camille l'a reçue ce matin.
+**Clément** : Une copie, oui. Sandrine l'a reçue ce matin.
 
 **Aubry** : Je la veux, ainsi que tous vos brouillons.
 
@@ -366,195 +366,195 @@
 
 ### 장면 1. Un message avant l'aube — 파리, 클레망의 아파트, 새벽 6시
 
-**Camille** : 클레망? 일찍 전화해서 죄송해요.
+**Sandrine** : 클레망? 일찍 전화해서 죄송해요.
 
 **Clément** : 괜찮아요. 신탁에 새로운 게 있나요?
 
-**Camille** : 룩셈부르크에서 정관이 방금 도착했어요. 앞의 다섯 쪽을 읽었어요.
+**Sandrine** : 룩셈부르크에서 정관이 방금 도착했어요. 앞의 다섯 쪽을 읽었어요.
 
 **Clément** : 그리고 10퍼센트는요?
 
-**Camille** : "르 콩세유"라는 주체의 몫이에요, 다른 설명은 없고요.
+**Sandrine** : "르 콩세유"라는 주체의 몫이에요, 다른 설명은 없고요.
 
 **Clément** : 르 콩세유. 메리디언도 아니고 위원회도 아니고요.
 
-**Camille** : 아니요. 대문자로, 그리고 대리인은 룩셈부르크의 공증인이에요.
+**Sandrine** : 아니요. 대문자로, 그리고 대리인은 룩셈부르크의 공증인이에요.
 
 **Clément** : 읽은 게 확실한가요? 번역 오류일 수도 있어요.
 
-**Camille** : 프랑스어 원문이에요. 제가 틀리지 않았어요.
+**Sandrine** : 프랑스어 원문이에요. 제가 틀리지 않았어요.
 
 **Clément** : 믿어요. 지금 바로 사무실로 가겠습니다.
 
-**Camille** : 적어도 커피 한 잔 할 시간은 가지세요.
+**Sandrine** : 적어도 커피 한 잔 할 시간은 가지세요.
 
 **Clément** : 오는 길에 마실게요. 그 문서는 아무에게도 보여 주지 마세요.
 
-**Camille** : 가르니에에게도요? 자주 이 층에 오시잖아요.
+**Sandrine** : 가르니에에게도요? 자주 이 층에 오시잖아요.
 
 **Clément** : 누구에게도요, 그에게도 안 돼요. 오늘은요. 불신이 아니라 방법입니다.
 
-**Camille** : 알겠어요. 문을 잠가 둘게요.
+**Sandrine** : 알겠어요. 문을 잠가 둘게요.
 
 ### 장면 2. Le mot « Conseil » — 분석실, 오전 8시
 
 **Clément** : 그 쪽을 보여 주세요. 직접 그 줄을 보고 싶어요.
 
-**Camille** : 제4조: "자본은 할덴 홀딩과 르 콩세유가 나눈다."
+**Sandrine** : 제4조: "자본은 할덴 홀딩과 르 콩세유가 나눈다."
 
 **Clément** : 90 대 10이군요. 10퍼센트는 사소한 게 아니에요.
 
-**Camille** : 특히 그 10퍼센트가 거부권을 가진다면요.
+**Sandrine** : 특히 그 10퍼센트가 거부권을 가진다면요.
 
 **Clément** : 거부권이요? 어디서 읽었죠?
 
-**Camille** : 제9조요. 정관 변경은 르 콩세유의 동의가 필요하다고 해요.
+**Sandrine** : 제9조요. 정관 변경은 르 콩세유의 동의가 필요하다고 해요.
 
 **Clément** : 할덴 의사록의 문구와 똑같네요. "동의를 조건으로".
 
-**Camille** : 그럼 메리디언과 르 콩세유는 같은 걸 수도 있어요.
+**Sandrine** : 그럼 메리디언과 르 콩세유는 같은 걸 수도 있어요.
 
 **Clément** : 그럴 수도요. 하나가 이름이고 다른 하나가 기능일 수도 있죠.
 
-**Camille** : "왕"과 "루이"처럼요.
+**Sandrine** : "왕"과 "루이"처럼요.
 
 **Clément** : 우아한 비유지만 보고서에는 쓰지 않을게요.
 
-**Camille** : 알아요. 죄송해요. 은유에 약해서요.
+**Sandrine** : 알아요. 죄송해요. 은유에 약해서요.
 
 **Clément** : 커피 마실 때 쓰세요. 여기선 증명할 수 있는 것만 씁니다.
 
-**Camille** : 그럼 이제 우리가 증명할 수 있는 건 뭐죠?
+**Sandrine** : 그럼 이제 우리가 증명할 수 있는 건 뭐죠?
 
 **Clément** : 연구소 돈이 세 단계를 거쳐 "르 콩세유"가 거부권을 가진 구조에서 나온다는 겁니다.
 
 ### 장면 3. La chaîne complète — 분석실, 오전 10시
 
-**Camille** : 최종 사슬을 그릴게요. 연구소, 재단, 신탁, 할덴, 르 콩세유.
+**Sandrine** : 최종 사슬을 그릴게요. 연구소, 재단, 신탁, 할덴, 르 콩세유.
 
 **Clément** : 문서가 있는 곳에만 화살표를 그리세요.
 
-**Camille** : 연구소에서 재단: 공개 결산이니 실선 화살표요.
+**Sandrine** : 연구소에서 재단: 공개 결산이니 실선 화살표요.
 
 **Clément** : 재단에서 신탁: 이것도 공개 결산이고요.
 
-**Camille** : 신탁에서 할덴: 정관이에요. 실선.
+**Sandrine** : 신탁에서 할덴: 정관이에요. 실선.
 
 **Clément** : 그럼 할덴에서 르 콩세유는요?
 
-**Camille** : 그건 거부권만 있어요. 자금 이동은 없어요.
+**Sandrine** : 그건 거부권만 있어요. 자금 이동은 없어요.
 
 **Clément** : 그럼 실선도 점선도 아니고, 새 기호를 씁시다. 이중선 "통제"요.
 
-**Camille** : 범례에 추가할게요. 칩 유출은 어디에 두죠?
+**Sandrine** : 범례에 추가할게요. 칩 유출은 어디에 두죠?
 
 **Clément** : 7741 계좌가 공급업체 대금을 받아 할덴에 보냅니다.
 
-**Camille** : 그럼 할덴이 유출 대금으로 연구소를 지원하는 건가요?
+**Sandrine** : 그럼 할덴이 유출 대금으로 연구소를 지원하는 건가요?
 
 **Clément** : 반드시 같은 돈은 아니에요. 하지만 같은 자금 풀에 속해 있어요.
 
-**Camille** : 연구소는 팔도록 돈을 받고, 입 다물도록 돈을 받았군요.
+**Sandrine** : 연구소는 팔도록 돈을 받고, 입 다물도록 돈을 받았군요.
 
 **Clément** : 오히려 이렇게요. 연구소는 자신이 팔릴 수 있다는 걸 알기도 전에 사들여졌어요.
 
-**Camille** : 보고서에 그렇게 쓸 건가요?
+**Sandrine** : 보고서에 그렇게 쓸 건가요?
 
 **Clément** : 다르게 쓸 겁니다. "연구소의 자금은 신고되지 않은 제3자가 통제한다."
 
 ### 장면 4. Que dire à la directrice ? — 분석실, 정오
 
-**Camille** : 십 분째 말씀이 없으시네요.
+**Sandrine** : 십 분째 말씀이 없으시네요.
 
 **Clément** : 말해야 할 것과 침묵해야 할 것을 생각하고 있어요.
 
-**Camille** : 침묵이라니요? 국장님께 뭔가 숨기려는 건가요?
+**Sandrine** : 침묵이라니요? 국장님께 뭔가 숨기려는 건가요?
 
 **Clément** : 아니요. 하지만 순서와 정도는 골라야 해요. 같은 일이 아닙니다.
 
-**Camille** : 차이가 뭐죠?
+**Sandrine** : 차이가 뭐죠?
 
 **Clément** : 숨기는 건 사실을 없애는 것이고, 고르는 건 무엇이 행동에 쓸모 있는지 정하는 겁니다.
 
-**Camille** : 국장님께 배웠나요?
+**Sandrine** : 국장님께 배웠나요?
 
 **Clément** : 아마도요. 그리고 서랍에서 사라진 사본 한 부로부터요.
 
-**Camille** : 서랍 일로 변명할 필요는 없어요.
+**Sandrine** : 서랍 일로 변명할 필요는 없어요.
 
 **Clément** : 변명이 아니에요. 문장을 재는 이유를 설명하는 겁니다.
 
-**Camille** : 그럼 보고서에서 르 콩세유가 차지하는 무게는요?
+**Sandrine** : 그럼 보고서에서 르 콩세유가 차지하는 무게는요?
 
 **Clément** : 큽니다. 오래된 이름이 돌아왔으니까요. 벨기에에서 제가 읽은 이름이에요.
 
-**Camille** : 작년의 협의 위원회요?
+**Sandrine** : 작년의 협의 위원회요?
 
 **Clément** : 네. 공개 문서에 거의 같은 개념이 있었어요.
 
-**Camille** : 그러면 하나의 사건이 되네요, 이 년 치 작업이요.
+**Sandrine** : 그러면 하나의 사건이 되네요, 이 년 치 작업이요.
 
 **Clément** : 그리고 그걸 신중하게 알려야 합니다.
 
 ### 장면 5. Un déjeuner à emporter — 분석실, 오후 1시
 
-**Camille** : 빵집에 내려가서 포장해 올 점심을 사 올게요. 필요한 거 있으세요?
+**Sandrine** : 빵집에 내려가서 포장해 올 점심을 사 올게요. 필요한 거 있으세요?
 
 **Clément** : 햄버터 샌드위치와 물 한 병 부탁해요.
 
-**Camille** : 십 분 뒤에 올게요. 아무에게도 문 열어 주지 마세요.
+**Sandrine** : 십 분 뒤에 올게요. 아무에게도 문 열어 주지 마세요.
 
-*(카미유가 젖은 채 종이봉투를 들고 돌아온다.)*
+*(상드린가 젖은 채 종이봉투를 들고 돌아온다.)*
 
 **Clément** : 벌써 돌아왔어요? 흠뻑 젖었네요.
 
-**Camille** : 샌드위치, 물, 커피예요. 그래도 에클레어를 샀어요.
+**Sandrine** : 샌드위치, 물, 커피예요. 그래도 에클레어를 샀어요.
 
 **Clément** : 못 말려요. 얼마를 드리면 되죠?
 
-**Camille** : 9유로 40센트예요. 적어 둘게요.
+**Sandrine** : 9유로 40센트예요. 적어 둘게요.
 
 **Clément** : 빚은 작아도 싫습니다. 특히 작을수록요.
 
-**Camille** : 그런데 국장님께 드릴 보고서는 준비하셨어요?
+**Sandrine** : 그런데 국장님께 드릴 보고서는 준비하셨어요?
 
 ### 장면 6. Les trois paragraphes — 분석실, 오후 3시
 
 **Clément** : 문단 세 개를 씁니다. 첫 문단은 사실이에요.
 
-**Camille** : 두 번째는요?
+**Sandrine** : 두 번째는요?
 
 **Clément** : 추론이고, 추론이라고 분명히 표시해서요. 세 번째는 한계입니다.
 
-**Camille** : 말하지 않을 건요?
+**Sandrine** : 말하지 않을 건요?
 
 **Clément** : 제가 쓰지 않는 네 번째 문단에 있어요.
 
-**Camille** : 이해가 안 돼요. 그럼 비밀 문단이 있다는 건가요?
+**Sandrine** : 이해가 안 돼요. 그럼 비밀 문단이 있다는 건가요?
 
 **Clément** : 의심의 문단이에요. 전부 쓰면 국장님은 그것만 읽으실 겁니다.
 
-**Camille** : 그런데 의심이 있었는데 말하지 않았다는 걸 알게 되면요?
+**Sandrine** : 그런데 의심이 있었는데 말하지 않았다는 걸 알게 되면요?
 
 **Clément** : 그럼 구두로 말할 겁니다. 구두는 흔적이 적지만 책임은 더 큽니다.
 
-**Camille** : 정확히 무엇에 대한 의심이죠?
+**Sandrine** : 정확히 무엇에 대한 의심이죠?
 
 **Clément** : "메리디언"이라는 말이 나온 순간에 대해서요. 국장님이 놀라지 않은 것처럼 보였어요.
 
-**Camille** : 국장님이 그 이름을 말한 적은 없나요?
+**Sandrine** : 국장님이 그 이름을 말한 적은 없나요?
 
 **Clément** : 한 번도요. 하지만 일전에 제가 회사 밖의 승인 기구 얘기를 했을 때 국장님이 입술 끝으로 제 문장을 마저 채우셨어요.
 
-**Camille** : 뭐라고 하셨는데요?
+**Sandrine** : 뭐라고 하셨는데요?
 
 **Clément** : "어떤 등기부에도 나타나지 않는 기구요." 저는 "등기부"라는 말을 한 적이 없었어요.
 
-**Camille** : 그럼 연결이라는 증거만 빼고 다 가지신 거네요.
+**Sandrine** : 그럼 연결이라는 증거만 빼고 다 가지신 거네요.
 
 ### 장면 7. L'entretien final — DGSE 국장실, 오후 5시
 
-**Aubry** : 들어오세요. 카미유 포르가 보고서가 있다고 알려 줬어요.
+**Aubry** : 들어오세요. 상드린 포르가 보고서가 있다고 알려 줬어요.
 
 **Clément** : 네, 국장님. 세 쪽입니다. 사실부터 말씀드리겠습니다.
 
@@ -574,7 +574,7 @@
 
 **Aubry** : 정관은 갖고 있나요?
 
-**Clément** : 사본이 있습니다. 카미유가 오늘 아침 받았어요.
+**Clément** : 사본이 있습니다. 상드린가 오늘 아침 받았어요.
 
 **Aubry** : 그것을 원합니다, 초안도 전부요.
 

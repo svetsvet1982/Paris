@@ -58,7 +58,7 @@
 
 **Clément** : Et la trace du Al-Noor ?
 
-**Inès** : Départ de Djibouti le dix-neuf à vingt-deux heures. Signal régulier jusqu'au golfe d'Aden.
+**Inès** : Départ de Djibouti le dix à vingt-deux heures. Signal régulier jusqu'au golfe d'Aden.
 
 **Paul** : Et ensuite, il y a un trou. Je le vois sur la courbe : une ligne droite qui saute.
 
@@ -78,7 +78,7 @@
 
 **La responsable** : Bonjour. Vous êtes de la mission technique ? J'ai ordre de vous aider, dans la limite du règlement.
 
-**Clément** : Merci, madame. Nous cherchons l'historique de deux conteneurs arrivés par le Al-Noor il y a près de deux semaines.
+**Clément** : Merci, madame. Nous cherchons l'historique de deux conteneurs arrivés par le Al-Noor il y a quatre jours.
 
 **La responsable** : Donnez-moi les numéros. Je consulte le système de gestion des terminaux.
 
@@ -142,7 +142,7 @@
 
 **Joseph** : Je finis à sept heures et demie. Vingt minutes, pas davantage.
 
-**Clément** : Il y a près de deux semaines, deux conteneurs du Al-Noor ont été déchargés ici, au quai six.
+**Clément** : Il y a quatre jours, deux conteneurs du Al-Noor ont été déchargés ici, au quai six.
 
 **Joseph** : Je m'en souviens. Un conteneur trop léger, ça dérange.
 
@@ -196,7 +196,7 @@
 
 **Clément** : Joseph, répétez : le Al-Noor est à quai en ce moment ?
 
-**Joseph** : Depuis ce matin. Il décharge du matériel de construction. Il repart dans trois jours.
+**Joseph** : Depuis le vingt-trois. Il décharge du matériel de construction, par petits lots. Il repart dans quatre jours.
 
 **Inès** : Un navire dont la trace s'est éteinte pendant onze heures reste à portée de main.
 
@@ -386,7 +386,7 @@
 
 **Clément** : 알 누르호의 궤적은요?
 
-**Inès** : 19일 22시에 지부티를 출발했고 아덴만까지 신호가 규칙적이에요.
+**Inès** : 10일 22시에 지부티를 출발했고 아덴만까지 신호가 규칙적이에요.
 
 **Paul** : 그다음은 구멍이 있어요. 곡선에서 보이는데, 직선이 훌쩍 건너뜁니다.
 
@@ -406,7 +406,7 @@
 
 **La responsable** : 안녕하세요. 기술 임무 팀이시죠? 규정이 허용하는 한 도우라는 지시를 받았습니다.
 
-**Clément** : 감사합니다. 이 주 가까이 전 알 누르호로 도착한 컨테이너 두 개의 이력을 찾고 있습니다.
+**Clément** : 감사합니다. 나흘 전 알 누르호로 도착한 컨테이너 두 개의 이력을 찾고 있습니다.
 
 **La responsable** : 번호를 주세요. 터미널 관리 시스템에서 조회하겠습니다.
 
@@ -470,7 +470,7 @@
 
 **Joseph** : 일곱 시 반에 끝나오. 이십 분이오, 그 이상은 안 되오.
 
-**Clément** : 이 주 가까이 전 이 6번 부두에서 알 누르호 컨테이너 두 개가 하역되었습니다.
+**Clément** : 나흘 전 이 6번 부두에서 알 누르호 컨테이너 두 개가 하역되었습니다.
 
 **Joseph** : 기억하오. 너무 가벼운 컨테이너는 거슬리는 법이오.
 
@@ -524,7 +524,7 @@
 
 **Clément** : 조셉, 다시 말해 주세요. 알 누르호가 지금 부두에 있다고요?
 
-**Joseph** : 오늘 아침부터요. 건설 자재를 내리고 있소. 사흘 뒤에 다시 떠나오.
+**Joseph** : 23일부터요. 건설 자재를 조금씩 나눠 내리고 있소. 나흘 뒤에 다시 떠나오.
 
 **Inès** : 신호가 열한 시간 꺼졌던 배가 손 닿는 곳에 있다니요.
 

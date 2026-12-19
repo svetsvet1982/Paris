@@ -5,12 +5,12 @@
 @skill: 반응 확인 (구두로만 전한 정보가 외부에서 나타나는지 보기)
 @daily: 사무실 동료와 커피·잡담
 @level: B2~C1
-@summary: 클레망은 Garnier에게만 구두로 가짜 정보 "릴 거리 카페, 푸른 차양"을 전하고, Roy는 따로 만나 일정의 빈 시간을 해명받는다. 이틀 뒤 베이루트의 연락관과 Haddad 본인이 같은 문장을 되돌려 보낸다. 시험의 결과는 한 사람을 가리킨다.
+@summary: 클레망은 가르니에에게만 구두로 가짜 정보 "릴 거리 카페, 푸른 차양"을 전하고, 로이는 따로 만나 일정의 빈 시간을 해명받는다. 이틀 뒤 베이루트의 연락관과 Haddad 본인이 같은 문장을 되돌려 보낸다. 시험의 결과는 한 사람을 가리킨다.
 
 ## 1. Le café du matin — 본청 휴게실, 오전 8시 반
 L'analyste: Bonjour. Je vous ai gardé une tasse, le percolateur est de nouveau capricieux. || 안녕하세요. 커피 한 잔 남겨 뒀어요. 커피 머신이 또 변덕을 부리네요.
 Clément: Merci. Vous avez déjà l'air d'avoir travaillé toute la nuit. || 고맙습니다. 벌써 밤새 일한 얼굴이군요.
-L'analyste: Seulement trois heures. J'ai vérifié les billets de train de Roy. || 세 시간만요. Roy의 기차표를 확인했습니다.
+L'analyste: Seulement trois heures. J'ai vérifié les billets de train de Roy. || 세 시간만요. 로이의 기차표를 확인했습니다.
 Clément: Alors ? || 그래서요?
 L'analyste: Il a pris le train de Bruxelles à dix-neuf heures, le jour des messages. Il est arrivé à Paris à vingt heures vingt-cinq. || 메시지가 발송된 날 19시 브뤼셀발 기차를 탔어요. 20시 25분에 파리에 도착했고요.
 Clément: Il était donc à Paris à vingt heures quarante-deux. || 그러면 20시 42분에는 파리에 있었군요.
@@ -145,11 +145,11 @@ Haddad: Considérez-le comme une avance sur le service que vous me devez. || 당
 Aubry: Résumez-moi la situation, sans l'ornement habituel. || 평소의 수사 없이 상황을 요약해 보세요.
 Clément: Une information donnée à un seul homme, oralement, est apparue à Beyrouth en moins de deux jours. || 한 사람에게만 구두로 준 정보가 이틀도 안 돼 베이루트에 나타났습니다.
 Aubry: Le nom de cet homme ? || 그 사람의 이름은요?
-Clément: Antoine Garnier. Je n'aime pas le dire. || 앙투안 Garnier입니다. 말하기 싫군요.
+Clément: Antoine Garnier. Je n'aime pas le dire. || 앙투안 가르니에입니다. 말하기 싫군요.
 Aubry: Vous n'avez pas à l'aimer. Vous avez à le démontrer. || 좋아할 필요는 없습니다. 입증하면 됩니다.
 Clément: Les stores verts sont mon invention. Je les ai créés pour lui seul. || 푸른 차양은 제가 지어낸 겁니다. 그에게만 주려고 만들었어요.
-Aubry: Et Roy ? || Roy는요?
-Clément: Roy a menti sur un agenda, par pudeur. Cela ne fait pas de lui un traître. || Roy는 수치심 때문에 일정표에 거짓말을 했습니다. 그렇다고 배신자는 아닙니다.
+Aubry: Et Roy ? || 로이는요?
+Clément: Roy a menti sur un agenda, par pudeur. Cela ne fait pas de lui un traître. || 로이는 수치심 때문에 일정표에 거짓말을 했습니다. 그렇다고 배신자는 아닙니다.
 Aubry: Avez-vous des preuves matérielles ? || 물적 증거는 있습니까?
 Clément: Un témoin à Beyrouth, un courtier qui parle, et un silence inhabituel chez l'accusé. || 베이루트의 증인, 입이 열린 중개인, 그리고 피의자의 평소답지 않은 침묵입니다.
 Aubry: Un silence n'est pas une preuve. || 침묵은 증거가 아닙니다.

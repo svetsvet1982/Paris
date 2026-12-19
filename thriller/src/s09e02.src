@@ -5,7 +5,7 @@
 @skill: 카나리아 정보 (후보마다 다른 거짓 정보 심기)
 @daily: 서점에서 책 고르기
 @level: B2~C1
-@summary: 클레망은 Garnier와 Roy에게 각각 다른 가짜 정보를 흘려, 베이루트에 어느 쪽 문장이 나타나는지로 첩자를 가리는 카나리아 절차를 설계한다. 서점에서 모리스의 생일 선물을 고르던 클레망은 두 사람을 속이는 일이 자신에게 어떤 의미인지 생각한다.
+@summary: 클레망은 가르니에와 로이에게 각각 다른 가짜 정보를 흘려, 베이루트에 어느 쪽 문장이 나타나는지로 첩자를 가리는 카나리아 절차를 설계한다. 서점에서 모리스의 생일 선물을 고르던 클레망은 두 사람을 속이는 일이 자신에게 어떤 의미인지 생각한다.
 
 ## 1. Le principe du canari — 오브리의 집무실, 오전 9시
 Aubry: Expliquez-moi votre méthode comme si j'étais l'Inspection générale. || 제가 감찰관이라고 생각하고 방법을 설명해 보세요.
@@ -15,7 +15,7 @@ Clément: Alors la version qui réapparaît désigne celui qui l'a reçue. C'est
 Aubry: Le canari meurt, d'ordinaire. || 보통 카나리아는 죽습니다만.
 Clément: Ici, il chante. Et c'est son chant que nous écouterons. || 이번엔 노래를 합니다. 우리가 들을 건 그 노래입니다.
 Aubry: Combien de versions ? || 판본은 몇 개입니까?
-Clément: Trois : une pour Garnier, une pour Roy, et une version témoin que je garde pour moi. || 셋입니다. Garnier용, Roy용, 그리고 제가 보관하는 대조용 판본.
+Clément: Trois : une pour Garnier, une pour Roy, et une version témoin que je garde pour moi. || 셋입니다. 가르니에용, 로이용, 그리고 제가 보관하는 대조용 판본.
 Aubry: Pourquoi une troisième, si vous n'avez que deux suspects ? || 용의자가 둘뿐인데 왜 세 번째가 필요하죠?
 Clément: Pour savoir si la fuite vient d'ailleurs. Si la version témoin apparaît, nous nous sommes trompés de maison. || 유출이 다른 곳에서 오는지 알기 위해서입니다. 대조용 판본이 나타나면 집을 잘못 짚은 겁니다.
 Aubry: Une prudence qui frise le doute de soi. || 자기 불신에 가까운 신중함이군요.
@@ -27,12 +27,12 @@ Aubry: Qu'il en soit ainsi. Et que ce soit propre. || 그렇게 하세요. 그�
 ## 2. La fabrique des mensonges — 작은 회의실, 오전 11시
 L'analyste: Voici le squelette de l'information. Une source libanaise, un comptable, prêt à parler. || 정보의 뼈대입니다. 레바논 출신 회계사 한 명이 입을 열 준비가 돼 있다는 내용이죠.
 Clément: Il doit être plausible. Il doit surtout être facile à répéter. || 그럴듯해야 합니다. 그리고 무엇보다 되풀이하기 쉬워야 하고요.
-L'analyste: Pour Garnier, rendez-vous mardi soir à l'hôtel Mirabelle, à Beyrouth. || Garnier에게는 화요일 저녁 베이루트의 미라벨 호텔에서 만난다고 하죠.
-Clément: Mirabelle. Un nom que personne n'oublie. Et pour Roy ? || 미라벨. 아무도 잊지 못할 이름이군요. Roy는요?
+L'analyste: Pour Garnier, rendez-vous mardi soir à l'hôtel Mirabelle, à Beyrouth. || 가르니에에게는 화요일 저녁 베이루트의 미라벨 호텔에서 만난다고 하죠.
+Clément: Mirabelle. Un nom que personne n'oublie. Et pour Roy ? || 미라벨. 아무도 잊지 못할 이름이군요. 로이는요?
 L'analyste: Mercredi matin, au port, près du silo à grains. Un endroit que l'on décrit avec précision. || 수요일 아침, 항구의 곡물 저장고 근처. 정확하게 묘사할 수 있는 장소죠.
 Clément: Parfait. Les deux lieux n'ont rien en commun. Le moindre écho sera lisible. || 좋습니다. 두 장소는 아무 공통점이 없으니, 아주 작은 메아리도 읽어낼 수 있겠군요.
 L'analyste: Le nom de la source ? || 정보원의 이름은요?
-Clément: Un prénom inventé, mais crédible : Wadih. Pour Roy, ce sera Walid, presque le même. || 지어낸 이름이지만 믿을 만한 걸로 Wadih. Roy에게는 거의 같은 Walid로 하죠.
+Clément: Un prénom inventé, mais crédible : Wadih. Pour Roy, ce sera Walid, presque le même. || 지어낸 이름이지만 믿을 만한 걸로 Wadih. 로이에게는 거의 같은 Walid로 하죠.
 L'analyste: Une seule lettre d'écart. C'est malin. || 한 글자 차이라니, 영리하네요.
 Clément: Un seul mot déformé suffit à signer un message. Les faussaires le savent depuis toujours. || 단어 하나만 비틀어도 메시지에 서명이 됩니다. 위조범들은 예전부터 알던 사실이죠.
 L'analyste: Et le montant ? Quatre cent mille euros d'un côté, trois cent quatre-vingt mille de l'autre ? || 금액은요? 한쪽은 사십만 유로, 다른 쪽은 삼십팔만 유로?
@@ -59,7 +59,7 @@ Clément: Je n'en suis pas si sûr. Merci, bonne journée. || 그건 잘 모르�
 ## 4. L'empreinte des mots — 클레망의 사무실, 오후 3시
 L'analyste: Chaque version comporte trois marqueurs : un nom, un lieu, un chiffre. || 각 판본에는 세 가지 표지가 있습니다. 이름, 장소, 숫자요.
 Clément: Ajoutons un quatrième : une tournure de phrase. Quelque chose qu'un copiste n'écrit pas par hasard. || 네 번째를 더하죠. 베끼는 사람이 우연히 쓰지 않을 말투 하나요.
-L'analyste: Par exemple, « à la tombée de la nuit » chez Garnier, « au crépuscule » chez Roy ? || 예를 들어 Garnier 쪽엔 "해 질 무렵에", Roy 쪽엔 "황혼에"처럼요?
+L'analyste: Par exemple, « à la tombée de la nuit » chez Garnier, « au crépuscule » chez Roy ? || 예를 들어 가르니에 쪽엔 "해 질 무렵에", 로이 쪽엔 "황혼에"처럼요?
 Clément: Voilà. Un détail de style, que personne ne songe à effacer. || 그렇죠. 아무도 지울 생각을 못 하는 문체상의 디테일입니다.
 L'analyste: Et pour la version témoin ? || 대조용 판본은요?
 Clément: « À la nuit tombante ». Trois formules proches, trois signatures. || "밤이 내릴 때"로 하죠. 비슷한 세 가지 표현, 세 개의 서명입니다.
@@ -75,10 +75,10 @@ L'analyste: Je les glisse dans le dossier de la valise de demain ? || 내일 행
 Clément: Oui. Et surtout, ne les laissez pas au copieur commun. Il garde les traces. || 네. 그리고 절대 공용 복사기에는 두지 마세요. 흔적이 남습니다.
 
 ## 5. Une séance de répétition — 같은 사무실, 오후 5시
-L'analyste: Faisons une répétition. Je joue Garnier. Vous le prenez à part. || 연습해 봅시다. 제가 Garnier 역을 하죠. 그를 따로 부르세요.
+L'analyste: Faisons une répétition. Je joue Garnier. Vous le prenez à part. || 연습해 봅시다. 제가 가르니에 역을 하죠. 그를 따로 부르세요.
 Clément: Antoine, tu as cinq minutes ? J'ai quelque chose qui ne doit pas sortir de ce bureau. || 앙투안, 오 분 있어? 이 방 밖으로 나가선 안 되는 얘기가 있어.
 L'analyste: Bien sûr. Tu as l'air préoccupé. || 물론이지. 걱정스러운 얼굴이네.
-Clément: Non, pas ça. Il ne doit pas dire « préoccupé ». Garnier dirait « fatigué ». Reprenons. || 아니, 그건 안 돼요. "걱정스러운"이라고 하면 안 되죠. Garnier라면 "피곤해 보여"라고 할 겁니다. 다시 하죠.
+Clément: Non, pas ça. Il ne doit pas dire « préoccupé ». Garnier dirait « fatigué ». Reprenons. || 아니, 그건 안 돼요. "걱정스러운"이라고 하면 안 되죠. 가르니에라면 "피곤해 보여"라고 할 겁니다. 다시 하죠.
 L'analyste: D'accord. Tu as l'air fatigué. Ça va ? || 알겠어요. 피곤해 보여. 괜찮아?
 Clément: Une source libanaise s'est manifestée. Je ne sais pas si je dois l'écouter. || 레바논 쪽 정보원이 나타났어. 들어봐야 할지 모르겠어.
 L'analyste: Je ne pose jamais de questions. Tu sais bien que c'est une règle chez moi. || 나는 절대 질문 안 해. 내 원칙인 거 알잖아.
@@ -147,7 +147,7 @@ Clément: Non. Chacun correspond à une version. Vous noterez la formule exacte 
 Le correspondant: Vous craignez une fuite parmi nous ? || 우리 쪽 유출이 우려됩니까?
 Clément: Je crains tout. C'est ce qu'on m'a appris à craindre. || 모든 걸 우려합니다. 그렇게 배웠으니까요.
 Le correspondant: Et si rien ne remonte ? || 아무것도 올라오지 않으면요?
-Clément: Alors Garnier et Roy sont innocents, ou le canari est sourd. || 그럼 Garnier와 Roy가 결백하거나 카나리아가 귀머거리인 거죠.
+Clément: Alors Garnier et Roy sont innocents, ou le canari est sourd. || 그럼 가르니에와 로이가 결백하거나 카나리아가 귀머거리인 거죠.
 Le correspondant: Dans ce cas, comment le saurez-vous ? || 그렇다면 어떻게 아시죠?
 Clément: Le silence aussi est une réponse. Il faut seulement attendre qu'il dure assez. || 침묵도 하나의 대답입니다. 충분히 길어질 때까지 기다리기만 하면 되죠.
 Le correspondant: Combien de temps ? || 얼마나요?

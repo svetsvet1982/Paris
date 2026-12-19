@@ -8,7 +8,7 @@
 | 인물 | 역할 | 등장 |
 |---|---|---|
 | Clément Laporte | 주인공, DGSE 요원 | 전 시즌 |
-| Directrice Aubry | 상관. 정보를 주면서 가림 | 전 시즌 |
+| Directrice Aubry | 상관. 정보를 주면서 가림. 1998년 Tilleul(Daniel Revel) 사망 때 베이루트 지국 부책임자였음(S9-8에서 처음 밝힘, S10~S11은 이 사실을 따를 것) | 전 시즌 |
 | Hélène Vasseur | 그랑제콜 동기, 외무부 고위직. S11 평의회 간사 | S1·S6·S11 |
 | Maurice Morisse | 은퇴한 기록실 선배, 한 문장 단서의 인물 | S5·S9·S11 |
 | Antoine Garnier | DGSE 문서·작전 연락관. 죽은 Tilleul의 신분으로 산 첩자 | S1 조연 → S9 |
@@ -25,7 +25,7 @@
 | 줄기 | 심어짐 | 전개 | 회수 |
 |---|---|---|---|
 | **사본 도난** (S1) | S1-15 서랍이 빔 | S5에서 내부 첩자 색출로 이어짐 | S9: 첩자 Antoine Garnier가 훔침 |
-| **죽은 이름 Tilleul** | S5-14 1998년 사망 처리된 후보 | S6 장부 서명, Lemoine이 대필 인정 | S9: Garnier가 죽은 Tilleul의 신분으로 살아옴 |
+| **죽은 이름 Tilleul** | S5-14 1998년 사망 처리된 후보 | S6 장부의 서명 이름은 가공의 'Wauters'(Lemoine이 대필 인정). Tilleul/Revel은 S6에 이름으로 나오지 않고, 'S6의 서명은 호적 냄새가 나는 이름'이라는 암시만 남김 | S9: Garnier가 죽은 Tilleul의 신분으로 살아옴 |
 | **Samir/Colibri** | S7-2 Colibri 운용, 연락책 Samir | S7-15 보고가 전부 틀림 → 클레망은 Samir의 배신을 의심 | S10: Aubry의 비밀 지시로 일부러 거짓 보고를 흘렸음이 밝혀짐 |
 | **Morisse** | S5-2 한 문장 단서 | S9에서 의심받음 | S11: 병실 증언으로 결백과 Garnier의 동기를 밝힘 |
 | **Laporte 가문** | S8-15 인맥 노트 마지막 장 | 클레망의 조부 Henri Laporte가 1960~70년대 광물 중개인 | S11: 조부의 서명이 르 콩세유 설립 문서에 있음 → 클레망의 선택 |

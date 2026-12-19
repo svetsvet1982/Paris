@@ -636,7 +636,7 @@
 
 **Le correspondant** : 요일은 그에게 너무 위험했고, 금액은 그렇지 않았죠.
 
-**Clément** : "Wadih"라고 했습니다. Garnier에게 준 판본의 이름입니다.
+**Clément** : "Wadih"라고 했습니다. 가르니에에게 준 판본의 이름입니다.
 
 **Le correspondant** : 아직 증거는 아닙니다. "Walid"도 말했으니까요.
 

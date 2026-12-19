@@ -222,37 +222,37 @@
 
 ### 장면 7. Du trust à Halden — 공중전화, 저녁 6시
 
-*(Clément appelle Camille Faure depuis une cabine, par précaution.)*
+*(Clément appelle Sandrine Faure depuis une cabine, par précaution.)*
 
-**Camille** : Allô ? Qui est à l'appareil ?
+**Sandrine** : Allô ? Qui est à l'appareil ?
 
 **Clément** : Moi. Une question rapide : vous avez un trust luxembourgeois dans votre tableau ?
 
-**Camille** : Attendez. Oui : « Fiducie Arcole », enregistrée il y a sept ans.
+**Sandrine** : Attendez. Oui : « Fiducie Arcole », enregistrée il y a sept ans.
 
 **Clément** : Quel est son actionnaire ou son mandant ?
 
-**Camille** : Halden Holding. Aux Seychelles. Elle détient quatre-vingt-dix pour cent.
+**Sandrine** : Halden Holding. Aux Seychelles. Elle détient quatre-vingt-dix pour cent.
 
 **Clément** : Quatre-vingt-dix pour cent. Et le reste ?
 
-**Camille** : Dix pour cent à un particulier, dont je n'ai pas le nom complet.
+**Sandrine** : Dix pour cent à un particulier, dont je n'ai pas le nom complet.
 
 **Clément** : Notez : la fondation reçoit de la fiducie, la fiducie reçoit de Halden.
 
-**Camille** : Donc l'argent qui finance l'Institut vient du compte 7741.
+**Sandrine** : Donc l'argent qui finance l'Institut vient du compte 7741.
 
 **Clément** : Pas tout à fait. Il vient d'une société qui possède ce compte.
 
-**Camille** : La nuance est importante, je suppose.
+**Sandrine** : La nuance est importante, je suppose.
 
 **Clément** : Elle l'est. Une société peut avoir dix comptes et dix usages.
 
-**Camille** : Je vais demander la copie des statuts de la fiducie.
+**Sandrine** : Je vais demander la copie des statuts de la fiducie.
 
 **Clément** : Faites-le. Et demandez aussi qui représente les dix pour cent restants.
 
-**Camille** : C'est noté. Bonne soirée à Grenoble !
+**Sandrine** : C'est noté. Bonne soirée à Grenoble !
 
 ### 장면 8. Le dîner du soir — 호텔 식당, 저녁 8시
 
@@ -562,37 +562,37 @@
 
 ### 장면 7. Du trust à Halden — 공중전화, 저녁 6시
 
-*(클레망은 신중을 기해 공중전화로 카미유 포르에게 전화한다.)*
+*(클레망은 신중을 기해 공중전화로 상드린 포르에게 전화한다.)*
 
-**Camille** : 여보세요? 누구세요?
+**Sandrine** : 여보세요? 누구세요?
 
 **Clément** : 접니다. 급한 질문인데, 표에 룩셈부르크 신탁이 있나요?
 
-**Camille** : 잠시만요. 네요: "피뒤시 아르콜", 칠 년 전에 등록됐어요.
+**Sandrine** : 잠시만요. 네요: "피뒤시 아르콜", 칠 년 전에 등록됐어요.
 
 **Clément** : 주주나 위탁자는 누구죠?
 
-**Camille** : 할덴 홀딩이요, 세이셸에 있는. 90퍼센트를 보유해요.
+**Sandrine** : 할덴 홀딩이요, 세이셸에 있는. 90퍼센트를 보유해요.
 
 **Clément** : 90퍼센트요. 나머지는요?
 
-**Camille** : 10퍼센트는 개인인데 전체 이름은 못 찾았어요.
+**Sandrine** : 10퍼센트는 개인인데 전체 이름은 못 찾았어요.
 
 **Clément** : 적어 두세요. 재단은 신탁에서 받고 신탁은 할덴에서 받습니다.
 
-**Camille** : 그러니 연구소를 지원하는 돈은 7741 계좌에서 나온 거네요.
+**Sandrine** : 그러니 연구소를 지원하는 돈은 7741 계좌에서 나온 거네요.
 
 **Clément** : 정확히는 아니에요. 그 계좌를 가진 회사에서 나오는 거죠.
 
-**Camille** : 그 차이가 중요하겠죠.
+**Sandrine** : 그 차이가 중요하겠죠.
 
 **Clément** : 중요해요. 회사 하나가 계좌 열 개와 용도 열 개를 가질 수 있으니까요.
 
-**Camille** : 신탁 정관 사본을 요청할게요.
+**Sandrine** : 신탁 정관 사본을 요청할게요.
 
 **Clément** : 그렇게 하세요. 그리고 나머지 10퍼센트는 누가 대표하는지도 요청해요.
 
-**Camille** : 적어 뒀어요. 그르노블에서 좋은 저녁 보내세요!
+**Sandrine** : 적어 뒀어요. 그르노블에서 좋은 저녁 보내세요!
 
 ### 장면 8. Le dîner du soir — 호텔 식당, 저녁 8시
 
