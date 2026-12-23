@@ -74,7 +74,35 @@
 
 **Élise** : Je lui écris dès que ma voix sera redevenue stable.
 
-### 장면 3. La prudence de Bernard — bureau du directeur, 14 h
+### 장면 3. L'inquiétude de Rémi — messagerie sécurisée, 12 h 30
+
+**Élise** : Rémi, merci d'avoir décroché. Je voulais vous prévenir directement : j'ai reçu un appel anonyme ce matin.
+
+**Castan** : Un appel ? De qui ? Ils savent qui je suis ? Ils vous ont parlé de moi ?
+
+**Élise** : Non, absolument pas. Personne n'a cité votre nom, ni votre fonction, ni même l'usine.
+
+**Castan** : Mais s'ils savent que vous enquêtez, ils vont chercher. Je ne dors plus, Élise.
+
+**Élise** : Je comprends, et je ne vais pas vous dire de ne pas avoir peur. Respirons un instant ensemble.
+
+**Castan** : C'est ridicule, au téléphone, mais d'accord.
+
+**Élise** : Voilà. Maintenant, voici les faits : un appel, pas de nom, pas de menace explicite, et rien qui vous concerne.
+
+**Castan** : Et qu'est-ce que vous faites de cet appel ?
+
+**Élise** : Je l'ai consigné, et notre avocat est prévenu. Je ne l'utiliserai pas dans mon reportage sans vous en parler.
+
+**Castan** : Vous ne changez pas le calendrier à cause de ça ?
+
+**Élise** : Je ne le change pas, mais je le ralentis si vous avez besoin de temps. Votre sécurité passe avant la vitesse.
+
+**Castan** : Merci. Dites-moi franchement : est-ce que je dois m'inquiéter pour ma famille ?
+
+**Élise** : Je ne peux pas vous mentir : je ne sais pas. Mais je vous donne le numéro d'une association qui peut vous conseiller, et je reste joignable jour et nuit.
+
+### 장면 4. La prudence de Bernard — bureau du directeur, 14 h
 
 **Bernard** : Entrez, mademoiselle Varenne. Gaspard m'a mis au courant de votre appel de ce matin.
 
@@ -104,7 +132,7 @@
 
 **Élise** : Entendu. Je vous transmets chaque soir un point écrit, sans nom de source.
 
-### 장면 4. Les conseils de Clémence — café en face de la radio, 17 h
+### 장면 5. Les conseils de Clémence — café en face de la radio, 17 h
 
 **Clémence** : Alors, on m'a raconté. Un appel anonyme et un directeur anxieux, c'est la journée parfaite.
 
@@ -134,11 +162,39 @@
 
 **Élise** : Je note : répondre aux faits, ne pas se justifier, ne rien promettre, tout consigner. Je l'afficherai près de mon bureau.
 
-### 장면 5. Un devis pour le déménagement — chez Élise, 20 h
+### 장면 6. Le point du soir — bureau de Bernard, 19 h
+
+**Bernard** : Votre note est arrivée. Elle est claire. J'ai une dernière question : est-ce que vous êtes sûre de ne pas vous emballer ?
+
+**Élise** : Je comprends l'inquiétude. J'ai cinq documents solides, deux à confirmer, et je ne publierai rien avant les réponses de l'entreprise.
+
+**Bernard** : Et l'appel de ce matin ? Il ne vous fait pas peur ?
+
+**Élise** : Si, un peu. Mais la peur ne change pas les faits. Elle change seulement ma manière de me préparer.
+
+**Bernard** : Vous parlez comme Clémence. Elle m'a dit presque la même chose il y a vingt ans.
+
+**Élise** : Alors j'ai de bons modèles. Puis-je vous demander une chose, monsieur ?
+
+**Bernard** : Dites toujours, mais ne me demandez pas la lune.
+
+**Élise** : Si un annonceur vous appelle pour vous mettre en garde, pouvez-vous m'en informer avant d'en parler à qui que ce soit ?
+
+**Bernard** : C'est une demande inhabituelle, mais raisonnable. Je vous préviens, et je ne céderai pas dans la minute.
+
+**Élise** : Je ne vous demande rien de plus. Merci pour votre confiance, même provisoire.
+
+**Bernard** : Ne me remerciez pas encore. Si l'affaire tourne mal, je serai le premier à devoir répondre.
+
+**Élise** : Je sais, monsieur. C'est pour cela que je veux une enquête irréprochable.
+
+**Bernard** : Bien. Allez dormir, et soyez à l'heure lundi.
+
+### 장면 7. Un devis pour le déménagement — chez Élise, 20 h
 
 *(Le bail d'Élise se termine à la fin du mois. Elle appelle une entreprise de déménagement.)*
 
-**Le conseiller** : Déménagements Lasalle, bonsoir. Je vous écoute.
+**Le conseiller** : Déménagements Lasalle, bonsoir. C'est pour un devis, un transport, un garde-meuble ?
 
 **Élise** : Bonsoir. Je voudrais un devis pour un petit studio, du neuvième arrondissement vers le dixième.
 
@@ -160,11 +216,11 @@
 
 **Le conseiller** : Samedi à dix heures, c'est noté. Merci de me redonner l'adresse exacte et votre numéro.
 
-**Élise** : Rue de Trévise, numéro quatorze. Et mon numéro, c'est le zéro six, douze, quarante-trois, vingt-huit, quatre-vingt-dix.
+**Élise** : Rue de Trévise, numéro quatorze. Et mon numéro, c'est le zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit.
 
 **Le conseiller** : Parfait, un SMS de confirmation partira dans quelques minutes. Bonne soirée, madame.
 
-### 장면 6. La visite du déménageur — chez Élise, samedi 10 h
+### 장면 8. La visite du déménageur — chez Élise, samedi 10 h
 
 **Le déménageur** : Bonjour mademoiselle, je viens pour le devis. Je peux entrer ?
 
@@ -192,63 +248,7 @@
 
 **Le déménageur** : Je vous l'envoie dans la journée, valable un mois. Bon courage pour les cartons !
 
-### 장면 7. L'inquiétude de Rémi — messagerie sécurisée, 12 h 30
-
-**Élise** : Rémi, merci d'avoir décroché. Je voulais vous prévenir directement : j'ai reçu un appel anonyme ce matin.
-
-**Castan** : Un appel ? De qui ? Ils savent qui je suis ? Ils vous ont parlé de moi ?
-
-**Élise** : Non, absolument pas. Personne n'a cité votre nom, ni votre fonction, ni même l'usine.
-
-**Castan** : Mais s'ils savent que vous enquêtez, ils vont chercher. Je ne dors plus, Élise.
-
-**Élise** : Je comprends, et je ne vais pas vous dire de ne pas avoir peur. Respirons un instant ensemble.
-
-**Castan** : C'est ridicule, au téléphone, mais d'accord.
-
-**Élise** : Voilà. Maintenant, voici les faits : un appel, pas de nom, pas de menace explicite, et rien qui vous concerne.
-
-**Castan** : Et qu'est-ce que vous faites de cet appel ?
-
-**Élise** : Je l'ai consigné et transmis à l'avocat. Je ne l'utiliserai pas dans mon reportage sans vous en parler.
-
-**Castan** : Vous ne changez pas le calendrier à cause de ça ?
-
-**Élise** : Je ne le change pas, mais je le ralentis si vous avez besoin de temps. Votre sécurité passe avant la vitesse.
-
-**Castan** : Merci. Dites-moi franchement : est-ce que je dois m'inquiéter pour ma famille ?
-
-**Élise** : Je ne peux pas vous mentir : je ne sais pas. Mais je vous donne le numéro d'une association qui peut vous conseiller, et je reste joignable jour et nuit.
-
-### 장면 8. Le point du soir — bureau de Bernard, 19 h
-
-**Bernard** : Votre note est arrivée. Elle est claire. J'ai une dernière question : est-ce que vous êtes sûre de ne pas vous emballer ?
-
-**Élise** : Je comprends l'inquiétude. J'ai cinq documents solides, deux à confirmer, et je ne publierai rien avant les réponses de l'entreprise.
-
-**Bernard** : Et l'appel de ce matin ? Il ne vous fait pas peur ?
-
-**Élise** : Si, un peu. Mais la peur ne change pas les faits. Elle change seulement ma manière de me préparer.
-
-**Bernard** : Vous parlez comme Clémence. Elle m'a dit presque la même chose il y a vingt ans.
-
-**Élise** : Alors j'ai de bons modèles. Puis-je vous demander une chose, monsieur ?
-
-**Bernard** : Dites.
-
-**Élise** : Si un annonceur vous appelle pour vous mettre en garde, pouvez-vous m'en informer avant d'en parler à qui que ce soit ?
-
-**Bernard** : C'est une demande inhabituelle, mais raisonnable. Je vous préviens, et je ne céderai pas dans la minute.
-
-**Élise** : Je ne vous demande rien de plus. Merci pour votre confiance, même provisoire.
-
-**Bernard** : Ne me remerciez pas encore. Si l'affaire tourne mal, je serai le premier à devoir répondre.
-
-**Élise** : Je sais, monsieur. C'est pour cela que je veux une enquête irréprochable.
-
-**Bernard** : Bien. Allez dormir, et soyez à l'heure demain.
-
-### 장면 9. Un protocole pour tous — salle de réunion, 9 h le lendemain
+### 장면 9. Un protocole pour tous — salle de réunion, lundi 9 h
 
 **Gaspard** : Je veux qu'on formalise la conduite à tenir en cas de pression. Quelqu'un a des idées ?
 
@@ -258,7 +258,7 @@
 
 **Nadia** : Je ne parle pas de toi, qui as très bien géré. Je pense à un stagiaire qui pourrait s'affoler.
 
-**Yanis** : Moi, ça m'aurait paniqué. Une consigne écrite, ça aiderait, avec des phrases toutes prêtes.
+**Yanis** : Moi, j'aurais paniqué. Une consigne écrite, ça aiderait, avec des phrases toutes prêtes.
 
 **Gaspard** : Bonne idée. Écris trois phrases types : « Je note votre remarque », « Pouvez-vous préciser ? », « Je vous passe un responsable ».
 
@@ -274,7 +274,7 @@
 
 **Nadia** : C'est fait avant midi. Une page, claire, que chacun pourra signer.
 
-**Gaspard** : Parfait. Et Élise, cette semaine, ne rentre pas tard toute seule. Quelqu'un te raccompagne.
+**Gaspard** : Merci. Et Élise, ces prochains jours, ne rentre pas tard toute seule. Quelqu'un te raccompagne.
 
 ### 장면 10. Le deuxième appel — standard, 11 h
 
@@ -284,15 +284,15 @@
 
 **Élise** : Non, je le prends, mais Nadia écoute à côté. Nadia, mets le casque.
 
-**Nadia** : Je suis là, vas-y. Respire avant de répondre.
+**Nadia** : Je suis là, décroche. Respire avant de répondre.
 
 **L'homme** : Mademoiselle Varenne, j'espère que vous avez réfléchi.
 
-**Élise** : Bonjour monsieur. Je vous écoute. Avez-vous une information à me communiquer ?
+**Élise** : Bonjour monsieur. Je vous rappelle que cet appel est consigné. Avez-vous une information à me communiquer ?
 
-**L'homme** : Je vous ai dit hier que certaines questions dérangent. J'insiste.
+**L'homme** : Je vous ai dit vendredi que certaines questions dérangent. J'insiste.
 
-**Élise** : Je vous ai répondu hier que je notais votre remarque. Elle est consignée, comme celle d'aujourd'hui.
+**Élise** : Je vous ai répondu vendredi que je notais votre remarque. Elle est consignée, comme celle d'aujourd'hui.
 
 **L'homme** : Vous êtes têtue. Les gens têtus finissent seuls.
 
@@ -325,21 +325,21 @@
 | 7 | consigner | C1 | [기록] 기록부에 기재하다 | 장면 2 |
 | 8 | une tentative de pression | B2 | [압박] 압박 시도 | 장면 2 |
 | 9 | sans l'affoler | C1 | [공감] 놀라게 하지 않고 | 장면 2 |
-| 10 | Je ne minimise pas | B2 | [대응] 축소하려는 게 아닙니다 | 장면 3 |
-| 11 | Je ne dis pas non, mais je ne dis pas oui | B2 | [협상] 거절도 승낙도 아닙니다 | 장면 3 |
-| 12 | un dossier en béton | B2 | [대응] 빈틈없는 탄탄한 자료 | 장면 3 |
-| 13 | ne répondre qu'à la question posée | B2 | [대응] 던져진 질문에만 답하다 | 장면 4 |
-| 14 | Ne te justifie pas | B2 | [대응] 변명하지 마 | 장면 4 |
-| 15 | Ce n'est pas une promesse, c'est une description | C1 | [대응] 약속이 아니라 서술이다 | 장면 4 |
-| 16 | un devis | B1 | [견적] 견적서 | 장면 5 |
-| 17 | Est-ce que vous avez encore des créneaux ? | B1 | [예약] 아직 가능한 시간대가 있나요? | 장면 5 |
-| 18 | Quelle surface, et à quel étage ? | B1 | [견적] 면적이 얼마고 몇 층인가요? | 장면 5 |
-| 19 | un supplément | B1 | [견적] 추가 요금 | 장면 5 |
-| 20 | Je peux avoir le devis par écrit ? | B1 | [견적] 견적서를 서면으로 받을 수 있나요? | 장면 6 |
-| 21 | un forfait | B2 | [견적] 정액 요금 | 장면 6 |
-| 22 | Respirons un instant ensemble | B2 | [공감] 잠깐 함께 숨을 쉬어요 | 장면 7 |
-| 23 | La peur ne change pas les faits | C1 | [대응] 두려움이 사실을 바꾸지는 않는다 | 장면 8 |
-| 24 | Je ne céderai pas dans la minute | C1 | [협상] 그 자리에서 굴복하지는 않겠습니다 | 장면 8 |
+| 10 | Je ne minimise pas | B2 | [대응] 축소하려는 게 아닙니다 | 장면 4 |
+| 11 | Je ne dis pas non, mais je ne dis pas oui | B2 | [협상] 거절도 승낙도 아닙니다 | 장면 4 |
+| 12 | un dossier en béton | B2 | [대응] 빈틈없는 탄탄한 자료 | 장면 4 |
+| 13 | ne répondre qu'à la question posée | B2 | [대응] 던져진 질문에만 답하다 | 장면 5 |
+| 14 | Ne te justifie pas | B2 | [대응] 변명하지 마 | 장면 5 |
+| 15 | Ce n'est pas une promesse, c'est une description | C1 | [대응] 약속이 아니라 서술이다 | 장면 5 |
+| 16 | un devis | B1 | [견적] 견적서 | 장면 7 |
+| 17 | Est-ce que vous avez encore des créneaux ? | B1 | [예약] 아직 가능한 시간대가 있나요? | 장면 7 |
+| 18 | Quelle surface, et à quel étage ? | B1 | [견적] 면적이 얼마고 몇 층인가요? | 장면 7 |
+| 19 | un supplément | B1 | [견적] 추가 요금 | 장면 7 |
+| 20 | Je peux avoir le devis par écrit ? | B1 | [견적] 견적서를 서면으로 받을 수 있나요? | 장면 8 |
+| 21 | un forfait | B2 | [견적] 정액 요금 | 장면 8 |
+| 22 | Respirons un instant ensemble | B2 | [공감] 잠깐 함께 숨을 쉬어요 | 장면 3 |
+| 23 | La peur ne change pas les faits | C1 | [대응] 두려움이 사실을 바꾸지는 않는다 | 장면 6 |
+| 24 | Je ne céderai pas dans la minute | C1 | [협상] 그 자리에서 굴복하지는 않겠습니다 | 장면 6 |
 | 25 | Je préfère que nous restions factuels | B2 | [응대] 사실에 입각해 이야기하는 편이 좋겠어요 | 장면 10 |
 
 ---
@@ -406,7 +406,35 @@
 
 **Élise** : 목소리가 안정되면 바로 쓸게요.
 
-### 장면 3. La prudence de Bernard — bureau du directeur, 14 h
+### 장면 3. L'inquiétude de Rémi — messagerie sécurisée, 12 h 30
+
+**Élise** : 레미, 받아 줘서 고마워요. 직접 알려 드리고 싶었어요. 오늘 아침 익명 전화를 받았어요.
+
+**Castan** : 전화요? 누구한테서요? 제가 누군지 알아요? 저에 대해 말했어요?
+
+**Élise** : 아니요, 전혀요. 누구도 당신 이름이나 직책, 심지어 공장도 언급하지 않았어요.
+
+**Castan** : 하지만 취재 중인 걸 알면 찾을 거예요. 잠을 못 자겠어요, 엘리즈.
+
+**Élise** : 이해해요, 그리고 겁내지 말라고 하지 않을게요. 잠깐 같이 숨을 쉬어요.
+
+**Castan** : 전화로 하자니 우습지만 좋아요.
+
+**Élise** : 자, 이제 사실이에요. 전화 한 통, 이름 없음, 명시적 위협 없음, 당신과 관련된 건 없음.
+
+**Castan** : 그 전화를 어떻게 하실 건가요?
+
+**Élise** : 기록해 뒀고 변호사에게도 알렸어요. 당신과 상의 없이 보도에 쓰지 않을 거예요.
+
+**Castan** : 그 때문에 일정을 바꾸지는 않나요?
+
+**Élise** : 바꾸지는 않지만 시간이 필요하면 늦출게요. 당신의 안전이 속도보다 우선이에요.
+
+**Castan** : 고마워요. 솔직히 말해 줘요. 제 가족을 걱정해야 하나요?
+
+**Élise** : 거짓말할 순 없어요. 모르겠어요. 하지만 조언해 줄 수 있는 단체 번호를 드릴게요, 그리고 밤낮으로 연락돼요.
+
+### 장면 4. La prudence de Bernard — bureau du directeur, 14 h
 
 **Bernard** : 들어오세요, 바렌 씨. 가스파르에게서 오늘 아침 전화 건은 들었습니다.
 
@@ -416,7 +444,7 @@
 
 **Gaspard** : 베르나르, 지금은 유로를 계산할 때가 아니야. 기자의 안전 문제를 말하는 거야.
 
-**Bernard** : 나도 신경 씁니다. 하지만 이 방송국을 살려 두는 것도 내 책임이에요. 광고주들이 간신히 우리를 따르고 있어요.
+**Bernard** : 나도 신경 씁니다. 하지만 이 방송국을 살려 두는 것도 내 책임이에요. 광고주들이 겨우 우리 곁에 남아 있어요.
 
 **Élise** : 사장님, 사정은 이해합니다. 하지만 이 방송국은 그런 질문을 하려고 존재해요.
 
@@ -436,7 +464,7 @@
 
 **Élise** : 알겠습니다. 매일 저녁 취재원 이름 없는 서면 보고를 드리겠어요.
 
-### 장면 4. Les conseils de Clémence — café en face de la radio, 17 h
+### 장면 5. Les conseils de Clémence — café en face de la radio, 17 h
 
 **Clémence** : 그래, 들었어. 익명 전화와 불안한 사장이라, 완벽한 하루네.
 
@@ -466,11 +494,39 @@
 
 **Élise** : 적을게요. 사실에 답하고, 변명 말고, 약속 말고, 전부 기록하기. 책상 옆에 붙여 둘게요.
 
-### 장면 5. Un devis pour le déménagement — chez Élise, 20 h
+### 장면 6. Le point du soir — bureau de Bernard, 19 h
+
+**Bernard** : 보고서 도착했습니다. 명확하더군요. 마지막으로 묻죠. 지나치게 달아오른 게 아닌 게 확실합니까?
+
+**Élise** : 우려는 이해합니다. 탄탄한 문서 다섯 건과 확인할 두 건이 있고 회사의 답변 전에는 아무것도 내보내지 않을 거예요.
+
+**Bernard** : 오늘 아침 전화는요? 무섭지 않았습니까?
+
+**Élise** : 조금은요. 하지만 두려움이 사실을 바꾸지는 않아요. 준비하는 방식만 바꿀 뿐이죠.
+
+**Bernard** : 클레망스처럼 말하는군요. 20년 전에 거의 같은 말을 했었죠.
+
+**Élise** : 그럼 좋은 본보기가 있는 거네요. 한 가지 부탁드려도 될까요, 사장님?
+
+**Bernard** : 말해 보세요, 하지만 무리한 건 요구하지 마세요.
+
+**Élise** : 광고주가 경고하려고 전화하면 누구에게든 말하기 전에 저에게 알려 주실 수 있나요?
+
+**Bernard** : 특이하지만 합리적인 요청이군요. 알려 드리고 즉석에서 굴복하지는 않겠습니다.
+
+**Élise** : 그 이상은 요구하지 않아요. 임시이더라도 믿어 주셔서 감사합니다.
+
+**Bernard** : 아직 감사하지 마세요. 일이 잘못되면 제일 먼저 답해야 하는 사람은 저입니다.
+
+**Élise** : 압니다, 사장님. 그래서 흠잡을 데 없는 취재를 원해요.
+
+**Bernard** : 좋아요. 가서 자요, 월요일에 제시간에 오고요.
+
+### 장면 7. Un devis pour le déménagement — chez Élise, 20 h
 
 *(엘리즈의 임대 계약이 월말에 끝난다. 이삿짐 업체에 전화를 건다.)*
 
-**Le conseiller** : 라살 이삿짐센터입니다, 안녕하세요. 말씀하세요.
+**Le conseiller** : 라살 이삿짐센터입니다, 안녕하세요. 견적이세요, 운송이세요, 보관이세요?
 
 **Élise** : 안녕하세요. 9구에서 10구로 가는 작은 원룸 견적을 받고 싶어요.
 
@@ -492,11 +548,11 @@
 
 **Le conseiller** : 토요일 10시로 적었습니다. 정확한 주소와 번호를 다시 알려 주세요.
 
-**Élise** : 트레비즈 거리 14번지입니다. 번호는 06 12 43 28 90이에요.
+**Élise** : 트레비즈 거리 14번지입니다. 번호는 06 12 34 56 78이에요.
 
 **Le conseiller** : 좋습니다, 몇 분 뒤 확인 문자가 갑니다. 좋은 저녁 보내세요.
 
-### 장면 6. La visite du déménageur — chez Élise, samedi 10 h
+### 장면 8. La visite du déménageur — chez Élise, samedi 10 h
 
 **Le déménageur** : 안녕하세요, 견적 때문에 왔어요. 들어가도 될까요?
 
@@ -524,63 +580,7 @@
 
 **Le déménageur** : 오늘 안에 보내 드릴게요, 한 달간 유효합니다. 짐 싸기 힘내세요!
 
-### 장면 7. L'inquiétude de Rémi — messagerie sécurisée, 12 h 30
-
-**Élise** : 레미, 받아 줘서 고마워요. 직접 알려 드리고 싶었어요. 오늘 아침 익명 전화를 받았어요.
-
-**Castan** : 전화요? 누구한테서요? 제가 누군지 알아요? 저에 대해 말했어요?
-
-**Élise** : 아니요, 전혀요. 누구도 당신 이름이나 직책, 심지어 공장도 언급하지 않았어요.
-
-**Castan** : 하지만 취재 중인 걸 알면 찾을 거예요. 잠을 못 자겠어요, 엘리즈.
-
-**Élise** : 이해해요, 그리고 겁내지 말라고 하지 않을게요. 잠깐 같이 숨을 쉬어요.
-
-**Castan** : 전화로 하자니 우습지만 좋아요.
-
-**Élise** : 자, 이제 사실이에요. 전화 한 통, 이름 없음, 명시적 위협 없음, 당신과 관련된 건 없음.
-
-**Castan** : 그 전화를 어떻게 하실 건가요?
-
-**Élise** : 기록하고 변호사에게 전달했어요. 당신과 상의 없이 보도에 쓰지 않을 거예요.
-
-**Castan** : 그 때문에 일정을 바꾸지는 않나요?
-
-**Élise** : 바꾸지는 않지만 시간이 필요하면 늦출게요. 당신의 안전이 속도보다 우선이에요.
-
-**Castan** : 고마워요. 솔직히 말해 줘요. 제 가족을 걱정해야 하나요?
-
-**Élise** : 거짓말할 순 없어요. 모르겠어요. 하지만 조언해 줄 수 있는 단체 번호를 드릴게요, 그리고 밤낮으로 연락돼요.
-
-### 장면 8. Le point du soir — bureau de Bernard, 19 h
-
-**Bernard** : 보고서 도착했습니다. 명확하더군요. 마지막으로 묻죠. 지나치게 달아오른 게 아닌 게 확실합니까?
-
-**Élise** : 우려는 이해합니다. 탄탄한 문서 다섯 건과 확인할 두 건이 있고 회사의 답변 전에는 아무것도 내보내지 않을 거예요.
-
-**Bernard** : 오늘 아침 전화는요? 무섭지 않았습니까?
-
-**Élise** : 조금은요. 하지만 두려움이 사실을 바꾸지는 않아요. 준비하는 방식만 바꿀 뿐이죠.
-
-**Bernard** : 클레망스처럼 말하는군요. 20년 전에 거의 같은 말을 했었죠.
-
-**Élise** : 그럼 좋은 본보기가 있는 거네요. 한 가지 부탁드려도 될까요, 사장님?
-
-**Bernard** : 말해 보세요.
-
-**Élise** : 광고주가 경고하려고 전화하면 누구에게든 말하기 전에 저에게 알려 주실 수 있나요?
-
-**Bernard** : 특이하지만 합리적인 요청이군요. 알려 드리고 즉석에서 굴복하지는 않겠습니다.
-
-**Élise** : 그 이상은 요구하지 않아요. 임시이더라도 믿어 주셔서 감사합니다.
-
-**Bernard** : 아직 감사하지 마세요. 일이 잘못되면 제일 먼저 답해야 하는 사람은 저입니다.
-
-**Élise** : 압니다, 사장님. 그래서 흠잡을 데 없는 취재를 원해요.
-
-**Bernard** : 좋아요. 가서 자요, 내일 제시간에 오고요.
-
-### 장면 9. Un protocole pour tous — salle de réunion, 9 h le lendemain
+### 장면 9. Un protocole pour tous — salle de réunion, lundi 9 h
 
 **Gaspard** : 압박이 있을 때의 대응 방침을 정리하고 싶다. 의견 있는 사람?
 
@@ -606,7 +606,7 @@
 
 **Nadia** : 정오 전에 끝낼게요. 모두가 서명할 수 있는 명확한 한 쪽짜리로요.
 
-**Gaspard** : 좋아. 그리고 엘리즈, 이번 주엔 늦게 혼자 들어가지 마. 누가 데려다줄 거야.
+**Gaspard** : 고마워. 그리고 엘리즈, 앞으로 며칠은 늦게 혼자 들어가지 마. 누가 데려다줄 거야.
 
 ### 장면 10. Le deuxième appel — standard, 11 h
 
@@ -616,15 +616,15 @@
 
 **Élise** : 아니, 내가 받을게, 대신 나디아가 옆에서 들어요. 나디아, 헤드폰 써요.
 
-**Nadia** : 나 여기 있어, 해. 대답하기 전에 숨 쉬고.
+**Nadia** : 나 여기 있어, 받아. 대답하기 전에 숨 쉬고.
 
 **L'homme** : 바렌 씨, 생각해 보셨기를 바랍니다.
 
-**Élise** : 안녕하세요. 듣고 있어요. 제게 전할 정보가 있으신가요?
+**Élise** : 안녕하세요. 이 통화는 기록된다는 점을 상기시켜 드립니다. 제게 전할 정보가 있으신가요?
 
-**L'homme** : 어제 일부 질문이 불편하다고 말했습니다. 거듭 말씀드립니다.
+**L'homme** : 금요일에 일부 질문이 불편하다고 말했습니다. 거듭 말씀드립니다.
 
-**Élise** : 어제 말씀은 적어 둔다고 답했습니다. 오늘 것과 함께 기록돼 있어요.
+**Élise** : 금요일에 말씀은 적어 둔다고 답했습니다. 오늘 것과 함께 기록돼 있어요.
 
 **L'homme** : 고집이 세군요. 고집 센 사람은 결국 혼자가 됩니다.
 

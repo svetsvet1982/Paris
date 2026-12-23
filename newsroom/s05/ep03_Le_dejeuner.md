@@ -14,37 +14,7 @@
 
 ## 1. 원어 대사
 
-### 장면 1. Sur la ligne 7 — 지하철 7호선, 오전 10시 30분
-
-**Élise** : Gaspard, tu sais pourquoi la direction commerciale nous a invités à déjeuner, nous deux seulement ?
-
-**Gaspard** : Officiellement, pour faire connaissance avec la nouvelle équipe. Officieusement, je préfère ne pas spéculer.
-
-**Élise** : Un annonceur qui invite à déjeuner sans raison, cela me paraît suspect.
-
-**Gaspard** : Tu as raison de t'en méfier. Mais n'oublie pas qu'un déjeuner n'engage à rien, tant qu'on reste maître de ce qu'on dit.
-
-**La passagère** : Pardon, messieurs-dames, cette rame va bien à République ? Je me perds toujours dans ce métro.
-
-**Élise** : Non, madame, vous avez pris la mauvaise direction. Il faut descendre à la prochaine et prendre la correspondance.
-
-**La passagère** : Zut, je vais être en retard. Vous savez quelle ligne il faut prendre ensuite ?
-
-**Gaspard** : La ligne 5, direction Bobigny. La correspondance se fait sur le même quai, ce n'est pas long.
-
-**La passagère** : Vous êtes très aimables. Il y a tellement de monde que je n'ose plus rien demander.
-
-**Élise** : Ce n'est rien. Descendez avec nous, nous vous montrons l'escalier.
-
-**La passagère** : Merci mille fois. Bon déjeuner à vous !
-
-**Gaspard** : Merci, madame. Tu vois, Élise, voilà un échange sans arrière-pensée. Il y en aura peu aujourd'hui.
-
-**Élise** : Je garderai donc mes oreilles grandes ouvertes.
-
-**Gaspard** : Et la bouche prudente. C'est la première règle de ce genre de repas.
-
-### 장면 2. Le dictionnaire de Clémence — 뉴스룸, 출발 직전
+### 장면 1. Le dictionnaire de Clémence — 뉴스룸, 오전 10시, 출발 직전
 
 **Clémence** : Avant que vous ne partiez, un petit lexique à emporter. Ces gens-là ne disent jamais ce qu'ils veulent.
 
@@ -74,11 +44,41 @@
 
 **Clémence** : Allez, ne les faites pas attendre. Le retard est aussi une forme de message.
 
+### 장면 2. Sur la ligne 7 — 지하철 7호선, 오전 10시 30분
+
+**Élise** : Gaspard, tu sais pourquoi la direction commerciale nous a invités à déjeuner, nous deux seulement ?
+
+**Gaspard** : Officiellement, pour faire connaissance avec la nouvelle équipe. Officieusement, je préfère ne pas spéculer.
+
+**Élise** : Un annonceur qui invite à déjeuner sans raison, cela me paraît suspect.
+
+**Gaspard** : Tu as raison de t'en méfier. Mais n'oublie pas qu'un déjeuner n'engage à rien, tant qu'on reste maître de ce qu'on dit.
+
+**La passagère** : Pardon, messieurs-dames, cette rame va bien à Stalingrad ? Je dois ensuite rejoindre République, et je me perds toujours dans ce métro.
+
+**Élise** : Oui, madame, vous êtes dans le bon sens. Il faut descendre à Stalingrad et prendre la correspondance.
+
+**La passagère** : Ah, tant mieux, je ne suis pas en retard. Vous savez quelle ligne il faut prendre ensuite ?
+
+**Gaspard** : La ligne 5, direction Place d'Italie. La correspondance est bien indiquée, ce n'est pas long.
+
+**La passagère** : Vous êtes très aimables. Il y a tellement de monde que je n'ose plus rien demander.
+
+**Élise** : Ce n'est rien. Nous descendons aussi à Stalingrad, nous vous montrons l'escalier.
+
+**La passagère** : Merci mille fois. Bon déjeuner à vous !
+
+**Gaspard** : Merci, madame. Tu vois, Élise, voilà un échange sans arrière-pensée. Il y en aura peu aujourd'hui.
+
+**Élise** : Je garderai donc mes oreilles grandes ouvertes.
+
+**Gaspard** : Et la bouche prudente. C'est la première règle de ce genre de repas.
+
 ### 장면 3. À l'entrée du restaurant — 11구 레스토랑 입구, 정오
 
 **L'hôtesse** : Bonjour, messieurs-dames. Vous avez réservé ?
 
-**Gaspard** : Oui, au nom de la société Lanterne, une table pour quatre à midi quinze.
+**Gaspard** : Oui, au nom de la société Lanterne, une table pour quatre à midi.
 
 **L'hôtesse** : Je regarde. Ah, je vois, la table est au fond, près de la baie vitrée. Le reste de votre groupe est déjà arrivé.
 
@@ -86,7 +86,7 @@
 
 **L'hôtesse** : Ils ont demandé à s'installer tôt. Puis-je prendre vos manteaux ?
 
-**Gaspard** : Volontiers, merci. Vous avez un vestiaire ? Élise, tu gardes ton sac ?
+**Gaspard** : Volontiers, merci. Élise, tu gardes ton sac ?
 
 **Élise** : Oui, il y a mes notes dedans. Je préfère ne pas m'en séparer.
 
@@ -94,7 +94,7 @@
 
 **Élise** : Dites-moi, ce restaurant est connu pour quoi ? Je n'y suis jamais venue.
 
-**L'hôtesse** : Pour sa cuisine de saison et son menu à vingt-huit euros. Le plat du jour est un poisson, ce midi.
+**L'hôtesse** : Pour sa cuisine de saison et son menu à vingt-huit euros. Ce midi, le plat du jour est un poisson.
 
 **Gaspard** : Parfait, je suis fan de poisson. Et si nous pouvions éviter la musique de fond, ce serait idéal.
 
@@ -114,7 +114,7 @@
 
 **Gaspard** : Merci, mais je m'en tiens à de l'eau. Je suis de ceux qui préfèrent garder la tête claire en déjeunant avec des partenaires.
 
-**L'annonceur** : Un homme prudent. J'admire cela. Et vous, mademoiselle ?
+**L'annonceur** : Un homme prudent. J'admire cela. Et vous, madame ?
 
 **Élise** : Pareil, de l'eau plate pour moi. Et pour le plat, je prendrai le poisson du jour, s'il vous plaît.
 
@@ -128,7 +128,7 @@
 
 **La directrice marketing** : Nous prendrons tous le menu complet. Nous n'allons quand même pas nous gêner.
 
-**L'annonceur** : Et une bouteille du rouge de la maison, pour la table. Cela ne m'engage pas, je le dis à tous.
+**L'annonceur** : Et une bouteille du rouge de la maison, pour ceux qui voudront se laisser tenter.
 
 **Le serveur** : Parfait. Je vous apporte l'eau et le pain tout de suite.
 
@@ -144,7 +144,7 @@
 
 **Élise** : Constructif, c'est un mot que l'on emploie souvent pour dire : peu critique, n'est-ce pas ?
 
-**L'annonceur** : Quelle perspicacité ! Je vais devoir me méfier de vous, mademoiselle.
+**L'annonceur** : Quelle perspicacité ! Je vais devoir me méfier de vous, madame.
 
 **Élise** : Je suis simplement curieuse, monsieur. Une déformation professionnelle.
 
@@ -232,7 +232,7 @@
 
 **La directrice marketing** : Nul ne mélange rien. Nous constatons seulement que nos investissements dépendent d'un environnement stable.
 
-**L'annonceur** : D'autant que, avec la perspective d'un rachat, nos échanges avec vos futurs propriétaires s'intensifient.
+**L'annonceur** : D'autant qu'avec la perspective d'un rachat, nos échanges avec vos futurs propriétaires s'intensifient.
 
 **Élise** : Vos futurs propriétaires ? Vous êtes donc déjà en contact avec Aldéric ?
 
@@ -244,9 +244,9 @@
 
 **Élise** : Alors permettez-moi d'anticiper moi aussi : si un annonceur retire sa publicité à cause d'un reportage, nous le dirons.
 
-**L'annonceur** : Ce serait une déclaration de guerre, mademoiselle.
+**L'annonceur** : Ce serait une déclaration de guerre, madame.
 
-**Gaspard** : Non, monsieur, ce serait une information. Nous n'avons pas déclaré de guerre à quiconque.
+**Gaspard** : Non, monsieur, ce serait une information. Nous n'avons déclaré la guerre à personne.
 
 **La directrice marketing** : Cessons d'en faire un drame. Personne ne parle de retirer quoi que ce soit.
 
@@ -320,8 +320,8 @@
 
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
-| 1 | Cette rame va bien à République ? | A2 | [지하철] 이 열차가 레퓌블리크로 가나요? | 장면 1 |
-| 2 | Il faut prendre la correspondance | B1 | [지하철] 갈아타야 해요 | 장면 1 |
+| 1 | Cette rame va bien à Stalingrad ? | A2 | [지하철] 이 열차가 스탈랭그라드로 가나요? | 장면 2 |
+| 2 | Il faut prendre la correspondance | B1 | [지하철] 갈아타야 해요 | 장면 2 |
 | 3 | Vous avez réservé ? | A2 | [예약] 예약하셨나요? | 장면 3 |
 | 4 | une table pour quatre | A2 | [예약] 4인석 | 장면 3 |
 | 5 | Souhaitez-vous un apéritif ? | B1 | [주문] 식전주 드시겠어요? | 장면 4 |
@@ -344,37 +344,7 @@
 
 ## 3. 한글 번역
 
-### 장면 1. Sur la ligne 7 — 지하철 7호선, 오전 10시 30분
-
-**Élise** : 가스파르, 영업팀이 왜 우리 둘만 점심에 초대했는지 알아요?
-
-**Gaspard** : 공식적으로는 새 팀과 인사를 나누려는 거고, 비공식적으로는 추측하지 않는 게 좋아.
-
-**Élise** : 이유 없이 점심에 초대하는 광고주라니, 수상해 보여요.
-
-**Gaspard** : 의심하는 게 맞아. 하지만 점심 한 끼가 아무것도 강제하진 않아, 자기가 하는 말을 스스로 통제하는 한.
-
-**La passagère** : 실례합니다, 이 열차가 레퓌블리크로 가나요? 이 지하철에선 항상 길을 잃어요.
-
-**Élise** : 아니에요, 반대 방향을 타셨어요. 다음 역에서 내려 갈아타셔야 해요.
-
-**La passagère** : 이런, 늦겠네요. 그다음에 어느 노선을 타야 하는지 아세요?
-
-**Gaspard** : 5호선 보비니 방면입니다. 같은 승강장에서 갈아타니까 오래 걸리지 않아요.
-
-**La passagère** : 정말 친절하시네요. 사람이 하도 많아서 아무것도 물어볼 엄두를 못 냈어요.
-
-**Élise** : 별일 아니에요. 저희랑 같이 내리시면 계단을 알려 드릴게요.
-
-**La passagère** : 정말 고맙습니다. 맛있는 점심 드세요!
-
-**Gaspard** : 감사합니다. 봐, 엘리즈, 속셈 없는 대화는 이런 거야. 오늘은 드물 거야.
-
-**Élise** : 그럼 귀를 활짝 열어 둘게요.
-
-**Gaspard** : 그리고 입은 신중하게. 이런 식사의 첫 번째 규칙이지.
-
-### 장면 2. Le dictionnaire de Clémence — 뉴스룸, 출발 직전
+### 장면 1. Le dictionnaire de Clémence — 뉴스룸, 오전 10시, 출발 직전
 
 **Clémence** : 떠나기 전에 가져갈 작은 어휘집이 있어요. 그런 사람들은 원하는 걸 절대 말하지 않죠.
 
@@ -404,11 +374,41 @@
 
 **Clémence** : 가요, 기다리게 하지 말아요. 지각도 일종의 메시지니까요.
 
+### 장면 2. Sur la ligne 7 — 지하철 7호선, 오전 10시 30분
+
+**Élise** : 가스파르, 영업팀이 왜 우리 둘만 점심에 초대했는지 알아요?
+
+**Gaspard** : 공식적으로는 새 팀과 인사를 나누려는 거고, 비공식적으로는 추측하지 않는 게 좋아.
+
+**Élise** : 이유 없이 점심에 초대하는 광고주라니, 수상해 보여요.
+
+**Gaspard** : 의심하는 게 맞아. 하지만 점심 한 끼가 아무것도 강제하진 않아, 자기가 하는 말을 스스로 통제하는 한.
+
+**La passagère** : 실례합니다, 이 열차가 스탈랭그라드로 가나요? 거기서 레퓌블리크까지 가야 하는데, 이 지하철에선 항상 길을 잃어요.
+
+**Élise** : 네, 방향은 맞게 타셨어요. 스탈랭그라드에서 내려 갈아타셔야 해요.
+
+**La passagère** : 아, 다행이네요, 늦진 않겠어요. 그다음에 어느 노선을 타야 하는지 아세요?
+
+**Gaspard** : 5호선 플라스 디탈리 방면입니다. 환승 표지가 잘 되어 있어서 오래 걸리지 않아요.
+
+**La passagère** : 정말 친절하시네요. 사람이 하도 많아서 아무것도 물어볼 엄두를 못 냈어요.
+
+**Élise** : 별일 아니에요. 저희도 스탈랭그라드에서 내리니까 계단을 알려 드릴게요.
+
+**La passagère** : 정말 고맙습니다. 맛있는 점심 드세요!
+
+**Gaspard** : 감사합니다. 봐, 엘리즈, 속셈 없는 대화는 이런 거야. 오늘은 드물 거야.
+
+**Élise** : 그럼 귀를 활짝 열어 둘게요.
+
+**Gaspard** : 그리고 입은 신중하게. 이런 식사의 첫 번째 규칙이지.
+
 ### 장면 3. À l'entrée du restaurant — 11구 레스토랑 입구, 정오
 
 **L'hôtesse** : 안녕하세요. 예약하셨나요?
 
-**Gaspard** : 네, Lanterne 사 이름으로 12시 15분에 4인석입니다.
+**Gaspard** : 네, Lanterne 사 이름으로 12시에 4인석입니다.
 
 **L'hôtesse** : 확인해 볼게요. 아, 안쪽 통유리창 옆 테이블이네요. 일행분들은 이미 도착하셨어요.
 
@@ -416,7 +416,7 @@
 
 **L'hôtesse** : 일찍 앉겠다고 하셨어요. 외투를 받아 드릴까요?
 
-**Gaspard** : 그러죠, 고마워요. 보관소가 있나요? 엘리즈, 가방은 들고 있을래?
+**Gaspard** : 그러죠, 고마워요. 엘리즈, 가방은 들고 있을래?
 
 **Élise** : 네, 메모가 들어 있어서요. 떼어 놓고 싶지 않아요.
 
@@ -424,7 +424,7 @@
 
 **Élise** : 이 식당은 뭐로 유명한가요? 와 본 적이 없어서요.
 
-**L'hôtesse** : 제철 요리와 28유로 코스로 유명해요. 오늘 점심 오늘의 요리는 생선입니다.
+**L'hôtesse** : 제철 요리와 28유로 코스로 유명해요. 오늘 점심의 오늘의 요리는 생선입니다.
 
 **Gaspard** : 좋네요, 전 생선을 좋아해요. 배경음악이 없으면 더 좋겠고요.
 
@@ -444,7 +444,7 @@
 
 **Gaspard** : 고맙지만 물로 하겠습니다. 협력 상대와 식사할 때는 머리를 맑게 유지하는 편입니다.
 
-**L'annonceur** : 신중한 분이군요. 감탄스럽습니다. 아가씨는요?
+**L'annonceur** : 신중한 분이군요. 감탄스럽습니다. 바렌 씨는요?
 
 **Élise** : 저도 물로요. 요리는 오늘의 생선으로 할게요.
 
@@ -458,7 +458,7 @@
 
 **La directrice marketing** : 우리 모두 코스로 하죠. 설마 사양하진 않을 거잖아요.
 
-**L'annonceur** : 그리고 하우스 레드 한 병 주세요, 테이블용으로. 저한테 책임이 생기는 건 아니니 모두에게 말씀드리죠.
+**L'annonceur** : 그리고 하우스 레드 한 병 주세요, 마음이 동하시는 분들을 위해서요.
 
 **Le serveur** : 알겠습니다. 물과 빵은 바로 가져다 드리겠습니다.
 
@@ -474,7 +474,7 @@
 
 **Élise** : '건설적'이라는 말은 흔히 '비판이 적다'는 뜻으로 쓰이지 않나요?
 
-**L'annonceur** : 통찰력이 대단하시네요! 아가씨는 조심해야겠습니다.
+**L'annonceur** : 통찰력이 대단하시네요! 바렌 씨는 조심해야겠습니다.
 
 **Élise** : 그냥 호기심이 많을 뿐이에요. 직업병이죠.
 
@@ -490,7 +490,7 @@
 
 **La directrice marketing** : 둘 다죠. 한쪽이 없으면 다른 쪽도 없잖아요.
 
-**Le serveur** : 전채입니다. 부인께는 단호박 수프, 선생님께는 연어 타르타르예요.
+**Le serveur** : 전채입니다. 이쪽 여성분께는 단호박 수프, 남성분께는 연어 타르타르예요.
 
 **L'annonceur** : 건강을 위해. 먼저 먹고, 진지한 이야기는 그다음에 하죠.
 
@@ -546,7 +546,7 @@
 
 **Marc-Antoine** : 음... 예를 들면 자극적인 제목을 피한다거나, 형용사를 몇 개 순화하는 거죠.
 
-**Gaspard** : 형용사를 순화하는 건 이미 사실을 바꾸는 겁니다. 그런 건 서명하지 않겠어.
+**Gaspard** : 형용사를 순화하는 건 이미 사실을 바꾸는 거야. 난 그런 건 서명 안 해.
 
 **Marc-Antoine** : 바꾼다는 게 아니라 뉘앙스를 조절한다는 겁니다. 차이가 있잖아요.
 
@@ -574,7 +574,7 @@
 
 **Élise** : 그럼 저도 미리 말씀드리죠. 광고주가 기사 때문에 광고를 빼면 우리는 그 사실을 밝힐 겁니다.
 
-**L'annonceur** : 그건 선전포고가 될 겁니다, 아가씨.
+**L'annonceur** : 그건 선전포고가 될 겁니다, 바렌 씨.
 
 **Gaspard** : 아닙니다, 선생님, 그건 정보입니다. 우리는 누구에게도 선전포고하지 않았습니다.
 

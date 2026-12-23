@@ -16,7 +16,7 @@
 
 ### 장면 1. Une piste inattendue — 뉴스룸, 아침
 
-**Nadia** : Élise, regarde la ligne de la page douze de ton dossier. Un virement européen, quatre millions.
+**Nadia** : Élise, regarde la ligne de la page douze de ton dossier. Un virement européen, plus de quatre millions.
 
 **Élise** : Oui, c'est le fonds qui finance le renouvellement des canalisations de Valmont.
 
@@ -84,7 +84,7 @@
 
 **Mathilde** : Alors on répète, on reformule, on confirme chaque chiffre à voix haute.
 
-**Élise** : Comme quoi, par exemple ? Je n'ai pas l'habitude de reprendre les chiffres de quelqu'un d'autre.
+**Élise** : Quel genre de phrase, par exemple ? Je n'ai pas l'habitude de reprendre les chiffres de quelqu'un d'autre.
 
 **Mathilde** : « Pardon, la ligne est mauvaise, vous avez bien dit quatre millions ? » C'est tout.
 
@@ -100,7 +100,7 @@
 
 ### 장면 4. Le test de ligne — 스튜디오, 오전
 
-**Tom** : Studio B est prêt. Je vous mets le casque à gauche, le micro est à vingt centimètres.
+**Tom** : Studio B est prêt. Je te mets le casque à gauche, le micro est à vingt centimètres.
 
 **Élise** : Merci, Tom. Je peux parler plus bas ? J'ai la voix qui tremble.
 
@@ -158,7 +158,7 @@
 
 **Mathilde** : Donc, à ce stade, on ne dit pas « un fonds détourné ». On dit « selon une source diplomatique ».
 
-**Julien** : Je suis d'accord. Je tente d'obtenir le texte ... avant demain ... pardon, la ligne ... coupe.
+**Julien** : Je suis d'accord. Je tente d'obtenir le texte ... avant demain ... pardon, ça coupe.
 
 **Élise** : Julien, on vous perd ! Pouvez-vous nous rappeler sur le fixe de la rédaction ?
 
@@ -194,11 +194,11 @@
 
 ### 장면 7. Les arguments — 휴게 공간, 점심
 
-**Gaspard** : Alors, la Belgique a mal au crâne ? J'ai entendu dire que la ligne était exécrable.
+**Gaspard** : Alors, la Belgique donne la migraine ? J'ai entendu dire que la ligne était exécrable.
 
 **Mathilde** : Exécrable, mais utile. On tient une piste, pas un fait. Élise a fait du bon travail.
 
-**Gaspard** : Bien. Racontez-moi le débat de fond, que je ne passe pas pour un ignorant devant l'antenne.
+**Gaspard** : Bien. Raconte-moi le débat de fond, pour que je ne passe pas pour un ignorant à l'antenne.
 
 **Mathilde** : D'un côté, on dit que la sécurité du continent exige plus de moyens, et que chaque euro compte.
 
@@ -212,15 +212,15 @@
 
 **Élise** : Je peux préparer une explication simple : l'équivalent de ce que chaque habitant verserait.
 
-**Mathilde** : Très bonne idée, mais attention aux conversions : une approximation mal arrondie vous revient en pleine figure.
+**Mathilde** : Très bonne idée, mais attention aux conversions : une approximation mal arrondie te revient en pleine figure.
 
-**Gaspard** : Tenez-moi au courant. Et surtout, aucun mot dans l'antenne avant le document de Julien.
+**Gaspard** : Tenez-moi au courant. Et surtout, aucun mot à l'antenne avant le document de Julien.
 
 **Élise** : Compris. Je continue de chercher, mais je m'en tiens à la prudence.
 
 ### 장면 8. Visiter un appartement — 파리 18구, 저녁
 
-**L'agent** : Bonsoir, mademoiselle Varenne ? Je suis Paul, de l'agence. Entrez, je vous fais visiter.
+**L'agent** : Bonsoir, madame Varenne ? Je suis Hugo, de l'agence. Entrez, je vous fais visiter.
 
 **Élise** : Bonsoir. Merci de me recevoir si tard, j'ai fini à la radio il y a une demi-heure.
 
@@ -238,7 +238,7 @@
 
 **L'agent** : Il est collectif, la facture est répartie selon les mètres carrés. Pas d'inquiétude.
 
-**Élise** : Y a-t-il du bruit la nuit ? Je regarde les fenêtres : on donne sur la rue ?
+**Élise** : Y a-t-il du bruit la nuit ? Je regarde les fenêtres : elles donnent sur la rue ?
 
 **L'agent** : Oui, mais le double vitrage est récent. Vous pouvez venir un soir de semaine pour vérifier.
 
@@ -302,9 +302,9 @@
 
 **Gaspard** : Parfait. Et Élise, comment avance la recherche de ce futur appartement ?
 
-**Élise** : Comment le savez-vous ? Je n'en ai parlé à personne !
+**Élise** : Comment tu le sais ? Je n'en ai parlé à personne !
 
-**Gaspard** : Vous avez posé votre téléphone sur mon bureau avec l'annonce affichée. Les gens parlent avec leurs écrans.
+**Gaspard** : Tu as posé ton téléphone sur mon bureau avec l'annonce affichée. Les gens parlent avec leurs écrans.
 
 ---
 
@@ -318,11 +318,11 @@
 | 4 | Pouvez-vous répéter la dernière phrase ? | B1 | [되묻기] 마지막 문장을 다시 말해 주시겠어요? | 장면 5 |
 | 5 | Je répète pour être sûr(e). | B1 | [확인] 확실히 하려고 되풀이할게요 | 장면 5 |
 | 6 | Vous confirmez ? | B1 | [확인] 맞습니까? | 장면 5 |
-| 7 | Pouvez-vous me relire la phrase mot pour mot ? | B2 | [확인] 문장을 한 글자씩 다시 읽어 주실 수 있나요? | 장면 10 |
+| 7 | Pouvez-vous me relire la phrase clé, mot pour mot ? | B2 | [확인] 핵심 문장을 한 글자씩 다시 읽어 주실 수 있나요? | 장면 10 |
 | 8 | On vous perd. | B2 | [연결] 연결이 끊깁니다 | 장면 5 |
 | 9 | selon une source diplomatique | B2 | [인용] 외교 소식통에 따르면 | 장면 5 |
 | 10 | à huis clos | B2 | [보도] 비공개로 | 장면 5 |
-| 11 | réaffectation des crédits | C1 | [예산] 예산 용도 변경 | 장면 3 |
+| 11 | réaffectation | C1 | [예산] 용도 재배정 | 장면 3 |
 | 12 | le partage du fardeau | C1 | [외교] 부담 분담 | 장면 7 |
 | 13 | Quel est le loyer, charges comprises ? | A2 | [집] 월세는 관리비 포함 얼마인가요? | 장면 8 |
 | 14 | le dépôt de garantie | B1 | [집] 보증금 | 장면 8 |
@@ -335,7 +335,7 @@
 
 ### 장면 1. Une piste inattendue — 뉴스룸, 아침
 
-**Nadia** : 엘리즈, 네 자료 12쪽의 이 줄 봐. 유럽 쪽 송금, 400만이야.
+**Nadia** : 엘리즈, 네 자료 12쪽의 이 줄 봐. 유럽 쪽 송금, 400만이 넘어.
 
 **Élise** : 네, 발몽의 배관 교체를 지원하는 기금이에요.
 
@@ -403,7 +403,7 @@
 
 **Mathilde** : 그럼 되풀이하고, 바꿔 말하고, 모든 숫자를 소리 내어 확인하는 거예요.
 
-**Élise** : 예를 들면요? 남의 숫자를 다시 짚어 보는 데 익숙지 않아서요.
+**Élise** : 예를 들면 어떤 식으로요? 남의 숫자를 다시 짚어 보는 데 익숙지 않아서요.
 
 **Mathilde** : "죄송해요, 회선이 나빠서요, 400만이라고 하셨나요?" 이게 다예요.
 
@@ -423,7 +423,7 @@
 
 **Élise** : 고마워요, 톰. 더 작게 말해도 될까요? 목소리가 떨려요.
 
-**Tom** : 평소처럼 말해요, 레벨은 내가 맞출게. 아무 말이나 해 봐요.
+**Tom** : 평소처럼 말해요, 레벨은 내가 맞출게요. 아무 말이나 해 봐요.
 
 **Élise** : 하나, 둘, 셋. 대공비의 양말은 말랐을까요?
 
@@ -467,9 +467,9 @@
 
 **Julien** : 금액은 … 4 … 백만 … 20만이에요.
 
-**Élise** : 확실히 하려고 되풀이할게요. 420만 유로. 맞다고 하시겠어요?
+**Élise** : 확실히 하려고 되풀이할게요. 420만 유로. 맞습니까?
 
-**Julien** : 확인합니다. 하지만 주의하세요, 외교 소식통이 저한테 해 준 말이지 ... 문서는 아닙니다.
+**Julien** : 확인합니다. 하지만 주의하세요, 외교 소식통이 저한테 해 준 말이지 … 문서는 아닙니다.
 
 **Élise** : 마지막 문장을 다시 말해 주실 수 있나요? 외교 소식통이라고 하셨고 문서는 아니라고요?
 
@@ -501,29 +501,29 @@
 
 **Élise** : 물론이에요, 기꺼이요. 여기선 결국 다들 말을 놓게 되네요.
 
-**Mathilde** : 그럼 줄리앵의 문서를 기다리고, 사슬의 반대편 끝에도 질문하세요.
+**Mathilde** : 그럼 줄리앵의 문서를 기다리고, 사슬의 반대편 끝에도 질문해요.
 
 **Nadia** : 즉 프랑스 쪽 물 관리 당국, 그 돈을 받았는지 아닌지를요.
 
 **Élise** : 오늘 오후에 맡을게요. 공식 수치와 날짜를 요청하겠어요.
 
-**Mathilde** : 좋아요. 다음에도 회선이 나쁘면 방금처럼 똑같이 하세요.
+**Mathilde** : 좋아요. 다음에도 회선이 나쁘면 방금처럼 똑같이 해요.
 
 **Élise** : 되풀이하고, 바꿔 말하고, 확인하기. 모니터에 붙여 둘게요.
 
 ### 장면 7. Les arguments — 휴게 공간, 점심
 
-**Gaspard** : 그래, 벨기에 때문에 두통이야? 회선이 지독했다던데.
+**Gaspard** : 그래요, 벨기에 때문에 골치 아파요? 회선이 지독했다던데요.
 
 **Mathilde** : 지독했지만 쓸모 있었어요. 사실이 아닌 단서를 잡았죠. 엘리즈가 잘했어요.
 
-**Gaspard** : 좋아요. 방송 앞에서 무식해 보이지 않게 근본적인 논쟁을 얘기해 줘요.
+**Gaspard** : 좋아요. 방송에서 무식해 보이지 않게 근본적인 논쟁을 얘기해 줘요.
 
 **Mathilde** : 한쪽은 대륙의 안보에 더 많은 수단이 필요하고 한 푼 한 푼이 중요하다고 말하죠.
 
 **Élise** : 다른 쪽은 이런 지출이 기본 서비스를 희생해서는 안 된다고 답하고요.
 
-**Gaspard** : 그리고 양쪽 다 일리가 있다는 게 문제지.
+**Gaspard** : 그리고 양쪽 다 일리가 있다는 게 문제죠.
 
 **Mathilde** : 맞아요. 부담 분담의 문제도 있죠. 누가 노력의 얼마만큼을 내느냐요.
 
@@ -539,7 +539,7 @@
 
 ### 장면 8. Visiter un appartement — 파리 18구, 저녁
 
-**L'agent** : 안녕하세요, 바렌 씨? 에이전시의 폴입니다. 들어오세요, 안내해 드릴게요.
+**L'agent** : 안녕하세요, 바렌 씨? 에이전시의 위고입니다. 들어오세요, 안내해 드릴게요.
 
 **Élise** : 안녕하세요. 늦게 받아 주셔서 감사해요, 방송국 일을 삼십 분 전에 끝냈어요.
 
@@ -589,7 +589,7 @@
 
 **La boulangère** : 절대 도로 가져가지 않았을 거예요! 좋은 하루 보내시고 힘내세요.
 
-**Élise** : 부인도요. 어, 전화가 울리네… 줄리앵이야!
+**Élise** : 사장님도요. 어, 전화가 울리네… 줄리앵이야!
 
 **La boulangère** : 어서 받으세요, 다음 손님은 제가 맡을게요.
 
@@ -623,4 +623,4 @@
 
 **Élise** : 어떻게 아세요? 아무한테도 말 안 했는데요!
 
-**Gaspard** : 광고 화면이 켜진 채로 내 책상에 폰을 두셨잖아요. 사람들은 화면으로 말하죠.
+**Gaspard** : 광고 화면이 켜진 채로 내 책상에 폰을 뒀잖아요. 사람들은 화면으로 말하죠.

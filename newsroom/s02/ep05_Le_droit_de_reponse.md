@@ -104,7 +104,7 @@
 
 **Élise** : Merci, Léo. Moi, c'est Élise. Je saurai où frapper.
 
-### 장면 4. Obtenir le rendez-vous — téléphone, lendemain 9 h
+### 장면 4. Obtenir le rendez-vous — téléphone, trois jours plus tard, 9 h
 
 **La standardiste** : Eaux du Delta, bonjour, que puis-je pour vous ?
 
@@ -156,9 +156,9 @@
 
 **Élise** : Je comprends. Alors je demanderai la fréquence par écrit. Pouvons-nous convenir d'un délai de réponse ?
 
-**Roche** : Vous êtes bien précise pour une première question, mademoiselle.
+**Roche** : Vous êtes bien précise pour une première rencontre, mademoiselle.
 
-**Élise** : C'est mon métier, monsieur. Je vous remercie pour cette première réponse.
+**Élise** : C'est mon métier, monsieur. Je vous remercie pour ces premières réponses.
 
 **Roche** : Je vous en prie. Je suppose que vous avez d'autres questions ?
 
@@ -176,7 +176,7 @@
 
 **Roche** : Nous prenons chaque écart très au sérieux et nous agissons immédiatement lorsque c'est nécessaire.
 
-**Élise** : Je vous crois. Mais ma question était : oui ou non, y a-t-il eu un dépassement ?
+**Élise** : Je vous crois. Mais ma question était simple : oui ou non, y a-t-il eu un dépassement ?
 
 **Roche** : Je ne peux pas répondre par oui ou par non à une question aussi complexe.
 
@@ -240,13 +240,13 @@
 
 **Roche** : Ah, voilà qui est rare. Les journalistes ne font pas toujours ça.
 
-**Élise** : Je préfère qu'on se querelle avant plutôt qu'après. Vous aurez ma liste de questions écrites par courriel dans une heure.
+**Élise** : Je préfère qu'on se dispute avant plutôt qu'après. Vous aurez ma liste de questions écrites par courriel dans une heure.
 
 **Roche** : Je vous la renverrai avec nos réponses. Au revoir, mademoiselle Varenne.
 
 **Élise** : Au revoir, monsieur Roche. Merci pour le temps accordé.
 
-**Roche** : Je vous accompagne jusqu'à l'ascenseur. Le hall est un vrai labyrinthe.
+**Roche** : Voici l'ascenseur. Le hall est un vrai labyrinthe, les visiteurs s'y perdent souvent.
 
 **Élise** : Merci. Je vous avoue qu'en arrivant, j'ai failli me tromper de porte.
 
@@ -270,9 +270,9 @@
 
 **Nadia** : Voilà la différence : tu décris ce qui a été dit et pas dit, sans l'interpréter à leur place.
 
-**Gaspard** : Il a demandé à relire tes citations. Tu l'as promis ?
+**Gaspard** : Dernière chose : as-tu promis quelque chose à Roche en échange de ses réponses ?
 
-**Élise** : Oui, c'est ma règle : on relit pour l'exactitude, pas pour modifier le fond. J'ai dit ça très clairement.
+**Élise** : Oui, qu'il pourra relire ses citations. C'est ma règle : on relit pour l'exactitude, pas pour modifier le fond. J'ai dit ça très clairement.
 
 **Gaspard** : Bien. Tu aurais dû me demander avant. Mais l'idée est juste.
 
@@ -437,7 +437,7 @@
 
 **Élise** : 고마워요, 레오. 저는 엘리즈예요. 어디서 두드릴지 알겠네요.
 
-### 장면 4. Obtenir le rendez-vous — téléphone, lendemain 9 h
+### 장면 4. Obtenir le rendez-vous — téléphone, trois jours plus tard, 9 h
 
 **La standardiste** : 오 뒤 델타입니다, 안녕하세요, 무엇을 도와드릴까요?
 
@@ -473,7 +473,7 @@
 
 **Élise** : 알겠습니다. 시료 채취부터 보고서까지 한 번의 검사가 구체적으로 어떻게 진행되는지 설명해 주시겠어요?
 
-**Roche** : 기술적이고 아주 엄격히 관리되는 절차예요, 하지만 세부 사항으로 당신을 헤매게 하고 싶진 않군요.
+**Roche** : 기술적이고 아주 엄격히 관리되는 절차예요, 하지만 세부 사항에 파묻히게 하고 싶진 않군요.
 
 **Élise** : 저는 세부 사항이 좋아요, 청취자에게 정확히 설명하는 데 도움이 되니까요. 어디서 얼마나 자주 채취하나요?
 
@@ -489,9 +489,9 @@
 
 **Élise** : 알겠습니다. 그럼 빈도는 서면으로 요청하겠습니다. 답변 기한을 정할까요?
 
-**Roche** : 첫 질문치고는 꽤 구체적이시군요, 아가씨.
+**Roche** : 첫 만남치고는 꽤 구체적이시군요, 아가씨.
 
-**Élise** : 제 직업이니까요. 첫 번째 답변 감사합니다.
+**Élise** : 제 직업이니까요. 첫 답변들 감사합니다.
 
 **Roche** : 천만에요. 다른 질문들도 있으시겠죠?
 
@@ -509,7 +509,7 @@
 
 **Roche** : 우리는 모든 편차를 매우 심각하게 받아들이고 필요하면 즉시 조치합니다.
 
-**Élise** : 믿습니다. 하지만 제 질문은 넘은 적이 있느냐, 있다면 예 없다면 아니오였어요.
+**Élise** : 믿습니다. 하지만 제 질문은 간단했어요. 기준치를 넘은 적이 있습니까, 없습니까?
 
 **Roche** : 그렇게 복잡한 질문에 예 아니오로 대답할 수는 없습니다.
 
@@ -579,7 +579,7 @@
 
 **Élise** : 안녕히 계세요, 로슈 씨. 시간 내 주셔서 감사합니다.
 
-**Roche** : 엘리베이터까지 같이 가죠. 로비가 정말 미로예요.
+**Roche** : 엘리베이터가 여기예요. 로비가 정말 미로라 방문객들이 자주 길을 잃어요.
 
 **Élise** : 감사합니다. 솔직히 오면서 문을 잘못 찾을 뻔했어요.
 
@@ -603,9 +603,9 @@
 
 **Nadia** : 그게 차이야. 그들 대신 해석하지 않고 말한 것과 말하지 않은 것을 서술하는 거지.
 
-**Gaspard** : 인용문을 다시 읽겠다고 했지. 네가 약속했어?
+**Gaspard** : 마지막으로, 로슈의 답변을 받는 대가로 뭔가 약속했나?
 
-**Élise** : 네, 제 규칙이에요. 정확성을 위해 읽는 거지 내용을 바꾸는 게 아니에요. 아주 분명히 말했어요.
+**Élise** : 네, 인용문을 다시 읽게 해 주겠다고요. 제 규칙이에요. 정확성을 위해 읽는 거지 내용을 바꾸는 게 아니에요. 아주 분명히 말했어요.
 
 **Gaspard** : 좋아. 먼저 나한테 물어봤어야지. 하지만 생각은 옳아.
 

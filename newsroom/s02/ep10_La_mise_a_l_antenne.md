@@ -18,7 +18,7 @@
 
 *(Élise téléphone à Clémence en préparant son café.)*
 
-**Élise** : Allô, Clémence ? Je suis désolée de vous déranger si tôt.
+**Élise** : Allô, Clémence ? Je suis désolée de te déranger si tôt.
 
 **Clémence** : Tu ne déranges pas, je suis déjà debout. Dis-moi ce qui se passe.
 
@@ -64,7 +64,7 @@
 
 **Le serveur** : Pas de problème. Je vous apporte tout ça dans cinq minutes.
 
-**Élise** : Merci. Il fait chaud ici, j'enlève ma veste. Vous voulez que je prenne la vôtre ?
+**Élise** : Merci. Il fait chaud ici, j'enlève ma veste. Tu veux que je prenne la tienne ?
 
 **Clémence** : Garde-la sur ta chaise, ça ira. Alors, cette réunion, raconte.
 
@@ -94,7 +94,7 @@
 
 **Yanis** : Ça ressemble à une recette de cuisine. J'ai le droit de la noter ?
 
-**Gaspard** : Notez-la, mais ne l'appliquez pas mécaniquement. Une recette sans goût, ça ne sert à rien.
+**Gaspard** : Note-la, mais ne l'applique pas mécaniquement. Une recette sans goût, ça ne sert à rien.
 
 **Nadia** : Qui parle en premier ? Je propose qu'on tire au sort.
 
@@ -104,7 +104,7 @@
 
 **Élise** : Ma thèse est la suivante : nous devons diffuser l'enquête maintenant, avec toutes les précautions.
 
-**Gaspard** : Premier argument ? Pas de préambule, allez droit au but.
+**Gaspard** : Premier argument ? Pas de préambule, va droit au but.
 
 **Élise** : Le public a le droit de savoir que l'eau de Valmont est contrôlée de manière incomplète.
 
@@ -116,25 +116,25 @@
 
 **Élise** : Le deuxième ingénieur a confirmé les mêmes valeurs, et deux factures de réparation montrent que l'entreprise connaissait la fuite.
 
-**Nadia** : Seulement connaissait-elle le risque sanitaire ? Ce n'est pas la même chose.
+**Nadia** : Mais connaissait-elle le risque sanitaire ? Ce n'est pas la même chose.
 
-**Élise** : Je vous l'accorde, c'est une limite de nos preuves. Je ne dirai donc pas qu'elle a caché un danger.
+**Élise** : Je te l'accorde, c'est une limite de nos preuves. Je ne dirai donc pas qu'elle a caché un danger.
 
-**Gaspard** : Voilà une concession bien faite. Votre conclusion ?
+**Gaspard** : Voilà une concession bien faite. Ta conclusion ?
 
 **Élise** : Diffuser un reportage qui décrit ce que nous savons, ce que nous ignorons, et ce que l'entreprise répond.
 
 **Yanis** : Ça donne envie de l'écouter, franchement.
 
-**Gaspard** : Merci, Yanis, mais vous aurez votre tour. Nadia, à vous.
+**Gaspard** : Merci, Yanis, mais tu auras ton tour. Nadia, à toi.
 
 ### 장면 5. L'argument contre — 회의실
 
 **Nadia** : Ma thèse est que nous ne sommes pas prêts. Je ne dis pas jamais, je dis pas encore.
 
-**Gaspard** : Votre argument principal ?
+**Gaspard** : Ton argument principal ?
 
-**Nadia** : Nous n'avons pas le droit de réponse de l'entreprise, et notre source a une fragilité reconnue.
+**Nadia** : Nous n'avons pas encore la réponse de l'entreprise, et notre source a une fragilité reconnue.
 
 **Bernard** : Je me permets d'ajouter un point : nous risquons un procès, et nos finances ne l'encaisseraient pas.
 
@@ -146,11 +146,11 @@
 
 **Nadia** : Concession faite : oui, on a envoyé les questions. Mais un silence de trois jours n'est pas un refus.
 
-**Gaspard** : Donc vous demandez quoi, exactement ? Une semaine de plus ?
+**Gaspard** : Donc tu demandes quoi, exactement ? Une semaine de plus ?
 
 **Nadia** : Quarante-huit heures, et une relance formelle. Ensuite on décide à froid.
 
-**Yanis** : Donc vous êtes d'accord sur le fond, mais pas sur le moment ?
+**Yanis** : Donc tu es d'accord sur le fond, mais pas sur le moment ?
 
 **Nadia** : C'est exactement ça. Et le moment, en information, c'est une question de rigueur.
 
@@ -218,7 +218,7 @@
 
 **Josiane** : Si on diffuse, je préfère un format de douze minutes avec un seul fil conducteur.
 
-**Élise** : Lequel, d'après toi ? Je pensais commencer par un témoignage d'habitant.
+**Élise** : Quel fil, d'après toi ? Je pensais commencer par un témoignage d'habitant.
 
 **Josiane** : Excellent. Une voix, un robinet, un verre d'eau : l'auditeur comprend tout de suite.
 
@@ -240,7 +240,7 @@
 
 **Élise** : Merci à vous deux. Je me sens beaucoup moins seule avec ce projet.
 
-### 장면 9. Le vote — 회의실, 오후
+### 장면 9. Le vote — 회의실, 오후 (회의 속개)
 
 **Gaspard** : Nous avons entendu les arguments. Je résume, et vous me dites si je trahis quelqu'un.
 
@@ -309,7 +309,7 @@
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
 | 1 | Ma thèse est la suivante : | B2 | [토론] 제 주장은 이렇습니다 | 장면 4 |
-| 2 | Je vous l'accorde. | B2 | [양보] 인정합니다 | 장면 4 |
+| 2 | Je te l'accorde. | B2 | [양보] 인정할게 | 장면 4 |
 | 3 | Je concède que... | C1 | [양보] ~는 인정합니다 | 장면 6 |
 | 4 | Concession faite : | C1 | [양보] 양보할게요 | 장면 5 |
 | 5 | Je ne dis pas jamais, je dis pas encore. | B2 | [토론] 영원히가 아니라 아직이라는 겁니다 | 장면 5 |
@@ -360,7 +360,7 @@
 
 ### 장면 2. Le café de la rue des Récollets — 카페, 오전 11시 15분
 
-**Le serveur** : 안녕하세요, 부인들. 두 분이세요? 예약하셨나요?
+**Le serveur** : 안녕하세요. 두 분이세요? 예약하셨나요?
 
 **Clémence** : 네, 뒤푸르 이름으로요. 유리창 옆 자리입니다.
 
@@ -380,7 +380,7 @@
 
 **Le serveur** : 문제없어요. 5분 안에 가져다드릴게요.
 
-**Élise** : 감사해요. 여긴 덥네요, 겉옷 벗을게요. 선생님 것도 받아 드릴까요?
+**Élise** : 감사해요. 여긴 덥네요, 겉옷 벗을게요. 클레망스 것도 받아 줄까요?
 
 **Clémence** : 의자에 걸어 둬도 돼. 그래, 그 회의는 어땠는지 말해 봐.
 
@@ -404,13 +404,13 @@
 
 **Gaspard** : 다섯 단계예요. 주장, 근거, 예시, 양보, 결론.
 
-**Nadia** : 양보는 늘 잊는 부분이야. 반론하기 전에 상대 논거를 인정하는 것.
+**Nadia** : 양보는 늘 잊는 부분이에요. 반론하기 전에 상대 논거를 인정하는 거죠.
 
-**Gaspard** : 상대 쪽에서 진실한 것을 인정할 때 신뢰를 얻으니까요.
+**Gaspard** : 상대 말에서 옳은 점을 인정할 때 신뢰를 얻으니까요.
 
 **Yanis** : 요리 레시피 같네요. 적어 둬도 되죠?
 
-**Gaspard** : 적으세요, 하지만 기계적으로 쓰지는 마요. 맛없는 레시피는 쓸모없어요.
+**Gaspard** : 적어 둬요, 하지만 기계적으로 쓰지는 말아요. 맛없는 레시피는 쓸모없어요.
 
 **Nadia** : 누가 먼저 말하죠? 제비뽑기를 제안해요.
 
@@ -432,7 +432,7 @@
 
 **Élise** : 두 번째 엔지니어가 같은 수치를 확인했고, 수리 청구서 두 건은 회사가 누수를 알고 있었음을 보여 줍니다.
 
-**Nadia** : 하지만 위생 위험까지 알았을까? 그건 다른 문제야.
+**Nadia** : 하지만 위생 위험까지 알았을까요? 그건 다른 문제예요.
 
 **Élise** : 인정해요, 그건 우리 증거의 한계예요. 그러니 위험을 숨겼다고는 말하지 않겠어요.
 
@@ -442,7 +442,7 @@
 
 **Yanis** : 솔직히 듣고 싶어지는데요.
 
-**Gaspard** : 고마워요, 야니스, 하지만 차례가 올 겁니다. 나디아, 당신 차례예요.
+**Gaspard** : 고마워요, 야니스, 하지만 네 차례도 와요. 나디아, 나디아 차례예요.
 
 ### 장면 5. L'argument contre — 회의실
 
@@ -450,7 +450,7 @@
 
 **Gaspard** : 주된 근거는요?
 
-**Nadia** : 회사의 반론을 아직 받지 못했고, 취재원에게는 인정된 취약점이 있습니다.
+**Nadia** : 회사의 답변을 아직 받지 못했고, 취재원에게는 인정된 취약점이 있습니다.
 
 **Bernard** : 한 가지 덧붙이죠. 소송 위험이 있는데 우리 재정으로는 감당 못 해요.
 
@@ -472,7 +472,7 @@
 
 **Gaspard** : 48시간 더라면 검토할 만한 타협입니다. 적어 두죠.
 
-**Nadia** : 고마워. 쓸모없는 앞섬보다 쓸모 있는 늦춤이 좋아.
+**Nadia** : 고마워요. 쓸모없는 앞섬보다 쓸모 있는 늦춤이 좋아요.
 
 ### 장면 6. Les voix de la maison — 회의실
 
@@ -512,7 +512,7 @@
 
 **Élise** : 기능 장애를 서술하지만 해를 끼칠 의도가 있었다고는 주장하지 않습니다.
 
-**Cazals** : 올바른 선이에요. 판단하는 형용사는 피하세요. "추문", "태만한", "유죄" 같은 말이요.
+**Cazals** : 올바른 선이에요. 판단하는 형용사는 피하세요. "충격적인", "태만한", "유죄" 같은 말이요.
 
 **Nadia** : 그리고 회사의 답변은 기다려야 하나요?
 
@@ -534,7 +534,7 @@
 
 **Josiane** : 방송한다면 하나의 주제 흐름으로 12분 포맷이 좋겠어요.
 
-**Élise** : 어떤 걸로요? 저는 주민 증언으로 시작하려고 했어요.
+**Élise** : 어떤 흐름으로요? 저는 주민 증언으로 시작하려고 했어요.
 
 **Josiane** : 훌륭해요. 목소리 하나, 수도꼭지 하나, 물 한 잔이면 청취자가 바로 이해해요.
 
@@ -556,11 +556,11 @@
 
 **Élise** : 두 분 고마워요. 이 프로젝트가 훨씬 덜 외롭게 느껴져요.
 
-### 장면 9. Le vote — 회의실, 오후
+### 장면 9. Le vote — 회의실, 오후 (회의 속개)
 
 **Gaspard** : 논거를 들었습니다. 요약할 테니 누군가를 왜곡하면 말해 줘요.
 
-**Nadia** : 해 봐, 듣고 있어. 대신 각 입장에 공정해야 해.
+**Nadia** : 해 봐요, 듣고 있어요. 대신 각 입장에 공정해야 해요.
 
 **Gaspard** : 찬성 측은 공익, 여러 자료의 견고함, 추월당할 위험을 말했죠. 반대 측은 부재한 답변, 취재원의 취약성, 소송 가능성의 비용을 들었어요.
 
@@ -584,7 +584,7 @@
 
 **Gaspard** : 찬성 넷, 반대 없음. 제가 말한 조건과 함께 가결합니다.
 
-**Élise** : 모두 고마워요. 당신에겐 쉽지 않았다는 걸 알아요, 베르나르.
+**Élise** : 모두 고마워요. 사장님께는 쉽지 않았다는 걸 알아요, 베르나르.
 
 **Bernard** : 고마워하지 마요. 내가 후회하지 않게만 해 줘요.
 

@@ -70,7 +70,7 @@
 
 **Nadia** : Exactement. Une question ouverte oblige l'autre à donner un fait, pas un avis.
 
-**Yanis** : Je note : « Comment le savez-vous ? » à la place de « C'est vrai ? ». Je l'afficherai dans la salle.
+**Yanis** : Je note : « Comment le savez-vous ? » à la place de « C'est vrai ? ». Je l'afficherai dans la rédaction.
 
 ### 장면 3. La répartition — 회의실, 10시
 
@@ -92,11 +92,11 @@
 
 **Gaspard** : Vous voulez dire que même nos questions peuvent amplifier le bruit ?
 
-**Clémence** : Oui. Chaque appel que nous passons, nous risquons que l'interlocuteur le répète : « Radio Lanterne enquête sur… »
+**Clémence** : Oui. À chaque appel que nous passons, nous risquons que l'interlocuteur aille répéter : « Radio Lanterne enquête sur… »
 
 **Élise** : Alors je précise toujours que je pose une question de vérification, pas que je confirme une version.
 
-**Gaspard** : Parfait. Ça vous évitera de voir vos propos déformés. Au travail, tous.
+**Gaspard** : Parfait. Ça t'évitera de voir tes propos déformés. Au travail, tous.
 
 **Nadia** : Rendez-vous à treize heures pour un premier point.
 
@@ -212,7 +212,7 @@
 
 **Le serveur** : Je comprends, c'est normal. Voici la nouvelle note : vingt-six euros au lieu de trente-cinq.
 
-**Nadia** : Merci de votre réactivité. Gardez la monnaie, vous avez bien rattrapé le coup.
+**Nadia** : Merci de votre réactivité. Vous avez bien rattrapé le coup.
 
 **Le serveur** : Merci, madame. Bon après-midi à vous deux !
 
@@ -224,7 +224,7 @@
 
 **Marc-Antoine** : J'ai une idée géniale : j'invite le ministre demain et je lui pose la question en direct.
 
-**Josiane** : Il ne viendra pas, et si c'est le cas, il aura préparé trois phrases d'esquive.
+**Josiane** : Il ne viendra pas, et s'il vient quand même, il aura préparé trois phrases d'esquive.
 
 **Marc-Antoine** : Je saurai le coincer. J'ai l'art de la relance, vous le savez !
 
@@ -260,7 +260,7 @@
 
 **Le conseiller** : Vous devrez nous croire sur parole, ou attendre les résultats.
 
-**Élise** : Je préfère attendre les résultats, avec respect. Pourriez-vous au moins me dire si le ministre était à Paris mardi soir ?
+**Élise** : Je préfère attendre les résultats, sans vouloir vous vexer. Pourriez-vous au moins me dire si le ministre était à Paris mardi soir ?
 
 **Le conseiller** : Son agenda public indique un déplacement en province ce soir-là. C'est consultable.
 
@@ -304,7 +304,7 @@
 
 **Élise** : Demain, je poserai les cinq, et peut-être une sixième.
 
-**Gaspard** : Rentrez dormir. L'enquête ne gagnera rien à vos cernes.
+**Gaspard** : Rentre dormir. L'enquête ne gagnera rien à tes cernes.
 
 ---
 
@@ -312,9 +312,9 @@
 
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
-| 1 | une migraine qui ne me lâche pas | B2 | [예약] 가시지 않는 편두통(약국 상담) | 장면 1 |
+| 1 | une migraine qui ne me lâche pas | B2 | [상담] 가시지 않는 편두통(약국 상담) | 장면 1 |
 | 2 | Ça fait neuf euros soixante en tout. | A2 | [주문] 전부 9유로 60센트입니다 | 장면 1 |
-| 3 | ne pas négliger | B2 | [제안] 소홀히 하지 않다 | 장면 1 |
+| 3 | ne pas négliger | B2 | [상담] 소홀히 하지 않다 | 장면 1 |
 | 4 | un recoupement | C1 | [인터뷰] 교차 확인 | 장면 2 |
 | 5 | À qui profite… ? | C1 | [인터뷰] 누구에게 이익이 되는가? | 장면 2 |
 | 6 | Comment le savez-vous ? | B2 | [인터뷰] 어떻게 아십니까? | 장면 2 |
@@ -350,11 +350,11 @@
 
 **La pharmacienne** : 진통제 한 통을 드릴게요, 하지만 하루에 세 알을 넘기지 마세요.
 
-**Élise** : 알겠어요. 내일까지도 안 낫으면요?
+**Élise** : 알겠어요. 내일까지도 안 나으면요?
 
 **La pharmacienne** : 그땐 의사에게 가 보세요. 이틀 넘게 가는 편두통은 방치하면 안 됩니다.
 
-**Élise** : 알겠습니다. 목 사탕도 주실 수 있나요? 어제 말을 많이 했거든요.
+**Élise** : 알겠습니다. 목캔디도 주실 수 있나요? 어제 말을 많이 했거든요.
 
 **La pharmacienne** : 물론이죠. 전부 9유로 60센트예요. 건강보험 카드 있으세요?
 
@@ -390,7 +390,7 @@
 
 **Nadia** : 정확해. 열린 질문은 상대가 의견이 아니라 사실을 내놓게 만들지.
 
-**Yanis** : 적어 둘게요. '정말이에요?' 대신 '어떻게 아십니까?'. 사무실에 붙여 놓을게요.
+**Yanis** : 적어 둘게요. '정말이에요?' 대신 '어떻게 아십니까?'. 뉴스룸에 붙여 놓을게요.
 
 ### 장면 3. La répartition — 회의실, 10시
 
@@ -400,11 +400,11 @@
 
 **Gaspard** : 나는 경영진 쪽 길을 닦아 두지요. 베르나르가 안절부절못할 게 확실하니까.
 
-**Clémence** : 나는 정치권 취재원을 맡을게. 몇몇 옛 동료들이 나한테 신세를 졌거든, 하나가 아닐지도 몰라.
+**Clémence** : 나는 정치권 취재원을 맡을게. 몇몇 옛 동료들이 나한테 신세를 졌거든, 한두 번이 아닐걸.
 
 **Élise** : 하나 여쭤도 될까요? 어디까지 확인해야 말할 자격이 생기는 거죠?
 
-**Gaspard** : 좋은 질문입니다. 독립적인 두 요소가 일치하거나, 원본의 진위가 입증될 때 말할 겁니다.
+**Gaspard** : 좋은 질문이야. 독립적인 두 요소가 일치하거나, 원본의 진위가 입증될 때 말할 거야.
 
 **Nadia** : 그때도 우리가 확인한 것을 정확히 그대로, 그것만 말할 거예요.
 
@@ -412,11 +412,11 @@
 
 **Gaspard** : 우리의 질문조차 소음을 키울 수 있다는 뜻입니까?
 
-**Clémence** : 네. 우리가 전화를 걸 때마다 상대가 '라디오 랑테른이 ~를 조사 중'이라고 퍼뜨릴 위험이 있어요.
+**Clémence** : 그래. 우리가 전화를 걸 때마다 상대가 '라디오 랑테른이 ~를 조사 중'이라고 떠벌릴 위험이 있어.
 
 **Élise** : 그럼 저는 항상 제가 하는 건 확인 질문이지 어떤 버전을 확정하는 게 아니라고 밝힐게요.
 
-**Gaspard** : 좋습니다. 그러면 말이 왜곡되는 일은 피하겠군요. 모두 일합시다.
+**Gaspard** : 좋아. 그러면 네 말이 왜곡되는 일은 피하겠지. 모두 일합시다.
 
 **Nadia** : 열세 시에 첫 점검을 합시다.
 
@@ -532,7 +532,7 @@
 
 **Le serveur** : 이해합니다, 당연한 일이죠. 새 계산서입니다. 35유로 대신 26유로예요.
 
-**Nadia** : 신속하게 처리해 주셔서 감사합니다. 잔돈은 가지세요, 잘 수습해 주셨어요.
+**Nadia** : 신속하게 처리해 주셔서 감사합니다. 잘 수습해 주셨어요.
 
 **Le serveur** : 감사합니다, 부인. 두 분 즐거운 오후 보내세요!
 
@@ -544,7 +544,7 @@
 
 **Marc-Antoine** : 기막힌 아이디어가 있어요. 내일 장관을 초대해서 생방송으로 직접 묻겠습니다.
 
-**Josiane** : 오지 않을 거고, 온다 해도 회피용 문장 세 개를 준비했을 거예요.
+**Josiane** : 오지 않을 거고, 그래도 온다면 회피용 문장 세 개를 준비해 왔을 거예요.
 
 **Marc-Antoine** : 난 그를 몰아붙일 수 있어요. 재질문의 기술이 있다는 건 아시잖아요!
 
@@ -580,7 +580,7 @@
 
 **Le conseiller** : 저희 말을 믿으시거나 결과를 기다리셔야 합니다.
 
-**Élise** : 정중히 말씀드리자면 결과를 기다리겠습니다. 적어도 화요일 저녁에 장관이 파리에 있었는지는 말씀해 주시겠어요?
+**Élise** : 언짢게 하려는 건 아니지만 결과를 기다리겠습니다. 적어도 화요일 저녁에 장관이 파리에 있었는지는 말씀해 주시겠어요?
 
 **Le conseiller** : 공개 일정상 그날 저녁엔 지방 출장입니다. 열람 가능합니다.
 
@@ -624,4 +624,4 @@
 
 **Élise** : 내일은 다섯 개를 다 묻고, 어쩌면 여섯 번째도 물을 거예요.
 
-**Gaspard** : 들어가서 자요. 수사에 다크서클은 도움이 안 됩니다.
+**Gaspard** : 들어가서 자. 조사에 다크서클은 도움이 안 되니까.

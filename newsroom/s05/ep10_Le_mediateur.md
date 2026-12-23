@@ -16,7 +16,7 @@
 
 ### 장면 1. Le café du matin — 카페, 아침 여덟 시
 
-**Le serveur** : Bonjour ! Ce sera comme d'habitude pour monsieur ? Un petit crème et un croissant ?
+**Le serveur** : Bonjour ! Ce sera comme d'habitude pour madame ? Un petit crème et un croissant ?
 
 **Clémence** : Pas aujourd'hui, Roger. Un thé noir bien serré, et une tartine beurre-confiture. Je veux tenir jusqu'à midi.
 
@@ -34,7 +34,7 @@
 
 **Élise** : Concrètement, comment il s'y prend ?
 
-**Clémence** : Il reformule. « Si je comprends bien, vous dites que… ». Quand quelqu'un se voit répété correctement, il baisse sa garde.
+**Clémence** : Il reformule. « Si je comprends bien, vous dites que… ». Quand quelqu'un entend ses propos répétés correctement, il baisse sa garde.
 
 **Élise** : Même quand c'est dit avec un autre mot ?
 
@@ -98,9 +98,9 @@
 
 **Le directeur délégué** : Qu'une enquête mal vérifiée entraîne un procès qui engage les actifs du groupe. Cela s'est déjà vu ailleurs.
 
-**Le médiateur** : Merci. Cela me donne une piste de rapprochement que je vous présenterai avec précaution.
+**Le médiateur** : Merci. Cela me donne une piste de rapprochement que je présenterai avec précaution.
 
-**Le directeur délégué** : Je ne m'engage à rien. Mais je constate qu'on m'a écouté, ce qui est rare.
+**Le directeur délégué** : Je ne m'engage à rien, mais vous pouvez rapporter cette inquiétude à la rédaction. Je constate qu'on m'a écouté, ce qui est rare.
 
 ### 장면 4. L'entretien séparé avec la rédaction — 작은 회의실, 아침 열한 시
 
@@ -120,7 +120,7 @@
 
 **Gaspard** : Je répondrais que c'est une inquiétude légitime, et que nous avons une procédure interne de vérification pour la dissiper.
 
-**Le médiateur** : Pourriez-vous la décrire en trois phrases, que je puisse la lui transmettre ?
+**Le médiateur** : Pourriez-vous la décrire en trois phrases, pour que je puisse la lui transmettre ?
 
 **Nadia** : Toute enquête sensible passe par deux relectures, dont une par moi. Toute accusation s'accompagne d'un droit de réponse. Et le juriste de la station donne son avis avant diffusion.
 
@@ -148,7 +148,7 @@
 
 **Le directeur délégué** : Il m'est difficile de l'admettre, mais le principe d'une procédure de vérification solide est raisonnable. Je l'avais sous-estimé.
 
-**Gaspard** : Et moi, je reconnais qu'un groupe qui investit ait besoin de savoir qu'il ne sera pas engagé par une décision hasardeuse.
+**Gaspard** : Et moi, je reconnais qu'un groupe qui investit a besoin de savoir qu'il ne sera pas engagé par une décision hasardeuse.
 
 **Le médiateur** : Voilà. Vous venez de dire, chacun, ce que l'autre attendait depuis trois semaines.
 
@@ -180,7 +180,7 @@
 
 **Tom** : Je note, c'est une belle formule pour mon prochain mixage : « Le prix de la solidité ».
 
-**Josiane** : Notez-la bien, mais ne la répétez pas devant le directeur : il pourrait vous la réclamer en droits d'auteur.
+**Josiane** : Note-la bien, mais ne la répète pas devant le directeur : il pourrait te la réclamer en droits d'auteur.
 
 **Yanis** : Il serait capable de la facturer à la station.
 
@@ -204,17 +204,17 @@
 
 **La serveuse** : Entendu. Je vous apporte tout ça dans quelques minutes.
 
-**Élise** : Josiane, je peux vous poser une question personnelle ? Vous avez l'air sereine ces jours-ci.
+**Élise** : Josiane, je peux te poser une question personnelle ? Tu as l'air sereine ces jours-ci.
 
 **Josiane** : Sereine, non. Lucide, peut-être. J'ai accepté qu'il y ait des choses que je ne contrôle pas.
 
-**Élise** : Vous n'avez pas peur pour votre poste ?
+**Élise** : Tu n'as pas peur pour ton poste ?
 
 **Josiane** : Si, bien sûr. Mais la peur dite à voix haute devient plus petite. C'est une leçon que m'a donnée cette médiation.
 
-**Élise** : Alors je vous le dis aussi : j'ai peur de ne pas être à la hauteur, quand on me demandera de parler à l'antenne.
+**Élise** : Alors je te le dis aussi : j'ai peur de ne pas être à la hauteur, quand on me demandera de parler à l'antenne.
 
-**Josiane** : Merci de me le dire. Et vous savez quoi ? Quand vous avez parlé de la grève, vous n'aviez pas l'air d'avoir peur du tout.
+**Josiane** : Merci de me le dire. Et tu sais quoi ? Quand tu as parlé de la grève, tu n'avais pas l'air d'avoir peur du tout.
 
 **Élise** : J'avais peur, mais j'avais des arguments. Les arguments, ça donne une contenance.
 
@@ -236,7 +236,7 @@
 
 **Le médiateur** : Que diriez-vous d'ajouter : « sans qu'aucune instruction ne puisse être donnée sur le contenu des programmes » ?
 
-**Nadia** : Cela nous convient parfaitement, à condition que « instruction » soit défini comme toute demande écrite ou orale.
+**Nadia** : Cela nous convient parfaitement, à condition que le mot « instruction » soit défini comme toute demande écrite ou orale.
 
 **Le directeur délégué** : Écrite ou orale, d'accord. Mais précisons que les échanges d'information ne sont pas des instructions.
 
@@ -292,7 +292,7 @@
 
 **Nadia** : Tu n'es pas obligé de me la dire ce soir. Mais je serai là quand tu voudras.
 
-**Gaspard** : Merci. Demain, les réponses, après-demain, les signatures. Et ensuite, nous verrons.
+**Gaspard** : Merci. Demain, les réponses, après-demain, les signatures. Et ensuite, on verra.
 
 **Nadia** : Entendu. Rentre te reposer. Même les chefs ont le droit de dormir.
 
@@ -347,7 +347,7 @@
 
 **Élise** : 구체적으로 어떻게 하는데요?
 
-**Clémence** : 재진술을 해. "제가 이해한 바로는, 이렇게 말씀하시는 거죠…" 자기 말이 제대로 되풀이되는 걸 보면 방어가 풀리거든.
+**Clémence** : 재진술을 해. "제가 이해한 바로는, 이렇게 말씀하시는 거죠…" 자기 말이 제대로 되풀이되는 걸 들으면 방어가 풀리거든.
 
 **Élise** : 다른 단어로 말해도요?
 
@@ -413,7 +413,7 @@
 
 **Le médiateur** : 감사합니다. 접점을 찾을 실마리가 되겠어요. 신중하게 제시해 보겠습니다.
 
-**Le directeur délégué** : 아무것도 약속하지 않습니다. 하지만 경청받았다는 사실은 인정합니다, 드문 일이니까요.
+**Le directeur délégué** : 아무것도 약속하지 않습니다. 다만 이 우려는 편집국에 전하셔도 좋습니다. 경청받았다는 건 인정합니다, 드문 일이니까요.
 
 ### 장면 4. L'entretien séparé avec la rédaction — 작은 회의실, 아침 열한 시
 
@@ -449,11 +449,11 @@
 
 **Gaspard** : 말씀하세요, 무슨 말씀을 하실지 미리 짐작하지 않겠습니다.
 
-**Le médiateur** : 그룹 측은 상시 거부권에 마비되고 싶지 않다는 바람과 자산이 걸린 소송에 대한 두려움이 있습니다.
+**Le médiateur** : 그룹 측은 상시 거부권에 마비되고 싶지 않다는 바람, 그리고 자산이 걸린 소송에 대한 두려움입니다.
 
 **Le directeur délégué** : 충실한 요약입니다. 저라도 더 잘 말하진 못했을 겁니다.
 
-**Le médiateur** : 편집국 측은 아무도 자신을 대신해 무엇을 말할지 정하지 못해야 한다는 요구와 자기 검열에 대한 우려입니다.
+**Le médiateur** : 편집국 측은 아무도 자신을 대신해 무엇을 말할지 정하지 못해야 한다는 요구, 그리고 자기 검열에 대한 우려입니다.
 
 **Nadia** : 네, 그리고 "자기 검열"이라는 단어를 채택해 주셔서 좋아요. 핵심이니까요.
 
@@ -605,7 +605,7 @@
 
 **Nadia** : 오늘 밤 말할 필요는 없어. 하지만 원할 때 곁에 있을게.
 
-**Gaspard** : 고마워. 내일은 답변, 모레는 서명. 그다음에는 두고 봅시다.
+**Gaspard** : 고마워. 내일은 답변, 모레는 서명. 그다음에는 두고 보자.
 
 **Nadia** : 알겠어. 들어가서 쉬어. 편집장도 잘 권리가 있어.
 

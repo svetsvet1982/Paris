@@ -32,7 +32,7 @@
 
 **Le vendeur** : Deux ans de garantie, et la coque est en option, à quinze euros.
 
-**Élise** : Tu devrais la prendre, avec ta réputation, elle sera rentabilisée dès demain.
+**Élise** : Prends la coque, avec ta réputation de maladroit, elle sera rentabilisée dès demain.
 
 **Yanis** : Très drôle. Vous pouvez me transférer mes anciennes données, si l'ancien écran s'allume encore ?
 
@@ -106,7 +106,7 @@
 
 **Yanis** : Je vais réécrire mon compte rendu. Je crois que j'avais tout mélangé.
 
-**Nadia** : Ça m'étonnerait de toi, mais montre-moi ça dans une heure.
+**Nadia** : Ça m'étonnerait de ta part, mais montre-moi ça dans une heure.
 
 ### 장면 4. Le premier jet de Yanis — 뉴스룸, 12시
 
@@ -134,7 +134,7 @@
 
 **Yanis** : « Pourrait traduire », avec un conditionnel. J'adore le conditionnel.
 
-**Nadia** : C'est ton meilleur ami en journalisme. Aucun juge n'attaque une phrase qui ne dit que ce qu'elle sait.
+**Nadia** : C'est ton meilleur ami en journalisme. Aucun avocat adverse ne peut attaquer une phrase qui ne dit que ce qu'elle sait.
 
 **Yanis** : Et pour « inconnu » ?
 
@@ -146,7 +146,7 @@
 
 **Élise** : Bonjour, Élise Varenne, Radio Lanterne. Je voudrais des informations sur un compte supprimé ce matin à cinq heures quarante.
 
-**La chargée de communication** : Nous ne communiquons jamais d'informations sur les comptes, sauf demande officielle de la justice.
+**La chargée de communication** : Nous ne communiquons jamais d'informations sur les comptes, sauf réquisition officielle de la justice.
 
 **Élise** : Je comprends. Pouvez-vous au moins confirmer que ce compte existait et qu'il a été supprimé ?
 
@@ -302,7 +302,7 @@
 
 **Élise** : Et le troisième bloc : l'auteur reste inconnu, et nous ignorons si l'enregistrement est faux ou authentique.
 
-**Gaspard** : En résumé ?
+**Gaspard** : Une conclusion en une phrase, Élise ? Celle que tu donnerais à un auditeur pressé.
 
 **Élise** : En résumé : on a un mode de diffusion suspect, pas un auteur, et pas une preuve sur le contenu.
 
@@ -312,7 +312,7 @@
 
 **Clémence** : Et on garde le plus important pour la fin du papier : les auditeurs doivent savoir qu'ils ne doivent pas relayer ce qu'ils ne peuvent pas vérifier.
 
-**Gaspard** : Bien. Elle écrira, Élise, vous relirez. Bravo, tous les trois, vous avez travaillé comme on rêve de le faire.
+**Gaspard** : Bien. Clémence écrira, Élise relira. Bravo à vous trois : vous avez travaillé comme on rêve de le faire.
 
 *((Yanis, pensif) Sur son écran neuf, une seule ligne reste vide dans son tableau, la ligne « Qui ? ».)*
 
@@ -327,7 +327,7 @@
 | 1 | Quel est votre budget ? | A2 | [주문] 예산이 얼마세요? | 장면 1 |
 | 2 | en trois fois sans frais | B1 | [주문] 무이자 3개월 할부 | 장면 1 |
 | 3 | Il est garanti combien de temps ? | B1 | [주문] 보증 기간이 얼마나 되나요? | 장면 1 |
-| 4 | remonter la chaîne de partage | C1 | [인터뷰] 공유 사슬을 거슬러 올라가다 | 장면 2 |
+| 4 | remonter de maillon en maillon | C1 | [인터뷰] 고리에서 고리로 거슬러 올라가다 | 장면 2 |
 | 5 | brouiller la piste | C1 | [반박] 흔적을 흐리다 | 장면 2 |
 | 6 | des caractéristiques typiques de | C1 | [정정] ~의 전형적 특징 | 장면 2 |
 | 7 | Ce qui est établi / supposé / reste à trouver | C1 | [제안] 확인된 것 / 추정 / 찾아야 할 것 | 장면 3 |
@@ -364,7 +364,7 @@
 
 **Le vendeur** : 보증은 2년이고, 케이스는 선택 사항으로 15유로입니다.
 
-**Élise** : 그건 사. 네 평판이면 내일이면 본전 뽑을걸.
+**Élise** : 케이스는 사. 네 덤벙대는 평판이면 내일이면 본전 뽑을걸.
 
 **Yanis** : 웃기네. 예전 화면이 아직 켜지면 이전 데이터를 옮겨 주실 수 있나요?
 
@@ -466,7 +466,7 @@
 
 **Yanis** : '시사할 수 있다', 조건법이네요. 조건법 좋아요.
 
-**Nadia** : 저널리즘에서 네 가장 좋은 친구지. 아는 만큼만 말하는 문장은 어떤 판사도 공격하지 못해.
+**Nadia** : 저널리즘에서 네 가장 좋은 친구지. 아는 만큼만 말하는 문장은 어떤 상대 변호사도 공격하지 못해.
 
 **Yanis** : 그럼 '미지'는요?
 
@@ -520,7 +520,7 @@
 
 **Clémence** : 그래, 신중하게. '~하도록 만들어졌다'보다는 '~하도록 만들어진 것으로 보인다'를 써.
 
-**Élise** : 재미있네요, 선생님과 나디아가 똑같은 작은 단어들을 강조하시니.
+**Élise** : 재미있네요, 클레망스랑 나디아가 똑같은 작은 단어들을 강조하니까요.
 
 **Clémence** : 작은 단어들이 법정에서 우리를 지켜 주니까.
 
@@ -550,7 +550,7 @@
 
 **Josiane** : 청취자들이 정말 좋아하는 건 범인을 지어내지 않는 거예요. 메시지를 보면 알아요.
 
-**Marc-Antoine** : 그럼 뻣뻣하지 않고 따뜻하게 말합시다. 약간의 우아함은 허락해 줘요.
+**Marc-Antoine** : 그럼 뻣뻣하지 않고 따뜻하게 말합시다. 약간의 우아함은 허락해 주세요.
 
 **Josiane** : 따뜻함은 좋아요, 하지만 쉼표 하나라도 더하면 안 돼요.
 
@@ -568,7 +568,7 @@
 
 **Élise** : 같은 오타라고? 어떤 건데?
 
-**Yanis** : '원래 들리는 걸 잘 들어 보세요' 문장에서 'ce' 대신 'se'를 써. 아홉 번 똑같이.
+**Yanis** : 'écoutez bien se qui se dit(말해지는 걸 잘 들어 보세요)'라고 쓰는데 'ce' 대신 'se'를 써. 아홉 번 똑같이.
 
 **Élise** : 공통 견본을 복사했다는 얘기네. 이건 '확인됨'으로 쓸 수 있어.
 
@@ -576,7 +576,7 @@
 
 **Élise** : 잘 봤어. 조잡한 흔적일지 가짜 단서일지는 달라. 캡처를 보관해 둬.
 
-**Yanis** : 더 좋은 게 있어. 이 계정 중 셋은 매시간 정각에 분 단위로 게시해.
+**Yanis** : 더 좋은 게 있어. 이 계정 중 셋은 매시간 1분 오차도 없이 같은 시각에 게시해.
 
 **Élise** : 자동 프로그램이란 거네. '유력'에 넣고 신뢰 수준도 적어.
 
@@ -634,17 +634,17 @@
 
 **Élise** : 세 번째 블록은요. 작성자는 미지이고, 우리는 녹음이 가짜인지 진짜인지도 모릅니다.
 
-**Gaspard** : 요약하자면요?
+**Gaspard** : 한 문장짜리 결론은, 엘리즈? 바쁜 청취자에게 들려줄 만한 걸로.
 
 **Élise** : 요약하자면, 수상한 유포 방식은 있지만 작성자도, 내용에 대한 증거도 없습니다.
 
-**Gaspard** : 깔끔한 보고서네요. 내일 쓸 기사로 뽑을 수 있겠습니까?
+**Gaspard** : 깔끔한 보고서네요. 내일 쓸 기사로 뽑을 수 있을까요?
 
-**Nadia** : 네, 규칙을 하나 두고요. 유포 방식은 묘사하되 누구도 지목하지 않는다.
+**Nadia** : 네, 규칙을 하나 두고요. 유포 방식은 묘사하되 누구도 지목하지 않는 거예요.
 
 **Clémence** : 그리고 기사 끝에 가장 중요한 걸 남겨 두자. 청취자들이 확인할 수 없는 건 퍼 나르지 말아야 한다는 것.
 
-**Gaspard** : 좋아요. 클레망스가 쓰고, 엘리즈가 교정하십시오. 세 사람 모두 훌륭했습니다, 우리가 꿈꾸는 방식으로 일했어요.
+**Gaspard** : 좋아요. 클레망스가 쓰고 엘리즈가 교정하고요. 세 사람 모두 훌륭했습니다, 우리가 꿈꾸는 방식으로 일했어요.
 
 *((야니스, 생각에 잠겨) 새 화면 속 표에서 한 줄만 비어 있다. '누구?'라는 줄이다.)*
 

@@ -76,7 +76,7 @@
 
 **Nadia** : Élise Varenne ? Nadia Benali, je m'occupe de l'édition et des vérifications. Enchantée.
 
-**Élise** : Enchantée, madame. Excusez-moi, je suis un peu en retard sur mon propre horaire.
+**Élise** : Enchantée, madame. Excusez-moi, j'ai eu du mal à trouver le bon étage.
 
 **Nadia** : Pas de « madame » ici, s'il te plaît. À la rédaction, on se tutoie, sauf avec le patron.
 
@@ -300,9 +300,9 @@
 
 **Clémence** : Pour le reste, venez me voir quand vous voulez. Et vous pouvez me dire « tu », je préfère.
 
-**Élise** : Alors, merci, Clémence. À demain. Et toi, tu me dis « tu » aussi, évidemment.
+**Élise** : Alors, merci, Clémence. À demain. Et toi aussi, tu peux me tutoyer, évidemment.
 
-**Clémence** : Déjà fait, ma belle. Rentre bien, et prends un vrai repas ce soir.
+**Clémence** : Avec plaisir, ma belle. Rentre bien, et prends un vrai repas ce soir.
 
 *((Élise, souriante) Un nom, une phrase, un goût, et un « tu » de plus. Pas mal pour un premier jour.)*
 
@@ -396,7 +396,7 @@
 
 **Nadia** : 엘리즈 바렌 씨? 편집과 사실 확인을 맡은 나디아 베날리예요. 반가워요.
 
-**Élise** : 반갑습니다. 죄송해요, 제 스스로 정한 시간보다 조금 늦었네요.
+**Élise** : 반갑습니다. 죄송해요, 층을 찾느라 조금 헤맸어요.
 
 **Nadia** : 여기선 '마담'은 빼 줘. 편집국에서는 사장님 빼고 다 말을 놓아.
 
@@ -550,7 +550,7 @@
 
 **Élise** : 죄송합니다, 들로름 씨, 엘리즈예요. 엘리즈 바렌입니다.
 
-**Gaspard** : 엘리즈, 물론이죠. 용서해요, 내 이름 기억력이 금붕어 수준이라서.
+**Gaspard** : 엘리즈, 물론이죠. 미안해요, 내 이름 기억력이 금붕어 수준이라서.
 
 **Marc-Antoine** : 나도 엘로디로 알아들었어요. 환영해요, 엘리자!
 
@@ -620,8 +620,8 @@
 
 **Clémence** : 나머지는 언제든 찾아와요. 그리고 말 놓아도 돼요, 그게 더 좋으니까.
 
-**Élise** : 그럼 고마워요, 클레망스. 내일 봬요. 그리고 당신도 당연히 저한테 말 놓으세요.
+**Élise** : 그럼 고마워요, 클레망스. 내일 봬요. 클레망스도 당연히 저한테 말 놓으세요.
 
-**Clémence** : 이미 놓았지, 아가씨. 조심히 들어가고 오늘 저녁은 제대로 챙겨 먹어.
+**Clémence** : 그러지, 아가씨. 조심히 들어가고 오늘 저녁은 제대로 챙겨 먹어.
 
 *((미소 짓는 엘리즈) 이름, 한 문장, 취향, 그리고 말 놓는 사람이 하나 더. 첫날치고 나쁘지 않아.)*

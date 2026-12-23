@@ -84,7 +84,7 @@
 
 **Élise** : Et à votre avis, d'où vient le problème ?
 
-**La retraitée** : Au manque de personnel, surtout. Les infirmières courent partout et on ne les remplace pas.
+**La retraitée** : Du manque de personnel, surtout. Les infirmières courent partout et on ne les remplace pas.
 
 **Élise** : Vous accepteriez de répéter cela au micro, pour l'antenne ?
 
@@ -140,7 +140,7 @@
 
 **Élise** : Épuisée, c'est-à-dire ? Vous avez vu des signes précis ?
 
-**Le père** : La sage-femme est restée dix-huit heures de garde. Elle n'avait pas pu s'asseoir une seule fois.
+**Le père** : La sage-femme a fait dix-huit heures de garde. Elle n'a pas pu s'asseoir une seule fois.
 
 **Élise** : Et si on fermait la maternité, qu'est-ce que cela changerait pour vous ?
 
@@ -224,13 +224,13 @@
 
 **Nadia** : Vas-y. Mais je te préviens, j'ai l'oreille collée au téléphone et un doigt sur le clavier.
 
-**Élise** : Un homme m'a affirmé, sans chiffres, que les patients étrangers saturent l'hôpital. Existe-t-il des données publiques ?
+**Élise** : Un homme m'a affirmé, sans chiffres, que les patients étrangers saturent l'hôpital. Il y a des données publiques là-dessus ?
 
 **Nadia** : L'hôpital publie des statistiques de passage aux urgences par tranche d'âge et par motif. Pas par nationalité.
 
 **Élise** : Donc l'affirmation ne peut pas être vérifiée avec ces données ?
 
-**Nadia** : Exactement. On ne peut ni la confirmer ni la prouver. En revanche, je peux te donner l'explication la plus documentée : les effectifs.
+**Nadia** : Exactement. On ne peut ni la confirmer ni l'infirmer. En revanche, je peux te donner l'explication la plus documentée : les effectifs.
 
 **Élise** : Le chiffre de douze pour cent de lits en moins, c'est toujours valable ?
 
@@ -260,7 +260,7 @@
 
 **Marc-Antoine** : Mais si on ne l'entend pas, ses partisans diront qu'on le censure.
 
-**Nadia** : Dans ce cas, on peut résumer : « Un habitant impute la saturation aux étrangers, sans avoir de chiffres à l'appui. » Puis on donne les chiffres vérifiés.
+**Nadia** : Dans ce cas, on peut résumer : « Un habitant impute la saturation aux étrangers, sans chiffres à l'appui. » Puis on donne les chiffres vérifiés.
 
 **Élise** : Je peux dire qu'il s'est référé à un candidat, M. Marcellin, mais qu'il n'a pas entendu ses chiffres lui-même ?
 
@@ -321,9 +321,9 @@
 | 9 | Si ce que … n'était pas exact | C1 | [질문] ~가 정확하지 않다면 | 장면 6 |
 | 10 | je cherche à comprendre | B2 | [질문] 이해하려는 거예요 | 장면 6 |
 | 11 | Je ne vous interroge pas | B2 | [반박] 추궁하는 게 아니에요 | 장면 6 |
-| 12 | chiffres à l'appui | B2 | [검증] 뒷받침하는 수치 없이 | 장면 9 |
+| 12 | sans chiffres à l'appui | B2 | [검증] 뒷받침할 수치 없이 | 장면 9 |
 | 13 | selon le rapport de | B1 | [출처] ~ 보고서에 따르면 | 장면 8 |
-| 14 | On ne peut ni la confirmer ni la prouver | C1 | [검증] 확인도 입증도 할 수 없다 | 장면 8 |
+| 14 | On ne peut ni la confirmer ni l'infirmer | C1 | [검증] 확인도 반증도 할 수 없다 | 장면 8 |
 | 15 | On ne réagit pas à chaud | B2 | [판단] 즉각 대응하지 않는다 | 장면 9 |
 | 16 | Nous n'avons pas pu vérifier | B2 | [정정] 확인하지 못했습니다 | 장면 9 |
 | 17 | Précis, oui | B2 | [판단] 정확한 것이다 | 장면 10 |
@@ -538,27 +538,27 @@
 
 ### 장면 8. La vérification — 전화, 정오
 
-**Élise** : 나디아, 엘리즈야. 아직 시장이야. 확인 부탁할 게 있는데 2분 있어?
+**Élise** : 나디아, 엘리즈예요. 아직 시장이에요. 확인 부탁드릴 게 있는데 2분 있으세요?
 
 **Nadia** : 말해 봐. 근데 귀는 전화기에, 손가락은 키보드에 있는 상태야.
 
-**Élise** : 한 남자가 수치도 없이 외국인 환자들 때문에 병원이 넘친다고 주장했어. 공개된 데이터가 있어?
+**Élise** : 한 남자가 수치도 없이 외국인 환자들 때문에 병원이 넘친다고 주장했어요. 공개된 데이터가 있나요?
 
 **Nadia** : 병원은 응급실 방문을 연령대와 사유별로 공개해. 국적별로는 아니고.
 
-**Élise** : 그럼 그 주장은 이 데이터로는 검증할 수 없다는 거야?
+**Élise** : 그럼 그 주장은 이 데이터로는 검증할 수 없다는 거네요?
 
-**Nadia** : 맞아. 확인도 입증도 불가능해. 대신 가장 잘 문서화된 설명을 줄 수 있는데, 인력 문제야.
+**Nadia** : 맞아. 확인도 반박도 불가능해. 대신 가장 잘 문서화된 설명을 줄 수 있는데, 인력 문제야.
 
-**Élise** : 병상 12퍼센트 감소 수치는 여전히 유효해?
+**Élise** : 병상 12퍼센트 감소 수치는 여전히 유효한가요?
 
 **Nadia** : 응, 그리고 보고서에 따르면 1년간 충원되지 않은 간호사 자리가 아홉 개야.
 
-**Élise** : 1년간 충원 안 된 자리가 아홉 개. 보고서를 출처로 인용해도 돼?
+**Élise** : 1년간 충원 안 된 자리가 아홉 개네요. 보고서를 출처로 인용해도 되나요?
 
 **Nadia** : 응, 쪽수와 발행 월을 붙여서. "지역 보건청 보고서에 따르면"이라고 말해.
 
-**Élise** : 좋아, 오후에 초안 보내서 검토받을게.
+**Élise** : 좋아요, 오후에 초안 보내서 검토받을게요.
 
 **Nadia** : 그리고 녹음 파일을 사무실로 가져와, 톰이 분류할 수 있게. 이따 봐.
 

@@ -56,7 +56,7 @@
 
 **Le serveur** : Un serré, un tilleul, une eau plate. Avec des petits gâteaux, peut-être ?
 
-**Élise** : Non merci, juste les boissons. Et la monnaie sera pour tout à l'heure.
+**Élise** : Non merci, juste les boissons. Nous réglerons tout à l'heure.
 
 **Le serveur** : Bien sûr, prenez votre temps. Je vous apporte ça tout de suite.
 
@@ -64,9 +64,9 @@
 
 **Élise** : Je comprends, et je ne vous demanderai rien aujourd'hui. Je veux d'abord vous écouter.
 
-**Castan** : Vous êtes différente de ce que j'imaginais, plus jeune, plus discrète.
+**Castan** : Vous avez maigri depuis notre dernière rencontre. Cette affaire vous pèse aussi.
 
-**Élise** : Vous aussi, vous êtes plus calme que dans mes souvenirs, malgré tout.
+**Élise** : Peut-être. Mais vous, malgré tout, vous paraissez plus calme que cet été.
 
 **Castan** : C'est une façade. Je dors à peine, et ma femme ne me reconnaît plus.
 
@@ -134,7 +134,7 @@
 
 **Clémence** : Passe à la pharmacie en sortant, elle ferme à vingt et une heures.
 
-### 장면 5. À la pharmacie — pharmacie de garde, 20 h 40
+### 장면 5. À la pharmacie — pharmacie du quartier, 20 h 40
 
 **Le pharmacien** : Bonsoir, mademoiselle. Que puis-je faire pour vous ?
 
@@ -156,7 +156,7 @@
 
 **Élise** : Je vous règle par carte. Merci pour vos conseils, c'est gentil.
 
-**Le pharmacien** : De rien. Gardez l'ordonnance au cas où. Bonne soirée.
+**Le pharmacien** : De rien. Gardez le ticket au cas où. Bonne soirée.
 
 ### 장면 6. Chez maître Cazals — cabinet, jeudi 10 h
 
@@ -166,13 +166,13 @@
 
 **Cazals** : C'est exactement ce que je souhaitais. Rien ne sera décidé aujourd'hui.
 
-**Élise** : Maître Cazals peut t'expliquer ce que représente une audition devant le tribunal.
+**Élise** : Maître Cazals peut vous expliquer ce que représente une audition devant le tribunal.
 
-**Castan** : Vous me dites « tu », mademoiselle ? Il y a trois jours, c'était « vous ».
+**Castan** : Vous resterez là pendant qu'il m'explique, mademoiselle ? Je me sentirais moins seul.
 
-**Élise** : Pardon, c'est la fatigue. Je reviens au « vous », bien sûr.
+**Élise** : Je ne bouge pas de cette chaise, je vous le promets.
 
-**Cazals** : Je vous explique : le président vous demandera de prêter serment, puis de raconter les faits.
+**Cazals** : Je vous explique : la présidente vous demandera de prêter serment, puis de raconter les faits.
 
 **Castan** : Et l'avocat de l'autre camp, il me posera des questions très dures, j'imagine.
 
@@ -240,7 +240,7 @@
 
 ### 장면 9. Le plan de soutien — salle de réunion, lundi 9 h
 
-**Gaspard** : Élise, résumez-nous le week-end. Castan a-t-il rappelé ?
+**Gaspard** : Élise, résume-nous le week-end. Castan a-t-il rappelé ?
 
 **Élise** : Oui, dimanche soir, très tard. Il a reçu un avertissement de son ancien employeur.
 
@@ -248,7 +248,7 @@
 
 **Élise** : Il me l'enverra une fois qu'il aura décidé. Je ne veux pas le brusquer.
 
-**Gaspard** : Très bien. Nadia, pouvez-vous préparer une liste de gestes concrets pour le protéger ?
+**Gaspard** : Très bien. Nadia, peux-tu préparer une liste de gestes concrets pour le protéger ?
 
 **Nadia** : Oui : un numéro dédié, un point de rendez-vous neutre et un contact juridique permanent.
 
@@ -260,7 +260,7 @@
 
 **Élise** : Merci. J'ai peur qu'il se sente traité comme un objet de procédure.
 
-**Gaspard** : Alors rappelez-lui à chaque étape qu'il reste maître de sa décision.
+**Gaspard** : Alors rappelons-lui à chaque étape qu'il reste maître de sa décision.
 
 **Nadia** : Et ne lui fixons aucune échéance trop serrée, c'est contre-productif.
 
@@ -276,11 +276,11 @@
 
 **Castan** : Un : que mon adresse ne figure pas dans les documents publics.
 
-**Élise** : C'est possible, l'avocat le demandera au tribunal. Deux ?
+**Élise** : C'est possible, l'avocat le demandera au tribunal. Et pour vos déclarations ?
 
 **Castan** : Deux : que je puisse relire mes déclarations avant qu'elles soient lues devant la salle.
 
-**Élise** : Raisonnable. Trois ?
+**Élise** : Raisonnable. Et du côté de la presse, y a-t-il une réserve ?
 
 **Castan** : Trois : que personne ne me mette en scène. Ni photo, ni film, ni titre accrocheur.
 
@@ -314,8 +314,8 @@
 | 8 | aucune contrepartie financière | C1 | [협상] 금전적 대가는 없다 | 장면 7 |
 | 9 | à certaines conditions | B2 | [협상] 몇 가지 조건하에 | 장면 10 |
 | 10 | ne m'en veuillez pas | B2 | [사과] 원망하지 마세요 | 장면 10 |
-| 11 | Que puis-je faire pour vous ? | A2 | [주문] 무엇을 도와드릴까요? | 장면 5 |
-| 12 | Avez-vous des allergies ? | B1 | [예약] 알레르기가 있습니까? | 장면 5 |
+| 11 | Que puis-je faire pour vous ? | A2 | [문의] 무엇을 도와드릴까요? | 장면 5 |
+| 12 | Avez-vous des allergies ? | B1 | [문의] 알레르기가 있습니까? | 장면 5 |
 | 13 | Je vous règle par carte | B1 | [주문] 카드로 계산할게요 | 장면 5 |
 | 14 | Prenez votre temps | B1 | [제안] 천천히 하세요 | 장면 7 |
 | 15 | à l'écart des autres | B2 | [주문] 다른 사람들과 떨어져서 | 장면 2 |
@@ -360,7 +360,7 @@
 
 **Le serveur** : 문제없습니다. 마실 것은 뭘 드릴까요?
 
-**Élise** : 린덴 차 한 잔 주세요. 속이 울렁거려서요.
+**Élise** : 린덴 차 한 잔 주세요. 속이 꽉 막힌 것 같아서요.
 
 **Castan** : 저는 진한 커피 하나와 물 한 병요.
 
@@ -374,9 +374,9 @@
 
 **Élise** : 이해해요, 오늘은 아무것도 요구하지 않을게요. 먼저 듣고 싶어요.
 
-**Castan** : 상상했던 것과 다르시네요, 더 젊고 더 조용하고요.
+**Castan** : 지난번 만났을 때보다 야위셨네요. 이 일이 당신에게도 부담이군요.
 
-**Élise** : 당신도 제 기억보다 더 침착하세요, 이 모든 일에도 불구하고요.
+**Élise** : 그럴지도요. 하지만 당신은 이 모든 일에도 불구하고 여름보다 침착해 보여요.
 
 **Castan** : 겉모습일 뿐입니다. 거의 못 자고, 아내도 저를 못 알아봐요.
 
@@ -444,7 +444,7 @@
 
 **Clémence** : 나가는 길에 약국에 들러, 아홉 시에 닫아.
 
-### 장면 5. À la pharmacie — pharmacie de garde, 20 h 40
+### 장면 5. À la pharmacie — pharmacie du quartier, 20 h 40
 
 **Le pharmacien** : 안녕하세요, 아가씨. 무엇을 도와드릴까요?
 
@@ -478,9 +478,9 @@
 
 **Élise** : 카잘 변호사님이 법정에서 증언한다는 게 어떤 건지 설명해 주실 수 있어요.
 
-**Castan** : 저한테 반말을 하시네요, 아가씨? 사흘 전엔 존댓말이었는데요.
+**Castan** : 그분이 설명하는 동안 곁에 계시겠어요, 아가씨? 덜 외로울 것 같아서요.
 
-**Élise** : 죄송해요, 피곤해서요. 물론 다시 존댓말로 돌아갈게요.
+**Élise** : 이 의자에서 꼼짝 않겠다고 약속해요.
 
 **Cazals** : 설명하겠습니다. 재판장이 선서를 시키고 사실을 진술하라고 할 겁니다.
 
@@ -550,7 +550,7 @@
 
 ### 장면 9. Le plan de soutien — salle de réunion, lundi 9 h
 
-**Gaspard** : 엘리즈, 주말 상황을 요약해 줘요. 카스탕이 다시 연락했나요?
+**Gaspard** : 엘리즈, 주말 상황을 요약해 줘. 카스탕이 다시 연락했어?
 
 **Élise** : 네, 일요일 밤 아주 늦게요. 예전 회사에서 경고장을 받았대요.
 
@@ -558,23 +558,23 @@
 
 **Élise** : 결정하고 나면 보내 줄 거예요. 재촉하고 싶지 않아요.
 
-**Gaspard** : 좋아요. 나디아, 그를 보호할 구체적인 조치 목록을 준비해 줄 수 있습니까?
+**Gaspard** : 좋아. 나디아, 그를 보호할 구체적인 조치 목록을 준비해 줄 수 있어?
 
 **Nadia** : 네. 전용 번호, 중립적인 만남 장소, 상시 법률 연락처요.
 
 **Élise** : 그리고 이름이나 구체적인 협박이 없어도 익명 전화는 경찰에 신고해야 해요.
 
-**Gaspard** : 동의합니다. 자료, 날짜, 번호, 전부 보관해야 해요.
+**Gaspard** : 동의해. 자료, 날짜, 번호, 전부 보관해야 해.
 
 **Nadia** : 변호사를 동석시켜 사실 기록 접수 서식을 작성하게 할게요.
 
 **Élise** : 고마워요. 그가 소송 절차의 한 대상처럼 취급받는다고 느낄까 봐 걱정이에요.
 
-**Gaspard** : 그럼 매 단계마다 결정권은 그에게 있다고 상기시키세요.
+**Gaspard** : 그럼 매 단계마다 결정권은 그에게 있다고 상기시켜 주자.
 
 **Nadia** : 그리고 너무 빠듯한 기한도 두지 말죠, 역효과니까요.
 
-**Gaspard** : 좋아요. 보다시피 때로는 저널리즘이 중재와 닮았습니다.
+**Gaspard** : 좋아. 보다시피 때로는 저널리즘이 중재와 닮았지.
 
 **Élise** : 때로는 인내와도 닮았는데, 저는 그게 비축돼 있지 않네요.
 
@@ -586,11 +586,11 @@
 
 **Castan** : 첫째, 제 주소가 공개 문서에 나오지 않을 것.
 
-**Élise** : 가능해요, 변호사님이 법원에 요청할 겁니다. 둘째는요?
+**Élise** : 가능해요, 변호사님이 법원에 요청할 겁니다. 진술에 대해서는요?
 
 **Castan** : 둘째, 제 진술이 법정에서 낭독되기 전에 제가 다시 읽어 볼 수 있을 것.
 
-**Élise** : 합리적이에요. 셋째는요?
+**Élise** : 합리적이에요. 언론 쪽으로는 걸리는 게 있나요?
 
 **Castan** : 셋째, 아무도 저를 연출하지 않을 것. 사진도, 영상도, 자극적인 제목도 없이요.
 

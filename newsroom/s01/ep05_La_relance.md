@@ -60,11 +60,11 @@
 
 **Nadia** : Je prévois trois versions de la même question. La première, précise : je reprends ses mots et je les confronte.
 
-**Élise** : La deuxième ?
+**Élise** : Et la deuxième version, elle sert à quoi ?
 
 **Nadia** : Fermée : « Oui ou non ? ». Ça force un choix. Et la troisième, plus large : « Qu'est-ce que vous pouvez me confirmer aujourd'hui ? »
 
-**Élise** : Je note : précise, fermée, et ce qu'il peut confirmer. Et je suis agressive ?
+**Élise** : Je note : précise, fermée, et ce qu'il peut confirmer. Et je dois être agressive ?
 
 **Nadia** : Jamais. Tu restes aimable, tu souris même. On insiste avec la voix douce, pas avec le ton dur.
 
@@ -182,9 +182,9 @@
 
 **Élise** : Quand pourrez-vous nous dire s'il y a un changement ? À quelle échéance aurez-vous une décision ?
 
-**Lavigne** : Le conseil se réunit à la mi-janvier. Il y aura peut-être une communication à ce moment-là.
+**Lavigne** : Le conseil se réunit le 5 janvier. Il y aura peut-être une communication à ce moment-là.
 
-**Élise** : Mi-janvier, merci. Les familles qui prévoient d'accoucher en avril devraient-elles s'inquiéter ?
+**Élise** : Le 5 janvier, merci. Les familles qui prévoient d'accoucher en avril devraient-elles s'inquiéter ?
 
 **Lavigne** : Elles n'ont aucune raison de s'alarmer aujourd'hui. Je ne dis pas autre chose.
 
@@ -202,11 +202,11 @@
 
 **Yanis** : Alors, ça s'est passé comment ? Tu as une tête de gagnante, ou d'épuisée ?
 
-**Élise** : Les deux. Il a tourné autour de la question pendant quarante minutes, mais j'ai trois informations.
+**Élise** : Les deux. Il a tourné autour de la question pendant trente minutes, mais j'ai trois informations.
 
 **Yanis** : Lesquelles ? Dis-moi.
 
-**Élise** : Un : la décision relève de la direction avec l'accord de l'agence. Deux : « pas finalisée ». Trois : le conseil se réunit mi-janvier.
+**Élise** : Un : la décision relève de la direction avec l'accord de l'agence. Deux : « pas finalisée ». Trois : le conseil se réunit le 5 janvier.
 
 **Yanis** : Il n'a pas dit « non » à la fermeture.
 
@@ -214,7 +214,7 @@
 
 **Yanis** : Tu as bien tenu, j'en suis sûr. Moi, à ta place, j'aurais fini par me fâcher.
 
-**Élise** : Nadia m'a dit : voix douce, mais insistante. Et je répète, trois fois, sous trois formes.
+**Élise** : Nadia m'a dit : voix douce, mais insistante. Et j'ai répété, trois fois, sous trois formes.
 
 **Yanis** : Tu as enregistré les refus de répondre ? Ce sont aussi des informations.
 
@@ -230,7 +230,7 @@
 
 **Nadia** : Alors, raconte. Tu as obtenu quoi, précisément ?
 
-**Élise** : Trois éléments utilisables, deux refus de répondre, et une date : le conseil d'administration en janvier.
+**Élise** : Trois éléments utilisables, deux refus de répondre, et une date : le conseil d'administration du 5 janvier.
 
 **Nadia** : Parfait. Classe tout dans trois colonnes : ce qu'on sait, ce qu'on ne sait pas, ce qu'il a refusé de dire.
 
@@ -238,7 +238,7 @@
 
 **Nadia** : Plutôt : « n'a pas souhaité répondre ». Ça décrit sans accuser. Garde la nuance.
 
-**Élise** : Je vois. Et pour la citation « aujourd'hui », je l'utilise ?
+**Élise** : Je retiens la nuance. Et pour la citation « aujourd'hui », je l'utilise ?
 
 **Nadia** : Seulement dans la phrase complète : « Elles n'ont aucune raison de s'alarmer aujourd'hui. » Sans coupe.
 
@@ -276,7 +276,7 @@
 
 **Élise** : Mardi, je serai au travail. Tu seras là ?
 
-**Camille** : Je travaille de nuit lundi, donc je dormirai. Je laisserai la porte ouverte au technicien.
+**Camille** : Je travaille de nuit lundi, mais je serai rentrée mardi matin. Je pourrai ouvrir au technicien.
 
 **Élise** : Parfait. On se partage les tâches comme ça, tu verras, ça marchera très bien.
 
@@ -286,9 +286,9 @@
 
 **Gaspard** : J'ai lu votre note. Elle est claire, elle est courte. C'est déjà une qualité.
 
-**Élise** : Merci, monsieur. J'ai séparé ce qu'on sait de ce qu'on ignore, comme l'a conseillé Nadia.
+**Élise** : Merci, monsieur. J'ai séparé ce qu'on sait de ce qu'on ignore, comme me l'a conseillé Nadia.
 
-**Gaspard** : Ce qu'on sait : le conseil se réunit en janvier, la décision n'est « pas finalisée ». Ce n'est pas assez pour une alerte.
+**Gaspard** : Ce qu'on sait : le conseil se réunit le 5 janvier, la décision n'est « pas finalisée ». Ce n'est pas assez pour une alerte.
 
 **Élise** : Je suis d'accord. Mais l'information que la direction n'exclut rien, c'est déjà un élément pour les familles, non ?
 
@@ -380,15 +380,15 @@
 
 **Nadia** : 좋아. 직접 답하진 않을 거야. 그러니 재질문을 준비해. 인터뷰를 만드는 건 첫 질문이 아니라 재질문이야.
 
-**Élise** : 넌 어떻게 준비해?
+**Élise** : 나디아는 어떻게 준비해요?
 
 **Nadia** : 같은 질문을 세 가지 버전으로 준비해. 첫째는 정밀한 버전, 상대의 말을 가져와서 대조하는 거야.
 
-**Élise** : 둘째는요?
+**Élise** : 둘째 버전은 어디에 쓰는데요?
 
 **Nadia** : 닫힌 질문, "예입니까 아닙니까?". 선택을 강제하지. 셋째는 더 넓은 거야, "오늘 확인해 주실 수 있는 건 무엇입니까?"
 
-**Élise** : 적어 둘게요. 정밀하게, 닫힌 질문, 그리고 확인 가능한 것. 그리고 제가 공격적으로 해요?
+**Élise** : 적어 둘게요. 정밀하게, 닫힌 질문, 그리고 확인 가능한 것. 그리고 제가 공격적으로 해야 하나요?
 
 **Nadia** : 절대 아냐. 상냥하게, 미소도 짓고. 거친 어조가 아니라 부드러운 목소리로 집요하게 가는 거야.
 
@@ -424,7 +424,7 @@
 
 **Élise** : 괜찮습니다. 질문을 다시 읽을 시간이 생겼네요.
 
-**La standardiste** : 조언하나 드리자면, 그분은 직설적인 사람을 좋아하지만 말 끊는 건 싫어하세요.
+**La standardiste** : 조언 하나 드리자면, 그분은 직설적인 사람을 좋아하지만 말 끊는 건 싫어하세요.
 
 **Élise** : 조언 감사해요, 기억해 둘게요.
 
@@ -506,9 +506,9 @@
 
 **Élise** : 변화가 있는지 언제 말씀해 주실 수 있습니까? 결정은 언제쯤 나옵니까?
 
-**Lavigne** : 이사회는 1월 중순에 열립니다. 그때쯤 공지가 있을 수도 있습니다.
+**Lavigne** : 이사회는 1월 5일에 열립니다. 그때쯤 공지가 있을 수도 있습니다.
 
-**Élise** : 1월 중순이군요, 감사합니다. 4월에 출산 예정인 가족들은 걱정해야 하나요?
+**Élise** : 1월 5일이군요, 감사합니다. 4월에 출산 예정인 가족들은 걱정해야 하나요?
 
 **Lavigne** : 오늘 시점에서 놀랄 이유는 없습니다. 다른 말은 하지 않겠습니다.
 
@@ -526,11 +526,11 @@
 
 **Yanis** : 그래서 어땠어? 이긴 사람 얼굴이야, 지친 사람 얼굴이야?
 
-**Élise** : 둘 다야. 40분간 질문 주위를 맴돌았지만 정보는 세 개 얻었어.
+**Élise** : 둘 다야. 30분간 질문 주위를 맴돌았지만 정보는 세 개 얻었어.
 
 **Yanis** : 뭔데? 말해 봐.
 
-**Élise** : 하나, 결정은 보건청 동의를 받아 경영진이 한다. 둘, "확정되지 않았다". 셋, 이사회는 1월 중순에 열린다.
+**Élise** : 하나, 결정은 보건청 동의를 받아 경영진이 한다. 둘, "확정되지 않았다". 셋, 이사회는 1월 5일에 열린다.
 
 **Yanis** : 폐쇄를 안 한다고는 하지 않았네.
 
@@ -554,7 +554,7 @@
 
 **Nadia** : 자, 얘기해 봐. 정확히 뭘 얻었어?
 
-**Élise** : 쓸 수 있는 것이 세 개, 답변 거부가 두 개, 그리고 날짜 하나, 1월의 이사회예요.
+**Élise** : 쓸 수 있는 것이 세 개, 답변 거부가 두 개, 그리고 날짜 하나, 1월 5일 이사회예요.
 
 **Nadia** : 좋아. 전부 세 칸으로 분류해. 아는 것, 모르는 것, 말하길 거부한 것.
 
@@ -562,11 +562,11 @@
 
 **Nadia** : 차라리 "답하길 원하지 않았다"가 낫지. 비난하지 않고 묘사하는 표현이야. 뉘앙스를 지켜.
 
-**Élise** : 알겠어요. 그리고 '오늘'이라는 인용은 써도 되나요?
+**Élise** : 뉘앙스는 기억할게요. 그리고 '오늘'이라는 인용은 써도 되나요?
 
 **Nadia** : 전체 문장 안에서만. "오늘 시점에서 놀랄 이유는 없습니다." 자르지 말고.
 
-**Élise** : 그 문장이 그 사람을 보호한다고 생각해, 아니면 드러낸다고 생각해?
+**Élise** : 그 문장이 그 사람을 보호한다고 생각하세요, 아니면 드러낸다고 생각하세요?
 
 **Nadia** : 아무것도 드러내지 않아. 판단은 청취자 몫이지 우리 몫이 아니야. 우리는 제시하고 결론짓지 않아.
 
@@ -600,7 +600,7 @@
 
 **Élise** : 화요일엔 난 출근해야 해. 넌 있어?
 
-**Camille** : 월요일은 야간 근무라서 자고 있을 거야. 기사님한테 문을 열어 둘게.
+**Camille** : 월요일은 야간 근무인데 화요일 아침엔 들어와 있을 거야. 기사님께 내가 문 열어 줄게.
 
 **Élise** : 완벽해. 이렇게 일을 나누면 잘 될 거야, 두고 봐.
 
@@ -612,7 +612,7 @@
 
 **Élise** : 감사합니다. 나디아의 조언대로 아는 것과 모르는 것을 나눴어요.
 
-**Gaspard** : 아는 것은 이사회가 1월에 열리고 결정이 "확정되지 않았다"는 겁니다. 경보를 울리기엔 부족해요.
+**Gaspard** : 아는 것은 이사회가 1월 5일에 열리고 결정이 "확정되지 않았다"는 겁니다. 경보를 울리기엔 부족해요.
 
 **Élise** : 동의합니다. 하지만 경영진이 아무것도 배제하지 않는다는 사실은 가족들에겐 이미 하나의 요소가 아닐까요?
 

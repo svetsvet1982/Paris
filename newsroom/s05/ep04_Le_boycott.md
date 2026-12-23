@@ -6,7 +6,7 @@
 | 말하기 기술 | 압박 속에서 원칙 지키기와 광고주 설득 (사실→방법→원칙 순서, 인정할 것과 양보하지 않을 것 구분) |
 | 일상 장면 | 카페에서 아침 주문, 가구 매장에서 책장 고르기 |
 | 난이도 | C1 |
-| 분량 | 대사 133턴 · 장면 10개 · 핵심 표현 18개 |
+| 분량 | 대사 134턴 · 장면 10개 · 핵심 표현 18개 |
 
 > 가상 정당 알리앙스 뒤 레베이를 지지하는 계정들이 후보 마르슬랭의 발언 검증 보도에 반발해 방송국 광고주들에게 불매를 압박한다. 광고주들이 동요하는 가운데 가스파르는 검증 방법을 공개하고 광고주를 한 곳씩 설득하며 원칙을 지킨다. 선동 문구는 간접 화법으로만 전한다.
 
@@ -136,7 +136,7 @@
 
 **Gaspard** : Voici mon plan : j'appelle chaque annonceur moi-même, en commençant par le plus inquiet.
 
-**Bernard** : Tu n'as pas à le faire seul. Je suis le responsable commercial, après tout.
+**Bernard** : Tu n'as pas à le faire seul. Ce sont mes annonceurs, après tout.
 
 **Gaspard** : Justement. Si c'est toi qui appelles, ils entendront de la négociation. Si c'est moi, ils entendront de la méthode.
 
@@ -144,7 +144,7 @@
 
 **Gaspard** : Je ne m'emporte jamais. Je m'agace en silence, comme tout le monde.
 
-**Élise** : Puis-je vous suggérer une structure pour ces appels ? Trois temps : reconnaître, expliquer, proposer.
+**Élise** : Puis-je te suggérer une structure pour ces appels ? Trois temps : reconnaître, expliquer, proposer.
 
 **Gaspard** : Développe, je t'écoute.
 
@@ -162,7 +162,7 @@
 
 ### 장면 6. Au magasin de meubles — 가구 매장, 오후 1시
 
-**Le vendeur** : Bonjour mademoiselle, je peux vous aider à trouver quelque chose ?
+**Le vendeur** : Bonjour madame, je peux vous aider à trouver quelque chose ?
 
 **Élise** : Bonjour. Je cherche une bibliothèque, de préférence en bois clair, pour un petit appartement.
 
@@ -190,7 +190,7 @@
 
 ### 장면 7. Le responsable écoute — 가구 매장 사무실, 오후 1시 20분
 
-**Le responsable** : Mademoiselle Varenne, c'est bien cela ? Je vous écoute régulièrement. Je m'excuse de vous recevoir dans ce bureau exigu.
+**Le responsable** : Madame Varenne, c'est bien cela ? Je vous écoute régulièrement. Excusez-moi de vous recevoir dans ce bureau exigu.
 
 **Élise** : Aucun souci. Je ne suis pas venue ici pour parler de la campagne, mais je comprends que vous soyez préoccupé.
 
@@ -214,13 +214,15 @@
 
 **Élise** : Il le fera cet après-midi, il vous le confirmera lui-même. Voici ma carte, en attendant.
 
-**Le responsable** : Merci. Et pour la bibliothèque en pin, je vous fais le montage gratuit. Je préfère cela à un mauvais souvenir.
+**Le responsable** : Merci. Et pour la bibliothèque en pin, je vous offre le montage. C'est la moindre des choses.
+
+**Élise** : Merci, mais je dois refuser : je ne peux rien accepter d'un annonceur, même un petit geste. Je paierai le montage au tarif normal.
 
 ### 장면 8. L'appel de Gaspard — 편집장실, 오후 3시
 
 **Gaspard** : Bonjour, monsieur. Gaspard Delorme, de Radio Lanterne. Je vous remercie de prendre mon appel.
 
-**Le responsable** : Bonjour, monsieur Delorme. Mademoiselle Varenne m'avait annoncé votre appel. Je suis curieux d'entendre vos arguments.
+**Le responsable** : Bonjour, monsieur Delorme. Madame Varenne m'avait annoncé votre appel. Je suis curieux d'entendre vos arguments.
 
 **Gaspard** : D'abord, je reconnais que cette campagne est pénible pour vous. Vous n'avez rien demandé, et vous vous retrouvez au centre d'une dispute.
 
@@ -294,7 +296,7 @@
 
 **Marc-Antoine** : « La rédaction rappelle qu'elle corrigera toute erreur démontrée, et qu'elle ne modifie pas ses contenus sous la pression. »
 
-**Josiane** : C'est terminé, tu es à l'antenne jusqu'à vingt heures trois. Respire.
+**Josiane** : C'est terminé, le micro est coupé. Respire.
 
 **Marc-Antoine** : Je dois reconnaître que c'était plus difficile que d'improviser une heure entière.
 
@@ -423,7 +425,7 @@
 
 **Nadia** : 검증 내용을 항목별로 다시 짚죠. 모두가 광고주에게 설명할 수 있게요.
 
-**Élise** : 후보는 현 시 정부 아래서 지역 실업률이 두 배가 되었다고 발언했어요.
+**Élise** : 후보는 현 시정 아래서 지역 실업률이 두 배가 되었다고 발언했어요.
 
 **Nadia** : 우리는 세 출처를 확인했어요. 국가통계기관 수치, 고용기관 수치, 상공회의소 수치요.
 
@@ -441,7 +443,7 @@
 
 **Nadia** : 특히 그들이요. 열린 방법론이 의심에 대한 최선의 답이에요.
 
-**Gaspard** : 그리고 틀렸다는 증거가 나오기 전까지 우리는 아무것도 철회하거나 정정하지 않는다.
+**Gaspard** : 그리고 틀렸다는 증거가 나오기 전까지 우리는 아무것도 철회하거나 정정하지 않아.
 
 **Élise** : 반면 오류가 증명되면 다른 누구에게 하듯 공개적으로 정정할 거예요.
 
@@ -453,7 +455,7 @@
 
 **Gaspard** : 내 계획은 이래. 가장 불안해하는 곳부터 내가 직접 광고주 한 곳씩 전화하는 거야.
 
-**Bernard** : 혼자 할 필요 없어. 어쨌든 상업 책임자는 나잖아.
+**Bernard** : 혼자 할 필요 없어. 어쨌든 그들은 내 광고주들이잖아.
 
 **Gaspard** : 바로 그래서야. 네가 걸면 협상으로 들리고, 내가 걸면 원칙으로 들릴 거야.
 
@@ -493,7 +495,7 @@
 
 **Le vendeur** : 소나무 모델은 190유로예요. 택배 배송은 30유로 추가고요.
 
-**Élise** : 조립도 포함인가요? 저는 수리에 소질이 없어서요.
+**Élise** : 조립도 포함인가요? 저는 손재주가 없어서요.
 
 **Le vendeur** : 조립은 40유로인데, 요즘 시기를 감안해서 반값으로 해 드릴게요.
 
@@ -531,7 +533,9 @@
 
 **Élise** : 오늘 오후에 하실 거예요, 직접 확인해 드릴 겁니다. 그동안 제 명함 드릴게요.
 
-**Le responsable** : 감사합니다. 소나무 책장은 조립을 무료로 해 드리겠습니다. 좋지 않은 기억보단 낫죠.
+**Le responsable** : 감사합니다. 소나무 책장은 조립을 무료로 해 드리죠. 그 정도는 당연합니다.
+
+**Élise** : 감사하지만 거절해야 해요. 광고주에게서는 작은 호의도 받을 수 없어요. 조립은 정상 요금으로 낼게요.
 
 ### 장면 8. L'appel de Gaspard — 편집장실, 오후 3시
 
@@ -611,7 +615,7 @@
 
 **Marc-Antoine** : "편집국은 증명된 오류는 정정할 것이며, 압박 때문에 콘텐츠를 바꾸지 않는다는 점을 상기시킵니다."
 
-**Josiane** : 끝났어요, 20시 3분까지 방송 중이에요. 숨 쉬어요.
+**Josiane** : 끝났어요, 마이크 꺼졌어요. 숨 쉬어요.
 
 **Marc-Antoine** : 한 시간 즉흥 진행보다 어려웠다는 건 인정해야겠네요.
 

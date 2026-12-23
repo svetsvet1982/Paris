@@ -16,9 +16,9 @@
 
 ### 장면 1. Le courrier du lundi — 뉴스룸 구석 자리, 월요일 9시
 
-**Anne-Sophie** : Bonjour à tous. Je m'appelle Anne-Sophie Lorrain, je suis la médiatrice des auditeurs.
+**Anne-Sophie** : Bonjour à tous. Élise, je crois que nous n'avons jamais travaillé ensemble : Anne-Sophie Lorrain, médiatrice des auditeurs.
 
-**Nadia** : On se connaît déjà, Anne-Sophie. Élise, c'est ta première semaine avec elle.
+**Nadia** : Nous, on se connaît depuis longtemps, Anne-Sophie. Pour Élise, c'est une première.
 
 **Élise** : Enchantée. Qu'est-ce qu'une médiatrice fait exactement, dans une radio ?
 
@@ -46,7 +46,7 @@
 
 ### 장면 2. À l'accueil de la clinique — 병원 접수처, 정오
 
-*(Élise a rendez-vous pour une visite de contrôle, sur ordonnance de son médecin traitant.)*
+*(Élise a rendez-vous chez un nouveau médecin pour une visite de contrôle.)*
 
 **La secrétaire** : Bonjour, vous avez rendez-vous ?
 
@@ -54,13 +54,13 @@
 
 **La secrétaire** : Un instant... Oui, je vous trouve. C'est votre première fois chez nous ?
 
-**Élise** : Oui, mon ancien médecin était à Nantes. J'ai déménagé il y a trois mois.
+**Élise** : Oui, mon ancien médecin a pris sa retraite le mois dernier.
 
 **La secrétaire** : Alors il me faut votre carte vitale et votre carte de mutuelle, s'il vous plaît.
 
-**Élise** : Voici. La mutuelle n'a pas encore changé mon adresse, je préfère vous prévenir.
+**Élise** : Voici. Ma mutuelle vient de changer de gestionnaire, la carte est toute neuve, je préfère vous prévenir.
 
-**La secrétaire** : Pas de problème, on la met à jour à notre niveau. Vous remplissez cette fiche, ici.
+**La secrétaire** : Pas de problème, on met votre dossier à jour. Vous remplissez cette fiche, ici.
 
 **Élise** : Je dois mentionner mes allergies ? J'en ai une aux fruits à coque.
 
@@ -72,7 +72,7 @@
 
 **Élise** : Merci. Je prends un magazine, ça m'occupera.
 
-**La secrétaire** : Les derniers numéros sont sur la table basse. Bonne attente !
+**La secrétaire** : Les derniers numéros sont sur la table basse. Bonne lecture !
 
 ### 장면 3. Mme Gaillard au téléphone — 중재 사무실, 오후 3시
 
@@ -186,7 +186,7 @@
 
 **Marc-Antoine** : Des excuses en direct ? Mon public va me trouver faible.
 
-**Gaspard** : Ton public te trouvera surtout honnête. Et les auditeurs s'en souviennent mieux que d'une blague.
+**Gaspard** : Ton public te trouvera surtout honnête. Et les auditeurs retiennent mieux l'honnêteté qu'une blague.
 
 **Marc-Antoine** : Très bien. Mais c'est Élise qui écrit le brouillon, elle a plus de patience que moi.
 
@@ -321,13 +321,13 @@
 | 7 | Pouvez-vous m'indiquer… ? | B2 | [민원] ~를 알려 주시겠습니까? | 장면 5 |
 | 8 | Vous avez raison sur un point | B2 | [양보] 한 가지는 맞는 말씀입니다 | 장면 5 |
 | 9 | L'intention n'efface pas l'effet. | C1 | [사과] 의도가 효과를 지워 주지 않는다 | 장면 6 |
-| 10 | une plaisanterie déplacée | B2 | [사과] 부적절한 농담 | 장면 6·8 |
+| 10 | une plaisanterie déplacée | B2 | [사과] 부적절한 농담 | 장면 7·8 |
 | 11 | faire le point sur… | B2 | [보도] ~을 정리해 알리다 | 장면 8·9 |
 | 12 | rendre des comptes / demander des comptes | C1 | [민원] 해명하다 / 해명을 요구하다 | 장면 8·9 |
 | 13 | avoir rendez-vous / Vous avez rendez-vous ? | A2 | [예약] 예약이 있다 / 예약하셨나요? | 장면 2 |
 | 14 | Il me faut votre carte vitale. | B1 | [접수] 건강보험 카드가 필요합니다 | 장면 2 |
 | 15 | Vous payez ensemble ou séparément ? | A2 | [주문] 같이 계산하시나요, 따로 하시나요? | 장면 7 |
-| 16 | Il peut s'agir d'un piège. | B2 | [검증] 함정일 수 있다 | 장면 10 |
+| 16 | Il peut s'agir d'un autre piège. | B2 | [검증] 또 다른 함정일 수 있다 | 장면 10 |
 
 ---
 
@@ -335,9 +335,9 @@
 
 ### 장면 1. Le courrier du lundi — 뉴스룸 구석 자리, 월요일 9시
 
-**Anne-Sophie** : 안녕하세요, 여러분. 저는 청취자 중재자 안소피 로랭입니다.
+**Anne-Sophie** : 안녕하세요, 여러분. 엘리즈, 우리가 같이 일한 적은 없는 것 같네. 청취자 중재자 안소피 로랭이야.
 
-**Nadia** : 우린 이미 아는 사이지, 안소피. 엘리즈, 안소피와는 이번 주가 처음이지.
+**Nadia** : 우린 오래 알았지, 안소피. 엘리즈는 처음이고.
 
 **Élise** : 반갑습니다. 라디오에서 중재자는 정확히 무슨 일을 하나요?
 
@@ -357,15 +357,15 @@
 
 **Nadia** : 그쪽이 가장 설득하기 쉽고, 가장 놓치면 안 되는 사람들이야.
 
-**Anne-Sophie** : 맞아요. 엘리즈, 오늘 오후에 답변을 도와줄래요? 많이 배울 거예요.
+**Anne-Sophie** : 맞아. 엘리즈, 오늘 오후에 답변 쓰는 걸 도와줄래? 많이 배울 거야.
 
 **Élise** : 기꺼이요. 제가 잘할지는 모르겠지만 해 볼 준비는 됐어요.
 
-**Anne-Sophie** : 이 일은 타고나는 게 아니에요. 들으면서 배우고, 사과하면서 나아지죠.
+**Anne-Sophie** : 이 일은 타고나는 게 아니야. 들으면서 배우고, 사과하면서 나아지는 거지.
 
 ### 장면 2. À l'accueil de la clinique — 병원 접수처, 정오
 
-*(엘리즈는 주치의의 처방에 따라 정기 검진 예약이 있다.)*
+*(엘리즈는 새 의사에게 정기 검진 예약이 있다.)*
 
 **La secrétaire** : 안녕하세요, 예약하셨나요?
 
@@ -373,13 +373,13 @@
 
 **La secrétaire** : 잠시만요... 네, 찾았어요. 저희 병원은 처음이신가요?
 
-**Élise** : 네, 예전 의사는 낭트에 있었어요. 석 달 전에 이사 왔거든요.
+**Élise** : 네, 예전 의사 선생님이 지난달에 은퇴하셨거든요.
 
 **La secrétaire** : 그럼 건강보험 카드와 보충보험 카드를 주세요.
 
-**Élise** : 여기요. 보충보험은 아직 제 주소를 안 바꿔서, 미리 말씀드려요.
+**Élise** : 여기요. 보충보험 관리 회사가 막 바뀌어서 카드가 새것이에요, 미리 말씀드려요.
 
-**La secrétaire** : 문제없어요, 저희 쪽에서 갱신해 둘게요. 이 카드를 여기에 작성해 주세요.
+**La secrétaire** : 문제없어요, 저희 쪽에서 정보를 갱신해 둘게요. 이 서식을 여기에 작성해 주세요.
 
 **Élise** : 알레르기도 적어야 하나요? 견과류 알레르기가 있어요.
 
@@ -391,7 +391,7 @@
 
 **Élise** : 감사합니다. 잡지 하나 가져가서 시간을 보낼게요.
 
-**La secrétaire** : 최근 호는 낮은 탁자 위에 있어요. 편히 기다리세요!
+**La secrétaire** : 최근 호는 낮은 탁자 위에 있어요. 편히 읽으세요!
 
 ### 장면 3. Mme Gaillard au téléphone — 중재 사무실, 오후 3시
 
@@ -401,7 +401,7 @@
 
 **Mme Gaillard** : 아, 드디어! 청취자들에게 녹음을 숨기다니 어처구니가 없습니다.
 
-**Anne-Sophie** : 화가 나시는 게 이해됩니다. 저희가 당신 대신 결정한다는 느낌이 드시는 거죠?
+**Anne-Sophie** : 화가 나시는 게 이해됩니다. 저희가 대신 결정해 버린다는 느낌이 드시는 거죠?
 
 **Mme Gaillard** : 바로 그거예요. 제 의견은 제가 만들 만큼 충분히 컸습니다.
 
@@ -435,7 +435,7 @@
 
 **Élise** : 정말 잘못이 없을 때도 잘못한 부분을 인정하나요?
 
-**Anne-Sophie** : 억지로는 안 해요. 결정이 아니라 어조처럼 실제로 잘못된 부분을 사과하죠.
+**Anne-Sophie** : 잘못 없이 사과하는 일은 없어요. 결정이 아니라 어조처럼 실제로 잘못된 부분을 사과하죠.
 
 **Élise** : 그럼 "화나셨다니 유감이에요"는 진짜 사과가 아닌가요?
 
@@ -447,7 +447,7 @@
 
 **Élise** : 알겠어요. 잘못, 결과, 보상. 거의 작은 계약이네요.
 
-**Anne-Sophie** : 5분 만에 다 이해했네요. 다음 전화는 당신이 해 보세요.
+**Anne-Sophie** : 5분 만에 다 이해했네. 다음 전화는 네가 해 봐.
 
 **Élise** : 벌써요? 먼저 상냥한 분과 연습하고 싶었는데요.
 
@@ -505,7 +505,7 @@
 
 **Marc-Antoine** : 생방송 사과요? 청취자들이 저를 약하다고 생각할 거예요.
 
-**Gaspard** : 청취자들은 널 정직하다고 볼 거야. 농담보다 훨씬 오래 기억하고.
+**Gaspard** : 청취자들은 널 정직하다고 볼 거야. 정직함을 농담보다 훨씬 오래 기억하거든.
 
 **Marc-Antoine** : 알겠어요. 하지만 초안은 엘리즈가 쓰는 걸로 하죠, 저보다 인내심이 많으니까.
 
@@ -537,11 +537,11 @@
 
 **Élise** : "부적절한"이 좋아. 하지만 사람들을 비웃은 게 아니라 메커니즘을 비웃었다는 말도 넣어야 해.
 
-**Yanis** : 조심해요, 변명처럼 들려요. 사과 뒤에 넣어야지 앞에는 안 돼요.
+**Yanis** : 조심해요, 변명처럼 들려요. 사과 뒤에 넣어요, 앞에는 절대 안 돼요.
 
 ### 장면 8. La conférence du soir — 회의실, 오후 7시 30분
 
-**Gaspard** : 엘리즈, 해명 멘트 초안을 읽어 봐요. 거창한 연설은 원하지 않아요.
+**Gaspard** : 엘리즈, 해명 멘트 초안을 읽어 봐. 거창한 연설은 원치 않아.
 
 **Élise** : "어제 아침 저는 녹음을 믿은 분들에 대해 농담을 했습니다. 부적절한 농담이었고, 사과드립니다."
 
@@ -559,7 +559,7 @@
 
 **Gaspard** : 훌륭해요. 감사는 하되, 후회할 게 없을 때는 뉘우침은 안 하는 겁니다.
 
-**Marc-Antoine** : 그 "메커니즘" 문장은 결국 말하고 싶군요. 공정해 보여요.
+**Marc-Antoine** : 그 "메커니즘" 문장은 결국 말하고 싶군요. 맞는 말 같아서요.
 
 **Nadia** : 사과 다음에 한 문장으로만 말해. 아니면 샛길로 빠지니까.
 

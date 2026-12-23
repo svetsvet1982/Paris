@@ -90,9 +90,9 @@
 
 **Gaspard** : Moi aussi. Mais à l'antenne, nous ne sommes pas des particuliers, nous sommes des vecteurs de confiance. Et cette photo ?
 
-**Marc-Antoine** : Un dîner de bienfaisance. La maire m'a tendu son verre, j'ai trinqué. Qu'aurais-je dû faire, refuser poliment ?
+**Marc-Antoine** : Un dîner de bienfaisance des commerçants. La maire m'a tendu son verre, j'ai trinqué. Qu'aurais-je dû faire, refuser poliment ?
 
-**Gaspard** : Vous auriez dû ne pas poster la photo avec la légende « Une femme de parole ». C'est un soutien.
+**Gaspard** : Vous n'auriez pas dû poster la photo avec la légende « Une femme de parole ». C'est un soutien.
 
 **Marc-Antoine** : Cette légende était privée, pour des amis ! Elle a été partagée sans mon accord.
 
@@ -405,7 +405,7 @@
 
 **Gaspard** : 저도 있어요. 하지만 방송에서 우리는 개인이 아니라 신뢰의 전달자입니다. 그리고 그 사진은요?
 
-**Marc-Antoine** : 자선 만찬이었어요. 시장이 잔을 내밀어서 건배했을 뿐입니다. 정중히 거절이라도 했어야 합니까?
+**Marc-Antoine** : 상인회 자선 만찬이었어요. 시장이 잔을 내밀어서 건배했을 뿐입니다. 정중히 거절이라도 했어야 합니까?
 
 **Gaspard** : 사진에 “약속을 지키는 여성”이라는 설명을 달아 올리지 말았어야죠. 그건 지지 표명이에요.
 
@@ -563,7 +563,7 @@
 
 **Le conseiller** : 좋습니다, 그럼 내일 다시 연락드리죠. 좋은 하루 보내세요.
 
-**Gaspard** : 그쪽도요.
+**Gaspard** : 선생님도 좋은 하루 보내세요.
 
 ### 장면 9. La charte du présentateur — 편집회의실, 오후
 
@@ -585,7 +585,7 @@
 
 **Gaspard** : 베르나르도 서명해야죠. 사장도 대상이 될 수 있다는 걸 알면 놀라겠지만요.
 
-**Marc-Antoine** : 존경하는 가스파르, 단호하되 잔인하지 않아 줘서 고맙습니다. 제가 못하는 기술이에요.
+**Marc-Antoine** : 친애하는 가스파르, 단호하되 잔인하지 않아 줘서 고맙습니다. 제가 못하는 기술이에요.
 
 **Gaspard** : 저는 질책에 능하고 당신은 방송에 능하죠. 서로 보완하는 겁니다.
 

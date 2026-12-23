@@ -46,7 +46,7 @@
 
 **Élise** : Bonjour, Josiane. Je n'ai presque pas dormi, je dois vous l'avouer.
 
-**Josiane** : Dis-moi tu, on se tutoie ici. Et ne t'excuse pas, tout le monde passe par là.
+**Josiane** : Tutoie-moi, on se tutoie ici. Et ne t'excuse pas, tout le monde passe par là.
 
 **Élise** : D'accord, merci. Alors, qu'est-ce que je dois faire exactement ?
 
@@ -124,13 +124,13 @@
 
 **Camille** : Élise ? Oui, je prépare mon café. Qu'est-ce qui se passe ? Tu as une voix bizarre.
 
-**Élise** : Rien de grave. C'est pour ce soir, notre dîner chez toi. Je suis obligée de l'annuler.
+**Élise** : Rien de grave. C'est pour ce soir, notre dîner à la maison. Je suis obligée de l'annuler.
 
 **Camille** : Oh non, j'avais déjà acheté le poisson ! Qu'est-ce qui t'arrive ?
 
 **Élise** : Je suis en direct dans quelques minutes, et ensuite on réécoute tout avec la production. Je finirai tard.
 
-**Camille** : Tu passes à l'antenne ?! Mais c'est génial ! Je t'écoute, je mets la radio.
+**Camille** : Tu passes à l'antenne ?! Mais c'est génial ! Je t'écouterai, je mets la radio.
 
 **Élise** : Ne le fais pas, je vais sûrement me tromper. Je suis vraiment désolée pour ce soir.
 
@@ -164,7 +164,7 @@
 
 **Élise** : La direction affirme qu'aucune décision n'est prise. Mais selon plusieurs… plusieurs…
 
-**Marc-Antoine** : Plusieurs sources, sans doute ? Vous avez quelque chose à nous dire sur elles ?
+**Marc-Antoine** : Plusieurs sources, sans doute ? Pouvez-vous nous préciser lesquelles ?
 
 **Josiane** : Élise, respire. Dis : « Je me reprends. » Puis reprends ta phrase du début.
 
@@ -260,7 +260,7 @@
 
 **Élise** : Je prends la même chose. Tu peux m'expliquer comment on paie ici, avec le badge ?
 
-**Yanis** : Oui, tu poses ton badge sur le lecteur, et ça se déduit de ton salaire à la fin du mois.
+**Yanis** : Oui, tu poses ton badge sur le lecteur, et c'est déduit de ton salaire à la fin du mois.
 
 **Élise** : Pratique. Et pour les boissons, c'est en plus ?
 
@@ -276,11 +276,11 @@
 
 **Élise** : Oui, chef ! Passe-moi le sel, s'il te plaît.
 
-### 장면 11. Un soir d'entraînement — 엘리즈의 원룸, 저녁 7시, 전화
+### 장면 11. Un soir d'entraînement — 엘리즈의 집, 저녁 7시, 전화(카미유는 병원 야간 근무 중)
 
-**Camille** : Alors, la star de la radio ! Je t'ai écoutée ce matin, finalement.
+**Camille** : Alors, la star de la radio ! Je t'ai écoutée ce matin, finalement, pendant ma pause.
 
-**Élise** : Tu m'as écoutée ? Et tu n'as rien dit à midi, c'est cruel !
+**Élise** : Tu m'as écoutée ? Et tu ne m'as pas écrit un mot de la journée, c'est cruel !
 
 **Camille** : Je voulais attendre ce soir. Franchement, j'ai trouvé ça très naturel, même tes petits silences.
 
@@ -315,7 +315,7 @@
 | 9 | On peut reporter à samedi | B1 | [약속] 토요일로 미룰 수 있어 | 장면 5 |
 | 10 | Je suis vraiment désolée pour ce soir | A2 | [사과] 오늘 저녁은 정말 미안해 | 장면 5 |
 | 11 | Vous les voulez bien cuits ? | A2 | [주문] (빵) 바삭하게 구운 걸로 드릴까요? | 장면 1 |
-| 12 | Une baguette tradition, s'il vous plaît | A2 | [주문] 바게트 트라디시옹 하나 주세요 | 장면 1 |
+| 12 | Une baguette tradition et deux croissants, s'il vous plaît | A2 | [주문] 바게트 트라디시옹 하나랑 크루아상 두 개 주세요 | 장면 1 |
 | 13 | perdre le fil | B2 | [일상] 흐름(말의 맥락)을 놓치다 | 장면 2 |
 | 14 | Marché conclu | B2 | [약속] 합의됐다, 그걸로 정하자 | 장면 5 |
 
@@ -355,7 +355,7 @@
 
 **Élise** : 안녕하세요, 조지안. 거의 못 잤다고 고백해야겠네요.
 
-**Josiane** : 말 놔도 돼, 여기선 다들 반말해. 그리고 사과할 것 없어, 다들 그렇게 시작해.
+**Josiane** : 말 놔도 돼, 여기선 다들 말을 놓거든. 그리고 사과할 것 없어, 다들 그렇게 시작해.
 
 **Élise** : 알겠어요, 고마워요. 그럼 정확히 제가 뭘 해야 하죠?
 
@@ -433,7 +433,7 @@
 
 **Camille** : 엘리즈? 응, 커피 내리는 중이야. 무슨 일이야? 목소리가 이상한데.
 
-**Élise** : 별일 아니야. 오늘 저녁, 너희 집 저녁 식사 말이야. 취소해야 할 것 같아.
+**Élise** : 별일 아니야. 오늘 저녁, 집에서 먹기로 한 저녁 식사 말이야. 취소해야 할 것 같아.
 
 **Camille** : 아 안 돼, 생선 벌써 샀는데! 무슨 일이야?
 
@@ -453,7 +453,7 @@
 
 **Josiane** : 삼십 초 전. 엘리즈, 헤드폰 잘 썼어? 내 모니터로 네 소리가 들려.
 
-**Élise** : 네, 조지안, 잘 들려요. 심장이 너무 세게 뛰는데 정상인가요?
+**Élise** : 네, 조지안, 당신… 아니, 네 소리가 아주 잘 들려요. 심장이 너무 세게 뛰는데 정상인가요?
 
 **Josiane** : 아주 정상이야. 두 발을 바닥에 붙이고 천천히 숨을 내쉬어. 톰, 레벨은?
 
@@ -473,7 +473,7 @@
 
 **Élise** : 병원 측은 아무 결정도 내려지지 않았다고 말합니다. 하지만 여러… 여러…
 
-**Marc-Antoine** : 여러 소식통이겠죠? 그들에 대해 말씀해 주실 게 있나요?
+**Marc-Antoine** : 여러 소식통이겠죠? 어떤 소식통인지 말씀해 주시겠습니까?
 
 **Josiane** : 엘리즈, 숨 쉬어. "다시 말씀드리겠습니다."라고 하고, 문장을 처음부터 다시 해.
 
@@ -585,11 +585,11 @@
 
 **Élise** : 네, 대장님! 소금 좀 건네줘, 부탁해.
 
-### 장면 11. Un soir d'entraînement — 엘리즈의 원룸, 저녁 7시, 전화
+### 장면 11. Un soir d'entraînement — 엘리즈의 집, 저녁 7시, 전화(카미유는 병원 야간 근무 중)
 
-**Camille** : 자, 라디오 스타! 결국 오늘 아침에 네 방송 들었어.
+**Camille** : 자, 라디오 스타! 결국 오늘 아침에 쉬는 시간에 네 방송 들었어.
 
-**Élise** : 들었다고? 그런데 점심 땐 아무 말도 안 했네, 잔인해!
+**Élise** : 들었다고? 그런데 하루 종일 문자 한 통 없었네, 잔인해!
 
 **Camille** : 오늘 저녁까지 기다리고 싶었어. 솔직히 아주 자연스러웠어, 네 짧은 침묵까지도.
 

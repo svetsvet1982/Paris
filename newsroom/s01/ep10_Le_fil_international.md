@@ -52,13 +52,13 @@
 
 **Mathilde** : Continuez. Faites attention à la façon dont l'agence formule chaque affirmation.
 
-**Élise** : « Selon une source diplomatique, plusieurs délégations demandent un effort de trois pour cent du PIB. »
+**Élise** : « Selon une source diplomatique, plusieurs délégations demandent un effort allant jusqu'à trois pour cent du PIB d'ici dix ans. »
 
 **Mathilde** : Voyez : « selon une source diplomatique ». Ce n'est pas un fait établi, c'est une indication.
 
 **Élise** : Donc je ne peux pas écrire « les alliés exigent trois pour cent ».
 
-**Mathilde** : Non. Vous écririez : « plusieurs délégations réclameraient », au conditionnel, tant que ce n'est pas confirmé.
+**Mathilde** : Non. Écrivez plutôt : « plusieurs délégations réclameraient », au conditionnel, tant que ce n'est pas confirmé.
 
 **Élise** : Le conditionnel d'information, je connais ça de mes cours, mais l'utiliser en direct est difficile.
 
@@ -82,7 +82,7 @@
 
 **Mathilde** : Bien. Mais l'auditeur ne sait pas ce que « trois pour cent du PIB » représente. Un repère ?
 
-**Élise** : Pour la comparer, on peut dire : « c'est un pays qui consacrerait trois euros sur cent produits à sa défense ».
+**Élise** : Pour donner un repère, on peut dire : « sur cent euros produits dans le pays, trois seraient consacrés à la défense ».
 
 **Mathilde** : Excellent, c'est le bon réflexe. Autre point : la dépêche dit « jusqu'à trois ». Que fait-on de « jusqu'à » ?
 
@@ -162,7 +162,7 @@
 
 **Nadia** : Bien, ça fait trois positions honnêtes. Surtout, on ne dit pas laquelle a raison.
 
-**Élise** : Je ne prends pas parti, et je rappelle que rien n'est décidé, puisque la réunion n'a pas abouti.
+**Élise** : Je ne prends pas parti, et je rappelle que rien n'est décidé, puisqu'aucune décision officielle n'a été annoncée.
 
 **Nadia** : Parfait. Je valide la structure. Tu peux écrire les quarante-cinq secondes.
 
@@ -172,7 +172,7 @@
 
 **Élise** : Accroche : « Les pays alliés discutent de leur contribution à la défense commune. »
 
-**Mathilde** : Un peu plat, mais claire. Ajoutez une précision temporelle : « aujourd'hui », « ce matin ».
+**Mathilde** : Un peu plate, mais claire. Ajoutez une précision temporelle : « aujourd'hui », « ce matin ».
 
 **Élise** : « Ce matin, les ministres de la Défense des pays alliés se sont réunis pour discuter de leur contribution commune. »
 
@@ -192,7 +192,7 @@
 
 **Élise** : « À ce stade, rien n'est décidé, et aucun communiqué officiel n'est attendu avant demain. » Je chronomètre.
 
-**Mathilde** : Combien ?
+**Mathilde** : Et vous en êtes à combien de secondes ?
 
 **Élise** : Quarante-sept secondes. Je coupe « ce matin » à la deuxième phrase, ça devrait passer à quarante-cinq.
 
@@ -220,7 +220,7 @@
 
 **Marc-Antoine** : Chacun a ses arguments, en somme. Et la suite, Élise ?
 
-**Élise** : Mathilde Karam, notre cheffe du service international, reviendra sur ce dossier dans le journal de dix-huit heures.
+**Élise** : Nous reviendrons sur ce dossier dans le journal de dix-huit heures, avec Mathilde Karam, notre cheffe du service international.
 
 **Marc-Antoine** : Merci, Élise, pour ce point clair et prudent. Il est midi trois, passons au sport.
 
@@ -232,7 +232,7 @@
 
 **Élise** : Vingt euros, environ. Elle aime les couleurs douces, je crois, du rose, du blanc.
 
-**Le fleuriste** : Des pivoines, alors ? Elles sont de saison, mais elles ne tiennent pas longtemps.
+**Le fleuriste** : Des tulipes, alors ? Elles sont jolies, mais elles ne tiennent pas longtemps.
 
 **Élise** : Et des roses ? Elles dureront plus longtemps dans un vase ?
 
@@ -280,7 +280,7 @@
 
 **Élise** : Santé, et bon anniversaire, Nadia. Merci de m'avoir tant appris depuis mon arrivée.
 
-### 장면 10. Le bilan de la journée — 국제부, 저녁 6시 30분
+### 장면 10. Le bilan de la journée — 국제부, 오후 5시 30분
 
 **Mathilde** : Votre flash de midi était très propre, Élise. Source claire, chiffre exact, deux positions équilibrées.
 
@@ -296,7 +296,7 @@
 
 **Mathilde** : Revenez quand vous voulez. Une bonne journaliste ne s'arrête jamais à ce qu'on lui dit en premier.
 
-**Élise** : Je m'en souviendrai. À demain, Mathilde.
+**Élise** : Je m'en souviendrai. Bonne soirée, Mathilde.
 
 ---
 
@@ -363,7 +363,7 @@
 
 **Mathilde** : 계속해요. 통신사가 각 주장을 어떻게 표현했는지 주의해서 봐요.
 
-**Élise** : "한 외교 소식통에 따르면 여러 대표단이 GDP의 삼 퍼센트 노력을 요구하고 있다."
+**Élise** : "한 외교 소식통에 따르면 여러 대표단이 십 년 안에 GDP의 최대 삼 퍼센트에 이르는 노력을 요구하고 있다."
 
 **Mathilde** : 보세요, "한 외교 소식통에 따르면"이죠. 확정된 사실이 아니라 정황이에요.
 
@@ -393,9 +393,9 @@
 
 **Mathilde** : 좋아요. 하지만 청취자는 "GDP의 삼 퍼센트"가 어느 정도인지 모르죠. 비교 기준이 있나요?
 
-**Élise** : 비교하자면 이렇게 말할 수 있어요: "백 유로를 벌 때 삼 유로를 방위에 쓰는 국가".
+**Élise** : 기준을 주자면 이렇게 말할 수 있어요: "나라에서 백 유로가 만들어지면 그중 삼 유로가 방위에 쓰인다".
 
-**Mathilde** : 훌륭해요, 올바른 반사 작용이에요. 또 하나: 기사는 "최대 삼"이라고 하죠. "최대"는 어떻게 하죠?
+**Mathilde** : 훌륭해요, 좋은 습관이에요. 또 하나: 기사는 "최대 삼"이라고 하죠. "최대"는 어떻게 하죠?
 
 **Élise** : 유지해요. "최대 삼 퍼센트"는 상한선이지 시작 목표가 아니니까요.
 
@@ -473,7 +473,7 @@
 
 **Nadia** : 좋아, 정직한 입장 세 개네. 무엇보다 어느 쪽이 옳은지는 말하지 않는 거야.
 
-**Élise** : 편들지 않고, 회의가 결론에 이르지 않았으니 아무것도 결정되지 않았다고 상기시킬게요.
+**Élise** : 편들지 않고, 공식 결정이 발표된 게 없으니 아무것도 결정되지 않았다고 상기시킬게요.
 
 **Nadia** : 좋아. 구조는 승인할게. 사십오 초 분량을 써도 돼.
 
@@ -493,7 +493,7 @@
 
 **Mathilde** : "요구한다고"와 "따르면"은 방금 얘기했죠. "따르면"이나 조건법 중 하나를 빼요.
 
-**Élise** : "따르면"을 남기고 "réclament"로 쓸게요. 조건법은 말로 하기엔 너무 무거워요.
+**Élise** : "따르면"을 남기고 "요구합니다"로 쓸게요. 조건법은 말로 하기엔 너무 무거워요.
 
 **Mathilde** : 좋은 선택이에요. 그다음 청취자를 위한 기준, 그리고 두 입장.
 
@@ -503,7 +503,7 @@
 
 **Élise** : "현 단계에서는 아무것도 결정되지 않았고 내일 전까지 공식 성명은 예정되어 있지 않습니다." 시간을 잴게요.
 
-**Mathilde** : 몇 초죠?
+**Mathilde** : 지금 몇 초예요?
 
 **Élise** : 사십칠 초예요. 두 번째 문장의 "오늘 아침"을 빼면 사십오 초가 될 거예요.
 
@@ -531,7 +531,7 @@
 
 **Marc-Antoine** : 요컨대 각자 논거가 있군요. 그리고 앞으로는요, 엘리즈?
 
-**Élise** : 국제부장 마틸드 카람이 저녁 여섯 시 뉴스에서 이 사안을 다시 다룰 예정입니다.
+**Élise** : 저녁 여섯 시 뉴스에서 국제부장 마틸드 카람과 함께 이 사안을 다시 다루겠습니다.
 
 **Marc-Antoine** : 감사합니다, 엘리즈, 명확하고 신중한 정리였습니다. 열두 시 삼 분입니다, 스포츠로 넘어갑니다.
 
@@ -543,7 +543,7 @@
 
 **Élise** : 이십 유로쯤이에요. 부드러운 색을 좋아하는 것 같아요, 분홍이나 흰색이요.
 
-**Le fleuriste** : 그럼 작약은 어때요? 제철이지만 오래 가지는 않아요.
+**Le fleuriste** : 그럼 튤립은 어때요? 예쁘지만 오래 가지는 않아요.
 
 **Élise** : 장미는요? 꽃병에서 더 오래 갈까요?
 
@@ -591,7 +591,7 @@
 
 **Élise** : 건배, 그리고 생일 축하해요, 나디아. 도착한 뒤로 많이 가르쳐 줘서 고마워요.
 
-### 장면 10. Le bilan de la journée — 국제부, 저녁 6시 30분
+### 장면 10. Le bilan de la journée — 국제부, 오후 5시 30분
 
 **Mathilde** : 정오 방송 아주 깔끔했어요, 엘리즈. 출처 명확, 수치 정확, 두 입장 균형.
 
@@ -607,4 +607,4 @@
 
 **Mathilde** : 언제든 다시 와요. 좋은 기자는 처음 들은 말에서 멈추지 않아요.
 
-**Élise** : 기억할게요. 내일 봐요, 마틸드.
+**Élise** : 기억할게요. 좋은 저녁 보내세요, 마틸드.

@@ -18,7 +18,7 @@
 
 **Gaspard** : Julien, nous vous écoutons, Nadia est avec moi. Vous avez l'air essoufflé.
 
-**Julien** : Je sors d'un échange avec les ressources humaines du groupe. Mon contrat de correspondant ne sera pas renouvelé à son échéance, dans six semaines.
+**Julien** : Je sors d'un échange avec les ressources humaines du groupe. Mon contrat de correspondant ne sera pas renouvelé : il s'arrête dans cinq jours, trois jours avant la réunion.
 
 **Nadia** : Ils vous l'ont annoncé comme ça, au téléphone, sans en avertir la rédaction ?
 
@@ -58,13 +58,13 @@
 
 **Élise** : Quels critères ? Je dois avouer que, pour moi, les enjeux de défense restent assez abstraits.
 
-**Mathilde** : Voilà justement le problème : si l'on veut défendre une couverture, il faut d'abord montrer que le sujet touche tout le monde. Trois critères : l'impact, l'irréversibilité, l'asymétrie d'information.
+**Mathilde** : Voilà le problème : pour défendre une couverture, il faut montrer que le sujet touche tout le monde. Trois critères : l'impact, l'irréversibilité, l'asymétrie d'information.
 
 **Élise** : Pouvez-vous les expliquer un par un, avec un exemple ?
 
 **Mathilde** : L'impact : si les alliés décident de relever leur contribution, cela touche les impôts, les budgets sociaux, l'industrie, donc tes courses du samedi.
 
-**Élise** : Je vois. Et l'irréversibilité ?
+**Élise** : Ça, on le sent tout de suite. Et l'irréversibilité ?
 
 **Mathilde** : Un engagement chiffré pris à huis clos dans huit jours engage le pays pour dix ans. On ne rembobine pas une décision de cet ordre.
 
@@ -218,7 +218,7 @@
 
 **Élise** : Pour ma part, je signe tout de suite pour le pain.
 
-**Mathilde** : Gaspard, tu es sûr de ton pronostic sur Bernard ?
+**Mathilde** : Gaspard, vous êtes sûr de votre pronostic sur Bernard ?
 
 **Gaspard** : Il ne cédera pas pour Julien, mais pour la couverture des trois semaines, oui. Il est plus malin qu'il n'en a l'air.
 
@@ -254,19 +254,19 @@
 
 **Mathilde** : Ne me remercie pas, remercie Élise : c'est sa phrase qui a convaincu Bernard.
 
-**Julien** : Élise, tu es là ? Merci. Tu vas devenir une très mauvaise correspondante, tu vas trop bien résumer.
+**Julien** : Élise, tu es là ? Merci. Tu vas finir par me prendre mon poste, tu résumes trop bien.
 
-**Élise** : Ce n'est pas un défaut pour un correspondant. Quelle est votre priorité d'ici le sommet ?
+**Élise** : Ce n'est pas mon but, mais merci. Quelle est ta priorité d'ici le sommet ?
 
 **Julien** : Obtenir deux sources indépendantes pour la fourchette de pourcentage qui circule. Sans cela, pas de chiffre à l'antenne.
 
-**Mathilde** : Parfait. Et si tu n'y arrives pas, nous expliquerons à l'antenne que le chiffre reste invérifié.
+**Mathilde** : Parfait. Et si tu n'y arrives pas, nous expliquerons à l'antenne que le chiffre n'est pas vérifié.
 
 **Julien** : Les auditeurs préféreront toujours un « je ne sais pas » honnête à un chiffre inventé.
 
 **Élise** : Je note cette phrase, elle est trop belle pour que je la laisse passer.
 
-**Mathilde** : Allez, au travail. Huit jours, ce n'est pas long.
+**Mathilde** : Allez, au travail. Une semaine, ce n'est pas long.
 
 **Julien** : Je vous rappelle demain avec les premiers éléments. Bonne soirée à tous.
 
@@ -276,7 +276,7 @@
 
 **Yanis** : Lis-le à voix haute, je te dirai à quel moment je décroche.
 
-**Élise** : « Lundi prochain, des ministres se réuniront à Bruxelles pour décider qui paiera quoi pour la défense commune. »
+**Élise** : « Dans une semaine, des ministres se réuniront à Bruxelles pour décider qui paiera quoi pour la défense commune. »
 
 **Yanis** : Bon début. « Qui paiera quoi », c'est concret. Après ?
 
@@ -332,7 +332,7 @@
 
 **Gaspard** : 줄리앵, 말씀하세요, 나디아가 같이 있소. 숨이 가쁜 것 같은데요.
 
-**Julien** : 그룹 인사팀과 막 통화했습니다. 제 특파원 계약이 육 주 뒤 만료 때 갱신되지 않을 거라고 합니다.
+**Julien** : 그룹 인사팀과 막 통화했습니다. 제 특파원 계약은 갱신되지 않고 닷새 뒤에 끝난답니다. 회의 사흘 전이에요.
 
 **Nadia** : 이렇게 전화로, 편집국에는 알리지도 않고 통보했다고요?
 
@@ -372,13 +372,13 @@
 
 **Élise** : 어떤 기준이요? 솔직히 저한테 방위 문제는 여전히 꽤 추상적이에요.
 
-**Mathilde** : 바로 그게 문제야. 취재를 지키려면 먼저 그 주제가 모두에게 영향을 준다는 걸 보여 줘야 해. 세 가지 기준, 영향, 비가역성, 정보의 비대칭.
+**Mathilde** : 바로 그게 문제야. 취재를 지키려면 그 주제가 모두에게 영향을 준다는 걸 보여 줘야 해. 기준은 셋이야. 영향, 비가역성, 정보의 비대칭.
 
 **Élise** : 하나씩 예를 들어 설명해 주시겠어요?
 
 **Mathilde** : 영향. 동맹국들이 분담금을 올리기로 하면 세금, 사회 예산, 산업, 그러니까 네 토요일 장보기에까지 닿아.
 
-**Élise** : 알겠어요. 비가역성은요?
+**Élise** : 그건 바로 체감되겠네요. 비가역성은요?
 
 **Mathilde** : 팔 일 뒤 비공개로 합의된 수치 약속은 나라를 십 년 묶어. 그 정도 결정은 되돌릴 수 없어.
 
@@ -568,9 +568,9 @@
 
 **Mathilde** : 나한테 말고 엘리즈한테 해. 베르나르를 설득한 건 그 애의 문장이야.
 
-**Julien** : 엘리즈, 거기 있어? 고마워요. 요약을 너무 잘해서 아주 나쁜 특파원이 되겠네요.
+**Julien** : 엘리즈, 거기 있어요? 고마워요. 요약을 너무 잘해서 내 자리까지 뺏겠는걸요.
 
-**Élise** : 특파원에게 흠은 아니죠. 회의 전까지 최우선 과제는 뭔가요?
+**Élise** : 그럴 생각은 없지만 고마워요. 회의 전까지 최우선 과제는 뭐예요?
 
 **Julien** : 돌고 있는 비율 범위에 대해 독립적인 취재원 두 곳을 확보하는 거예요. 그렇지 않으면 방송에서 수치를 말하지 않습니다.
 
@@ -580,7 +580,7 @@
 
 **Élise** : 그 말은 적어 둘게요, 그냥 넘기기엔 너무 좋은 말이에요.
 
-**Mathilde** : 자, 일하자. 팔 일은 길지 않아.
+**Mathilde** : 자, 일하자. 일주일은 길지 않아.
 
 **Julien** : 내일 첫 소식 들고 다시 전화할게요. 모두 좋은 저녁 보내세요.
 
@@ -588,9 +588,9 @@
 
 **Élise** : 야니스, 네 눈이 필요해. 회의 전날 내보낼 이 분짜리 해설을 쓰고 있어. 명확한지 말해 줘.
 
-**Yanis** : 소리 내어 읽어 줘, 어디서 흥미가 떨어지는지 말해 줄게.
+**Yanis** : 소리 내어 읽어 주세요, 어디서 흥미가 떨어지는지 말씀드릴게요.
 
-**Élise** : "다음 주 월요일, 장관들이 브뤼셀에 모여 공동 방위에 누가 무엇을 낼지 결정합니다."
+**Élise** : "일주일 뒤, 장관들이 브뤼셀에 모여 공동 방위에 누가 무엇을 낼지 결정합니다."
 
 **Yanis** : 좋은 시작이에요. "누가 무엇을 낼지"는 구체적이죠. 그다음은요?
 
@@ -598,7 +598,7 @@
 
 **Yanis** : 추상적이지 않게 수치를 하나 넣을 수도 있겠어요.
 
-**Élise** : 아직은 아니야, 줄리앵이 취재원 둘을 못 구했어. 대신 "국가 부와 대비한 비율 금액은 확인되지 않았습니다"라고 쓸게.
+**Élise** : 아직은 아니야, 줄리앵이 취재원 둘을 못 구했어. 대신 "국부 대비 비율로 표시된 금액은 확인되지 않았습니다"라고 쓸게.
 
 **Yanis** : 진지하지만 지루하진 않네요. 두 진영 문장은 유지할래요, 양쪽 댓글러가 다 좋아할 거예요.
 
@@ -612,4 +612,4 @@
 
 **Élise** : 주간 코너로 쓸 수도 있겠네. 가스파르의 동의를 받아서 이어 가 보자.
 
-**Nadia** : 소를 앞서 쟁기를 달지는 말자. 먼저 원고부터 써.
+**Nadia** : 소 앞에 쟁기를 매지는 말자, 순서대로 하자고. 먼저 원고부터 써.

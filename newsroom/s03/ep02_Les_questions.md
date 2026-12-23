@@ -16,7 +16,7 @@
 
 ### 장면 1. Quatre thèmes — 회의실, 아침
 
-**Gaspard** : Les règles sont signées, il reste l'essentiel : les questions. Quatre thèmes, vingt-cinq minutes chacun. Je vous écoute.
+**Gaspard** : Les règles sont signées, il reste l'essentiel : les questions. Quatre thèmes, vingt-cinq minutes chacun. Qui a une idée de thèmes ?
 
 **Élise** : J'ai pensé au logement, aux transports, à la propreté de la ville et à l'emploi.
 
@@ -174,11 +174,11 @@
 
 **Élise** : Du genre : « Ma question était précise : combien de logements ? »
 
-**Josiane** : Oui, c'est ça. Et si tu devais couper un candidat, tu dis son nom avant : « Monsieur Delaunay, une seconde. »
+**Josiane** : Oui, c'est ça. Et si tu dois couper un candidat, tu dis son nom avant : « Monsieur Delaunay, une seconde. »
 
 **Élise** : Pourquoi dire le nom avant de couper ?
 
-**Josiane** : Parce que cela capte son attention. Sans nom, il continue de parler et vous parlez en même temps.
+**Josiane** : Parce que cela capte son attention. Sans nom, il continue de parler et vous parlez tous les deux en même temps.
 
 **Élise** : Je note : nom, courte demande, relance. Et si c'est l'autre qui répond ?
 
@@ -266,13 +266,13 @@
 
 **Élise** : Je reverrai l'équilibre : trois ouvertes, deux fermées, une relance prête.
 
-**Gaspard** : Parfait. Et pour les questions de réserve, prévoyez-en une sur la fermeture de l'usine de Valmont, au cas où.
+**Gaspard** : Parfait. Et pour les questions de réserve, prévois-en une sur la fermeture de l'usine de Valmont, au cas où.
 
 **Nadia** : Elle est sensible. Les deux camps risquent de se servir de cette question pour parler de défense et de dépenses militaires.
 
 **Gaspard** : Raison de plus pour la formuler avec précaution. Ce sera un sujet à part, plus tard dans la campagne.
 
-**Élise** : Je prépare un brouillon, et je vous le montre avant de l'envoyer aux deux équipes.
+**Élise** : Je prépare un brouillon, et je te le montre avant de l'envoyer aux deux équipes.
 
 ### 장면 10. Écouter la réponse — 복도, 저녁
 
@@ -329,7 +329,7 @@
 
 ### 장면 1. Quatre thèmes — 회의실, 아침
 
-**Gaspard** : 규칙은 서명됐고, 이제 핵심인 질문이 남았어요. 주제 넷, 각 25분. 의견 들어 봅시다.
+**Gaspard** : 규칙은 서명됐고, 이제 핵심인 질문이 남았어요. 주제 넷, 각 25분. 주제 아이디어 있는 사람?
 
 **Élise** : 주거, 교통, 도시 청결, 일자리를 생각했어요.
 
@@ -397,7 +397,7 @@
 
 **Clémence** : 그렇지, 샌드위치 규칙이야. 열린 질문으로 시작하고, 닫힌 질문으로 확인하고, 열린 질문으로 설명을 듣는 거지.
 
-**Élise** : 그러니까, “청년들을 어떻게 살게 하려 했습니까?” 다음 “몇 채입니까?” 그다음 “왜 그 숫자죠?”네요.
+**Élise** : 그러니까, “청년들의 주거를 어떻게 해결하려 하셨습니까?” 다음 “몇 채입니까?” 그다음 “왜 그 숫자죠?”네요.
 
 **Clémence** : 아주 좋아. “왜”는 마지막에 둬, 아니면 후보가 구체적인 건 하나도 말하지 않고 변명만 하게 되니까.
 
@@ -565,27 +565,27 @@
 
 ### 장면 9. Le veto — 회의실, 늦은 오후
 
-**Gaspard** : 최종 목록 읽었어요. 질문 24개, 그중 8개가 청취자 질문. 잘했어요, 엘리즈.
+**Gaspard** : 최종 목록 읽었어. 질문 24개, 그중 8개가 청취자 질문이야. 잘했어, 엘리즈.
 
 **Élise** : 감사합니다. 나디아가 유도 질문 네 개를 지웠고, 클레망스가 되묻기를 도와주셨어요.
 
-**Gaspard** : 이의는 하나뿐입니다. 예산 질문이 너무 전문적이에요. “부채 비율은 얼마입니까?”
+**Gaspard** : 이의는 하나뿐이야. 예산 질문이 너무 전문적이야. “부채 비율은 얼마입니까?”
 
 **Élise** : 단순화할 수 있어요. “시가 쓰는 1유로마다 얼마를 빌렸습니까?”
 
-**Gaspard** : 낫네요. 청취자가 재무를 공부하지 않고도 이해하겠어요. 또 하나, 일자리 주제에 닫힌 질문이 너무 많아요.
+**Gaspard** : 낫네. 청취자가 재무를 공부하지 않고도 이해하겠어. 또 하나, 일자리 주제에 닫힌 질문이 너무 많아.
 
 **Nadia** : 저도 동의해요. “예, 아니요”를 다섯 번 이어 가면 토론이 심문이 돼요.
 
 **Élise** : 균형을 다시 보겠습니다. 열린 질문 셋, 닫힌 질문 둘, 되묻기 하나를 준비하죠.
 
-**Gaspard** : 좋습니다. 예비 질문으로 발몽 공장 폐쇄에 관한 것도 하나 준비하세요, 만일을 대비해서요.
+**Gaspard** : 좋아. 예비 질문으로 발몽 공장 폐쇄에 관한 것도 하나 준비해 둬, 만일을 대비해서.
 
 **Nadia** : 민감해요. 두 캠프가 그 질문을 국방과 군사비 얘기로 끌고 갈 수 있어요.
 
-**Gaspard** : 그럴수록 조심스럽게 만들어야죠. 캠페인 후반에 따로 다룰 주제가 될 겁니다.
+**Gaspard** : 그럴수록 조심스럽게 만들어야지. 캠페인 후반에 따로 다룰 주제가 될 거야.
 
-**Élise** : 초안을 만들어서 두 캠프에 보내기 전에 보여 드리겠습니다.
+**Élise** : 초안을 만들어서 두 캠프에 보내기 전에 보여 줄게요.
 
 ### 장면 10. Écouter la réponse — 복도, 저녁
 

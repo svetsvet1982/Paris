@@ -64,7 +64,7 @@
 
 **Élise** : Alors c'est jouable. Je viens avec une amie. À tout à l'heure !
 
-*(Elle raccroche et lit un message de Gaspard : « Ne soyez pas en retard. »)*
+*(Elle raccroche et lit un message de Gaspard : « Ne sois pas en retard. »)*
 
 **Yanis** : Tu parlais à qui ? On t'entendait dans toute la rame.
 
@@ -72,13 +72,13 @@
 
 **Yanis** : Je ne me moque pas. Mais négocie : sur ce genre d'annonces, personne ne paie le prix affiché.
 
-**Élise** : Tiens, justement, je m'entraîne avant d'aller voir Gaspard à la table.
+**Élise** : Justement, je m'entraîne : Gaspard négocie toute la journée, et moi, ce soir, face à ce vendeur.
 
-### 장면 3. L'ouverture — 이층 회의실, 오전
+### 장면 3. L'ouverture — 삼 층 회의실, 오전
 
 **Le directeur délégué** : Merci d'être venus. Mon groupe souhaite avancer vite : nous avons besoin d'une réponse avant la fin du mois.
 
-**Gaspard** : Nous aussi voulons avancer, à condition que vous bougiez comme nous. Ce que nous apportons, c'est un cadre précis.
+**Gaspard** : Nous aussi, nous voulons avancer, à condition que vous bougiez autant que nous. Ce que nous apportons, c'est un cadre précis.
 
 **Le directeur délégué** : Un cadre, je veux bien. Mais pas un carcan. Un groupe qui investit doit pouvoir orienter ses actifs.
 
@@ -124,9 +124,9 @@
 
 **Élise** : « Si je fais ceci, alors je vous demande cela. » Je le note.
 
-**Nadia** : Allez, retourne au standard, je rejoins la salle. La reprise est dans cinq minutes.
+**Nadia** : Allez, retourne à ton poste, je rejoins la salle. La reprise est dans cinq minutes.
 
-### 장면 5. La deuxième manche — 이층 회의실, 정오 무렵
+### 장면 5. La deuxième manche — 삼 층 회의실, 정오 무렵
 
 **Le directeur délégué** : J'ai consulté mes équipes. Nous pouvons garantir la liberté éditoriale sur l'information générale, mais pas sur les contenus publicitaires.
 
@@ -176,7 +176,7 @@
 
 **Le vendeur** : Une cire d'abeille, vous en trouvez en droguerie. Appliquez-la en couche fine, deux fois.
 
-**Clémence** : Tu vois, Élise ? Il a bougé de douze euros, mais il a aussi obtenu de t'éviter une négociation de plus.
+**Clémence** : Tu vois, Élise ? Il a baissé son prix de douze euros, mais il a vendu dans la soirée, sans attendre un autre acheteur.
 
 **Élise** : Chaque partie a gagné quelque chose, c'est ça le principe ?
 
@@ -186,7 +186,7 @@
 
 **Élise** : Pas d'inquiétude. À trois ? Un, deux, trois !
 
-### 장면 7. Le retour de séance — 이층 회의실, 저녁 여섯 시
+### 장면 7. Le retour de séance — 삼 층 회의실, 오후 네 시
 
 **Gaspard** : Reprenons, monsieur le directeur. Nous avons convenu de trois points : le comité à parité, les quinze mois, le sursis jusqu'à la revue budgétaire.
 
@@ -242,7 +242,7 @@
 
 ### 장면 9. Le relevé de conclusions — 편집국 작은 방, 저녁 여덟 시
 
-**Nadia** : Je commence par le préambule. « Les parties se sont rencontrées le même jour, dans un esprit de dialogue. » Trop mou ?
+**Nadia** : Je commence par le préambule. « Les parties se sont rencontrées ce jour, dans un esprit de dialogue. » Trop mou ?
 
 **Clémence** : Il faut un préambule mou : c'est le seul endroit où l'on peut être aimable sans rien lâcher.
 
@@ -286,11 +286,11 @@
 
 **Tom** : Eh, c'est quoi cette planche ? Tu rénoves le plateau ?
 
-**Élise** : C'est mon bureau, Tom. Il m'a coûté soixante-dix-huit euros et deux étages de sueur.
+**Élise** : C'est mon bureau, Tom. Il m'a coûté soixante-dix-huit euros et trois étages de sueur. Je repasse prendre mes clés avant de le monter chez moi.
 
 **Tom** : Soixante-dix-huit, tu l'as négocié ? Bravo, tu fais des progrès.
 
-**Élise** : Un pas pour un pas, comme Nadia me l'a appris. J'ai obtenu douze euros de moins, et le vendeur a obtenu que je ne revienne pas.
+**Élise** : Un pas pour un pas, comme Nadia me l'a appris. J'ai obtenu douze euros de moins, et le vendeur a obtenu de vendre le soir même.
 
 **Tom** : Et en haut, ça s'est joué comment ? Gaspard a gagné ?
 
@@ -300,7 +300,7 @@
 
 **Élise** : Tu as raison. Mais cette fois, je crois que c'est un « peut-être » qui a des chances de se transformer en « oui ».
 
-**Tom** : Allez, je t'aide à monter cette chose avant que Josiane ne nous demande de dégager le couloir.
+**Tom** : Allez, je t'aide à porter cette chose avant que Josiane ne nous demande de dégager le couloir.
 
 **Élise** : Merci, Tom. Un, deux, trois, on y va !
 
@@ -310,11 +310,11 @@
 
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
-| 1 | ce que nous ne céderons jamais | B2 | [협상] 양보하다, 한발 물러서다 | 장면 1 |
+| 1 | ce que nous ne céderons jamais | B2 | [협상] 우리가 절대 내주지 않을 것 | 장면 1 |
 | 2 | contre quelque chose | B1 | [협상] 대가로, 맞바꿔서 | 장면 1 |
 | 3 | à condition que + subjonctif | B2 | [협상] ~라는 조건으로 | 장면 3 |
 | 4 | un pas pour un pas | B2 | [협상] 한 걸음에 한 걸음, 맞교환으로 | 장면 4 |
-| 5 | dans ces conditions | B1 | [흥정] 그 상태라면 가격이 얼마인가요? | 장면 6 |
+| 5 | dans ces conditions | B1 | [흥정] 그런 상태라면, 그런 조건이라면 | 장면 6 |
 | 6 | Pouvez-vous aller jusqu'à… ? | B1 | [흥정] ~까지 해 주실 수 있나요? | 장면 6 |
 | 7 | Marché conclu. | B1 | [협상] 거래 성사입니다. | 장면 6 |
 | 8 | tel quel | B2 | [흥정] 있는 그대로 | 장면 6 |
@@ -357,7 +357,7 @@
 
 **Clémence** : 그쪽 대표가 완강하게 나오면 고집부리지 말고 휴회를 요청하자.
 
-**Gaspard** : 좋아요. 열 시, 이층 회의실에서. 시간을 지키세요. 지각은 우리가 그쪽에 주는 첫 선물이 될 테니까.
+**Gaspard** : 좋아요. 열 시, 삼 층 회의실에서. 시간을 지키세요. 지각은 우리가 그쪽에 주는 첫 선물이 될 테니까.
 
 ### 장면 2. Une annonce sur le Net — 지하철 안, 아침
 
@@ -381,7 +381,7 @@
 
 **Élise** : 그럼 해 볼 만하네요. 친구랑 같이 갈게요. 이따 봬요!
 
-*(그녀는 전화를 끊고 가스파르의 메시지를 읽는다. "늦지 마세요.")*
+*(그녀는 전화를 끊고 가스파르의 메시지를 읽는다. "늦지 마.")*
 
 **Yanis** : 누구랑 통화한 거예요? 전동차 전체에 들렸어요.
 
@@ -389,9 +389,9 @@
 
 **Yanis** : 안 놀려요. 그런데 흥정하세요. 이런 광고에서는 아무도 표시된 가격을 다 내지 않아요.
 
-**Élise** : 마침 잘됐네, 사측과 협상하는 가스파르를 보러 가기 전에 연습 중이야.
+**Élise** : 마침 잘됐네. 가스파르는 하루 종일 협상하고, 나는 오늘 저녁 그 판매자와 협상하니까 연습 중이야.
 
-### 장면 3. L'ouverture — 이층 회의실, 오전
+### 장면 3. L'ouverture — 삼 층 회의실, 오전
 
 **Le directeur délégué** : 와 주셔서 감사합니다. 우리 그룹은 속도를 내고 싶습니다. 이달 말 전에 답이 필요합니다.
 
@@ -435,15 +435,15 @@
 
 **Nadia** : 그럼 오늘 저녁 중고 책상을 연습 무대로 삼아. 최고의 훈련장이니까.
 
-**Élise** : 언니는 어떻게 공격적으로 보이지 않고 그렇게 해요?
+**Élise** : 나디아는 어떻게 공격적으로 보이지 않고 그렇게 해요?
 
 **Nadia** : 대가를 비난이 아니라 당연한 이치처럼 제시해. "제가 이걸 하면, 그러면 이걸 부탁드립니다."
 
 **Élise** : "제가 이걸 하면, 그러면 이걸 부탁드립니다." 적어 둘게요.
 
-**Nadia** : 자, 접수대로 돌아가. 나는 회의실로 갈게. 오 분 뒤에 재개야.
+**Nadia** : 자, 네 자리로 돌아가. 나는 회의실로 갈게. 오 분 뒤에 재개야.
 
-### 장면 5. La deuxième manche — 이층 회의실, 정오 무렵
+### 장면 5. La deuxième manche — 삼 층 회의실, 정오 무렵
 
 **Le directeur délégué** : 우리 팀과 상의했습니다. 일반 보도에 대한 편집의 자유는 보장할 수 있지만, 광고 콘텐츠는 안 됩니다.
 
@@ -485,7 +485,7 @@
 
 **Le vendeur** : 칠십오는 정말 낮아요. 팔십에 해 주시면 첫 부분을 계단으로 같이 들어 드릴게요.
 
-**Clémence** : 후한 제안이네요. 칠십팔에 더 이상 말하지 않기로 하죠. 선생님도 시간을 아끼고 저희도 아끼고요.
+**Clémence** : 후한 제안이네요. 칠십팔에 더 이상 흥정하지 않기로 하죠. 선생님도 시간을 아끼고 저희도 아끼고요.
 
 **Le vendeur** : 사업 수완이 보통이 아니시네요! 칠십팔, 좋습니다.
 
@@ -493,7 +493,7 @@
 
 **Le vendeur** : 밀랍 왁스예요. 철물점에서 찾을 수 있어요. 얇게 두 번 바르세요.
 
-**Clémence** : 봤지, 엘리즈? 이 분은 십이 유로를 양보했지만, 그 대신 협상 한 번을 더 피하게 됐어.
+**Clémence** : 봤지, 엘리즈? 이 분은 십이 유로를 깎아 줬지만, 다른 구매자를 기다리지 않고 저녁에 바로 팔았어.
 
 **Élise** : 양쪽이 각자 뭔가를 얻는 거, 그게 원리죠?
 
@@ -503,7 +503,7 @@
 
 **Élise** : 걱정 마세요. 셋에 갈까요? 하나, 둘, 셋!
 
-### 장면 7. Le retour de séance — 이층 회의실, 저녁 여섯 시
+### 장면 7. Le retour de séance — 삼 층 회의실, 오후 네 시
 
 **Gaspard** : 재개합시다, 위임 이사님. 세 가지는 합의했습니다. 동수 위원회, 열다섯 달, 예산 검토까지의 유예.
 
@@ -559,7 +559,7 @@
 
 ### 장면 9. Le relevé de conclusions — 편집국 작은 방, 저녁 여덟 시
 
-**Nadia** : 서문부터 쓸게요. "양측은 같은 날 대화의 정신으로 만났다." 너무 밋밋한가요?
+**Nadia** : 서문부터 쓸게요. "양측은 이날 대화의 정신으로 만났다." 너무 밋밋한가요?
 
 **Clémence** : 서문은 밋밋해야 해. 아무것도 내주지 않고 상냥할 수 있는 유일한 자리거든.
 
@@ -603,11 +603,11 @@
 
 **Tom** : 어, 이 판자는 뭐야? 스튜디오를 개조해?
 
-**Élise** : 내 책상이야, 톰. 칠십팔 유로에 사 층까지 땀을 흘리면서 샀지.
+**Élise** : 내 책상이야, 톰. 칠십팔 유로에 사 층 계단의 땀까지 치렀지. 집으로 올리기 전에 열쇠를 가지러 잠깐 들렀어.
 
 **Tom** : 칠십팔? 네가 흥정했다고? 대단하네, 실력이 늘었어.
 
-**Élise** : 한 걸음에 한 걸음, 나디아가 가르쳐 준 대로야. 나는 십이 유로를 깎았고 판매자는 내가 다시 안 오게 만들었어.
+**Élise** : 한 걸음에 한 걸음, 나디아가 가르쳐 준 대로야. 나는 십이 유로를 깎았고 판매자는 그날 저녁에 바로 팔았지.
 
 **Tom** : 위층은 어떻게 됐어? 가스파르가 이겼어?
 

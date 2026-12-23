@@ -52,13 +52,13 @@
 
 **Élise** : Avant que vous commenciez, je dois vous avouer que je ne suis pas spécialiste du son.
 
-**Aubertin** : Pas de souci, ce n'est pas un problème. Je vais essayer d'être clair.
+**Aubertin** : Pas de souci, c'est très courant. Je vais essayer d'être clair.
 
 **Élise** : Si un mot technique vous échappe, je vous arrêterai poliment. Ça vous va ?
 
 **Aubertin** : Avec plaisir. Les gens n'osent jamais, et ils repartent sans avoir compris.
 
-**Élise** : Alors, première question : quand vous parlez d'« analyse spectrale », qu'est-ce que c'est exactement ?
+**Élise** : Alors, première question : quand on parle d'« analyse spectrale », qu'est-ce que c'est exactement ?
 
 **Aubertin** : C'est une image du son : en bas, les graves, en haut, les aigus, et les couleurs montrent l'intensité.
 
@@ -120,9 +120,9 @@
 
 **Élise** : Pourriez-vous reformuler plus simplement ? Je veux être sûre de bien répéter à l'antenne.
 
-**Aubertin** : Disons : la respiration sonne comme une photo retouchée, sans aucun grain.
+**Aubertin** : Disons que la respiration sonne comme une photo retouchée, sans aucun grain.
 
-**Élise** : Très parlant. Et la « pièce », que vous évoquiez au début ?
+**Élise** : Très parlant. Et la « pièce », c'est-à-dire l'acoustique de l'endroit où l'on a enregistré ?
 
 **Aubertin** : Le bruit de fond est identique du début à la fin, alors que la voix change d'intensité.
 
@@ -168,7 +168,7 @@
 
 **Élise** : Voilà mon bilan : trois anomalies, mais aucune ne suffit à elle seule.
 
-**Gaspard** : Énumérez-les-moi sans jargon. Je veux pouvoir les répéter à Bernard.
+**Gaspard** : Énumère-les-moi sans jargon. Je veux pouvoir les répéter à Bernard.
 
 **Élise** : Un : la coupure nette des aigus. Deux : un motif qui se répète comme un papier peint. Trois : une respiration trop parfaite.
 
@@ -182,15 +182,15 @@
 
 **Nadia** : Je peux demander des discours publics au service des archives. Il en existe des heures.
 
-**Gaspard** : Faites-le. Et Élise, quels mots avez-vous demandé à l'expert de simplifier ?
+**Gaspard** : Fais-le. Et toi, Élise, quels mots as-tu demandé à l'expert de simplifier ?
 
 **Élise** : « Analyse spectrale », « compression », « inspiration ». J'ai aussi dû lui demander de reformuler deux fois.
 
-**Gaspard** : Et vous n'avez pas honte ? Moi, à votre âge, je faisais semblant de comprendre.
+**Gaspard** : Et tu n'as pas honte ? Moi, à ton âge, je faisais semblant de comprendre.
 
 **Élise** : Honte, un peu. Mais mieux vaut rougir cinq minutes que se tromper à l'antenne.
 
-**Gaspard** : Bien dit. Gardez cette habitude. Elle vous servira toute votre carrière.
+**Gaspard** : Bien dit. Garde cette habitude. Elle te servira toute ta carrière.
 
 **Nadia** : Je note aussi la liste des deux laboratoires, que je vais contacter dès cet après-midi.
 
@@ -272,7 +272,7 @@
 
 **Yanis** : Gratuit, mais cite-moi à la fin du journal, au moins !
 
-**Élise** : Je ne cite pas mes collègues pour une phrase de dix mots, Yanis.
+**Élise** : Je ne cite pas mes collègues pour une phrase de douze mots, Yanis.
 
 **Yanis** : Alors un café, plus tard ? Ce sera mon prix.
 
@@ -298,7 +298,7 @@
 
 **Nadia** : Raisonnable. Je l'enregistre ce soir pour le journal de demain matin.
 
-**Gaspard** : Élise, une dernière chose : vous avez très bien su demander de l'aide à quelqu'un qui en savait plus que vous.
+**Gaspard** : Élise, une dernière chose : tu as très bien su demander de l'aide à quelqu'un qui en savait plus que toi.
 
 **Élise** : Merci. J'ai compris que se faire expliquer, c'est aussi une manière de ne pas se tromper.
 
@@ -306,7 +306,7 @@
 
 *((Élise, pensive) Elle relit sa liste de mots simplifiés et sourit : « papier peint », « photo retouchée », « radiographie ».)*
 
-**Nadia** : Allez, rentrez toutes les deux. Demain, nous aurons peut-être de quoi alimenter le dossier.
+**Nadia** : Allez, rentrez tous. Demain, nous aurons peut-être de quoi alimenter le dossier.
 
 **Élise** : À demain, alors. Et merci pour votre confiance.
 
@@ -376,13 +376,13 @@
 
 **Élise** : 시작하기 전에 고백하자면, 저는 소리 전문가가 아니에요.
 
-**Aubertin** : 걱정 마세요, 문제 안 됩니다. 명확하게 말하도록 노력할게요.
+**Aubertin** : 걱정 마세요, 흔한 일입니다. 명확하게 말하도록 노력할게요.
 
 **Élise** : 전문 용어가 튀어나오면 정중하게 끊을게요. 괜찮으시죠?
 
 **Aubertin** : 기꺼이요. 사람들은 절대 끊지 못하고 이해 못 한 채로 돌아가거든요.
 
-**Élise** : 그럼 첫 질문입니다. '스펙트럼 분석'이라고 하실 때 그게 정확히 뭔가요?
+**Élise** : 그럼 첫 질문입니다. '스펙트럼 분석'이라고 할 때 그게 정확히 뭔가요?
 
 **Aubertin** : 소리의 그림이에요. 아래쪽엔 저음, 위쪽엔 고음이 있고, 색은 세기를 나타냅니다.
 
@@ -446,7 +446,7 @@
 
 **Aubertin** : 이렇게 말해 볼게요. 숨소리가 잡티 하나 없이 보정된 사진 같다고요.
 
-**Élise** : 아주 와닿네요. 처음에 말씀하신 '방'은요?
+**Élise** : 아주 와닿네요. 그럼 '방', 그러니까 녹음된 장소의 음향 환경은요?
 
 **Aubertin** : 배경 소음은 처음부터 끝까지 똑같은데 목소리 세기는 변해요.
 
@@ -492,7 +492,7 @@
 
 **Élise** : 제 정리는 이렇습니다. 이상 징후가 세 가지 있지만 어느 하나만으로는 충분하지 않아요.
 
-**Gaspard** : 전문 용어 없이 나열해 보세요. 베르나르에게 되풀이할 수 있어야 하니까요.
+**Gaspard** : 전문 용어 없이 나열해 봐. 베르나르에게 되풀이할 수 있어야 하니까.
 
 **Élise** : 하나, 고음의 깔끔한 절단. 둘, 벽지처럼 반복되는 무늬. 셋, 지나치게 완벽한 호흡.
 
@@ -506,15 +506,15 @@
 
 **Nadia** : 내가 자료실에 공개 연설을 요청할게. 몇 시간 분량이 있어.
 
-**Gaspard** : 그렇게 해요. 그리고 엘리즈, 전문가에게 어떤 용어를 쉽게 풀어 달라고 했습니까?
+**Gaspard** : 그렇게 해. 그리고 엘리즈, 넌 전문가에게 어떤 용어를 쉽게 풀어 달라고 했지?
 
 **Élise** : '스펙트럼 분석', '압축', '들숨'이요. 두 번 다시 말해 달라고도 했어요.
 
-**Gaspard** : 부끄럽진 않았습니까? 나는 당신 나이 때 이해하는 척했는데.
+**Gaspard** : 부끄럽진 않았어? 나는 네 나이 때 이해하는 척했는데.
 
 **Élise** : 조금은요. 하지만 방송에서 틀리는 것보다 오 분 얼굴 붉히는 편이 낫죠.
 
-**Gaspard** : 잘 말했습니다. 그 습관을 유지하세요. 평생 도움이 될 겁니다.
+**Gaspard** : 잘 말했어. 그 습관을 유지해. 평생 도움이 될 거야.
 
 **Nadia** : 두 연구소 목록도 적어 두고, 오늘 오후에 바로 연락할게요.
 
@@ -596,7 +596,7 @@
 
 **Yanis** : 무료야, 하지만 적어도 뉴스 끝에 내 이름은 언급해 줘!
 
-**Élise** : 열 단어짜리 문장 하나로 동료를 인용하진 않아, 야니스.
+**Élise** : 열두 단어짜리 문장 하나로 동료를 인용하진 않아, 야니스.
 
 **Yanis** : 그럼 나중에 커피 한 잔? 그게 내 값이야.
 
@@ -622,14 +622,14 @@
 
 **Nadia** : 합리적이네요. 오늘 저녁에 녹음해서 내일 아침 뉴스에 쓸게요.
 
-**Gaspard** : 엘리즈, 마지막으로 하나. 당신보다 더 아는 사람에게 도움을 잘 청했습니다.
+**Gaspard** : 엘리즈, 마지막으로 하나. 너보다 더 아는 사람에게 도움을 아주 잘 청했어.
 
 **Élise** : 감사합니다. 설명을 청하는 것도 틀리지 않는 한 방법이란 걸 깨달았어요.
 
-**Gaspard** : 그리고 그건 약함이 아닙니다. 방법이에요.
+**Gaspard** : 그리고 그건 약함이 아니야. 방법이지.
 
 *((엘리즈, 생각에 잠겨) 그녀는 쉬운 말로 바꾼 단어 목록을 다시 읽고 미소 짓는다. '벽지', '보정된 사진', '엑스레이'.)*
 
-**Nadia** : 자, 두 사람 다 들어가요. 내일이면 파일을 채울 거리가 생길지도 몰라요.
+**Nadia** : 자, 다들 들어가요. 내일이면 사건 파일을 채울 거리가 생길지도 몰라요.
 
 **Élise** : 그럼 내일 뵐게요. 믿어 주셔서 감사해요.

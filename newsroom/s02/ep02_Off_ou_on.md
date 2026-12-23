@@ -18,7 +18,7 @@
 
 **Élise** : Nadia, avant jeudi, j'ai besoin que tu m'expliques les mots exacts. « Off », « on », « sous couvert d'anonymat »... je les mélange.
 
-**Nadia** : Bonne idée de poser ça à plat. « On the record », c'est ce que la personne accepte de voir citer, avec son nom.
+**Nadia** : Bonne idée de poser ça à plat. « On the record », c'est ce que la personne accepte qu'on cite, avec son nom.
 
 **Élise** : Et « off the record » ? Je crois que c'est tout ce qui ne doit jamais sortir.
 
@@ -82,13 +82,13 @@
 
 **Élise** : Un : je ne signe aucun document qui m'empêche de vérifier l'information ailleurs.
 
-**Gaspard** : Bien. Deux ?
+**Gaspard** : Bien. Et s'il te demande de t'engager à ne jamais publier ?
 
-**Élise** : Deux : je ne m'engage pas à ne jamais publier. Il peut renoncer à parler, mais l'information, elle, appartient au public.
+**Élise** : Là, c'est ma deuxième ligne rouge : je ne m'engage pas à ne jamais publier. Il peut renoncer à parler, mais l'information, elle, appartient au public.
 
-**Gaspard** : Pas tout à fait « appartient au public », mais je comprends l'idée. Trois ?
+**Gaspard** : Pas tout à fait « appartient au public », mais je comprends l'idée. Et vis-à-vis de l'entreprise ?
 
-**Élise** : Trois : l'entreprise doit pouvoir répondre avant la diffusion. C'est le droit de réponse.
+**Élise** : Elle doit pouvoir répondre avant la diffusion. C'est le droit de réponse.
 
 **Gaspard** : Parfait. Maintenant, qu'est-ce que tu peux lâcher ? Une négociation, c'est aussi savoir céder.
 
@@ -128,11 +128,11 @@
 
 **Le serveur** : Très bien, je vous apporte l'eau tout de suite. Bon appétit d'avance.
 
-**Castan** : Avant de parler, une question. Vous avez apporté quelque chose ? J'ai lu que vous prépariez un tableau.
+**Castan** : Avant de parler, une question. Vous avez apporté quelque chose ? Cette pochette a l'air de contenir des devoirs.
 
 **Élise** : Oui, une feuille avec cinq mots et leur définition. Je voudrais qu'on parle exactement la même langue.
 
-**Castan** : C'est drôle, personne ne m'a jamais proposé ça. Allez-y, je lis.
+**Castan** : C'est drôle, personne ne m'a jamais proposé ça. Montrez-moi, je lis.
 
 **Élise** : Prenez votre temps. Dites-moi si une définition vous paraît floue, on la corrigera ensemble.
 
@@ -156,7 +156,7 @@
 
 **Castan** : Une douzaine, peut-être moins. Donc je serais dans le lot.
 
-**Élise** : Dans ce cas, je propose de ne diffuser qu'avec un second document venu d'ailleurs, pour que personne ne remonte jusqu'à vous.
+**Élise** : Dans ce cas, je propose de ne diffuser que si nous avons un second document venu d'ailleurs, pour que personne ne remonte jusqu'à vous.
 
 **Castan** : Un second document venu d'ailleurs... C'est une vraie protection, ça. Je n'y avais pas pensé.
 
@@ -174,7 +174,7 @@
 
 **Castan** : Relire, c'est bien. Mais je voudrais pouvoir refuser une phrase si elle m'inquiète.
 
-**Élise** : Je ne peux pas vous donner un droit de veto sur le contenu. En revanche, vous pourrez demander qu'on la reformule.
+**Élise** : Je ne peux pas vous donner un droit de veto sur le contenu. En revanche, vous pourrez demander qu'on reformule la phrase.
 
 **Castan** : Et si la reformulation me gêne encore ?
 
@@ -210,7 +210,7 @@
 
 **Élise** : Je ne dirai pas « sûre ». Je dirai : sauf si un concurrent sort l'information avant nous. Dans ce cas, je vous appelle immédiatement.
 
-**Castan** : Honnêtement, c'est la première fois qu'on me dit « sauf si ». Ça me fait plus confiance que « promis ».
+**Castan** : Honnêtement, c'est la première fois qu'on me dit « sauf si ». Ça m'inspire plus confiance que « promis ».
 
 **Élise** : Un engagement qui a des limites claires, c'est un engagement qu'on peut tenir.
 
@@ -228,7 +228,7 @@
 
 **Élise** : Puis-je résumer ce qu'on s'est dit, pour qu'il n'y ait aucun malentendu ?
 
-**Castan** : Faites, je vous écoute. Je prends mon café.
+**Castan** : Faites, mais lentement : je veux peser chaque mot. Je prends mon café.
 
 **Élise** : Un : vos paroles restent off, je ne les cite pas. Deux : les documents ne sortent qu'authentifiés, avec un second document venu d'ailleurs.
 
@@ -416,13 +416,13 @@
 
 **Élise** : 하나, 다른 곳에서 정보를 확인하지 못하게 막는 문서에는 서명하지 않아요.
 
-**Gaspard** : 좋아. 둘은?
+**Gaspard** : 좋아. 그가 영원히 보도하지 않겠다고 약속해 달라고 하면?
 
-**Élise** : 둘, 영원히 보도하지 않겠다고는 약속하지 않아요. 그는 말하기를 그만둘 수 있지만 정보는 공공의 것이니까요.
+**Élise** : 그건 제 두 번째 레드라인이에요. 영원히 보도하지 않겠다고는 약속하지 않아요. 그는 말하기를 그만둘 수 있지만 정보는 공공의 것이니까요.
 
-**Gaspard** : "공공의 것"까진 아니지만 취지는 알겠다. 셋은?
+**Gaspard** : "공공의 것"까진 아니지만 취지는 알겠다. 회사 쪽에 대해서는?
 
-**Élise** : 셋, 방송 전에 회사가 답변할 수 있어야 해요. 반론권이죠.
+**Élise** : 방송 전에 회사가 답변할 수 있어야 해요. 반론권이죠.
 
 **Gaspard** : 좋아. 이제 뭘 양보할 수 있지? 협상은 양보할 줄 아는 것이기도 하니까.
 
@@ -462,7 +462,7 @@
 
 **Le serveur** : 좋습니다, 물은 바로 가져다 드릴게요. 미리 맛있게 드세요.
 
-**Castan** : 이야기 전에 하나 묻죠. 뭘 가져오셨나요? 표를 준비하신다고 들었는데요.
+**Castan** : 이야기 전에 하나 묻죠. 뭘 가져오셨나요? 그 서류철, 숙제라도 든 것 같은데요.
 
 **Élise** : 네, 다섯 단어와 정의를 적은 종이 한 장이에요. 우리가 정확히 같은 말을 쓰길 바라서요.
 
@@ -508,7 +508,7 @@
 
 **Castan** : 다시 읽는 건 좋아요. 하지만 걱정되는 문장은 거절할 수 있었으면 해요.
 
-**Élise** : 내용에 거부권을 드릴 수는 없어요. 대신 다시 표현해 달라고 요청하실 수는 있죠.
+**Élise** : 내용에 거부권을 드릴 수는 없어요. 대신 그 문장을 다시 표현해 달라고 요청하실 수는 있죠.
 
 **Castan** : 다시 표현해도 여전히 불편하면요?
 
@@ -562,7 +562,7 @@
 
 **Élise** : 오해가 없도록 우리가 말한 걸 정리해도 될까요?
 
-**Castan** : 하세요, 듣고 있을게요. 커피 마실게요.
+**Castan** : 하세요, 천천히요. 단어 하나하나 따져 보고 싶거든요. 저는 커피 마실게요.
 
 **Élise** : 하나, 당신의 말은 오프로 하고 인용하지 않아요. 둘, 문서는 진위 확인과 다른 경로의 두 번째 문서가 있을 때만 나가요.
 
@@ -588,7 +588,7 @@
 
 ### 장면 9. Un collègue trop curieux — couloir, 16 h
 
-**Marc-Antoine** : 엘리즈! 점심 갔다 오는데 음모가 같은 표정이네. 행운의 상대가 누구였어?
+**Marc-Antoine** : 엘리즈! 점심 갔다 오는데 음모를 꾸미는 사람 같은 표정이네. 행운의 상대가 누구였어?
 
 **Élise** : 취재 연락처일 뿐이에요, 마르크앙투안. 지금은 더 드릴 말이 없어요.
 

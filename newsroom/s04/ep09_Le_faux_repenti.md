@@ -58,7 +58,7 @@
 
 **Élise** : Une eau pétillante, bien fraîche. Combien je vous dois ?
 
-**La boulangère** : Sept euros quarante. Vous avez la formule midi, ça fait trois euros de moins.
+**La boulangère** : Dix euros quarante. Avec la formule midi, ça fait trois euros de moins.
 
 **Élise** : Ah, très bien, je prends la formule alors. Je peux payer par carte sans contact ?
 
@@ -72,9 +72,9 @@
 
 ### 장면 3. À l'agence immobilière — 부동산 중개소, 점심시간
 
-**L'agent** : Bonjour, entrez. Vous cherchez à acheter ou à louer ?
+**L'agent** : Bonjour, entrez. Vous voulez acheter ou louer ?
 
-**Élise** : À louer. Je cherche un studio, ou un petit deux-pièces, dans le dixième ou le neuvième.
+**Élise** : À louer. Mon bail se termine, je cherche un studio, ou un petit deux-pièces, dans le dixième ou le neuvième.
 
 **L'agent** : Quel budget ? Charges comprises, évidemment.
 
@@ -86,7 +86,7 @@
 
 **L'agent** : Meublé, bail d'un an renouvelable. Dépôt de garantie d'un mois, hors charges.
 
-**Élise** : Il faut quels papiers pour le dossier ? Je suis en CDI depuis six mois.
+**Élise** : Il faut quels papiers pour le dossier ? Je suis en CDI à la radio.
 
 **L'agent** : Les trois derniers bulletins de salaire, l'avis d'imposition, la pièce d'identité, et un garant.
 
@@ -104,11 +104,11 @@
 
 ### 장면 4. La liste de Nadia — 뉴스룸, 수요일 저녁
 
-**Nadia** : Prépare tes questions, Élise. La première règle : on ne le laisse jamais raconter sans l'interrompre.
+**Nadia** : Prépare tes questions, Élise. Première règle : on le laisse d'abord raconter librement, sans l'interrompre.
 
-**Élise** : Je dois quand même lui laisser le temps de parler, non ? Sinon il se braquera.
+**Élise** : Même s'il raconte n'importe quoi ? Je ne risque pas de laisser passer des erreurs ?
 
-**Nadia** : Oui, d'abord un récit libre, sans l'interrompre. Ensuite, on revient sur chaque détail.
+**Nadia** : On les note, mais on ne les relève pas tout de suite. Ensuite, on revient sur chaque détail.
 
 **Élise** : Quelle sorte de détails ? Je dois chercher l'incohérence ?
 
@@ -146,11 +146,11 @@
 
 **Nadia** : Racontez-nous comment, depuis le début. Nous ne vous interromprons pas pour l'instant.
 
-**Damien** : J'ai pris des discours du ministre sur internet, une vingtaine d'heures. J'ai utilisé un logiciel gratuit. J'ai écrit la phrase moi-même, et le logiciel l'a prononcée avec sa voix. C'était pour rigoler.
+**Damien** : J'ai pris une vingtaine d'heures de discours du ministre sur internet, avec un logiciel gratuit. J'ai écrit la phrase moi-même, le logiciel l'a lue avec sa voix, sans aucun effet. C'était pour rigoler.
 
 **Élise** : Combien de temps cela vous a-t-il pris, du début à la fin ?
 
-**Damien** : Deux heures, peut-être trois. Un jeudi soir, il y a deux semaines.
+**Damien** : Deux heures, peut-être trois. Un jeudi soir, la semaine où l'extrait a circulé.
 
 **Nadia** : Et pourquoi l'avoir publié ? Vous aviez un but précis ?
 
@@ -164,15 +164,15 @@
 
 ### 장면 6. Les contradictions — 같은 카페, 16시 30분
 
-**Nadia** : Vous dites que vous avez fait cela un jeudi soir, il y a deux semaines. C'est bien cela ?
+**Nadia** : Vous dites que vous avez fait cela un jeudi soir, la semaine où l'extrait a circulé. C'est bien cela ?
 
 **Damien** : Oui, un jeudi, vers vingt et une heures. J'en suis sûr.
 
-**Nadia** : Or l'extrait est apparu en ligne un mercredi, avec une première mention à sept heures du matin.
+**Nadia** : Or l'extrait est apparu en ligne un mercredi, avec une première mention à sept heures du matin, donc avant votre jeudi.
 
 **Damien** : Alors je me trompe de jour. C'était peut-être le mardi. Je ne me rappelle pas exactement.
 
-**Élise** : Tout à l'heure, vous étiez « sûr » du jeudi. Maintenant, c'est « peut-être le mardi ». Aidez-moi à comprendre.
+**Élise** : Tout à l'heure, vous disiez être « sûr » du jeudi. Maintenant, vous dites « peut-être le mardi ». Aidez-moi à comprendre.
 
 **Damien** : J'ai fait plusieurs essais sur plusieurs soirs. Je les mélange un peu.
 
@@ -188,7 +188,7 @@
 
 **Damien** : Euh... avec le même logiciel. Il y a une option « salle ».
 
-**Nadia** : Un instant. Plus tôt, vous disiez avoir seulement fait prononcer la phrase. Aucun effet.
+**Nadia** : Un instant. Plus tôt, vous disiez avoir seulement fait lire la phrase. Aucun effet.
 
 **Damien** : Si, bien sûr, j'ai ajouté ça après. Vous m'embrouillez avec vos questions.
 
@@ -200,7 +200,7 @@
 
 *(Damien est parti précipitamment, en laissant son verre d'eau à moitié plein.)*
 
-**Élise** : Il avait l'air terrifié quand j'ai demandé qui l'avait envoyé. Pourquoi ?
+**Élise** : Il avait l'air terrifié quand j'ai demandé qui lui avait demandé de venir. Pourquoi ?
 
 **Nadia** : Ou bien il craignait que nous découvrions la vérité. C'est à vérifier, pas à affirmer.
 
@@ -212,17 +212,17 @@
 
 **Nadia** : Ça fait beaucoup de trous. Mais un menteur n'est pas forcément un manipulateur.
 
-**Élise** : Vous pensez qu'on l'a envoyé ? Que quelqu'un lui a préparé son histoire ?
+**Élise** : Tu penses qu'on l'a envoyé ? Que quelqu'un lui a préparé son histoire ?
 
 **Nadia** : Je ne pense rien. Je constate que son récit ressemble à ce que le public attend d'une confession.
 
 **Élise** : Un récit sur mesure, simple, sans détails techniques que l'on pourrait contrôler.
 
-**Nadia** : Exactement. Et pour finir, comment a-t-il su que le café avait changé ?
+**Nadia** : Exactement. Et pour finir, il a accepté de changer de café sans la moindre question.
 
-**Élise** : Je lui ai écrit hier soir, c'est normal qu'il ait su. Pourquoi cette question ?
+**Élise** : Ce n'est pas forcément suspect, il voulait peut-être simplement nous voir.
 
-**Nadia** : Parce qu'il est arrivé ici sans demander l'adresse. Il savait déjà où aller. Note ça.
+**Nadia** : Possible. Mais un homme nerveux se méfie d'un changement de dernière minute. Note-le, sans conclure.
 
 ### 장면 8. Les en-têtes — 뉴스룸, 금요일 오전
 
@@ -294,13 +294,13 @@
 
 **Tom** : Jamais. Même un acteur varie. Là, on dirait un battement, comme un métronome caché.
 
-**Élise** : Alors cela contredit la version de Damien, qui parlait d'un simple logiciel gratuit.
+**Élise** : Alors ça contredit la version de Damien, qui parlait d'un simple logiciel gratuit.
 
-**Tom** : Possible, possible. Mais je suis prudent, je veux comparer avec d'autres enregistrements.
+**Tom** : Possible. Mais je reste prudent, je veux comparer avec d'autres enregistrements.
 
 **Élise** : Combien de temps pour ça ? Nous sommes déjà vendredi soir.
 
-**Tom** : Le week-end, j'ai ce qu'il me faut chez moi. Lundi matin, je vous donne une réponse sérieuse.
+**Tom** : Le week-end, j'ai ce qu'il me faut chez moi. Lundi matin, je te donne une réponse sérieuse.
 
 **Élise** : Merci, Tom. Je sais que ce n'est pas ton travail de faire des heures supplémentaires.
 
@@ -316,7 +316,7 @@
 
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
-| 1 | Tout à l'heure, vous disiez… Maintenant, vous dites… | B2 | [반박] 아까는 ~라고 하셨는데 지금은 ~라고 하시네요 | 장면 6 |
+| 1 | Tout à l'heure, vous disiez… Maintenant, vous dites… | B2 | [반박] 아까는 ~라고 하셨는데 지금은 ~라고 하시네요 | 장면 4·6 |
 | 2 | Aidez-moi à comprendre. | B2 | [인터뷰] 이해할 수 있게 도와주세요 (모순 짚기) | 장면 4·6 |
 | 3 | Or, … | B2 | [반박] 그런데 (대조·모순 제시) | 장면 6 |
 | 4 | revenir sur un détail | B2 | [인터뷰] 세부를 다시 짚다 | 장면 4·5 |
@@ -329,9 +329,9 @@
 | 11 | Nous publions ce que nous savons, pas ce que nous croyons. | C1 | [논증] 믿는 것이 아니라 아는 것을 보도한다 | 장면 9 |
 | 12 | se défiler | C1 | [검증] 얼버무리며 빠져나가다 | 장면 9 |
 | 13 | Qu'est-ce que ce sera ? | A2 | [주문] 뭘 드릴까요? | 장면 2 |
-| 14 | Je cherche un studio à louer. | B1 | [문의] 임대할 원룸을 찾고 있어요 | 장면 3 |
+| 14 | Je cherche un studio, ou un petit deux-pièces. | B1 | [문의] 임대할 원룸을 찾고 있어요 | 장면 3 |
 | 15 | un dépôt de garantie / un bail | B2 | [계약] 보증금 / 임대차 계약 | 장면 3 |
-| 16 | Je peux visiter quand ? | B1 | [약속] 언제 방문할 수 있나요? | 장면 3 |
+| 16 | Je peux visiter le studio quand ? | B1 | [약속] 언제 방문할 수 있나요? | 장면 3 |
 
 ---
 
@@ -381,7 +381,7 @@
 
 **Élise** : 차가운 탄산수로요. 얼마예요?
 
-**La boulangère** : 7유로 40센트예요. 점심 세트가 있어서 3유로 덜 내시면 돼요.
+**La boulangère** : 10유로 40센트예요. 점심 세트로 하시면 3유로 덜 내시면 돼요.
 
 **Élise** : 아, 좋네요, 그럼 세트로 할게요. 비접촉 카드로 낼 수 있나요?
 
@@ -395,9 +395,9 @@
 
 ### 장면 3. À l'agence immobilière — 부동산 중개소, 점심시간
 
-**L'agent** : 안녕하세요, 들어오세요. 매매를 찾으세요, 임대를 찾으세요?
+**L'agent** : 안녕하세요, 들어오세요. 사실 건가요, 임대하실 건가요?
 
-**Élise** : 임대요. 10구나 9구에 원룸이나 작은 투룸을 찾고 있어요.
+**Élise** : 임대요. 계약이 끝나서 10구나 9구에 원룸이나 작은 투룸을 찾고 있어요.
 
 **L'agent** : 예산은요? 당연히 관리비 포함으로요.
 
@@ -409,7 +409,7 @@
 
 **L'agent** : 가구 포함, 1년 갱신 계약이에요. 보증금은 관리비 제외 한 달 치고요.
 
-**Élise** : 서류로 뭐가 필요하죠? 정규직 계약을 한 지 6개월 됐어요.
+**Élise** : 서류로 뭐가 필요하죠? 라디오 방송국에서 정규직이에요.
 
 **L'agent** : 최근 3개월 급여명세서, 납세 통지서, 신분증, 보증인이 필요합니다.
 
@@ -427,11 +427,11 @@
 
 ### 장면 4. La liste de Nadia — 뉴스룸, 수요일 저녁
 
-**Nadia** : 질문을 준비해, 엘리즈. 첫 번째 규칙은 그가 끊김 없이 이야기하게 두지 않는 거야.
+**Nadia** : 질문을 준비해, 엘리즈. 첫 번째 규칙은 먼저 끊지 않고 자유롭게 말하게 두는 거야.
 
-**Élise** : 그래도 말할 시간은 줘야 하지 않나요? 안 그러면 방어적이 될 텐데요.
+**Élise** : 아무 말이나 해도요? 오류를 그냥 넘길 위험은 없나요?
 
-**Nadia** : 맞아, 처음엔 끊지 않고 자유롭게 말하게 해. 그다음에 세부를 하나씩 되짚는 거야.
+**Nadia** : 적어 두되 바로 짚지는 않아. 그다음에 세부를 하나씩 되짚는 거야.
 
 **Élise** : 어떤 세부 말이에요? 모순을 찾아야 하나요?
 
@@ -469,11 +469,11 @@
 
 **Nadia** : 처음부터 어떻게 했는지 말씀해 주세요. 지금은 끊지 않겠습니다.
 
-**Damien** : 인터넷에서 장관 연설을 20시간쯤 받았어요. 무료 프로그램을 썼고요. 문장은 제가 직접 썼고 프로그램이 그의 목소리로 읽었죠. 장난으로 한 거예요.
+**Damien** : 인터넷에서 장관 연설을 20시간쯤 받아서 무료 프로그램을 썼어요. 문장은 제가 직접 썼고 프로그램이 그의 목소리로 읽었어요, 효과는 전혀 안 넣고요. 장난으로 한 거예요.
 
 **Élise** : 처음부터 끝까지 얼마나 걸렸나요?
 
-**Damien** : 두세 시간쯤요. 2주 전 목요일 저녁에요.
+**Damien** : 두세 시간쯤요. 녹음이 돌던 그 주 목요일 저녁에요.
 
 **Nadia** : 그런데 왜 올렸나요? 구체적인 목적이 있었나요?
 
@@ -487,11 +487,11 @@
 
 ### 장면 6. Les contradictions — 같은 카페, 16시 30분
 
-**Nadia** : 2주 전 어느 목요일 저녁에 하셨다고 했죠. 맞나요?
+**Nadia** : 녹음이 돌던 그 주 목요일 저녁에 하셨다고 했죠. 맞나요?
 
 **Damien** : 네, 목요일 밤 9시쯤이요. 확실해요.
 
-**Nadia** : 그런데 발췌본은 수요일, 그것도 오전 7시에 처음 언급되며 온라인에 나타났습니다.
+**Nadia** : 그런데 발췌본은 수요일, 그것도 오전 7시에 처음 언급되며 온라인에 나타났습니다. 즉 목요일보다 앞서죠.
 
 **Damien** : 그럼 요일을 착각했나 봐요. 화요일이었을 수도 있어요. 정확히 기억이 안 나요.
 
@@ -523,7 +523,7 @@
 
 *(다미앵은 물컵을 반쯤 남긴 채 서둘러 떠났다.)*
 
-**Élise** : 누가 보냈냐고 물었을 때 겁에 질려 보였어요. 왜일까요?
+**Élise** : 누가 오라고 했냐고 물었을 때 겁에 질려 보였어요. 왜일까요?
 
 **Nadia** : 아니면 우리가 진실을 알아낼까 두려웠을 수도 있어. 단정하지 말고 확인해야 해.
 
@@ -541,11 +541,11 @@
 
 **Élise** : 맞춤형 이야기네요, 단순하고, 통제할 수 있는 기술적 세부가 없는.
 
-**Nadia** : 정확해. 그리고 하나 더, 카페가 바뀐 걸 그는 어떻게 알았지?
+**Nadia** : 정확해. 그리고 하나 더, 그는 카페를 바꾸자는 말에 아무 질문 없이 응했어.
 
-**Élise** : 어젯밤 제가 메일 썼으니 알 수밖에요. 왜 그런 질문을 하세요?
+**Élise** : 꼭 수상한 건 아니죠, 그냥 우리를 만나고 싶었을 수도 있잖아요.
 
-**Nadia** : 여기 오면서 주소를 묻지 않았어. 이미 어디로 가는지 알고 있었다는 거지. 적어 둬.
+**Nadia** : 그럴 수도 있지. 하지만 긴장한 사람이라면 막판 변경을 경계했을 거야. 결론은 내지 말고 적어 둬.
 
 ### 장면 8. Les en-têtes — 뉴스룸, 금요일 오전
 
@@ -607,28 +607,28 @@
 
 ### 장면 10. Dans le couloir du studio — 스튜디오 복도, 금요일 저녁
 
-**Tom** : 엘리즈, 5분 있어요? 원본 파일에 대해 보여 줄 게 있어요.
+**Tom** : 엘리즈, 5분 있어? 원본 파일에 대해 보여 줄 게 있어.
 
-**Élise** : 물론이죠. 편집 흔적을 찾았어요?
+**Élise** : 물론이지. 편집 흔적을 찾았어?
 
-**Tom** : 아직 증거는 아니에요. 이 곡선을 봐요, 반복되는 무늬가 너무 규칙적이에요.
+**Tom** : 아직 증거는 아니야. 이 곡선을 봐, 반복되는 무늬가 너무 규칙적이야.
 
-**Élise** : 사람 목소리는 그렇게 규칙적이지 않다는 건가요?
+**Élise** : 사람 목소리는 그렇게 규칙적이지 않다는 거야?
 
-**Tom** : 절대요. 배우도 변해요. 여긴 숨겨진 메트로놈처럼 박동 같아요.
+**Tom** : 절대. 배우도 변해. 여긴 숨겨진 메트로놈처럼 박동 같아.
 
-**Élise** : 그럼 무료 프로그램이라는 다미앵의 설명과 어긋나네요.
+**Élise** : 그럼 무료 프로그램이라는 다미앵의 설명과 어긋나네.
 
-**Tom** : 가능해요. 하지만 신중하고 싶어서 다른 녹음들과 비교해 보려고요.
+**Tom** : 그럴 수 있어. 하지만 신중하고 싶어서 다른 녹음들과 비교해 보려고.
 
-**Élise** : 얼마나 걸려요? 벌써 금요일 저녁인데요.
+**Élise** : 얼마나 걸려? 벌써 금요일 저녁인데.
 
-**Tom** : 주말에 집에 필요한 게 있어요. 월요일 아침에 믿을 만한 답을 드릴게요.
+**Tom** : 주말에 집에 필요한 장비가 있어. 월요일 아침에 믿을 만한 답을 줄게.
 
-**Élise** : 고마워요, 톰. 초과 근무가 당신 일이 아닌 건 알아요.
+**Élise** : 고마워, 톰. 초과 근무가 네 일이 아닌 건 알아.
 
-**Tom** : 일이 아니라 호기심이죠. 두 배로 쳐 주지만 돈은 안 나와요.
+**Tom** : 일이 아니라 호기심이지. 두 배로 쳐 주지만 돈은 안 나와.
 
-**Élise** : 그럼 월요일에 저녁 살게요. 적어도 호기심은 배불리 먹이도록요.
+**Élise** : 그럼 월요일에 저녁 살게. 적어도 호기심은 배불리 먹이게.
 
-**Tom** : 거래 성립. 하지만 허락 없이 시작했다고 나디아에게는 말하지 마요.
+**Tom** : 거래 성립. 하지만 허락 없이 시작했다고 나디아에게는 말하지 마.

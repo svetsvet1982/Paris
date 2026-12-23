@@ -46,31 +46,31 @@
 
 ### 장면 2. Le bureau de Gaspard — 편집장실, 아침
 
-**Gaspard** : Asseyez-vous, Élise. Nadia m'a déjà résumé la chose en trois phrases.
+**Gaspard** : Assieds-toi, Élise. Nadia m'a déjà résumé la chose en trois phrases.
 
-**Élise** : Je voulais vous la montrer moi-même. Je suis désolée de vous apporter ça.
+**Élise** : Je voulais te la montrer moi-même. Je suis désolée de t'apporter ça.
 
-**Gaspard** : Ne vous excusez pas. On ne s'excuse pas d'avoir fait son travail.
+**Gaspard** : Ne t'excuse pas. On ne s'excuse pas d'avoir fait son travail.
 
 **Élise** : Le juge veut savoir qui m'a donné les documents. Je ne peux pas le dire.
 
-**Gaspard** : Vous ne pouvez pas, et vous ne voulez pas. Ce n'est pas tout à fait la même chose.
+**Gaspard** : Tu ne peux pas, et tu ne veux pas. Ce n'est pas tout à fait la même chose.
 
 **Élise** : Les deux. J'ai promis la confidentialité, et cette promesse n'a pas de date de péremption.
 
-**Gaspard** : Bien. Alors voici ma règle : la maison vous soutient, mais elle ne décide pas à votre place.
+**Gaspard** : Bien. Alors voici ma règle : la maison te soutient, mais elle ne décide pas à ta place.
 
 **Élise** : Et si le juge insiste ? Il peut me sanctionner ?
 
 **Gaspard** : Ça, c'est une question pour l'avocat. Moi, je sais seulement qu'on ne cède pas sur le principe.
 
-**Élise** : Vous n'avez pas peur de ce que dira Bernard ?
+**Élise** : Tu n'as pas peur de ce que dira Bernard ?
 
 **Gaspard** : Bernard aura peur pour nous deux. Je suis simplement chargé de ne pas l'écouter trop vite.
 
-**Élise** : Vous pouvez être sérieux une minute ?
+**Élise** : Tu peux être sérieux une minute ?
 
-**Gaspard** : Je le suis. L'humour, c'est ma façon de ne pas trembler. Prenez rendez-vous avec Cazals dès aujourd'hui.
+**Gaspard** : Je le suis. L'humour, c'est ma façon de ne pas trembler. Prends rendez-vous avec Cazals dès aujourd'hui.
 
 ### 장면 3. Prendre rendez-vous — 뉴스룸 복도, 오전
 
@@ -132,7 +132,7 @@
 
 ### 장면 5. Chez Maître Cazals — 변호사 사무실, 다음 날 아침
 
-**Cazals** : Entrez, mademoiselle Varenne. Monsieur Delorme est déjà là, nous commencions sans vous.
+**Cazals** : Entrez, madame Varenne. Monsieur Delorme est déjà là, nous commencions sans vous.
 
 **Élise** : Pardon pour le léger retard, il y avait un incident sur la ligne de métro.
 
@@ -166,7 +166,7 @@
 
 ### 장면 6. S'entraîner à refuser — 변호사 사무실, 이어서
 
-**Cazals** : Je vais jouer le juge. Mademoiselle Varenne, qui vous a remis ces documents ?
+**Cazals** : Je vais jouer le juge. Madame Varenne, qui vous a remis ces documents ?
 
 **Élise** : Monsieur le juge, je suis tenue par le secret de mes sources. Je ne suis pas en mesure de répondre.
 
@@ -190,7 +190,7 @@
 
 **Cazals** : Parfait. Et si le juge se fâche, vous gardez la voix basse, et les mains à plat sur la table.
 
-**Gaspard** : Moi, je viens avec vous jeudi, mais je resterai dans le couloir.
+**Gaspard** : Moi, je viens avec toi jeudi, mais je resterai dans le couloir.
 
 **Élise** : Merci. Je me sens moins seule avec une phrase toute prête.
 
@@ -214,13 +214,13 @@
 
 **Élise** : Ce n'est pas le scénario le plus probable, et j'ai un avocat. Respirez, s'il vous plaît.
 
-**Castan** : Je ne dors plus. Ma femme croit que j'ai une aventure tellement je sors tard.
+**Castan** : Je ne dors plus. Ma femme croit que j'ai une liaison, tant je sors tard.
 
 **Élise** : Vous ne lui avez rien dit ? Peut-être qu'elle pourrait vous soutenir.
 
 **Castan** : Je n'ose pas. Moins il y a de gens au courant, moins il y a de risques.
 
-**Élise** : Je comprends ce raisonnement, mais ne portez pas tout seul. Je vous rappelle ce soir, d'accord ?
+**Élise** : Je comprends ce raisonnement, mais ne portez pas tout ça tout seul. Je vous rappelle ce soir, d'accord ?
 
 **Castan** : Pas ce soir. Je vous recontacterai moi-même, demain, au même endroit.
 
@@ -234,7 +234,7 @@
 
 **Clémence** : Je connais ça. En quarante ans, j'ai été convoquée deux fois.
 
-**Élise** : Deux fois ? Vous ne m'en avez jamais parlé. Et qu'est-ce que vous avez fait ?
+**Élise** : Deux fois ? Tu ne m'en as jamais parlé. Et qu'est-ce que tu as fait ?
 
 **Clémence** : La première fois, j'ai parlé trop, et j'ai regretté chaque mot. La seconde, presque rien.
 
@@ -246,7 +246,7 @@
 
 **Clémence** : Pas si tu restes aimable. Le ton fait tout : regarde-le dans les yeux, hoche la tête, et ne cède pas.
 
-**Élise** : Vous avez eu peur, les deux fois ?
+**Élise** : Tu as eu peur, les deux fois ?
 
 **Clémence** : Terriblement. La peur ne disparaît pas, on apprend simplement à lui faire de la place à côté de soi.
 
@@ -288,7 +288,7 @@
 
 **Nadia** : Heure de pointe. Tiens, tu peux t'asseoir, il y a une place libre là-bas.
 
-**Élise** : Non, asseyez-vous, vous... enfin, assieds-toi, toi. C'est toi qui es crevée.
+**Élise** : Non, assieds-toi plutôt, toi. C'est toi qui es crevée.
 
 **Nadia** : Merci. Je pense à ton audition depuis midi, tu sais.
 
@@ -298,15 +298,15 @@
 
 **Élise** : Je mesure l'importance de votre question, mais je ne suis pas en mesure d'y répondre.
 
-**Nadia** : Parfait. Ton accent est même plus assuré que lundi.
+**Nadia** : Parfait. Ton intonation est même plus assurée que lundi.
 
 **Élise** : C'est l'effet de la peur. Elle donne du rythme.
 
-**Nadia** : Dors ce soir, ne relis pas tes notes. Demain, on dépose le dossier chez l'avocat.
+**Nadia** : Dors bien ce soir, ne relis pas tes notes. Demain, tu n'auras qu'à répéter ta phrase.
 
 **Élise** : Promis. Ma station, c'est la prochaine. À demain, Nadia.
 
-**Nadia** : À demain, et bon courage pour jeudi. Je serai sur le canal du studio, avec toute l'équipe.
+**Nadia** : À demain, et bon courage pour l'audition. Je serai sur la messagerie du studio, avec toute l'équipe.
 
 ---
 
@@ -320,7 +320,7 @@
 | 4 | J'en ai conscience, et ma réponse reste la même. | B2 | [거절] 알고 있고 제 답변은 그대로입니다 | 장면 6 |
 | 5 | protection des sources | B2 | [법률] 취재원 보호 | 장면 5 |
 | 6 | un droit encadré | C1 | [법률] 틀이 정해진 권리 | 장면 5 |
-| 7 | convoquer comme témoin | B2 | [법률] 증인으로 소환하다 | 장면 2 |
+| 7 | convoquer comme témoin | B2 | [법률] 증인으로 소환하다 | 장면 5 |
 | 8 | prendre rendez-vous avec | A2 | [예약] ~와 약속을 잡다 | 장면 3 |
 | 9 | Auriez-vous un créneau aujourd'hui ? | B1 | [예약] 오늘 시간 되는 때가 있을까요? | 장면 3 |
 | 10 | Si vous devez annuler, prévenez-nous la veille. | B1 | [예약] 취소하시려면 전날 알려 주세요 | 장면 3 |
@@ -367,11 +367,11 @@
 
 ### 장면 2. Le bureau de Gaspard — 편집장실, 아침
 
-**Gaspard** : 앉으세요, 엘리즈. 나디아가 벌써 세 문장으로 요약해 줬어요.
+**Gaspard** : 앉아요, 엘리즈. 나디아가 벌써 세 문장으로 요약해 줬어요.
 
 **Élise** : 제가 직접 보여 드리고 싶었어요. 이런 걸 가져와서 죄송해요.
 
-**Gaspard** : 사과하지 마세요. 자기 일을 했다고 사과하는 법은 없어요.
+**Gaspard** : 사과하지 말아요. 자기 일을 했다고 사과하는 법은 없어요.
 
 **Élise** : 판사는 누가 문서를 줬는지 알고 싶어 해요. 저는 말할 수 없어요.
 
@@ -385,11 +385,11 @@
 
 **Gaspard** : 그건 변호사에게 물어볼 질문이에요. 나는 원칙에서는 물러서지 않는다는 것만 알아요.
 
-**Élise** : 베르나르가 뭐라고 할지 걱정되지 않으세요?
+**Élise** : 베르나르가 뭐라고 할지 걱정되지 않아요?
 
 **Gaspard** : 베르나르가 우리 몫까지 걱정하겠죠. 나는 그의 말을 너무 빨리 듣지 않는 것만 맡았어요.
 
-**Élise** : 잠깐만 진지해지실 수 있어요?
+**Élise** : 잠깐만 진지해질 수 있어요?
 
 **Gaspard** : 진지해요. 유머는 내가 떨지 않는 방식이에요. 오늘 안에 카잘과 약속을 잡아요.
 
@@ -555,7 +555,7 @@
 
 **Clémence** : 알아, 그 기분. 사십 년 동안 두 번 소환당했거든.
 
-**Élise** : 두 번이나요? 한 번도 말씀 안 하셨잖아요. 그래서 어떻게 하셨어요?
+**Élise** : 두 번이나요? 한 번도 말 안 했잖아요. 그래서 어떻게 했어요?
 
 **Clémence** : 첫 번째엔 너무 많이 말했고 한마디 한마디 후회했어. 두 번째엔 거의 말하지 않았지.
 
@@ -567,7 +567,7 @@
 
 **Clémence** : 상냥함을 유지하면 아니야. 말투가 전부지. 눈을 보고, 고개를 끄덕이고, 양보하지는 마.
 
-**Élise** : 두 번 다 무서우셨어요?
+**Élise** : 두 번 다 무서웠어요?
 
 **Clémence** : 엄청나게. 두려움은 사라지지 않아, 곁에 자리를 내주는 법을 배울 뿐이야.
 
@@ -603,28 +603,28 @@
 
 ### 장면 10. Rentrer avec Nadia — 지하철역, 저녁
 
-**Nadia** : 너도 7호선 타니? 같이 한참 가겠네.
+**Nadia** : 엘리즈도 7호선 타요? 같이 한참 가겠네요.
 
 **Élise** : 네, 오페라까지 가고 환승해요. 오늘 밤은 사람이 정말 많네요.
 
-**Nadia** : 퇴근 시간이니까. 저기 빈자리 있어, 앉아.
+**Nadia** : 퇴근 시간이니까요. 저기 빈자리 있어요, 앉아요.
 
-**Élise** : 아니에요, 앉으세요, 당신이… 아니 네가 앉아. 지친 건 너잖아.
+**Élise** : 아니에요, 나디아가 앉아요. 지친 건 나디아잖아요.
 
-**Nadia** : 고마워. 낮부터 네 청취 생각만 하고 있어.
+**Nadia** : 고마워요. 낮부터 엘리즈 청취 생각만 하고 있어요.
 
 **Élise** : 저도요, 그래도 이제 제 문장이 있어요. 노래처럼 머릿속에서 되풀이해요.
 
-**Nadia** : 말해 봐, 그냥 한번 들어 보게.
+**Nadia** : 말해 봐요, 그냥 한번 들어 보게.
 
 **Élise** : 질문의 중요성은 이해하지만 그 질문에는 답변드릴 수 없습니다.
 
-**Nadia** : 완벽해. 억양이 월요일보다 훨씬 확신에 차 있어.
+**Nadia** : 완벽해요. 억양이 월요일보다 훨씬 확신에 차 있어요.
 
 **Élise** : 두려움 때문이에요. 리듬을 주거든요.
 
-**Nadia** : 오늘 밤엔 자, 노트를 다시 읽지 마. 내일 자료는 변호사에게 맡기자.
+**Nadia** : 오늘 밤엔 푹 자고 노트는 다시 읽지 마요. 내일은 그 문장만 되풀이하면 돼요.
 
 **Élise** : 약속해요. 제가 내릴 역은 다음이에요. 내일 봐요, 나디아.
 
-**Nadia** : 내일 보자, 목요일 힘내. 스튜디오 채널에서 팀 전체와 함께 있을게.
+**Nadia** : 내일 봐요, 청취 잘 해내요. 스튜디오 메신저에서 팀 전체와 함께 있을게요.

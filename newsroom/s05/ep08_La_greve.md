@@ -18,7 +18,7 @@
 
 **Nadia** : Vous avez vu le courriel de la direction du groupe ? Ils refusent la formule « responsabilité éditoriale pleine et entière ».
 
-**Gaspard** : Je l'ai lu deux fois, et j'ai espéré que la deuxième lecture dise autre chose.
+**Gaspard** : Je l'ai lu deux fois, et j'ai espéré que la deuxième lecture dirait autre chose.
 
 **Yanis** : Ils proposent quoi, à la place ?
 
@@ -56,7 +56,7 @@
 
 **La secrétaire** : Pensez à apporter votre carte vitale et votre dernière ordonnance si vous en avez une.
 
-**Élise** : Entendu. Et si j'ai un retard de dix minutes à cause d'un bouchon de métro ?
+**Élise** : Entendu. Et si j'ai dix minutes de retard à cause d'un incident sur la ligne de métro ?
 
 **La secrétaire** : Prévenez-nous, le docteur a une autre patiente à quinze heures et ne peut pas rallonger.
 
@@ -110,7 +110,7 @@
 
 **Élise** : Oui, bien sûr, excusez-moi, je le retire.
 
-**La patiente** : Merci. Vous venez de sortir de chez le docteur ? Il est gentil, mais il vous fait payer ses conseils par un air sérieux.
+**La patiente** : Merci. Vous venez de sortir de chez le docteur ? Il est gentil, mais il donne ses conseils avec un air tellement sérieux !
 
 **Élise** : Disons qu'il m'a dit des choses que je n'avais pas envie d'entendre.
 
@@ -144,7 +144,7 @@
 
 **Nadia** : C'est une piste, mais elle affaiblit l'effet. Une grève qu'on n'entend pas n'est pas une grève.
 
-**Clémence** : Je suis à six mois de la retraite, donc je ne risque pas grand-chose. Mais je me rappelle les arrêts de travail d'autrefois : ceux qui gagnaient étaient ceux qui avaient expliqué leurs raisons à tous.
+**Clémence** : Je suis à six mois de la retraite, donc je ne risque pas grand-chose. Mais je me souviens des grèves d'autrefois : ceux qui gagnaient avaient expliqué leurs raisons à tous.
 
 **Yanis** : Alors on explique : un communiqué commun, des vidéos, un message sur l'antenne la veille.
 
@@ -222,7 +222,7 @@
 
 **Élise** : Et ensuite : « Nous le faisons pour défendre notre indépendance, c'est-à-dire pour continuer à vous dire ce que nous savons, sans pression. »
 
-**Marc-Antoine** : Joli, mais « sans pression » est ambigu : on croirait à un slogan de brasserie.
+**Marc-Antoine** : Joli, mais « sans pression » est ambigu : on croirait un slogan de brasserie.
 
 **Élise** : Vous avez raison. « Sans que personne d'autre que nous décide de ce que vous entendez » ?
 
@@ -282,15 +282,15 @@
 
 **Élise** : « Nous comprenons votre agacement. Cette interruption est un choix difficile, que nous faisons pour garantir que l'information reste indépendante. »
 
-**Gaspard** : Bien tourné. Et ne dites pas « nous nous battons » : on se bat contre un ennemi, or ils ne sont pas des ennemis, ce sont des interlocuteurs.
+**Gaspard** : Bien tourné. Et ne dis pas « nous nous battons » : on se bat contre un ennemi, or ils ne sont pas des ennemis, ce sont des interlocuteurs.
 
-**Élise** : Vous avez raison, la nuance compte. Je corrige : « nous défendons ».
+**Élise** : Tu as raison, la nuance compte. Je corrige : « nous défendons ».
 
 *(Le téléphone du standard sonne : c'est un appel de Bruxelles.)*
 
 **Josiane** : Gaspard, c'est Julien Brandt, depuis Bruxelles. Il demande à vous parler de toute urgence.
 
-**Gaspard** : Passez-le-moi dans mon bureau. Nadia, vous venez avec moi.
+**Gaspard** : Passez-le-moi dans mon bureau. Nadia, tu viens avec moi.
 
 **Nadia** : J'arrive. Élise, finis ta réponse, on se retrouve à midi pour le flash.
 
@@ -371,7 +371,7 @@
 
 **La secrétaire** : 건강보험증과 가장 최근 처방전이 있으면 가져오세요.
 
-**Élise** : 알겠어요. 지하철이 막혀 십 분 늦으면요?
+**Élise** : 알겠어요. 지하철 운행 장애로 십 분 늦으면요?
 
 **La secrétaire** : 미리 알려 주세요, 선생님은 열다섯 시에 다른 환자가 있어서 시간을 늘릴 수 없어요.
 
@@ -425,7 +425,7 @@
 
 **Élise** : 네, 물론이죠, 죄송해요, 치울게요.
 
-**La patiente** : 고마워요. 진료 막 끝나셨어요? 친절한 분이지만 조언 값을 심각한 표정으로 받아 가죠.
+**La patiente** : 고마워요. 진료 막 끝나셨어요? 친절한 분이지만 조언할 때 표정이 너무 심각하죠.
 
 **Élise** : 듣고 싶지 않던 말을 해 주셨다고 해 둘게요.
 
@@ -539,7 +539,7 @@
 
 **Marc-Antoine** : 좋지만 "압력 없이"는 모호해요. 맥줏집 슬로건 같네요.
 
-**Élise** : 맞아요. "우리 외에 누구도 여러분이 듣는 내용을 정하지 않도록" 은요?
+**Élise** : 맞아요. "우리 외에는 누구도 여러분이 듣는 내용을 정하지 않도록"이라면요?
 
 **Marc-Antoine** : 더 낫군요. 처음 읽기에는 좀 길지만 두 문장으로 나눌 수 있겠어요.
 
@@ -553,7 +553,7 @@
 
 **Tom** : 소리 좋은데요. 읽는 내용에 동의하지 않는 사람치고는 너무 좋을 정도예요.
 
-**Marc-Antoine** : 그걸 프로 의식이라고 한단다, 이 친구야.
+**Marc-Antoine** : 그걸 프로 의식이라고 하지, 이 친구야.
 
 ### 장면 9. Une dernière nuit — 엘리즈의 원룸 앞, 밤
 
@@ -597,7 +597,7 @@
 
 **Élise** : "불편하신 마음 이해합니다. 이번 중단은 어려운 선택이며, 정보의 독립성을 보장하기 위한 것입니다."
 
-**Gaspard** : 잘 다듬었군. 그리고 "싸운다"는 말은 쓰지 말아요. 싸움은 적을 향한 건데 그들은 적이 아니라 대화 상대니까.
+**Gaspard** : 잘 다듬었군. 그리고 "싸운다"는 말은 쓰지 마. 싸움은 적을 향한 건데 그들은 적이 아니라 대화 상대니까.
 
 **Élise** : 맞아요, 뉘앙스가 중요하죠. 고칠게요. "지킵니다"로요.
 
@@ -605,7 +605,7 @@
 
 **Josiane** : 가스파르, 브뤼셀의 줄리앵 브랑이에요. 급히 통화하고 싶어 해요.
 
-**Gaspard** : 내 사무실로 돌려 주세요. 나디아, 같이 갑시다.
+**Gaspard** : 내 사무실로 돌려 주세요. 나디아, 같이 가지.
 
 **Nadia** : 갈게요. 엘리즈, 답글 마무리하고 정오 속보 때 보자.
 

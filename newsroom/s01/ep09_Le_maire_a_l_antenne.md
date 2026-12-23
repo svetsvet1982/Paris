@@ -8,7 +8,7 @@
 | 난이도 | B1→B2 (일상 50% / 업무 40% / 고급 10%) |
 | 분량 | 대사 133턴 · 장면 10개 · 핵심 표현 16개 |
 
-> 생토뱅 시장이 아침 방송에 출연한다. 엘리즈는 시장의 길고 매끈한 답변에 끼어들지 못하고 쩔쩔맨다. 정치부 선배 클레망스가 정중하게 말을 끊는 기술을 가르쳐 주고, 엘리즈는 두 번째 질문에서 예의를 지키면서도 핵심 질문을 되찾는다.
+> 생토뱅 시장이 낮 생방송에 출연한다. 엘리즈는 시장의 길고 매끈한 답변에 끼어들지 못하고 쩔쩔맨다. 정치부 선배 클레망스가 정중하게 말을 끊는 기술을 가르쳐 주고, 엘리즈는 두 번째 질문에서 예의를 지키면서도 핵심 질문을 되찾는다.
 
 ---
 
@@ -60,13 +60,13 @@
 
 **Élise** : Alors comment l'arrêter sans paraître grossière ? Moi, je n'ose pas couper la parole.
 
-**Clémence** : Tu n'es pas la seule. Mais ne pas oser, c'est laisser l'interviewé diriger l'émission à ta place.
+**Clémence** : Tu n'es pas la seule. Mais ne pas oser, c'est laisser l'invité diriger l'émission à ta place.
 
 **Élise** : Je comprends. Mais j'ai grandi dans une famille où on ne coupait jamais les gens.
 
 **Clémence** : Et c'est très honorable. Il y a une manière polie de le faire, justement, et ça s'apprend.
 
-**Élise** : Vous… tu pourrais me l'enseigner avant l'émission ? Il nous reste presque une heure.
+**Élise** : Tu pourrais me l'enseigner avant l'émission ? Il nous reste presque deux heures.
 
 **Clémence** : C'est pour ça que je suis là. Finis ton thé, on monte au bureau.
 
@@ -94,7 +94,7 @@
 
 **Clémence** : Tu reprends un mot de sa phrase, puis tu poses ta vraie question. C'est un pont entre lui et toi.
 
-**Élise** : Un exemple ? Il dit « nous étudions toutes les solutions », par exemple.
+**Élise** : Tu peux me donner un exemple ? S'il dit « nous étudions toutes les solutions », je réponds quoi ?
 
 **Clémence** : Tu réponds : « Permettez-moi de vous interrompre : toutes les solutions, y compris la fermeture ? »
 
@@ -106,7 +106,7 @@
 
 **Clémence** : Lui, si. Et la voix suit toujours le visage. Essayons, je joue le maire.
 
-**Élise** : D'accord. Je suis prête, pardon, je suis un peu tendue.
+**Élise** : D'accord. Je suis prête… enfin, presque, je suis un peu tendue.
 
 ### 장면 4. La répétition — 같은 방, 11시 20분
 
@@ -114,13 +114,13 @@
 
 **Élise** : Excusez-moi de vous couper, monsieur le maire, mais ma question porte sur la maternité.
 
-**Clémence** : Bien, mais ton « mais » est un peu sec. Remplace-le par « et ».
+**Clémence** : Bien, mais tu as baissé la voix à la fin de la phrase. Garde le même volume jusqu'au bout.
 
-**Élise** : Excusez-moi de vous couper, monsieur le maire, et ma question porte sur la maternité.
+**Élise** : Excusez-moi de vous couper, monsieur le maire, ma question porte sur la maternité.
 
 **Clémence** : Mieux. Maintenant, je continue de parler, pour voir si tu tiens bon. « Nous investissons beaucoup dans les écoles… »
 
-**Élise** : Si je puis me permettre, monsieur le maire, les écoles ne sont pas le sujet de ce matin.
+**Élise** : Si je puis me permettre, monsieur le maire, les écoles ne sont pas le sujet du jour.
 
 **Clémence** : Là, tu es trop directe. Dis plutôt : « Je comprends, mais revenons à la maternité, si vous le voulez bien. »
 
@@ -180,9 +180,9 @@
 
 **Le maire** : Ah, le dossier avance, nous échangeons avec toutes les parties, c'est un sujet très complexe qui demande de la sérénité.
 
-**Josiane** : Élise, tu as perdu la main. Profite de la respiration après « sérénité ». Pense à la formule de Clémence.
+**Josiane** : Élise, tu n'as plus la main. Profite de la respiration après « sérénité ». Pense à la formule de Clémence.
 
-**Élise** : Permettez-moi de vous interrompre, monsieur le maire. Quand vous dites « sérénité », cela signifie-t-il aucune décision à ce jour ?
+**Élise** : Permettez-moi de vous interrompre, monsieur le maire. Quand vous dites « sérénité », cela signifie-t-il qu'aucune décision n'a été prise à ce jour ?
 
 **Le maire** : Eh bien, aucune décision définitive n'a été prise, c'est exact, mais plusieurs scénarios sont à l'étude.
 
@@ -204,11 +204,11 @@
 
 **Élise** : Mais je ne veux pas crier, je veux rester polie. Je crois que la formule suffit.
 
-**Clémence** : Tout à fait, elle a raison. Dans l'incom, je lui ai soufflé de baisser le ton, pas de le monter.
+**Clémence** : Tout à fait, elle a raison. Je lui ai conseillé de baisser le ton, pas de le monter.
 
 **Le maire** : Si je puis me permettre, jeune dame, vous interrompez avec beaucoup de grâce. Je suis presque flatté.
 
-**Élise** : Merci, monsieur le maire. Mais je poserai ma question de nouveau, avec respect, jusqu'à avoir une réponse.
+**Élise** : Merci, monsieur le maire. Mais je poserai ma question de nouveau, avec respect, jusqu'à obtenir une réponse.
 
 **Le maire** : Cela me paraît légitime. Je répondrai de mon mieux, je vous le promets.
 
@@ -230,17 +230,17 @@
 
 **Élise** : Excusez-moi de vous couper, monsieur le maire : quand a lieu cette réunion, précisément ?
 
-**Le maire** : Elle est prévue en début de mois prochain, je crois, autour du cinq.
+**Le maire** : Elle est prévue début janvier, je crois, autour du cinq.
 
 **Élise** : Vous « croyez » ? Si je puis me permettre, ne devriez-vous pas connaître la date, en tant que maire ?
 
-**Le maire** : Vous avez raison, c'est le cinq. Je l'ai noté dans mon agenda, et je serai présent.
+**Le maire** : Vous avez raison, c'est le cinq janvier. Je l'ai noté dans mon agenda, et je serai présent.
 
 **Marc-Antoine** : Et que défendrez-vous à cette réunion, monsieur le maire ? Le maintien du service ?
 
 **Le maire** : Je défendrai les familles de ma commune, c'est ma seule ligne. Maintenant, la région devra suivre.
 
-**Élise** : Permettez-moi de vous interrompre une dernière fois : s'engagez-vous à réclamer le maintien d'un service de naissances ?
+**Élise** : Permettez-moi d'insister une dernière fois : s'engagez-vous à réclamer le maintien d'un service de naissances ?
 
 **Le maire** : Je m'engage à réclamer un service de proximité, oui, dans la forme que l'hôpital jugera viable.
 
@@ -250,15 +250,15 @@
 
 **Marc-Antoine** : Une position nuancée, que nous respectons. Merci, monsieur le maire, d'avoir répondu à nos questions.
 
-**Le maire** : C'est moi qui vous remercie, Marc-Antoine, et à votre jeune collègue aussi.
+**Le maire** : C'est moi qui vous remercie, Marc-Antoine, vous et votre jeune collègue.
 
 **Élise** : Merci à vous d'avoir accepté de répondre sans détour, monsieur le maire.
 
 ### 장면 9. Après l'émission — 복도, 13시
 
-**Clémence** : Bravo, Élise ! La dernière série de questions, c'était de la belle ouvrage.
+**Clémence** : Bravo, Élise ! La dernière série de questions, c'était du beau travail.
 
-**Élise** : J'ai eu peur de passer pour impolie, mais je me suis souvenue de tes trois règles.
+**Élise** : J'ai eu peur de passer pour impolie, mais je me suis souvenue de tes conseils.
 
 **Clémence** : Et il t'a même complimentée. Quand un politicien sourit en perdant du terrain, c'est bon signe.
 
@@ -274,7 +274,7 @@
 
 **Clémence** : Allez, Gaspard, ne lui mets pas trop la pression, elle a droit à un déjeuner.
 
-**Gaspard** : Soit. Mais demain, nous épluchons le calendrier de la réunion du cinq, vous et moi.
+**Gaspard** : Soit. Mais demain, nous épluchons le calendrier de la réunion du cinq janvier, vous et moi.
 
 ### 장면 10. Dans le métro, le soir — 지하철, 저녁 6시 30분
 
@@ -373,13 +373,13 @@
 
 **Élise** : 그럼 무례해 보이지 않고 어떻게 막죠? 저는 말을 자르는 게 겁나요.
 
-**Clémence** : 너만 그런 게 아니야. 하지만 용기를 못 내면 피인터뷰자가 너 대신 방송을 이끌게 돼.
+**Clémence** : 너만 그런 게 아니야. 하지만 용기를 못 내면 게스트가 너 대신 방송을 이끌게 돼.
 
 **Élise** : 이해해요. 하지만 저는 사람 말을 절대 자르지 않는 집에서 자랐어요.
 
 **Clémence** : 아주 훌륭한 태도야. 하지만 정중하게 끊는 방법이 있어, 배우면 돼.
 
-**Élise** : 가르쳐 줄 수 있어요? 방송까지 한 시간 가까이 남았어요.
+**Élise** : 저한테 가르쳐 줄 수 있어요? 방송까지 두 시간 가까이 남았어요.
 
 **Clémence** : 그래서 내가 여기 있는 거야. 차 마시고 사무실로 올라가자.
 
@@ -407,7 +407,7 @@
 
 **Clémence** : 상대 문장에서 단어 하나를 가져와 진짜 질문을 하는 거야. 그와 너 사이의 다리지.
 
-**Élise** : 예를 들어주실래요? 그가 "우리는 모든 해법을 검토하고 있습니다"라고 한다면요.
+**Élise** : 예를 하나 들어 줄래요? 그가 "우리는 모든 해법을 검토하고 있습니다"라고 하면 전 뭐라고 하죠?
 
 **Clémence** : 이렇게 답해: "끼어들어 죄송합니다만, 모든 해법에는 폐쇄도 포함됩니까?"
 
@@ -419,7 +419,7 @@
 
 **Clémence** : 그는 보지. 그리고 목소리는 늘 얼굴을 따라가. 해 보자, 내가 시장 역할을 할게.
 
-**Élise** : 좋아요. 준비됐어요, 죄송해요, 조금 긴장했어요.
+**Élise** : 좋아요. 준비됐어요… 아니, 거의요, 조금 긴장돼요.
 
 ### 장면 4. La répétition — 같은 방, 11시 20분
 
@@ -427,13 +427,13 @@
 
 **Élise** : 시장님, 말을 끊어서 죄송합니다만 제 질문은 산부인과에 관한 것입니다.
 
-**Clémence** : 좋아, 그런데 "하지만"이 조금 딱딱해. "그리고"로 바꿔 봐.
+**Clémence** : 좋아, 그런데 문장 끝에서 목소리가 작아졌어. 끝까지 같은 크기로 말해.
 
-**Élise** : 시장님, 말을 끊어서 죄송합니다, 그리고 제 질문은 산부인과에 관한 것입니다.
+**Élise** : 시장님, 말을 끊어서 죄송합니다, 제 질문은 산부인과에 관한 것입니다.
 
 **Clémence** : 나아졌어. 이제 내가 계속 말할 테니 버티는지 보자. "우리는 학교에 많은 투자를 합니다…"
 
-**Élise** : 외람되지만 시장님, 오늘 아침 주제는 학교가 아닙니다.
+**Élise** : 외람되지만 시장님, 오늘 주제는 학교가 아닙니다.
 
 **Clémence** : 지금은 너무 직설적이야. 이렇게 말해: "알겠습니다, 다만 괜찮으시면 산부인과 이야기로 돌아가겠습니다."
 
@@ -463,7 +463,7 @@
 
 **Élise** : 가족들의 우려를 전달했다고 해야겠죠. 아직 밝혀낸 건 없습니다.
 
-**Le maire** : 잘 말씀하셨습니다. 저는 가장 어려운 질문을 포함해 모든 질문에 열려 있다는 점을 아세요.
+**Le maire** : 잘 말씀하셨습니다. 아주 어려운 질문을 포함해 모든 질문에 열려 있다는 점을 알아 두십시오.
 
 **Josiane** : 좋습니다. 시장님, 헤드폰입니다. 톰이 마이크를 조정해 드릴 겁니다.
 
@@ -517,7 +517,7 @@
 
 **Élise** : 하지만 소리 지르고 싶지 않고 정중하게 있고 싶어요. 문구면 충분하다고 생각해요.
 
-**Clémence** : 맞아, 이 아이가 옳아. 인컴으로 목소리를 높이지 말고 낮추라고 말해 줬어.
+**Clémence** : 맞아, 엘리즈 말이 맞아. 내가 목소리를 높이지 말고 낮추라고 조언했거든.
 
 **Le maire** : 외람되지만 젊은 기자님, 매우 우아하게 끼어드시는군요. 거의 기분이 좋을 정도입니다.
 
@@ -543,17 +543,17 @@
 
 **Élise** : 시장님, 말을 끊어서 죄송합니다. 그 회의는 정확히 언제 열립니까?
 
-**Le maire** : 다음 달 초로 예정돼 있습니다, 오 일쯤으로 압니다.
+**Le maire** : 1월 초로 예정돼 있습니다, 5일쯤으로 압니다.
 
-**Élise** : "아신다"가 아니라 "믿는다"고요? 외람되지만 시장으로서 날짜를 아셔야 하지 않나요?
+**Élise** : "알기로는"이라고요? 외람되지만 시장으로서 날짜를 정확히 아셔야 하지 않나요?
 
-**Le maire** : 맞습니다, 오 일입니다. 제 일정표에 적어 두었고 참석할 겁니다.
+**Le maire** : 맞습니다, 1월 5일입니다. 제 일정표에 적어 두었고 참석할 겁니다.
 
 **Marc-Antoine** : 그 회의에서 무엇을 옹호하실 겁니까, 시장님? 병동 유지입니까?
 
 **Le maire** : 저는 우리 시 가정들을 옹호할 겁니다, 그게 제 유일한 입장입니다. 이제 도가 따라와야 하겠죠.
 
-**Élise** : 마지막으로 끼어들겠습니다. 출산 병동 유지를 요구하겠다고 약속하십니까?
+**Élise** : 마지막으로 한 번 더 여쭙겠습니다. 출산 병동 유지를 요구하겠다고 약속하십니까?
 
 **Le maire** : 근거리 서비스를 요구하겠다고 약속합니다, 네, 병원이 지속 가능하다고 판단하는 형태로요.
 
@@ -571,7 +571,7 @@
 
 **Clémence** : 잘했어, 엘리즈! 마지막 질문들은 정말 훌륭했어.
 
-**Élise** : 무례해 보일까 봐 겁났지만 당신의 세 가지 규칙이 떠올랐어요.
+**Élise** : 무례해 보일까 봐 겁났지만 선배의 조언이 떠올랐어요.
 
 **Clémence** : 심지어 칭찬까지 했잖아. 정치인이 밀리면서도 웃으면 좋은 신호야.
 
@@ -587,7 +587,7 @@
 
 **Clémence** : 자, 가스파르, 너무 압박하지 마, 점심은 먹을 자격이 있어.
 
-**Gaspard** : 좋아요. 하지만 내일은 오 일 회의 일정을 함께 샅샅이 살펴봅시다, 당신과 나.
+**Gaspard** : 좋아요. 하지만 내일은 1월 5일 회의 일정을 함께 샅샅이 살펴봅시다, 당신과 나.
 
 ### 장면 10. Dans le métro, le soir — 지하철, 저녁 6시 30분
 

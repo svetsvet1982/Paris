@@ -26,15 +26,15 @@ Castan: Merci. Et… ne dites rien à personne d'autre que votre collègue. || �
 Le serveur: Bonsoir, vous êtes deux ? Installez-vous où vous voulez. || 안녕하세요, 두 분이세요? 원하는 자리에 앉으세요.
 Castan: Au fond, près de la fenêtre, s'il vous plaît, à l'écart des autres. || 안쪽 창가요, 다른 손님들과 떨어진 곳으로 부탁드려요.
 Le serveur: Pas de problème. Qu'est-ce que je vous apporte à boire ? || 문제없습니다. 마실 것은 뭘 드릴까요?
-Élise: Une infusion de tilleul, s'il vous plaît. J'ai l'estomac noué. || 린덴 차 한 잔 주세요. 속이 울렁거려서요.
+Élise: Une infusion de tilleul, s'il vous plaît. J'ai l'estomac noué. || 린덴 차 한 잔 주세요. 속이 꽉 막힌 것 같아서요.
 Castan: Pour moi, un café serré et une bouteille d'eau. || 저는 진한 커피 하나와 물 한 병요.
 Le serveur: Un serré, un tilleul, une eau plate. Avec des petits gâteaux, peut-être ? || 진한 커피, 린덴 차, 생수. 작은 과자도 드릴까요?
-Élise: Non merci, juste les boissons. Et la monnaie sera pour tout à l'heure. || 아니요 괜찮아요, 음료만요. 계산은 나중에 할게요.
+Élise: Non merci, juste les boissons. Nous réglerons tout à l'heure. || 아니요 괜찮아요, 음료만요. 계산은 나중에 할게요.
 Le serveur: Bien sûr, prenez votre temps. Je vous apporte ça tout de suite. || 물론이죠, 천천히 하세요. 곧 가져다 드리겠습니다.
 Castan: Merci d'être venue seule. Je me méfie de tout depuis trois mois. || 혼자 와 주셔서 고맙습니다. 석 달 전부터 모든 게 의심스러워서요.
 Élise: Je comprends, et je ne vous demanderai rien aujourd'hui. Je veux d'abord vous écouter. || 이해해요, 오늘은 아무것도 요구하지 않을게요. 먼저 듣고 싶어요.
-Castan: Vous êtes différente de ce que j'imaginais, plus jeune, plus discrète. || 상상했던 것과 다르시네요, 더 젊고 더 조용하고요.
-Élise: Vous aussi, vous êtes plus calme que dans mes souvenirs, malgré tout. || 당신도 제 기억보다 더 침착하세요, 이 모든 일에도 불구하고요.
+Castan: Vous avez maigri depuis notre dernière rencontre. Cette affaire vous pèse aussi. || 지난번 만났을 때보다 야위셨네요. 이 일이 당신에게도 부담이군요.
+Élise: Peut-être. Mais vous, malgré tout, vous paraissez plus calme que cet été. || 그럴지도요. 하지만 당신은 이 모든 일에도 불구하고 여름보다 침착해 보여요.
 Castan: C'est une façade. Je dors à peine, et ma femme ne me reconnaît plus. || 겉모습일 뿐입니다. 거의 못 자고, 아내도 저를 못 알아봐요.
 Le serveur: Voici vos boissons. Faites attention, le café est très chaud. || 주문하신 음료입니다. 커피가 아주 뜨거우니 조심하세요.
 Élise: Merci beaucoup. Alors, racontez-moi ce qui s'est passé depuis la publication. || 감사합니다. 그럼 보도가 나간 뒤 무슨 일이 있었는지 말해 주세요.
@@ -71,7 +71,7 @@ Clémence: C'est l'avantage de l'âge. Et maintenant, rentre dormir, tu as une m
 Élise: J'ai surtout un mal de tête qui ne passe pas depuis ce matin. || 오늘 아침부터 두통이 안 가셔서요.
 Clémence: Passe à la pharmacie en sortant, elle ferme à vingt et une heures. || 나가는 길에 약국에 들러, 아홉 시에 닫아.
 
-## 5. À la pharmacie — pharmacie de garde, 20 h 40
+## 5. À la pharmacie — pharmacie du quartier, 20 h 40
 Le pharmacien: Bonsoir, mademoiselle. Que puis-je faire pour vous ? || 안녕하세요, 아가씨. 무엇을 도와드릴까요?
 Élise: J'ai un mal de tête persistant depuis ce matin. Auriez-vous quelque chose de léger ? || 아침부터 두통이 계속돼요. 순한 약이 있을까요?
 Le pharmacien: Avez-vous des allergies, ou prenez-vous d'autres médicaments en ce moment ? || 알레르기가 있거나 현재 복용 중인 다른 약이 있나요?
@@ -82,16 +82,16 @@ Le pharmacien: Si cela dure plus de trois jours, voyez un médecin. Le stress do
 Élise: Le stress, oui, j'en ai pour un an au moins. || 스트레스라면 저한테 일 년 치쯤 있죠.
 Le pharmacien: Buvez beaucoup d'eau et couchez-vous tôt. Cela fait sept euros quatre-vingts. || 물을 많이 드시고 일찍 주무세요. 칠 유로 팔십입니다.
 Élise: Je vous règle par carte. Merci pour vos conseils, c'est gentil. || 카드로 계산할게요. 조언 감사합니다, 친절하시네요.
-Le pharmacien: De rien. Gardez l'ordonnance au cas où. Bonne soirée. || 별말씀을요. 혹시 모르니 영수증 보관하세요. 좋은 저녁 되세요.
+Le pharmacien: De rien. Gardez le ticket au cas où. Bonne soirée. || 별말씀을요. 혹시 모르니 영수증 보관하세요. 좋은 저녁 되세요.
 
 ## 6. Chez maître Cazals — cabinet, jeudi 10 h
 Cazals: Monsieur Castan, je vous remercie d'être venu. Asseyez-vous, je vous en prie. || 카스탕 씨, 와 주셔서 감사합니다. 앉으세요.
 Castan: Je ne promets rien, maître. Je suis ici pour écouter, pas pour m'engager. || 아무것도 약속하지 않습니다, 변호사님. 듣기 위해 왔을 뿐 약속하러 온 게 아닙니다.
 Cazals: C'est exactement ce que je souhaitais. Rien ne sera décidé aujourd'hui. || 제가 바라던 바입니다. 오늘은 아무것도 결정되지 않습니다.
-Élise: Maître Cazals peut t'expliquer ce que représente une audition devant le tribunal. || 카잘 변호사님이 법정에서 증언한다는 게 어떤 건지 설명해 주실 수 있어요.
-Castan: Vous me dites « tu », mademoiselle ? Il y a trois jours, c'était « vous ». || 저한테 반말을 하시네요, 아가씨? 사흘 전엔 존댓말이었는데요.
-Élise: Pardon, c'est la fatigue. Je reviens au « vous », bien sûr. || 죄송해요, 피곤해서요. 물론 다시 존댓말로 돌아갈게요.
-Cazals: Je vous explique : le président vous demandera de prêter serment, puis de raconter les faits. || 설명하겠습니다. 재판장이 선서를 시키고 사실을 진술하라고 할 겁니다.
+Élise: Maître Cazals peut vous expliquer ce que représente une audition devant le tribunal. || 카잘 변호사님이 법정에서 증언한다는 게 어떤 건지 설명해 주실 수 있어요.
+Castan: Vous resterez là pendant qu'il m'explique, mademoiselle ? Je me sentirais moins seul. || 그분이 설명하는 동안 곁에 계시겠어요, 아가씨? 덜 외로울 것 같아서요.
+Élise: Je ne bouge pas de cette chaise, je vous le promets. || 이 의자에서 꼼짝 않겠다고 약속해요.
+Cazals: Je vous explique : la présidente vous demandera de prêter serment, puis de raconter les faits. || 설명하겠습니다. 재판장이 선서를 시키고 사실을 진술하라고 할 겁니다.
 Castan: Et l'avocat de l'autre camp, il me posera des questions très dures, j'imagine. || 그럼 상대측 변호사는 아주 혹독한 질문을 하겠죠.
 Cazals: Il cherchera à vous faire douter de vous-même. C'est son rôle, rien de personnel. || 당신이 스스로를 의심하게 만들려 할 겁니다. 그게 그의 역할이고 개인적인 감정은 없습니다.
 Castan: Cela ne me rassure pas du tout. || 전혀 안심이 안 되는군요.
@@ -128,28 +128,28 @@ Castan: Cette question est cruelle. Mais je crois savoir la réponse. || 잔인�
 Élise: Vous n'avez pas à me la donner ce soir. Dormez, nous en reparlerons demain. || 오늘 밤 말해 줄 필요는 없어요. 주무세요, 내일 다시 얘기해요.
 
 ## 9. Le plan de soutien — salle de réunion, lundi 9 h
-Gaspard: Élise, résumez-nous le week-end. Castan a-t-il rappelé ? || 엘리즈, 주말 상황을 요약해 줘요. 카스탕이 다시 연락했나요?
+Gaspard: Élise, résume-nous le week-end. Castan a-t-il rappelé ? || 엘리즈, 주말 상황을 요약해 줘. 카스탕이 다시 연락했어?
 Élise: Oui, dimanche soir, très tard. Il a reçu un avertissement de son ancien employeur. || 네, 일요일 밤 아주 늦게요. 예전 회사에서 경고장을 받았대요.
 Nadia: Je veux voir ce courrier. Il peut constituer une pression, voire une intimidation. || 그 편지를 보고 싶어. 압박, 심지어 협박이 될 수 있어.
 Élise: Il me l'enverra une fois qu'il aura décidé. Je ne veux pas le brusquer. || 결정하고 나면 보내 줄 거예요. 재촉하고 싶지 않아요.
-Gaspard: Très bien. Nadia, pouvez-vous préparer une liste de gestes concrets pour le protéger ? || 좋아요. 나디아, 그를 보호할 구체적인 조치 목록을 준비해 줄 수 있습니까?
+Gaspard: Très bien. Nadia, peux-tu préparer une liste de gestes concrets pour le protéger ? || 좋아. 나디아, 그를 보호할 구체적인 조치 목록을 준비해 줄 수 있어?
 Nadia: Oui : un numéro dédié, un point de rendez-vous neutre et un contact juridique permanent. || 네. 전용 번호, 중립적인 만남 장소, 상시 법률 연락처요.
 Élise: Et signaler les appels anonymes à la police, même sans nom ni menace précise. || 그리고 이름이나 구체적인 협박이 없어도 익명 전화는 경찰에 신고해야 해요.
-Gaspard: Je suis d'accord. Dossier, dates, numéros, tout doit être conservé. || 동의합니다. 자료, 날짜, 번호, 전부 보관해야 해요.
+Gaspard: Je suis d'accord. Dossier, dates, numéros, tout doit être conservé. || 동의해. 자료, 날짜, 번호, 전부 보관해야 해.
 Nadia: Je lui ferai remplir un formulaire de dépôt de main courante, avec un avocat à ses côtés. || 변호사를 동석시켜 사실 기록 접수 서식을 작성하게 할게요.
 Élise: Merci. J'ai peur qu'il se sente traité comme un objet de procédure. || 고마워요. 그가 소송 절차의 한 대상처럼 취급받는다고 느낄까 봐 걱정이에요.
-Gaspard: Alors rappelez-lui à chaque étape qu'il reste maître de sa décision. || 그럼 매 단계마다 결정권은 그에게 있다고 상기시키세요.
+Gaspard: Alors rappelons-lui à chaque étape qu'il reste maître de sa décision. || 그럼 매 단계마다 결정권은 그에게 있다고 상기시켜 주자.
 Nadia: Et ne lui fixons aucune échéance trop serrée, c'est contre-productif. || 그리고 너무 빠듯한 기한도 두지 말죠, 역효과니까요.
-Gaspard: Parfait. Vous voyez, parfois le journalisme ressemble à de la médiation. || 좋아요. 보다시피 때로는 저널리즘이 중재와 닮았습니다.
+Gaspard: Parfait. Vous voyez, parfois le journalisme ressemble à de la médiation. || 좋아. 보다시피 때로는 저널리즘이 중재와 닮았지.
 Élise: Et parfois à de la patience, ce que je n'ai pas en réserve. || 때로는 인내와도 닮았는데, 저는 그게 비축돼 있지 않네요.
 
 ## 10. Le oui sous conditions — café de la gare, lundi 17 h
 Castan: J'ai décidé. Je témoignerai, mais à certaines conditions. || 결정했습니다. 증언하겠습니다, 다만 몇 가지 조건이 있어요.
 Élise: Je vous écoute, et je les transmettrai tels quels à maître Cazals. || 듣겠습니다, 그대로 카잘 변호사님께 전하겠습니다.
 Castan: Un : que mon adresse ne figure pas dans les documents publics. || 첫째, 제 주소가 공개 문서에 나오지 않을 것.
-Élise: C'est possible, l'avocat le demandera au tribunal. Deux ? || 가능해요, 변호사님이 법원에 요청할 겁니다. 둘째는요?
+Élise: C'est possible, l'avocat le demandera au tribunal. Et pour vos déclarations ? || 가능해요, 변호사님이 법원에 요청할 겁니다. 진술에 대해서는요?
 Castan: Deux : que je puisse relire mes déclarations avant qu'elles soient lues devant la salle. || 둘째, 제 진술이 법정에서 낭독되기 전에 제가 다시 읽어 볼 수 있을 것.
-Élise: Raisonnable. Trois ? || 합리적이에요. 셋째는요?
+Élise: Raisonnable. Et du côté de la presse, y a-t-il une réserve ? || 합리적이에요. 언론 쪽으로는 걸리는 게 있나요?
 Castan: Trois : que personne ne me mette en scène. Ni photo, ni film, ni titre accrocheur. || 셋째, 아무도 저를 연출하지 않을 것. 사진도, 영상도, 자극적인 제목도 없이요.
 Élise: Je m'y engage personnellement. La radio ne parlera de vous que comme d'un témoin, rien de plus. || 제가 개인적으로 약속해요. 방송국은 당신을 증인으로만 다룰 거예요, 그 이상은 없어요.
 Castan: Une dernière chose : si je tremble à la barre, ne m'en veuillez pas. || 마지막으로, 증인석에서 떨더라도 원망하지 마세요.
@@ -170,8 +170,8 @@ Un témoin honnête a le droit d'oublier | C1 | [제안] 정직한 증인은 잊
 aucune contrepartie financière | C1 | [협상] 금전적 대가는 없다 | 장면 7
 à certaines conditions | B2 | [협상] 몇 가지 조건하에 | 장면 10
 ne m'en veuillez pas | B2 | [사과] 원망하지 마세요 | 장면 10
-Que puis-je faire pour vous ? | A2 | [주문] 무엇을 도와드릴까요? | 장면 5
-Avez-vous des allergies ? | B1 | [예약] 알레르기가 있습니까? | 장면 5
+Que puis-je faire pour vous ? | A2 | [문의] 무엇을 도와드릴까요? | 장면 5
+Avez-vous des allergies ? | B1 | [문의] 알레르기가 있습니까? | 장면 5
 Je vous règle par carte | B1 | [주문] 카드로 계산할게요 | 장면 5
 Prenez votre temps | B1 | [제안] 천천히 하세요 | 장면 7
 à l'écart des autres | B2 | [주문] 다른 사람들과 떨어져서 | 장면 2

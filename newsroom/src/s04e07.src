@@ -27,7 +27,7 @@ Yanis: D'accord. J'ajoute une colonne « croyance sincère ou intérêt politiqu
 > Élise est allée consulter des archives de presse pour comparer le style des messages. || 엘리즈는 메시지의 문체를 비교하려고 신문 자료를 보러 갔다.
 Élise: Bonjour, je voudrais consulter les collections de presse régionale des dix dernières années. || 안녕하세요, 지난 10년간의 지역 신문 합본을 열람하고 싶어요.
 Le bibliothécaire: Bonjour. Vous avez une carte de lectrice ? || 안녕하세요. 이용증 있으세요?
-Élise: Non, je viens de m'installer à Paris. Je peux en faire une aujourd'hui ? || 아니요, 파리에 막 이사 왔어요. 오늘 만들 수 있나요?
+Élise: Non, je n'en ai jamais eu besoin ici. Je peux en faire une aujourd'hui ? || 아니요, 여기선 필요했던 적이 없어서요. 오늘 만들 수 있나요?
 Le bibliothécaire: Oui, il me faut une pièce d'identité et un justificatif de domicile de moins de trois mois. || 네, 신분증과 석 달 이내의 거주 증명서가 필요합니다.
 Élise: J'ai ma carte d'identité et une facture d'électricité. Ça convient ? || 신분증이랑 전기 요금 고지서가 있는데, 괜찮을까요?
 Le bibliothécaire: Parfait. L'inscription coûte cinq euros par an, et la consultation sur place est gratuite. || 좋습니다. 가입비는 연 5유로고, 현장 열람은 무료입니다.
@@ -49,40 +49,44 @@ Clémence: Oui. Je crois qu'il faut raconter ce réseau, mais pas répéter ce q
 Clémence: Parce que les gens retiennent l'affirmation, rarement le démenti. Ça, les études le montrent. || 사람들은 주장은 기억하지만 반박은 잘 기억하지 못하니까. 연구들이 그걸 보여 줘.
 Élise: Je vous l'accorde, c'est un risque réel. Mais se taire en est un autre. || 그건 인정해요, 실제 위험이죠. 하지만 입을 다무는 것도 또 다른 위험이에요.
 Clémence: Explique-moi. Je suis peut-être trop prudente à force de vieillir. || 설명해 봐. 나이가 들어서 내가 지나치게 조심스러운 걸지도 모르지.
-Élise: Neuf cent mille personnes l'ont déjà vu. Si nous ne disons rien, ils croiront que personne ne vérifie. || 90만 명이 이미 봤어요. 우리가 아무 말 안 하면 아무도 검증 안 한다고 믿을 거예요.
+Élise: Des centaines de milliers de personnes l'ont déjà vu. Si nous ne disons rien, elles croiront que personne ne vérifie. || 수십만 명이 이미 봤어요. 우리가 아무 말 안 하면 아무도 검증 안 한다고 믿을 거예요.
 Clémence: Hmm. Ce n'est pas faux. Le silence peut aussi passer pour un aveu. || 흠. 틀린 말은 아니야. 침묵이 인정으로 비칠 수도 있으니까.
 Élise: Alors je propose un compromis : parler du phénomène sans reprendre les phrases. || 그러니 절충안을 제안할게요. 문장은 되풀이하지 않고 현상에 대해서만 말하는 거예요.
 Clémence: C'est le début d'une bonne idée. On en discute à la conférence cet après-midi. || 좋은 생각의 시작이네. 오늘 오후 편집회의에서 이야기해 보자.
 
 ## 4. Le déjeuner de Tom — 구내식당, 13시
-Tom: Élise ! Tu as une tête de bibliothécaire ce midi. Qu'est-ce que je te sers ? || 엘리즈! 오늘 낮엔 사서 같은 얼굴이네. 뭐 먹을래?
-Élise: Je ne sais pas, je suis encore dans mes pensées. Qu'est-ce qu'il y a au menu ? || 모르겠어, 아직 생각에 잠겨 있어. 메뉴가 뭐야?
-Tom: Aujourd'hui, c'est gratin de légumes ou poulet-riz. Le gratin est correct, le poulet, moins. || 오늘은 야채 그라탱이나 닭고기 밥이야. 그라탱은 괜찮고, 닭고기는 덜해.
-Élise: Alors un gratin, s'il te plaît. Et une carafe d'eau pour la table. || 그럼 그라탱 부탁해. 그리고 테이블에 놓을 물 한 병.
-Tom: Voilà. Tu paies avec ta carte du badge ou en espèces ? || 여기. 출입증 카드로 낼래, 현금으로 낼래?
-Élise: Avec le badge, c'est déduit du salaire, non ? Je ne me souviens plus du fonctionnement. || 출입증으로 하면 월급에서 빠지는 거 아냐? 방식이 기억이 안 나.
-Tom: Exactement. Neuf euros cinquante, avec le dessert si tu prends un yaourt. || 맞아. 요거트 고르면 후식 포함해서 9.5유로야.
-Élise: Un yaourt nature, alors. Tu manges avec moi ? J'aimerais te poser une question technique. || 그럼 플레인 요거트로. 같이 먹을래? 기술적인 질문이 하나 있어.
-Tom: Je finis le service dans cinq minutes. Garde-moi une place près de la fenêtre. || 5분 뒤에 배식 끝나. 창가에 자리 하나 맡아 줘.
-Élise: D'accord. Je pensais à la façon de citer l'extrait sans le rendre plus audible qu'il ne l'est. || 알았어. 발췌본을 더 잘 들리게 만들지 않으면서 인용할 방법을 생각했거든.
+Le serveur: Suivant ! Qu'est-ce que je vous sers ? || 다음 분! 뭘 드릴까요?
+Élise: Je ne sais pas, je suis encore dans mes pensées. Qu'est-ce qu'il y a au menu ? || 모르겠어요, 아직 생각에 잠겨 있어서요. 메뉴가 뭐죠?
+Le serveur: Aujourd'hui, c'est gratin de légumes ou poulet-riz. Le gratin est correct, le poulet, moins. || 오늘은 야채 그라탱이나 닭고기 밥입니다. 그라탱은 괜찮고, 닭고기는 덜해요.
+Élise: Alors un gratin, s'il vous plaît. Et une carafe d'eau pour la table. || 그럼 그라탱 부탁드려요. 그리고 테이블에 놓을 물 한 병이요.
+Le serveur: Voilà. Vous payez avec votre badge ou en espèces ? || 여기요. 출입증으로 내시겠어요, 현금으로 내시겠어요?
+Élise: Avec le badge, c'est déduit du salaire, non ? Je ne me souviens plus du fonctionnement. || 출입증으로 하면 월급에서 빠지는 거 아닌가요? 방식이 기억이 안 나서요.
+Le serveur: Exactement. Neuf euros cinquante, avec le dessert si vous prenez un yaourt. || 맞습니다. 요거트를 고르시면 후식 포함해서 9.5유로예요.
+Élise: Un yaourt nature, alors. Merci. || 그럼 플레인 요거트로 할게요. 고맙습니다.
+Tom: Élise ! Tu as une tête de bibliothécaire ce midi. Je peux m'asseoir avec toi ? || 엘리즈! 오늘 낮엔 사서 같은 얼굴이네. 같이 앉아도 돼?
+Élise: Avec plaisir. J'aimerais te poser une question technique. || 좋지. 기술적인 질문이 하나 있어.
+Tom: Je t'écoute, mais mange d'abord, ton gratin refroidit. || 말해 봐, 그래도 그라탱부터 먹어, 식어 가고 있어.
+Élise: Je pensais à la façon de citer l'extrait sans le rendre plus audible qu'il ne l'est. || 알았어. 발췌본을 더 잘 들리게 만들지 않으면서 인용할 방법을 생각했거든.
 Tom: Facile, je peux le passer à l'envers ou le couvrir de bruit. Mais c'est un bricolage. || 쉬워, 거꾸로 틀거나 소음으로 덮을 수 있어. 하지만 임시방편이지.
 Élise: Un bricolage honnête vaut parfois mieux qu'une règle parfaite que personne n'applique. || 아무도 안 지키는 완벽한 규칙보다 정직한 임시방편이 나을 때도 있지.
-Tom: Alors je prépare un fond neutre pour ce soir, au cas où la conférence valide ton idée. || 그럼 오늘 저녁용으로 중립적인 배경음을 준비해 둘게요, 회의에서 네 안이 통과될 경우를 대비해서.
+Tom: Alors je prépare un fond neutre pour ce soir, au cas où la conférence valide ton idée. || 그럼 오늘 저녁용으로 중립적인 배경음을 준비해 둘게, 회의에서 네 안이 통과될 경우를 대비해서.
 
 ## 5. La conférence de rédaction — 회의실, 14시
 Gaspard: Bon, je résume : l'extrait a plus d'un million de vues, et les comptes de l'Alliance le portent. || 자, 요약하죠. 발췌본은 조회 100만 건이 넘었고, 알리앙스 쪽 계정들이 끌고 가고 있어요.
 Clémence: Et je maintiens ma position : plus nous en parlons, plus nous l'aidons à exister. || 그리고 내 입장은 그대로예요. 우리가 말할수록 그걸 더 존재하게 도와주는 거죠.
 Yanis: Je comprends l'argument, mais les gens ne vivent pas dans une bulle de notre silence. || 논리는 이해하지만, 사람들이 우리의 침묵이라는 거품 속에 사는 건 아니에요.
 Clémence: Ils ne vivent pas non plus dans l'écho que nous leur offrons gratuitement. || 우리가 공짜로 제공하는 메아리 속에 사는 것도 아니고요.
-Gaspard: Élise, tu avais une idée de compromis. Présente-la, mais en trois phrases. || 엘리즈, 절충안이 있다고 했죠. 소개해 봐요, 단 세 문장으로.
-Élise: Je reconnais que répéter l'extrait le renforce. Pourtant, ne rien dire laisse le champ libre au réseau. Donc nous traitons le fait que la diffusion est organisée, et non le contenu de la phrase. || 발췌본을 되풀이하면 힘이 실린다는 건 인정해요. 그렇지만 아무 말도 안 하면 네트워크에 빈 자리를 내주게 돼요. 그러니 문장의 내용이 아니라 확산이 조직적이라는 사실을 다루자는 겁니다.
+Gaspard: Élise, tu avais une idée de compromis. Présente-la, mais en trois phrases. || 엘리즈, 절충안이 있다고 했지. 소개해 봐, 단 세 문장으로.
+Élise: Je reconnais que répéter l'extrait le renforce. Pourtant, ne rien dire laisse le champ libre au réseau. || 발췌본을 되풀이하면 힘이 실린다는 건 인정해요. 그렇지만 아무 말도 안 하면 네트워크에 빈 자리를 내주게 돼요.
+Gaspard: Et concrètement, de quoi parle-t-on à l'antenne ? || 그래서 구체적으로 방송에서 뭘 다루지?
+Élise: Du fait que la diffusion est organisée, et non du contenu de la phrase. || 문장의 내용이 아니라, 확산이 조직적이라는 사실이에요.
 Nadia: Concrètement, on ne rejoue jamais l'audio, on ne cite aucun extrait, on décrit seulement. || 구체적으로 말하면 음성을 다시 틀지 않고, 발췌를 인용하지 않고, 설명만 하는 거죠.
 Clémence: Admettons. Mais « décrire » peut déjà être une façon de faire de la publicité. || 그렇다 칩시다. 하지만 "설명"조차 일종의 광고가 될 수 있어요.
-Nadia: C'est vrai, d'où une deuxième condition : on ne le mentionne qu'avec un fait vérifié à côté. || 맞아요, 그래서 두 번째 조건이 있죠. 확인된 사실을 곁들일 때만 언급하는 거예요.
+Nadia: C'est vrai, d'où une deuxième condition : on ne le mentionne qu'à condition d'avoir un fait vérifié à côté. || 맞아요, 그래서 두 번째 조건이 있죠. 확인된 사실이 곁들여진다는 조건에서만 언급하는 거예요.
 Gaspard: Troisième condition possible : on l'arrête dès que les chiffres de diffusion retombent. || 세 번째 조건 후보는 확산 수치가 떨어지면 바로 멈추는 겁니다.
 Clémence: Ça, je peux l'accepter. Un suivi limité dans le temps, avec un critère clair. || 그건 받아들일 수 있어요. 기한이 있고 기준이 분명한 추적 보도라면요.
 Yanis: Et on dit aussi aux auditeurs pourquoi on parle si peu. La transparence aide à rassurer. || 그리고 청취자들에게 왜 이렇게 적게 다루는지도 말해야 해요. 투명성이 안심시켜 줘요.
-Gaspard: Adopté. Élise, tu t'occupes du papier, Yanis des chiffres. Clémence relit. || 채택합니다. 엘리즈는 기사, 야니스는 수치, 클레망스는 감수를 맡아요.
+Gaspard: Adopté. Élise, tu t'occupes du papier, Yanis des chiffres. Clémence relit. || 채택합니다. 엘리즈는 기사, 야니스는 수치, 클레망스 선배는 감수를 맡아 주세요.
 
 ## 6. Le porte-parole de l'Alliance — 엘리즈의 자리, 전화, 16시
 Élise: Bonjour, Élise Varenne, Radio Lanterne. Je souhaiterais parler au porte-parole du parti. || 안녕하세요, 라디오 랑테른의 엘리즈 바렌입니다. 당 대변인과 통화하고 싶습니다.
@@ -91,13 +95,13 @@ Le porte-parole: C'est moi. Je vous écoute, mais je n'ai que quelques minutes. 
 Le porte-parole: Bien sûr. Les gens ont le droit de partager ce qu'ils jugent d'intérêt public. || 물론입니다. 사람들은 공익적이라고 판단하는 걸 공유할 권리가 있어요.
 Élise: Je ne le conteste pas. Ma question est autre : savez-vous si cet enregistrement est authentique ? || 그건 다투지 않겠습니다. 제 질문은 다릅니다. 이 녹음이 진짜인지 알고 계십니까?
 Le porte-parole: Ce n'est pas à nous de le dire. Le ministre n'a qu'à le démentir clairement. || 그걸 말하는 건 우리 몫이 아닙니다. 장관이 분명히 부인하면 될 일이죠.
-Élise: Il l'a déjà qualifié de faux. Dans ce cas, pourquoi vos comptes continuent-ils à le diffuser ? || 장관은 이미 가짜라고 했습니다. 그렇다면 왜 계정들이 계속 퍼뜨리나요?
+Élise: Le ministre l'a déjà qualifié de faux. Dans ce cas, pourquoi vos comptes continuent-ils à le diffuser ? || 장관은 이미 가짜라고 했습니다. 그렇다면 왜 계정들이 계속 퍼뜨리나요?
 Le porte-parole: Un démenti n'est pas une preuve. Et nous ne contrôlons pas ce que publient des sympathisants. || 부인이 증거는 아니죠. 그리고 우리는 지지자들이 올리는 걸 통제하지 않습니다.
 Élise: Je comprends. Mais le parti a-t-il demandé à ces comptes de retirer le message, au moins le temps de vérifier ? || 알겠습니다. 그런데 최소한 확인하는 동안만이라도 당이 그 계정들에 게시물 삭제를 요청했나요?
 Le porte-parole: Je n'ai pas à répondre à cette question. Elle suppose une responsabilité que nous n'avons pas. || 그 질문에 답할 의무는 없습니다. 우리에게 없는 책임을 전제하는 질문이니까요.
 Élise: Je note donc que vous ne souhaitez pas répondre. Je vais écrire exactement cela, sans commentaire. || 그럼 답하지 않으시겠다고 적겠습니다. 정확히 그대로, 논평 없이요.
 Le porte-parole: Faites comme vous voulez. Mais ne déformez pas nos propos. || 마음대로 하세요. 다만 우리 말을 왜곡하지는 마세요.
-Élise: Je ne déforme rien, je cite vos propos en entier, avec votre accord pour relecture si vous le souhaitez. || 아무것도 왜곡하지 않습니다. 발언은 전부 인용하고, 원하시면 사전에 확인하실 수 있게 하겠습니다.
+Élise: Je ne déforme rien : je cite vos propos en entier, et je vous les fais relire si vous le souhaitez. || 아무것도 왜곡하지 않습니다. 발언은 전부 인용하고, 원하시면 미리 읽어 보시게 하겠습니다.
 Le porte-parole: Inutile. Au revoir, mademoiselle Varenne. || 필요 없습니다. 안녕히 계세요, 바렌 씨.
 
 ## 7. Débrief au bureau — 뉴스룸, 16시 30분
@@ -106,9 +110,9 @@ Nadia: Alors, comment ça s'est passé ? Tu as l'air d'avoir couru un marathon. 
 Nadia: C'est déjà une information : le parti ne conteste pas que ses relais diffusent un document douteux. || 그것도 정보야. 당이 자기 중계 계정들이 의심스러운 문서를 퍼뜨리는 걸 부인하지 않는다는 거니까.
 Élise: Mais je ne dois pas en faire un procès d'intention. Je n'ai aucune preuve de coordination. || 하지만 의도를 단죄해선 안 돼요. 조직적 협력의 증거는 없으니까요.
 Nadia: Bien raisonné. Écris les faits, rien de plus : ils ont été interrogés, ils n'ont pas répondu. || 맞는 판단이야. 사실만 써. 질문을 받았고, 답하지 않았다.
-Yanis: J'ai un nouveau détail : trois comptes ont supprimé le message pendant votre appel. || 새로운 게 하나 있어요. 통화 도중에 세 계정이 게시물을 지웠어요.
+Yanis: J'ai un nouveau détail : trois comptes ont supprimé le message pendant ton appel. || 새로운 게 하나 있어요. 통화 도중에 세 계정이 게시물을 지웠어요.
 Élise: Coïncidence ou pas ? Je ne veux pas l'affirmer sans vérifier l'horaire exact. || 우연일까요, 아닐까요? 정확한 시각을 확인하기 전엔 단언하고 싶지 않아요.
-Yanis: J'ai les horodatages. Le premier retrait date de quatre minutes après le début de ton appel. || 시간 기록이 있어요. 첫 삭제는 통화 시작 4분 뒤예요.
+Yanis: J'ai les horodatages. Le premier retrait a eu lieu quatre minutes après le début de ton appel. || 시간 기록이 있어요. 첫 삭제는 통화 시작 4분 뒤예요.
 Nadia: Garde ça de côté, mais ne le publie pas encore. Une corrélation n'est pas un lien causal. || 따로 보관하되 아직 내보내진 마. 상관관계가 인과관계는 아니니까.
 Élise: Je suis d'accord. Je l'écris dans mon carnet sous la mention « à vérifier ». || 동의해요. 수첩에 "확인 필요"라고 적어 둘게요.
 Nadia: Parfait. Maintenant, rédige ton papier sans reprendre aucune phrase de l'extrait. || 좋아. 이제 발췌본 문장은 하나도 쓰지 말고 기사를 작성해.
@@ -132,12 +136,12 @@ Gaspard: Ce sera ma façon de vous remercier. || 그게 제가 감사를 표하�
 
 ## 9. Les mots justes — 스튜디오, 18시 45분
 Josiane: Marc-Antoine, vous avez le papier d'Élise sous les yeux ? Lisez-moi la première phrase. || 마르크앙투안, 엘리즈의 원고 보고 계세요? 첫 문장을 읽어 보세요.
-Marc-Antoine: « Depuis samedi, un enregistrement attribué au ministre circule sur les réseaux. » Classique, efficace. || "토요일부터 장관의 것으로 알려진 녹음이 소셜 미디어에 돌고 있습니다." 고전적이고 효과적이네요.
+Marc-Antoine: « Depuis mercredi, un enregistrement attribué au ministre circule sur les réseaux. » Classique, efficace. || "수요일부터 장관의 것으로 알려진 녹음이 소셜 미디어에 돌고 있습니다." 고전적이고 효과적이네요.
 Josiane: Parfait. Après, dites que nous ne le diffusons pas, et expliquez pourquoi en dix secondes. || 좋아요. 다음엔 우리가 이를 틀지 않는다고 말하고, 이유를 10초 안에 설명하세요.
 Marc-Antoine: Pourquoi ? Les auditeurs aimeraient peut-être juger par eux-mêmes ? || 왜죠? 청취자들은 직접 판단하고 싶어 할지도 모르는데요?
 Josiane: Parce que nous n'avons pas pu établir son authenticité, et que la rediffuser amplifierait sa portée. || 진위를 확인하지 못했고, 다시 방송하면 파급력이 커지니까요.
 Marc-Antoine: Compris. Ça fait un peu pompeux, mais je vais le dire avec simplicité. || 알겠어요. 좀 거창하게 들리지만 단순하게 말해 볼게요.
-Josiane: Tom, tu peux couper l'extrait de l'illustration sonore ? On l'a gardé par erreur. || 톰, 음향 구성에서 발췌본을 빼 줄래? 실수로 남겨져 있었어.
+Josiane: Tom, tu peux retirer l'extrait de l'illustration sonore ? On l'a gardé par erreur. || 톰, 음향 구성에서 발췌본을 빼 줄래? 실수로 남겨져 있었어.
 Tom: C'est fait. J'ai mis un fond neutre à la place, personne ne s'en rendra compte. || 했어요. 대신 중립적인 배경음을 넣었으니 아무도 눈치 못 챌 거예요.
 Marc-Antoine: Et la phrase sur le parti, je la lis telle quelle ? « Le parti a refusé de répondre ». || 정당 얘기 문장은 그대로 읽나요? "당은 답변을 거부했다".
 Josiane: Dites plutôt : « n'a pas souhaité répondre à nos questions ». C'est exact et c'est plus neutre. || 차라리 "저희 질문에 답하지 않겠다고 했습니다"라고 하세요. 정확하고 더 중립적이에요.
@@ -147,7 +151,7 @@ Marc-Antoine: Moi, drôle ? Je n'y ai jamais pensé. || 제가 재미있으려 �
 
 ## 10. Sur le chemin du retour — 보도, 퇴근길 21시
 Clémence: Ton papier était bon. Tu as su dire la chose sans la faire résonner. || 네 기사 좋았어. 그걸 울려 퍼지게 하지 않고 말하는 법을 알더구나.
-Élise: Merci. J'avais peur d'avoir trop concédé à votre argument, ou pas assez. || 감사합니다. 선배님 논리에 너무 많이 양보했나, 부족했나 걱정했어요.
+Élise: Merci. J'avais peur d'avoir trop cédé à votre argument, ou pas assez. || 감사합니다. 선배님 논리에 너무 많이 양보했나, 부족했나 걱정했어요.
 Clémence: La bonne mesure, c'est de pouvoir expliquer le choix à n'importe quel auditeur. Tu pourrais ? || 적절한 정도란 어떤 청취자에게도 그 선택을 설명할 수 있는 거야. 넌 할 수 있겠니?
 Élise: Je dirais : nous parlons du système, pas de la phrase, parce que le système est un fait vérifié. || 이렇게 말할 거예요. 우리는 문장이 아니라 체계를 다룬다, 체계는 확인된 사실이기 때문이라고요.
 Clémence: Et si l'auditeur répond : « Vous cachez quelque chose » ? || 그런데 청취자가 "뭔가 숨기고 있네요"라고 하면?
@@ -174,5 +178,5 @@ faire un procès d'intention | C1 | [검증] 의도를 단정해 몰아붙이다
 Une corrélation n'est pas un lien causal. | C1 | [검증] 상관관계가 인과관계는 아니다 | 장면 7
 n'a pas souhaité répondre | B2 | [보도] 답하지 않기로 했다 (중립적 표현) | 장면 9
 Je voudrais consulter… / Il me faut une pièce d'identité | B1 | [문의] 열람하고 싶습니다 / 신분증이 필요합니다 | 장면 2
-Une table près d'une prise, si c'est possible | A2 | [예약] 가능하면 콘센트 옆 자리로 | 장면 2
+Une table près d'une prise électrique, si c'est possible | A2 | [예약] 가능하면 콘센트 옆 자리로 | 장면 2
 vendre sa crédibilité à crédit | C1 | [논증] 신뢰를 외상으로 팔다 | 장면 10

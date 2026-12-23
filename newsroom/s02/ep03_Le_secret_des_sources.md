@@ -42,7 +42,7 @@
 
 ### 장면 2. Le principe expliqué — bureau de Nadia, 10 h
 
-**Nadia** : Vous me tendez un café pour me poser une question piège ? Je vous écoute.
+**Nadia** : Vous me tendez un café pour me poser une question piège ? Allez, asseyez-vous, je vous donne cinq minutes.
 
 **Yanis** : Une auditrice nous demande pourquoi on protège des gens qui se cachent. Moi, je ne sais pas répondre.
 
@@ -144,7 +144,7 @@
 
 **Josiane** : Bonne question, que personne n'ose poser. Tu comptes l'expliquer avec une image ?
 
-**Élise** : Oui, l'exemple d'un voisin qui avoue une faute de son patron. Ça vous paraît clair ?
+**Élise** : Oui, l'exemple d'un voisin qui avoue une faute de son patron. Ça te paraît clair ?
 
 **Tom** : Moi, je prendrais l'exemple de la boîte aux lettres. On glisse un papier, personne ne voit qui l'a mis.
 
@@ -172,11 +172,11 @@
 
 **Marc-Antoine** : Oui, une histoire accroche mieux qu'une définition. Les gens écoutent en conduisant.
 
-**Josiane** : Dans l'oreillette : essayez de lire à voix haute, pour que je chronomètre.
+**Josiane** : Dans l'oreillette : lis à voix haute, Élise, que je chronomètre.
 
 **Élise** : « Imaginez : un voisin vous confie que son patron a menti sur la qualité de l'eau. S'il craint d'être nommé, il ne parlera pas. »
 
-**Marc-Antoine** : Stop ! L'eau, non. Trop proche de ton dossier, tu vas faire fuiter ton sujet.
+**Marc-Antoine** : Stop ! L'eau, non. On ne sait jamais qui écoute : si ça ressemble à un dossier en cours, tu fais fuiter ton sujet.
 
 **Élise** : Vous avez raison, merci d'y penser. Je change : « une faute grave dans son entreprise ».
 
@@ -234,13 +234,13 @@
 
 **Élise** : Un exemple concret sans dévoiler mon dossier... ce n'était pas simple.
 
-**Gaspard** : Je sais. La prochaine fois, prends une affaire ancienne, où la source s'est trompée et où on l'a corrigé.
+**Gaspard** : Je sais. La prochaine fois, prends une affaire ancienne, où la source s'est trompée et où on a rectifié l'erreur ensuite.
 
 **Élise** : Ça existe vraiment ? Ça ne met pas la radio en difficulté ?
 
 **Gaspard** : Au contraire. Reconnaître qu'on a été trompé, c'est la meilleure preuve qu'on vérifie.
 
-**Élise** : J'y penserai. Une dernière chose : la médiatrice a-t-elle reçu des messages ?
+**Élise** : J'y penserai. Une dernière chose : le service des auditeurs a-t-il reçu des messages ?
 
 **Gaspard** : Une quinzaine, dont douze plutôt favorables. Les trois autres demandent que tu dises « qui ».
 
@@ -248,7 +248,7 @@
 
 **Gaspard** : Non. Tu leur répondras avec les trois limites. Elles sont plus convaincantes que n'importe quelle règle.
 
-**Élise** : D'accord, je prépare un petit texte-réponse pour le site. Je vous le montre cet après-midi ?
+**Élise** : D'accord, je prépare un petit texte-réponse pour le site. Je te le montre cet après-midi ?
 
 **Gaspard** : Fais-le simple. Moins de cinquante mots. Tout ce qui dépasse, personne ne le lit.
 
@@ -306,7 +306,7 @@
 
 **Élise** : Un jour, je la volerai à mon tour pour un autre débutant.
 
-**Clémence** : Ça s'appelle la transmission. Tu ne ferais pas mal de retourner voir ton médecin pour cette toux, d'ailleurs.
+**Clémence** : Ça s'appelle la transmission. Tu ne ferais pas mal d'aller voir un médecin pour cette toux, d'ailleurs.
 
 **Élise** : J'ai rendez-vous vendredi à dix-sept heures. Comment avez-vous deviné ?
 
@@ -332,7 +332,7 @@
 | 10 | Prévenez-nous vingt-quatre heures à l'avance | B1 | [예약] 24시간 전에 알려 주세요 | 장면 4 |
 | 11 | avoir un empêchement | B1 | [약속] 사정이 생기다 | 장면 4 |
 | 12 | avoir les yeux dans le vague | B2 | [일상] 멍하니 있다 | 장면 5 |
-| 13 | Ça vous paraît clair ? | B1 | [확인] 분명해 보이나요? | 장면 5 |
+| 13 | Ça te paraît clair ? | B1 | [확인] 분명해 보이나요? | 장면 5 |
 | 14 | improviser sans filet | C1 | [방송] 안전망 없이 즉흥하다 | 장면 6 |
 | 15 | Un bon texte, c'est un texte qui a maigri | C1 | [방송] 좋은 원고는 살을 뺀 원고다 | 장면 6 |
 | 16 | Je respire où ? | B1 | [방송] 어디서 숨 쉴까요? | 장면 6 |
@@ -378,7 +378,7 @@
 
 ### 장면 2. Le principe expliqué — bureau de Nadia, 10 h
 
-**Nadia** : 커피를 내밀면서 함정 질문을 하려고? 들어 볼게.
+**Nadia** : 커피를 내밀면서 함정 질문을 하려고? 자, 앉아, 5분 줄게.
 
 **Yanis** : 청취자가 왜 숨는 사람들을 보호하느냐고 물어. 나는 답을 모르겠어.
 
@@ -480,7 +480,7 @@
 
 **Josiane** : 아무도 감히 묻지 못하는 좋은 질문이네. 이미지를 써서 설명할 거야?
 
-**Élise** : 네, 이웃이 사장의 잘못을 털어놓는 예요. 분명해 보이나요?
+**Élise** : 네, 이웃이 사장의 잘못을 털어놓는 예요. 분명해 보여요?
 
 **Tom** : 나라면 우체통 예를 들겠어. 종이를 넣으면 누가 넣었는지 아무도 모르잖아.
 
@@ -508,11 +508,11 @@
 
 **Marc-Antoine** : 응, 정의보다 이야기가 더 붙잡아 줘. 사람들은 운전하면서 듣잖아.
 
-**Josiane** : 인컴으로: 소리 내서 읽어 봐요, 제가 시간을 재게요.
+**Josiane** : 인컴으로: 소리 내서 읽어 봐, 엘리즈, 내가 시간 잴게.
 
 **Élise** : "상상해 보세요. 이웃이 사장이 수질에 대해 거짓말을 했다고 털어놓습니다. 이름이 나올까 두려우면 그는 말하지 않을 겁니다."
 
-**Marc-Antoine** : 잠깐! 물은 안 돼. 네 취재 건과 너무 가까워, 아이템이 샐 거야.
+**Marc-Antoine** : 잠깐! 물은 안 돼. 누가 듣는지 모르잖아. 진행 중인 취재 건과 비슷하면 아이템이 새.
 
 **Élise** : 맞아요, 챙겨 주셔서 감사해요. 바꿀게요. "회사의 중대한 잘못"으로요.
 
@@ -522,7 +522,7 @@
 
 **Élise** : 이번에는 29초예요. 어디서 숨 쉴까요?
 
-**Marc-Antoine** : "입을 다물 겁니다" 뒤에서. 1초 쉬면 생각하게 만들지.
+**Marc-Antoine** : "말하지 않을 겁니다" 뒤에서. 1초 쉬면 생각하게 만들지.
 
 ### 장면 7. À l'antenne — studio A, lendemain 7 h 40
 
@@ -570,13 +570,13 @@
 
 **Élise** : 내 취재를 드러내지 않고 구체적인 예를 드는 건 쉽지 않았어요.
 
-**Gaspard** : 알아. 다음에는 취재원이 틀렸고 우리가 바로잡은 예전 사건을 골라.
+**Gaspard** : 알아. 다음에는 취재원이 틀렸고 우리가 나중에 바로잡은 예전 사건을 골라.
 
 **Élise** : 그런 게 실제로 있나요? 방송국이 곤란해지지 않나요?
 
 **Gaspard** : 반대야. 속았다는 걸 인정하는 게 우리가 검증한다는 가장 좋은 증거지.
 
-**Élise** : 생각해 둘게요. 마지막으로, 중재자에게 메시지가 왔나요?
+**Élise** : 생각해 둘게요. 마지막으로, 청취자 담당 부서에 메시지가 왔나요?
 
 **Gaspard** : 열다섯 통쯤인데 열두 통은 호의적이야. 나머지 세 통은 "누구인지" 말하라고 하고.
 

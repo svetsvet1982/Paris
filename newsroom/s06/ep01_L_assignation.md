@@ -72,11 +72,11 @@
 
 ### 장면 3. Le pli de l'huissier — bureau de Gaspard, 8 h 45
 
-**Gaspard** : Entrez, Élise, et fermez la porte. Asseyez-vous, nous avons lu le document.
+**Gaspard** : Entre, Élise, et ferme la porte. Assieds-toi, nous avons lu le document.
 
-**Élise** : Je vous écoute. Qui nous assigne, et pour quel motif ?
+**Élise** : Nadia avait une drôle de tête à la fête, vendredi soir. Qui nous assigne, et pour quel motif ?
 
-**Nadia** : Le président d'Eaux du Delta, Philippe Rouvière, nous poursuit pour diffamation.
+**Nadia** : Maître Cazals m'a appelée en pleine fête. Le président d'Eaux du Delta, Philippe Rouvière, nous poursuit pour diffamation.
 
 **Élise** : Pour diffamation ? Mais tout ce que j'ai diffusé reposait sur des documents !
 
@@ -120,7 +120,7 @@
 
 **Nadia** : C'est fait, j'ai laissé un message à son secrétariat avant même d'entrer.
 
-**Gaspard** : Vous êtes efficace, Nadia, comme toujours. Élise, comment vous sentez-vous ?
+**Gaspard** : Tu es efficace, Nadia, comme toujours. Élise, comment te sens-tu ?
 
 **Élise** : Honnêtement ? Sonnée. Mais plus en colère qu'effrayée, je crois.
 
@@ -210,7 +210,7 @@
 
 **Élise** : Moi aussi, bizarrement. Merci de ta loyauté.
 
-**Yanis** : Un journaliste d'un site concurrent m'a déjà écrit pour avoir ta version.
+**Yanis** : Une journaliste d'un site concurrent m'a déjà écrit pour avoir ta version.
 
 **Élise** : Dis-lui que la station communiquera par un texte unique, après l'avis de l'avocat.
 
@@ -226,7 +226,7 @@
 
 **Le serveur** : Vous voulez manger quelque chose avec ? Le croque-monsieur est très bon aujourd'hui.
 
-**Élise** : Pourquoi pas. Sans jambon, si c'est possible, je ne mange pas de porc.
+**Élise** : Pourquoi pas. Sans jambon, si c'est possible, je n'ai pas très faim.
 
 **Le serveur** : Je demande à la cuisine. Ce sera un croque au fromage, alors.
 
@@ -258,7 +258,7 @@
 
 **Nadia** : Ne reste pas seule toute la nuit. Mange un vrai repas, au moins.
 
-**Élise** : Promis. Et vous, vous rentrez à quelle heure, d'habitude ?
+**Élise** : Promis. Et toi, tu rentres à quelle heure, d'habitude ?
 
 **Nadia** : Ce soir, tard. Je vérifie nos sources une à une. Rien ne doit manquer.
 
@@ -307,8 +307,8 @@
 | 1 | assigner quelqu'un en diffamation | C1 | [항의] 누군가를 명예훼손으로 소환하다 | 장면 3 |
 | 2 | réclamer des dommages et intérêts | C1 | [협상] 손해배상을 청구하다 | 장면 3 |
 | 3 | Je commence par l'essentiel | B2 | [인터뷰] 핵심부터 말씀드리겠습니다 | 장면 6 |
-| 4 | ce que nous savons / ce que nous ignorons | B2 | [정정] 우리가 아는 것 / 모르는 것 | 장면 6 |
-| 5 | D'abord le fait, ensuite ce que l'on sait | B2 | [제안] 먼저 사실, 다음에 아는 것 | 장면 5 |
+| 4 | ce que nous ignorons | B2 | [정정] 우리가 모르는 것 | 장면 6 |
+| 5 | D'abord le fait | B2 | [제안] 먼저 사실부터 | 장면 5 |
 | 6 | nommément | C1 | [항의] 실명으로, 이름을 들어 | 장면 2 |
 | 7 | Ne nous égarons pas dans les chiffres | C1 | [반박] 숫자에 빠지지 맙시다 | 장면 3 |
 | 8 | sans rien changer à notre exigence | C1 | [약속] 우리의 요구 수준을 하나도 바꾸지 않고 | 장면 6 |
@@ -317,7 +317,7 @@
 | 11 | Qu'est-ce que je vous sers ? | A2 | [주문] 뭘 드릴까요? | 장면 8 |
 | 12 | Gardez la monnaie | B1 | [주문] 거스름돈은 가지세요 | 장면 8 |
 | 13 | Je suis bien placé pour le savoir | B2 | [반박] 내가 그걸 누구보다 잘 안다 | 장면 3 |
-| 14 | tenir devant un juge | C1 | [반박] 판사 앞에서 버티다 | 장면 3 |
+| 14 | tenir debout devant un juge | C1 | [반박] 판사 앞에서 버티다 | 장면 3 |
 | 15 | Je prends note | B1 | [약속] 새겨 두겠습니다 | 장면 4 |
 
 ---
@@ -382,11 +382,11 @@
 
 ### 장면 3. Le pli de l'huissier — bureau de Gaspard, 8 h 45
 
-**Gaspard** : 들어와요, 엘리즈, 문 닫고요. 앉아요, 우리는 서류를 읽었습니다.
+**Gaspard** : 들어와, 엘리즈, 문 닫고. 앉아, 우리는 서류를 읽었어.
 
-**Élise** : 듣겠습니다. 누가 우리를 소환했고, 사유가 뭔가요?
+**Élise** : 나디아가 금요일 밤 파티에서 표정이 이상하더라고요. 누가 우리를 소환했고, 사유가 뭔가요?
 
-**Nadia** : 오 뒤 델타 대표 필리프 루비에르가 우리를 명예훼손으로 고소했어요.
+**Nadia** : 카잘 변호사가 파티 한복판에 전화했어. 오 뒤 델타 대표 필리프 루비에르가 우리를 명예훼손으로 고소했어.
 
 **Élise** : 명예훼손이요? 하지만 제가 내보낸 건 전부 문서에 근거했어요!
 
@@ -398,11 +398,11 @@
 
 **Bernard** : 제가 누구보다 잘 알죠. 재정은 이미 빠듯합니다.
 
-**Gaspard** : 숫자에 빠지지 맙시다. 나디아, 공판 날짜가 언제죠?
+**Gaspard** : 숫자에 빠지지 말자고. 나디아, 공판 날짜가 언제야?
 
 **Nadia** : 발몽쉬르센 법원이 정확히 석 달 뒤로 정했어요.
 
-**Gaspard** : 석 달이면 서류를 꾸리기엔 짧지만, 당황하지 않을 만큼은 됩니다.
+**Gaspard** : 석 달이면 서류를 꾸리기엔 짧지만, 당황하지 않을 만큼은 돼.
 
 **Élise** : 정확히 어떤 문장들이 문제가 됐죠? 다시 읽어 보고 싶어요.
 
@@ -410,13 +410,13 @@
 
 **Élise** : 그 표현은 레미 카스탕이 우리에게 맡긴 내부 보고서에서 나온 거예요.
 
-**Gaspard** : 알고 있어요. 하지만 인용한 문서도 판사 앞에서는 여전히 버텨 내야 합니다.
+**Gaspard** : 알고 있어. 하지만 인용한 문서도 판사 앞에서는 여전히 버텨 내야 해.
 
 ### 장면 4. Un souffle pour tout le monde — bureau de Gaspard, 9 h 05
 
 **Bernard** : 분명히 합시다. 이 사건이 방송국을 침몰시키는 건 원치 않습니다.
 
-**Gaspard** : 아무도 원치 않아요, 베르나르. 하지만 협박에 못 이겨 아무것도 철회하지 않을 겁니다.
+**Gaspard** : 아무도 원치 않아, 베르나르. 하지만 협박에 못 이겨 아무것도 철회하지 않을 거야.
 
 **Bernard** : 굴복하자는 게 아닙니다. 공판까지 재정적으로 버티자는 겁니다.
 
@@ -424,19 +424,19 @@
 
 **Élise** : 제가 개인 자격으로도 거명됐으니 별도로 변호인을 선임해야 하나요?
 
-**Gaspard** : 카잘 변호사와 상의해 봅시다. 그는 수도 사건 때부터 이 건을 알고 있어요.
+**Gaspard** : 카잘 변호사와 상의해 보자. 그는 수도 사건 때부터 이 건을 알고 있어.
 
 **Bernard** : 오늘 아침 바로 전화하세요, 그리고 이번 주 안에 우리를 만나 달라고 하고요.
 
 **Nadia** : 벌써 했어요, 들어오기도 전에 비서실에 메시지를 남겼어요.
 
-**Gaspard** : 효율적이군요, 나디아, 늘 그렇듯이. 엘리즈, 기분이 어때요?
+**Gaspard** : 효율적이군, 나디아, 늘 그렇듯이. 엘리즈, 기분이 어때?
 
 **Élise** : 솔직히요? 멍해요. 하지만 겁이 난다기보다 화가 난 것 같아요.
 
-**Gaspard** : 분노는 연료지만 형편없는 논평을 만들어 냅니다.
+**Gaspard** : 분노는 연료지만 형편없는 논평을 만들어 내지.
 
-**Élise** : 새겨 두겠습니다. 동료들 앞에서는 침착하겠습니다.
+**Élise** : 새겨 둘게요. 동료들 앞에서는 침착할게요.
 
 ### 장면 5. Résumer un choc — bureau de Clémence, 9 h 30
 
@@ -520,7 +520,7 @@
 
 **Élise** : 나도, 이상하게도. 의리 고마워.
 
-**Yanis** : 경쟁 사이트 기자가 벌써 선배 입장을 듣겠다고 제게 메시지를 보냈어요.
+**Yanis** : 경쟁 사이트 기자 한 명이 벌써 선배 입장을 듣겠다고 제게 메시지를 보냈어요.
 
 **Élise** : 변호인 의견을 들은 뒤 방송국이 하나의 글로 입장을 낼 거라고 전해 줘.
 
@@ -536,7 +536,7 @@
 
 **Le serveur** : 같이 드실 것도 있나요? 오늘 크로크무슈가 아주 맛있어요.
 
-**Élise** : 좋죠. 가능하면 햄은 빼고요, 저는 돼지고기를 안 먹어서요.
+**Élise** : 좋죠. 가능하면 햄은 빼고요, 배가 별로 안 고파서요.
 
 **Le serveur** : 주방에 물어볼게요. 그럼 치즈 크로크로 해 드릴게요.
 

@@ -54,7 +54,7 @@
 
 **Nadia** : La règle, c'est qu'aucune information n'entre à l'antenne sans trace écrite.
 
-**Élise** : Ici, vous notez : « Rapport interne comparé aux relevés officiels, concordance partielle ».
+**Élise** : Ici, tu notes : « Rapport interne comparé aux relevés officiels, concordance partielle ».
 
 **Nadia** : Parce qu'elle était partielle. Je n'ai pas voulu écrire autre chose.
 
@@ -76,7 +76,57 @@
 
 **Élise** : Compris. Honnêteté d'abord, esthétique ensuite.
 
-### 장면 3. La photocopie — bibliothèque municipale, 14 h
+### 장면 3. Un sandwich sur le pouce — boulangerie, 13 h 05
+
+**La boulangère** : Bonjour ! Qu'est-ce qu'il vous faudra, aujourd'hui ?
+
+**Yanis** : Deux sandwichs, un jambon-beurre et un poulet-crudités, s'il vous plaît.
+
+**La boulangère** : Sur place ou à emporter ? Je vous les coupe en deux ?
+
+**Yanis** : À emporter, et non, pas la peine de les couper. Vous avez des formules midi ?
+
+**La boulangère** : Oui, sandwich, boisson et dessert pour huit euros. Vous voulez essayer ?
+
+**Yanis** : Alors deux formules. Une limonade et une eau gazeuse, avec deux éclairs.
+
+**La boulangère** : Les éclairs au café sont partis. Il me reste le chocolat, ça vous va ?
+
+**Yanis** : Aucun problème. Au fait, ma collègue aimerait la facture, pour la note de frais.
+
+**La boulangère** : Je vous l'imprime tout de suite. Cela fera seize euros, tout compris.
+
+**Yanis** : Tenez. Les gens disent que votre pain est le meilleur du quartier.
+
+**La boulangère** : Ils exagèrent à peine ! Merci, jeune homme, à demain.
+
+### 장면 4. Les notes de Clémence — terrasse de la station, 13 h 30
+
+**Yanis** : Élise, voici ton déjeuner. Je t'ai pris le poulet, je me suis dit que tu avais besoin de force.
+
+**Élise** : Merci, Yanis, tu es adorable. Combien je te dois ?
+
+**Yanis** : Rien, c'est la note de frais de la station. Je file, j'ai une vidéo à monter.
+
+**Clémence** : Tu ne m'as pas oubliée, au moins ? J'ai apporté quelque chose pour toi.
+
+**Élise** : Un dossier ? Il est volumineux. Qu'est-ce que c'est ?
+
+**Clémence** : Mes notes d'enquête sur l'eau, bien avant la tienne. Presque dix ans de relevés.
+
+**Élise** : Dix ans ! Cela montre que le problème n'était pas nouveau.
+
+**Clémence** : Exactement, mais attention, il s'agit d'une tendance, pas d'une faute précise.
+
+**Élise** : Je pourrais l'utiliser pour montrer que l'alerte était légitime et ancienne ?
+
+**Clémence** : Oui, comme contexte, jamais comme preuve du fait contesté. Distingue toujours les deux.
+
+**Élise** : Contexte, d'un côté, preuve, de l'autre. Je le note. Merci, Clémence.
+
+**Clémence** : N'oublie pas de manger. Une enquêtrice affamée raisonne mal.
+
+### 장면 5. La photocopie — bibliothèque municipale, 14 h
 
 **Le bibliothécaire** : Bonjour, mademoiselle. Vous avez besoin d'aide pour la photocopieuse ?
 
@@ -108,7 +158,7 @@
 
 **Le bibliothécaire** : Alors bonne chance pour le procès, mademoiselle.
 
-### 장면 4. Expliquer une preuve — salle de réunion, 16 h
+### 장면 6. Expliquer une preuve — salle de réunion, 15 h
 
 **La collaboratrice** : Maître Cazals m'a chargée de dresser la liste des pièces. Pouvez-vous m'aider ?
 
@@ -140,57 +190,7 @@
 
 **La collaboratrice** : Gardez aussi une colonne « limites ». Les juges aiment les gens qui connaissent leurs failles.
 
-### 장면 5. Un sandwich sur le pouce — boulangerie, 13 h 05
-
-**La boulangère** : Bonjour ! Qu'est-ce qu'il vous faudra, aujourd'hui ?
-
-**Yanis** : Deux sandwichs, un jambon-beurre et un poulet-crudités, s'il vous plaît.
-
-**La boulangère** : Sur place ou à emporter ? Je vous les coupe en deux ?
-
-**Yanis** : À emporter, et non, pas la peine de les couper. Vous avez des formules midi ?
-
-**La boulangère** : Oui, sandwich, boisson et dessert pour huit euros. Vous voulez essayer ?
-
-**Yanis** : Alors deux formules. Une limonade et une eau gazeuse, avec deux éclairs.
-
-**La boulangère** : Les éclairs au café sont partis. Il me reste le chocolat, ça vous va ?
-
-**Yanis** : Aucun problème. Au fait, ma collègue aimerait la facture, pour la note de frais.
-
-**La boulangère** : Je vous l'imprime tout de suite. Cela fera seize euros, tout compris.
-
-**Yanis** : Tenez. Les gens disent que votre pain est le meilleur du quartier.
-
-**La boulangère** : Ils exagèrent à peine ! Merci, jeune homme, à demain.
-
-### 장면 6. Les notes de Clémence — terrasse de la station, 13 h 30
-
-**Yanis** : Élise, voici ton déjeuner. Je t'ai pris le poulet, je me suis dit que tu avais besoin de force.
-
-**Élise** : Merci, Yanis, tu es adorable. Combien je te dois ?
-
-**Yanis** : Rien, c'est la note de frais de la station. Je file, j'ai une vidéo à monter.
-
-**Clémence** : Tu ne m'as pas oubliée, au moins ? J'ai apporté quelque chose pour toi.
-
-**Élise** : Un dossier ? Il est volumineux. Qu'est-ce que c'est ?
-
-**Clémence** : Mes notes d'enquête sur l'eau, bien avant la tienne. Presque dix ans de relevés.
-
-**Élise** : Dix ans ! Cela montre que le problème n'était pas nouveau.
-
-**Clémence** : Exactement, mais attention, il s'agit d'une tendance, pas d'une faute précise.
-
-**Élise** : Je pourrais l'utiliser pour montrer que l'alerte était légitime et ancienne ?
-
-**Clémence** : Oui, comme contexte, jamais comme preuve du fait contesté. Distingue toujours les deux.
-
-**Élise** : Contexte, d'un côté, preuve, de l'autre. Je le note. Merci, Clémence.
-
-**Clémence** : N'oublie pas de manger. Une enquêtrice affamée raisonne mal.
-
-### 장면 7. Le courriel douteux — bureau de Gaspard, 15 h
+### 장면 7. Le courriel douteux — bureau de Gaspard, 16 h
 
 **Gaspard** : Nadia, j'ai relu la liste. La pièce six m'inquiète : un courriel sans en-tête.
 
@@ -200,19 +200,19 @@
 
 **Nadia** : Je préfère la garder, mais en la présentant comme indice, pas comme preuve.
 
-**Gaspard** : Vous prenez un risque, car un tribunal déteste les demi-vérités.
+**Gaspard** : Tu prends un risque, car un tribunal déteste les demi-vérités.
 
 **Élise** : Puis-je dire un mot ? Cette pièce est confirmée par la date des analyses.
 
 **Gaspard** : Confirmée ou compatible ? Ce n'est pas la même chose, Élise.
 
-**Élise** : Compatible, vous avez raison. Je reformule : elle ne contredit pas les analyses.
+**Élise** : Compatible, tu as raison. Je reformule : elle ne contredit pas les analyses.
 
 **Nadia** : Voilà une honnêteté qui nous protégera mieux qu'une affirmation hardie.
 
 **Gaspard** : Retenez ceci : un faible indice avoué vaut mieux qu'une preuve exagérée.
 
-**Nadia** : D'accord. J'ajoute une note de réserve à la pièce six.
+**Nadia** : Entendu. J'ajoute une note de réserve à la pièce six.
 
 **Gaspard** : Et faites relire la liste par maître Cazals avant l'envoi.
 
@@ -244,15 +244,15 @@
 
 ### 장면 9. Une lettre à écrire — bureau d'Élise, 18 h 30
 
-**Gaspard** : Vous avez le brouillon de votre lettre à Castan ? Maître Cazals attend votre texte.
+**Gaspard** : Tu as le brouillon de ta lettre à Castan ? Maître Cazals attend ton texte.
 
 **Élise** : Le voici. Je commence par : « Monsieur Castan, je ne vous demande rien d'urgent. »
 
-**Gaspard** : Bien. Évitez le ton suppliant, il pourrait le gêner.
+**Gaspard** : Bien. Évite le ton suppliant, il pourrait le gêner.
 
 **Élise** : J'ai écrit : « Vous restez libre de votre décision, et nous la respecterons. »
 
-**Gaspard** : Parfait. Ajoutez que la station prendra en charge les frais de sa protection juridique.
+**Gaspard** : Parfait. Ajoute que la station prendra en charge les frais de sa protection juridique.
 
 **Élise** : Bernard sera d'accord ? Ce n'est pas une petite somme.
 
@@ -260,11 +260,11 @@
 
 **Élise** : Merci, Gaspard. Je termine par : « Je reste joignable à toute heure. »
 
-**Gaspard** : Signez de votre nom complet, avec votre numéro direct. Pas de formule floue.
+**Gaspard** : Signe de ton nom complet, avec ton numéro direct. Pas de formule floue.
 
 **Élise** : C'est fait. Je l'envoie par courrier recommandé, et par message aussi.
 
-**Gaspard** : Doublez-le par un appel à son ancien collègue demain, avec Nadia.
+**Gaspard** : Double-le par un appel à son ancien collègue demain, avec Nadia.
 
 **Élise** : Entendu. Je ferai tout pour qu'il sache qu'il n'est pas seul.
 
@@ -284,11 +284,11 @@
 
 **Nadia** : Voilà pourquoi je préfère avancer pas à pas, avec l'avocat.
 
-**Élise** : Vous savez, je commence à comprendre pourquoi on dit que le droit est lent.
+**Élise** : Tu sais, je commence à comprendre pourquoi on dit que le droit est lent.
 
 **Nadia** : Il est lent parce qu'il pèse. Et peser, ça demande du temps.
 
-**Élise** : Dernière question : de toutes nos pièces, laquelle est la plus forte, selon vous ?
+**Élise** : Dernière question : de toutes nos pièces, laquelle est la plus forte, selon toi ?
 
 **Nadia** : Le cahier, sans hésiter. Il montre notre méthode, et la méthode, c'est notre honneur.
 
@@ -305,20 +305,20 @@
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
 | 1 | une pièce à conviction | C1 | [반박] 증거물 | 장면 1 |
-| 2 | établir que | C1 | [반박] ~임을 입증하다 | 장면 4 |
-| 3 | étayer | C1 | [반박] 뒷받침하다 | 장면 4 |
-| 4 | la portée | C1 | [반박] (증거가 입증하는) 범위 | 장면 4 |
-| 5 | recouper une information | B2 | [인터뷰] 정보를 교차 확인하다 | 장면 4 |
-| 6 | Que prouve-t-il, exactement ? | B2 | [인터뷰] 정확히 무엇을 입증합니까? | 장면 4 |
+| 2 | établir que | C1 | [반박] ~임을 입증하다 | 장면 6 |
+| 3 | étayer | C1 | [반박] 뒷받침하다 | 장면 6 |
+| 4 | la portée | C1 | [반박] (증거가 입증하는) 범위 | 장면 6 |
+| 5 | recouper une information | B2 | [인터뷰] 정보를 교차 확인하다 | 장면 6 |
+| 6 | Que prouve-t-il, exactement ? | B2 | [인터뷰] 정확히 무엇을 입증합니까? | 장면 6 |
 | 7 | confirmée ou compatible | C1 | [반박] 확인된 것인가, 부합하는 것인가 | 장면 7 |
 | 8 | un indice / une preuve | B2 | [반박] 단서 / 증거 | 장면 7 |
-| 9 | sur place ou à emporter | A2 | [주문] 매장에서 드시나요, 포장인가요 | 장면 5 |
-| 10 | Vous avez des formules midi ? | B1 | [주문] 점심 세트 메뉴 있나요? | 장면 5 |
-| 11 | Qu'est-ce que je fais ? | A2 | [사과] 어떻게 해야 하죠? | 장면 3 |
-| 12 | Je vous en prie | A2 | [사과] 별말씀을요 | 장면 3 |
+| 9 | sur place ou à emporter | A2 | [주문] 매장에서 드시나요, 포장인가요 | 장면 3 |
+| 10 | Vous avez des formules midi ? | B1 | [주문] 점심 세트 메뉴 있나요? | 장면 3 |
+| 11 | Qu'est-ce que je fais ? | A2 | [문의] 어떻게 해야 하죠? | 장면 5 |
+| 12 | Je vous en prie | A2 | [일상] 별말씀을요 | 장면 5 |
 | 13 | Je consens à y réfléchir | C1 | [협상] 생각해 보는 데 동의합니다 | 장면 8 |
-| 14 | une pièce maîtresse | C1 | [반박] 핵심 증거 | 장면 9 |
-| 15 | distinguer le contexte de la preuve | C1 | [반박] 맥락과 증거를 구분하다 | 장면 6 |
+| 14 | une pièce maîtresse | C1 | [반박] 핵심 증거 | 장면 10 |
+| 15 | Distingue toujours les deux | C1 | [반박] 늘 둘을 구분해(맥락과 증거) | 장면 4 |
 
 ---
 
@@ -386,7 +386,57 @@
 
 **Élise** : 알겠어요. 정직이 먼저고 미관은 그다음이군요.
 
-### 장면 3. La photocopie — bibliothèque municipale, 14 h
+### 장면 3. Un sandwich sur le pouce — boulangerie, 13 h 05
+
+**La boulangère** : 안녕하세요! 오늘은 뭐가 필요하세요?
+
+**Yanis** : 샌드위치 두 개요, 햄버터 하나랑 치킨 야채 하나 주세요.
+
+**La boulangère** : 드시고 가시나요, 포장인가요? 반으로 잘라 드릴까요?
+
+**Yanis** : 포장이고요, 자르지 않아도 돼요. 점심 세트 메뉴 있나요?
+
+**La boulangère** : 네, 샌드위치, 음료, 디저트에 팔 유로예요. 해 보시겠어요?
+
+**Yanis** : 그럼 세트 두 개요. 레모네이드 하나, 탄산수 하나, 에클레어 두 개로요.
+
+**La boulangère** : 커피 에클레어는 다 나갔어요. 초콜릿이 남았는데 괜찮으세요?
+
+**Yanis** : 문제없어요. 그리고 동료가 경비 처리용 영수증을 원해요.
+
+**La boulangère** : 바로 출력해 드릴게요. 전부 포함해서 십육 유로입니다.
+
+**Yanis** : 여기요. 사람들이 이 집 빵이 동네에서 제일 낫다고들 해요.
+
+**La boulangère** : 거의 과장이 아니죠! 고마워요, 젊은이, 내일 봐요.
+
+### 장면 4. Les notes de Clémence — terrasse de la station, 13 h 30
+
+**Yanis** : 엘리즈 선배, 점심이에요. 힘이 필요하실 것 같아 치킨으로 샀어요.
+
+**Élise** : 고마워, 야니스, 정말 착하네. 얼마 줄까?
+
+**Yanis** : 괜찮아요, 방송국 경비 처리예요. 전 영상 편집이 있어서 가 볼게요.
+
+**Clémence** : 설마 날 잊은 건 아니겠지? 너한테 줄 걸 가져왔단다.
+
+**Élise** : 서류철이요? 두툼하네요. 뭐예요?
+
+**Clémence** : 네 취재보다 훨씬 전의 수질 취재 노트란다. 거의 십 년 치 기록이야.
+
+**Élise** : 십 년이요! 문제가 새로운 게 아니었다는 걸 보여 주네요.
+
+**Clémence** : 맞아, 하지만 조심해라. 특정한 잘못이 아니라 추세를 보여 주는 거니까.
+
+**Élise** : 경고가 정당했고 오래된 것임을 보여 주는 데 쓸 수 있을까요?
+
+**Clémence** : 그래, 맥락으로는 되지만 다툼의 대상인 사실의 증거로는 안 돼. 늘 둘을 구분해.
+
+**Élise** : 한쪽은 맥락, 다른 쪽은 증거. 적어 둘게요. 고마워요, 클레망스.
+
+**Clémence** : 먹는 것도 잊지 마. 굶주린 조사자는 추론을 잘 못 한단다.
+
+### 장면 5. La photocopie — bibliothèque municipale, 14 h
 
 **Le bibliothécaire** : 안녕하세요, 아가씨. 복사기 때문에 도움이 필요하신가요?
 
@@ -418,7 +468,7 @@
 
 **Le bibliothécaire** : 그럼 재판 잘 되시길 바랍니다, 아가씨.
 
-### 장면 4. Expliquer une preuve — salle de réunion, 16 h
+### 장면 6. Expliquer une preuve — salle de réunion, 15 h
 
 **La collaboratrice** : 카잘 변호사님이 증거 목록을 작성하라고 하셨어요. 도와주시겠어요?
 
@@ -450,85 +500,35 @@
 
 **La collaboratrice** : '한계' 칸도 두세요. 판사들은 자기 약점을 아는 사람을 좋아합니다.
 
-### 장면 5. Un sandwich sur le pouce — boulangerie, 13 h 05
+### 장면 7. Le courriel douteux — bureau de Gaspard, 16 h
 
-**La boulangère** : 안녕하세요! 오늘은 뭐가 필요하세요?
-
-**Yanis** : 샌드위치 두 개요, 햄버터 하나랑 치킨 야채 하나 주세요.
-
-**La boulangère** : 드시고 가시나요, 포장인가요? 반으로 잘라 드릴까요?
-
-**Yanis** : 포장이고요, 자르지 않아도 돼요. 점심 세트 메뉴 있나요?
-
-**La boulangère** : 네, 샌드위치, 음료, 디저트에 팔 유로예요. 해 보시겠어요?
-
-**Yanis** : 그럼 세트 두 개요. 레모네이드 하나, 탄산수 하나, 에클레어 두 개로요.
-
-**La boulangère** : 커피 에클레어는 다 나갔어요. 초콜릿이 남았는데 괜찮으세요?
-
-**Yanis** : 문제없어요. 그리고 동료가 경비 처리용 영수증을 원해요.
-
-**La boulangère** : 바로 출력해 드릴게요. 전부 포함해서 십육 유로입니다.
-
-**Yanis** : 여기요. 사람들이 이 집 빵이 동네에서 제일 낫다고들 해요.
-
-**La boulangère** : 거의 과장이 아니죠! 고마워요, 젊은이, 내일 봐요.
-
-### 장면 6. Les notes de Clémence — terrasse de la station, 13 h 30
-
-**Yanis** : 엘리즈 선배, 점심이에요. 힘이 필요하실 것 같아 치킨으로 샀어요.
-
-**Élise** : 고마워, 야니스, 정말 착하네. 얼마 줄까?
-
-**Yanis** : 괜찮아요, 방송국 경비 처리예요. 전 영상 편집이 있어서 가 볼게요.
-
-**Clémence** : 설마 날 잊은 건 아니겠지? 너한테 줄 걸 가져왔단다.
-
-**Élise** : 서류철이요? 두툼하네요. 뭐예요?
-
-**Clémence** : 네 취재보다 훨씬 전의 수질 취재 노트란다. 거의 십 년 치 기록이야.
-
-**Élise** : 십 년이요! 문제가 새로운 게 아니었다는 걸 보여 주네요.
-
-**Clémence** : 맞아, 하지만 조심해라. 특정한 잘못이 아니라 추세를 보여 주는 거니까.
-
-**Élise** : 경고가 정당했고 오래된 것임을 보여 주는 데 쓸 수 있을까요?
-
-**Clémence** : 그래, 맥락으로는 되지만 다툼의 대상인 사실의 증거로는 안 돼. 늘 둘을 구분해.
-
-**Élise** : 한쪽은 맥락, 다른 쪽은 증거. 적어 둘게요. 고마워요, 클레망스.
-
-**Clémence** : 먹는 것도 잊지 마. 굶주린 조사자는 추론을 잘 못 한단다.
-
-### 장면 7. Le courriel douteux — bureau de Gaspard, 15 h
-
-**Gaspard** : 나디아, 목록을 다시 봤어요. 6번 증거가 걱정입니다. 헤더 없는 이메일이에요.
+**Gaspard** : 나디아, 목록을 다시 봤어. 6번 증거가 걱정이야. 헤더 없는 이메일이거든.
 
 **Nadia** : 카스탕이 우리에게 넘긴 사본이에요. 원본 파일은 제공하지 않았어요.
 
-**Gaspard** : 그럼 반박될 여지가 있어요. 상대측 변호사는 누구든 그걸 날려 버릴 겁니다.
+**Gaspard** : 그럼 반박될 여지가 있어. 상대측 변호사는 누구든 그걸 날려 버릴 거야.
 
 **Nadia** : 그래도 유지하고 싶어요, 다만 증거가 아니라 단서로 제시하고요.
 
-**Gaspard** : 위험을 감수하는 겁니다. 법원은 반쪽짜리 진실을 싫어하니까요.
+**Gaspard** : 위험을 감수하는 거야. 법원은 반쪽짜리 진실을 싫어하니까.
 
 **Élise** : 한마디 해도 될까요? 이 증거는 분석 날짜로 확인됩니다.
 
-**Gaspard** : 확인된 겁니까, 부합하는 겁니까? 같은 게 아니에요, 엘리즈.
+**Gaspard** : 확인된 거야, 부합하는 거야? 같은 게 아니야, 엘리즈.
 
-**Élise** : 부합하는 거네요, 맞습니다. 다시 말할게요. 분석과 모순되지 않습니다.
+**Élise** : 부합하는 거네요, 맞아요. 다시 말할게요. 분석과 모순되지 않습니다.
 
 **Nadia** : 대담한 단언보다 우리를 더 잘 지켜 줄 정직함이네.
 
-**Gaspard** : 기억해 두세요. 인정한 약한 단서가 과장된 증거보다 낫습니다.
+**Gaspard** : 둘 다 기억해 둬. 인정한 약한 단서가 과장된 증거보다 나아.
 
 **Nadia** : 알겠어요. 6번 증거에 유보 메모를 붙일게요.
 
-**Gaspard** : 그리고 발송 전에 카잘 변호사에게 목록을 감수받으세요.
+**Gaspard** : 그리고 발송 전에 카잘 변호사에게 목록을 감수받아.
 
 ### 장면 8. L'interview de trop — studio, 17 h
 
-**Marc-Antoine** : 아가씨들, 제 4월 멘트를 다시 들어 보라고요? 무슨 생각입니까!
+**Marc-Antoine** : 두 분, 제 4월 멘트를 다시 들어 보라고요? 무슨 생각입니까!
 
 **Élise** : 카잘 변호사가 찾아냈어요. 생방송에서 '진짜 스캔들'이라고 하셨어요.
 
@@ -554,31 +554,31 @@
 
 ### 장면 9. Une lettre à écrire — bureau d'Élise, 18 h 30
 
-**Gaspard** : 카스탕에게 보낼 편지 초안 있습니까? 카잘 변호사가 글을 기다리고 있어요.
+**Gaspard** : 카스탕에게 보낼 편지 초안 있어? 카잘 변호사가 네 글을 기다리고 있어.
 
-**Élise** : 여기 있습니다. '카스탕 씨, 급한 부탁을 드리는 게 아닙니다.'로 시작해요.
+**Élise** : 여기 있어요. '카스탕 씨, 급한 부탁을 드리는 게 아닙니다.'로 시작해요.
 
-**Gaspard** : 좋아요. 애원하는 어조는 피하세요, 그가 부담스러워할 수 있어요.
+**Gaspard** : 좋아. 애원하는 어조는 피해, 그가 부담스러워할 수 있어.
 
 **Élise** : '결정은 당신의 자유이며 우리는 그것을 존중하겠습니다.'라고 썼어요.
 
-**Gaspard** : 완벽해요. 방송국이 그의 법률 보호 비용을 부담한다고 덧붙이세요.
+**Gaspard** : 완벽해. 방송국이 그의 법률 보호 비용을 부담한다고 덧붙여.
 
 **Élise** : 베르나르가 동의할까요? 적은 금액이 아닌데요.
 
-**Gaspard** : 제가 맡겠습니다. 그에 대한 신의의 문제니까요.
+**Gaspard** : 내가 맡을게. 그에 대한 신의의 문제니까.
 
 **Élise** : 고마워요, 가스파르. '언제든 연락 가능합니다.'로 끝맺을게요.
 
-**Gaspard** : 성함 전체와 직통 번호를 적어 서명하세요. 모호한 맺음말은 안 됩니다.
+**Gaspard** : 이름 전체와 직통 번호를 적어 서명해. 모호한 맺음말은 안 돼.
 
-**Élise** : 됐습니다. 등기 우편과 메시지로 같이 보내겠습니다.
+**Élise** : 됐어요. 등기 우편과 메시지로 같이 보낼게요.
 
-**Gaspard** : 내일 나디아와 그의 예전 동료에게 전화도 해서 보강하세요.
+**Gaspard** : 내일 나디아와 그의 예전 동료에게 전화도 해서 보강해.
 
-**Élise** : 알겠습니다. 그가 혼자가 아니라는 걸 알게 하려고 모든 걸 하겠습니다.
+**Élise** : 알겠어요. 그가 혼자가 아니라는 걸 알게 하려고 뭐든 할게요.
 
-**Gaspard** : 좋아요. 이 편지가 성공하면 우리에겐 재판이 있고, 아니면 어설픈 변론이 있겠죠.
+**Gaspard** : 좋아. 이 편지가 성공하면 우리에겐 재판이 있고, 아니면 어설픈 변론이 있겠죠.
 
 **Élise** : 당연히 첫 번째 경우가 좋아요.
 

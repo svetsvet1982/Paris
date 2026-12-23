@@ -26,9 +26,9 @@
 
 **Tom** : Un : pas de respiration. Un orateur qui parle trente secondes sans reprendre son souffle, ça n'existe pas.
 
-**Nadia** : Mais il pourrait avoir été nettoyé au montage, on supprime parfois les respirations.
+**Nadia** : Mais l'extrait pourrait avoir été nettoyé au montage, on supprime parfois les respirations.
 
-**Tom** : Juste, c'est pourquoi je ne m'arrête pas à celle-là. Deux : le bruit de fond est une boucle.
+**Tom** : Juste. C'est pourquoi je ne m'arrête pas à celle-là. Deux : le bruit de fond est une boucle.
 
 **Élise** : Une boucle ? Comme un disque rayé qui revient à son début ?
 
@@ -54,7 +54,7 @@
 
 **Le serveur** : Parfait, je vous installe au fond. Vous désirez un apéritif pour commencer ?
 
-**Tom** : Pour moi, une bière pression, si vous en avez de la blonde.
+**Tom** : Pour moi, une bière pression, blonde si possible.
 
 **Élise** : Un verre de vin blanc sec pour moi. Et une carafe d'eau, s'il vous plaît.
 
@@ -78,7 +78,7 @@
 
 *(Élise appelle sa banque : son application refuse de se connecter.)*
 
-**Le conseiller** : Banque du Nord, bonjour. Je suis Karim, que puis-je faire pour vous ?
+**Le conseiller** : Banque du Nord, bonjour. Je suis Hugo, que puis-je faire pour vous ?
 
 **Élise** : Bonjour. Mon application mobile n'accepte plus mon code depuis hier soir.
 
@@ -132,7 +132,7 @@
 
 **Tom** : Je les prépare et je vous les envoie ce midi, au format brut, sans compression.
 
-**L'expert** : Merci, Tom. Dites à Élise de ne pas s'inquiéter : même les experts hésitent avant de conclure.
+**L'expert** : Merci, Tom. Et ne vous inquiétez pas, Élise : même les experts hésitent avant de conclure.
 
 ### 장면 5. Construire une conclusion — 뉴스룸, 화요일 11시 30분
 
@@ -148,7 +148,7 @@
 
 **Élise** : Alors pour notre cas : le fait, la voix n'a pas de respiration. La preuve, le spectre de Tom.
 
-**Nadia** : Ensuite, l'inférence. Tu écris « donc » ou « c'est pourquoi » ? Évite « donc », c'est trop sec.
+**Nadia** : Ensuite, l'inférence. Tu écris « donc » ou autre chose ? Évite « donc », c'est trop sec.
 
 **Élise** : « On peut en déduire que » ? Ça sonne bien et ça garde de la distance.
 
@@ -178,7 +178,7 @@
 
 **Tom** : Voilà le résultat : le premier est le synthétique grossier, le deuxième l'authentique, le troisième le faux de l'enquête.
 
-**Yanis** : Aïe. Moi, j'aurais juré que le troisième était vrai aussi. Cela ne me rassure pas du tout.
+**Yanis** : Aïe. J'ai repéré le grossier, mais le troisième m'a trompé aussi. Cela ne me rassure pas du tout.
 
 **Clémence** : Ce test démontre ce qu'on craignait : l'oreille seule ne protège pas. Il faut des outils.
 
@@ -220,9 +220,11 @@
 
 ### 장면 8. La comparaison — 음향실, 수요일 오전
 
+*(L'expert participe à la réunion par téléphone, sur haut-parleur.)*
+
 **Tom** : J'ai reçu les trois fichiers bruts. Ils sont arrivés hier à dix-sept heures quarante.
 
-**Nadia** : Et ? Vous avez eu le temps de les comparer avec l'extrait ?
+**Nadia** : Et ? Tu as eu le temps de les comparer avec l'extrait ?
 
 **Tom** : Oui, avec l'expert, au téléphone jusqu'à minuit. Le résultat est net.
 
@@ -230,11 +232,11 @@
 
 **Tom** : Dans l'extrait contesté, aucune de ces marques. En revanche, il y a des motifs que les vrais discours n'ont pas.
 
-**Élise** : Donc la comparaison confirme vos trois anomalies d'hier. On peut conclure ?
+**Élise** : Donc la comparaison confirme tes trois anomalies d'hier. On peut conclure ?
 
 **L'expert** : Vous pouvez dire que tout converge, et que l'hypothèse d'une voix authentique devient très improbable.
 
-**Nadia** : Je voudrais que vous lisiez la phrase que nous avons écrite pour l'antenne. Vous me dites si elle est juste.
+**Nadia** : Élise va lire la phrase que nous avons écrite pour l'antenne. Dites-nous si elle est juste.
 
 **Élise** : « Selon l'analyse de notre ingénieur du son et d'un expert indépendant, l'enregistrement est très probablement une voix synthétique. »
 
@@ -242,7 +244,7 @@
 
 **Nadia** : Bien. Et nous précisons que la source reste inconnue, sans rien insinuer.
 
-**Tom** : Cela fait un son plus long, mais plus honnête. Je prépare une courte illustration sonore sans la voix du faux.
+**Tom** : Cela fait un sujet plus long, mais plus honnête. Je prépare une courte illustration sonore sans la voix du faux.
 
 **L'expert** : Je reste joignable cet après-midi, si Gaspard veut me parler avant de décider.
 
@@ -266,7 +268,7 @@
 
 **Élise** : C'est la structure en cinq temps : fait, preuve, inférence, limite, conclusion.
 
-**Gaspard** : Je la reconnais, c'est celle de Nadia. Vous avez de bons maîtres, mademoiselle Varenne.
+**Gaspard** : Je la reconnais, c'est celle de Nadia. Tu as de bons maîtres, Élise.
 
 **Nadia** : Elle les a fait travailler, aussi. Tom n'a pas dormi depuis trois jours.
 
@@ -282,7 +284,7 @@
 
 **Marc-Antoine** : Bonsoir à tous. Depuis une semaine, un enregistrement attribué au ministre est au cœur du débat. Nadia, où en sommes-nous ?
 
-**Nadia** : Après une semaine de vérifications, nous pouvons dire que l'enregistrement est très probablement une voix synthétique.
+**Nadia** : Après plusieurs semaines de vérifications, nous pouvons dire que l'enregistrement est très probablement une voix synthétique.
 
 **Marc-Antoine** : « Très probablement ». Pourquoi pas une certitude ? Les auditeurs aiment les certitudes.
 
@@ -321,13 +323,13 @@
 | 5 | La nuance n'est pas de la lâcheté, c'est de l'exactitude. | C1 | [논증] 뉘앙스는 비겁이 아니라 정확성이다 | 장면 5 |
 | 6 | une anomalie / un indice | B2 | [검증] 이상 징후 / 단서 | 장면 1·5 |
 | 7 | au détail près | B2 | [검증] 세부까지 똑같이 | 장면 1 |
-| 8 | Pour les auditeurs, pouvez-vous expliquer… avec des mots simples ? | B2 | [인터뷰] 쉬운 말로 설명해 주시겠어요? | 장면 4 |
+| 8 | Pour les auditeurs, pouvez-vous expliquer… avec une image simple ? | B2 | [인터뷰] 쉬운 비유로 설명해 주시겠어요? | 장면 4 |
 | 9 | rester joignable | B2 | [약속] 연락 가능한 상태로 있다 | 장면 8 |
 | 10 | ne pas spéculer | B2 | [검증] 추측하지 않다 | 장면 10 |
 | 11 | Ce que nous savons et ce que nous ignorons | C1 | [보도] 아는 것과 모르는 것 | 장면 9 |
 | 12 | Vous avez réservé ? / au nom de… | A2 | [예약] 예약하셨나요? / ~ 이름으로 | 장면 2 |
 | 13 | Qu'est-ce que vous nous conseillez ? | B1 | [주문] 무엇을 추천하세요? | 장면 2 |
-| 14 | Mon application n'accepte plus mon code. | B1 | [문의] 앱이 비밀번호를 받아 주지 않아요 | 장면 3 |
+| 14 | Mon application mobile n'accepte plus mon code. | B1 | [문의] 앱이 비밀번호를 받아 주지 않아요 | 장면 3 |
 | 15 | relever le plafond de ma carte | B2 | [문의] 카드 한도를 올리다 | 장면 3 |
 | 16 | Je vous recontacte avant dix-huit heures. | B1 | [약속] 18시 전에 다시 연락드리겠습니다 | 장면 7 |
 
@@ -343,7 +345,7 @@
 
 **Tom** : 결과는요, 발췌본에 진짜 목소리에서는 본 적 없는 이상 징후가 세 가지 있어요.
 
-**Élise** : 세 가지라니 구체적이네. 쉬운 말로 하나씩 말해 줄래요?
+**Élise** : 세 가지라니 구체적이네. 쉬운 말로 하나씩 말해 줄래?
 
 **Tom** : 하나, 숨 쉬는 소리가 없어요. 30초 동안 숨도 안 쉬고 말하는 연설가는 없죠.
 
@@ -375,7 +377,7 @@
 
 **Le serveur** : 좋습니다, 안쪽에 앉혀 드릴게요. 먼저 식전주 드릴까요?
 
-**Tom** : 저는 생맥주요, 금발 맥주 있으면요.
+**Tom** : 저는 생맥주 한 잔요, 가능하면 라거로요.
 
 **Élise** : 저는 드라이 화이트 와인 한 잔요. 그리고 물 한 병 주세요.
 
@@ -385,9 +387,9 @@
 
 **Le serveur** : 오늘은 오리 가슴살이 훌륭하고, 버섯 리소토는 채식 메뉴입니다.
 
-**Élise** : 나는 리소토로 할게. 톰, 배고파요? 전채도 시켜요, 제가 사는 거니까.
+**Élise** : 나는 리소토로 할게. 톰, 배고파? 전채도 시켜, 내가 사는 거니까.
 
-**Tom** : 그럼 양파 수프 먼저, 그다음 오리 가슴살, 레어로요. 디저트는 나눠 먹을까요?
+**Tom** : 그럼 양파 수프 먼저, 그다음 오리 가슴살은 레어로. 디저트는 나눠 먹을까?
 
 **Le serveur** : 적었습니다. 오리 가슴살에는 볶은 감자와 껍질콩 중 뭘 곁들일까요?
 
@@ -399,7 +401,7 @@
 
 *(엘리즈가 은행에 전화한다. 앱이 로그인되지 않는다.)*
 
-**Le conseiller** : 노르 은행입니다, 안녕하세요. 카림입니다, 무엇을 도와드릴까요?
+**Le conseiller** : 노르 은행입니다, 안녕하세요. 위고입니다, 무엇을 도와드릴까요?
 
 **Élise** : 안녕하세요. 어젯밤부터 모바일 앱이 제 비밀번호를 받아 주지 않아요.
 
@@ -453,7 +455,7 @@
 
 **Tom** : 준비해서 오늘 낮에 압축 없는 원본 형식으로 보낼게요.
 
-**L'expert** : 고마워요, 톰. 엘리즈에게 걱정 말라고 전해 줘요. 전문가도 결론 내리기 전엔 망설이니까요.
+**L'expert** : 고마워요, 톰. 걱정 말아요, 엘리즈. 전문가도 결론 내리기 전엔 망설이니까요.
 
 ### 장면 5. Construire une conclusion — 뉴스룸, 화요일 11시 30분
 
@@ -469,7 +471,7 @@
 
 **Élise** : 그럼 우리 경우엔, 사실은 목소리에 호흡이 없다. 증거는 톰의 스펙트럼이요.
 
-**Nadia** : 다음은 추론이야. "그러므로"를 쓸 거야, "그래서"를 쓸 거야? "donc"는 너무 건조하니 피해.
+**Nadia** : 다음은 추론이야. "그러므로"라고 쓸 거야, 다른 표현을 쓸 거야? "그러므로"는 너무 건조하니 피해.
 
 **Élise** : "~라고 추론할 수 있다"요? 듣기 좋고 거리를 유지하네요.
 
@@ -499,7 +501,7 @@
 
 **Tom** : 결과예요. 첫 번째는 조잡한 합성, 두 번째가 진짜, 세 번째가 이번 건의 가짜죠.
 
-**Yanis** : 아이고. 저도 세 번째가 진짜라고 장담했을 거예요. 전혀 안심이 안 되네요.
+**Yanis** : 아이고. 조잡한 건 알아봤지만 세 번째에는 저도 속았어요. 전혀 안심이 안 되네요.
 
 **Clémence** : 이 테스트는 우리가 걱정하던 걸 보여 줘요. 귀만으로는 지켜 낼 수 없어요. 도구가 필요하죠.
 
@@ -507,7 +509,7 @@
 
 **Élise** : 이 실험을 청취자들에게 제안할 수 있을까요? "들어 보고 맞혀 보세요", 그다음 해답을요?
 
-**Clémence** : 이번 가짜의 목소리를 다시 틀지 않을 때만요. 우리 것이 아니라 조잡한 예시를 쓰세요.
+**Clémence** : 이번 가짜의 목소리를 다시 틀지 않을 때만. 우리 것이 아니라 조잡한 예시를 써.
 
 **Tom** : 좋은 지적이에요. 장관 녹음의 문장은 전혀 없는 교육용 구간을 준비할게요.
 
@@ -541,9 +543,11 @@
 
 ### 장면 8. La comparaison — 음향실, 수요일 오전
 
+*(전문가는 스피커폰으로 회의에 참여한다.)*
+
 **Tom** : 원본 파일 세 개를 받았어요. 어제 17시 40분에 도착했어요.
 
-**Nadia** : 그래서? 발췌본과 비교할 시간은 있었어요?
+**Nadia** : 그래서? 발췌본과 비교할 시간은 있었어?
 
 **Tom** : 네, 전문가와 자정까지 통화하면서요. 결과가 선명해요.
 
@@ -551,11 +555,11 @@
 
 **Tom** : 문제의 발췌본에는 그런 표지가 하나도 없어요. 반면 진짜 연설엔 없는 무늬가 있어요.
 
-**Élise** : 그럼 비교로 어제 세 가지 이상이 확인된 거네요. 결론 내려도 되나요?
+**Élise** : 그럼 비교로 어제 네가 찾은 세 가지 이상이 확인된 거네요. 결론 내려도 되나요?
 
 **L'expert** : 모든 것이 한 방향으로 모인다고, 진짜 목소리라는 가설은 매우 희박해졌다고 말할 수 있습니다.
 
-**Nadia** : 방송용으로 쓴 문장을 읽어 드릴게요. 정확한지 말씀해 주세요.
+**Nadia** : 엘리즈가 방송용으로 쓴 문장을 읽을 거예요. 정확한지 말씀해 주세요.
 
 **Élise** : "저희 음향 기술자와 독립 전문가의 분석에 따르면 이 녹음은 합성 음성일 가능성이 매우 높습니다."
 
@@ -587,7 +591,7 @@
 
 **Élise** : 5단계 구조예요. 사실, 증거, 추론, 한계, 결론.
 
-**Gaspard** : 알아보겠군요, 나디아의 방식이죠. 좋은 스승들이 있군요, 바렌 씨.
+**Gaspard** : 알아보겠군, 나디아의 방식이야. 좋은 스승들이 있구나, 엘리즈.
 
 **Nadia** : 엘리즈가 그들을 일 시키기도 했죠. 톰은 사흘째 못 잤어요.
 
@@ -603,7 +607,7 @@
 
 **Marc-Antoine** : 안녕하세요, 여러분. 일주일 전부터 장관의 것으로 알려진 녹음이 논쟁의 중심에 있습니다. 나디아, 지금 어디까지 왔죠?
 
-**Nadia** : 일주일간의 검증 끝에, 이 녹음은 합성 음성일 가능성이 매우 높다고 말씀드릴 수 있습니다.
+**Nadia** : 몇 주간의 검증 끝에, 이 녹음은 합성 음성일 가능성이 매우 높다고 말씀드릴 수 있습니다.
 
 **Marc-Antoine** : "가능성이 매우 높다"고요. 왜 확실하다고 말하지 않나요? 청취자는 확신을 좋아하는데요.
 

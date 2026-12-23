@@ -32,7 +32,7 @@
 
 **La secrétaire** : Comme vous voulez. Le maître vous recevra dans cinq minutes, pas davantage.
 
-**Élise** : Dites-moi, est-ce qu'il reçoit beaucoup de dossiers de presse ?
+**Élise** : Dites-moi, est-ce qu'il reçoit beaucoup d'affaires de presse ?
 
 **La secrétaire** : Une dizaine par an. Il adore ça, mais il en exige beaucoup de ses clients.
 
@@ -138,7 +138,7 @@
 
 **Le serveur** : Bonjour, trois couverts ? Voici la carte, et le plat du jour est écrit à l'ardoise.
 
-**Gaspard** : Oui, trois. Qu'est-ce que le plat du jour, exactement ?
+**Gaspard** : Oui, trois. Le plat du jour, c'est quoi, exactement ?
 
 **Le serveur** : Une blanquette de veau avec du riz, ou un filet de cabillaud, selon l'arrivage.
 
@@ -156,9 +156,9 @@
 
 **Le serveur** : Bien sûr, je vous l'apporte avec la carafe.
 
-**Élise** : Gaspard, vous avez remarqué : il pose très peu de questions, maître Cazals, mais elles pèsent lourd.
+**Élise** : Gaspard, tu as remarqué : maître Cazals ne pose jamais une question pour rien, chacune pèse lourd.
 
-**Gaspard** : C'est une méthode que je vous recommande. Une question juste vaut dix remarques.
+**Gaspard** : C'est une méthode que je te recommande. Une question juste vaut dix remarques.
 
 **Nadia** : Et le résumé à la fin pour vérifier qu'on s'est compris. J'aime cela.
 
@@ -168,7 +168,7 @@
 
 **Cazals** : Parlons du témoin clé. Où en est vraiment Rémi Castan ?
 
-**Élise** : Il a coupé les ponts depuis la publication de la plainte. Son téléphone sonne dans le vide.
+**Élise** : Il a coupé les ponts depuis l'annonce de la plainte. Son téléphone sonne dans le vide.
 
 **Cazals** : Pourquoi aurait-il peur ? Il a été licencié, n'est-ce pas ?
 
@@ -238,7 +238,37 @@
 
 **Le vendeur** : Voilà, bonne soirée. Ces carnets ont l'air de servir à une grande cause !
 
-### 장면 9. La réécoute — studio de montage, 20 h
+### 장면 9. Si je résume — bureau de Gaspard, 18 h
+
+**Gaspard** : Alors, Élise, que retiens-tu de cette journée ? Sois brève.
+
+**Élise** : Si je résume : nous avons trois lignes de défense, la vérité, la bonne foi, le sérieux de l'enquête.
+
+**Gaspard** : Bien. Et la plus fragile, selon toi ?
+
+**Élise** : La vérité complète, puisqu'elle dépend d'un témoin absent.
+
+**Gaspard** : Et la plus solide ?
+
+**Élise** : Notre journal de vérification, et la prudence de nos formulations.
+
+**Gaspard** : Tu as posé combien de questions à Cazals ? Je t'ai vue prendre des notes.
+
+**Élise** : Quatre seulement, mais j'ai appris à les choisir avec soin.
+
+**Gaspard** : Voilà un progrès. Il y a deux mois, tu aurais posé quinze questions floues.
+
+**Élise** : Tu es dur, mais tu as raison. Quelle est la suite ?
+
+**Gaspard** : Tu réécoutes les passages, tu écris à Castan, et tu dors. Dans cet ordre.
+
+**Élise** : Dormir en dernier ? Tu es impitoyable.
+
+**Gaspard** : Non, simplement réaliste. Bonne soirée, Élise.
+
+**Élise** : Bonne soirée, Gaspard. Et merci de m'accompagner dans tout cela.
+
+### 장면 10. La réécoute — studio de montage, 20 h
 
 **Tom** : Tu es encore là ? Je pensais être le dernier de la maison.
 
@@ -266,36 +296,6 @@
 
 **Tom** : Noté, mademoiselle la difficile. Ce soir, on écoute pour la vérité.
 
-### 장면 10. Si je résume — bureau de Gaspard, 18 h
-
-**Gaspard** : Alors, mademoiselle Varenne, que retenez-vous de cette journée ? Soyez brève.
-
-**Élise** : Si je résume : nous avons trois lignes de défense, la vérité, la bonne foi, le sérieux de l'enquête.
-
-**Gaspard** : Bien. Et la plus fragile, selon vous ?
-
-**Élise** : La vérité complète, puisqu'elle dépend d'un témoin absent.
-
-**Gaspard** : Et la plus solide ?
-
-**Élise** : Notre journal de vérification, et la prudence de nos formulations.
-
-**Gaspard** : Vous avez posé combien de questions à Cazals ? Je vous ai vue prendre des notes.
-
-**Élise** : Quatre seulement, mais j'ai appris à les choisir avec soin.
-
-**Gaspard** : Voilà un progrès. Il y a deux mois, vous auriez posé quinze questions floues.
-
-**Élise** : Vous êtes dur, mais vous avez raison. Quelle est la suite ?
-
-**Gaspard** : Vous réécoutez les passages, vous écrivez à Castan, et vous dormez. Dans cet ordre.
-
-**Élise** : Dormir en dernier ? Vous êtes impitoyable.
-
-**Gaspard** : Non, simplement réaliste. Bonne soirée, Élise.
-
-**Élise** : Bonne soirée, Gaspard. Et merci de m'accompagner dans tout cela.
-
 *((Élise, pensive, ouvre son nouveau carnet et écrit sur la première page : « Ce que je sais. Ce que je ne sais pas. »))*
 
 ---
@@ -312,7 +312,7 @@
 | 6 | le secret des sources | C1 | [항의] 취재원 보호 | 장면 3 |
 | 7 | Je veux la chaîne complète | C1 | [인터뷰] 전체 연결 고리를 원합니다 | 장면 4 |
 | 8 | selon un rapport interne | B2 | [인터뷰] 내부 보고서에 따르면 | 장면 4 |
-| 9 | Qu'est-ce qui vous a convaincue ? | B2 | [인터뷰] 무엇이 당신을 확신하게 했나요? | 장면 3 |
+| 9 | Qu'est-ce qui vous a convaincue qu'il disait vrai ? | B2 | [인터뷰] 그가 진실을 말한다고 무엇이 확신하게 했나요? | 장면 3 |
 | 10 | des honoraires | C1 | [협상] 변호사 보수 | 장면 7 |
 | 11 | une provision | C1 | [협상] 선납금 | 장면 7 |
 | 12 | Le plat du jour, c'est quoi ? | A2 | [주문] 오늘의 요리가 뭔가요? | 장면 5 |
@@ -372,7 +372,7 @@
 
 **Élise** : 그리고 조사의 충실성이 세 번째 조건인가요?
 
-**Cazals** : 사실 선의의 핵심입니다. 판사는 말하기 전에 무엇을 확인했는지를 봅니다.
+**Cazals** : 선의의 핵심이기도 합니다. 판사는 말하기 전에 무엇을 확인했는지를 봅니다.
 
 **Gaspard** : 우리는 문서와 교차 확인으로 할 수 있는 건 다 확인했습니다.
 
@@ -466,9 +466,9 @@
 
 **Le serveur** : 물론이죠, 물병과 함께 가져다 드리겠습니다.
 
-**Élise** : 가스파르, 보셨어요? 카잘 변호사님은 질문이 많지 않은데 하나하나가 무겁더라고요.
+**Élise** : 가스파르, 보셨어요? 카잘 변호사님은 쓸데없는 질문을 절대 안 하는데 하나하나가 무겁더라고요.
 
-**Gaspard** : 제가 추천하는 방법입니다. 정확한 질문 하나가 열 마디 지적보다 낫지요.
+**Gaspard** : 내가 추천하는 방법이야. 정확한 질문 하나가 열 마디 지적보다 나아.
 
 **Nadia** : 그리고 마지막의 요약으로 서로 이해했는지 확인하는 것. 마음에 들어요.
 
@@ -478,7 +478,7 @@
 
 **Cazals** : 핵심 증인 얘기를 합시다. 레미 카스탕은 정말 지금 어떤 상태입니까?
 
-**Élise** : 소송이 공시된 뒤로 연락을 끊었어요. 전화는 허공에서 울리기만 해요.
+**Élise** : 소송 소식이 알려진 뒤로 연락을 끊었어요. 전화는 허공에서 울리기만 해요.
 
 **Cazals** : 왜 그가 두려워할까요? 해고되었잖습니까?
 
@@ -548,7 +548,37 @@
 
 **Le vendeur** : 여기 있습니다, 좋은 저녁 되세요. 이 노트들이 대단한 일에 쓰일 것 같네요!
 
-### 장면 9. La réécoute — studio de montage, 20 h
+### 장면 9. Si je résume — bureau de Gaspard, 18 h
+
+**Gaspard** : 자, 엘리즈, 오늘 하루에서 무엇을 기억하지? 간단히 말해 봐.
+
+**Élise** : 요약하면 방어선이 세 개입니다. 진실, 선의, 조사의 충실성.
+
+**Gaspard** : 좋아. 그중 가장 약한 것은 뭐라고 봐?
+
+**Élise** : 완전한 진실요, 자리에 없는 증인에게 달려 있으니까요.
+
+**Gaspard** : 그리고 가장 탄탄한 것은?
+
+**Élise** : 우리의 검증 일지와 신중한 표현입니다.
+
+**Gaspard** : 카잘 변호사에게 질문을 몇 개나 했지? 메모하는 걸 봤어.
+
+**Élise** : 네 개뿐이지만 신중하게 고르는 법을 배웠어요.
+
+**Gaspard** : 진전이군. 두 달 전이면 모호한 질문을 열다섯 개는 했을 거야.
+
+**Élise** : 가혹하시지만 맞는 말씀이에요. 다음은 뭔가요?
+
+**Gaspard** : 해당 대목을 다시 듣고, 카스탕에게 편지를 쓰고, 자. 그 순서로.
+
+**Élise** : 자는 게 마지막이라고요? 무자비하시네요.
+
+**Gaspard** : 아니, 그냥 현실적인 거야. 좋은 저녁 보내, 엘리즈.
+
+**Élise** : 좋은 저녁 보내세요, 가스파르. 이 모든 걸 함께해 주셔서 고마워요.
+
+### 장면 10. La réécoute — studio de montage, 20 h
 
 **Tom** : 아직 있었어? 내가 건물에서 마지막인 줄 알았는데.
 
@@ -575,35 +605,5 @@
 **Élise** : 천사네. 하지만 피클은 빼, 톰, 절대 피클은 안 돼.
 
 **Tom** : 알겠어요, 까다로우신 아가씨. 오늘 밤엔 진실을 위해 듣자고.
-
-### 장면 10. Si je résume — bureau de Gaspard, 18 h
-
-**Gaspard** : 자, 바렌 양, 오늘 하루에서 무엇을 기억합니까? 간단히 말해 봐요.
-
-**Élise** : 요약하면 방어선이 세 개입니다. 진실, 선의, 조사의 충실성.
-
-**Gaspard** : 좋아요. 그중 가장 약한 것은 뭐라고 봅니까?
-
-**Élise** : 완전한 진실요, 자리에 없는 증인에게 달려 있으니까요.
-
-**Gaspard** : 그리고 가장 탄탄한 것은요?
-
-**Élise** : 우리의 검증 일지와 신중한 표현입니다.
-
-**Gaspard** : 카잘 변호사에게 질문을 몇 개나 했죠? 메모하는 걸 봤습니다.
-
-**Élise** : 네 개뿐이지만 신중하게 고르는 법을 배웠어요.
-
-**Gaspard** : 진전이군요. 두 달 전이면 모호한 질문을 열다섯 개는 했을 겁니다.
-
-**Élise** : 가혹하시지만 맞는 말씀이에요. 다음은 뭔가요?
-
-**Gaspard** : 해당 대목을 다시 듣고, 카스탕에게 편지를 쓰고, 잠을 잡니다. 그 순서로요.
-
-**Élise** : 자는 게 마지막이라고요? 무자비하시네요.
-
-**Gaspard** : 아니, 그냥 현실적인 겁니다. 좋은 저녁 보내요, 엘리즈.
-
-**Élise** : 좋은 저녁 보내세요, 가스파르. 이 모든 걸 함께해 주셔서 고마워요.
 
 *((엘리즈는 생각에 잠긴 채 새 노트를 펴고 첫 장에 쓴다. «내가 아는 것. 내가 모르는 것.»))*

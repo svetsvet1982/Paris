@@ -44,11 +44,11 @@
 
 ### 장면 2. Gaspard hésite — 편집장실, 오전
 
-**Gaspard** : Nadia m'a prévenu. Vous voulez donc interroger votre propre source ?
+**Gaspard** : Nadia m'a prévenu. Tu veux donc interroger ta propre source ?
 
 **Élise** : Pas l'interroger : lui demander de m'expliquer. La nuance a son importance.
 
-**Gaspard** : Soit. Mais si ses réponses sont mauvaises, vous êtes prête à tout arrêter ?
+**Gaspard** : Soit. Mais si ses réponses sont mauvaises, tu es prête à tout arrêter ?
 
 **Élise** : Prête à suspendre, oui. Pas à abandonner : les documents restent vrais ou faux indépendamment de lui.
 
@@ -56,7 +56,7 @@
 
 **Élise** : Ou l'inverse : une source sincère peut apporter un faux. Tout se vérifie séparément.
 
-**Gaspard** : Vous commencez à parler comme Nadia, c'est inquiétant. Quand le voyez-vous ?
+**Gaspard** : Tu commences à parler comme Nadia, c'est inquiétant. Quand le vois-tu ?
 
 **Élise** : Cet après-midi, dans le parc. Il a demandé un endroit sans caméra.
 
@@ -64,11 +64,11 @@
 
 **Élise** : Je ne promettrai rien que je ne puisse tenir. Cela, je l'ai déjà appris.
 
-**Gaspard** : Allez-y. Et prenez un parapluie, il va pleuvoir.
+**Gaspard** : Vas-y. Et prends un parapluie, il va pleuvoir.
 
-**Élise** : Vous prédisez la météo, maintenant ?
+**Élise** : Tu prédis la météo, maintenant ?
 
-**Gaspard** : J'observe les nuages comme je lis vos brouillons : avec méfiance.
+**Gaspard** : J'observe les nuages comme je lis tes brouillons : avec méfiance.
 
 ### 장면 3. Les questions qui fâchent — 구내식당, 점심
 
@@ -78,7 +78,7 @@
 
 **Clémence** : Premier principe : annoncer la couleur. « J'ai une question délicate, et je préfère vous la poser franchement. »
 
-**Élise** : Donc je prévois l'interlocuteur avant de frapper. C'est presque une politesse.
+**Élise** : Donc je préviens l'interlocuteur avant de frapper. C'est presque une politesse.
 
 **Clémence** : Deuxième principe : une question, une seule idée. N'empile pas trois reproches dans une phrase.
 
@@ -104,7 +104,7 @@
 
 **La réceptionniste** : Bonjour, vous avez rendez-vous ?
 
-**Élise** : Non, malheureusement. J'ai une migraine épouvantable depuis ce matin. Le docteur peut me prendre ?
+**Élise** : Non, malheureusement. J'ai une migraine épouvantable depuis ce matin. Le docteur peut me recevoir ?
 
 **La réceptionniste** : Il a une consultation qui se termine bientôt. Votre carte vitale, s'il vous plaît.
 
@@ -120,7 +120,7 @@
 
 **La réceptionniste** : La fontaine est dans le couloir, à droite. Je vous apporte un gobelet.
 
-**Élise** : Merci, vous êtes adorable. Je m'excuse de vous embêter.
+**Élise** : Merci, vous êtes adorable. Excusez-moi de vous embêter.
 
 **La réceptionniste** : Ne vous excusez pas, c'est mon travail. Vous êtes journaliste, c'est ça ?
 
@@ -132,7 +132,7 @@
 
 **La patiente** : Excusez-moi, vous pouvez me passer le magazine à côté de vous ?
 
-**Élise** : Bien sûr, tenez. Il date d'il y a trois ans, mais les photos sont jolies.
+**Élise** : Bien sûr, tenez. Il a bien trois ans, mais les photos sont jolies.
 
 **La patiente** : Ça m'est égal, je veux juste m'occuper les mains. Je déteste attendre.
 
@@ -152,7 +152,7 @@
 
 **La patiente** : Alors vous êtes en bonne voie. Voilà, c'est mon tour. Bonne chance à vous.
 
-**Élise** : Merci, à vous aussi. J'espère que votre mal de dos s'arrangera.
+**Élise** : Merci, à vous aussi. J'espère que ce ne sera rien de grave.
 
 **La patiente** : Merci, madame. Et dites-vous que dans une heure, tout cela sera fini.
 
@@ -170,7 +170,7 @@
 
 **Élise** : Pas encore. Rémi, avant d'en parler, j'ai une question délicate, et je préfère vous la poser franchement.
 
-**Castan** : Allez-y. Je vous écoute.
+**Castan** : Allez-y, posez-la. Je préfère une question franche à dix détours.
 
 **Élise** : Le rapport sur le réservoir a été modifié le quatorze avril, à vingt-deux heures. Pouvez-vous m'aider à comprendre ?
 
@@ -274,7 +274,7 @@
 
 ### 장면 10. La décision de Gaspard — 편집장실, 밤
 
-**Gaspard** : Nadia me dit que votre source a de la ferraille dans le dossier mais pas dans le cœur.
+**Gaspard** : Nadia me dit que ta source a des failles dans son dossier, mais pas dans son cœur.
 
 **Élise** : Joli résumé. Je dirais qu'il est sincère, mais qu'il a un angle mort personnel.
 
@@ -282,11 +282,11 @@
 
 **Élise** : Des factures, des mails, et peut-être un témoin technique. Tout est à recouper.
 
-**Gaspard** : Bien. Yanis, vous écoutez derrière la porte, entrez donc.
+**Gaspard** : Bien. Yanis, tu écoutes derrière la porte, entre donc.
 
 **Yanis** : Pardon ! Je voulais juste demander si j'avais le temps d'éplucher les mails de l'entreprise.
 
-**Gaspard** : Vous avez trois jours. Ceux qui sont publics, uniquement. Aucun accès douteux.
+**Gaspard** : Tu as trois jours. Ceux qui sont publics, uniquement. Aucun accès douteux.
 
 **Yanis** : Compris. Je commence par les marchés publics, ils sont en ligne.
 
@@ -312,9 +312,9 @@
 | 6 | Je ne peux pas écarter l'hypothèse de... | C1 | [반박] ~의 가능성을 배제할 수 없다 | 장면 7 |
 | 7 | exclure avec des preuves, pas avec ma confiance | C1 | [검증] 믿음이 아니라 증거로 배제하다 | 장면 7 |
 | 8 | recouper les informations | B2 | [검증] 정보를 교차 확인하다 | 장면 9 |
-| 9 | juge et partie | C1 | [논증] 이해당사자이면서 심판인 | 장면 6 |
+| 9 | juge et partie | C1 | [논증] 이해당사자이면서 심판인 | 장면 7 |
 | 10 | Un motif personnel ne rend pas un document faux. | C1 | [논증] 개인적 동기가 문서를 거짓으로 만들진 않는다 | 장면 8 |
-| 11 | Je vous écoute. | A2 | [대화] 말씀하세요 | 장면 6 |
+| 11 | Laissez-moi réfléchir un moment. | B1 | [대화] 잠시 생각 좀 하게 해 주세요 | 장면 6 |
 | 12 | Vous avez rendez-vous ? | A2 | [병원] 예약하셨나요? | 장면 4 |
 | 13 | J'ai une migraine épouvantable. | B1 | [병원] 편두통이 끔찍해요 | 장면 4 |
 | 14 | Votre carte vitale, s'il vous plaît. | B1 | [병원] 건강보험증 주세요 | 장면 4 |
@@ -329,7 +329,7 @@
 
 **Nadia** : 엘리즈, 밤새 카스탕의 문서 메타데이터를 봤어. 문제가 있어.
 
-**Élise** : 심각한 문제야, 아니면 기술적 사소함이야? 바로 말해 줘.
+**Élise** : 심각한 문제예요, 아니면 기술적인 사소한 거예요? 바로 말해 줘요.
 
 **Nadia** : 저수조 분석 보고서가 4월 14일 밤 10시에 수정됐어.
 
@@ -355,11 +355,11 @@
 
 ### 장면 2. Gaspard hésite — 편집장실, 오전
 
-**Gaspard** : 나디아가 알려 줬어요. 그러니까 당신 취재원을 직접 추궁하겠다는 거죠?
+**Gaspard** : 나디아가 알려 줬어요. 그러니까 취재원을 직접 추궁하겠다는 거죠?
 
 **Élise** : 추궁이 아니라 설명을 부탁하는 거예요. 그 뉘앙스는 중요해요.
 
-**Gaspard** : 좋아요. 하지만 답이 시원치 않으면 전부 멈출 각오가 돼 있나요?
+**Gaspard** : 좋아요. 하지만 답이 시원치 않으면 전부 멈출 각오가 돼 있어요?
 
 **Élise** : 보류할 각오는 있어요. 포기는 아니고요. 문서의 진위는 그 사람과 상관없이 정해지니까요.
 
@@ -371,15 +371,15 @@
 
 **Élise** : 오늘 오후 공원에서요. 카메라 없는 곳을 원했어요.
 
-**Gaspard** : 더더욱 냉철해야 할 이유군요. 그리고 무엇보다 추가 약속은 하지 마세요.
+**Gaspard** : 더더욱 냉철해야 할 이유군요. 그리고 무엇보다 추가 약속은 하지 말아요.
 
 **Élise** : 지킬 수 없는 건 약속하지 않겠어요. 그건 이미 배웠어요.
 
-**Gaspard** : 가 보세요. 우산 챙기고요, 비가 올 거예요.
+**Gaspard** : 가 봐요. 우산 챙기고요, 비가 올 거예요.
 
 **Élise** : 이제 날씨까지 예측하세요?
 
-**Gaspard** : 구름도 당신 초안처럼 의심하면서 보죠.
+**Gaspard** : 구름도 네 초안처럼 의심하면서 보죠.
 
 ### 장면 3. Les questions qui fâchent — 구내식당, 점심
 
@@ -463,7 +463,7 @@
 
 **La patiente** : 그럼 잘 가고 계시네요. 어머, 제 차례예요. 행운을 빌어요.
 
-**Élise** : 감사해요, 당신도요. 허리 통증이 나아지길 바라요.
+**Élise** : 감사해요, 그쪽도요. 큰일이 아니길 바라요.
 
 **La patiente** : 고마워요. 한 시간 뒤면 다 끝나 있을 거라고 생각하세요.
 
@@ -481,7 +481,7 @@
 
 **Élise** : 아직이에요. 레미 씨, 그 얘기 전에 민감한 질문이 있는데 솔직하게 여쭐게요.
 
-**Castan** : 하세요. 듣겠습니다.
+**Castan** : 하세요, 물어보세요. 빙빙 도는 열 마디보다 솔직한 질문이 낫죠.
 
 **Élise** : 저수조 보고서가 4월 14일 밤 10시에 수정됐어요. 이해하도록 도와주시겠어요?
 
@@ -585,7 +585,7 @@
 
 ### 장면 10. La décision de Gaspard — 편집장실, 밤
 
-**Gaspard** : 나디아 말로는 취재원 서류에는 녹이 슬었지만 마음은 그렇지 않다더군요.
+**Gaspard** : 나디아 말로는 취재원의 서류엔 허점이 있어도 마음엔 허점이 없다더군요.
 
 **Élise** : 멋진 요약이네요. 저는 진심이지만 개인적 사각지대가 있다고 말하겠어요.
 
@@ -603,7 +603,7 @@
 
 **Élise** : 저는 엔지니어 쪽을 맡을게요. 카스탕이 동의를 받아 오면 이번 주에 만날게요.
 
-**Gaspard** : 좋습니다. 그리고 기억해요, 의심은 취재의 적이 아니라 엔진이에요.
+**Gaspard** : 좋습니다. 둘 다 기억해요, 의심은 취재의 적이 아니라 엔진이에요.
 
 **Élise** : 벽에 적어 둘게요, "일곱까지 세기" 옆에요.
 

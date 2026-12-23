@@ -8,7 +8,7 @@
 @summary: 규칙이 서명된 뒤 엘리즈는 토론의 질문을 만드는 일을 맡는다. 클레망스에게 열린 질문과 닫힌 질문의 쓰임을 배우고, 나디아에게서 유도 질문의 위험을 지적받으며, 청취자들이 보낸 질문을 야니스와 함께 추려 내 첫 질문 목록을 완성한다.
 
 ## 1. Quatre thèmes — 회의실, 아침
-Gaspard: Les règles sont signées, il reste l'essentiel : les questions. Quatre thèmes, vingt-cinq minutes chacun. Je vous écoute. || 규칙은 서명됐고, 이제 핵심인 질문이 남았어요. 주제 넷, 각 25분. 의견 들어 봅시다.
+Gaspard: Les règles sont signées, il reste l'essentiel : les questions. Quatre thèmes, vingt-cinq minutes chacun. Qui a une idée de thèmes ? || 규칙은 서명됐고, 이제 핵심인 질문이 남았어요. 주제 넷, 각 25분. 주제 아이디어 있는 사람?
 Élise: J'ai pensé au logement, aux transports, à la propreté de la ville et à l'emploi. || 주거, 교통, 도시 청결, 일자리를 생각했어요.
 Clémence: C'est classique, mais c'est ce que les gens vivent au quotidien. Moi, j'ajouterais le budget de la ville. || 고전적이지만 사람들이 일상에서 겪는 것들이지. 나라면 시 예산을 추가하겠어.
 Nadia: Le budget, c'est trop abstrait. Nous perdrons les auditeurs au bout de dix minutes. || 예산은 너무 추상적이에요. 10분만 지나면 청취자들이 떠날 거예요.
@@ -44,7 +44,7 @@ Clémence: Exactement. Et le candidat répondra « oui, bien sûr » avant de d�
 Clémence: Ouverte, mais trop confortable. Elle lui offre un boulevard. Pose-lui plutôt : « Combien de logements sociaux avez-vous livrés ? » || 열린 질문이지만 너무 편해. 길을 활짝 열어 주는 셈이야. 차라리 이렇게 물어. “사회 주택을 몇 채 인도하셨습니까?”
 Élise: Une question fermée, mais sur un chiffre précis. Il ne pourra pas se dérober. || 닫힌 질문이지만 정확한 수치를 묻는 거군요. 빠져나가지 못하겠어요.
 Clémence: Voilà, la règle du sandwich : une question ouverte pour lancer, une fermée pour vérifier, une ouverte pour expliquer. || 그렇지, 샌드위치 규칙이야. 열린 질문으로 시작하고, 닫힌 질문으로 확인하고, 열린 질문으로 설명을 듣는 거지.
-Élise: Donc : « Comment avez-vous voulu loger les jeunes ? » puis « Combien de logements ? », puis « Pourquoi ce chiffre ? » || 그러니까, “청년들을 어떻게 살게 하려 했습니까?” 다음 “몇 채입니까?” 그다음 “왜 그 숫자죠?”네요.
+Élise: Donc : « Comment avez-vous voulu loger les jeunes ? » puis « Combien de logements ? », puis « Pourquoi ce chiffre ? » || 그러니까, “청년들의 주거를 어떻게 해결하려 하셨습니까?” 다음 “몇 채입니까?” 그다음 “왜 그 숫자죠?”네요.
 Clémence: Très bien. Garde « pourquoi » pour la fin, sinon le candidat se justifie sans avoir rien dit de concret. || 아주 좋아. “왜”는 마지막에 둬, 아니면 후보가 구체적인 건 하나도 말하지 않고 변명만 하게 되니까.
 Élise: Et si le candidat répond hors sujet ? || 후보가 주제와 상관없는 답을 하면요?
 Clémence: Alors tu reprends sa phrase pour la ramener : « Vous parlez des transports, ma question portait sur le logement. » || 그럼 그의 말을 받아서 되돌려 와. “교통 얘기를 하시는데, 제 질문은 주거에 관한 겁니다.”
@@ -92,9 +92,9 @@ Josiane: Imaginons que le candidat esquive. Combien de temps te laisses-tu avant
 Élise: Dix secondes, je suppose. Assez pour qu'il se rende compte qu'il n'a pas répondu. || 10초쯤이요. 자기가 답을 안 했다는 걸 깨달을 만큼은요.
 Josiane: Dix secondes à l'antenne, c'est une éternité. Cinq suffisent. Et ta relance doit être plus courte que la première question. || 방송에서 10초는 영원이에요. 5초면 충분해요. 되묻는 말은 첫 질문보다 짧아야 해요.
 Élise: Du genre : « Ma question était précise : combien de logements ? » || 이런 식이요? “제 질문은 구체적이었습니다. 몇 채입니까?”
-Josiane: Oui, c'est ça. Et si tu devais couper un candidat, tu dis son nom avant : « Monsieur Delaunay, une seconde. » || 네, 그거예요. 그리고 후보 말을 잘라야 하면 이름을 먼저 불러요. “들로네 후보님, 잠깐만요.”
+Josiane: Oui, c'est ça. Et si tu dois couper un candidat, tu dis son nom avant : « Monsieur Delaunay, une seconde. » || 네, 그거예요. 그리고 후보 말을 잘라야 하면 이름을 먼저 불러요. “들로네 후보님, 잠깐만요.”
 Élise: Pourquoi dire le nom avant de couper ? || 자르기 전에 이름을 부르는 이유가 뭐죠?
-Josiane: Parce que cela capte son attention. Sans nom, il continue de parler et vous parlez en même temps. || 후보의 주의를 끌거든요. 이름이 없으면 후보는 계속 말하고 두 사람이 동시에 말하게 돼요.
+Josiane: Parce que cela capte son attention. Sans nom, il continue de parler et vous parlez tous les deux en même temps. || 후보의 주의를 끌거든요. 이름이 없으면 후보는 계속 말하고 두 사람이 동시에 말하게 돼요.
 Élise: Je note : nom, courte demande, relance. Et si c'est l'autre qui répond ? || 적을게요. 이름, 짧은 요청, 되묻기. 그런데 다른 후보가 대답하면요?
 Josiane: Tu lui dis : « Madame Mercier, vous aurez la parole juste après. » Tu ne la coupes pas brutalement. || “메르시에 후보님, 곧바로 발언권을 드리겠습니다”라고 해요. 거칠게 끊지는 마요.
 Élise: Les règles servent aussi à protéger ceux qui ne parlent pas. || 규칙은 말하지 않는 사람을 보호하는 역할도 하네요.
@@ -134,17 +134,17 @@ Marc-Antoine: Plus de bus, plus de lignes, plus de sécurité. Un vrai changemen
 Élise: Combien de lignes supplémentaires, et pour quel coût annuel ? || 노선을 몇 개 추가하고 연간 비용은 얼마입니까?
 
 ## 9. Le veto — 회의실, 늦은 오후
-Gaspard: J'ai lu la liste finale. Vingt-quatre questions, dont huit d'auditeurs. Beau travail, Élise. || 최종 목록 읽었어요. 질문 24개, 그중 8개가 청취자 질문. 잘했어요, 엘리즈.
+Gaspard: J'ai lu la liste finale. Vingt-quatre questions, dont huit d'auditeurs. Beau travail, Élise. || 최종 목록 읽었어. 질문 24개, 그중 8개가 청취자 질문이야. 잘했어, 엘리즈.
 Élise: Merci. Nadia a supprimé quatre questions orientées, et Clémence m'a aidée pour les relances. || 감사합니다. 나디아가 유도 질문 네 개를 지웠고, 클레망스가 되묻기를 도와주셨어요.
-Gaspard: Je n'ai qu'une objection : cette question sur le budget, elle est trop technique. « Quel est votre ratio d'endettement ? » || 이의는 하나뿐입니다. 예산 질문이 너무 전문적이에요. “부채 비율은 얼마입니까?”
+Gaspard: Je n'ai qu'une objection : cette question sur le budget, elle est trop technique. « Quel est votre ratio d'endettement ? » || 이의는 하나뿐이야. 예산 질문이 너무 전문적이야. “부채 비율은 얼마입니까?”
 Élise: Je peux la simplifier : « Pour chaque euro dépensé par la ville, combien a été emprunté ? » || 단순화할 수 있어요. “시가 쓰는 1유로마다 얼마를 빌렸습니까?”
-Gaspard: Mieux. L'auditeur comprend sans avoir fait d'études de finance. Autre chose : trop de fermées dans le thème emploi. || 낫네요. 청취자가 재무를 공부하지 않고도 이해하겠어요. 또 하나, 일자리 주제에 닫힌 질문이 너무 많아요.
+Gaspard: Mieux. L'auditeur comprend sans avoir fait d'études de finance. Autre chose : trop de fermées dans le thème emploi. || 낫네. 청취자가 재무를 공부하지 않고도 이해하겠어. 또 하나, 일자리 주제에 닫힌 질문이 너무 많아.
 Nadia: Je suis d'accord. Quand on enchaîne cinq « oui ou non », le débat devient un interrogatoire. || 저도 동의해요. “예, 아니요”를 다섯 번 이어 가면 토론이 심문이 돼요.
 Élise: Je reverrai l'équilibre : trois ouvertes, deux fermées, une relance prête. || 균형을 다시 보겠습니다. 열린 질문 셋, 닫힌 질문 둘, 되묻기 하나를 준비하죠.
-Gaspard: Parfait. Et pour les questions de réserve, prévoyez-en une sur la fermeture de l'usine de Valmont, au cas où. || 좋습니다. 예비 질문으로 발몽 공장 폐쇄에 관한 것도 하나 준비하세요, 만일을 대비해서요.
+Gaspard: Parfait. Et pour les questions de réserve, prévois-en une sur la fermeture de l'usine de Valmont, au cas où. || 좋아. 예비 질문으로 발몽 공장 폐쇄에 관한 것도 하나 준비해 둬, 만일을 대비해서.
 Nadia: Elle est sensible. Les deux camps risquent de se servir de cette question pour parler de défense et de dépenses militaires. || 민감해요. 두 캠프가 그 질문을 국방과 군사비 얘기로 끌고 갈 수 있어요.
-Gaspard: Raison de plus pour la formuler avec précaution. Ce sera un sujet à part, plus tard dans la campagne. || 그럴수록 조심스럽게 만들어야죠. 캠페인 후반에 따로 다룰 주제가 될 겁니다.
-Élise: Je prépare un brouillon, et je vous le montre avant de l'envoyer aux deux équipes. || 초안을 만들어서 두 캠프에 보내기 전에 보여 드리겠습니다.
+Gaspard: Raison de plus pour la formuler avec précaution. Ce sera un sujet à part, plus tard dans la campagne. || 그럴수록 조심스럽게 만들어야지. 캠페인 후반에 따로 다룰 주제가 될 거야.
+Élise: Je prépare un brouillon, et je te le montre avant de l'envoyer aux deux équipes. || 초안을 만들어서 두 캠프에 보내기 전에 보여 줄게요.
 
 ## 10. Écouter la réponse — 복도, 저녁
 Clémence: Tu as l'air plus sereine qu'il y a trois jours. Qu'est-ce qui a changé ? || 사흘 전보다 훨씬 평온해 보이네. 뭐가 달라졌어?

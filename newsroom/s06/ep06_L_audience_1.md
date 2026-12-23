@@ -16,11 +16,11 @@
 
 ### 장면 1. Devant le tribunal — parvis du palais de justice, 8 h 40
 
-**Gaspard** : Nous y sommes. Respirez un bon coup, Élise, et marchez comme si vous aviez raison.
+**Gaspard** : Nous y sommes. Respire un bon coup, Élise, et marche comme si tu avais raison.
 
 **Élise** : Et si j'ai tort ?
 
-**Gaspard** : Alors marchez quand même ainsi, cela a toujours rassuré les juges.
+**Gaspard** : Alors marche quand même ainsi, cela a toujours rassuré les juges.
 
 **Cazals** : Bonjour à tous. Vos pièces d'identité, et débarrassez-vous de vos téléphones à l'entrée.
 
@@ -40,7 +40,7 @@
 
 **Gaspard** : Allons-y. La salle nous attend, et la presse aussi, malheureusement.
 
-**Élise** : Cela fait étrange d'être de l'autre côté du micro.
+**Élise** : C'est étrange d'être de l'autre côté du micro.
 
 ### 장면 2. La salle d'audience — salle numéro trois, 9 h
 
@@ -90,7 +90,7 @@
 
 **La présidente** : Laquelle ? Exposez-la brièvement, maître.
 
-**Aubrac** : La citation, selon nous, ne précise pas assez les propos incriminés.
+**Aubrac** : L'assignation, selon nous, ne précise pas assez les propos incriminés.
 
 **Cazals** : Madame la Présidente, la défense s'en remet à la sagesse du tribunal. Les propos sont cités mot pour mot.
 
@@ -98,7 +98,7 @@
 
 **Aubrac** : Je vous remercie. Je demande la parole pour exposer les griefs de mon client.
 
-**La présidente** : Vous l'avez, mais restez dans le cadre de la citation.
+**La présidente** : Vous l'avez, mais restez dans le cadre de l'assignation.
 
 **Aubrac** : Évidemment, Madame la Présidente. Notre propos sera précis, et il sera sévère.
 
@@ -160,7 +160,7 @@
 
 ### 장면 6. La déclaration liminaire — salle d'audience, 10 h 45
 
-**La présidente** : Mademoiselle Varenne, levez-vous. Vous pouvez faire une brève déclaration préalable.
+**La présidente** : Mademoiselle Varenne, levez-vous. Vous pouvez faire une brève déclaration liminaire.
 
 **Élise** : Madame la Présidente, je vous remercie de me donner la parole.
 
@@ -226,7 +226,7 @@
 
 **Rouvière** : Je conteste son interprétation. Un signalement technique n'est pas une faute de gestion.
 
-**Cazals** : Madame la Présidente, puis-je poser une question au témoin ?
+**Cazals** : Madame la Présidente, puis-je poser une question à monsieur Rouvière ?
 
 **La présidente** : Posez-la, maître, et soyez concis.
 
@@ -288,11 +288,11 @@
 
 **Cazals** : Au début de chaque réponse suffit. Après, un hochement de tête fait l'affaire.
 
-**Gaspard** : Rentrez, dormez, et ne relisez pas vos notes après vingt-deux heures.
+**Gaspard** : Rentre, dors, et ne relis pas tes notes après vingt-deux heures.
 
-**Élise** : Vous me donnez des ordres comme à une enfant, Gaspard.
+**Élise** : Tu me donnes des ordres comme à une enfant, Gaspard.
 
-**Gaspard** : Je vous donne des conseils comme à une collègue que j'estime beaucoup.
+**Gaspard** : Je te donne des conseils comme à une collègue que j'estime beaucoup.
 
 **Élise** : Alors j'obéirai, par amitié. Bonne nuit, maître, bonne nuit, Nadia.
 
@@ -312,7 +312,7 @@
 | 4 | s'en remettre à la sagesse du tribunal | C1 | [반박] 법원의 현명한 판단에 맡기다 | 장면 3 |
 | 5 | Je demande la parole | C1 | [인터뷰] 발언권을 요청합니다 | 장면 3 |
 | 6 | les propos incriminés | C1 | [항의] 문제가 된 발언 | 장면 3 |
-| 7 | un fait précis | C1 | [반박] 구체적 사실 | 장면 4 |
+| 7 | l'imputation de faits précis | C1 | [반박] 구체적 사실의 적시 | 장면 4 |
 | 8 | relever de la bonne foi | C1 | [반박] 선의의 범위에 속하다 | 장면 5 |
 | 9 | respecter le contradictoire | C1 | [반박] 반론권을 존중하다 | 장면 5 |
 | 10 | une fin de non-recevoir | C1 | [항의] 단호한 거절 | 장면 5 |
@@ -328,11 +328,11 @@
 
 ### 장면 1. Devant le tribunal — parvis du palais de justice, 8 h 40
 
-**Gaspard** : 도착했네요. 숨을 크게 쉬어요, 엘리즈, 그리고 옳다는 듯이 걸어요.
+**Gaspard** : 도착했네. 숨을 크게 쉬어, 엘리즈, 그리고 옳다는 듯이 걸어.
 
 **Élise** : 제가 틀렸다면요?
 
-**Gaspard** : 그래도 그렇게 걸어요, 판사들은 늘 그걸로 안심했으니까요.
+**Gaspard** : 그래도 그렇게 걸어, 판사들은 늘 그걸로 안심했으니까.
 
 **Cazals** : 모두 안녕하세요. 신분증 준비하시고, 입구에서 휴대전화는 맡기세요.
 
@@ -350,7 +350,7 @@
 
 **Cazals** : '재판장님'입니다. 상대측에게는 '변호사님', 친근한 어투는 금물이고요.
 
-**Gaspard** : 갑시다. 법정이 기다리고, 안타깝게도 언론도 기다립니다.
+**Gaspard** : 가자. 법정이 기다리고, 안타깝게도 언론도 기다리고 있어.
 
 **Élise** : 마이크 반대편에 서는 게 이상하네요.
 
@@ -462,7 +462,7 @@
 
 **La présidente** : 그의 답은 어땠습니까?
 
-**Cazals** : 완곡한 거절이었습니다, 재판장님. 증거 4번으로 제출하겠습니다.
+**Cazals** : 단호한 거절이었습니다, 재판장님. 증거 4번으로 제출하겠습니다.
 
 **La présidente** : 법원이 유념하겠습니다. 소환할 증인이 있습니까?
 
@@ -514,7 +514,7 @@
 
 **La caissière** : 법원 사람들이 다 이 재판 얘기를 하지만 여기선 아무도 판단하지 않아요. 맛있게 드세요.
 
-**Gaspard** : 카잘이 창가 자리를 잡아 놨어요. 이리 와요.
+**Gaspard** : 카잘이 창가 자리를 잡아 놨어. 이리 와.
 
 **Nadia** : 그래서 변호사님, 오전을 어떻게 평가하세요?
 
@@ -538,7 +538,7 @@
 
 **Rouvière** : 그 해석을 부인합니다. 기술적 보고가 경영상의 과실은 아닙니다.
 
-**Cazals** : 재판장님, 진술자에게 질문해도 될까요?
+**Cazals** : 재판장님, 루비에르 씨에게 질문해도 될까요?
 
 **La présidente** : 하세요, 변호사님, 그리고 간결하게요.
 
@@ -600,11 +600,11 @@
 
 **Cazals** : 답변을 시작할 때마다 한 번이면 충분합니다. 그다음엔 고개 끄덕임이면 족해요.
 
-**Gaspard** : 돌아가서 자요, 밤 열 시 넘어서는 메모를 다시 보지 말고요.
+**Gaspard** : 돌아가서 자, 밤 열 시 넘어서는 메모를 다시 보지 말고.
 
 **Élise** : 아이처럼 명령하시네요, 가스파르.
 
-**Gaspard** : 매우 높이 평가하는 동료에게 조언하는 거예요.
+**Gaspard** : 매우 높이 평가하는 동료에게 조언하는 거야.
 
 **Élise** : 그럼 우정으로 따를게요. 안녕히 주무세요, 변호사님, 나디아도요.
 

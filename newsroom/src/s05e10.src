@@ -8,7 +8,7 @@
 @summary: 파업이 끝난 뒤 사측과 직원 대표단은 제3자 조정자의 중재를 받아들인다. 조정자는 양측의 발언을 "제가 이해한 바로는"으로 되받아 정리하며 감정과 요구를 분리한다. 엘리즈는 카페에서 중재 표현을 배우고, 회의실에서 그것이 어떻게 작동하는지 지켜본다.
 
 ## 1. Le café du matin — 카페, 아침 여덟 시
-Le serveur: Bonjour ! Ce sera comme d'habitude pour monsieur ? Un petit crème et un croissant ? || 안녕하세요! 손님은 늘 드시던 걸로요? 크림 커피와 크루아상?
+Le serveur: Bonjour ! Ce sera comme d'habitude pour madame ? Un petit crème et un croissant ? || 안녕하세요! 손님은 늘 드시던 걸로요? 크림 커피와 크루아상?
 Clémence: Pas aujourd'hui, Roger. Un thé noir bien serré, et une tartine beurre-confiture. Je veux tenir jusqu'à midi. || 오늘은 아니야, 로제. 아주 진한 홍차에 버터잼 타르틴으로. 정오까지 버텨야 하거든.
 Le serveur: Entendu. Et pour mademoiselle ? || 알겠습니다. 아가씨는요?
 Élise: Un café noir, un grand, et une eau gazeuse. Je ne suis pas sûre de l'avoir mérité, mais j'en ai besoin. || 블랙커피 큰 걸로, 탄산수도요. 마실 자격이 있는지는 모르겠지만 필요해요.
@@ -17,7 +17,7 @@ Clémence: Merci. Élise, tu as l'air sceptique. Aujourd'hui commence la médiat
 Élise: Je me demande ce qu'un tiers peut bien faire que nous n'ayons pas déjà essayé. Chacun campe sur sa position. || 우리가 시도하지 않은 일을 제삼자가 대체 뭘 할 수 있을지 모르겠어요. 다들 자기 입장에 버티고 있어요.
 Clémence: Justement, le médiateur ne tranche pas. Il ne dit pas qui a raison, il fait en sorte que chacun entende l'autre. || 바로 그 때문이야. 조정자는 판결하지 않아. 누가 옳은지 말하는 게 아니라 서로가 상대의 말을 듣게 만들지.
 Élise: Concrètement, comment il s'y prend ? || 구체적으로 어떻게 하는데요?
-Clémence: Il reformule. « Si je comprends bien, vous dites que… ». Quand quelqu'un se voit répété correctement, il baisse sa garde. || 재진술을 해. "제가 이해한 바로는, 이렇게 말씀하시는 거죠…" 자기 말이 제대로 되풀이되는 걸 보면 방어가 풀리거든.
+Clémence: Il reformule. « Si je comprends bien, vous dites que… ». Quand quelqu'un entend ses propos répétés correctement, il baisse sa garde. || 재진술을 해. "제가 이해한 바로는, 이렇게 말씀하시는 거죠…" 자기 말이 제대로 되풀이되는 걸 들으면 방어가 풀리거든.
 Élise: Même quand c'est dit avec un autre mot ? || 다른 단어로 말해도요?
 Clémence: Surtout quand c'est dit avec un autre mot : cela montre qu'on a saisi l'idée et pas seulement la phrase. || 오히려 다른 단어일 때 더 그래. 문장만이 아니라 생각을 이해했다는 걸 보여 주니까.
 Le serveur: Voilà : un thé noir, une tartine, un grand café et une eau gazeuse. Je vous laisse en profiter. || 여기요. 홍차, 타르틴, 큰 커피와 탄산수. 맛있게 드세요.
@@ -51,8 +51,8 @@ Le médiateur: Intéressant. Vous parlez de décisions financières et non de ch
 Le directeur délégué: Je ne l'avais pas formulé ainsi, mais oui, l'enjeu pour moi est financier avant d'être éditorial. || 그렇게 정리해 본 적은 없지만 맞습니다. 제게 쟁점은 편집보다 재정이 먼저입니다.
 Le médiateur: Et ce que vous craignez, concrètement ? || 구체적으로 우려하시는 건 무엇입니까?
 Le directeur délégué: Qu'une enquête mal vérifiée entraîne un procès qui engage les actifs du groupe. Cela s'est déjà vu ailleurs. || 검증이 부실한 취재가 그룹 자산이 걸린 소송으로 이어지는 겁니다. 다른 곳에서 이미 있었던 일이죠.
-Le médiateur: Merci. Cela me donne une piste de rapprochement que je vous présenterai avec précaution. || 감사합니다. 접점을 찾을 실마리가 되겠어요. 신중하게 제시해 보겠습니다.
-Le directeur délégué: Je ne m'engage à rien. Mais je constate qu'on m'a écouté, ce qui est rare. || 아무것도 약속하지 않습니다. 하지만 경청받았다는 사실은 인정합니다, 드문 일이니까요.
+Le médiateur: Merci. Cela me donne une piste de rapprochement que je présenterai avec précaution. || 감사합니다. 접점을 찾을 실마리가 되겠어요. 신중하게 제시해 보겠습니다.
+Le directeur délégué: Je ne m'engage à rien, mais vous pouvez rapporter cette inquiétude à la rédaction. Je constate qu'on m'a écouté, ce qui est rare. || 아무것도 약속하지 않습니다. 다만 이 우려는 편집국에 전하셔도 좋습니다. 경청받았다는 건 인정합니다, 드문 일이니까요.
 
 ## 4. L'entretien séparé avec la rédaction — 작은 회의실, 아침 열한 시
 Le médiateur: Madame Benali, monsieur Delorme, dites-moi à votre tour ce que vous attendez de cette médiation. || 베날리 씨, 들로름 씨, 두 분도 이 중재에서 기대하는 바를 말씀해 주세요.
@@ -63,7 +63,7 @@ Le médiateur: Voilà un point que je n'avais pas bien saisi. Vous craignez moin
 Gaspard: Exactement. C'est cela que les mots d'une clause doivent protéger. || 바로 그겁니다. 조항의 문구가 지켜야 할 것도 그것이고요.
 Le médiateur: Et si je vous disais que le directeur délégué redoute surtout un procès qui engage les actifs du groupe ? || 위임 이사가 그룹 자산이 걸린 소송을 가장 두려워한다고 말씀드리면요?
 Gaspard: Je répondrais que c'est une inquiétude légitime, et que nous avons une procédure interne de vérification pour la dissiper. || 정당한 우려라고, 그리고 그것을 덜어 줄 내부 검증 절차가 우리에게 있다고 답하겠습니다.
-Le médiateur: Pourriez-vous la décrire en trois phrases, que je puisse la lui transmettre ? || 그에게 전달할 수 있도록 세 문장으로 설명해 주시겠어요?
+Le médiateur: Pourriez-vous la décrire en trois phrases, pour que je puisse la lui transmettre ? || 그에게 전달할 수 있도록 세 문장으로 설명해 주시겠어요?
 Nadia: Toute enquête sensible passe par deux relectures, dont une par moi. Toute accusation s'accompagne d'un droit de réponse. Et le juriste de la station donne son avis avant diffusion. || 민감한 취재는 두 번의 검토를 거치고, 하나는 제가 합니다. 모든 비판에는 반론권이 따르고, 방송국 법무 담당이 방송 전에 의견을 줍니다.
 Le médiateur: C'est précis. Je le présenterai tel quel, en le désignant comme un engagement de procédure. || 명확하군요. 그대로 제시하되 절차상의 약속으로 소개하겠습니다.
 Gaspard: Cela revient à transformer notre méthode en garantie. Nous n'y voyons aucun inconvénient. || 우리의 방식을 보장으로 바꾸는 셈이군요. 우리는 반대할 이유가 없습니다.
@@ -72,13 +72,13 @@ Le médiateur: Ce serait déjà un pas l'un vers l'autre. Je ne vous cache pas q
 ## 5. La séance commune — 회의실, 오후 두 시
 Le médiateur: Reprenons ensemble. Je vais résumer ce que j'ai entendu ce matin, et vous me direz si j'ai bien compris. || 함께 다시 시작합시다. 오늘 아침 들은 내용을 요약할 테니 제가 제대로 이해했는지 말씀해 주세요.
 Gaspard: Nous vous écoutons, sans préjuger de ce que vous allez dire. || 말씀하세요, 무슨 말씀을 하실지 미리 짐작하지 않겠습니다.
-Le médiateur: Du côté du groupe : le souhait de ne pas être paralysé par un veto, et la crainte d'un procès qui engage des actifs. || 그룹 측은 상시 거부권에 마비되고 싶지 않다는 바람과 자산이 걸린 소송에 대한 두려움이 있습니다.
+Le médiateur: Du côté du groupe : le souhait de ne pas être paralysé par un veto, et la crainte d'un procès qui engage des actifs. || 그룹 측은 상시 거부권에 마비되고 싶지 않다는 바람, 그리고 자산이 걸린 소송에 대한 두려움입니다.
 Le directeur délégué: C'est un résumé fidèle. Je n'aurais pas dit mieux. || 충실한 요약입니다. 저라도 더 잘 말하진 못했을 겁니다.
-Le médiateur: Du côté de la rédaction : l'exigence que personne ne décide à sa place de ce qu'elle raconte, et la crainte de l'auto-censure. || 편집국 측은 아무도 자신을 대신해 무엇을 말할지 정하지 못해야 한다는 요구와 자기 검열에 대한 우려입니다.
+Le médiateur: Du côté de la rédaction : l'exigence que personne ne décide à sa place de ce qu'elle raconte, et la crainte de l'auto-censure. || 편집국 측은 아무도 자신을 대신해 무엇을 말할지 정하지 못해야 한다는 요구, 그리고 자기 검열에 대한 우려입니다.
 Nadia: Oui, et j'apprécie que le mot « auto-censure » ait été retenu. Il est essentiel. || 네, 그리고 "자기 검열"이라는 단어를 채택해 주셔서 좋아요. 핵심이니까요.
 Le médiateur: Je vous propose maintenant de dire, chacun à votre tour, ce qui, dans la position de l'autre, vous paraît raisonnable. Monsieur le directeur ? || 이제 각자 차례로, 상대의 입장에서 합리적이라고 생각되는 점을 말씀해 보시죠. 위임 이사님부터요.
 Le directeur délégué: Il m'est difficile de l'admettre, mais le principe d'une procédure de vérification solide est raisonnable. Je l'avais sous-estimé. || 인정하기 어렵지만 탄탄한 검증 절차라는 원칙은 합리적입니다. 제가 과소평가했어요.
-Gaspard: Et moi, je reconnais qu'un groupe qui investit ait besoin de savoir qu'il ne sera pas engagé par une décision hasardeuse. || 저는 투자하는 그룹이 무모한 결정에 끌려가지 않는다는 것을 알아야 한다고 인정합니다.
+Gaspard: Et moi, je reconnais qu'un groupe qui investit a besoin de savoir qu'il ne sera pas engagé par une décision hasardeuse. || 저는 투자하는 그룹이 무모한 결정에 끌려가지 않는다는 것을 알아야 한다고 인정합니다.
 Le médiateur: Voilà. Vous venez de dire, chacun, ce que l'autre attendait depuis trois semaines. || 됐습니다. 두 분이 삼 주 동안 서로가 기다리던 말을 각자 하셨어요.
 Bernard: Si vous me permettez, je dirais que c'est la première fois que j'entends ces phrases dans cette pièce. || 괜찮다면 말씀드리자면, 이 방에서 이런 말을 듣는 건 처음입니다.
 Le médiateur: Elles ne règlent rien à elles seules, mais elles rendent possible un accord. Demain, nous travaillerons sur les mots du texte. || 그것만으로 해결되진 않지만 합의를 가능하게 합니다. 내일은 문서의 문구를 다루겠습니다.
@@ -95,8 +95,7 @@ Nadia: Parce que les mots protègent les postes. Un poste sans garantie écrite 
 Yanis: Dit comme ça, je comprends mieux. Mais je trouve ça lent. || 그렇게 말씀하시니 더 이해가 되네요. 그래도 느리다고 생각해요.
 Nadia: Lent, mais moins que le conflit. La lenteur d'une négociation, c'est le prix de sa solidité. || 느리지만 갈등보다는 덜 느려. 협상이 느린 건 그 견고함의 대가야.
 Tom: Je note, c'est une belle formule pour mon prochain mixage : « Le prix de la solidité ». || 적어 둘게요, 다음 믹싱 제목으로 좋은 문구네요. "견고함의 대가".
-
-Josiane: Notez-la bien, mais ne la répétez pas devant le directeur : il pourrait vous la réclamer en droits d'auteur. || 잘 적어 두되 위임 이사 앞에서는 되풀이하지 마요. 저작권료를 요구할 수 있으니까요.
+Josiane: Note-la bien, mais ne la répète pas devant le directeur : il pourrait te la réclamer en droits d'auteur. || 잘 적어 두되 위임 이사 앞에서는 되풀이하지 마요. 저작권료를 요구할 수 있으니까요.
 Yanis: Il serait capable de la facturer à la station. || 방송국에 청구하고도 남을 사람이죠.
 Nadia: Allez, reprise dans deux minutes. Et tâchez de ne pas rire en entrant. || 자, 이 분 뒤 재개야. 들어갈 때는 웃지 않도록 해.
 Tom: Promis, je prendrai ma tête de technicien sérieux. || 약속해요, 진지한 기술자 표정으로 들어갈게요.
@@ -109,12 +108,12 @@ Josiane: Oui, je prends une part de ce gâteau, avec un thé au jasmin. || 네, 
 La serveuse: Très bien. Je mets tout sur la même addition ? || 알겠습니다. 계산서는 하나로 해 드릴까요?
 Josiane: Non, séparez-les, s'il vous plaît. Chacune paie la sienne, on est des femmes indépendantes. || 아니요, 따로 해 주세요. 각자 내요, 우리는 독립적인 여성이니까요.
 La serveuse: Entendu. Je vous apporte tout ça dans quelques minutes. || 알겠습니다. 몇 분 안에 가져올게요.
-Élise: Josiane, je peux vous poser une question personnelle ? Vous avez l'air sereine ces jours-ci. || 조지안, 개인적인 질문 하나 드려도 될까요? 요즘 평온해 보이세요.
+Élise: Josiane, je peux te poser une question personnelle ? Tu as l'air sereine ces jours-ci. || 조지안, 개인적인 질문 하나 드려도 될까요? 요즘 평온해 보이세요.
 Josiane: Sereine, non. Lucide, peut-être. J'ai accepté qu'il y ait des choses que je ne contrôle pas. || 평온한 건 아니고, 어쩌면 냉철해진 거겠죠. 내가 통제할 수 없는 게 있다는 걸 받아들였어요.
-Élise: Vous n'avez pas peur pour votre poste ? || 자리가 걱정되지 않으세요?
+Élise: Tu n'as pas peur pour ton poste ? || 자리가 걱정되지 않으세요?
 Josiane: Si, bien sûr. Mais la peur dite à voix haute devient plus petite. C'est une leçon que m'a donnée cette médiation. || 걱정되죠, 물론. 하지만 소리 내어 말한 두려움은 작아져요. 이번 중재에서 배운 거예요.
-Élise: Alors je vous le dis aussi : j'ai peur de ne pas être à la hauteur, quand on me demandera de parler à l'antenne. || 그럼 저도 말씀드릴게요. 방송에서 말해 달라고 할 때 제 역량이 부족할까 봐 두려워요.
-Josiane: Merci de me le dire. Et vous savez quoi ? Quand vous avez parlé de la grève, vous n'aviez pas l'air d'avoir peur du tout. || 말해 줘서 고마워요. 그런데 알아요? 파업 이야기를 할 때 전혀 두려워 보이지 않았어요.
+Élise: Alors je te le dis aussi : j'ai peur de ne pas être à la hauteur, quand on me demandera de parler à l'antenne. || 그럼 저도 말씀드릴게요. 방송에서 말해 달라고 할 때 제 역량이 부족할까 봐 두려워요.
+Josiane: Merci de me le dire. Et tu sais quoi ? Quand tu as parlé de la grève, tu n'avais pas l'air d'avoir peur du tout. || 말해 줘서 고마워요. 그런데 알아요? 파업 이야기를 할 때 전혀 두려워 보이지 않았어요.
 Élise: J'avais peur, mais j'avais des arguments. Les arguments, ça donne une contenance. || 두려웠지만 논거가 있었어요. 논거가 있으면 태도가 서요.
 La serveuse: Voilà, le gâteau, le thé, l'eau sans glaçons. Bon appétit ! || 여기 케이크, 차, 얼음 없는 물이에요. 맛있게 드세요!
 
@@ -126,7 +125,7 @@ Le médiateur: Si je comprends bien, ce n'est pas le principe qui vous dérange,
 Le directeur délégué: Voilà. Si l'on écrivait « est responsable, dans le cadre de la procédure de vérification convenue », je pourrais signer. || 그렇습니다. "합의된 검증 절차의 틀 안에서 책임진다"라고 쓰면 서명할 수 있습니다.
 Gaspard: « Dans le cadre » ne doit pas devenir une porte dérobée pour réintroduire un contrôle. || "틀 안에서"가 통제를 다시 들이는 뒷문이 되어서는 안 됩니다.
 Le médiateur: Que diriez-vous d'ajouter : « sans qu'aucune instruction ne puisse être donnée sur le contenu des programmes » ? || "프로그램 내용에 대해 어떤 지시도 내릴 수 없다"를 덧붙이면 어떨까요?
-Nadia: Cela nous convient parfaitement, à condition que « instruction » soit défini comme toute demande écrite ou orale. || 우리는 딱 좋습니다, "지시"가 서면이든 구두든 모든 요청으로 정의된다면요.
+Nadia: Cela nous convient parfaitement, à condition que le mot « instruction » soit défini comme toute demande écrite ou orale. || 우리는 딱 좋습니다, "지시"가 서면이든 구두든 모든 요청으로 정의된다면요.
 Le directeur délégué: Écrite ou orale, d'accord. Mais précisons que les échanges d'information ne sont pas des instructions. || 서면이든 구두든 좋습니다. 하지만 정보 교환은 지시가 아니라고 명시합시다.
 Gaspard: Bien sûr : demander à la rédaction où en est un sujet n'est pas lui dicter de l'abandonner. || 물론이죠. 편집국에 주제 진행 상황을 묻는 것이 포기하라고 지시하는 건 아닙니다.
 Le médiateur: Je note la version suivante : responsabilité de la rédaction dans le cadre de la procédure convenue, sans instruction sur le contenu, avec échange d'information autorisé. || 다음 안을 적습니다. 합의된 절차 틀 안의 편집국 책임, 내용에 대한 지시 금지, 정보 교환 허용.
@@ -156,7 +155,7 @@ Gaspard: Je sais. Mais il y a des mots qui s'installent, et qu'on finit par pren
 Nadia: Tu veux dire que tu doutes de pouvoir rester ? || 남아 있을 수 있을지 의심한다는 거야?
 Gaspard: Je veux dire que je me pose une question que je n'avais jamais osé me poser à voix haute. || 한 번도 소리 내어 물어볼 엄두를 못 냈던 질문을 하고 있다는 뜻이야.
 Nadia: Tu n'es pas obligé de me la dire ce soir. Mais je serai là quand tu voudras. || 오늘 밤 말할 필요는 없어. 하지만 원할 때 곁에 있을게.
-Gaspard: Merci. Demain, les réponses, après-demain, les signatures. Et ensuite, nous verrons. || 고마워. 내일은 답변, 모레는 서명. 그다음에는 두고 봅시다.
+Gaspard: Merci. Demain, les réponses, après-demain, les signatures. Et ensuite, on verra. || 고마워. 내일은 답변, 모레는 서명. 그다음에는 두고 보자.
 Nadia: Entendu. Rentre te reposer. Même les chefs ont le droit de dormir. || 알겠어. 들어가서 쉬어. 편집장도 잘 권리가 있어.
 Gaspard: C'est un droit que je n'exerce pas beaucoup. Bonne nuit, Nadia. || 별로 행사하지 않는 권리지. 잘 자, 나디아.
 

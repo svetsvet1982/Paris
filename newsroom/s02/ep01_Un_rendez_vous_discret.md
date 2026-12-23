@@ -48,7 +48,7 @@
 
 **Gaspard** : Asseyez-vous... enfin, assieds-toi, Élise. Je n'arrive pas à m'y habituer.
 
-**Élise** : Moi non plus, mais je fais des progrès. Vous avez lu le message ?
+**Élise** : Moi non plus, mais je fais des progrès. Tu as lu le message ?
 
 **Gaspard** : Je l'ai lu deux fois, et ça ne me dit rien qui vaille. Un inconnu qui promet un scandale, c'est souvent du vent.
 
@@ -88,7 +88,7 @@
 
 **Élise** : Vous n'avez pas à le faire maintenant. Je voudrais seulement vous dire ce que je peux et ne peux pas vous promettre.
 
-**Castan** : Allez-y, je vous écoute.
+**Castan** : Allez-y, mais soyez brève. Un parking n'est pas l'endroit le plus sûr pour parler.
 
 **Élise** : Je protégerai votre identité, quoi qu'il arrive. En revanche, je ne peux pas garantir qu'on publiera votre histoire.
 
@@ -106,7 +106,7 @@
 
 **Castan** : Je serai au fond, avec un carnet vert sur la table. Venez seule, s'il vous plaît.
 
-### 장면 4. Changement à Château d'Eau — métro, jeudi 17 h 20
+### 장면 4. Changement à Strasbourg–Saint-Denis — métro ligne 9, jeudi 17 h 20
 
 *(Élise hésite devant un grand panneau, un peu perdue.)*
 
@@ -116,11 +116,11 @@
 
 **Élise** : D'accord. Et pour la correspondance, c'est loin ?
 
-**La passante** : Non, c'est direct, mais le couloir est long. Suivez les panneaux « 4, direction Mairie de Montrouge ».
+**La passante** : Non, c'est direct, mais le couloir est long. Suivez les panneaux « 4, direction Porte de Clignancourt ».
 
-**Élise** : Direction Montrouge, je note. C'est bien dans le sens opposé à la gare du Nord ?
+**Élise** : Direction Porte de Clignancourt, je note. C'est bien dans le sens opposé à Montparnasse ?
 
-**La passante** : Oui, pas celle-là. Vous prenez les escaliers sur la gauche, et vous descendez deux étages.
+**La passante** : Oui, pas celui de Montrouge. Vous prenez les escaliers sur la gauche, et vous descendez deux étages.
 
 **Élise** : Merci beaucoup. Et pour sortir près de la gare de l'Est, quelle sortie me conseillez-vous ?
 
@@ -232,7 +232,7 @@
 
 **Élise** : Vous avez essayé d'en parler en interne ?
 
-**Castan** : Une fois, à mon chef de service. Il m'a répondu que ce n'était « pas mon périmètre ».
+**Castan** : Une fois, à mon chef de service. Il m'a répondu : « Ce n'est pas votre périmètre. »
 
 **Élise** : Est-ce que vous avez des documents avec vous, ou vous préférez qu'on en reparle plus tard ?
 
@@ -329,7 +329,7 @@
 | 19 | Ça vous convient ? | B1 | [제안] 괜찮으시겠어요? | 장면 7 |
 | 20 | vous avertir au moins quarante-huit heures à l'avance | C1 | [조건] 최소 48시간 전에 미리 알리다 | 장면 7 |
 | 21 | mettre sa famille à l'abri | B2 | [조건] 가족을 안전하게 하다 | 장면 7 |
-| 22 | Ce n'est pas mon périmètre | B2 | [업무] 제 소관이 아닙니다 | 장면 8 |
+| 22 | Ce n'est pas votre périmètre | B2 | [업무] 당신 소관이 아닙니다 | 장면 8 |
 | 23 | C'est légitime | B2 | [공감] 정당한 요구입니다 | 장면 8 |
 | 24 | sans vous justifier | B2 | [신뢰] 이유를 대지 않고도 | 장면 8 |
 | 25 | Rien ne prouve que + indicatif/subjonctif | B2 | [검증] ~라는 증거는 없습니다 | 장면 9 |
@@ -374,7 +374,7 @@
 
 **Gaspard** : 앉으세요... 아니, 앉아, 엘리즈. 아직도 적응이 안 되네.
 
-**Élise** : 나도 그래요, 그래도 나아지고 있어요. 메시지 읽으셨어요?
+**Élise** : 저도 그래요, 그래도 나아지고 있어요. 메시지 읽으셨어요?
 
 **Gaspard** : 두 번 읽었는데 느낌이 좋지 않아. 스캔들을 약속하는 익명의 사람은 대개 허풍이지.
 
@@ -414,7 +414,7 @@
 
 **Élise** : 지금 하실 필요 없어요. 제가 약속할 수 있는 것과 없는 것만 먼저 말씀드리고 싶어요.
 
-**Castan** : 말씀하세요, 듣고 있습니다.
+**Castan** : 말씀하세요, 짧게요. 주차장은 이야기하기에 그리 안전한 곳이 아니에요.
 
 **Élise** : 무슨 일이 있어도 당신의 신원은 보호하겠습니다. 다만 당신의 이야기가 방송된다고 보장할 수는 없어요.
 
@@ -432,7 +432,7 @@
 
 **Castan** : 안쪽에서 초록색 수첩을 탁자에 놓고 있을게요. 부디 혼자 오세요.
 
-### 장면 4. Changement à Château d'Eau — métro, jeudi 17 h 20
+### 장면 4. Changement à Strasbourg–Saint-Denis — métro ligne 9, jeudi 17 h 20
 
 *(엘리즈가 큰 안내판 앞에서 갈피를 못 잡고 서 있다.)*
 
@@ -442,11 +442,11 @@
 
 **Élise** : 알겠습니다. 환승하는 데는 먼가요?
 
-**La passante** : 아니요, 바로지만 복도가 길어요. "4호선 몽루주 방면" 표지판을 따라가세요.
+**La passante** : 아니요, 바로지만 복도가 길어요. "4호선 포르트 드 클리냥쿠르 방면" 표지판을 따라가세요.
 
-**Élise** : 몽루주 방면, 적어 둘게요. 북역 쪽과는 반대 방향 맞죠?
+**Élise** : 포르트 드 클리냥쿠르 방면, 적어 둘게요. 몽파르나스 쪽과는 반대 방향 맞죠?
 
-**La passante** : 네, 그쪽 아니에요. 왼쪽 계단으로 두 층 내려가시면 돼요.
+**La passante** : 네, 몽루주 쪽은 아니에요. 왼쪽 계단으로 두 층 내려가시면 돼요.
 
 **Élise** : 정말 고맙습니다. 동역 근처로 나가려면 어느 출구가 좋을까요?
 
@@ -490,7 +490,7 @@
 
 **Castan** : 재촉하지 않으시네요? 예전에 만난 사람들은 전부를 당장 원했는데.
 
-**Élise** : 억지로 끌어낸 증언은 가치가 별로 없어요. 오히려 왜 편지를 쓰셨는지 말해 주세요.
+**Élise** : 억지로 끌어낸 증언은 가치가 별로 없어요. 오히려 왜 메시지를 보내셨는지 말해 주세요.
 
 **Castan** : 봐서는 안 될 수치를 봤는데, 그 뒤로 수돗물을 못 마시겠어요.
 
@@ -558,7 +558,7 @@
 
 **Élise** : 사내에서 말해 보려고 하셨나요?
 
-**Castan** : 한 번, 부서장님께요. "자네 소관이 아니다"라고 하더군요.
+**Castan** : 한 번, 부서장님께요. "그건 당신 소관이 아닙니다"라고 하더군요.
 
 **Élise** : 가지고 계신 문서가 있나요, 아니면 나중에 다시 얘기할까요?
 

@@ -30,7 +30,7 @@
 
 **Élise** : Je peux m'en charger ? J'ai déjà préparé une grille de temps de parole avec des cases pour chaque thème.
 
-**Gaspard** : Vous avez préparé une grille avant même que je vous le demande ?
+**Gaspard** : Tu as préparé une grille avant même que je te le demande ?
 
 **Élise** : Disons que j'ai vu venir le problème. À Nantes, on avait eu un débat qui avait tourné à la dispute.
 
@@ -74,7 +74,7 @@
 
 ### 장면 3. Chez la maire — mairie, bureau du conseiller, début d'après-midi
 
-**Le conseiller** : Madame Mercier est très occupée. Elle demande que le débat se tienne un lundi, à vingt heures trente, au plus tard.
+**Le conseiller** : Madame Mercier est très occupée. Elle demande que le débat se tienne un lundi, à vingt heures trente au plus tard.
 
 **Élise** : Bonjour, merci de me recevoir. Un lundi, pourquoi pas, à condition que le créneau convienne aussi à l'autre camp.
 
@@ -98,7 +98,7 @@
 
 **Élise** : Le débat restera vif, mais personne ne doit couvrir la voix de l'autre. Les auditeurs n'y comprendraient plus rien.
 
-**Le conseiller** : Admettons. Mais je veux voir les questions avant. Ce serait honnête que nous les connaissions à l'avance.
+**Le conseiller** : Admettons. Mais je veux voir les questions avant. Il serait honnête que nous les connaissions à l'avance.
 
 **Élise** : Je regrette, c'est non. Ni vous ni le camp adverse ne verrez les questions. Seuls les thèmes seront communiqués.
 
@@ -148,11 +148,11 @@
 
 **Nadia** : Parfait. Reste la question de la durée. Un temps égal, c'est trente minutes par thème ?
 
-**Élise** : Quatre thèmes, vingt-cinq minutes chacun, plus dix minutes pour l'ouverture et la clôture. Ça fait deux heures.
+**Élise** : Quatre thèmes, vingt-cinq minutes chacun : cent minutes. Il reste vingt minutes pour le reste de l'émission. Ça fait deux heures.
 
 **Nadia** : Et les réponses des candidats aux auditeurs ? Josiane voulait réserver un quart d'heure pour les appels.
 
-**Élise** : Je l'ai prévu, mais je ne l'ai pas encore annoncé aux équipes. Si je le fais trop tôt, ils voudront aussi filtrer les appels.
+**Élise** : Je l'ai prévu : cinq minutes pour l'ouverture et la clôture, quinze pour les appels. Mais je ne l'ai pas encore annoncé aux équipes. Si je le fais trop tôt, ils voudront filtrer les appels.
 
 **Nadia** : Bien vu. Gardons cela pour la dernière réunion. Il vaut mieux négocier les règles une par une.
 
@@ -206,7 +206,7 @@
 
 **Élise** : J'ai tendance à lire trop vite quand je suis stressée.
 
-**Marc-Antoine** : Respire entre deux règles. Un silence de une seconde, c'est un point final que l'auditeur entend.
+**Marc-Antoine** : Respire entre deux règles. Un silence d'une seconde, c'est un point final que l'auditeur entend.
 
 **Élise** : Je peux recommencer ? Cette fois, avec un silence après chaque point.
 
@@ -232,13 +232,13 @@
 
 **Élise** : Je supprime « un compteur affiche les secondes » ?
 
-**Josiane** : Non, au contraire, garde-le. Supprime plutôt la phrase d'ouverture sur la ville. L'auditeur la connaît déjà.
+**Josiane** : Non, au contraire, garde-le. Supprime plutôt « Ce soir ». L'auditeur sait bien qu'on est en direct.
 
 **Élise** : D'accord, on reprend. Bonsoir. Deux candidats, quatre thèmes, un temps égal. D'abord, ils ont le même temps. Ensuite, un compteur affiche les secondes. Enfin, on ne coupe pas la parole plus de dix secondes.
 
 **Tom** : Vingt-huit secondes pile. C'est bon, tu as de la marge.
 
-**Josiane** : Et ton ton était plus naturel. Garde cette énergie jeudi.
+**Josiane** : Et ton ton était plus naturel. Garde cette énergie le soir du débat.
 
 **Élise** : Merci, tous les deux. Je n'aurais jamais cru qu'une règle pouvait se travailler comme une chanson.
 
@@ -260,13 +260,13 @@
 
 **Gaspard** : Parfait. Mettez-le dans la charte. Il nous manque encore un point : les invités surprise.
 
-**Élise** : Vous pensez à d'éventuels partisans qui viendraient se joindre au débat ?
+**Élise** : Tu penses à d'éventuels partisans qui viendraient se joindre au débat ?
 
 **Gaspard** : Ou à un troisième candidat qui exigerait sa place au dernier moment. Nous devrons trancher d'ici mardi.
 
 **Nadia** : Je préparerai une note sur les critères d'invitation. Il faudra être transparents, quoi qu'il arrive.
 
-**Gaspard** : Bien. En attendant, Élise, convoquez les deux équipes pour la signature jeudi.
+**Gaspard** : Bien. En attendant, Élise, convoque les deux équipes pour la signature jeudi.
 
 **Élise** : Je les invite pour quinze heures, ici, dans la salle de réunion, avec les trois exemplaires de la charte.
 
@@ -294,7 +294,7 @@
 
 **La directrice** : Voilà, c'est fait. J'espère seulement que les règles tiendront le soir du débat.
 
-**Gaspard** : Elles tiendront, parce que je tiens à ce que nous les appliquions sans exception. À lundi, messieurs-dames.
+**Gaspard** : Elles tiendront, parce que je tiens à ce que nous les appliquions sans exception. À bientôt, messieurs-dames.
 
 **Élise** : Pardon, une dernière chose : le tirage au sort aura lieu avant l'émission, à dix-neuf heures quarante-cinq.
 
@@ -349,7 +349,7 @@
 
 **Élise** : 제가 맡아도 될까요? 주제별 칸이 있는 발언 시간표를 이미 만들어 뒀어요.
 
-**Gaspard** : 제가 부탁하기도 전에 표를 만들어 두셨다고요?
+**Gaspard** : 내가 부탁하기도 전에 표를 만들어 뒀다고?
 
 **Élise** : 문제가 오리라고 짐작했거든요. 낭트에서 토론이 말싸움으로 번진 적이 있었어요.
 
@@ -393,7 +393,7 @@
 
 ### 장면 3. Chez la maire — mairie, bureau du conseiller, début d'après-midi
 
-**Le conseiller** : 메르시에 시장님은 매우 바쁘십니다. 토론은 월요일 저녁 8시 30분 이전에 열리기를 요청하세요.
+**Le conseiller** : 메르시에 시장님은 매우 바쁘십니다. 토론을 월요일, 늦어도 저녁 8시 30분에는 열어 달라고 요청하십니다.
 
 **Élise** : 안녕하세요, 맞아 주셔서 감사합니다. 월요일은 괜찮은데, 상대 캠프도 그 시간이 괜찮다는 조건에서요.
 
@@ -467,11 +467,11 @@
 
 **Nadia** : 훌륭해. 이제 시간 문제가 남았네. 똑같은 시간이면 주제당 30분이야?
 
-**Élise** : 주제 넷, 각 25분, 거기에 개막과 마무리 10분을 더해서 딱 두 시간이야.
+**Élise** : 주제 넷, 각 25분이면 100분이야. 방송의 나머지에 20분이 남아서, 합쳐서 딱 두 시간이야.
 
 **Nadia** : 청취자 전화에 후보들이 답하는 시간은? 조지안이 전화 연결에 15분을 따로 두고 싶어 했어.
 
-**Élise** : 계획은 해 뒀는데 아직 캠프에는 안 알렸어. 너무 일찍 말하면 전화를 걸러 내겠다고 나올 거야.
+**Élise** : 계획해 뒀어. 개막과 마무리에 5분, 전화에 15분. 하지만 아직 캠프에는 안 알렸어. 너무 일찍 말하면 전화를 걸러 내겠다고 나올 거야.
 
 **Nadia** : 날카롭네. 마지막 회의 때까지 아껴 두자. 규칙은 하나씩 협상하는 게 나아.
 
@@ -551,7 +551,7 @@
 
 **Élise** : “타이머가 초를 보여 줍니다”를 뺄까?
 
-**Josiane** : 아니, 오히려 그건 남겨요. 도시 얘기하는 첫 문장을 빼요. 청취자는 이미 아니까요.
+**Josiane** : 아니, 오히려 그건 남겨요. 차라리 “오늘 밤”을 빼요. 생방송이라는 건 청취자도 아니까요.
 
 **Élise** : 알겠어요, 다시 할게요. 안녕하세요. 후보 둘, 주제 넷, 같은 시간입니다. 우선 두 사람 시간은 똑같습니다. 그다음 타이머가 초를 보여 줍니다. 마지막으로 10초 넘게 말을 끊지 않습니다.
 
@@ -579,13 +579,13 @@
 
 **Gaspard** : 좋아요. 헌장에 넣으세요. 아직 하나 빠졌어요, 깜짝 손님들.
 
-**Élise** : 토론에 끼어들려는 지지자들을 말씀하시는 건가요?
+**Élise** : 토론에 끼어들려는 지지자들 말씀이세요?
 
 **Gaspard** : 아니면 마지막 순간에 자리를 요구하는 세 번째 후보요. 화요일까지는 결정해야 합니다.
 
 **Nadia** : 초대 기준에 관한 메모를 준비할게요. 무슨 일이 있어도 투명해야 합니다.
 
-**Gaspard** : 좋아요. 그동안 엘리즈, 목요일 서명을 위해 두 캠프를 소집하세요.
+**Gaspard** : 좋아. 그동안 엘리즈, 목요일 서명을 위해 두 캠프를 소집해 줘.
 
 **Élise** : 오후 3시에 여기 회의실로 초대하겠습니다. 헌장 세 부를 준비해서요.
 
@@ -613,7 +613,7 @@
 
 **La directrice** : 됐습니다. 토론 날 밤에도 규칙이 지켜지기를 바랄 뿐입니다.
 
-**Gaspard** : 지켜질 겁니다, 제가 예외 없이 적용하도록 할 테니까요. 월요일에 뵙겠습니다.
+**Gaspard** : 지켜질 겁니다, 제가 예외 없이 적용하도록 할 테니까요. 곧 또 뵙겠습니다.
 
 **Élise** : 죄송합니다, 마지막으로 하나만요. 추첨은 방송 전 19시 45분에 있습니다.
 

@@ -38,7 +38,7 @@
 
 **Élise** : Faut-il préparer un dossier sur sa liste ? Son programme, ses élus, ses prises de parole ?
 
-**Gaspard** : Oui, et listez ses affirmations vérifiables : chiffres, promesses, citations. On ne décide pas dans le brouillard.
+**Gaspard** : Oui, et liste ses affirmations vérifiables : chiffres, promesses, citations. On ne décide pas dans le brouillard.
 
 **Élise** : Je le fais d'ici midi, avec les sources en regard de chaque affirmation.
 
@@ -110,7 +110,7 @@
 
 **Nadia** : Et ajouter : n'avoir jamais été condamné pour incitation à la haine. C'est un critère objectif aussi.
 
-**Gaspard** : Bonne idée. Élise, vérifiez ce point. S'il n'y a pas de condamnation, il passe les critères, et nous le recevrons.
+**Gaspard** : Bonne idée. Élise, vérifie ce point. S'il n'y a pas de condamnation, il passe les critères, et nous le recevrons.
 
 **Nadia** : Je maintiens mes réserves, mais j'accepte de jouer le jeu si la vérification est systématique.
 
@@ -226,7 +226,7 @@
 
 **Élise** : Moi, je prépare une fiche avec ses phrases les plus ambiguës et une question pour chacune.
 
-**Gaspard** : Parfait. Faites-la relire par Nadia avant jeudi.
+**Gaspard** : Parfait. Fais-la relire par Nadia avant jeudi.
 
 ### 장면 8. Les deux autres camps — 전화, 저녁
 
@@ -236,7 +236,7 @@
 
 **Le conseiller** : Une condition : que le temps de parole de la maire ne soit pas réduit à cause d'un troisième candidat.
 
-**Élise** : Le temps total reste de deux heures. Chacun disposera de trente-deux minutes, au lieu de quarante-cinq.
+**Élise** : Le temps total reste de deux heures. Chacun disposera de trente minutes, au lieu de quarante-cinq.
 
 **Le conseiller** : Alors ce n'est pas la même chose. Je dois en discuter avec la maire. Je vous rappelle.
 
@@ -359,7 +359,7 @@
 
 **Élise** : 그의 명단에 대한 자료를 준비해야 할까요? 공약, 선출직, 공개 발언 같은 것이요.
 
-**Gaspard** : 네, 확인 가능한 주장들을 정리하세요. 수치, 공약, 인용 말이에요. 안개 속에서 결정하지 않습니다.
+**Gaspard** : 응, 확인 가능한 주장들을 정리해 줘. 수치, 공약, 인용 말이야. 안개 속에서 결정하지 않습니다.
 
 **Élise** : 정오까지 하겠습니다. 주장마다 출처를 나란히 달게요.
 
@@ -431,7 +431,7 @@
 
 **Nadia** : 거기에 하나 더요. 혐오 선동으로 유죄 판결을 받은 적이 없을 것. 이것도 객관적 기준이에요.
 
-**Gaspard** : 좋은 생각이에요. 엘리즈, 그 점을 확인하세요. 유죄 판결이 없으면 기준을 통과하고 우리는 그를 맞이할 겁니다.
+**Gaspard** : 좋은 생각이에요. 엘리즈, 그 점을 확인해 줘. 유죄 판결이 없으면 기준을 통과하고 우리는 그를 맞이할 겁니다.
 
 **Nadia** : 우려는 그대로지만, 검증이 체계적이라면 받아들이겠습니다.
 
@@ -453,7 +453,7 @@
 
 **Clémence** : 중요한 건 방송에서 무슨 일이 일어날지도 말하는 거야. 수치를 검증하고 뭉뚱그린 일반화는 끊을 거라고.
 
-**Élise** : “아말감”이라는 말이 마음에 들어요. 사실과 일반화를 구분한다는 걸 보여 주니까요.
+**Élise** : “뭉뚱그리기”라는 말이 마음에 들어요. 사실과 일반화를 구분한다는 걸 보여 주니까요.
 
 **Clémence** : 목소리는 차분하게 유지해. 분노는 그를 피해자로 만들고, 침착한 단호함은 그를 자기 문장들과 홀로 남겨 두지.
 
@@ -465,7 +465,7 @@
 
 **La voisine** : 안녕하세요, 바렌 씨. 밤늦게 음악을 듣는 게 혹시 당신인지 여쭤보려고 했어요.
 
-**Élise** : 안녕하세요, 루 부인. 저라면 죄송해요, 연습하느라 가끔 인터뷰를 소리 내어 보거든요.
+**Élise** : 안녕하세요, 루 부인. 저 때문이라면 죄송해요, 연습하느라 가끔 인터뷰를 소리 내어 보거든요.
 
 **La voisine** : 아, 그거였군요! 이 늦은 시간에 무슨 방송인가 했어요. 거슬리지는 않는데 벽이 얇아서요.
 
@@ -547,7 +547,7 @@
 
 **Élise** : 저는 그의 가장 모호한 문장들을 모아 문장마다 질문을 붙인 자료를 준비할게요.
 
-**Gaspard** : 좋아요. 목요일 전에 나디아에게 검토받으세요.
+**Gaspard** : 좋아. 목요일 전에 나디아에게 검토받아.
 
 ### 장면 8. Les deux autres camps — 전화, 저녁
 
@@ -557,7 +557,7 @@
 
 **Le conseiller** : 조건이 하나 있습니다. 세 번째 후보 때문에 시장님의 발언 시간이 줄어들면 안 됩니다.
 
-**Élise** : 전체 시간은 두 시간 그대로입니다. 각자 45분이 아니라 32분을 갖게 됩니다.
+**Élise** : 전체 시간은 두 시간 그대로입니다. 각자 45분이 아니라 30분을 갖게 됩니다.
 
 **Le conseiller** : 그럼 같은 게 아니군요. 시장님과 의논해야겠습니다. 다시 전화드리죠.
 

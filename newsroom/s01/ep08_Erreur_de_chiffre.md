@@ -2,7 +2,7 @@
 
 | 항목 | 내용 |
 |---|---|
-| 무대 | 파리 — 엘리즈의 원룸(전화), 카페, Radio Lanterne 편집국·스튜디오 |
+| 무대 | 파리 — 엘리즈의 집(전화), 카페, Radio Lanterne 편집국·스튜디오 |
 | 말하기 기술 | 사과와 정정 표현 (Je me suis trompée / Je rectifie / Toutes mes excuses) |
 | 일상 장면 | 집주인에게 수도 고장 신고, 카페 계산대 대화 |
 | 난이도 | B1→B2 (일상 50% / 업무 40% / 고급 10%) |
@@ -14,7 +14,7 @@
 
 ## 1. 원어 대사
 
-### 장면 1. Une fuite sous l'évier — 엘리즈의 원룸, 아침 7시, 전화
+### 장면 1. Une fuite sous l'évier — 엘리즈의 집, 아침 7시, 전화
 
 **Élise** : Allô, monsieur Bertin ? C'est Élise Varenne, votre locataire du quatrième étage.
 
@@ -118,7 +118,7 @@
 
 **Josiane** : Mille quatre cents naissances par an. Pourquoi, il y a un problème ?
 
-**Nadia** : Oui. C'est cent quarante dans son dossier, pas mille quatre cents. Elle a décalé la virgule.
+**Nadia** : Oui. C'est cent quarante dans son dossier, pas mille quatre cents. Elle a rajouté un zéro.
 
 **Josiane** : Tu es sûre ? Parce que Marc-Antoine l'a répété deux fois à l'antenne.
 
@@ -130,7 +130,7 @@
 
 **Josiane** : D'accord, mais ne tardons pas. Chaque minute, des auditeurs retiennent ce chiffre.
 
-**Nadia** : Je sais. Je vais le voir maintenant, dis à Élise de nous rejoindre dans son bureau.
+**Nadia** : Je sais. Je vais le voir maintenant, dis à Élise de nous rejoindre dans le bureau de Gaspard.
 
 **Josiane** : Je m'en occupe. Courage, ça arrive à tout le monde.
 
@@ -210,7 +210,7 @@
 
 **Élise** : Pas pour les familles concernées. Cent quarante naissances, ce sont cent quarante familles à déplacer.
 
-**Marc-Antoine** : Merci pour cette précision. Je m'excuse moi aussi d'avoir répété le chiffre, j'aurais dû tiquer.
+**Marc-Antoine** : Merci pour cette précision. Je vous présente moi aussi mes excuses d'avoir répété le chiffre, j'aurais dû tiquer.
 
 **Élise** : Vous n'y êtes pour rien, c'est moi qui ai fourni le chiffre. Merci de m'avoir laissé corriger.
 
@@ -218,9 +218,9 @@
 
 ### 장면 9. La méthode anti-erreur — 편집국, 12시 40분
 
-**Nadia** : Viens t'asseoir, je te montre ma méthode pour ne plus décaler de virgule.
+**Nadia** : Viens t'asseoir, je te montre ma méthode pour ne plus rajouter de zéro par erreur.
 
-**Élise** : Je prends mon carnet. Je vous… je t'écoute.
+**Élise** : Je prends mon carnet. Je t'écoute, je note tout.
 
 **Nadia** : Première règle : chaque chiffre est écrit en toutes lettres dans ton texte, pas en chiffres.
 
@@ -262,7 +262,7 @@
 
 **Nadia** : Ne lui donne pas d'idées, Tom. Élise, va manger, tu as l'air épuisée.
 
-**Élise** : Merci à tous les deux. Je vous promets de ne plus décaler de virgule.
+**Élise** : Merci à tous les deux. Je vous promets de ne plus rajouter de zéro par erreur.
 
 ### 장면 11. Le plombier passe ce soir — 지하철 승강장, 저녁 6시 10분, 전화
 
@@ -284,7 +284,7 @@
 
 **Le propriétaire** : Pas du tout, vous avez bien fait. À bientôt, mademoiselle.
 
-### 장면 12. Le plombier — 엘리즈의 원룸, 저녁 7시 20분
+### 장면 12. Le plombier — 엘리즈의 집, 저녁 7시 20분
 
 **Le plombier** : Bonsoir, mademoiselle. Je suis le plombier de monsieur Bertin, je peux entrer ?
 
@@ -322,7 +322,7 @@
 | 4 | Je suis désolée, vraiment désolée | A2 | [사과] 죄송해요, 정말 죄송합니다 | 장면 6 |
 | 5 | mettre au point / une mise au point | B2 | [정정] 바로잡는 설명, 해명 | 장면 8 |
 | 6 | et non | B1 | [정정] ~가 아니라 | 장면 8 |
-| 7 | décaler la virgule | B2 | [정정] 소수점/자리를 잘못 옮기다 | 장면 5 |
+| 7 | rajouter un zéro par erreur | B2 | [정정] 실수로 영(0)을 하나 더 붙이다 | 장면 5 |
 | 8 | vite, précis, sobre | B2 | [정정] 빠르게·정확하게·담백하게 (정정 원칙) | 장면 6 |
 | 9 | il ne fallait pas retenir… mais | B2 | [정정] ~이 아니라 …을 기억해야 합니다 | 장면 7 |
 | 10 | selon l'agence régionale de santé | B2 | [정정] 지역 보건청에 따르면 (출처 표기) | 장면 8 |
@@ -337,7 +337,7 @@
 
 ## 3. 한글 번역
 
-### 장면 1. Une fuite sous l'évier — 엘리즈의 원룸, 아침 7시, 전화
+### 장면 1. Une fuite sous l'évier — 엘리즈의 집, 아침 7시, 전화
 
 **Élise** : 여보세요, 베르탱 씨? 사 층 세입자 엘리즈 바렌입니다.
 
@@ -421,7 +421,7 @@
 
 **Élise** : 네, 이용이 아주 많은 병동이고, 폐쇄 소식에 많은 가족이 걱정하고 있습니다.
 
-**Marc-Antoine** : 병동이 닫으면 매년 이 천사백 가정은 어디로 갑니까?
+**Marc-Antoine** : 병동이 문을 닫으면 매년 그 천사백 가정은 어디로 갑니까?
 
 **Élise** : 약 삼십 킬로미터 떨어진 가장 가까운 병원으로 가야 할 겁니다.
 
@@ -441,7 +441,7 @@
 
 **Josiane** : 연간 천사백 건. 왜, 문제 있어?
 
-**Nadia** : 응. 자료엔 백사십이지 천사백이 아니야. 자리를 한 자리 잘못 옮겼어.
+**Nadia** : 응. 자료엔 백사십이지 천사백이 아니야. 영을 하나 더 붙였어.
 
 **Josiane** : 확실해? 마르크앙투안이 방송에서 두 번이나 따라 말했는데.
 
@@ -453,7 +453,7 @@
 
 **Josiane** : 알겠어, 하지만 지체하지 말자. 일 분 일 분 청취자들이 그 수치를 기억하고 있어.
 
-**Nadia** : 알아. 지금 가서 말할게, 엘리즈에게 그의 사무실로 오라고 전해 줘.
+**Nadia** : 알아. 지금 가서 말할게, 엘리즈에게 가스파르 사무실로 오라고 전해 줘.
 
 **Josiane** : 내가 할게. 힘내, 누구에게나 있는 일이야.
 
@@ -541,9 +541,9 @@
 
 ### 장면 9. La méthode anti-erreur — 편집국, 12시 40분
 
-**Nadia** : 이리 앉아, 자리를 틀리지 않는 내 방법을 보여 줄게.
+**Nadia** : 이리 앉아, 영을 잘못 붙이지 않는 내 방법을 보여 줄게.
 
-**Élise** : 수첩 꺼낼게요. 말씀… 아니, 들을게요.
+**Élise** : 수첩 꺼낼게요. 들을게요, 다 적을게요.
 
 **Nadia** : 첫 번째 규칙: 모든 수치는 원고에 숫자 대신 글자로 풀어서 써.
 
@@ -585,7 +585,7 @@
 
 **Nadia** : 톰, 엘리즈한테 이상한 거 가르치지 마. 엘리즈, 가서 밥 먹어, 지쳐 보여.
 
-**Élise** : 두 분 다 감사해요. 다시는 자리를 틀리지 않겠다고 약속할게요.
+**Élise** : 두 분 다 감사해요. 다시는 영을 잘못 붙이지 않겠다고 약속할게요.
 
 ### 장면 11. Le plombier passe ce soir — 지하철 승강장, 저녁 6시 10분, 전화
 
@@ -607,7 +607,7 @@
 
 **Le propriétaire** : 전혀요, 잘하셨어요. 곧 또 봐요, 아가씨.
 
-### 장면 12. Le plombier — 엘리즈의 원룸, 저녁 7시 20분
+### 장면 12. Le plombier — 엘리즈의 집, 저녁 7시 20분
 
 **Le plombier** : 안녕하세요, 아가씨. 베르탱 씨 배관공인데요, 들어가도 될까요?
 

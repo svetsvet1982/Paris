@@ -20,7 +20,7 @@
 
 **Élise** : Au cabinet d'avocats, dans le huitième, rue Vignon. Vous connaissez ?
 
-**Le chauffeur** : Bien sûr. Vous préférez le chemin court, avec des embouteillages, ou le long, plus fluide ?
+**Le chauffeur** : Bien sûr. Vous préférez le chemin court ou le long ? Le court est plein d'embouteillages.
 
 **Élise** : Le plus fluide, s'il vous plaît. Je dois arriver avant neuf heures.
 
@@ -36,7 +36,7 @@
 
 **Élise** : Non merci, pas aujourd'hui. Mettez plutôt de la musique douce, si vous en avez.
 
-**Le chauffeur** : Voilà, du piano. Nous arrivons dans dix minutes, on est bien.
+**Le chauffeur** : Voilà, du piano. Nous arrivons dans dix minutes, nous sommes dans les temps.
 
 **Élise** : Parfait. Pourrais-je avoir un reçu à l'arrivée ? Ce sera remboursé.
 
@@ -60,7 +60,7 @@
 
 **Cazals** : Alors vous direz : « Je ne peux pas répondre par oui ou non, permettez-moi de préciser. »
 
-**Élise** : Et le président me laissera préciser ?
+**Élise** : Et la présidente me laissera préciser ?
 
 **Cazals** : Presque toujours, si vous le demandez poliment. Le ton compte autant que les mots.
 
@@ -76,7 +76,7 @@
 
 **Élise** : Six ans, dont quatre dans la presse régionale, à Nantes.
 
-**La collaboratrice** : Et à Radio Lanterne, depuis quelques mois seulement ? Vous étiez novice, donc.
+**La collaboratrice** : Et à Radio Lanterne, depuis peu seulement ? Vous étiez novice, donc.
 
 **Élise** : Novice en radio, pas en enquête. Je tiens à le préciser.
 
@@ -92,7 +92,7 @@
 
 **Élise** : Non, cela signifie que chacun l'est, et que je l'assume pleinement.
 
-**Cazals** : Très bien. Vous avez retourné le piège en conviction. Continuons.
+**Cazals** : Très bien. Vous avez retourné le piège à votre avantage. Continuons.
 
 **La collaboratrice** : Passons aux faits. Le taux dont vous parlez, vous l'avez mesuré vous-même ?
 
@@ -118,7 +118,7 @@
 
 **La collaboratrice** : Vous détestez Eaux du Delta, n'est-ce pas ? Vous le disiez à vos collègues.
 
-**Élise** : Je ne m'en souviens pas. Je n'ai pas de mémoire d'une telle phrase.
+**Élise** : Je ne m'en souviens pas. Et même dite un soir de fatigue, une telle phrase ne changerait rien à mes vérifications.
 
 **La collaboratrice** : Pourtant, un témoin dit le contraire. Voulez-vous que je le cite ?
 
@@ -216,35 +216,35 @@
 
 ### 장면 8. Les nerfs — bureau de Gaspard, 22 h
 
-**Gaspard** : Vous êtes encore là, Élise. Il est tard. Que faites-vous ?
+**Gaspard** : Tu es encore là, Élise. Il est tard. Que fais-tu ?
 
 **Élise** : Je relis mes réponses de ce matin. J'en ai trouvé quatre qui étaient trop longues.
 
-**Gaspard** : Rassurez-vous, la longueur est le défaut de tous les honnêtes gens.
+**Gaspard** : Rassure-toi, la longueur est le défaut de tous les honnêtes gens.
 
-**Élise** : Vous aussi, vous avez déjà été interrogé par un tribunal ?
+**Élise** : Toi aussi, tu as déjà été interrogé par un tribunal ?
 
 **Gaspard** : Une fois, il y a vingt ans, dans une affaire de source. J'avais les mains moites.
 
-**Élise** : Et comment avez-vous tenu ?
+**Élise** : Et comment as-tu tenu ?
 
 **Gaspard** : Je me suis dit que la question ne portait pas sur moi, mais sur le métier.
 
 **Élise** : Cela change la perspective. On se sent moins seule.
 
-**Gaspard** : Parce que vous ne l'êtes pas. Toute la maison sera derrière vous, dans la salle.
+**Gaspard** : Parce que tu ne l'es pas. Toute la maison sera derrière toi, dans la salle.
 
 **Élise** : Même Marc-Antoine, qui a juré qu'il ne s'excuserait pas ?
 
-**Gaspard** : Surtout lui. Il a déjà acheté un costume neuf, croyez-moi.
+**Gaspard** : Surtout lui. Il a déjà acheté un costume neuf, crois-moi.
 
 **Élise** : Alors je n'ai plus aucune excuse pour échouer.
 
-**Gaspard** : Aucune, en effet. Dormez, et n'oubliez pas de manger demain matin.
+**Gaspard** : Aucune, en effet. Dors, et n'oublie pas de manger demain matin.
 
-**Élise** : Vous parlez comme ma mère, Gaspard. Bonne nuit quand même.
+**Élise** : Tu parles comme ma mère, Gaspard. Bonne nuit quand même.
 
-### 장면 9. Castan à la barre fictive — cabinet, jeudi 11 h
+### 장면 9. Castan à la barre fictive — cabinet, le lendemain, 11 h
 
 **Cazals** : Monsieur Castan, ici, c'est un exercice. Personne ne vous jugera, nous répétons.
 
@@ -260,7 +260,7 @@
 
 **Cazals** : Excellent. Remarquez, Élise, il a repris le mot « trahi » pour mieux le renverser.
 
-**Castan** : Je l'ai appris en vous regardant ce matin, mademoiselle. Merci.
+**Castan** : Je l'ai appris hier, en vous écoutant raconter votre matinée, mademoiselle. Merci.
 
 **Élise** : Vous avez fait mieux que moi, Rémi. Votre phrase sonnait comme une évidence.
 
@@ -334,7 +334,7 @@
 
 **Élise** : 팔구의 변호사 사무실로요, 비뇽 거리요. 아세요?
 
-**Le chauffeur** : 그럼요. 막히는 지름길로 갈까요, 아니면 한적하게 돌아서 갈까요?
+**Le chauffeur** : 그럼요. 지름길로 갈까요, 돌아서 갈까요? 지름길은 많이 막혀요.
 
 **Élise** : 한적한 쪽으로 부탁해요. 아홉 시 전에 도착해야 해요.
 
@@ -350,7 +350,7 @@
 
 **Élise** : 아니요, 오늘은 괜찮아요. 있으면 잔잔한 음악이 좋겠어요.
 
-**Le chauffeur** : 자, 피아노곡이에요. 십 분 뒤 도착이고 상황 좋아요.
+**Le chauffeur** : 자, 피아노곡이에요. 십 분 뒤 도착이고 시간 여유 있어요.
 
 **Élise** : 좋아요. 도착하면 영수증 받을 수 있을까요? 환급될 거예요.
 
@@ -390,7 +390,7 @@
 
 **Élise** : 육 년이고, 그중 사 년은 낭트의 지방지에서 했습니다.
 
-**La collaboratrice** : 그리고 라디오 랑테른은 몇 달밖에 안 됐고요? 그럼 초보였던 거네요.
+**La collaboratrice** : 그리고 라디오 랑테른은 얼마 안 됐고요? 그럼 초보였던 거네요.
 
 **Élise** : 라디오에선 초보였지만 취재에선 아닙니다. 그 점을 분명히 하고 싶습니다.
 
@@ -406,7 +406,7 @@
 
 **Élise** : 아니요, 각자 책임이 있다는 뜻이고 저는 그것을 전적으로 지겠습니다.
 
-**Cazals** : 아주 좋습니다. 함정을 신념으로 뒤집으셨네요. 계속합시다.
+**Cazals** : 아주 좋습니다. 함정을 유리하게 뒤집으셨네요. 계속합시다.
 
 **La collaboratrice** : 사실로 넘어가죠. 말씀하신 수치를 직접 측정했나요?
 
@@ -432,7 +432,7 @@
 
 **La collaboratrice** : 오 뒤 델타를 싫어하죠? 동료들에게 그렇게 말했잖아요.
 
-**Élise** : 기억나지 않습니다. 그런 문장을 말한 기억이 없습니다.
+**Élise** : 기억나지 않습니다. 피곤한 저녁에 했더라도 그런 말이 제 검증을 바꾸지는 않습니다.
 
 **La collaboratrice** : 하지만 한 증인은 반대로 말합니다. 인용해 드릴까요?
 
@@ -480,7 +480,7 @@
 
 **La caissière** : 종이봉투요, 아니면 재사용 장바구니요? 장바구니는 일 유로예요.
 
-**Élise** : 이번엔 장바구니로요. 샐러드가 시궁창에 빠지는 건 싫어서요.
+**Élise** : 이번엔 장바구니로요. 샐러드가 도랑에 빠지는 건 싫어서요.
 
 **La caissière** : 이십삼 유로 사십입니다. 어떻게 결제하세요?
 
@@ -530,35 +530,35 @@
 
 ### 장면 8. Les nerfs — bureau de Gaspard, 22 h
 
-**Gaspard** : 아직도 있었군요, 엘리즈. 늦었어요. 뭘 하고 있습니까?
+**Gaspard** : 아직도 있었네, 엘리즈. 늦었어. 뭘 하고 있어?
 
 **Élise** : 오늘 아침 답변을 다시 읽고 있어요. 너무 긴 게 네 개 있었어요.
 
-**Gaspard** : 안심하세요, 길이는 모든 정직한 사람들의 결점이에요.
+**Gaspard** : 안심해, 길이는 모든 정직한 사람들의 결점이야.
 
-**Élise** : 가스파르도 법정에서 신문받은 적 있으세요?
+**Élise** : 가스파르도 법정에서 신문받은 적 있어요?
 
-**Gaspard** : 이십 년 전에 한 번, 취재원 관련 사건에서요. 손바닥이 땀으로 젖었어요.
+**Gaspard** : 이십 년 전에 한 번, 취재원 관련 사건에서. 손바닥이 땀으로 젖었지.
 
 **Élise** : 그래서 어떻게 버텼어요?
 
-**Gaspard** : 질문이 제가 아니라 이 직업에 관한 것이라고 되뇌었어요.
+**Gaspard** : 질문이 나 개인이 아니라 이 직업에 관한 것이라고 되뇌었어.
 
 **Élise** : 시각이 달라지네요. 덜 외롭게 느껴지고요.
 
-**Gaspard** : 외롭지 않으니까요. 온 방송국이 방청석에서 당신 뒤에 있을 겁니다.
+**Gaspard** : 외롭지 않으니까. 온 방송국이 방청석에서 네 뒤에 있을 거야.
 
 **Élise** : 사과하지 않겠다고 맹세한 마르크앙투안도요?
 
-**Gaspard** : 특히 그가요. 이미 새 정장을 샀다니까요, 믿어요.
+**Gaspard** : 특히 그가. 이미 새 정장을 샀다니까, 믿어.
 
 **Élise** : 그럼 저는 실패할 핑계가 하나도 없네요.
 
-**Gaspard** : 그렇죠, 하나도 없어요. 자고, 내일 아침 먹는 것도 잊지 마세요.
+**Gaspard** : 그렇지, 하나도 없어. 자고, 내일 아침 먹는 것도 잊지 마.
 
 **Élise** : 우리 엄마 같으세요, 가스파르. 그래도 안녕히 주무세요.
 
-### 장면 9. Castan à la barre fictive — cabinet, jeudi 11 h
+### 장면 9. Castan à la barre fictive — cabinet, le lendemain, 11 h
 
 **Cazals** : 카스탕 씨, 여기는 연습입니다. 아무도 당신을 심판하지 않아요, 연습할 뿐입니다.
 
@@ -574,7 +574,7 @@
 
 **Cazals** : 훌륭해요. 엘리즈, 보세요, '배신'이라는 단어를 받아서 뒤집었어요.
 
-**Castan** : 오늘 아침 당신을 보면서 배웠어요, 아가씨. 고맙습니다.
+**Castan** : 어제 당신이 그날 아침 이야기를 들려주는 걸 듣고 배웠어요, 아가씨. 고맙습니다.
 
 **Élise** : 저보다 잘하셨어요, 레미. 당신의 문장은 당연한 사실처럼 들렸어요.
 

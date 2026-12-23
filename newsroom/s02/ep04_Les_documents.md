@@ -58,7 +58,7 @@
 
 **Élise** : Des vêtements d'hiver et un livre. C'est pour mes parents, rien de fragile.
 
-**La guichetière** : Vous voulez l'envoyer en colissimo ou en envoi économique ? Le premier arrive en deux jours.
+**La guichetière** : Vous voulez l'envoyer en express ou en envoi économique ? Le premier arrive en deux jours.
 
 **Élise** : Deux jours, ça me va. Est-ce que je peux ajouter une assurance ?
 
@@ -78,7 +78,35 @@
 
 **Élise** : Bonne journée à vous aussi.
 
-### 장면 3. La méthode des cinq questions — salle de réunion, 14 h
+### 장면 3. Un sandwich entre deux vérifications — boulangerie, 13 h
+
+**La vendeuse** : Bonjour, qu'est-ce que je vous mets ?
+
+**Yanis** : Deux sandwichs jambon-beurre, s'il vous plaît, et une salade de fruits pour mon amie.
+
+**La vendeuse** : Sur place ou à emporter ? Les tables sont occupées, il y a de l'attente.
+
+**Élise** : À emporter, merci. On a un dossier à finir sur un coin de bureau.
+
+**La vendeuse** : Et comme boisson ? Il me reste du jus d'orange pressé, il est très frais.
+
+**Yanis** : Va pour un jus d'orange, et un café allongé pour elle.
+
+**La vendeuse** : Alors ça fait onze euros vingt. Vous avez la carte de fidélité ?
+
+**Yanis** : Non, mais je vais en prendre une, on revient presque tous les jours.
+
+**La vendeuse** : Je vous la prépare. Il suffit de me donner votre prénom.
+
+**Élise** : Pendant que tu t'en occupes, je note encore une chose pour la grille du document trois.
+
+**Yanis** : Tu ne peux pas laisser ton travail cinq minutes ? Même devant un sandwich.
+
+**Élise** : Pas quand une question me trotte dans la tête : pourquoi certaines pages ont une marge plus large que d'autres ?
+
+**Yanis** : C'est peut-être la façon dont la photocopie a été faite. Ou bien deux documents collés ensemble.
+
+### 장면 4. La méthode des cinq questions — salle de réunion, 14 h
 
 **Nadia** : Reprenons. Sur le document deux, première question : qui l'a produit ?
 
@@ -110,7 +138,7 @@
 
 **Yanis** : Je vais chercher les archives du logo et je reviens avec un résultat dans une heure.
 
-### 장면 4. Document deux contre rapport public — salle de réunion, 15 h 30
+### 장면 5. Document deux contre rapport public — salle de réunion, 15 h 30
 
 **Élise** : J'ai sous les yeux le tableau de Rémi et le rapport officiel. Pour janvier et février, les chiffres sont identiques.
 
@@ -139,34 +167,6 @@
 **Élise** : Merci. Je continue avec les autres documents, il en reste six.
 
 **Nadia** : Garde en tête que « différent » ne veut pas dire « faux ». Une bonne question sépare les deux.
-
-### 장면 5. Un sandwich entre deux vérifications — boulangerie, 13 h
-
-**La vendeuse** : Bonjour mademoiselle, qu'est-ce que je vous mets ?
-
-**Yanis** : Deux sandwichs jambon-beurre, s'il vous plaît, et une salade de fruits pour mon amie.
-
-**La vendeuse** : Sur place ou à emporter ? Les tables sont occupées, il y a de l'attente.
-
-**Élise** : À emporter, merci. On a un dossier à finir sur un coin de bureau.
-
-**La vendeuse** : Et comme boisson ? Il me reste du jus d'orange pressé, il est très frais.
-
-**Yanis** : Va pour un jus d'orange, et un café allongé pour elle.
-
-**La vendeuse** : Alors ça fait onze euros vingt. Vous avez la carte de fidélité ?
-
-**Yanis** : Non, mais je vais en prendre une, on revient presque tous les jours.
-
-**La vendeuse** : Je vous la prépare. Il suffit de me donner votre prénom.
-
-**Élise** : Pendant que tu t'en occupes, je note encore une chose pour la grille du document trois.
-
-**Yanis** : Tu ne peux pas laisser ton travail cinq minutes ? Même devant un sandwich.
-
-**Élise** : Pas quand une question me trotte dans la tête : pourquoi certaines pages ont une marge plus large que d'autres ?
-
-**Yanis** : C'est peut-être la façon dont la photocopie a été faite. Ou bien deux documents collés ensemble.
 
 ### 장면 6. Les questions à Rémi — messagerie sécurisée, 17 h
 
@@ -260,7 +260,7 @@
 
 ### 장면 9. Gaspard tranche — bureau de Gaspard, 18 h
 
-**Gaspard** : Je suis votre bilan depuis ce matin. Cinq sur huit, c'est un bon début, mais ce n'est pas un dossier.
+**Gaspard** : Je suis vos vérifications depuis ce matin. Cinq sur huit, c'est un bon début, mais ce n'est pas un dossier.
 
 **Élise** : Je sais. Il manque la preuve que les chiffres sont corrigés après le laboratoire.
 
@@ -276,13 +276,13 @@
 
 **Élise** : Oui. S'il est vrai, d'autres pièces le confirmeront. S'il est faux, on aura évité une catastrophe.
 
-**Gaspard** : Tu apprends vite. Une dernière précaution : tu gardes les originaux dans le coffre de Nadia, jamais sur ton bureau.
+**Gaspard** : Tu apprends vite. Une dernière précaution : tu gardes les originaux dans l'armoire de Nadia, jamais sur ton bureau.
 
 **Nadia** : J'ai déjà la clé de l'armoire en métal, au deuxième. Je note qui y accède, avec la date.
 
 **Gaspard** : Voilà un registre dont on sera contents si un jour un juge nous interroge.
 
-**Élise** : Un juge ? Vous pensez vraiment qu'on en arrivera là ?
+**Élise** : Un juge ? Tu penses vraiment qu'on en arrivera là ?
 
 **Gaspard** : Je ne pense rien. Je me prépare, c'est différent.
 
@@ -326,15 +326,15 @@
 | 4 | Qu'est-ce qu'il y a dedans ? | A2 | [소포] 안에 뭐가 들었나요? | 장면 2 |
 | 5 | Faut-il que je remplisse un bordereau ? | B2 | [소포] 송장을 작성해야 하나요? | 장면 2 |
 | 6 | Vous payez par carte ? | A2 | [주문] 카드로 결제하시나요? | 장면 2 |
-| 7 | D'après le logo | B2 | [검증] 로고로 보면 (관찰 표현) | 장면 3 |
-| 8 | Tu dis ce que tu observes, pas ce que tu conclus | C1 | [검증] 관찰한 것을 말하고 결론은 내리지 않는다 | 장면 3 |
-| 9 | garder une hypothèse ouverte | B2 | [검증] 가설을 열어 두다 | 장면 3 |
-| 10 | du simple au double | B2 | [수치] 두 배 가까이 차이 나는 | 장면 4 |
-| 11 | Ne t'emballe pas | B2 | [검증] 들뜨지 마, 흥분하지 마 | 장면 4 |
-| 12 | Ce n'est pas la même mesure | B2 | [검증] 같은 측정이 아닙니다 | 장면 4 |
-| 13 | Qu'est-ce que je vous mets ? | A2 | [주문] 뭘 드릴까요? | 장면 5 |
-| 14 | Sur place ou à emporter ? | A2 | [주문] 드시고 가세요, 포장이세요? | 장면 5 |
-| 15 | Ça fait onze euros vingt | A2 | [주문] 11유로 20센트입니다 | 장면 5 |
+| 7 | D'après le logo | B2 | [검증] 로고로 보면 (관찰 표현) | 장면 4 |
+| 8 | Tu dis ce que tu observes, pas ce que tu conclus | C1 | [검증] 관찰한 것을 말하고 결론은 내리지 않는다 | 장면 4 |
+| 9 | garder une hypothèse ouverte | B2 | [검증] 가설을 열어 두다 | 장면 4 |
+| 10 | du simple au double | B2 | [수치] 두 배 가까이 차이 나는 | 장면 5 |
+| 11 | Ne t'emballe pas | B2 | [검증] 들뜨지 마, 흥분하지 마 | 장면 5 |
+| 12 | Ce n'est pas la même mesure | B2 | [검증] 같은 측정이 아닙니다 | 장면 5 |
+| 13 | Qu'est-ce que je vous mets ? | A2 | [주문] 뭘 드릴까요? | 장면 3 |
+| 14 | Sur place ou à emporter ? | A2 | [주문] 드시고 가세요, 포장이세요? | 장면 3 |
+| 15 | Ça fait onze euros vingt | A2 | [주문] 11유로 20센트입니다 | 장면 3 |
 | 16 | Ce n'est pas un interrogatoire | B2 | [검증] 심문이 아닙니다 | 장면 6 |
 | 17 | Vous avez une explication ? | B2 | [검증] 설명이 있으신가요? | 장면 6 |
 | 18 | Pourquoi le document n'a-t-il pas la même police ? | B2 | [검증] 왜 서체가 다르죠? | 장면 6 |
@@ -395,7 +395,7 @@
 
 **Élise** : 겨울옷과 책이에요. 부모님께 보내는 거고 깨지는 건 없어요.
 
-**La guichetière** : 콜리시모로 보내실래요, 일반 우편으로 보내실래요? 앞의 것은 이틀 걸려요.
+**La guichetière** : 빠른 우편으로 보내실래요, 일반 우편으로 보내실래요? 앞의 것은 이틀 걸려요.
 
 **Élise** : 이틀이면 좋아요. 보험을 추가할 수 있나요?
 
@@ -415,7 +415,35 @@
 
 **Élise** : 선생님도 좋은 하루 되세요.
 
-### 장면 3. La méthode des cinq questions — salle de réunion, 14 h
+### 장면 3. Un sandwich entre deux vérifications — boulangerie, 13 h
+
+**La vendeuse** : 안녕하세요, 뭘 드릴까요?
+
+**Yanis** : 햄버터 샌드위치 두 개랑 친구에게 줄 과일 샐러드 주세요.
+
+**La vendeuse** : 드시고 가세요, 포장하세요? 자리는 다 찼고 대기가 있어요.
+
+**Élise** : 포장이요, 감사해요. 책상 한 귀퉁이에서 끝내야 할 자료가 있어서요.
+
+**La vendeuse** : 음료는요? 갓 짠 오렌지 주스가 남았는데 아주 신선해요.
+
+**Yanis** : 오렌지 주스로 할게요, 그리고 이 친구에게는 연하게 탄 커피로요.
+
+**La vendeuse** : 그럼 11유로 20센트입니다. 적립 카드 있으세요?
+
+**Yanis** : 아니요, 하나 만들게요, 거의 매일 오거든요.
+
+**La vendeuse** : 만들어 드릴게요. 이름만 알려 주세요.
+
+**Élise** : 네가 처리하는 동안 3번 문서 표에 하나 더 적어 둘게.
+
+**Yanis** : 5분도 일에서 못 떨어져? 샌드위치 앞에서도.
+
+**Élise** : 질문이 머릿속에서 맴돌 때는 못 해. 왜 어떤 페이지는 여백이 더 넓지?
+
+**Yanis** : 복사 방식 때문일 수도 있고, 아니면 두 문서를 붙여서일 수도 있어.
+
+### 장면 4. La méthode des cinq questions — salle de réunion, 14 h
 
 **Nadia** : 다시 하자. 2번 문서, 첫 번째 질문은 누가 만들었느냐야.
 
@@ -447,7 +475,7 @@
 
 **Yanis** : 로고 자료를 찾아서 한 시간 뒤에 결과를 갖고 올게.
 
-### 장면 4. Document deux contre rapport public — salle de réunion, 15 h 30
+### 장면 5. Document deux contre rapport public — salle de réunion, 15 h 30
 
 **Élise** : 레미의 표와 공식 보고서를 같이 보고 있어요. 1월과 2월 수치는 같아요.
 
@@ -476,34 +504,6 @@
 **Élise** : 고마워요. 나머지 여섯 개 문서를 이어서 볼게요.
 
 **Nadia** : "다르다"가 "틀렸다"는 뜻은 아니라는 걸 기억해. 좋은 질문은 둘을 구분해 줘.
-
-### 장면 5. Un sandwich entre deux vérifications — boulangerie, 13 h
-
-**La vendeuse** : 안녕하세요, 아가씨, 뭘 드릴까요?
-
-**Yanis** : 햄버터 샌드위치 두 개랑 친구에게 줄 과일 샐러드 주세요.
-
-**La vendeuse** : 드시고 가세요, 포장하세요? 자리는 다 찼고 대기가 있어요.
-
-**Élise** : 포장이요, 감사해요. 책상 한 귀퉁이에서 끝내야 할 자료가 있어서요.
-
-**La vendeuse** : 음료는요? 갓 짠 오렌지 주스가 남았는데 아주 신선해요.
-
-**Yanis** : 오렌지 주스로 할게요, 그리고 이 친구에게는 연하게 탄 커피로요.
-
-**La vendeuse** : 그럼 11유로 20센트입니다. 적립 카드 있으세요?
-
-**Yanis** : 아니요, 하나 만들게요, 거의 매일 오거든요.
-
-**La vendeuse** : 만들어 드릴게요. 이름만 알려 주세요.
-
-**Élise** : 네가 처리하는 동안 3번 문서 표에 하나 더 적어 둘게.
-
-**Yanis** : 5분도 일에서 못 떨어져? 샌드위치 앞에서도.
-
-**Élise** : 질문이 머릿속에서 맴돌 때는 못 해. 왜 어떤 페이지는 여백이 더 넓지?
-
-**Yanis** : 복사 방식 때문일 수도 있고, 아니면 두 문서를 붙여서일 수도 있어.
 
 ### 장면 6. Les questions à Rémi — messagerie sécurisée, 17 h
 
@@ -597,7 +597,7 @@
 
 ### 장면 9. Gaspard tranche — bureau de Gaspard, 18 h
 
-**Gaspard** : 아침부터 너희 결과를 지켜봤어. 여덟 중 다섯은 좋은 출발이지만 취재 건은 아니야.
+**Gaspard** : 아침부터 너희 검증을 지켜봤어. 여덟 중 다섯은 좋은 출발이지만 취재 건은 아니야.
 
 **Élise** : 알아요. 실험실 이후에 수치가 고쳐졌다는 증거가 없어요.
 
@@ -613,7 +613,7 @@
 
 **Élise** : 네. 사실이면 다른 자료가 확인해 줄 거고, 거짓이면 재앙을 피한 거예요.
 
-**Gaspard** : 빨리 배우는군. 마지막 조심 사항, 원본은 나디아의 금고에 두고 네 책상엔 절대 두지 마.
+**Gaspard** : 빨리 배우는군. 마지막 조심 사항, 원본은 나디아의 보관함에 두고 네 책상엔 절대 두지 마.
 
 **Nadia** : 이미 2층 철제 보관함 열쇠를 가지고 있어요. 누가 언제 접근하는지 기록할게요.
 

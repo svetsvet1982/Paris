@@ -28,7 +28,7 @@
 
 **Marc-Antoine** : Parfaitement. Pas question de lui couper la parole avant la fin de sa phrase, ce serait vulgaire.
 
-**Nadia** : Il y a un risque : si tu te trompes d'un point, il aura le beau rôle. Donne-moi jusqu'à vingt heures pour sécuriser le chiffre.
+**Nadia** : Il y a un risque : si Marc-Antoine se trompe d'un point, Delaunay aura le beau rôle. Donne-moi jusqu'à vingt heures pour sécuriser le chiffre.
 
 **Gaspard** : Vous l'avez. Josiane, prévoyez un écran dans le studio avec le tableau, lisible d'un coup d'œil.
 
@@ -284,7 +284,7 @@
 
 **Marc-Antoine** : Piégé ? Je lui ai laissé la parole à chaque fois, je lui ai même demandé de nous envoyer son document.
 
-**Gaspard** : Je lui ai répondu exactement cela. Je lui ai rappelé que nous avons corrigé la maire pareillement ce midi.
+**Gaspard** : Je lui ai répondu exactement cela. Je lui ai rappelé que nous corrigerons la maire pareillement demain à midi.
 
 **Nadia** : Il réclame un droit de réponse ? Il y a droit s'il y a erreur de notre part. Or il n'y en a pas.
 
@@ -294,7 +294,7 @@
 
 **Gaspard** : Ne vous réjouissez pas trop vite. On verra s'il tient parole. En attendant, bon travail. Vous pouvez rentrer.
 
-**Marc-Antoine** : Et moi, j'ai bien mérité un déjeuner tardif. Élise, tu viens ? Je t'apprendrai la prochaine formule.
+**Marc-Antoine** : Et moi, j'ai bien mérité un dîner. Élise, tu viens ? Je t'apprendrai la prochaine formule.
 
 **Élise** : Avec plaisir, mais c'est moi qui invite. Une bonne correction, ça se fête.
 
@@ -312,7 +312,7 @@
 | 2 | Il est exact que… | B2 | [반박] ~라는 것은 맞습니다 (인정 후 정정) | 장면 4 |
 | 3 | Vous avez raison sur un point | B2 | [반박] 한 가지는 옳으십니다 | 장면 6 |
 | 4 | en revanche | B2 | [반박] 반면에 | 장면 6 |
-| 5 | Cela dit | B2 | [양보] 그렇긴 하지만 | 장면 4·6 |
+| 5 | Cela dit | B2 | [양보] 그렇긴 하지만 | 장면 4 |
 | 6 | nuancer sans minimiser | C1 | [정정] 축소하지 않으면서 뉘앙스를 주다 | 장면 1 |
 | 7 | se braquer | C1 | [대화] 방어적으로 굳어지다, 반발하다 | 장면 4 |
 | 8 | Je la retiens. | B2 | [반박] (이의를) 받아들이겠습니다 | 장면 6 |
@@ -345,7 +345,7 @@
 
 **Marc-Antoine** : 완벽하게요. 문장이 끝나기 전에 말을 끊는 건 안 됩니다, 저속하니까요.
 
-**Nadia** : 위험이 있어요. 네가 1포인트라도 틀리면 그가 유리해져. 수치를 확정할 수 있게 저녁 8시까지 시간을 줘.
+**Nadia** : 위험이 있어요. 1포인트라도 틀리면 그가 유리해져요. 수치를 확정할 수 있게 저녁 8시까지 시간을 주세요.
 
 **Gaspard** : 드리죠. 조지안, 스튜디오에 한눈에 읽히는 도표 화면을 준비하세요.
 
@@ -569,7 +569,7 @@
 
 ### 장면 9. Une erreur chez nous — 편집회의실, 오후
 
-**Nadia** : 엘리즈, 나쁜 소식이야. 어제 네 메모에 실업 증가가 “40퍼센트”라고 적혀 있어. 
+**Nadia** : 엘리즈, 나쁜 소식이야. 어제 네 메모에 실업 증가가 “40퍼센트”라고 적혀 있어.
 
 **Élise** : 40이요? 37로 계산했는데요. 말도 없이 반올림했나 봐요.
 
@@ -601,7 +601,7 @@
 
 **Marc-Antoine** : 함정이요? 매번 발언권을 줬고 자료를 보내 달라고까지 했는데요.
 
-**Gaspard** : 정확히 그렇게 대답했습니다. 오늘 낮에 시장도 똑같이 정정했다는 것도 상기시켰고요.
+**Gaspard** : 정확히 그렇게 대답했습니다. 내일 정오에 시장도 똑같이 정정할 거라는 것도 상기시켰고요.
 
 **Nadia** : 반론권을 요구하나요? 우리 쪽에 오류가 있을 때 그 권리가 있어요. 하지만 오류가 없었어요.
 
@@ -611,7 +611,7 @@
 
 **Gaspard** : 너무 일찍 기뻐하지 마요. 약속을 지키는지 지켜봅시다. 그동안 수고했어요. 퇴근해도 좋아요.
 
-**Marc-Antoine** : 저는 늦은 점심을 먹을 자격이 있죠. 엘리즈, 갈래? 다음 표현을 가르쳐 줄게.
+**Marc-Antoine** : 저는 저녁 식사를 할 자격이 있죠. 엘리즈, 갈래? 다음 표현을 가르쳐 줄게.
 
 **Élise** : 좋아요, 하지만 제가 살게요. 좋은 정정은 축하할 만하니까요.
 

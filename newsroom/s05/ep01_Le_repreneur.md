@@ -30,7 +30,7 @@
 
 **Le serveur** : Le métro est en panne sur la ligne 7, alors tout le monde s'est rabattu sur le café.
 
-**Élise** : Ah, voilà qui explique tout. Je pensais que c'était moi qui avais une heure de retard.
+**Élise** : Ah, voilà qui explique tout. Je croyais que c'était moi qui avais une heure de retard.
 
 **Le serveur** : Pas du tout. Tenez, votre crème. Attention, le gobelet est brûlant.
 
@@ -108,15 +108,15 @@
 
 **Bernard** : Réponse sous trois semaines, négociations ouvertes dès demain, et un vote du conseil avant la fin du mois.
 
-**Marc-Antoine** : Trois semaines pour vendre vingt ans d'histoire ! Je suis stupéfait, je le dis sans détour.
+**Marc-Antoine** : Trois semaines pour vendre trente ans d'histoire ! Je suis stupéfait, je le dis sans détour.
 
-**Josiane** : Moi, je ne suis pas stupéfaite. Les comptes étaient rouges depuis deux ans. Je suis surtout inquiète.
+**Josiane** : Moi, je ne suis pas stupéfaite. Les comptes sont dans le rouge depuis deux ans. Je suis surtout inquiète.
 
 **Tom** : Moi, je suis partagé. Si ça sauve la boîte, tant mieux, mais à quel prix ?
 
 **Clémence** : Ne confondons pas les sentiments et les faits, mes chers amis. Pour l'instant, nous ignorons tout du prix.
 
-**Marc-Antoine** : Vous êtes bien placée pour parler de sérénité, Clémence, vous partez à la retraite.
+**Marc-Antoine** : Vous êtes bien placée pour parler de sérénité, Clémence, vous partez bientôt à la retraite.
 
 **Clémence** : Justement, je n'ai plus rien à défendre pour moi. C'est vous que je défends.
 
@@ -130,7 +130,7 @@
 
 **Élise** : Puis-je poser une question, monsieur Haddad ? Une seule, mais importante.
 
-**Bernard** : Je vous en prie, mademoiselle Varenne. Vous avez la parole.
+**Bernard** : Je vous en prie, Élise. Vous avez la parole.
 
 ### 장면 5. La question d'Élise — 대회의실, 이어서
 
@@ -298,7 +298,7 @@
 
 **Bernard** : Peut-être. Mais maintenant, j'ai besoin de toi. Sans la rédaction, aucune négociation ne tient.
 
-**Gaspard** : Alors voici mes conditions, dites simplement : aucun accord sans une clause garantissant notre indépendance éditoriale.
+**Gaspard** : Alors voici mes conditions, en deux mots : aucun accord sans une clause garantissant notre indépendance éditoriale.
 
 **Bernard** : Je comprends. Je ne te promets pas de l'obtenir, mais je promets de la défendre.
 
@@ -335,7 +335,7 @@
 | 15 | sans dramatiser ni minimiser | C1 | [소식 전달] 과장도 축소도 하지 않고 | 장면 6 |
 | 16 | Il aurait mieux valu que tu nous aies prévenus | C1 | [항의] 미리 알렸어야 했어 (접속법 과거) | 장면 10 |
 | 17 | un risque n'est pas une accusation | C1 | [반박] 위험은 비난이 아니다 | 장면 9 |
-| 18 | Qu'est-ce qui vous ferait plaisir ? | A2 | [주문] 뭐가 드시고 싶으세요? | 장면 8 |
+| 18 | Qu'est-ce qui vous ferait plaisir ? | B1 | [주문] 뭐가 드시고 싶으세요? | 장면 8 |
 | 19 | Sur place ou à emporter ? | A2 | [주문] 여기서 드시나요, 가져가시나요? | 장면 1 |
 
 ---
@@ -424,7 +424,7 @@
 
 **Clémence** : 마흔 해 일하며 하나 배웠어요. 의향서란 아직 읽지 않은 계약서라는 거죠.
 
-**Bernard** : 그다음, 여러분에게 달라지는 점입니다. 단기적으로는 없습니다, 약속드립니다. 중기적으로는 거짓말을 할 수 없군요.
+**Bernard** : 그다음, 여러분에게 달라지는 점입니다. 단기적으로는 없습니다, 약속드립니다. 중기적으로는 여러분께 거짓말을 할 수 없습니다.
 
 **Yanis** : 그 말은 무슨 일이든 일어날 수 있다는 건가요?
 
@@ -436,17 +436,17 @@
 
 **Bernard** : 3주 안에 답변, 협상은 내일부터 시작, 이달 말 전에 이사회 표결이 있습니다.
 
-**Marc-Antoine** : 20년 역사를 팔 시간이 3주라니! 솔직히 말씀드리면 어안이 벙벙합니다.
+**Marc-Antoine** : 30년 역사를 팔 시간이 3주라니! 솔직히 말씀드리면 어안이 벙벙합니다.
 
-**Josiane** : 저는 놀랍진 않아요. 2년 전부터 적자였잖아요. 그보다는 걱정스러워요.
+**Josiane** : 저는 놀랍진 않아요. 2년째 적자였잖아요. 그보다는 걱정스러워요.
 
 **Tom** : 난 마음이 반반이야. 회사를 살린다면 좋겠지만, 어떤 대가를 치르고?
 
 **Clémence** : 감정과 사실을 혼동하지 맙시다, 여러분. 지금은 대가가 뭔지 아무것도 모릅니다.
 
-**Marc-Antoine** : 평정심을 말씀하기엔 딱 좋은 처지시군요, 클레망스. 곧 은퇴하시니까요.
+**Marc-Antoine** : 평정심을 말씀하시기엔 딱 좋은 처지시군요, 클레망스. 곧 은퇴하시니까요.
 
-**Clémence** : 그래서 제게는 지킬 게 없죠. 내가 지키려는 건 당신들입니다.
+**Clémence** : 바로 그래서예요. 이제 저 자신을 위해 지킬 건 없어요. 제가 지키려는 건 여러분입니다.
 
 **Nadia** : 다시 정리하죠. 제안서를 읽어 본 사람이 있나요, 아니면 이야기만 들었나요?
 
@@ -458,7 +458,7 @@
 
 **Élise** : 질문 하나 해도 될까요, 아다드 사장님? 하나뿐이지만 중요한 질문이에요.
 
-**Bernard** : 그러세요, 바렌 씨. 발언하세요.
+**Bernard** : 그러세요, 엘리즈 씨. 발언하세요.
 
 ### 장면 5. La question d'Élise — 대회의실, 이어서
 
@@ -494,13 +494,13 @@
 
 **Tom** : 너는 나보다 먼저 나왔네. 베르나르 앞에서 잘 버텼어, 대단해.
 
-**Élise** : 아무것도 묻지 않고 나올까 봐 겁났거든요. 선배는 어떻게 생각해요?
+**Élise** : 아무것도 묻지 않고 나올까 봐 겁났거든. 너는 어떻게 생각해?
 
 **Tom** : 솔직히? 정해 둔 반응이 없어. 너무 큰 공연을 보고 나온 것처럼 멍해.
 
 **Josiane** : 아주 훌륭한 반응이에요. 전 절대 바로 반응하지 않는 법을 배웠어요, 커피 한 잔 하고 기다리죠.
 
-**Élise** : 조지안은 인수를 겪어 본 적 있어?
+**Élise** : 조지안은 인수를 겪어 본 적 있어요?
 
 **Josiane** : 두 번요. 지방 라디오 하나, 그리고 TV 채널 하나. 첫 번째는 안도였고, 두 번째는 재앙이었어요.
 

@@ -25,10 +25,10 @@ Aubertin: Bonjour, excusez mon retard. Le métro était bondé. Vous êtes Élis
 Élise: Oui, enchantée, monsieur Aubertin. Merci d'avoir accepté si vite de nous aider. || 네, 반갑습니다, 오베르탱 선생님. 이렇게 빨리 도와주신다니 감사합니다.
 Aubertin: Appelez-moi Jérôme. Alors, j'ai passé la nuit sur votre fichier. J'ai quelques observations. || 제롬이라고 부르세요. 어젯밤 내내 그 파일을 들여다봤습니다. 관찰한 게 몇 가지 있어요.
 Élise: Avant que vous commenciez, je dois vous avouer que je ne suis pas spécialiste du son. || 시작하기 전에 고백하자면, 저는 소리 전문가가 아니에요.
-Aubertin: Pas de souci, ce n'est pas un problème. Je vais essayer d'être clair. || 걱정 마세요, 문제 안 됩니다. 명확하게 말하도록 노력할게요.
+Aubertin: Pas de souci, c'est très courant. Je vais essayer d'être clair. || 걱정 마세요, 흔한 일입니다. 명확하게 말하도록 노력할게요.
 Élise: Si un mot technique vous échappe, je vous arrêterai poliment. Ça vous va ? || 전문 용어가 튀어나오면 정중하게 끊을게요. 괜찮으시죠?
 Aubertin: Avec plaisir. Les gens n'osent jamais, et ils repartent sans avoir compris. || 기꺼이요. 사람들은 절대 끊지 못하고 이해 못 한 채로 돌아가거든요.
-Élise: Alors, première question : quand vous parlez d'« analyse spectrale », qu'est-ce que c'est exactement ? || 그럼 첫 질문입니다. '스펙트럼 분석'이라고 하실 때 그게 정확히 뭔가요?
+Élise: Alors, première question : quand on parle d'« analyse spectrale », qu'est-ce que c'est exactement ? || 그럼 첫 질문입니다. '스펙트럼 분석'이라고 할 때 그게 정확히 뭔가요?
 Aubertin: C'est une image du son : en bas, les graves, en haut, les aigus, et les couleurs montrent l'intensité. || 소리의 그림이에요. 아래쪽엔 저음, 위쪽엔 고음이 있고, 색은 세기를 나타냅니다.
 Élise: Pouvez-vous me l'expliquer comme si j'avais dix ans ? Je suis sérieuse. || 제가 열 살이라고 생각하고 설명해 주시겠어요? 진지하게 부탁드려요.
 Aubertin: D'accord. Imaginez une partition de piano, mais où chaque note laisse une trace colorée sur le papier. || 좋아요. 피아노 악보를 상상해 보세요. 다만 음 하나하나가 종이에 색깔 흔적을 남기는 악보요.
@@ -59,8 +59,8 @@ Aubertin: Je détecte une seule inspiration, et elle est trop propre, trop régu
 Élise: Trop propre ? Un souffle peut être « trop propre » ? || 너무 깨끗하다고요? 숨소리가 '너무 깨끗할' 수도 있나요?
 Aubertin: Oui. Dans la vraie vie, la respiration s'accompagne de petits bruits : salive, mouvement des lèvres, tissu qui frotte. || 네. 실제로는 숨에 작은 소리들이 따라붙어요. 침, 입술 움직임, 옷깃이 스치는 소리 같은 것들요.
 Élise: Pourriez-vous reformuler plus simplement ? Je veux être sûre de bien répéter à l'antenne. || 더 간단하게 다시 말씀해 주시겠어요? 방송에서 제대로 되풀이하고 싶어서요.
-Aubertin: Disons : la respiration sonne comme une photo retouchée, sans aucun grain. || 이렇게 말해 볼게요. 숨소리가 잡티 하나 없이 보정된 사진 같다고요.
-Élise: Très parlant. Et la « pièce », que vous évoquiez au début ? || 아주 와닿네요. 처음에 말씀하신 '방'은요?
+Aubertin: Disons que la respiration sonne comme une photo retouchée, sans aucun grain. || 이렇게 말해 볼게요. 숨소리가 잡티 하나 없이 보정된 사진 같다고요.
+Élise: Très parlant. Et la « pièce », c'est-à-dire l'acoustique de l'endroit où l'on a enregistré ? || 아주 와닿네요. 그럼 '방', 그러니까 녹음된 장소의 음향 환경은요?
 Aubertin: Le bruit de fond est identique du début à la fin, alors que la voix change d'intensité. || 배경 소음은 처음부터 끝까지 똑같은데 목소리 세기는 변해요.
 Élise: Autrement dit, la voix et le décor ne semblent pas avoir été enregistrés ensemble ? || 다시 말해 목소리와 배경이 함께 녹음된 것 같지 않다는 거죠?
 Aubertin: C'est une hypothèse possible. Mais un bon montage peut produire le même effet. || 가능한 가설이에요. 하지만 잘 편집하면 같은 효과를 낼 수도 있어요.
@@ -83,18 +83,18 @@ Aubertin: Bien sûr. D'où l'intérêt de faire vérifier mon travail par un sec
 Élise: C'est exactement l'esprit de notre rédaction : toujours un deuxième avis. || 우리 뉴스룸의 정신이 바로 그거예요. 늘 두 번째 의견.
 ## 6. Le compte rendu — 뉴스룸, 11시
 Élise: Voilà mon bilan : trois anomalies, mais aucune ne suffit à elle seule. || 제 정리는 이렇습니다. 이상 징후가 세 가지 있지만 어느 하나만으로는 충분하지 않아요.
-Gaspard: Énumérez-les-moi sans jargon. Je veux pouvoir les répéter à Bernard. || 전문 용어 없이 나열해 보세요. 베르나르에게 되풀이할 수 있어야 하니까요.
+Gaspard: Énumère-les-moi sans jargon. Je veux pouvoir les répéter à Bernard. || 전문 용어 없이 나열해 봐. 베르나르에게 되풀이할 수 있어야 하니까.
 Élise: Un : la coupure nette des aigus. Deux : un motif qui se répète comme un papier peint. Trois : une respiration trop parfaite. || 하나, 고음의 깔끔한 절단. 둘, 벽지처럼 반복되는 무늬. 셋, 지나치게 완벽한 호흡.
 Nadia: Et pour chacune, une explication innocente possible ? || 각각에 무고한 설명도 가능하고?
 Élise: Oui : compression par la messagerie, tic du logiciel d'enregistrement, ou voix très maîtrisée. || 네. 메신저 압축, 녹음 프로그램의 버릇, 아니면 아주 절제된 목소리요.
 Gaspard: Donc nous avons un faisceau d'indices, mais rien qui permette de dire « faux ». || 그러니까 정황 다발은 있지만 '가짜'라고 말할 근거는 없군요.
 Élise: Exactement. L'expert propose de comparer avec des enregistrements de référence du ministre. || 맞습니다. 전문가는 장관의 기준 녹음과 비교해 보자고 제안해요.
 Nadia: Je peux demander des discours publics au service des archives. Il en existe des heures. || 내가 자료실에 공개 연설을 요청할게. 몇 시간 분량이 있어.
-Gaspard: Faites-le. Et Élise, quels mots avez-vous demandé à l'expert de simplifier ? || 그렇게 해요. 그리고 엘리즈, 전문가에게 어떤 용어를 쉽게 풀어 달라고 했습니까?
+Gaspard: Fais-le. Et toi, Élise, quels mots as-tu demandé à l'expert de simplifier ? || 그렇게 해. 그리고 엘리즈, 넌 전문가에게 어떤 용어를 쉽게 풀어 달라고 했지?
 Élise: « Analyse spectrale », « compression », « inspiration ». J'ai aussi dû lui demander de reformuler deux fois. || '스펙트럼 분석', '압축', '들숨'이요. 두 번 다시 말해 달라고도 했어요.
-Gaspard: Et vous n'avez pas honte ? Moi, à votre âge, je faisais semblant de comprendre. || 부끄럽진 않았습니까? 나는 당신 나이 때 이해하는 척했는데.
+Gaspard: Et tu n'as pas honte ? Moi, à ton âge, je faisais semblant de comprendre. || 부끄럽진 않았어? 나는 네 나이 때 이해하는 척했는데.
 Élise: Honte, un peu. Mais mieux vaut rougir cinq minutes que se tromper à l'antenne. || 조금은요. 하지만 방송에서 틀리는 것보다 오 분 얼굴 붉히는 편이 낫죠.
-Gaspard: Bien dit. Gardez cette habitude. Elle vous servira toute votre carrière. || 잘 말했습니다. 그 습관을 유지하세요. 평생 도움이 될 겁니다.
+Gaspard: Bien dit. Garde cette habitude. Elle te servira toute ta carrière. || 잘 말했어. 그 습관을 유지해. 평생 도움이 될 거야.
 Nadia: Je note aussi la liste des deux laboratoires, que je vais contacter dès cet après-midi. || 두 연구소 목록도 적어 두고, 오늘 오후에 바로 연락할게요.
 ## 7. L'oreille de Tom — 스튜디오, 13시
 Tom: Je voudrais te faire écouter quelque chose, Élise. Mets le casque. || 너한테 들려주고 싶은 게 있어, 엘리즈. 헤드폰 써 봐.
@@ -135,7 +135,7 @@ Yanis: « Une photo retouchée où il ne reste aucun grain ». C'est joli, et c'
 Yanis: « Ces indices posent des questions. Ils ne donnent pas encore de réponse. » Court et clair. || '이 정황들은 질문을 던지지만 아직 답을 주지는 않는다.' 짧고 분명하지.
 Élise: Tu as le sens de la formule, toi. Je te l'emprunte avec ton autorisation. || 너 문장 감각 있네. 네 허락을 받고 빌릴게.
 Yanis: Gratuit, mais cite-moi à la fin du journal, au moins ! || 무료야, 하지만 적어도 뉴스 끝에 내 이름은 언급해 줘!
-Élise: Je ne cite pas mes collègues pour une phrase de dix mots, Yanis. || 열 단어짜리 문장 하나로 동료를 인용하진 않아, 야니스.
+Élise: Je ne cite pas mes collègues pour une phrase de douze mots, Yanis. || 열두 단어짜리 문장 하나로 동료를 인용하진 않아, 야니스.
 Yanis: Alors un café, plus tard ? Ce sera mon prix. || 그럼 나중에 커피 한 잔? 그게 내 값이야.
 Élise: Marché conclu. Mais c'est toi qui m'expliqueras comment on retrouve un faux compte. || 합의됐어. 하지만 가짜 계정 추적법은 네가 설명해 줘야 해.
 ## 10. La décision du soir — 회의실, 20시
@@ -148,11 +148,11 @@ Clémence: Moi, j'ajouterais l'idée du second laboratoire. Ça montre aux audit
 Gaspard: Bien. Et sur l'identité de l'expert ? Il souhaite rester discret ? || 좋습니다. 전문가 신원은요? 익명으로 남길 원합니까?
 Élise: Il accepte d'être nommé, à condition qu'on cite sa phrase en entier. || 이름 공개는 받아들이지만, 그의 문장을 통째로 인용하는 조건이에요.
 Nadia: Raisonnable. Je l'enregistre ce soir pour le journal de demain matin. || 합리적이네요. 오늘 저녁에 녹음해서 내일 아침 뉴스에 쓸게요.
-Gaspard: Élise, une dernière chose : vous avez très bien su demander de l'aide à quelqu'un qui en savait plus que vous. || 엘리즈, 마지막으로 하나. 당신보다 더 아는 사람에게 도움을 잘 청했습니다.
+Gaspard: Élise, une dernière chose : tu as très bien su demander de l'aide à quelqu'un qui en savait plus que toi. || 엘리즈, 마지막으로 하나. 너보다 더 아는 사람에게 도움을 아주 잘 청했어.
 Élise: Merci. J'ai compris que se faire expliquer, c'est aussi une manière de ne pas se tromper. || 감사합니다. 설명을 청하는 것도 틀리지 않는 한 방법이란 걸 깨달았어요.
-Gaspard: Et ce n'est pas de la faiblesse. C'est de la méthode. || 그리고 그건 약함이 아닙니다. 방법이에요.
+Gaspard: Et ce n'est pas de la faiblesse. C'est de la méthode. || 그리고 그건 약함이 아니야. 방법이지.
 > (Élise, pensive) Elle relit sa liste de mots simplifiés et sourit : « papier peint », « photo retouchée », « radiographie ». || (엘리즈, 생각에 잠겨) 그녀는 쉬운 말로 바꾼 단어 목록을 다시 읽고 미소 짓는다. '벽지', '보정된 사진', '엑스레이'.
-Nadia: Allez, rentrez toutes les deux. Demain, nous aurons peut-être de quoi alimenter le dossier. || 자, 두 사람 다 들어가요. 내일이면 파일을 채울 거리가 생길지도 몰라요.
+Nadia: Allez, rentrez tous. Demain, nous aurons peut-être de quoi alimenter le dossier. || 자, 다들 들어가요. 내일이면 사건 파일을 채울 거리가 생길지도 몰라요.
 Élise: À demain, alors. Et merci pour votre confiance. || 그럼 내일 뵐게요. 믿어 주셔서 감사해요.
 @expressions
 Une table près de la fenêtre, si c'est possible. | A2 | [예약] 가능하면 창가 자리로요 | 장면 1

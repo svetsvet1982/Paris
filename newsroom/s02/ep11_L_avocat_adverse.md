@@ -26,7 +26,7 @@
 
 **Élise** : C'est une mise en demeure ? Je n'ai jamais vu de vraie mise en demeure.
 
-**Gaspard** : Vous allez en lire une. Écoutez : « Nous vous mettons en demeure de ne pas diffuser tout propos portant atteinte à l'honneur de notre cliente. »
+**Gaspard** : Tu vas en lire une. Écoute : « Nous vous mettons en demeure de ne diffuser aucun propos portant atteinte à l'honneur de notre cliente. »
 
 **Nadia** : La formule habituelle. Ils ne nomment pas un seul fait précis, c'est révélateur.
 
@@ -38,7 +38,7 @@
 
 **Gaspard** : Huit jours à compter de la réception. Donc jusqu'à jeudi prochain.
 
-**Nadia** : Et notre diffusion était prévue jeudi dernier ? Ils connaissaient donc notre calendrier.
+**Nadia** : Et notre diffusion est prévue jeudi ? Ils connaissaient donc notre calendrier.
 
 **Gaspard** : Possible. Ou ils ont simplement deviné. Appelons Maître Cazals sans tarder.
 
@@ -106,7 +106,7 @@
 
 **Yanis** : Pardon, une question d'étudiant : pourquoi on écrit « courant » et pas « de ce mois » ?
 
-**Cazals** : Ah, on me demande mes lettres de noblesse ! C'est une formule d'usage, plus sobre.
+**Cazals** : Ah, une question de linguiste ! C'est une formule d'usage, plus sobre.
 
 **Yanis** : Mais personne ne parle comme ça. À l'antenne, je dirais « du douze ».
 
@@ -134,7 +134,7 @@
 
 ### 장면 5. À la banque — 은행 창구, 점심시간
 
-**Le conseiller** : Bonjour, mademoiselle Varenne. Je vous en prie, asseyez-vous. Vous avez pris rendez-vous pour un prêt ?
+**Le conseiller** : Bonjour, madame Varenne. Je vous en prie, asseyez-vous. Vous avez pris rendez-vous pour un prêt ?
 
 **Élise** : Bonjour, monsieur. Oui, un petit prêt personnel, pour couvrir mon déménagement.
 
@@ -184,11 +184,11 @@
 
 **Élise** : On s'habitue, paraît-il. Je ne suis pas sûre d'en avoir envie.
 
-**Le conseiller** : Bonne journée, mademoiselle. Je vous attends demain avec le dossier complet.
+**Le conseiller** : Bonne journée, madame. Je vous attends demain avec le dossier complet.
 
 ### 장면 7. Au téléphone avec Maître Dorval — 편집장실, 오후
 
-**Dorval** : Maître Dorval à l'appareil. Je souhaiterais parler à monsieur Delorme, directeur de la rédaction.
+**Dorval** : Maître Dorval à l'appareil. Je souhaiterais parler à monsieur Delorme, rédacteur en chef.
 
 **Gaspard** : C'est lui-même. Bonjour, Maître. Je vous remercie de votre appel.
 
@@ -216,7 +216,7 @@
 
 ### 장면 8. Débriefer l'appel — 편집장실, 이어서
 
-**Élise** : J'ai tout écouté depuis le couloir. Vous avez gardé votre calme de façon impressionnante.
+**Élise** : J'ai tout écouté depuis le couloir. Tu as gardé ton calme de façon impressionnante.
 
 **Gaspard** : La colère se garde pour la vie privée. En public, on la remplace par des subordonnées.
 
@@ -224,7 +224,7 @@
 
 **Gaspard** : Ce sont des politesses défensives. Elles donnent l'air d'une demande, mais elles posent un fait.
 
-**Nadia** : Et « je ne suis pas en mesure », c'est le jumeau de ce que Cazals avait appris à Élise.
+**Nadia** : Et « je ne suis pas en mesure », c'est le jumeau de ce que Cazals t'avait appris.
 
 **Élise** : On dirait que tout le monde s'appuie sur les mêmes phrases, avocat comme journaliste.
 
@@ -238,7 +238,7 @@
 
 **Nadia** : Je préviens Tom et Josiane que le script peut bouger. Ils détestent les surprises.
 
-**Gaspard** : Faites-le. Et dites-leur aussi que je les remercie : ils ne l'entendent pas assez.
+**Gaspard** : Fais-le. Et dis-leur aussi que je les remercie : ils ne l'entendent pas assez.
 
 **Élise** : Je peux aussi préparer une version courte du script, au cas où on devrait couper.
 
@@ -282,7 +282,7 @@
 
 **Nadia** : Allez-y. Et appelle-moi quand le récépissé est en poche.
 
-**Yanis** : On court ! J'ai le colis, tu as l'adresse ?
+**Yanis** : On court ! J'ai le pli, tu as l'adresse ?
 
 **Élise** : Sur l'enveloppe, tapée à la machine. Pas de ratures, comme demandé.
 
@@ -330,15 +330,15 @@
 
 **Gaspard** : 두툼하다니 나쁜 징조군요. 할 말 없는 사람들은 적게 쓰는 법인데.
 
-**Nadia** : 조심해서 열어, 봉투는 보관하고. 소인 날짜가 중요하니까.
+**Nadia** : 조심해서 열어요, 봉투는 보관하고요. 소인 날짜가 중요하니까요.
 
 **Gaspard** : 알아요. "파리 변호사회 소속 도르발 변호사, 오 뒤 델타사를 대리하여."
 
 **Élise** : 최고장인가요? 진짜 최고장은 본 적이 없어요.
 
-**Gaspard** : 이제 읽게 될 겁니다. 들어 봐요. "귀사에 의뢰인의 명예를 훼손하는 어떤 발언도 방송하지 말 것을 최고합니다."
+**Gaspard** : 이제 읽게 될 거예요. 들어 봐요. "귀사에 의뢰인의 명예를 훼손하는 어떤 발언도 방송하지 말 것을 최고합니다."
 
-**Nadia** : 흔한 문구야. 구체적인 사실은 하나도 안 짚었는데 그게 말해 주는 거지.
+**Nadia** : 흔한 문구예요. 구체적인 사실은 하나도 안 짚었는데, 그게 많은 걸 말해 주죠.
 
 **Yanis** : 물에 대해선 더 아무 말도 못 한다는 뜻인가요?
 
@@ -348,7 +348,7 @@
 
 **Gaspard** : 수령일부터 8일이에요. 다음 주 목요일까지죠.
 
-**Nadia** : 우리 방송이 지난 목요일로 잡혀 있었잖아? 그러니 우리 일정을 알고 있었다는 거야.
+**Nadia** : 우리 방송은 목요일로 잡혀 있잖아요? 그러니 우리 일정을 알고 있었다는 거예요.
 
 **Gaspard** : 그럴 수도 있죠. 아니면 그냥 짐작한 걸지도요. 지체 없이 카잘 변호사에게 전화하죠.
 
@@ -416,7 +416,7 @@
 
 **Yanis** : 죄송해요, 학생 같은 질문인데요. 왜 "de ce mois"가 아니라 "courant"이라고 쓰죠?
 
-**Cazals** : 아, 제 학력을 묻는군요! 관용적 표현이고 더 간결합니다.
+**Cazals** : 아, 언어학자 같은 질문이네요! 관용적 표현이고 더 간결합니다.
 
 **Yanis** : 하지만 누가 그렇게 말하나요. 방송에서는 "12일자"라고 할 텐데요.
 
@@ -534,7 +534,7 @@
 
 **Gaspard** : 방어적 예의 표현이에요. 부탁처럼 보이지만 사실을 확정하죠.
 
-**Nadia** : 그리고 "je ne suis pas en mesure"는 카잘 씨가 엘리즈에게 가르친 표현의 쌍둥이네요.
+**Nadia** : 그리고 "je ne suis pas en mesure"는 카잘 씨가 네게 가르친 표현의 쌍둥이네요.
 
 **Élise** : 변호사든 기자든 다들 같은 문장에 기대는 것 같아요.
 
@@ -548,7 +548,7 @@
 
 **Nadia** : 톰과 조지안에게 대본이 바뀔 수 있다고 알릴게요. 둘은 깜짝 변경을 싫어하니까요.
 
-**Gaspard** : 그러세요. 그리고 고맙다고도 전해 줘요. 충분히 못 들으니까요.
+**Gaspard** : 그렇게 해요. 그리고 고맙다고도 전해 줘요. 충분히 못 들으니까요.
 
 **Élise** : 잘라야 할 경우를 대비해 대본 단축본도 준비할 수 있어요.
 

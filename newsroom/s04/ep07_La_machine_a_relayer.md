@@ -6,7 +6,7 @@
 | 말하기 기술 | 확산과 보도 책임 논증 (양보 → 구분 → 조건 제시) |
 | 일상 장면 | 도서관 (대출증·복사 카드·자리 문의) |
 | 난이도 | B2→C1 |
-| 분량 | 대사 130턴 · 장면 10개 · 핵심 표현 16개 |
+| 분량 | 대사 134턴 · 장면 10개 · 핵심 표현 16개 |
 
 > 가상 정당 Alliance du Réveil 지지 계정들이 가짜 음성을 앞다퉈 퍼 나르고, 야니스는 확산 경로를 지도로 그려 보인다. 클레망스는 보도로 더 키우지 말자고 하고 엘리즈는 침묵의 위험을 말한다. 뉴스룸은 "다루되 키우지 않는" 조건을 정하고, 후보 측 대변인에게 검증 질문을 던진다.
 
@@ -52,7 +52,7 @@
 
 **Le bibliothécaire** : Bonjour. Vous avez une carte de lectrice ?
 
-**Élise** : Non, je viens de m'installer à Paris. Je peux en faire une aujourd'hui ?
+**Élise** : Non, je n'en ai jamais eu besoin ici. Je peux en faire une aujourd'hui ?
 
 **Le bibliothécaire** : Oui, il me faut une pièce d'identité et un justificatif de domicile de moins de trois mois.
 
@@ -94,7 +94,7 @@
 
 **Clémence** : Explique-moi. Je suis peut-être trop prudente à force de vieillir.
 
-**Élise** : Neuf cent mille personnes l'ont déjà vu. Si nous ne disons rien, ils croiront que personne ne vérifie.
+**Élise** : Des centaines de milliers de personnes l'ont déjà vu. Si nous ne disons rien, elles croiront que personne ne vérifie.
 
 **Clémence** : Hmm. Ce n'est pas faux. Le silence peut aussi passer pour un aveu.
 
@@ -104,25 +104,29 @@
 
 ### 장면 4. Le déjeuner de Tom — 구내식당, 13시
 
-**Tom** : Élise ! Tu as une tête de bibliothécaire ce midi. Qu'est-ce que je te sers ?
+**Le serveur** : Suivant ! Qu'est-ce que je vous sers ?
 
 **Élise** : Je ne sais pas, je suis encore dans mes pensées. Qu'est-ce qu'il y a au menu ?
 
-**Tom** : Aujourd'hui, c'est gratin de légumes ou poulet-riz. Le gratin est correct, le poulet, moins.
+**Le serveur** : Aujourd'hui, c'est gratin de légumes ou poulet-riz. Le gratin est correct, le poulet, moins.
 
-**Élise** : Alors un gratin, s'il te plaît. Et une carafe d'eau pour la table.
+**Élise** : Alors un gratin, s'il vous plaît. Et une carafe d'eau pour la table.
 
-**Tom** : Voilà. Tu paies avec ta carte du badge ou en espèces ?
+**Le serveur** : Voilà. Vous payez avec votre badge ou en espèces ?
 
 **Élise** : Avec le badge, c'est déduit du salaire, non ? Je ne me souviens plus du fonctionnement.
 
-**Tom** : Exactement. Neuf euros cinquante, avec le dessert si tu prends un yaourt.
+**Le serveur** : Exactement. Neuf euros cinquante, avec le dessert si vous prenez un yaourt.
 
-**Élise** : Un yaourt nature, alors. Tu manges avec moi ? J'aimerais te poser une question technique.
+**Élise** : Un yaourt nature, alors. Merci.
 
-**Tom** : Je finis le service dans cinq minutes. Garde-moi une place près de la fenêtre.
+**Tom** : Élise ! Tu as une tête de bibliothécaire ce midi. Je peux m'asseoir avec toi ?
 
-**Élise** : D'accord. Je pensais à la façon de citer l'extrait sans le rendre plus audible qu'il ne l'est.
+**Élise** : Avec plaisir. J'aimerais te poser une question technique.
+
+**Tom** : Je t'écoute, mais mange d'abord, ton gratin refroidit.
+
+**Élise** : Je pensais à la façon de citer l'extrait sans le rendre plus audible qu'il ne l'est.
 
 **Tom** : Facile, je peux le passer à l'envers ou le couvrir de bruit. Mais c'est un bricolage.
 
@@ -142,13 +146,17 @@
 
 **Gaspard** : Élise, tu avais une idée de compromis. Présente-la, mais en trois phrases.
 
-**Élise** : Je reconnais que répéter l'extrait le renforce. Pourtant, ne rien dire laisse le champ libre au réseau. Donc nous traitons le fait que la diffusion est organisée, et non le contenu de la phrase.
+**Élise** : Je reconnais que répéter l'extrait le renforce. Pourtant, ne rien dire laisse le champ libre au réseau.
+
+**Gaspard** : Et concrètement, de quoi parle-t-on à l'antenne ?
+
+**Élise** : Du fait que la diffusion est organisée, et non du contenu de la phrase.
 
 **Nadia** : Concrètement, on ne rejoue jamais l'audio, on ne cite aucun extrait, on décrit seulement.
 
 **Clémence** : Admettons. Mais « décrire » peut déjà être une façon de faire de la publicité.
 
-**Nadia** : C'est vrai, d'où une deuxième condition : on ne le mentionne qu'avec un fait vérifié à côté.
+**Nadia** : C'est vrai, d'où une deuxième condition : on ne le mentionne qu'à condition d'avoir un fait vérifié à côté.
 
 **Gaspard** : Troisième condition possible : on l'arrête dès que les chiffres de diffusion retombent.
 
@@ -172,7 +180,7 @@
 
 **Le porte-parole** : Ce n'est pas à nous de le dire. Le ministre n'a qu'à le démentir clairement.
 
-**Élise** : Il l'a déjà qualifié de faux. Dans ce cas, pourquoi vos comptes continuent-ils à le diffuser ?
+**Élise** : Le ministre l'a déjà qualifié de faux. Dans ce cas, pourquoi vos comptes continuent-ils à le diffuser ?
 
 **Le porte-parole** : Un démenti n'est pas une preuve. Et nous ne contrôlons pas ce que publient des sympathisants.
 
@@ -184,7 +192,7 @@
 
 **Le porte-parole** : Faites comme vous voulez. Mais ne déformez pas nos propos.
 
-**Élise** : Je ne déforme rien, je cite vos propos en entier, avec votre accord pour relecture si vous le souhaitez.
+**Élise** : Je ne déforme rien : je cite vos propos en entier, et je vous les fais relire si vous le souhaitez.
 
 **Le porte-parole** : Inutile. Au revoir, mademoiselle Varenne.
 
@@ -200,11 +208,11 @@
 
 **Nadia** : Bien raisonné. Écris les faits, rien de plus : ils ont été interrogés, ils n'ont pas répondu.
 
-**Yanis** : J'ai un nouveau détail : trois comptes ont supprimé le message pendant votre appel.
+**Yanis** : J'ai un nouveau détail : trois comptes ont supprimé le message pendant ton appel.
 
 **Élise** : Coïncidence ou pas ? Je ne veux pas l'affirmer sans vérifier l'horaire exact.
 
-**Yanis** : J'ai les horodatages. Le premier retrait date de quatre minutes après le début de ton appel.
+**Yanis** : J'ai les horodatages. Le premier retrait a eu lieu quatre minutes après le début de ton appel.
 
 **Nadia** : Garde ça de côté, mais ne le publie pas encore. Une corrélation n'est pas un lien causal.
 
@@ -248,7 +256,7 @@
 
 **Josiane** : Marc-Antoine, vous avez le papier d'Élise sous les yeux ? Lisez-moi la première phrase.
 
-**Marc-Antoine** : « Depuis samedi, un enregistrement attribué au ministre circule sur les réseaux. » Classique, efficace.
+**Marc-Antoine** : « Depuis mercredi, un enregistrement attribué au ministre circule sur les réseaux. » Classique, efficace.
 
 **Josiane** : Parfait. Après, dites que nous ne le diffusons pas, et expliquez pourquoi en dix secondes.
 
@@ -258,7 +266,7 @@
 
 **Marc-Antoine** : Compris. Ça fait un peu pompeux, mais je vais le dire avec simplicité.
 
-**Josiane** : Tom, tu peux couper l'extrait de l'illustration sonore ? On l'a gardé par erreur.
+**Josiane** : Tom, tu peux retirer l'extrait de l'illustration sonore ? On l'a gardé par erreur.
 
 **Tom** : C'est fait. J'ai mis un fond neutre à la place, personne ne s'en rendra compte.
 
@@ -276,7 +284,7 @@
 
 **Clémence** : Ton papier était bon. Tu as su dire la chose sans la faire résonner.
 
-**Élise** : Merci. J'avais peur d'avoir trop concédé à votre argument, ou pas assez.
+**Élise** : Merci. J'avais peur d'avoir trop cédé à votre argument, ou pas assez.
 
 **Clémence** : La bonne mesure, c'est de pouvoir expliquer le choix à n'importe quel auditeur. Tu pourrais ?
 
@@ -318,7 +326,7 @@
 | 12 | Une corrélation n'est pas un lien causal. | C1 | [검증] 상관관계가 인과관계는 아니다 | 장면 7 |
 | 13 | n'a pas souhaité répondre | B2 | [보도] 답하지 않기로 했다 (중립적 표현) | 장면 9 |
 | 14 | Je voudrais consulter… / Il me faut une pièce d'identité | B1 | [문의] 열람하고 싶습니다 / 신분증이 필요합니다 | 장면 2 |
-| 15 | Une table près d'une prise, si c'est possible | A2 | [예약] 가능하면 콘센트 옆 자리로 | 장면 2 |
+| 15 | Une table près d'une prise électrique, si c'est possible | A2 | [예약] 가능하면 콘센트 옆 자리로 | 장면 2 |
 | 16 | vendre sa crédibilité à crédit | C1 | [논증] 신뢰를 외상으로 팔다 | 장면 10 |
 
 ---
@@ -363,7 +371,7 @@
 
 **Le bibliothécaire** : 안녕하세요. 이용증 있으세요?
 
-**Élise** : 아니요, 파리에 막 이사 왔어요. 오늘 만들 수 있나요?
+**Élise** : 아니요, 여기선 필요했던 적이 없어서요. 오늘 만들 수 있나요?
 
 **Le bibliothécaire** : 네, 신분증과 석 달 이내의 거주 증명서가 필요합니다.
 
@@ -405,7 +413,7 @@
 
 **Clémence** : 설명해 봐. 나이가 들어서 내가 지나치게 조심스러운 걸지도 모르지.
 
-**Élise** : 90만 명이 이미 봤어요. 우리가 아무 말 안 하면 아무도 검증 안 한다고 믿을 거예요.
+**Élise** : 수십만 명이 이미 봤어요. 우리가 아무 말 안 하면 아무도 검증 안 한다고 믿을 거예요.
 
 **Clémence** : 흠. 틀린 말은 아니야. 침묵이 인정으로 비칠 수도 있으니까.
 
@@ -415,23 +423,27 @@
 
 ### 장면 4. Le déjeuner de Tom — 구내식당, 13시
 
-**Tom** : 엘리즈! 오늘 낮엔 사서 같은 얼굴이네. 뭐 먹을래?
+**Le serveur** : 다음 분! 뭘 드릴까요?
 
-**Élise** : 모르겠어, 아직 생각에 잠겨 있어. 메뉴가 뭐야?
+**Élise** : 모르겠어요, 아직 생각에 잠겨 있어서요. 메뉴가 뭐죠?
 
-**Tom** : 오늘은 야채 그라탱이나 닭고기 밥이야. 그라탱은 괜찮고, 닭고기는 덜해.
+**Le serveur** : 오늘은 야채 그라탱이나 닭고기 밥입니다. 그라탱은 괜찮고, 닭고기는 덜해요.
 
-**Élise** : 그럼 그라탱 부탁해. 그리고 테이블에 놓을 물 한 병.
+**Élise** : 그럼 그라탱 부탁드려요. 그리고 테이블에 놓을 물 한 병이요.
 
-**Tom** : 여기. 출입증 카드로 낼래, 현금으로 낼래?
+**Le serveur** : 여기요. 출입증으로 내시겠어요, 현금으로 내시겠어요?
 
-**Élise** : 출입증으로 하면 월급에서 빠지는 거 아냐? 방식이 기억이 안 나.
+**Élise** : 출입증으로 하면 월급에서 빠지는 거 아닌가요? 방식이 기억이 안 나서요.
 
-**Tom** : 맞아. 요거트 고르면 후식 포함해서 9.5유로야.
+**Le serveur** : 맞습니다. 요거트를 고르시면 후식 포함해서 9.5유로예요.
 
-**Élise** : 그럼 플레인 요거트로. 같이 먹을래? 기술적인 질문이 하나 있어.
+**Élise** : 그럼 플레인 요거트로 할게요. 고맙습니다.
 
-**Tom** : 5분 뒤에 배식 끝나. 창가에 자리 하나 맡아 줘.
+**Tom** : 엘리즈! 오늘 낮엔 사서 같은 얼굴이네. 같이 앉아도 돼?
+
+**Élise** : 좋지. 기술적인 질문이 하나 있어.
+
+**Tom** : 말해 봐, 그래도 그라탱부터 먹어, 식어 가고 있어.
 
 **Élise** : 알았어. 발췌본을 더 잘 들리게 만들지 않으면서 인용할 방법을 생각했거든.
 
@@ -439,7 +451,7 @@
 
 **Élise** : 아무도 안 지키는 완벽한 규칙보다 정직한 임시방편이 나을 때도 있지.
 
-**Tom** : 그럼 오늘 저녁용으로 중립적인 배경음을 준비해 둘게요, 회의에서 네 안이 통과될 경우를 대비해서.
+**Tom** : 그럼 오늘 저녁용으로 중립적인 배경음을 준비해 둘게, 회의에서 네 안이 통과될 경우를 대비해서.
 
 ### 장면 5. La conférence de rédaction — 회의실, 14시
 
@@ -451,15 +463,19 @@
 
 **Clémence** : 우리가 공짜로 제공하는 메아리 속에 사는 것도 아니고요.
 
-**Gaspard** : 엘리즈, 절충안이 있다고 했죠. 소개해 봐요, 단 세 문장으로.
+**Gaspard** : 엘리즈, 절충안이 있다고 했지. 소개해 봐, 단 세 문장으로.
 
-**Élise** : 발췌본을 되풀이하면 힘이 실린다는 건 인정해요. 그렇지만 아무 말도 안 하면 네트워크에 빈 자리를 내주게 돼요. 그러니 문장의 내용이 아니라 확산이 조직적이라는 사실을 다루자는 겁니다.
+**Élise** : 발췌본을 되풀이하면 힘이 실린다는 건 인정해요. 그렇지만 아무 말도 안 하면 네트워크에 빈 자리를 내주게 돼요.
+
+**Gaspard** : 그래서 구체적으로 방송에서 뭘 다루지?
+
+**Élise** : 문장의 내용이 아니라, 확산이 조직적이라는 사실이에요.
 
 **Nadia** : 구체적으로 말하면 음성을 다시 틀지 않고, 발췌를 인용하지 않고, 설명만 하는 거죠.
 
 **Clémence** : 그렇다 칩시다. 하지만 "설명"조차 일종의 광고가 될 수 있어요.
 
-**Nadia** : 맞아요, 그래서 두 번째 조건이 있죠. 확인된 사실을 곁들일 때만 언급하는 거예요.
+**Nadia** : 맞아요, 그래서 두 번째 조건이 있죠. 확인된 사실이 곁들여진다는 조건에서만 언급하는 거예요.
 
 **Gaspard** : 세 번째 조건 후보는 확산 수치가 떨어지면 바로 멈추는 겁니다.
 
@@ -467,7 +483,7 @@
 
 **Yanis** : 그리고 청취자들에게 왜 이렇게 적게 다루는지도 말해야 해요. 투명성이 안심시켜 줘요.
 
-**Gaspard** : 채택합니다. 엘리즈는 기사, 야니스는 수치, 클레망스는 감수를 맡아요.
+**Gaspard** : 채택합니다. 엘리즈는 기사, 야니스는 수치, 클레망스 선배는 감수를 맡아 주세요.
 
 ### 장면 6. Le porte-parole de l'Alliance — 엘리즈의 자리, 전화, 16시
 
@@ -495,7 +511,7 @@
 
 **Le porte-parole** : 마음대로 하세요. 다만 우리 말을 왜곡하지는 마세요.
 
-**Élise** : 아무것도 왜곡하지 않습니다. 발언은 전부 인용하고, 원하시면 사전에 확인하실 수 있게 하겠습니다.
+**Élise** : 아무것도 왜곡하지 않습니다. 발언은 전부 인용하고, 원하시면 미리 읽어 보시게 하겠습니다.
 
 **Le porte-parole** : 필요 없습니다. 안녕히 계세요, 바렌 씨.
 
@@ -559,7 +575,7 @@
 
 **Josiane** : 마르크앙투안, 엘리즈의 원고 보고 계세요? 첫 문장을 읽어 보세요.
 
-**Marc-Antoine** : "토요일부터 장관의 것으로 알려진 녹음이 소셜 미디어에 돌고 있습니다." 고전적이고 효과적이네요.
+**Marc-Antoine** : "수요일부터 장관의 것으로 알려진 녹음이 소셜 미디어에 돌고 있습니다." 고전적이고 효과적이네요.
 
 **Josiane** : 좋아요. 다음엔 우리가 이를 틀지 않는다고 말하고, 이유를 10초 안에 설명하세요.
 

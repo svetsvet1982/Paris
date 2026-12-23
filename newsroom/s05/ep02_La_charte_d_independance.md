@@ -16,7 +16,7 @@
 
 ### 장면 1. Le renouvellement du bail — 엘리즈의 원룸, 아침 7시 30분
 
-**Le propriétaire** : Bonjour, mademoiselle Varenne. Je ne vous dérange pas ? Je passe avant de partir au travail.
+**Le propriétaire** : Bonjour, madame Varenne. Je ne vous dérange pas ? Je passe avant de partir au travail.
 
 **Élise** : Pas du tout, entrez. Je vous offre un café ? Je viens d'en préparer.
 
@@ -46,7 +46,7 @@
 
 ### 장면 2. L'idée de la charte — 뉴스룸, 9시
 
-**Nadia** : Tu as une mine fatiguée, Élise. Une nuit courte ?
+**Nadia** : Tu as l'air fatiguée, Élise. Une nuit courte ?
 
 **Élise** : Une négociation de bail à sept heures du matin, ça réveille mieux qu'un expresso.
 
@@ -56,11 +56,11 @@
 
 **Nadia** : Oui. Mais une charte, ce n'est pas un vœu pieux. Il faut des conditions précises, vérifiables.
 
-**Élise** : Par exemple, que le propriétaire s'interdise de nommer ou de révoquer le rédacteur en chef sans l'avis de la rédaction.
+**Élise** : Par exemple, que l'actionnaire s'interdise de nommer ou de révoquer le rédacteur en chef sans l'avis de la rédaction.
 
 **Nadia** : C'est un bon début. Le terme juridique est « avis conforme ». Note-le.
 
-**Élise** : Avis conforme. Donc l'avis de la rédaction s'impose au propriétaire, il ne se contente pas de le consulter.
+**Élise** : Avis conforme. Donc l'avis de la rédaction s'impose à l'actionnaire, il ne se contente pas de le consulter.
 
 **Nadia** : Précisément. Ensuite, la séparation entre la régie publicitaire et la rédaction.
 
@@ -128,9 +128,9 @@
 
 **La pharmacienne** : Neuf euros quarante, avec le remboursement partiel. Vous voulez un sac ?
 
-**Élise** : Non merci, je le mets dans mon sac. Je vous souhaite une bonne fin de journée.
+**Élise** : Non merci, je le mets dans mon sac. Bonne journée à vous.
 
-**La pharmacienne** : À vous aussi. Et reposez votre voix, mademoiselle.
+**La pharmacienne** : À vous aussi. Et reposez votre voix, madame.
 
 **Yanis** : Tu as trouvé ce qu'il te faut ? J'ai pris un chewing-gum à la menthe, ça compte ?
 
@@ -138,11 +138,11 @@
 
 ### 장면 5. La présentation à Bernard — 사장실, 14시
 
-**Bernard** : Asseyez-vous. J'ai vingt minutes avant mon appel avec les représentants d'Aldéric.
+**Bernard** : Asseyez-vous. J'ai une heure avant mon appel avec les représentants d'Aldéric.
 
 **Gaspard** : Nous serons brefs. Nous avons trois conditions, qui forment un tout, et d'autres demandes subsidiaires.
 
-**Bernard** : Je vous écoute. Je prends des notes.
+**Bernard** : Allez-y, je prends des notes. Commencez par ce qui compte le plus pour vous.
 
 **Nadia** : Première condition : que toute nomination à la tête de la rédaction soit soumise à l'avis conforme des journalistes.
 
@@ -150,7 +150,7 @@
 
 **Élise** : Un avis simple permet de nous écouter puis de nous ignorer. Nous ne signerons pas à ces conditions.
 
-**Bernard** : Vous parlez au nom de toute la rédaction, mademoiselle Varenne ?
+**Bernard** : Vous parlez au nom de toute la rédaction, madame Varenne ?
 
 **Élise** : Au nom de la délégation. Mais je suis convaincue que l'assemblée nous suivra.
 
@@ -196,7 +196,7 @@
 
 ### 장면 7. L'appel avec Aldéric — 사장실, 15시
 
-**Bernard** : Je vous mets le haut-parleur. Madame, vous m'entendez bien ? Je suis avec trois représentants de la rédaction.
+**Bernard** : Je vous mets sur haut-parleur. Madame, vous m'entendez bien ? Je suis avec trois représentants de la rédaction.
 
 **La déléguée d'Aldéric** : Je vous entends parfaitement. Bonjour à tous. Je suis ravie que vous nous rejoigniez.
 
@@ -208,13 +208,13 @@
 
 **La déléguée d'Aldéric** : Nous avons une règle : pas de clauses qui limitent notre liberté d'actionnaire. Mais discutons.
 
-**Élise** : Permettez-moi de préciser. Il ne s'agit pas de limiter votre liberté, mais d'encadrer son exercice.
+**Élise** : Permettez-moi de préciser. Il ne s'agit pas de limiter votre liberté, mais d'encadrer l'exercice de cette liberté.
 
-**La déléguée d'Aldéric** : Vous avez de belles formules, mademoiselle. Elles seront utiles à la table des négociations.
+**La déléguée d'Aldéric** : Vous avez de belles formules, madame. Elles seront utiles à la table des négociations.
 
 **Gaspard** : Nos conditions tiennent en trois points, et je vais vous les énoncer sans détour.
 
-**La déléguée d'Aldéric** : Je vous prie. Je note.
+**La déléguée d'Aldéric** : Je vous en prie, allez-y. Je note chaque point.
 
 **Gaspard** : Avis conforme de la rédaction sur les nominations, étanchéité avec la régie, et engagement pour cinq ans minimum.
 
@@ -246,7 +246,7 @@
 
 **Élise** : Cela sonne mieux que ce que j'aurais dit sur le moment.
 
-**Clémence** : Ce que tu aurais dit, c'était probablement trop émotif. Tu progresses, ma petite.
+**Clémence** : Ce que tu aurais dit aurait probablement été trop émotif. Tu progresses, ma petite.
 
 **Élise** : Merci, Clémence. Vous êtes la première personne ici à m'avoir parlé sans détour.
 
@@ -256,11 +256,11 @@
 
 ### 장면 9. La réponse au propriétaire — 엘리즈의 원룸, 저녁 7시
 
-**Le propriétaire** : Allô, mademoiselle Varenne ? C'est votre propriétaire. Vous aviez promis de me répondre ce soir.
+**Le propriétaire** : Allô, madame Varenne ? C'est votre propriétaire. Vous aviez promis de me répondre ce soir.
 
 **Élise** : Bonsoir, monsieur. Oui, j'y ai réfléchi. J'accepte quarante euros, à une condition.
 
-**Le propriétaire** : Encore une condition ? Vous êtes redoutable, mademoiselle !
+**Le propriétaire** : Encore une condition ? Vous êtes redoutable, madame !
 
 **Élise** : Que le menuisier vienne avant la signature, et que cela figure dans l'avenant. Tout simplement.
 
@@ -276,11 +276,11 @@
 
 **Élise** : C'est promis, j'ai acheté du sirop. À bientôt.
 
-**Le propriétaire** : À bientôt, mademoiselle.
+**Le propriétaire** : À bientôt, madame.
 
 **Gaspard** : Élise ? Je suis passé chez toi, la porte était ouverte.
 
-**Élise** : Gaspard ! Vous... enfin, tu m'as fait peur. Je négociais mon bail. Qu'est-ce qui t'amène ?
+**Élise** : Gaspard ! Tu m'as fait peur. Je négociais mon bail. Qu'est-ce qui t'amène ?
 
 **Gaspard** : Le texte de la charte est prêt. J'ai pensé que tu voudrais le relire avant qu'on l'envoie.
 
@@ -329,7 +329,7 @@
 | 7 | Il est hors de question que + 접속법 | C1 | [조건 요구] ~는 절대 안 됩니다 | 장면 3 |
 | 8 | une ligne rouge | C1 | [협상] 넘어서는 안 될 선 | 장면 3 |
 | 9 | noyau dur | C1 | [협상] 핵심 원칙 | 장면 3 |
-| 10 | Que puis-je pour vous ? | A2 | [약국] 무엇을 도와드릴까요? | 장면 4 |
+| 10 | Que puis-je pour vous ? | B1 | [약국] 무엇을 도와드릴까요? | 장면 4 |
 | 11 | J'ai la gorge qui gratte | B1 | [약국] 목이 간질거립니다 | 장면 4 |
 | 12 | à prendre avant ou après les repas | B1 | [약국] 식전/식후 복용 | 장면 4 |
 | 13 | une carte postale | C1 | [비유] 제재 없는 계약은 엽서에 불과하다 | 장면 5 |
@@ -406,7 +406,7 @@
 
 ### 장면 3. Hiérarchiser les exigences — 소회의실, 10시 30분
 
-**Gaspard** : 다 왔나요? 좋습니다. 조건 목록을 정할 시간은 두 시간입니다.
+**Gaspard** : 다 왔어? 좋아. 조건 목록을 정할 시간은 두 시간이야.
 
 **Clémence** : 모든 협상의 첫 번째 규칙입니다. 양보할 수 있는 것과 절대 양보하지 않을 것을 아는 것이죠.
 
@@ -468,11 +468,11 @@
 
 ### 장면 5. La présentation à Bernard — 사장실, 14시
 
-**Bernard** : 앉으세요. 알데릭 대표들과 통화하기 전까지 20분 있습니다.
+**Bernard** : 앉으세요. 알데릭 대표들과 통화하기 전까지 한 시간 있습니다.
 
 **Gaspard** : 짧게 하겠습니다. 한 덩어리로 묶인 세 가지 조건과 그 밖의 부차적 요구가 있습니다.
 
-**Bernard** : 듣겠습니다. 메모하죠.
+**Bernard** : 시작하세요, 메모하겠습니다. 가장 중요한 것부터 말씀하세요.
 
 **Nadia** : 첫 번째 조건: 편집국 수장 임명은 모두 기자들의 구속력 있는 의견을 거쳐야 합니다.
 
@@ -544,7 +544,7 @@
 
 **Gaspard** : 저희 조건은 세 가지로 요약되며 돌려 말하지 않고 말씀드리겠습니다.
 
-**La déléguée d'Aldéric** : 말씀하세요. 적겠습니다.
+**La déléguée d'Aldéric** : 말씀하세요. 항목마다 적겠습니다.
 
 **Gaspard** : 임명에 대한 편집국의 구속력 있는 의견, 광고 대행사와의 완전한 분리, 그리고 최소 5년의 약속입니다.
 
@@ -576,11 +576,11 @@
 
 **Élise** : 제가 그 자리에서 했을 말보다 훨씬 듣기 좋네요.
 
-**Clémence** : 네가 했을 말은 아마 너무 감정적이었을 거예요. 발전하고 있어요, 아가.
+**Clémence** : 엘리즈가 했을 말은 아마 너무 감정적이었을 거예요. 발전하고 있어요, 우리 막내.
 
 **Élise** : 고마워요, 클레망스. 여기서 처음으로 저한테 돌려 말하지 않고 얘기해 주신 분이에요.
 
-**Clémence** : 첫 번째일 뿐이죠, 가스파르한테 불공평하면 안 돼요. 멀리 갈 거예요, 내 말을 믿어요.
+**Clémence** : 첫 번째일 뿐이죠, 가스파르한테 불공평하면 안 돼요. 멀리 갈 거예요, 제 말을 믿어요.
 
 **Élise** : 실망시키지 않도록 노력할게요.
 
@@ -610,7 +610,7 @@
 
 **Gaspard** : 엘리즈? 네 집에 들렀는데 문이 열려 있더라.
 
-**Élise** : 가스파르! 선배... 아니, 놀랐잖아요. 월세 협상 중이었어요. 무슨 일이에요?
+**Élise** : 가스파르! 놀랐잖아요. 월세 협상 중이었어요. 무슨 일이에요?
 
 **Gaspard** : 헌장 문안이 준비됐어. 보내기 전에 네가 다시 읽고 싶어 할 것 같아서.
 

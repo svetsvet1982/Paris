@@ -68,7 +68,7 @@
 
 **Gaspard** : Fusionner, automatiser... Tu sais que Josiane fait bien plus que lancer des jingles ?
 
-**Bernard** : Je le sais. Elle a sauvé mon émission plus d'une fois. Mais les chiffres ne tiennent pas compte de la reconnaissance.
+**Bernard** : Je le sais. Elle a sauvé plus d'une émission. Mais les chiffres ne tiennent pas compte de la reconnaissance.
 
 **Nadia** : Les chiffres tiennent compte de ce qu'on leur donne. Avez-vous chiffré ce que coûterait son absence ?
 
@@ -114,7 +114,7 @@
 
 **Tom** : Je viens d'apprendre la nouvelle. Bernard a fini par tout me dire. Je suis désolé, vraiment.
 
-**Josiane** : Désolé ne sert à rien. Ils vont t'enlever à toi aussi, tu sais. Un poste technique est dans la liste.
+**Josiane** : Désolé ne sert à rien. Ils vont peut-être te supprimer, toi aussi, tu sais. Un poste technique figure sur la liste.
 
 **Tom** : Je m'en doutais. Mais ce soir, on va diffuser l'émission comme d'habitude, et c'est ce qui compte.
 
@@ -158,7 +158,7 @@
 
 **Nadia** : Parfait. Chaque phrase commence par « je me sens ». C'est exactement la formule.
 
-**Josiane** : Colonne de droite : je sais que le poste existe depuis vingt-deux ans... mais je ne sais rien d'autre.
+**Josiane** : Colonne de droite : je sais que j'occupe ce poste depuis vingt-deux ans... mais je ne sais rien d'autre.
 
 **Élise** : Tu sais aussi que Bernard n'a pas chiffré le coût de ton départ. C'est ce que Nadia a relevé.
 
@@ -182,9 +182,9 @@
 
 **Élise** : Non, ce sera tout. Combien je vous dois ?
 
-**La boulangère** : Neuf euros soixante. Vous avez la monnaie ? Je n'ai plus beaucoup de pièces.
+**La boulangère** : Treize euros dix. Vous avez la monnaie ? Je n'ai plus beaucoup de pièces.
 
-**Élise** : J'ai dix euros pile, gardez le reste pour le pourboire.
+**Élise** : J'ai quinze euros pile, gardez le reste pour le pourboire.
 
 **La boulangère** : Merci, c'est gentil. Dites, vous êtes de la radio, n'est-ce pas ? Je vous ai reconnues à vos badges.
 
@@ -200,7 +200,7 @@
 
 **La boulangère** : Allons, ne vous découragez pas. Un éclair, ça se partage, avec une amie.
 
-**Élise** : Je la tiens à l'œil, madame. À demain !
+**Élise** : Je veille sur elle, madame. À demain !
 
 ### 장면 7. Les chiffres de Josiane — 사장실, 오후 3시
 
@@ -214,7 +214,7 @@
 
 **Josiane** : Un calcul, à partir du tarif d'une minute d'antenne aux heures de pointe. Je peux vous montrer le détail.
 
-**Bernard** : Bien. Continuez.
+**Bernard** : Bien. Et pour les animateurs, quel est l'effet concret ?
 
 **Josiane** : Deuxième fait : sans réalisatrice, c'est le présentateur qui gère son propre minutage. Cela coûte en moyenne dix minutes par émission.
 
@@ -224,9 +224,9 @@
 
 **Bernard** : Je ne l'avais pas évalué ainsi. C'est un argument sérieux.
 
-**Josiane** : Troisième fait : le poste de réalisation coûte soixante-deux mille euros par an, charges comprises. Le plan d'économies vise six cent mille.
+**Josiane** : Troisième fait : le poste de réalisation coûte soixante-deux mille euros par an, charges comprises. Le plan d'économies vise trois cent quatre-vingt mille.
 
-**Bernard** : Soit dix pour cent de l'objectif, en effet. Vous avez bien préparé votre dossier.
+**Bernard** : Soit environ seize pour cent de l'objectif, en effet. Vous avez bien préparé votre dossier.
 
 **Josiane** : Et je précise ce que je ne sais pas : je ne sais pas si ce poste suffit à sauver la radio. Je veux seulement qu'on regarde tout.
 
@@ -260,7 +260,7 @@
 
 **Bernard** : C'est parfaitement légitime. Vous les aurez demain, avant dix-sept heures.
 
-**Josiane** : Dans ce cas, je retourne à ma régie. Le journal de quinze heures ne se fera pas tout seul.
+**Josiane** : Dans ce cas, je retourne à ma régie. Le journal de dix-sept heures ne se fera pas tout seul.
 
 ### 장면 9. Le geste de Marc-Antoine — 스튜디오 복도, 오후 4시
 
@@ -302,7 +302,7 @@
 
 **Josiane** : Je sais que rien n'est gagné. Je sais que Bernard m'a écoutée, et que Marc-Antoine peut être digne. Deux surprises en une journée.
 
-**Tom** : Et moi ? Je ne suis pas dans les faits ? Je t'ai donné un verre d'eau et ma porte.
+**Tom** : Et moi ? Je ne suis pas dans les faits ? J'ai gardé ta porte et proposé un verre d'eau.
 
 **Josiane** : Toi, tu es dans la colonne des miracles, Tom. Ni émotion ni fait, une catégorie à part.
 
@@ -310,7 +310,7 @@
 
 **Élise** : Plus sérieusement, merci de m'avoir appris cette méthode. Je l'utiliserai, notamment en direct.
 
-**Josiane** : C'est Nadia qui te l'a apprise, moi je l'ai seulement appliquée. Et mal, au début.
+**Josiane** : C'est Nadia qui me l'a apprise, moi je l'ai seulement appliquée. Et mal, au début.
 
 **Tom** : Allez, rentre chez toi. Je ferme la régie, tu as mérité ta soirée.
 
@@ -342,9 +342,9 @@
 | 12 | Vous avez ma parole | B2 | [약속] 약속드립니다 | 장면 8 |
 | 13 | Je voudrais envoyer ce colis à Nantes | A2 | [우체국] 이 소포를 낭트로 보내고 싶어요 | 장면 1 |
 | 14 | envoi suivi ou envoi simple | B1 | [우체국] 추적 발송 / 일반 발송 | 장면 1 |
-| 15 | un carnet de dix timbres | B1 | [우체국] 우표 열 장 묶음 | 장면 1 |
+| 15 | des timbres, un carnet de dix | B1 | [우체국] 우표 열 장 묶음 주세요 | 장면 1 |
 | 16 | Une fois n'est pas coutume | B2 | [일상] 가끔은 괜찮다 | 장면 6 |
-| 17 | Qu'est-ce qui vous ferait plaisir ? | A2 | [주문] 뭐가 드시고 싶으세요? | 장면 6 |
+| 17 | Qu'est-ce qui vous ferait plaisir ? | B1 | [주문] 뭐가 드시고 싶으세요? | 장면 6 |
 | 18 | Courage | B1 | [격려] 힘내세요 | 장면 9 |
 
 ---
@@ -387,7 +387,7 @@
 
 **Bernard** : 와 줘서 고맙습니다. 알데릭이 요청한 비용 절감 계획의 초안을 보여 드려야 합니다.
 
-**Gaspard** : 요청입니까, 요구입니까? 뉘앙스가 있겠지.
+**Gaspard** : 요청이야, 요구야? 뉘앙스가 있겠지.
 
 **Bernard** : 요구 맞아, 솔직히 말하자면. 서명 전에 인건비를 12퍼센트 줄이라는 거야.
 
@@ -405,7 +405,7 @@
 
 **Gaspard** : 합치고, 자동화한다... 조지안이 징글 틀어 주는 것보다 훨씬 많은 일을 한다는 건 알지?
 
-**Bernard** : 알아. 그녀는 내 방송을 한두 번 구한 게 아니야. 하지만 수치는 감사를 고려하지 않아.
+**Bernard** : 알아. 그녀는 방송을 한두 번 구한 게 아니야. 하지만 수치는 감사를 고려하지 않아.
 
 **Nadia** : 수치는 주어진 것만 반영해요. 그녀가 없을 때 드는 비용은 계산해 보셨나요?
 
@@ -445,41 +445,41 @@
 
 ### 장면 4. Dans la cabine — 스튜디오 조정실, 11시 30분
 
-**Tom** : 조지안? 얼굴이 하얘. 앉아, 물 한 잔 줄게.
+**Tom** : 조지안? 얼굴이 하얘요. 앉아요, 물 한 잔 드릴게요.
 
-**Josiane** : 물은 필요 없어, 톰. 22년을 엑셀 표로 대체한다는 게 어떻게 가능한지 알고 싶을 뿐이야.
+**Josiane** : 물은 필요 없어요, 톰. 22년을 엑셀 표로 대체한다는 게 어떻게 가능한지 알고 싶을 뿐이에요.
 
-**Tom** : 방금 소식을 들었어. 베르나르가 결국 다 말해 줬어. 정말 미안해.
+**Tom** : 방금 소식을 들었어요. 베르나르가 결국 다 말해 줬어요. 정말 미안해요.
 
-**Josiane** : 미안하다는 말은 소용없어. 널 자를 수도 있어, 알지? 기술직 한 자리가 목록에 있거든.
+**Josiane** : 미안하다는 말은 소용없어요. 톰도 잘릴 수 있어요, 알죠? 기술직 한 자리가 목록에 있거든요.
 
-**Tom** : 짐작했어. 하지만 오늘 저녁에도 평소처럼 방송을 내보낼 거고, 그게 중요한 거야.
+**Tom** : 짐작했어요. 하지만 오늘 저녁에도 평소처럼 방송을 내보낼 거고, 그게 중요한 거죠.
 
-**Josiane** : 설교하지 마. 난 화가 나고 무섭고, 왜 그걸 감춰야 하는지 모르겠어.
+**Josiane** : 설교하지 마요. 전 화가 나고 무섭고, 왜 그걸 감춰야 하는지 모르겠어요.
 
-**Tom** : 설교하는 게 아니야. 이해했다고 말하는 거야. 그리고 너 혼자가 아니라는 것도.
+**Tom** : 설교하는 게 아니에요. 이해했다고 말하는 거예요. 그리고 혼자가 아니라는 것도요.
 
-**Josiane** : 직장에서 운 적이 없어. 이런 모습 보이고 싶지 않았어.
+**Josiane** : 직장에서 운 적이 없어요. 이런 모습 보이고 싶지 않았어요.
 
-**Tom** : 울고 싶으면 울어. 여기는 노크 없이 아무도 안 들어와. 내가 문을 지킬게.
+**Tom** : 울고 싶으면 우세요. 여기는 노크 없이 아무도 안 들어와요. 제가 문을 지킬게요.
 
-**Josiane** : 고마워. 넌 어떻게 느끼는지 말해 줘. 내 분노만 안고 있고 싶지 않아.
+**Josiane** : 고마워요. 톰은 어떻게 느끼는지 말해 줘요. 내 분노만 안고 있고 싶지 않아요.
 
-**Tom** : 난 지진이 난 것 같아. 다 서 있는데 더는 예전처럼 안 버티는 느낌이야.
+**Tom** : 저는 지진이 난 것 같아요. 다 서 있는데 더는 예전처럼 버텨 주지 않는 느낌이에요.
 
-**Josiane** : 가끔 그런 비유를 하더라! 정말 딱 그 느낌이야.
+**Josiane** : 가끔 그런 비유를 하네요! 정말 딱 그 느낌이에요.
 
-**Tom** : 자, 차라도 한 잔. 엘리즈가 근처에 있을 거야, 불러 올게.
+**Tom** : 자, 차라도 한 잔 해요. 엘리즈가 근처에 있을 거예요, 불러 올게요.
 
-**Josiane** : 그 애가 동정 어린 젊은 눈으로 날 쳐다볼 텐데. 못 견디겠어.
+**Josiane** : 그 애가 동정 어린 젊은 눈으로 날 쳐다볼 텐데요. 못 견디겠어요.
 
-**Tom** : 친구의 눈으로 볼 거야, 조지안. 그건 달라.
+**Tom** : 친구의 눈으로 볼 거예요, 조지안. 그건 달라요.
 
 ### 장면 5. Distinguer ce qu'on ressent de ce qu'on sait — 스튜디오 조정실, 12시
 
 **Élise** : 조지안, 저 왔어요. 톰이 얘기해 줬어요. 아무 말 안 할게요, 곁에 앉고 싶었어요.
 
-**Josiane** : 고마워, 엘리즈. 연설보다 훨씬 다정하네.
+**Josiane** : 고마워요, 엘리즈. 연설보다 훨씬 다정하네요.
 
 **Nadia** : 저도 왔어요. 마음에 안 들 수도 있는 제안을 하나 갖고요.
 
@@ -495,9 +495,9 @@
 
 **Nadia** : 완벽해요. 모든 문장이 "나는 ~라고 느낀다"로 시작하죠. 정확히 그 형식이에요.
 
-**Josiane** : 오른쪽 칸: 이 자리는 22년 전부터 있었다는 건 알아요... 그 밖에는 아무것도 몰라요.
+**Josiane** : 오른쪽 칸: 제가 이 자리에서 22년째 일해 왔다는 건 알아요... 그 밖에는 아무것도 몰라요.
 
-**Élise** : 베르나르가 당신이 떠날 때의 비용을 계산하지 않았다는 것도 알잖아요. 나디아가 지적한 거예요.
+**Élise** : 베르나르가 조지안이 떠날 때의 비용을 계산하지 않았다는 것도 알잖아요. 나디아가 지적한 거예요.
 
 **Josiane** : 맞아요. 생각을 못 했네요. 내가 직접 계산해야겠어요.
 
@@ -519,9 +519,9 @@
 
 **Élise** : 아니요, 이게 전부예요. 얼마예요?
 
-**La boulangère** : 9유로 60센트입니다. 잔돈 있으세요? 동전이 얼마 없어서요.
+**La boulangère** : 13유로 10센트입니다. 잔돈 있으세요? 동전이 얼마 없어서요.
 
-**Élise** : 딱 10유로예요, 나머지는 팁으로 가지세요.
+**Élise** : 딱 15유로예요, 나머지는 팁으로 가지세요.
 
 **La boulangère** : 고마워요, 친절하시네요. 그런데 라디오 방송국 분들이죠? 배지 보고 알았어요.
 
@@ -537,7 +537,7 @@
 
 **La boulangère** : 자, 낙담하지 마세요. 에클레르는 친구와 나눠 먹는 거예요.
 
-**Élise** : 제가 잘 지켜볼게요, 아주머니. 내일 봬요!
+**Élise** : 제가 곁에서 챙길게요, 아주머니. 내일 봬요!
 
 ### 장면 7. Les chiffres de Josiane — 사장실, 오후 3시
 
@@ -551,7 +551,7 @@
 
 **Josiane** : 프라임 시간대 1분 방송 요금에서 나온 계산입니다. 내역을 보여 드릴 수 있어요.
 
-**Bernard** : 좋습니다. 계속하세요.
+**Bernard** : 좋습니다. 그럼 진행자들에게는 구체적으로 어떤 영향이 있죠?
 
 **Josiane** : 두 번째 사실: 연출이 없으면 진행자가 자기 시간 관리를 직접 해야 합니다. 방송당 평균 10분이 더 드는 셈이죠.
 
@@ -561,9 +561,9 @@
 
 **Bernard** : 그렇게 평가해 보진 않았습니다. 진지한 논거네요.
 
-**Josiane** : 세 번째 사실: 연출직은 사회보험 포함 연 6만 2천 유로입니다. 절감 계획의 목표는 60만 유로고요.
+**Josiane** : 세 번째 사실: 연출직은 사회보험 포함 연 6만 2천 유로입니다. 절감 계획의 목표는 38만 유로고요.
 
-**Bernard** : 목표의 10퍼센트라는 거죠. 자료를 잘 준비하셨군요.
+**Bernard** : 목표의 16퍼센트쯤이라는 거죠. 자료를 잘 준비하셨군요.
 
 **Josiane** : 모르는 것도 분명히 말씀드리죠. 이 자리가 방송국을 살릴 수 있는지는 모릅니다. 모든 걸 살펴 달라는 것뿐입니다.
 
@@ -597,64 +597,64 @@
 
 **Bernard** : 아주 정당한 요구입니다. 내일 17시 전에 받으실 겁니다.
 
-**Josiane** : 그럼 조정실로 돌아가겠습니다. 15시 뉴스는 저절로 나가지 않으니까요.
+**Josiane** : 그럼 조정실로 돌아가겠습니다. 17시 뉴스는 저절로 나가지 않으니까요.
 
 ### 장면 9. Le geste de Marc-Antoine — 스튜디오 복도, 오후 4시
 
-**Marc-Antoine** : 조지안, 잠깐 얘기할 시간 있어? 점심때 소식을 들었어.
+**Marc-Antoine** : 조지안, 잠깐 얘기할 시간 있어요? 점심때 소식을 들었어요.
 
-**Josiane** : 요즘엔 말 나눌 몇 분밖에 없어. 들을게.
+**Josiane** : 요즘엔 말 나눌 몇 분밖에 없어요. 들을게요.
 
-**Marc-Antoine** : 계획에 보탬이 되도록 베르나르에게 내 출연료를 15퍼센트 깎자고 제안했어.
+**Marc-Antoine** : 계획에 보탬이 되도록 베르나르에게 제 출연료를 15퍼센트 깎자고 제안했어요.
 
-**Josiane** : 네가? 경비 영수증 한 푼까지 세는 네가?
+**Josiane** : 마르크앙투안이요? 경비 영수증 한 푼까지 세는 분이요?
 
-**Marc-Antoine** : 사람들이 날 어떻게 말하는지 알아. 하지만 너 없이는 방송 하나도 못 했을 거야, 알잖아.
+**Marc-Antoine** : 사람들이 저를 어떻게 말하는지 알아요. 하지만 조지안 없이는 방송 하나도 못 했을 거예요, 알잖아요.
 
-**Josiane** : 고마워. 하지만 나 때문이 아니라 옳기 때문에 해.
+**Josiane** : 고마워요. 하지만 나 때문이 아니라 옳기 때문에 하세요.
 
-**Marc-Antoine** : 둘 다라고 해 줘. 난 허영심이 많을 뿐 배은망덕하진 않아.
+**Marc-Antoine** : 둘 다라고 해 줘요. 전 허영심이 많을 뿐 배은망덕하진 않아요.
 
-**Josiane** : 그 구분을 적어 둘게. 걱정 마, 잊지 않을게.
+**Josiane** : 그 구분을 적어 둘게요. 걱정 마요, 잊지 않을게요.
 
-**Marc-Antoine** : 방송에서 네 자리를 지키는 데 도울 수 있다면 쇼로 만들지 않고 도울게.
+**Marc-Antoine** : 방송에서 조지안의 자리를 지키는 데 도울 수 있다면 쇼로 만들지 않고 도울게요.
 
-**Josiane** : 방송에서는 안 돼. 사적인 일과 공적인 일을 섞으면 안 되니까. 그래도 마음은 고마워.
+**Josiane** : 방송에서는 안 돼요. 사적인 일과 공적인 일을 섞으면 안 되니까요. 그래도 마음은 고마워요.
 
-**Marc-Antoine** : 물론 네 말이 맞아. 그럼 입을 다물게, 나한텐 그것만으로도 대단한 일이야.
+**Marc-Antoine** : 물론 맞는 말씀이에요. 그럼 입을 다물게요, 저한텐 그것만으로도 대단한 일이죠.
 
-**Josiane** : 기억해 둘게. 자, 16시야, 인터뷰 준비해야지.
+**Josiane** : 기억해 둘게요. 자, 16시예요, 인터뷰 준비해야죠.
 
-**Marc-Antoine** : 분부대로. 그리고 조지안... 힘내.
+**Marc-Antoine** : 분부대로 하죠. 그리고 조지안... 힘내요.
 
-**Josiane** : 고마워, 마르크앙투안. 네가 해 준 말이라 더 의미 있어.
+**Josiane** : 고마워요, 마르크앙투안. 마르크앙투안이 해 준 말이라 더 의미 있어요.
 
 ### 장면 10. Le soir — 스튜디오 조정실, 저녁 7시
 
 **Élise** : 이 하루를 보내고 어때요? 괜찮냐고 묻는 건 아니에요.
 
-**Josiane** : 피곤하고, 후련하고, 조금은 자랑스러워. 감정 칸은 이거야.
+**Josiane** : 피곤하고, 후련하고, 조금은 자랑스러워요. 감정 칸은 이거예요.
 
 **Élise** : 사실 칸은요?
 
-**Josiane** : 아무것도 이기지 못했다는 건 알아. 베르나르가 내 말을 들었고 마르크앙투안이 품위 있을 수 있다는 것도. 하루에 놀랄 일이 둘이야.
+**Josiane** : 아무것도 이기지 못했다는 건 알아요. 베르나르가 제 말을 들었고 마르크앙투안이 품위 있을 수 있다는 것도요. 하루에 놀랄 일이 둘이에요.
 
-**Tom** : 난? 난 사실에 안 들어가? 물 한 잔이랑 문을 지켜 줬잖아.
+**Tom** : 저는요? 저는 사실에 안 들어가요? 문도 지키고 물 한 잔도 권했잖아요.
 
-**Josiane** : 넌 기적 칸에 있어, 톰. 감정도 사실도 아닌 특별한 분류지.
+**Josiane** : 톰은 기적 칸에 있어요. 감정도 사실도 아닌 특별한 분류죠.
 
-**Tom** : 기꺼이 받아들일게. 나한테 딱 맞는 분류네.
+**Tom** : 기꺼이 받아들일게요. 저한테 딱 맞는 분류네요.
 
 **Élise** : 진지하게 말하자면 이 방법을 알려 줘서 고마워요. 특히 생방송에서 쓸 거예요.
 
-**Josiane** : 알려 준 건 나디아야, 난 적용했을 뿐이고. 처음엔 서툴렀지.
+**Josiane** : 알려 준 건 나디아예요, 전 적용했을 뿐이고요. 처음엔 서툴렀죠.
 
-**Tom** : 자, 집에 가. 조정실은 내가 닫을게, 오늘 저녁은 쉴 자격이 있어.
+**Tom** : 자, 집에 가요. 조정실은 제가 닫을게요, 오늘 저녁은 쉴 자격이 있어요.
 
-**Josiane** : 갈게. 하지만 내일은 둘 다 절감 계획을 한 줄씩 보고해 줘.
+**Josiane** : 갈게요. 하지만 내일은 두 사람 다 절감 계획을 한 줄씩 보고해 줘요.
 
 **Élise** : 약속해요, 9시부터요. 좋은 저녁 보내요, 조지안.
 
-**Tom** : 푹 자. 기술자의 명령이야.
+**Tom** : 푹 자요. 기술자의 명령이에요.
 
 *((조지안, 외투를 입으며) 해결된 건 없지만 이 폭풍 속에서 더는 혼자가 아니다.)*

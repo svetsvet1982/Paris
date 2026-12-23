@@ -1,13 +1,13 @@
 @title: Erreur de chiffre (수치 오류)
 @season: S1 · L'Antenne
 @ep: 8
-@place: 파리 — 엘리즈의 원룸(전화), 카페, Radio Lanterne 편집국·스튜디오
+@place: 파리 — 엘리즈의 집(전화), 카페, Radio Lanterne 편집국·스튜디오
 @skill: 사과와 정정 표현 (Je me suis trompée / Je rectifie / Toutes mes excuses)
 @daily: 집주인에게 수도 고장 신고, 카페 계산대 대화
 @level: B1→B2 (일상 50% / 업무 40% / 고급 10%)
 @summary: 엘리즈가 방송에서 산부인과의 연간 분만 건수를 열 배로 잘못 말한다. 나디아가 이를 잡아내고, 가스파르는 변명 없이 빠르고 분명하게 고치라고 가르친다. 엘리즈는 정정 멘트를 직접 쓰고 다음 방송에서 읽는다.
 
-## 1. Une fuite sous l'évier — 엘리즈의 원룸, 아침 7시, 전화
+## 1. Une fuite sous l'évier — 엘리즈의 집, 아침 7시, 전화
 Élise: Allô, monsieur Bertin ? C'est Élise Varenne, votre locataire du quatrième étage. || 여보세요, 베르탱 씨? 사 층 세입자 엘리즈 바렌입니다.
 Le propriétaire: Bonjour, mademoiselle. Il est très tôt, il y a un problème ? || 안녕하세요, 아가씨. 아주 이른 시간인데 문제가 있나요?
 Élise: Oui, il y a une fuite sous l'évier de la cuisine. L'eau coule depuis hier soir. || 네, 부엌 싱크대 아래에서 물이 새요. 어제 저녁부터 계속 흘러요.
@@ -52,7 +52,7 @@ Marc-Antoine: Il est onze heures, retour à Saint-Aubin avec Élise Varenne. Où
 Élise: Bonjour, Marc-Antoine. La maternité accueille chaque année mille quatre cents naissances environ. || 안녕하세요, 마르크앙투안. 해당 산부인과에서는 매년 약 천사백 건의 출산이 이뤄집니다.
 Marc-Antoine: Mille quatre cents ! C'est énorme pour un si petit service, non ? || 천사백 건이라니! 이렇게 작은 병동에는 엄청난 숫자 아닌가요?
 Élise: Oui, c'est un service très sollicité, et sa fermeture inquiète beaucoup de familles. || 네, 이용이 아주 많은 병동이고, 폐쇄 소식에 많은 가족이 걱정하고 있습니다.
-Marc-Antoine: Et si le service ferme, où iront ces mille quatre cents familles chaque année ? || 병동이 닫으면 매년 이 천사백 가정은 어디로 갑니까?
+Marc-Antoine: Et si le service ferme, où iront ces mille quatre cents familles chaque année ? || 병동이 문을 닫으면 매년 그 천사백 가정은 어디로 갑니까?
 Élise: Elles devraient aller à l'hôpital le plus proche, à une trentaine de kilomètres. || 약 삼십 킬로미터 떨어진 가장 가까운 병원으로 가야 할 겁니다.
 Josiane: Marc-Antoine, on est un peu juste en temps. Une dernière question, et tu enchaînes sur le trafic. || 마르크앙투안, 시간이 빠듯해요. 질문 하나만 더 하고 교통 정보로 넘어가요.
 Marc-Antoine: Dernière question : les élus locaux se mobilisent-ils face à cette situation ? || 마지막 질문입니다. 이 상황에 지역 선출직들은 움직이고 있습니까?
@@ -63,13 +63,13 @@ Tom: Merci, Marc-Antoine. Pas de bouchon majeur ce matin, juste un peu de ralent
 ## 5. Une alerte dans la régie — 조정실, 11시 05분
 Nadia: Josiane, arrête tout un instant. Elle a dit quoi comme chiffre, tout à l'heure ? || 조지안, 잠깐만. 아까 엘리즈가 무슨 수치를 말했어?
 Josiane: Mille quatre cents naissances par an. Pourquoi, il y a un problème ? || 연간 천사백 건. 왜, 문제 있어?
-Nadia: Oui. C'est cent quarante dans son dossier, pas mille quatre cents. Elle a décalé la virgule. || 응. 자료엔 백사십이지 천사백이 아니야. 자리를 한 자리 잘못 옮겼어.
+Nadia: Oui. C'est cent quarante dans son dossier, pas mille quatre cents. Elle a rajouté un zéro. || 응. 자료엔 백사십이지 천사백이 아니야. 영을 하나 더 붙였어.
 Josiane: Tu es sûre ? Parce que Marc-Antoine l'a répété deux fois à l'antenne. || 확실해? 마르크앙투안이 방송에서 두 번이나 따라 말했는데.
 Nadia: Absolument sûre, j'ai vérifié le rapport avec elle ce matin. On est dix fois trop haut. || 완전히 확신해, 오늘 아침 같이 보고서를 확인했어. 열 배나 부풀려졌어.
 Josiane: Mince. Je préviens Gaspard, il voudra rectifier avant le journal de midi. || 이런. 가스파르에게 알릴게, 정오 뉴스 전에 바로잡고 싶어 할 거야.
 Nadia: Non, laisse-moi lui en parler. Et ne dis rien à Élise avant qu'on ait décidé de la marche à suivre. || 아니, 내가 말할게. 그리고 대응 방식을 정하기 전까진 엘리즈한테 아무 말도 하지 마.
 Josiane: D'accord, mais ne tardons pas. Chaque minute, des auditeurs retiennent ce chiffre. || 알겠어, 하지만 지체하지 말자. 일 분 일 분 청취자들이 그 수치를 기억하고 있어.
-Nadia: Je sais. Je vais le voir maintenant, dis à Élise de nous rejoindre dans son bureau. || 알아. 지금 가서 말할게, 엘리즈에게 그의 사무실로 오라고 전해 줘.
+Nadia: Je sais. Je vais le voir maintenant, dis à Élise de nous rejoindre dans le bureau de Gaspard. || 알아. 지금 가서 말할게, 엘리즈에게 가스파르 사무실로 오라고 전해 줘.
 Josiane: Je m'en occupe. Courage, ça arrive à tout le monde. || 내가 할게. 힘내, 누구에게나 있는 일이야.
 
 ## 6. L'erreur est découverte — 가스파르의 사무실, 11시 15분
@@ -112,13 +112,13 @@ Marc-Antoine: Cent quarante, donc dix fois moins que ce que vous avez annoncé t
 Élise: Exactement. Ce chiffre vient de l'agence régionale de santé. Toutes mes excuses auprès des auditeurs. || 맞습니다. 이 수치는 지역 보건청에서 나온 것입니다. 청취자 여러분께 사과드립니다.
 Marc-Antoine: Cela change-t-il la gravité de la situation, selon vous ? || 상황의 심각성이 달라진다고 보십니까?
 Élise: Pas pour les familles concernées. Cent quarante naissances, ce sont cent quarante familles à déplacer. || 해당 가족들에게는 아닙니다. 백사십 건의 출산은 곧 백사십 가정이 이동해야 한다는 뜻이니까요.
-Marc-Antoine: Merci pour cette précision. Je m'excuse moi aussi d'avoir répété le chiffre, j'aurais dû tiquer. || 정확히 짚어 줘서 고맙습니다. 저도 그 수치를 따라 말한 점 사과드립니다, 이상하다고 느꼈어야 했는데.
+Marc-Antoine: Merci pour cette précision. Je vous présente moi aussi mes excuses d'avoir répété le chiffre, j'aurais dû tiquer. || 정확히 짚어 줘서 고맙습니다. 저도 그 수치를 따라 말한 점 사과드립니다, 이상하다고 느꼈어야 했는데.
 Élise: Vous n'y êtes pour rien, c'est moi qui ai fourni le chiffre. Merci de m'avoir laissé corriger. || 마르크앙투안 탓이 아니에요, 수치를 드린 건 저예요. 정정하게 해 주셔서 감사합니다.
 Marc-Antoine: C'est la règle, Élise. Il est midi moins deux, voici la météo. || 그게 규칙이죠, 엘리즈. 정오 이 분 전입니다, 일기예보입니다.
 
 ## 9. La méthode anti-erreur — 편집국, 12시 40분
-Nadia: Viens t'asseoir, je te montre ma méthode pour ne plus décaler de virgule. || 이리 앉아, 자리를 틀리지 않는 내 방법을 보여 줄게.
-Élise: Je prends mon carnet. Je vous… je t'écoute. || 수첩 꺼낼게요. 말씀… 아니, 들을게요.
+Nadia: Viens t'asseoir, je te montre ma méthode pour ne plus rajouter de zéro par erreur. || 이리 앉아, 영을 잘못 붙이지 않는 내 방법을 보여 줄게.
+Élise: Je prends mon carnet. Je t'écoute, je note tout. || 수첩 꺼낼게요. 들을게요, 다 적을게요.
 Nadia: Première règle : chaque chiffre est écrit en toutes lettres dans ton texte, pas en chiffres. || 첫 번째 규칙: 모든 수치는 원고에 숫자 대신 글자로 풀어서 써.
 Élise: Ah oui, « cent quarante » plutôt que « 140 », comme ça, l'œil ne glisse pas. || 아, "140"이 아니라 "cent quarante"로요, 그러면 눈이 미끄러지지 않겠네요.
 Nadia: Exactement. Deuxième règle : tu arrondis, mais tu le dis. « Environ », « une centaine », « près de ». || 맞아. 두 번째 규칙: 반올림하되 그걸 말해. "약", "백 건 남짓", "거의" 같은 표현으로.
@@ -140,7 +140,7 @@ Tom: J'ai entendu ça depuis la régie. Un jour, j'ai rectifié « Paris » en �
 Élise: Tu plaisantes ? Et qu'est-ce que tu as dit pour te rattraper ? || 농담이지? 그럼 어떻게 수습했어?
 Tom: J'ai dit : « Je rectifie ma rectification. » Les auditeurs ont ri, et j'ai gardé mon poste. || "제 정정을 다시 정정합니다."라고 했지. 청취자들이 웃었고 난 자리를 지켰어.
 Nadia: Ne lui donne pas d'idées, Tom. Élise, va manger, tu as l'air épuisée. || 톰, 엘리즈한테 이상한 거 가르치지 마. 엘리즈, 가서 밥 먹어, 지쳐 보여.
-Élise: Merci à tous les deux. Je vous promets de ne plus décaler de virgule. || 두 분 다 감사해요. 다시는 자리를 틀리지 않겠다고 약속할게요.
+Élise: Merci à tous les deux. Je vous promets de ne plus rajouter de zéro par erreur. || 두 분 다 감사해요. 다시는 영을 잘못 붙이지 않겠다고 약속할게요.
 
 ## 11. Le plombier passe ce soir — 지하철 승강장, 저녁 6시 10분, 전화
 Le propriétaire: Allô, mademoiselle Varenne ? Bonne nouvelle, le plombier peut passer ce soir. || 여보세요, 바렌 양? 좋은 소식이에요, 배관공이 오늘 저녁 들를 수 있대요.
@@ -153,7 +153,7 @@ Le propriétaire: Probablement, avec vos photos. Envoyez-moi aussi la facture si
 Élise: Je n'y manquerai pas. Encore merci, et désolée de vous avoir appelé si tôt ce matin. || 잊지 않을게요. 다시 한번 감사하고, 오늘 아침 너무 일찍 전화해서 죄송해요.
 Le propriétaire: Pas du tout, vous avez bien fait. À bientôt, mademoiselle. || 전혀요, 잘하셨어요. 곧 또 봐요, 아가씨.
 
-## 12. Le plombier — 엘리즈의 원룸, 저녁 7시 20분
+## 12. Le plombier — 엘리즈의 집, 저녁 7시 20분
 Le plombier: Bonsoir, mademoiselle. Je suis le plombier de monsieur Bertin, je peux entrer ? || 안녕하세요, 아가씨. 베르탱 씨 배관공인데요, 들어가도 될까요?
 Élise: Bonsoir, oui, entrez, je vous en prie. La fuite est sous l'évier, juste là. || 안녕하세요, 네, 들어오세요. 누수는 싱크대 아래 바로 저기예요.
 Le plombier: Je vois. Je peux poser mon sac ici ? Je vais d'abord vider le placard. || 알겠어요. 가방을 여기 놔도 될까요? 먼저 수납장을 비울게요.
@@ -174,7 +174,7 @@ Toutes mes excuses | B1 | [사과] 정말 죄송합니다, 사과드립니다 | 
 Je suis désolée, vraiment désolée | A2 | [사과] 죄송해요, 정말 죄송합니다 | 장면 6
 mettre au point / une mise au point | B2 | [정정] 바로잡는 설명, 해명 | 장면 8
 et non | B1 | [정정] ~가 아니라 | 장면 8
-décaler la virgule | B2 | [정정] 소수점/자리를 잘못 옮기다 | 장면 5
+rajouter un zéro par erreur | B2 | [정정] 실수로 영(0)을 하나 더 붙이다 | 장면 5
 vite, précis, sobre | B2 | [정정] 빠르게·정확하게·담백하게 (정정 원칙) | 장면 6
 il ne fallait pas retenir… mais | B2 | [정정] ~이 아니라 …을 기억해야 합니다 | 장면 7
 selon l'agence régionale de santé | B2 | [정정] 지역 보건청에 따르면 (출처 표기) | 장면 8

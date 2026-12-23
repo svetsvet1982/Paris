@@ -18,7 +18,7 @@
 
 **Yanis** : Élise, ton téléphone vibre depuis cinq minutes. Un numéro que tu ne connais pas.
 
-**Élise** : Tiens, c'est un message. « Bonjour. La maternité de Saint-Aubin fermera à la fin mars. Pas d'annonce avant janvier. »
+**Élise** : Tiens, c'est un message. « Bonjour. La maternité de Saint-Aubin fermera à la fin mars. Pas d'annonce avant le conseil du 5 janvier. »
 
 **Yanis** : Quoi ? Montre ! Il n'y a pas de nom, pas de signature ?
 
@@ -60,7 +60,7 @@
 
 **Nadia** : Un : « Comment le savez-vous ? » Deux : « Vous l'avez vu ou on vous l'a dit ? » Trois : « Qui d'autre est au courant ? »
 
-**Élise** : Et quatre et cinq ?
+**Élise** : D'accord, ça, c'est pour savoir d'où elle tient l'info. Et pour les preuves, je demande quoi ?
 
 **Nadia** : Quatre : « Avez-vous un document ? » Cinq : « Pourquoi me le dites-vous maintenant ? » La dernière dit beaucoup sur les motivations.
 
@@ -108,7 +108,7 @@
 
 **L'infirmière** : Il y a quinze jours. Le chef de service, la cadre de santé, et quatre ou cinq d'entre nous.
 
-**Élise** : Donc cinq ou six personnes ont vu le même tableau. Qui d'autre est au courant, hors du service ?
+**Élise** : Donc six ou sept personnes ont vu le même tableau. Qui d'autre est au courant, hors du service ?
 
 **L'infirmière** : Je ne sais pas. On nous a demandé de ne rien dire avant l'annonce officielle.
 
@@ -234,9 +234,9 @@
 
 **Élise** : Oui, un mois de dépôt, remboursé à la fin si tout est en ordre. Et un contrat de colocation signé par les deux.
 
-**Camille** : Je l'ai lu : c'est un contrat solidaire, donc si l'une ne paie pas, l'autre doit payer ?
+**Camille** : Je l'ai lu : il y a une clause de solidarité, donc si l'une ne paie pas, l'autre doit payer ?
 
-**Élise** : C'est exact. On peut le modifier si ça t'embête. Moi, ça ne me dérange pas de rajouter une clause.
+**Élise** : C'est exact. Si ça t'embête, on peut en discuter. Moi, ça ne me dérange pas de rajouter une clause.
 
 **Camille** : Non, c'est correct. J'ai surtout besoin de calme. Je travaille beaucoup, et en ce moment, c'est tendu.
 
@@ -298,7 +298,7 @@
 
 **Élise** : Je commence par comparer le tuyau, les offres d'emploi et les marchés publics.
 
-**Gaspard** : Et toujours trois colonnes, n'est-ce pas ? Nadia m'a déjà donné ses conseils.
+**Gaspard** : Et toujours trois colonnes, n'est-ce pas ? Nadia m'a déjà tout raconté.
 
 **Élise** : Toujours trois colonnes : ce qui soutient, ce qui contredit, et ce qu'on ignore encore.
 
@@ -336,7 +336,7 @@
 
 **Yanis** : 엘리즈, 네 휴대폰이 5분째 울려. 모르는 번호야.
 
-**Élise** : 어, 문자네. "안녕하세요. 생토뱅 산부인과는 3월 말에 문을 닫습니다. 1월 전에는 발표가 없을 겁니다."
+**Élise** : 어, 문자네. "안녕하세요. 생토뱅 산부인과는 3월 말에 문을 닫습니다. 1월 5일 이사회 전에는 발표가 없을 겁니다."
 
 **Yanis** : 뭐? 보여 줘! 이름도 서명도 없어?
 
@@ -378,7 +378,7 @@
 
 **Nadia** : 하나, "어떻게 아십니까?" 둘, "직접 보셨나요, 아니면 전해 들으셨나요?" 셋, "또 누가 알고 있나요?"
 
-**Élise** : 넷이랑 다섯은요?
+**Élise** : 그건 어디서 알게 됐는지 묻는 거네요. 증거는 뭘 물어보죠?
 
 **Nadia** : 넷, "문서가 있으신가요?" 다섯, "왜 지금 제게 말씀하시나요?" 마지막 질문이 동기를 많이 알려 줘.
 
@@ -426,7 +426,7 @@
 
 **L'infirmière** : 2주 전이에요. 과장, 수간호사, 그리고 우리 중 네다섯 명이요.
 
-**Élise** : 그럼 대여섯 명이 같은 표를 봤군요. 부서 밖에서는 또 누가 알고 있나요?
+**Élise** : 그럼 예닐곱 명이 같은 표를 봤군요. 부서 밖에서는 또 누가 알고 있나요?
 
 **L'infirmière** : 모르겠어요. 공식 발표 전에는 아무 말도 하지 말라고 했어요.
 
@@ -552,9 +552,9 @@
 
 **Élise** : 응, 보증금은 한 달치고 문제가 없으면 마지막에 돌려줘. 그리고 둘이 서명하는 공동 임대 계약서도 있고.
 
-**Camille** : 읽어 봤어. 연대 책임 계약이라서 한 명이 안 내면 다른 한 명이 내야 하는 거지?
+**Camille** : 읽어 봤어. 연대 책임 조항이 있어서 한 명이 안 내면 다른 한 명이 내야 하는 거지?
 
-**Élise** : 맞아. 신경 쓰이면 바꿀 수 있어. 조항 추가하는 건 난 괜찮아.
+**Élise** : 맞아. 신경 쓰이면 얘기해 보자. 조항 추가하는 건 난 괜찮아.
 
 **Camille** : 아니, 괜찮아. 난 조용한 환경이 필요해. 일이 많고 요즘 상황이 팽팽하거든.
 
@@ -616,7 +616,7 @@
 
 **Élise** : 제보, 구인 공고, 공공 조달을 비교하는 것부터 시작하겠습니다.
 
-**Gaspard** : 그리고 늘 칸 세 개죠? 나디아가 이미 조언을 줬어요.
+**Gaspard** : 그리고 늘 칸 세 개죠? 나디아가 이미 다 말해 줬어요.
 
 **Élise** : 항상 세 칸입니다. 뒷받침하는 것, 반하는 것, 아직 모르는 것.
 

@@ -18,7 +18,7 @@
 
 **Le teinturier** : Bonjour ! Vous venez déposer quelque chose ?
 
-**Élise** : Oui, ce manteau, avec une tache sur la manche. Je l'ai fait tomber dans le café hier.
+**Élise** : Oui, ce manteau, avec une tache sur la manche. J'ai renversé mon café dessus hier.
 
 **Le teinturier** : Voyons. Du café, ça part bien en général. C'est un manteau en laine ?
 
@@ -56,7 +56,7 @@
 
 **Tom** : Puis ta voix sur les chiffres, trente secondes. Et l'interview de Lavigne, une minute vingt.
 
-**Élise** : Le reste, c'est la transition et la fin, une minute dix.
+**Élise** : Le reste, c'est la transition et la fin, une minute vingt-cinq.
 
 **Tom** : Voilà où on peut gagner : la fin est trop longue, et Lavigne répète deux fois la même idée.
 
@@ -96,7 +96,7 @@
 
 **Tom** : Recommence, plus lentement. Voilà, c'est mieux. Tu apprends vite, la nouvelle.
 
-**Élise** : Merci. Je me sens utile, ce qui est rare pour un troisième jour de montage.
+**Élise** : Merci. Je me sens utile, ce qui est rare pour une première journée de montage.
 
 **Tom** : Il est dix heures dix. Il reste une heure de travail avant le déjeuner. On y va ?
 
@@ -126,7 +126,7 @@
 
 **Tom** : Oui, ou « au bout du compte ». Évite « bref », ça fait pressé.
 
-**Élise** : Pour résumer : trois faits, une question, une échéance en janvier.
+**Élise** : Pour résumer : trois faits, une question, une échéance, le 5 janvier.
 
 **Tom** : Voilà. Si tu peux le dire en vingt secondes, tu peux l'écrire en dix lignes.
 
@@ -140,7 +140,7 @@
 
 **Élise** : Non. Surtout pas. Sans ce mot, il rassure complètement. Avec ce mot, il laisse une porte ouverte.
 
-**Tom** : Je comprends, mais tu perds une seconde, et chaque seconde coûte cher.
+**Tom** : Je comprends, mais tu perds une seconde, et à l'antenne chaque seconde coûte cher.
 
 **Élise** : Une seconde, c'est le prix de l'honnêteté. Je préfère couper ailleurs.
 
@@ -178,15 +178,15 @@
 
 **Élise** : Et si on veut couper au milieu d'une phrase ?
 
-**Nadia** : Tu peux, à condition de ne pas changer le sens, et tu prévois un moment où l'auditeur ne s'en rend pas compte.
+**Nadia** : Tu peux, à condition de ne pas changer le sens, et tu soignes la coupe pour qu'elle ne s'entende pas.
 
 **Tom** : Dans ce cas, le plus sûr, c'est de couper entre deux phrases complètes.
 
 **Nadia** : Oui. Et si tu as un doute, tu rappelles la personne et tu lui fais écouter.
 
-**Élise** : Comme ce que j'ai prévu avec Lavigne. Je lui ai envoyé la citation hier.
+**Élise** : Comme ce que j'ai fait avec Lavigne. Je lui ai envoyé la citation hier.
 
-**Nadia** : Parfait. Maintenant, remets-vous au travail, il vous reste vingt-deux secondes à gagner.
+**Nadia** : Parfait. Maintenant, remettez-vous au travail, il vous reste vingt-deux secondes à gagner.
 
 ### 장면 7. L'écoute de Gaspard — 편집국, 오후 2시
 
@@ -202,15 +202,15 @@
 
 **Tom** : Un fond de trois secondes sous le marché, pour l'ambiance. On peut l'enlever.
 
-**Gaspard** : Enlevez-la. La voix de la dame Solange, c'est le meilleur moment. Gardez-la tout entière.
+**Gaspard** : Enlevez-la. La voix de Solange, la dame du marché, c'est le meilleur moment. Gardez-la tout entière.
 
 **Élise** : Et celle du père de famille ? Je me demandais si elle n'était pas trop émotionnelle.
 
-**Gaspard** : Elle est émotionnelle, mais factuelle : dix-huit heures de garde. Gardez la phrase, enlevez l'adjectif « formidable ».
+**Gaspard** : Elle est émotionnelle, mais factuelle : dix-huit heures de garde. Gardez cette phrase. Celle sur « l'équipe formidable », en revanche, c'est un avis, pas un fait.
 
-**Élise** : Mais c'est son mot, il ne faut pas le toucher ?
+**Élise** : Mais c'est ce qu'il pense, vraiment. On peut couper une de ses phrases ?
 
-**Gaspard** : On peut couper une phrase entière sans l'altérer. Ce que vous ne faites pas, c'est modifier un mot.
+**Gaspard** : On peut couper une phrase entière sans l'altérer. Ce qu'on ne fait pas, c'est modifier un mot.
 
 **Élise** : Alors je coupe toute la phrase sur « l'équipe formidable ».
 
@@ -218,7 +218,7 @@
 
 ### 장면 8. L'accroche de Marc-Antoine — 스튜디오 앞 복도, 오후 3시
 
-**Marc-Antoine** : Élisa, j'ai lu votre introduction pour mon présentateur. Elle est trop longue !
+**Marc-Antoine** : Élisa, j'ai lu l'introduction que je dois lire à l'antenne. Elle est trop longue !
 
 **Élise** : Elle fait trente secondes. Vous avez raison, c'est beaucoup. Qu'est-ce que vous me conseillez ?
 
@@ -246,7 +246,7 @@
 
 **Josiane** : Version finale, deux minutes vingt-huit. Vous avez réussi, Élise.
 
-**Élise** : Il me restait quatre secondes à couper hier. C'est grâce à Marc-Antoine et son chiffre.
+**Élise** : Il me restait quatre secondes à couper hier. Marc-Antoine m'a aidée à resserrer l'introduction.
 
 **Josiane** : J'ai entendu ça. Quelle surprise, il aide quelqu'un. Écoutons-la une dernière fois ensemble.
 
@@ -254,15 +254,15 @@
 
 **Josiane** : Bien. L'introduction est nette. Le chiffre arrive dans les cinq premières secondes.
 
-**Élise** : J'ai gardé « aujourd'hui » dans la citation de Lavigne, et sa réponse écrite est arrivée ce matin.
+**Élise** : J'ai gardé « aujourd'hui » dans la citation de Lavigne, et il m'a répondu ce matin.
 
 **Josiane** : Il accepte la citation ?
 
-**Élise** : Il demande une rectification d'un mot. Je lui ai répondu que la citation est conforme à l'enregistrement.
+**Élise** : Il avait demandé de changer un mot. Je lui ai répondu que la citation est conforme à l'enregistrement.
 
 **Tom** : Il l'a pris comment ?
 
-**Élise** : Il m'a remerciée pour la précision. Je pense qu'il avait testé mon sérieux.
+**Élise** : Il m'a remerciée pour la précision. Je pense qu'il testait mon sérieux.
 
 **Josiane** : C'est souvent comme ça. Pour la diffusion : midi dix, juste après le journal. Vous serez en régie avec moi.
 
@@ -290,7 +290,7 @@
 
 **Le teinturier** : Bien sûr. Cadeau, c'est la maison qui offre. Bonne soirée !
 
-**Élise** : Merci, vous aussi. Au fait, vous écoutez la radio ? Radio Lanterne, à midi, il y a mon reportage.
+**Élise** : Merci, vous aussi. Au fait, vous écoutez la radio ? Radio Lanterne, à midi, il y avait mon reportage.
 
 **Le teinturier** : Ah bon ? Je l'ai entendu aujourd'hui sans savoir que c'était vous ! Sur l'hôpital, c'est ça ?
 
@@ -368,7 +368,7 @@
 
 **Tom** : 그다음 수치에 네 목소리 30초. 그리고 라비뉴 인터뷰가 1분 20초.
 
-**Élise** : 나머지는 연결 부분과 마무리, 1분 10초야.
+**Élise** : 나머지는 연결 부분과 마무리, 1분 25초야.
 
 **Tom** : 줄일 수 있는 데는 여기야. 마무리가 너무 길고 라비뉴가 같은 얘기를 두 번 해.
 
@@ -408,7 +408,7 @@
 
 **Tom** : 다시, 더 천천히. 그래, 좋아졌어. 신입치고 빨리 배우네.
 
-**Élise** : 고마워. 편집 3일째에 쓸모 있다고 느끼는 건 드문 일이야.
+**Élise** : 고마워. 편집 첫날에 쓸모 있다고 느끼는 건 드문 일이야.
 
 **Tom** : 10시 10분이야. 점심 전까지 한 시간 남았어. 시작할까?
 
@@ -418,15 +418,15 @@
 
 **Tom** : 계속하기 전에 연습 하나. 이웃한테 말하듯이 리포트를 20초로 요약해 봐.
 
-**Élise** : 20초요? 그러니까... 생토뱅 병원은 인력이 부족하고 병상이 줄었으며 개편 이야기가 나와.
+**Élise** : 20초? 그러니까... 생토뱅 병원은 인력이 부족하고 병상이 줄었으며 개편 이야기가 나와.
 
 **Tom** : 너무 길고 "그리고"를 세 번 말했어. 이렇게 해 봐. "한마디로, ...".
 
-**Élise** : 한마디로, 팽팽한 긴장 속의 병원과 모든 걸 말하지 않는 경영진이에요.
+**Élise** : 한마디로, 팽팽한 긴장 속의 병원과 모든 걸 말하지 않는 경영진이야.
 
 **Tom** : 그건 도입 문구네. 이제 "핵심은 ~라는 겁니다"를 써서 한 문장으로 말해 봐.
 
-**Élise** : 핵심은 인력이 부족하고 아무도 장기적인 폐쇄 가능성을 배제하지 않는다는 겁니다.
+**Élise** : 핵심은 인력이 부족하고 아무도 장기적인 폐쇄 가능성을 배제하지 않는다는 거야.
 
 **Tom** : 낫다. 하지만 조심해. "아무도 배제하지 않는다"는 네 해석이야, 아니면 들은 말이야?
 
@@ -438,7 +438,7 @@
 
 **Tom** : 응, 아니면 "결국에는". "간단히 말해서"는 서두르는 느낌이니까 피하고.
 
-**Élise** : 요약하자면 사실 세 가지, 질문 하나, 1월이라는 시한 하나예요.
+**Élise** : 요약하자면 사실 세 가지, 질문 하나, 1월 5일이라는 시한 하나야.
 
 **Tom** : 그거야. 20초로 말할 수 있으면 열 줄로 쓸 수 있어.
 
@@ -452,7 +452,7 @@
 
 **Élise** : 안 돼. 절대 안 돼. 그 단어가 없으면 완전히 안심시키는 말이 되잖아. 있으면 문을 열어 두는 거고.
 
-**Tom** : 이해해, 하지만 1초를 잃고 1초가 비싸잖아.
+**Tom** : 이해해, 하지만 1초를 잃는 거고 방송에선 1초가 비싸잖아.
 
 **Élise** : 1초는 정직함의 값이야. 난 다른 데서 자르는 게 낫겠어.
 
@@ -474,7 +474,7 @@
 
 ### 장면 6. L'arbitrage de Nadia — 편집국, 정오
 
-**Nadia** : 톰이 인용문에 대해 논쟁이 있었다고 하더군요. 두 사람 입장을 들으러 왔어요.
+**Nadia** : 톰이 인용문 때문에 논쟁이 있었다고 하더라. 너희 입장을 들으러 왔어.
 
 **Élise** : 정리된 것 같아요. 라비뉴의 문장을 "오늘"이라는 단어까지 포함해 통째로 둬요.
 
@@ -490,15 +490,15 @@
 
 **Élise** : 문장 중간을 자르고 싶으면요?
 
-**Nadia** : 의미가 바뀌지 않는다면 가능해. 그리고 청취자가 눈치채지 못하는 지점을 정해 둬.
+**Nadia** : 의미가 바뀌지 않는다면 가능해. 그리고 이음매가 거슬리게 들리지 않도록 다듬어.
 
 **Tom** : 그럼 가장 안전한 건 두 완전한 문장 사이에서 자르는 거네요.
 
 **Nadia** : 응. 의심스러우면 상대에게 다시 전화해서 들려 줘.
 
-**Élise** : 라비뉴와 그렇게 하기로 했어요. 어제 인용문을 보냈어요.
+**Élise** : 라비뉴한테도 그렇게 했어요. 어제 인용문을 보냈어요.
 
-**Nadia** : 좋아. 이제 일 계속해, 22초를 더 줄여야 하잖아.
+**Nadia** : 좋아. 이제 둘 다 일 계속해, 22초를 더 줄여야 하잖아.
 
 ### 장면 7. L'écoute de Gaspard — 편집국, 오후 2시
 
@@ -514,13 +514,13 @@
 
 **Tom** : 시장 소리 아래 3초짜리 배경음이에요, 분위기용이죠. 뺄 수 있어요.
 
-**Gaspard** : 빼 주세요. 솔랑주 할머니 목소리가 제일 좋은 대목입니다. 통째로 두세요.
+**Gaspard** : 빼 주세요. 시장에서 만난 솔랑주 할머니 목소리가 제일 좋은 대목입니다. 통째로 두세요.
 
 **Élise** : 아이 아버지 부분은요? 너무 감정적인 건 아닌가 싶었어요.
 
-**Gaspard** : 감정적이긴 해도 사실에 근거해 있어요, 18시간 당직. 그 문장은 두고 "훌륭하다"는 형용사는 빼세요.
+**Gaspard** : 감정적이긴 해도 사실에 근거해 있어요, 18시간 당직. 그 문장은 두세요. 반면 "훌륭한 팀" 문장은 사실이 아니라 의견이에요.
 
-**Élise** : 그건 그분의 단어인데 건드리면 안 되지 않나요?
+**Élise** : 하지만 그분의 진심인데요. 그분 문장을 잘라도 되나요?
 
 **Gaspard** : 문장 하나를 통째로 자르는 건 변형이 아니에요. 단어 하나를 바꾸는 게 문제죠.
 
@@ -530,7 +530,7 @@
 
 ### 장면 8. L'accroche de Marc-Antoine — 스튜디오 앞 복도, 오후 3시
 
-**Marc-Antoine** : 엘리자, 내가 읽을 도입 원고를 봤는데 너무 길어요!
+**Marc-Antoine** : 엘리자, 내가 방송에서 읽을 도입 원고를 봤는데 너무 길어요!
 
 **Élise** : 30초예요. 맞아요, 길죠. 어떻게 하면 좋을까요?
 
@@ -558,7 +558,7 @@
 
 **Josiane** : 최종 버전 2분 28초예요. 해냈어요, 엘리즈.
 
-**Élise** : 어제 4초를 더 줄여야 했어요. 마르크앙투안과 그의 수치 덕분이에요.
+**Élise** : 어제 4초를 더 줄여야 했어요. 마르크앙투안이 도입부를 줄이는 걸 도와줬어요.
 
 **Josiane** : 들었어요. 놀랍네요, 남을 도와주다니. 마지막으로 같이 들어 봅시다.
 
@@ -566,11 +566,11 @@
 
 **Josiane** : 좋아요. 도입이 깔끔하네요. 수치가 첫 5초 안에 나옵니다.
 
-**Élise** : 라비뉴 인용에는 "오늘"을 남겼고 오늘 아침 그의 서면 답변이 왔어요.
+**Élise** : 라비뉴 인용에는 "오늘"을 남겼고 오늘 아침 그가 답을 보냈어요.
 
 **Josiane** : 인용을 수락하던가요?
 
-**Élise** : 한 단어 수정을 요청했어요. 인용이 녹음과 일치한다고 답했어요.
+**Élise** : 한 단어를 바꿔 달라고 했었어요. 인용이 녹음과 일치한다고 답했어요.
 
 **Tom** : 그 사람 어떻게 받아들였어?
 
@@ -602,7 +602,7 @@
 
 **Le teinturier** : 물론이죠. 서비스예요, 가게에서 드리는 거예요. 좋은 저녁 보내세요!
 
-**Élise** : 감사합니다, 사장님도요. 참, 라디오 들으세요? 라디오 랑테른 정오 방송에 제 리포트가 나가요.
+**Élise** : 감사합니다, 사장님도요. 참, 라디오 들으세요? 라디오 랑테른 정오 방송에 제 리포트가 나갔어요.
 
 **Le teinturier** : 그래요? 오늘 들었는데 그쪽인지 몰랐네요! 병원 얘기 맞죠?
 

@@ -100,7 +100,7 @@
 
 **Nadia** : Merci. Je propose qu'on ne décide rien avant d'avoir classé chaque élément dans le bon tiroir.
 
-**Gaspard** : Excellent. Élise, vous suivez Nadia pour la matinée, et vous m'apportez le résultat avant midi.
+**Gaspard** : Excellent. Élise, tu suis Nadia pour la matinée, et tu m'apportes le résultat avant midi.
 
 ### 장면 4. Trois colonnes — 편집 총괄 자리, 10시
 
@@ -254,7 +254,7 @@
 
 **Élise** : Voici mon brouillon : « Un enregistrement attribué au ministre Carrère circule en ligne. »
 
-**Nadia** : « Attribué » est trop faible ? Ou plutôt juste ? Ce qui compte, c'est que ce soit vrai.
+**Nadia** : « Attribué », c'est trop faible ? Ou plutôt juste ? Ce qui compte, c'est que ce soit exact.
 
 **Gaspard** : Je préfère « présenté comme étant celui du ministre ». C'est plus honnête sur notre ignorance.
 
@@ -294,7 +294,7 @@
 
 **Nadia** : Parfait. Et Yanis cherchera la première publication. Chacun sa colonne du tableau.
 
-**Élise** : Vous croyez que c'est un faux ? Je vous le demande sans témoin.
+**Élise** : Tu crois que c'est un faux ? Je te le demande sans témoin.
 
 **Nadia** : Mon instinct dit oui. Mon métier dit : « Ne pas écrire ce que dit l'instinct. »
 
@@ -350,11 +350,11 @@
 
 **Une passagère** : '다들 그렇다더라'는 증거가 아니에요, 선생님.
 
-**Un passager** : 두 분 기자라도 되십니까?
+**Un passager** : 기자라도 되시나요?
 
 **Élise** : 저는 맞아요. 라디오 랑테른에서 일해요. 열 초만 들어 봐도 될까요?
 
-**Un passager** : 여기요. 하지만 제가 경고 안 했다고는 마세요. 시끄러워질 테니까.
+**Un passager** : 여기요. 하지만 미리 경고 안 했다고는 하지 마세요. 시끄러워질 테니까.
 
 **Élise** : 감사합니다. 처음 올린 계정 이름이 뭐였어요?
 
@@ -418,7 +418,7 @@
 
 **Nadia** : 고마워요. 모든 요소를 알맞은 서랍에 분류하기 전에는 아무것도 결정하지 말자고 제안합니다.
 
-**Gaspard** : 좋습니다. 엘리즈, 오전엔 나디아를 따라 일하고 정오 전에 결과를 가져오세요.
+**Gaspard** : 좋아. 엘리즈, 오전엔 나디아를 따라다니고 정오 전에 결과를 가져와.
 
 ### 장면 4. Trois colonnes — 편집 총괄 자리, 10시
 
@@ -572,7 +572,7 @@
 
 **Élise** : 제 초안이에요. '카레르 장관의 것으로 알려진 녹음이 온라인에 돌고 있습니다.'
 
-**Nadia** : '알려진'이 너무 약한가? 아니면 딱 맞나? 중요한 건 사실에 맞아야 한다는 거야.
+**Nadia** : '알려진'이 너무 약한가? 아니면 딱 맞나? 중요한 건 정확해야 한다는 거야.
 
 **Gaspard** : 나는 '장관의 것으로 제시된'이 낫다고 봅니다. 우리의 무지에 대해 더 정직하니까요.
 
@@ -612,7 +612,7 @@
 
 **Nadia** : 좋아. 그리고 야니스는 최초 게시물을 찾을 거야. 표의 칸마다 담당이 있는 셈이지.
 
-**Élise** : 가짜라고 보세요? 증인 없이 여쭤보는 거예요.
+**Élise** : 가짜라고 생각해요? 증인 없이 묻는 거예요.
 
 **Nadia** : 내 직감은 그렇다고 해. 내 직업은 '직감이 말하는 걸 쓰지 말라'고 하지.
 

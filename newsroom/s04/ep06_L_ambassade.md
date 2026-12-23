@@ -40,7 +40,7 @@
 
 **Élise** : Alors si un ministre dit « je ne paierai pas », ce serait une prise de position très forte.
 
-**Mathilde** : Très forte, c'est pourquoi la fausse voix cible ce point. Un faux efficace appuie là où ça fait mal.
+**Mathilde** : Très forte, et c'est pourquoi l'extrait cible ce point. Un faux, s'il s'agit bien d'un faux, appuierait là où ça fait mal.
 
 **Élise** : Mais comment réagit une ambassade alliée à un tel fichier ?
 
@@ -66,7 +66,7 @@
 
 **Mathilde** : Tu ne peux pas en déduire que le document est vrai. C'est une formule de protection, pas un aveu.
 
-**Élise** : Mais aussi pas un démenti, donc.
+**Élise** : Mais ce n'est pas non plus un démenti, donc.
 
 **Mathilde** : Exactement. Entre les deux, tout un espace gris où il faut rester prudente.
 
@@ -104,9 +104,9 @@
 
 **Le réceptionniste** : Entendu, monsieur Brandt. Je vous souhaite un excellent séjour.
 
-**Julien** : Merci beaucoup. Ah, une dernière chose : un taxi pour quatorze heures, c'est possible ?
+**Julien** : Merci beaucoup. Ah, une dernière chose : pourriez-vous me réveiller demain à six heures ? J'ai un train tôt.
 
-**Le réceptionniste** : Naturellement. Je le réserve à votre nom, pour quatorze heures précises.
+**Le réceptionniste** : Naturellement. Je note un appel de réveil à six heures précises.
 
 ### 장면 4. Julien raconte Bruxelles — 호텔 라운지, 12시 30분
 
@@ -116,7 +116,7 @@
 
 **Élise** : Oui. Dis-moi ce que tu as entendu à Bruxelles, sur cette histoire de contribution.
 
-**Julien** : Dans les couloirs, personne ne croit à l'authenticité, mais tout le monde reconnaît que le sujet fait peur.
+**Julien** : Dans les couloirs, presque personne ne croit à son authenticité, mais tout le monde reconnaît que le sujet fait peur.
 
 **Élise** : Pourquoi ça fait peur ? Parce que ça pourrait fracturer l'alliance ?
 
@@ -170,7 +170,7 @@
 
 **Élise** : Compris : un refus exactement cité vaut mieux qu'une réponse devinée.
 
-**Mathilde** : Allez, il est temps de partir. Julien nous attend en bas avec le taxi.
+**Mathilde** : Allez, il est temps de partir. Julien nous attend en bas, le taxi est déjà commandé.
 
 **Élise** : Je prends mes notes et le micro. Merci de m'avoir préparée, Mathilde.
 
@@ -200,7 +200,7 @@
 
 **Julien** : Voilà qui est sage. On devrait l'engager à la rédaction.
 
-**Le chauffeur** : Non merci, je préfère ma voiture. Voilà, on arrive. Soixante-deux euros quarante.
+**Le chauffeur** : Non merci, je préfère ma voiture. Voilà, on arrive. Vingt-trois euros quarante.
 
 ### 장면 7. Première partie de l'entretien — 대사관 응접실, 15시
 
@@ -226,7 +226,7 @@
 
 **La porte-parole** : Les contacts existent à tous les niveaux, c'est tout ce que je peux dire.
 
-**Mathilde** : Nous comprenons vos contraintes. Peut-être pouvez-vous nous éclairer sur le sentiment général à Paris ?
+**Mathilde** : Nous comprenons vos contraintes. Peut-être pouvez-vous nous éclairer sur le sentiment général dans votre capitale ?
 
 **La porte-parole** : Il y a des discussions franches sur le niveau des contributions, comme toujours entre alliés.
 
@@ -310,7 +310,7 @@
 
 **Gaspard** : Bien. Et rien qui ressemble à une accusation contre l'ambassade ni contre un gouvernement.
 
-**Élise** : Rien. J'ai même relu l'enregistrement trois fois pour supprimer les adverbes.
+**Élise** : Rien. J'ai même relu mon texte trois fois pour supprimer les adverbes.
 
 **Nadia** : Je valide le texte. Attention seulement au titre : « Aucune confirmation officielle », pas « L'ambassade dément ».
 
@@ -320,7 +320,7 @@
 
 **Gaspard** : Un parti, vraiment ? Voilà qui complique l'équation. Nous en parlerons demain, au complet.
 
-*((Élise, pensive) Elle relit la phrase de l'ambassade : « aucune confirmation officielle ». Quatre mots qui disent exactement ce qu'ils disent, et pas un de plus.)*
+*((Élise, pensive) Elle relit la phrase de l'ambassade : « aucune confirmation officielle ». Trois mots qui disent exactement ce qu'ils disent, et pas un de plus.)*
 
 **Mathilde** : Bravo pour aujourd'hui. Repose-toi, parce que demain, ce ne sera plus de la diplomatie.
 
@@ -358,7 +358,7 @@
 
 **Mathilde** : 엘리즈, 앉아요. 대사관에 전화하기 전에 쟁점을 이해해야 해요.
 
-**Élise** : 음성이 동맹국들에게 요구된 분담금 인상을 거부한다는 내용인 건 알아요. 하지만 이 사안에는 아직 서툴러요.
+**Élise** : 음성이 동맹국들에게 요구된 분담금 인상을 거부한다는 내용인 건 알아요. 하지만 이 사안은 잘 몰라요.
 
 **Mathilde** : 요약해 줄게요. 몇 달 전부터 동맹국들이 방위비 지출 확대를 논의하고 있어요.
 
@@ -380,7 +380,7 @@
 
 **Élise** : 그럼 장관이 '내지 않겠다'고 하면 아주 강한 입장 표명이겠네요.
 
-**Mathilde** : 아주 강하죠, 그래서 가짜 음성이 이 점을 겨냥한 거예요. 효과적인 가짜는 아픈 곳을 눌러요.
+**Mathilde** : 아주 강하죠, 그래서 이 음성이 이 점을 겨냥하는 거예요. 만약 가짜라면, 효과적인 가짜는 아픈 곳을 누르니까요.
 
 **Élise** : 그런데 동맹국 대사관은 그런 파일에 어떻게 반응할까요?
 
@@ -444,9 +444,9 @@
 
 **Le réceptionniste** : 알겠습니다, 브랑 선생님. 즐거운 투숙 되시길 바랍니다.
 
-**Julien** : 정말 감사합니다. 아, 마지막으로 14시에 택시를 부를 수 있을까요?
+**Julien** : 정말 감사합니다. 아, 마지막으로 내일 6시에 깨워 주실 수 있을까요? 이른 기차를 타야 해서요.
 
-**Le réceptionniste** : 물론입니다. 14시 정각에 선생님 성함으로 예약해 두겠습니다.
+**Le réceptionniste** : 물론입니다. 정각 6시에 모닝콜을 넣어 두겠습니다.
 
 ### 장면 4. Julien raconte Bruxelles — 호텔 라운지, 12시 30분
 
@@ -456,7 +456,7 @@
 
 **Élise** : 네. 이 분담금 이야기로 브뤼셀에서 들은 게 뭔지 말해 줘요.
 
-**Julien** : 복도에서는 아무도 진짜라고 믿지 않지만, 주제 자체가 불안하다는 건 다들 인정해요.
+**Julien** : 복도에서는 진짜라고 믿는 사람이 거의 없지만, 주제 자체가 불안하다는 건 다들 인정해요.
 
 **Élise** : 왜 불안해하죠? 동맹이 갈라질 수 있어서요?
 
@@ -470,7 +470,7 @@
 
 **Julien** : 그렇죠. 그래서 외교관들이 공개 답변에서 아주아주 신중한 거예요.
 
-**Élise** : 본질적으로 당신은 방위 예산이 늘어날 거라 보나요?
+**Élise** : 본질적으로는 줄리앵은 방위 예산이 늘어날 거라 봐요?
 
 **Julien** : 나는 예산에는 절대 내기하지 않아요. 연설이 숫자보다 빨리 올라간다는 것만 적어 두죠.
 
@@ -510,7 +510,7 @@
 
 **Élise** : 알겠어요. 정확히 인용된 거부가 짐작한 대답보다 낫군요.
 
-**Mathilde** : 자, 출발할 시간이에요. 줄리앵이 아래에서 택시를 타고 기다려요.
+**Mathilde** : 자, 출발할 시간이에요. 줄리앵이 아래에서 기다리고 있고 택시도 불러 뒀어요.
 
 **Élise** : 메모와 마이크를 챙길게요. 준비시켜 줘서 고마워요, 마틸드.
 
@@ -540,7 +540,7 @@
 
 **Julien** : 현명하시네요. 편집실에 모셔야겠어요.
 
-**Le chauffeur** : 아뇨 괜찮습니다, 제 차가 낫네요. 자, 도착합니다. 62유로 40센트입니다.
+**Le chauffeur** : 아뇨 괜찮습니다, 제 차가 낫네요. 자, 도착합니다. 23유로 40센트입니다.
 
 ### 장면 7. Première partie de l'entretien — 대사관 응접실, 15시
 
@@ -566,7 +566,7 @@
 
 **La porte-parole** : 모든 수준에서 접촉이 있습니다, 말씀드릴 수 있는 건 그뿐입니다.
 
-**Mathilde** : 제약은 이해합니다. 파리에서의 전반적인 분위기라도 알려 주실 수 있을까요?
+**Mathilde** : 제약은 이해합니다. 귀국 수도의 전반적인 분위기라도 알려 주실 수 있을까요?
 
 **La porte-parole** : 분담 수준에 대해서는 언제나 동맹국들 사이처럼 솔직한 논의가 있습니다.
 
@@ -624,7 +624,7 @@
 
 **Mathilde** : 맞아요. 지어내지 않고 해독했어요. 내가 해 줄 수 있는 최고의 칭찬이에요.
 
-**Élise** : 그래도 네 번째 질문에서 정신을 잃는 줄 알았다는 건 고백해야겠어요.
+**Élise** : 그래도 네 번째 질문에서 당황해 중심을 잃는 줄 알았다는 건 고백해야겠어요.
 
 **Julien** : 아주 침착해 보였어요. 나는 내 마이크가 걱정됐는데요.
 
@@ -650,7 +650,7 @@
 
 **Gaspard** : 좋습니다. 그리고 대사관이나 어느 정부에 대한 비난처럼 들리는 건 없고요.
 
-**Élise** : 없어요. 부사를 지우려고 녹음을 세 번 다시 들었어요.
+**Élise** : 없어요. 부사를 지우려고 원고를 세 번 다시 읽었어요.
 
 **Nadia** : 원고는 승인할게요. 제목만 주의해요. '공식 확인 없음'이지 '대사관 부인'이 아니에요.
 

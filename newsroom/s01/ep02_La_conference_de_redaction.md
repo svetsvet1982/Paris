@@ -22,9 +22,9 @@
 
 **Le barman** : Comme vous voulez. Au comptoir, c'est moins cher qu'en salle.
 
-**Élise** : Alors au comptoir. Je suis un peu pressée, j'ai une réunion importante à neuf heures.
+**Élise** : Alors au comptoir. Je suis un peu pressée, j'ai une réunion importante à neuf heures. Je viens à peine d'arriver à la radio.
 
-**Le barman** : Une réunion importante, le deuxième jour de travail ? Vous êtes ambitieuse !
+**Le barman** : Une réunion importante, dès la deuxième semaine ? Vous êtes ambitieuse !
 
 **Élise** : C'est ma première conférence de rédaction. Je dois proposer un sujet.
 
@@ -82,7 +82,7 @@
 
 **Gaspard** : Le ministre ne répond pas à nos demandes depuis trois semaines, Marc-Antoine.
 
-**Marc-Antoine** : Il répondra à moi. Il adore ma voix.
+**Marc-Antoine** : À moi, il répondra. Il adore ma voix.
 
 **Clémence** : Il adore surtout qu'on ne lui pose pas de questions précises. Je te propose plutôt de relancer son cabinet.
 
@@ -124,7 +124,7 @@
 
 **Nadia** : Je peux aider sur les chiffres. Les rapports de l'agence régionale de santé sont publics.
 
-**Élise** : Alors, je peux vous revenir cet après-midi avec un angle plus précis ?
+**Élise** : Alors, puis-je revenir vers vous cet après-midi avec un angle plus précis ?
 
 **Gaspard** : Treize heures trente. Pas une minute après.
 
@@ -174,7 +174,7 @@
 
 **Gaspard** : Douze pour cent. Vous l'avez vérifié avec Nadia ?
 
-**Nadia** : Oui, elle a croisé deux tableaux. Le chiffre tient. Il reste à le faire commenter par la direction.
+**Nadia** : Oui, on a croisé deux tableaux ensemble. Le chiffre tient. Il reste à le faire commenter par la direction.
 
 **Gaspard** : Et les personnages ? Le barman, sa sœur ?
 
@@ -182,9 +182,9 @@
 
 **Gaspard** : Mmm. Ce n'est plus un collage, c'est une enquête. Vous avez tenu votre promesse.
 
-**Clémence** : Elle a même répondu à l'objection avant que Gaspard ne la formule. C'est rare.
+**Clémence** : Elle a même répondu à l'objection avant que tu ne la formules. C'est rare.
 
-**Gaspard** : Ne la flattez pas trop, ça va lui monter à la tête. D'accord, Élise : un reportage de deux minutes trente, pour jeudi.
+**Gaspard** : Ne la flatte pas trop, ça va lui monter à la tête. D'accord, Élise : un reportage de deux minutes trente, pour jeudi.
 
 **Élise** : Merci, monsieur. Je commence tout de suite par les appels à l'hôpital.
 
@@ -242,17 +242,17 @@
 
 **Élise** : Je comprends. Je ne te poserai aucune question de journaliste, promis.
 
-**Camille** : Alors on peut visiter samedi à quatorze heures ?
+**Camille** : Alors, je peux venir visiter vendredi à dix-neuf heures ?
 
-**Élise** : Samedi, quatorze heures, c'est parfait. Je t'envoie l'adresse.
+**Élise** : Vendredi, dix-neuf heures, c'est parfait. Je t'envoie l'adresse.
 
-**Camille** : Super. À samedi !
+**Camille** : Super. À vendredi !
 
 ### 장면 9. Un verre de limonade — 카페, 저녁 8시
 
 **Yanis** : Alors, comment s'est passée la deuxième tentative ? J'ai entendu dire que tu avais convaincu Gaspard.
 
-**Élise** : Disons qu'il a accepté un reportage de deux minutes trente pour jeudi. Je n'ai pas encore dormi dessus.
+**Élise** : Disons qu'il a accepté un reportage de deux minutes trente pour jeudi. Je n'ai pas encore eu le temps d'y croire.
 
 **Yanis** : Tu vois ? Une question à la place d'une défense, et ça passe.
 
@@ -270,9 +270,9 @@
 
 **Élise** : Maintenant, s'il vous plaît. Et l'addition en une seule fois.
 
-**Yanis** : Merci pour la limonade. Et l'idée de la colocataire, c'est pour quand ?
+**Yanis** : Merci pour la limonade. Et la coloc, c'est pour quand ?
 
-**Élise** : Une infirmière de l'hôpital Saint-Aubin vient visiter samedi. Quel hasard, non ?
+**Élise** : Une infirmière de l'hôpital Saint-Aubin vient visiter vendredi. Quel hasard, non ?
 
 **Yanis** : Hmm, méfie-toi des hasards. Ça dépend si elle sait que tu es journaliste.
 
@@ -290,13 +290,13 @@
 
 **Élise** : Je peux appeler l'agence et demander ce que ça signifie ?
 
-**Nadia** : Oui, mais d'abord, parles-en à Gaspard. Il décidera si on garde ça pour plus tard ou pas.
+**Nadia** : Oui, mais parles-en d'abord à Gaspard. Il décidera si on garde ça pour plus tard ou pas.
 
 **Gaspard** : Vous parlez de quoi, toutes les deux, avec cet air de conspiratrices ?
 
 **Élise** : D'une ligne dans un rapport, monsieur. Une révision des effectifs à la maternité de Saint-Aubin.
 
-**Gaspard** : Révision, c'est un mot qui cache souvent une décision. Notez ça, mais ne dites rien, avant d'avoir un second élément.
+**Gaspard** : Révision, c'est un mot qui cache souvent une décision. Notez ça, mais ne dites rien avant d'avoir un second élément.
 
 **Élise** : Je garde la ligne pour moi. Et je finis d'abord mon reportage sur les urgences.
 
@@ -317,14 +317,14 @@
 | 5 | Qu'est-ce qui ne vous convainc pas | B2 | [반박 받아내기] 무엇이 납득되지 않으시나요? | 장면 4 |
 | 6 | Je comprends votre objection | B2 | [반박 받아내기] 반론은 이해합니다 | 장면 4 |
 | 7 | si je comprends bien | B1 | [재진술] 제가 이해한 게 맞다면 | 장면 4 |
-| 8 | Je peux vous revenir | B2 | [제안] 다시 와서 말씀드려도 될까요 | 장면 4 |
+| 8 | revenir vers vous | B2 | [제안] 다시 와서 말씀드리다 | 장면 4 |
 | 9 | Tu reformules | B2 | [반박 받아내기] 다시 정리해서 말한다 | 장면 5 |
 | 10 | proposer une suite concrète | B2 | [제안] 구체적인 다음 단계를 제안하다 | 장면 5 |
 | 11 | un chiffre pour appuyer | B2 | [논증] 뒷받침하는 수치 | 장면 6 |
 | 12 | Ce n'est plus un collage | B2 | [평가] 이제는 콜라주가 아니다 | 장면 6 |
 | 13 | cent soixante mots par minute | B2 | [업무] 분당 160단어 | 장면 7 |
 | 14 | Je préfère être sincère | B1 | [일상] 솔직하게 말하고 싶어요 | 장면 8 |
-| 15 | On peut visiter samedi | B1 | [약속] 토요일에 방 보러 가도 돼요? | 장면 8 |
+| 15 | Je peux venir visiter vendredi | B1 | [약속] 금요일에 방 보러 가도 돼요? | 장면 8 |
 | 16 | Je vous fais l'addition | B1 | [주문] 계산서를 드릴게요 | 장면 9 |
 | 17 | Je ne dis pas qu'il y a une affaire | B2 | [신중한 발언] 사건이 있다는 게 아니에요 | 장면 10 |
 
@@ -340,9 +340,9 @@
 
 **Le barman** : 편하신 대로요. 카운터에서 드시면 홀보다 싸요.
 
-**Élise** : 그럼 카운터에서요. 좀 급해요, 9시에 중요한 회의가 있거든요.
+**Élise** : 그럼 카운터에서요. 좀 급해요, 9시에 중요한 회의가 있거든요. 이제 막 라디오국에 들어왔고요.
 
-**Le barman** : 출근 이틀째에 중요한 회의라니요? 야망이 크시네요!
+**Le barman** : 둘째 주부터 중요한 회의라니요? 야망이 크시네요!
 
 **Élise** : 첫 편집회의예요. 아이템을 하나 제안해야 해요.
 
@@ -414,7 +414,7 @@
 
 **Gaspard** : 엘리즈, 들어 보죠. 아이디어 있어요?
 
-**Élise** : 네, 있습니다. 아이템을 하나 제안드리겠고, 명확하게 하겠습니다. 도입부, 각도, 인물 순서로요.
+**Élise** : 네, 있습니다. 아이템을 하나 제안드리겠습니다. 명확하게 도입부, 각도, 인물 순서로요.
 
 **Gaspard** : 마음에 드는 구성이군요. 시작하세요, 2분 드립니다.
 
@@ -442,7 +442,7 @@
 
 **Nadia** : 수치는 내가 도울 수 있어요. 지역 보건청 보고서는 공개돼 있거든요.
 
-**Élise** : 그럼 오늘 오후에 더 구체적인 각도를 갖고 다시 올 수 있을까요?
+**Élise** : 그럼 오늘 오후에 더 구체적인 각도를 갖고 다시 찾아와도 될까요?
 
 **Gaspard** : 1시 반입니다. 1분도 늦으면 안 돼요.
 
@@ -452,27 +452,27 @@
 
 ### 장면 5. Le couloir — 복도, 오전 10시 15분
 
-**Élise** : 나디아, 시간 있어? 편집회의에서 "안 돼"라는 말을 어떻게 받아내는지 알고 싶어.
+**Élise** : 나디아, 시간 있으세요? 편집회의에서 "안 돼"라는 말을 어떻게 받아내는지 알고 싶어요.
 
 **Nadia** : 물론이지. 일단 아까 아주 잘 대응했어. 개인적으로 받아들이지 않았잖아.
 
-**Élise** : 화낼까 봐 겁났어. 사실 질문이 저절로 나왔어.
+**Élise** : 화낼까 봐 겁났어요. 사실 질문이 저절로 나왔어요.
 
 **Nadia** : 그게 최고의 기술이야. 네 아이디어를 방어하는 대신 뭐가 걸리는지를 물어보는 거지.
 
-**Élise** : 그런데 편집장이 모호하게 대답하면?
+**Élise** : 그런데 편집장님이 모호하게 대답하면요?
 
 **Nadia** : 다시 말해 보는 거야, "제가 이해한 게 맞다면, ~를 원하시는 거죠." 그러면 상대가 구체적으로 말하게 돼.
 
-**Élise** : 그러니까 하나, 방어적이 되지 않기. 둘, 뭐가 문제인지 묻기. 셋, 다시 정리해 말하기.
+**Élise** : 그러니까 하나, 방어적이 되지 않기. 둘, 뭐가 문제인지 묻기. 셋, 다시 정리해 말하기네요.
 
 **Nadia** : 그리고 넷, 구체적인 다음 단계를 제안하기, 네가 "1시 반에 다시 오겠다"고 한 것처럼.
 
-**Élise** : 기술이라고는 생각 못 했어. 그냥 사라지고 싶지 않았을 뿐인데.
+**Élise** : 기술이라고는 생각 못 했어요. 그냥 사라지고 싶지 않았을 뿐인데요.
 
 **Nadia** : 가장 좋은 기술은 대개 그런 거야. 이제 네 '왜'를 찾으러 가.
 
-**Élise** : 지역 보건청 보고서는 어디서 찾는지 알려 줄래?
+**Élise** : 지역 보건청 보고서는 어디서 찾는지 알려 주실래요?
 
 **Nadia** : 공유 폴더에 '지역 보건'이라는 이름으로 있어. 특히 진료과별 병상 수 표를 봐.
 
@@ -492,7 +492,7 @@
 
 **Gaspard** : 12퍼센트. 나디아와 확인했나요?
 
-**Nadia** : 네, 표 두 개를 교차 확인했어요. 수치는 맞아요. 병원 경영진 코멘트만 받으면 돼요.
+**Nadia** : 네, 표 두 개를 같이 교차 확인했어요. 수치는 맞아요. 병원 경영진 코멘트만 받으면 돼요.
 
 **Gaspard** : 인물은요? 바텐더와 그 누나요?
 
@@ -500,7 +500,7 @@
 
 **Gaspard** : 음. 이제 콜라주가 아니라 취재네요. 약속을 지켰군요.
 
-**Clémence** : 가스파르가 말하기도 전에 반론에 먼저 답했네. 드문 일이야.
+**Clémence** : 네가 말하기도 전에 반론에 먼저 답했네. 드문 일이야.
 
 **Gaspard** : 너무 띄워 주지 마세요, 우쭐해지니까. 좋아요, 엘리즈. 목요일까지 2분 30초짜리 리포트로 갑시다.
 
@@ -560,17 +560,17 @@
 
 **Élise** : 이해해. 기자 질문은 하나도 안 할게, 약속.
 
-**Camille** : 그럼 토요일 2시에 보러 가도 돼?
+**Camille** : 그럼 금요일 저녁 7시에 보러 가도 돼?
 
-**Élise** : 토요일 2시 완벽해. 주소 보내 줄게.
+**Élise** : 금요일 7시 완벽해. 주소 보내 줄게.
 
-**Camille** : 좋아. 토요일에 봐!
+**Camille** : 좋아. 금요일에 봐!
 
 ### 장면 9. Un verre de limonade — 카페, 저녁 8시
 
 **Yanis** : 그래서 두 번째 시도는 어땠어? 네가 가스파르 씨를 설득했다던데.
 
-**Élise** : 목요일까지 2분 30초짜리 리포트를 받아들이긴 하셨어. 아직 이 일을 소화할 시간이 없었네.
+**Élise** : 목요일까지 2분 30초짜리 리포트를 받아들이긴 하셨어. 아직 실감이 안 나.
 
 **Yanis** : 봤지? 방어 대신 질문을 하니까 통했잖아.
 
@@ -590,21 +590,21 @@
 
 **Yanis** : 레모네이드 고마워. 그리고 룸메이트 얘기는 언제야?
 
-**Élise** : 생토뱅 병원 간호사가 토요일에 집을 보러 와. 우연이지?
+**Élise** : 생토뱅 병원 간호사가 금요일에 집을 보러 와. 우연이지?
 
 **Yanis** : 음, 우연은 조심해. 네가 기자인 걸 그 사람이 아는지에 달렸지.
 
 ### 장면 10. Un détail dans le budget — 편집국, 다음 날 아침
 
-**Nadia** : 엘리즈, 보건청 보고서를 다시 읽었는데 생토뱅 산부인과에 관한 줄이 하나 이해가 안 가요.
+**Nadia** : 엘리즈, 보건청 보고서를 다시 읽었는데 생토뱅 산부인과에 관한 줄이 하나 이해가 안 돼.
 
 **Élise** : 어느 거예요? 저는 전문 진료과 병상만 봤어요.
 
-**Nadia** : 40쪽 표 6이에요. "조산사 인력, 재검토 중". 다른 건 없고 수치도 없어요.
+**Nadia** : 40쪽 표 6이야. "조산사 인력, 재검토 중". 다른 건 없고 수치도 없어.
 
-**Élise** : "재검토 중"이요? 아무 의미일 수도 있고 모든 의미일 수도 있겠네요.
+**Élise** : "재검토 중"이요? 무슨 뜻일 수도, 아무 뜻도 아닐 수도 있겠네요.
 
-**Nadia** : 그래서 걱정이에요. 사건이 있다는 게 아니라 질문이 있다는 거죠.
+**Nadia** : 그래서 걱정이야. 사건이 있다는 게 아니라 질문이 있다는 거지.
 
 **Élise** : 보건청에 전화해서 무슨 뜻인지 물어봐도 될까요?
 

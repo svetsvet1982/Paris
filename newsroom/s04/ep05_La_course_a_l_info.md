@@ -22,7 +22,7 @@
 
 **Le voisin** : Un livreur a laissé un colis pour vous hier soir. Il disait que vous n'étiez pas là.
 
-**Élise** : Oh, merci beaucoup de l'avoir gardé ! Je n'attendais rien, c'est une surprise.
+**Élise** : Oh, merci beaucoup de l'avoir gardé ! Je ne m'y attendais pas du tout, et je n'ai rien commandé : c'est une surprise.
 
 **Le voisin** : Il est assez lourd. Vous voulez que je le monte jusqu'à votre porte ?
 
@@ -82,9 +82,9 @@
 
 **Élise** : Si je peux me permettre, monsieur : et si c'est un faux, ce sont eux qui auront un problème, pas nous.
 
-**Bernard** : Mademoiselle Varenne, vous avez dix jours d'ancienneté dans cette station, si je ne m'abuse.
+**Bernard** : Mademoiselle Varenne, vous êtes arrivée hier dans cette station, si je ne m'abuse.
 
-**Élise** : Plus de deux mois, monsieur. Mais je comprends qu'on perde la notion du temps quand on s'inquiète.
+**Élise** : Il y a bien longtemps, monsieur. Mais je comprends qu'on perde la notion du temps quand on s'inquiète.
 
 **Gaspard** : Élise… Bernard, je prends la responsabilité de cette ligne. Nous ne diffusons pas ce que nous ne pouvons pas établir.
 
@@ -112,7 +112,7 @@
 
 **Élise** : Non, c'est affirmer qu'on a choisi. Le retard, c'est ce qu'on subit ; le choix, c'est ce qu'on assume.
 
-**Gaspard** : Joli. Je ne vous savais pas poète, Varenne.
+**Gaspard** : Joli. Je ne te savais pas poète, Varenne.
 
 **Nadia** : Je préfère la version prudente : « Nous n'avons pas pu authentifier l'enregistrement diffusé par nos confrères. »
 
@@ -124,7 +124,7 @@
 
 **Élise** : Je peux m'en charger : une minute, avec la méthode des trois colonnes.
 
-**Gaspard** : Faites. Et gardez-moi un moment pour relire. Je ne signerai rien sans l'avoir lu.
+**Gaspard** : Vas-y. Et garde-moi un moment pour relire. Je ne signerai rien sans l'avoir lu.
 
 **Marc-Antoine** : Bon… je lirai ce que vous écrirez, mais je soupire à haute voix.
 
@@ -252,7 +252,7 @@
 
 ### 장면 9. La cantine — 구내식당, 12시
 
-**Tom** : Alors, la star du jour, tu as survécu à Bernard ? Je te sers de la ratatouille.
+**Tom** : Alors, la star du jour, tu as survécu à Bernard ? Je suis devant le bac, je te sers de la ratatouille.
 
 **Élise** : Oui, avec les sourcils froncés pendant une demi-heure. Sans ail, s'il te plaît.
 
@@ -308,7 +308,7 @@
 
 **Bernard** : Mademoiselle Varenne ! N'oubliez pas mes madeleines, il paraît que vous en distribuez.
 
-**Élise** : Vous les aurez demain, monsieur, avec le dossier !
+**Élise** : Vous les aurez vendredi, monsieur, avec le dossier !
 
 ---
 
@@ -346,9 +346,9 @@
 
 **Le voisin** : 어제 저녁에 배달원이 당신 앞으로 택배를 두고 갔어요. 안 계시다고 하더군요.
 
-**Élise** : 아, 맡아 주셔서 정말 감사합니다! 아무것도 기다리던 게 없는데, 뜻밖이네요.
+**Élise** : 아, 맡아 주셔서 정말 감사합니다! 전혀 예상 못 했고 주문한 것도 없어서 뜻밖이네요.
 
-**Le voisin** : 꽤 무거워요. 문 앞까지 올려다 드릴까요?
+**Le voisin** : 꽤 무거워요. 문 앞까지 가져다 드릴까요?
 
 **Élise** : 감사하지만 괜찮으시면 오늘 저녁 퇴근하면서 가져갈게요.
 
@@ -406,9 +406,9 @@
 
 **Élise** : 제가 말씀드려도 된다면, 사장님. 가짜라면 문제가 생기는 건 우리가 아니라 그쪽입니다.
 
-**Bernard** : 바렌 양, 제 기억이 맞다면 이 방송국에 온 지 열흘밖에 안 됐군요.
+**Bernard** : 바렌 양, 제 기억이 틀리지 않다면 이 방송국에 어제 들어오신 걸로 아는데요.
 
-**Élise** : 두 달이 넘었습니다, 사장님. 하지만 걱정하다 보면 시간 감각을 잃는 걸 이해합니다.
+**Élise** : 한참 전입니다, 사장님. 하지만 걱정하다 보면 시간 감각을 잃기도 한다는 건 이해합니다.
 
 **Gaspard** : 엘리즈… 베르나르, 이 방침의 책임은 내가 집니다. 우리는 입증할 수 없는 것을 방송하지 않습니다.
 
@@ -428,7 +428,7 @@
 
 **Gaspard** : 청취율에 관해 그가 틀렸다는 게 아닙니다. 되찾는 방법에 관해 착각하고 있다는 겁니다.
 
-**Josiane** : 저는 십 분 뒤 방송에 뭘 넣을지 알아야 해요. 침묵의 구멍은 금방 채워야 하거든요.
+**Josiane** : 저는 십 분 뒤 방송에 뭘 넣을지 알아야 해요. 침묵의 빈틈은 금방 메워야 하거든요.
 
 **Élise** : 다른 매체가 발췌본을 방송했다는 사실을 말하고, 우리가 왜 하지 않는지 설명할 수 있어요.
 
@@ -436,7 +436,7 @@
 
 **Élise** : 아니요, 우리가 선택했다고 말하는 겁니다. 뒤처짐은 당하는 것이고, 선택은 책임지는 것이죠.
 
-**Gaspard** : 근사하군요. 시인인 줄은 몰랐습니다, 바렌.
+**Gaspard** : 근사한데. 시인인 줄은 몰랐어, 바렌.
 
 **Nadia** : 나는 신중한 버전이 낫다고 봐요. '동업자들이 방송한 녹음을 우리는 진위 확인하지 못했다.'
 
@@ -448,7 +448,7 @@
 
 **Élise** : 제가 맡을게요. 세 칸 방식으로 1분 분량으로요.
 
-**Gaspard** : 하세요. 그리고 교정할 시간을 남겨 두세요. 읽어 보지 않은 건 서명하지 않습니다.
+**Gaspard** : 해 봐. 그리고 내가 읽어 볼 시간을 남겨 둬. 읽어 보지 않은 건 서명하지 않아.
 
 **Marc-Antoine** : 그럼… 써 주는 대로 읽겠지만 큰 소리로 한숨은 쉴 겁니다.
 
@@ -576,7 +576,7 @@
 
 ### 장면 9. La cantine — 구내식당, 12시
 
-**Tom** : 자, 오늘의 스타, 베르나르한테서 살아남았어? 라타투이 줄게.
+**Tom** : 자, 오늘의 스타, 베르나르한테서 살아남았어? 내가 배식대 앞이니까 라타투이 담아 줄게.
 
 **Élise** : 응, 삼십 분 동안 눈썹 찌푸린 채로. 마늘은 빼 줘.
 
@@ -632,4 +632,4 @@
 
 **Bernard** : 바렌 양! 제 마들렌도 잊지 마세요, 나눠 주신다고 들었는데.
 
-**Élise** : 내일 특집 기사와 함께 받으실 거예요, 사장님!
+**Élise** : 금요일에 특집 기사와 함께 받으실 거예요, 사장님!

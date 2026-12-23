@@ -20,7 +20,7 @@
 
 **Élise** : Quarante minutes, c'est largement suffisant si je prépare bien. Qui s'occupe de l'enregistrement ?
 
-**Gaspard** : Tom viendra avec vous. Il installera un micro cravate, c'est plus discret dans un habitacle.
+**Gaspard** : Tom viendra avec toi. Il installera un micro cravate, c'est plus discret dans un habitacle.
 
 **Nadia** : N'oublie pas que Delaunay aura droit au même format la semaine prochaine. L'équilibre vaut aussi pour les portraits.
 
@@ -36,11 +36,11 @@
 
 **Clémence** : Demande-toi : est-ce que l'auditeur a besoin de le savoir pour comprendre cette personne ? Sinon, laisse tomber.
 
-**Gaspard** : Et si elle vous pose une condition, par exemple de ne pas aborder sa famille ?
+**Gaspard** : Et si elle te pose une condition, par exemple de ne pas aborder sa famille ?
 
 **Élise** : Je l'écouterai, mais je préciserai que nous ne signons pas de liste de sujets interdits.
 
-**Gaspard** : Bien. Le départ est à neuf heures quinze devant le bâtiment. Ne soyez pas en retard.
+**Gaspard** : Bien. Le départ est à neuf heures quinze devant le bâtiment. Ne sois pas en retard.
 
 **Nadia** : Prends un chargeur de secours pour le téléphone. Et mange quelque chose avant, tu en auras pour la matinée.
 
@@ -124,7 +124,7 @@
 
 **Élise** : Je préfère vous poser les questions telles qu'elles me viennent, sans signal. C'est la règle du jeu.
 
-**Mercier** : Vous avez du caractère. Ça me plaît. Je vous écoute.
+**Mercier** : Vous avez du caractère. Ça me plaît. Posez-la, votre première vraie question.
 
 **Élise** : Quel est votre souvenir le plus fort de ces six années ? Un moment dont vous gardez une image précise.
 
@@ -146,7 +146,7 @@
 
 **Élise** : Ce rythme décalé, comment le vivez-vous ?
 
-**Mercier** : Avec humour. On s'écrit des mots sur le frigo. Hier, il m'a laissé : « Le lait, c'est pour toi, le pain, c'est pour la mairie. »
+**Mercier** : Avec humour. On s'écrit des mots sur le frigo. Hier, il m'a laissé un mot : « Le lait, c'est pour toi, le pain, c'est pour la mairie. »
 
 **Élise** : Je vous ai promis de ne pas poser de questions sur votre fille. Mais permettez-moi de demander : la politique a-t-elle un coût familial ?
 
@@ -170,7 +170,7 @@
 
 ### 장면 6. La question délicate — 시장 공용차 안, 정오 무렵
 
-**Élise** : Je dois maintenant vous poser une question moins agréable. Dois-je vous prévenir ou y aller directement ?
+**Élise** : Je dois maintenant vous poser une question moins agréable, et sans signal, comme je vous l'ai dit.
 
 **Mercier** : Allez-y, puisque c'est votre méthode. Je n'ai rien à cacher.
 
@@ -256,7 +256,7 @@
 
 **Élise** : Je ne sais pas. Si on la passe, on la répand. Si on ne la passe pas, on a l'air de la cacher.
 
-**Nadia** : Il faut peser. Passez la réponse, mais pas la rumeur détaillée. L'auditeur comprendra sans que tu précises ce qui circule.
+**Nadia** : Il faut peser. Passe la réponse, mais pas la rumeur détaillée. L'auditeur comprendra sans que tu précises ce qui circule.
 
 **Élise** : Je dirai simplement : « Elle répond aux inquiétudes sur sa santé. » C'est honnête sans amplifier.
 
@@ -290,7 +290,7 @@
 
 **Élise** : Même la question sur la santé ?
 
-**Gaspard** : Oui. Si vous la posez à l'un, vous la posez à l'autre, avec les mêmes mots. C'est le test du miroir.
+**Gaspard** : Oui. Si tu la poses à l'un, tu la poses à l'autre, avec les mêmes mots. C'est le test du miroir.
 
 **Élise** : Compris. Je préparerai le portrait de Delaunay dès demain matin.
 
@@ -333,7 +333,7 @@
 
 **Élise** : 잘 준비하면 40분이면 충분해요. 녹음은 누가 하죠?
 
-**Gaspard** : 톰이 같이 갑니다. 차 안에서는 더 눈에 안 띄는 핀 마이크를 달 거예요.
+**Gaspard** : 톰이 같이 갈 거야. 차 안에서는 더 눈에 안 띄는 핀 마이크를 달 거고.
 
 **Nadia** : 잊지 마, 다음 주에 들로네도 똑같은 형식이 돼야 해. 인물 소개에서도 균형은 적용돼.
 
@@ -349,11 +349,11 @@
 
 **Clémence** : 스스로 물어봐. 이 사람을 이해하려면 청취자가 그걸 알아야 하는가? 아니면 접어 둬.
 
-**Gaspard** : 시장이 가족 이야기는 하지 말라는 조건을 달면요?
+**Gaspard** : 시장이 가족 이야기는 하지 말라는 조건을 달면?
 
 **Élise** : 듣기는 하겠지만 금지 주제 목록에 서명하지는 않는다고 분명히 할게요.
 
-**Gaspard** : 좋아요. 출발은 9시 15분 건물 앞입니다. 늦지 마세요.
+**Gaspard** : 좋아. 출발은 9시 15분 건물 앞이야. 늦지 마.
 
 **Nadia** : 휴대폰 보조 배터리를 챙겨. 그리고 먼저 뭘 좀 먹어, 오전 내내 걸릴 거야.
 
@@ -433,11 +433,11 @@
 
 **Élise** : 조금 뒤에 더 어려운 질문도 드릴 거라는 거 아시죠?
 
-**Mercier** : 짐작하고 있어요. 하세요, 다만 공격하기 전에 미리 알려 줘서 준비하게 해 주세요.
+**Mercier** : 짐작하고 있어요. 하세요, 다만 공격하기 전에 미리 알려서 제가 준비하게 해 주세요.
 
 **Élise** : 저는 생각나는 대로, 신호 없이 질문드리는 게 낫겠습니다. 그게 이 게임의 규칙이에요.
 
-**Mercier** : 개성이 있네요. 마음에 들어요. 들어 보죠.
+**Mercier** : 개성이 있네요. 마음에 들어요. 어디 첫 번째 진짜 질문을 해 보세요.
 
 **Élise** : 6년 동안 가장 강렬한 기억은 무엇입니까? 구체적인 장면으로 간직하고 있는 순간이요.
 
@@ -483,7 +483,7 @@
 
 ### 장면 6. La question délicate — 시장 공용차 안, 정오 무렵
 
-**Élise** : 이제 덜 유쾌한 질문을 드려야 합니다. 미리 알려 드릴까요, 바로 물을까요?
+**Élise** : 이제 덜 유쾌한 질문을 드려야 합니다. 말씀드린 대로 신호는 없습니다.
 
 **Mercier** : 하세요, 그게 당신 방식이라면. 숨길 건 없어요.
 
@@ -533,7 +533,7 @@
 
 **Mercier** : 네. 오늘 아침 팀에게 한 말 그대로예요.
 
-**Élise** : 마지막 질문입니다. 10년 뒤 시장님의 시청 재임에 대해 사람들이 뭐라고 말하길 바랍니까?
+**Élise** : 마지막 질문입니다. 10년 뒤 시장님의 시청 재임에 대해 사람들이 뭐라고 말하길 바라십니까?
 
 **Mercier** : 귀 기울였다고요. 늘 옳았다는 게 아니라, 그저 귀 기울였다고.
 
@@ -599,14 +599,14 @@
 
 **Élise** : 제설 편지를 쓴 부인에게 다시 연락할 수 있어요. 편지에서 옳았고 균형 잡힌 의견을 갖고 있어요.
 
-**Gaspard** : 좋아요. 들로네에게도 같은 길이, 같은 수의 대목, 똑같은 건강 질문을 하세요.
+**Gaspard** : 좋아. 들로네에게도 같은 길이, 같은 수의 대목, 똑같은 건강 질문을 해.
 
 **Élise** : 건강 질문까지요?
 
-**Gaspard** : 네. 한쪽에 물으면 다른 쪽에도 같은 말로 물어야 합니다. 거울 테스트예요.
+**Gaspard** : 응. 한쪽에 물으면 다른 쪽에도 같은 말로 물어야 해. 거울 테스트야.
 
 **Élise** : 알겠습니다. 내일 아침부터 들로네 인물 소개를 준비하겠습니다.
 
-**Nadia** : 그리고 택시 기사 이름 적어 두렴, 인물 소개가 방송되면 커피 한잔 대접하게.
+**Nadia** : 그리고 택시 기사 이름 적어 둬, 인물 소개가 방송되면 커피 한잔 대접하게.
 
 **Élise** : 익명을 부탁했어요. 이름 없이 커피를 보내 줄게요.
