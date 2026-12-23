@@ -32,17 +32,16 @@
 | **C** | | | |
 | Un café allongé pour moi. | A2 | [주문] 연한 커피 부탁합니다. | 9 |
 | campe sur sa position | C1 | [협상] 자기 입장을 고수하다 | 10 |
-| un carnet de dix timbres | B1 | [우체국] 우표 열 장 묶음 | 5 |
 | Un carnet vaut mieux qu'un cri | C1 | [설득] 수첩이 외침보다 낫다 | 5 |
 | une carte postale | C1 | [비유] 제재 없는 계약은 엽서에 불과하다 | 2 |
 | Ce n'est pas un ultimatum, c'est une condition | B2 | [협상] 최후통첩이 아니라 조건입니다 | 2 |
-| ce que nous ne céderons jamais | B2 | [협상] 양보하다, 한발 물러서다 | 7 |
+| ce que nous ne céderons jamais | B2 | [협상] 우리가 절대 내주지 않을 것 | 7 |
 | Ce que tu ressens / ce que tu sais | C1 | [감정과 사실] 느끼는 것과 아는 것 | 5 |
 | Cela change la question. | C1 | [논증] 그것이 질문 자체를 바꿉니다. | 8 |
 | Cela commence mal | B2 | [반응] 시작이 좋지 않군요 | 1 |
 | Cela me touche que + subjonctif | C1 | [감사] ~해 주셔서 마음이 뭉클합니다 | 9 |
 | C'est de l'équité, pas de l'hostilité | C1 | [반박] 적대가 아니라 공정입니다 | 3 |
-| Cette rame va bien à République ? | A2 | [지하철] 이 열차가 레퓌블리크로 가나요? | 3 |
+| Cette rame va bien à Stalingrad ? | A2 | [지하철] 이 열차가 스탈랭그라드로 가나요? | 3 |
 | Chacun a des arguments solides. | B2 | [토론] 각자 탄탄한 논거가 있습니다. | 9 |
 | clause de conscience | C1 | [법·언론] 양심 조항 | 11 |
 | clause de retour à meilleure fortune | C1 | [협상] 형편이 나아지면 되돌리는 조항 | 7 |
@@ -55,7 +54,7 @@
 | Courage | B1 | [격려] 힘내세요 | 5 |
 | **D** | | | |
 | d'abord les faits, ensuite ce que cela change | B2 | [소식 전달] 먼저 사실, 그다음 달라지는 점 | 1 |
-| dans ces conditions | B1 | [흥정] 그 상태라면 가격이 얼마인가요? | 7 |
+| dans ces conditions | B1 | [흥정] 그런 상태라면, 그런 조건이라면 | 7 |
 | dans la foulée | C1 | [약속] 곧바로 | 11 |
 | dans le cadre de | B2 | [협상] ~의 틀 안에서 | 10 |
 | date de péremption | C1 | [비유] 유통기한 | 12 |
@@ -177,11 +176,11 @@
 | un principe est un principe | B2 | [선 긋기] 원칙은 원칙입니다 | 3 |
 | Puis-je poser une question ? | B1 | [질문] 질문 하나 해도 될까요? | 1 |
 | **Q** | | | |
-| Que puis-je pour vous ? | A2 | [약국] 무엇을 도와드릴까요? | 2 |
+| Que puis-je pour vous ? | B1 | [약국] 무엇을 도와드릴까요? | 2 |
 | Qu'est-ce que je vous mets ? | A2 | [주문] 뭘 드릴까요? | 4 |
 | qu'est-ce qui te permettrait de… ? | C1 | [논증] 무엇이 ~하게 해 줄까요? | 11 |
 | Qu'est-ce qui vous amène ? | B1 | [진료] 어떻게 오셨나요? | 8 |
-| Qu'est-ce qui vous ferait plaisir ? | A2 | [주문] 뭐가 드시고 싶으세요? | 1, 5 |
+| Qu'est-ce qui vous ferait plaisir ? | B1 | [주문] 뭐가 드시고 싶으세요? | 1, 5 |
 | la question n'est pas X mais Y | B2 | [설득] 문제는 X가 아니라 Y입니다 | 4 |
 | Le quorum est atteint | C1 | [회의] 정족수가 충족되었습니다 | 6 |
 | **R** | | | |
@@ -217,6 +216,7 @@
 | **T** | | | |
 | une table pour quatre | A2 | [예약] 4인석 | 3 |
 | tel quel | B2 | [흥정] 있는 그대로 | 7 |
+| des timbres, un carnet de dix | B1 | [우체국] 우표 열 장 묶음 주세요 | 5 |
 | trancher entre… et… | C1 | [논증] ~와 ~ 사이에서 판단하다 | 12 |
 | travailler à perte | C1 | [흥정] 손해를 보며 일하다 | 11 |
 | **U** | | | |

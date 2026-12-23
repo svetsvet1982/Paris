@@ -30,7 +30,7 @@
 
 **Une cliente** : Vous parlez du débat sur Radio Lanterne ? Je l'écoute chaque soir en rentrant du bureau.
 
-**Élise** : Oui, c'est ça ! Vous avez une opinion sur la façon dont on doit gérer les candidats extrêmes ?
+**Élise** : Oui, c'est ça ! Vous avez une opinion sur la façon dont on doit traiter les candidats radicaux ?
 
 **La cliente** : Moi, je pense qu'il faut les laisser parler pour qu'on voie qui ils sont. Mais pas sans réponse.
 
@@ -42,13 +42,13 @@
 
 **Élise** : Trois, pas plus. Et gardez la longueur sur les côtés, s'il vous plaît.
 
-**La coiffeuse** : Voilà, c'est fait. Je vous passe un coup de sèche-cheveux ? Vous êtes très bien.
+**La coiffeuse** : Voilà, c'est fait. Je vous passe un coup de sèche-cheveux ? Ça vous va très bien.
 
 **Élise** : Merci, c'est parfait. Je règle à la caisse, n'est-ce pas ?
 
 ### 장면 2. Prévoir le pire — 회의실, 14시
 
-**Gaspard** : Parlons de ce soir. Le débat de dimanche est proche, et Marcellin sera au micro. Qu'est-ce qu'on prévoit s'il dérape ?
+**Gaspard** : Parlons de ce soir. Le scrutin de dimanche approche, et Marcellin sera au micro. Qu'est-ce qu'on prévoit s'il dérape ?
 
 **Nadia** : Je crois qu'il faut définir ce qui est une opinion contestable et ce qui est un propos qui dénigre des gens.
 
@@ -96,7 +96,7 @@
 
 **Clémence** : Vous répondez calmement : « Vous avez parlé pendant trois minutes, voici ma question. » Les chiffres du temps de parole sont là pour ça.
 
-**Élise** : Moi, je me demande si on ne devrait pas aussi dire que la phrase est inacceptable ?
+**Élise** : Moi, je me demande si on ne devrait pas aussi dire que cette phrase est inacceptable.
 
 **Clémence** : Oui, « Je ne l'accepte pas, et notre antenne ne l'acceptera pas » : c'est ferme sans être emphatique.
 
@@ -114,13 +114,13 @@
 
 **Yanis** : Moi, je prends un sandwich poulet-crudités sans mayonnaise, et un éclair au café.
 
-**La boulangère** : Un éclair au café, c'est la dernière pièce, vous avez de la chance. Autre chose ?
+**La boulangère** : Un éclair au café, c'est le dernier, vous avez de la chance. Autre chose ?
 
 **Tom** : Non, ce sera tout. Combien je vous dois ?
 
 **La boulangère** : Treize euros cinquante. Vous payez en espèces ou par carte ?
 
-**Yanis** : Par carte, je crois que la mienne fonctionne en sans contact. Ça passe ?
+**Yanis** : Par carte, elle est sans contact. Ça passe ?
 
 **La boulangère** : Oui, c'est validé. Voulez-vous un sac ? C'est gratuit, mais on économise le papier.
 
@@ -156,7 +156,7 @@
 
 **Élise** : Je suis aux réseaux avec Yanis. Si on reçoit trop de messages, je préviens.
 
-**Josiane** : D'accord. Trente secondes avant l'antenne. Messieurs les invités sont assis.
+**Josiane** : D'accord. Trente secondes avant l'antenne. Les invités sont installés.
 
 **Tom** : Marcellin demande un verre d'eau. Il a l'air serein.
 
@@ -172,11 +172,11 @@
 
 **Marc-Antoine** : Pourquoi, selon vous, monsieur ? Quelles causes précises ?
 
-**Marcellin** : Les gestionnaires ont mal anticipé. Mais il y a aussi, on le sait, ceux qui profitent d'un système qu'ils n'ont pas financé.
+**Marcellin** : Les gestionnaires ont mal anticipé. Mais il y a aussi d'autres causes, dont on n'ose pas parler.
 
-**Marc-Antoine** : Qui sont « ceux » dont vous parlez ? Soyez précis, s'il vous plaît.
+**Marc-Antoine** : De quelles autres causes parlez-vous, monsieur ? Soyez précis, s'il vous plaît.
 
-**Marcellin** : Vous savez très bien de qui je parle, ne faites pas semblant.
+**Marcellin** : Vous savez très bien de quoi je parle, ne faites pas semblant.
 
 *((Sans les nommer, Marcellin désigne les personnes d'origine étrangère et les rend responsables de la saturation. Propos non reproduits.))*
 
@@ -186,7 +186,7 @@
 
 **Marcellin** : Je dis ce que pensent beaucoup de gens, vous le savez. On ne peut plus rien dire !
 
-**Marc-Antoine** : Vous avez parlé trois minutes sans interruption. Ce n'est pas la parole qu'on vous retire, c'est la généralisation que je refuse.
+**Marc-Antoine** : Vous avez eu la parole pendant trois minutes. Ce n'est pas la parole qu'on vous retire, c'est la généralisation que je refuse.
 
 **Delaunay** : Monsieur Marcellin, je suis candidat à la mairie, et je ne peux pas laisser passer ce genre de propos.
 
@@ -230,11 +230,11 @@
 
 **Un auditeur** : Bonsoir. Je trouve scandaleux que votre présentateur ait coupé monsieur Marcellin. Il avait le droit de s'exprimer.
 
-**Élise** : Je comprends votre réaction, monsieur. Il a pourtant parlé trois minutes avant d'être repris, et il a pu répondre ensuite.
+**Élise** : Je comprends votre réaction, monsieur. Il a pourtant eu la parole trois minutes avant d'être repris, et il a pu répondre ensuite.
 
 **Un auditeur** : Je ne suis pas convaincu. Il me semble que vous avez pris parti.
 
-**Élise** : Nous n'avons pas pris parti pour un candidat, nous avons refusé de laisser généraliser sur un groupe. Ce sont deux choses différentes.
+**Élise** : Nous n'avons pas pris parti pour un candidat, nous avons refusé qu'on généralise à propos de tout un groupe. Ce sont deux choses différentes.
 
 **Un auditeur** : Peut-être. Je vais réécouter l'extrait.
 
@@ -343,7 +343,7 @@
 
 **Une cliente** : 라디오 랑테른 토론 말인가요? 퇴근길에 매일 저녁 듣는데요.
 
-**Élise** : 네, 맞아요! 극단적인 후보들을 어떻게 다뤄야 하는지에 의견이 있으세요?
+**Élise** : 네, 맞아요! 급진적인 후보들을 어떻게 다뤄야 하는지에 의견이 있으세요?
 
 **La cliente** : 저는 그들이 누구인지 알도록 말하게 두되, 대답 없이 두면 안 된다고 생각해요.
 
@@ -361,7 +361,7 @@
 
 ### 장면 2. Prévoir le pire — 회의실, 14시
 
-**Gaspard** : 오늘 저녁 얘기를 합시다. 일요일 토론이 가깝고 마르슬랭이 마이크 앞에 섭니다. 실언하면 어떻게 하죠?
+**Gaspard** : 오늘 저녁 얘기를 합시다. 일요일 투표가 다가오고 마르슬랭이 마이크 앞에 섭니다. 실언하면 어떻게 하죠?
 
 **Nadia** : 논쟁적 의견과 사람들을 깎아내리는 발언을 구별해야 한다고 봐요.
 
@@ -371,7 +371,7 @@
 
 **Marc-Antoine** : 제가 잘못 판단하면요? 아슬아슬한 말을 했는데 너무 빨리 끼어들면 검열이라는 비난을 받을 겁니다.
 
-**Nadia** : 나중에 녹음으로 설명하면 돼요. 방치한 것보다 엄격하다는 지적이 낫습니다.
+**Nadia** : 나중에 녹음으로 설명하면 돼요. 발언을 방치하느니 엄격하다는 지적을 받는 편이 낫습니다.
 
 **Yanis** : 맞지만 "우리 입을 막는다"는 주장이 그들이 노리는 거예요.
 
@@ -433,7 +433,7 @@
 
 **La boulangère** : 십삼 유로 오십 센트요. 현금으로 하세요, 카드로 하세요?
 
-**Yanis** : 카드로요, 제 건 비접촉이 될 거예요. 되나요?
+**Yanis** : 카드로요, 비접촉이에요. 되나요?
 
 **La boulangère** : 네, 승인됐어요. 봉투 필요하세요? 무료지만 종이를 아끼려고요.
 
@@ -485,11 +485,11 @@
 
 **Marc-Antoine** : 선생님께서는 왜라고 보십니까? 구체적인 원인이 무엇입니까?
 
-**Marcellin** : 운영자들이 예측을 잘못했습니다. 하지만 알다시피 자기가 재원을 대지 않은 체계의 혜택을 보는 이들도 있습니다.
+**Marcellin** : 운영자들이 예측을 잘못했습니다. 하지만 감히 입에 올리지 못하는 다른 원인들도 있습니다.
 
-**Marc-Antoine** : 말씀하시는 "이들"이 누구입니까? 정확히 말씀해 주십시오.
+**Marc-Antoine** : 어떤 다른 원인을 말씀하시는 겁니까? 정확히 말씀해 주십시오.
 
-**Marcellin** : 누구 얘기인지 아시잖아요, 모른 척하지 마세요.
+**Marcellin** : 무슨 얘기인지 아시잖아요, 모른 척하지 마세요.
 
 *((마르슬랭은 이름을 대지 않은 채 외국 출신 사람들을 지목하며 포화의 책임을 그들에게 돌린다. 발언은 옮기지 않는다.))*
 
@@ -499,7 +499,7 @@
 
 **Marcellin** : 많은 사람이 생각하는 걸 말하는 겁니다, 아시잖아요. 이젠 아무 말도 못 하는군요!
 
-**Marc-Antoine** : 삼 분간 끊김 없이 말씀하셨습니다. 말을 빼앗는 게 아니라 일반화를 거부하는 겁니다.
+**Marc-Antoine** : 삼 분간 발언하셨습니다. 말을 빼앗는 게 아니라 일반화를 거부하는 겁니다.
 
 **Delaunay** : 마르슬랭 씨, 저는 시장 후보로서 이런 종류의 발언을 그냥 넘길 수 없습니다.
 

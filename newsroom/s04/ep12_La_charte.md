@@ -18,7 +18,7 @@
 
 **Gaspard** : Asseyez-vous, tout le monde. Élise est revenue de Nantes, nous sommes enfin au complet.
 
-**Élise** : Bonjour à tous. Désolée pour mon avion en retard hier soir, il a atterri à minuit.
+**Élise** : Bonjour à tous. Me voilà, mon vol de ce matin a atterri à huit heures et j'ai couru jusqu'ici.
 
 **Gaspard** : Pas de souci. Aujourd'hui, nous écrivons la charte de la rédaction. Anne-Sophie animera la discussion.
 
@@ -70,7 +70,7 @@
 
 **Tom** : Oui, voilà. Ma mutuelle rembourse une partie, je crois.
 
-**Le pharmacien** : Voici votre ticket et votre ordonnance. Reposez-vous bien, et buvez beaucoup d'eau tiède.
+**Le pharmacien** : Voici votre ticket et la notice. Reposez-vous bien, et buvez beaucoup d'eau tiède.
 
 **Tom** : Merci. Avec la semaine que j'ai passée, je rêve d'une sieste de douze heures.
 
@@ -170,13 +170,13 @@
 
 **Clémence** : Adopté. Pour une fois que Marc-Antoine plaide l'humilité, ne laissons pas passer l'occasion.
 
-### 장면 6. Déjeuner sur le pouce — 전화, 낮 12시 45분
+### 장면 6. Déjeuner sur le pouce — 전화, 낮 12시 20분
 
 *(Élise appelle le traiteur du coin pour commander les plateaux du déjeuner.)*
 
-**Le traiteur** : Allô, chez Maison Bertin, bonjour. Je vous écoute.
+**Le traiteur** : Allô, chez Maison Arnaud, bonjour. Je vous écoute.
 
-**Élise** : Bonjour, je voudrais commander douze plateaux repas pour une réunion, à livrer avant treize heures.
+**Élise** : Bonjour, je voudrais commander douze plateaux repas pour une réunion, à livrer avant treize heures trente.
 
 **Le traiteur** : Douze, aujourd'hui ? C'est un peu juste, mais je peux essayer. Vous voulez quel type de plateau ?
 
@@ -194,7 +194,7 @@
 
 **Élise** : Au nom de Radio Lanterne, à l'attention de Bernard Haddad. Mon nom est Élise Varenne.
 
-**Le traiteur** : C'est noté. On vous livre à douze heures cinquante, plus ou moins cinq minutes.
+**Le traiteur** : C'est noté. On vous livre à treize heures vingt, plus ou moins cinq minutes.
 
 **Élise** : Merci beaucoup, vous me sauvez. Je ferai attention à bien accueillir le livreur.
 
@@ -276,7 +276,7 @@
 
 **Clémence** : Sers-toi du stylo de Gaspard, il porte chance. Il a signé tous les articles que j'ai jamais aimés.
 
-**Gaspard** : Ce stylo a surtout signé des notes de frais. Mais soit, prenez-le.
+**Gaspard** : Ce stylo a surtout signé des notes de frais. Mais soit, prends-le.
 
 **Élise** : Voilà. Élise Varenne, avec toutes mes hésitations, et une bonne dose de conviction.
 
@@ -355,7 +355,7 @@
 
 **Gaspard** : 모두 앉으세요. 엘리즈가 낭트에서 돌아와서 드디어 다 모였네요.
 
-**Élise** : 모두 안녕하세요. 어젯밤 비행기가 늦어서 죄송해요, 자정에 착륙했어요.
+**Élise** : 모두 안녕하세요. 저 왔어요, 오늘 아침 비행기가 8시에 착륙해서 여기까지 뛰어왔어요.
 
 **Gaspard** : 괜찮아요. 오늘은 편집국 헌장을 씁니다. 토론은 안소피가 진행해요.
 
@@ -395,7 +395,7 @@
 
 **Tom** : 아니요, 열은 없어요. 목이 간지럽고 약간 피곤할 뿐이에요.
 
-**Le pharmacien** : 설탕 없는 시럽을 추천해요, 저녁에 두 숟갈. 낮에는 사탕형 알약을 드시고요.
+**Le pharmacien** : 설탕 없는 시럽을 추천해요, 저녁에 두 숟갈. 낮에는 목캔디를 드시고요.
 
 **Tom** : 금기 사항이 있나요? 봄에 가끔 항알레르기약을 먹거든요.
 
@@ -407,7 +407,7 @@
 
 **Tom** : 네, 여기요. 보충보험이 일부 돌려줄 거예요.
 
-**Le pharmacien** : 영수증과 처방전 여기 있어요. 푹 쉬시고 미지근한 물을 많이 드세요.
+**Le pharmacien** : 영수증과 설명서 여기 있어요. 푹 쉬시고 미지근한 물을 많이 드세요.
 
 **Tom** : 감사합니다. 이번 주를 보내고 나니 열두 시간 낮잠을 꿈꿔요.
 
@@ -507,13 +507,13 @@
 
 **Clémence** : 채택. 마르크앙투안이 겸손을 주장하는 드문 기회를 놓치지 맙시다.
 
-### 장면 6. Déjeuner sur le pouce — 전화, 낮 12시 45분
+### 장면 6. Déjeuner sur le pouce — 전화, 낮 12시 20분
 
 *(엘리즈가 점심용 도시락을 주문하려고 근처 케이터링 가게에 전화한다.)*
 
-**Le traiteur** : 여보세요, 메종 베르탱입니다. 말씀하세요.
+**Le traiteur** : 여보세요, 메종 아르노입니다. 말씀하세요.
 
-**Élise** : 안녕하세요, 회의용 도시락 열두 개를 13시 전에 배달로 주문하고 싶어요.
+**Élise** : 안녕하세요, 회의용 도시락 열두 개를 13시 30분 전에 배달로 주문하고 싶어요.
 
 **Le traiteur** : 오늘 열두 개요? 빠듯하지만 해 볼게요. 어떤 구성으로 하시겠어요?
 
@@ -531,7 +531,7 @@
 
 **Élise** : 라디오 랑테른 앞, 베르나르 아다드 수신으로요. 제 이름은 엘리즈 바렌입니다.
 
-**Le traiteur** : 적었습니다. 12시 50분에 배달해 드릴게요, 5분 오차로요.
+**Le traiteur** : 적었습니다. 13시 20분에 배달해 드릴게요, 5분 오차로요.
 
 **Élise** : 정말 고맙습니다, 큰 도움이 돼요. 배달원분을 잘 맞이하겠습니다.
 
@@ -545,7 +545,7 @@
 
 **Marc-Antoine** : 농담 하나에 열일곱 건이면 청취자 수를 보면 아주 훌륭한 비율이에요.
 
-**Gaspard** : 마르크앙투안, 당신을 좋아하지만 이건 비율 문제가 아닙니다.
+**Gaspard** : 마르크앙투안, 좋아하긴 합니다만 이건 비율 문제가 아니에요.
 
 **Anne-Sophie** : 이견을 다시 말할게요. 마르크앙투안은 가벼움을 지키고 싶고, 나디아는 사람들을 보호하고 싶은 거죠.
 
@@ -571,7 +571,7 @@
 
 **Nadia** : 나는 이걸 더해. "그리고 재발하지 않도록 바꾸는 것." 늘 잊히는 부분이야.
 
-**Gaspard** : 채택합니다. 그리고 제7조는요? 안소피, 당신 몫이겠죠.
+**Gaspard** : 채택합니다. 그리고 제7조는요? 안소피, 이건 안소피 몫이겠죠.
 
 **Anne-Sophie** : 네. "청취자는 우리에게 해명을 요구할 권리가 있고, 우리는 답한다." 간단해요.
 
@@ -613,7 +613,7 @@
 
 **Clémence** : 가스파르의 펜을 써, 행운을 가져다줘. 내가 좋아했던 모든 기사에 그걸로 서명했거든.
 
-**Gaspard** : 이 펜은 주로 경비 청구서에 서명했죠. 하지만 좋아요, 가져가요.
+**Gaspard** : 이 펜은 주로 경비 청구서에 서명했지. 하지만 좋아, 가져가.
 
 **Élise** : 됐어요. 엘리즈 바렌, 모든 망설임과 함께, 확신도 듬뿍 담아서요.
 

@@ -16,11 +16,11 @@
 
 ### 장면 1. Au guichet de la poste — 우체국, 아침
 
-**La guichetière** : Bonjour, mademoiselle. Je vous écoute.
+**La guichetière** : Bonjour, mademoiselle. Qu'est-ce que je peux faire pour vous ?
 
 **Élise** : Bonjour, madame. Je voudrais envoyer ce colis à Nantes, s'il vous plaît.
 
-**La guichetière** : Posez-le sur la balance. Il fait deux kilos trois cents. Qu'y a-t-il dedans ?
+**La guichetière** : Posez-le sur la balance. Il pèse deux kilos trois cents. Qu'y a-t-il dedans ?
 
 **Élise** : Des livres et un pull pour ma mère. Rien de fragile, rien de dangereux.
 
@@ -74,7 +74,7 @@
 
 ### 장면 3. La conférence — 회의실, 10시
 
-**Gaspard** : Dossier Valmont. Le débat de jeudi réunit trois candidats : Mercier, Delaunay et Marcellin. Quelle approche ?
+**Gaspard** : Dossier Valmont. Le débat de ce soir réunit trois candidats : Mercier, Delaunay et Marcellin. Quelle approche ?
 
 **Mathilde** : Je propose de séparer trois questions : les emplois locaux, l'éthique de produire des armes, et le coût pour le pays.
 
@@ -154,7 +154,7 @@
 
 **L'ancien ouvrier** : Ça ne changerait pas le travail, mais ça changerait la discussion. Les gens ici ne sont pas d'accord entre eux.
 
-**Yanis** : Votre voisin, par exemple ? Il est contre ?
+**Yanis** : Vous avez un exemple autour de vous ? Quelqu'un qui n'est pas d'accord ?
 
 **L'ancien ouvrier** : Mon voisin dit qu'on ne devrait pas vivre de la guerre. Moi je réponds qu'on a besoin d'être protégés, et que ça se paie.
 
@@ -170,7 +170,7 @@
 
 **Marc-Antoine** : Bonsoir. Ce soir, trois candidats à la mairie débattent de l'usine de Valmont. Madame Mercier, vous commencez.
 
-**Mercier** : Si l'usine rouvrait, elle créerait environ deux cents postes directs. Je soutiens le projet à condition d'une formation locale.
+**Mercier** : Si l'usine rouvrait, elle créerait environ deux cents postes directs. Je soutiens le projet à condition qu'il y ait une formation locale.
 
 **Delaunay** : À condition aussi de garantir la dépollution du site. Je suis favorable, mais pas à n'importe quel prix.
 
@@ -242,7 +242,7 @@
 
 **Marcellin** : J'organiserai une consultation locale et j'enverrai un courrier au gouvernement.
 
-**Marc-Antoine** : Donc, pour résumer : ces engagements dépassent les compétences d'une mairie, et se limitent à un courrier et une consultation.
+**Marc-Antoine** : Donc, pour résumer : quitter la chaîne de commandement dépasse les compétences d'une mairie, et ce que vous ferez concrètement se limite à une consultation et à un courrier.
 
 **Marcellin** : Si vous voulez le formuler ainsi, je ne le conteste pas. Mais c'est un signal politique.
 
@@ -252,7 +252,7 @@
 
 **Delaunay** : Je suis d'accord avec madame Mercier. Les promesses hors de portée abîment la confiance.
 
-**Marc-Antoine** : Merci à tous les trois. Le dossier de l'usine restera au cœur du programme de dimanche, c'est certain.
+**Marc-Antoine** : Merci à tous les trois. Le dossier de l'usine restera au cœur de la campagne jusqu'à dimanche, c'est certain.
 
 ### 장면 9. Le débriefing — 편집회의실, 21시 30분
 
@@ -276,7 +276,7 @@
 
 **Josiane** : Mon travail consiste à vous retenir parfois, Marc-Antoine. Je m'en acquitte avec plaisir.
 
-**Gaspard** : Bon, tout le monde rentre. Demain, sondage et chiffres d'audience, et une journée plus calme, j'espère.
+**Gaspard** : Bon, tout le monde rentre. Demain, nouveau débat sur la santé et la sécurité, et une soirée plus calme, j'espère.
 
 **Mathilde** : Gaspard, deux mots avant de partir ? J'ai une dépêche de Bruxelles que je dois vous montrer.
 
@@ -315,7 +315,7 @@
 | 7 | Si l'usine rouvrait, elle créerait… | B2 | [가정] 공장이 다시 열린다면 …을 만들 것이다 | 장면 4·6 |
 | 8 | Et si le pays refusait ? | B2 | [가정] 나라가 거부한다면요? | 장면 4·7 |
 | 9 | à supposer que + 접속법 | C1 | [가정] ~라고 가정하면 | 장면 4·6 |
-| 10 | à condition que + 접속법 | B2 | [조건] ~을 조건으로 | 장면 7 |
+| 10 | à condition que + 접속법 | B2 | [조건] ~을 조건으로 | 장면 6·7 |
 | 11 | Je nuancerais | B2 | [반박] 단서를 달겠습니다 (완곡) | 장면 7 |
 | 12 | pas à n'importe quel prix | B2 | [조건] 아무 대가나 치르진 않는다 | 장면 6·7 |
 | 13 | au détriment d'autres budgets | C1 | [찬반] 다른 예산을 희생하며 | 장면 7 |
@@ -329,7 +329,7 @@
 
 ### 장면 1. Au guichet de la poste — 우체국, 아침
 
-**La guichetière** : 안녕하세요, 아가씨. 말씀하세요.
+**La guichetière** : 안녕하세요, 아가씨. 무엇을 도와 드릴까요?
 
 **Élise** : 안녕하세요. 이 소포를 낭트로 보내고 싶어요.
 
@@ -387,7 +387,7 @@
 
 ### 장면 3. La conférence — 회의실, 10시
 
-**Gaspard** : 발몽 건입니다. 목요일 토론엔 세 후보, 메르시에, 들로네, 마르슬랭이 나옵니다. 어떤 접근을 하죠?
+**Gaspard** : 발몽 건입니다. 오늘 저녁 토론엔 세 후보, 메르시에, 들로네, 마르슬랭이 나옵니다. 어떤 접근을 하죠?
 
 **Mathilde** : 세 가지 질문을 분리하자고 제안합니다. 지역 일자리, 무기 생산의 윤리, 그리고 국가가 치르는 비용요.
 
@@ -437,7 +437,7 @@
 
 **Élise** : 어떤 이들은 동맹 간 신뢰가 약해질 거라고 생각하고, 다른 이들은 국내 우선 과제에 쓸 돈이 생긴다고 생각해요.
 
-**Mathilde** : 바로 그 훌륭한 반사 신경이에요. 둘 다 부분적으로 옳다고 가정하면, 질문은 "어떤 대가로?"가 되죠.
+**Mathilde** : 바로 그게 좋은 반사 신경이에요. 둘 다 부분적으로 옳다고 가정하면, 질문은 "어떤 대가로?"가 되죠.
 
 **Élise** : "À supposer que"는 접속법이 필요하죠? 둘 다 옳다고 가정한다면…
 
@@ -467,7 +467,7 @@
 
 **L'ancien ouvrier** : 일이 달라지진 않겠지만 논의는 달라지겠죠. 이곳 사람들도 서로 생각이 달라요.
 
-**Yanis** : 예를 들어 이웃분은요? 반대하세요?
+**Yanis** : 주변에 예가 있나요? 생각이 다른 분이 계신가요?
 
 **L'ancien ouvrier** : 이웃은 전쟁으로 먹고살면 안 된다고 해요. 저는 우리가 보호받아야 하고 그에 값을 치러야 한다고 답하죠.
 
@@ -519,7 +519,7 @@
 
 **Marc-Antoine** : 그러니 동맹국들이 더 요구하면 들로네 씨는 받아들이시겠군요? 다른 예산을 희생하더라도요?
 
-**Delaunay** : 아무 대가나는 아닙니다. 공론화와 몇 년에 걸친 단계별 일정을 요구하겠습니다.
+**Delaunay** : 아무 대가나 치를 순 없습니다. 공론화와 몇 년에 걸친 단계별 일정을 요구하겠습니다.
 
 **Marc-Antoine** : 반대로 나라가 거부한다면 어떤 위험이 있을까요, 메르시에 씨?
 
@@ -541,7 +541,7 @@
 
 **Nadia** : 고마워요, 마르크앙투안. 마르슬랭 씨, 이 공약에 대해 간단한 질문 세 가지를 드리고 싶습니다.
 
-**Marcellin** : 하시죠, 부인. 숨길 건 없습니다.
+**Marcellin** : 그러세요, 부인. 숨길 건 없습니다.
 
 **Nadia** : 첫째, 시장에게 국가 방위 분담금 액수를 결정할 권한이 있습니까?
 
@@ -555,7 +555,7 @@
 
 **Marcellin** : 지역 주민 의견 조사를 열고 정부에 서한을 보내겠습니다.
 
-**Marc-Antoine** : 그러니 요약하면, 이 공약들은 시청의 권한을 넘어서며 서한과 의견 조사에 그친다는 거군요.
+**Marc-Antoine** : 그러니 요약하면, 지휘 체계에서 나오는 것은 시청의 권한을 넘어서고, 실제로 하실 일은 의견 조사와 서한에 그친다는 거군요.
 
 **Marcellin** : 그렇게 표현하고 싶으시다면 부정하지 않겠습니다. 하지만 정치적 신호입니다.
 
@@ -565,7 +565,7 @@
 
 **Delaunay** : 메르시에 씨에게 동의합니다. 손이 닿지 않는 약속은 신뢰를 해칩니다.
 
-**Marc-Antoine** : 세 분 모두 감사합니다. 공장 건은 일요일 프로그램의 핵심으로 남을 게 분명합니다.
+**Marc-Antoine** : 세 분 모두 감사합니다. 공장 건은 일요일까지 선거 운동의 핵심으로 남을 게 분명합니다.
 
 ### 장면 9. Le débriefing — 편집회의실, 21시 30분
 
@@ -589,7 +589,7 @@
 
 **Josiane** : 가끔 당신을 붙잡는 게 제 일이에요, 마르크앙투안. 기꺼이 합니다.
 
-**Gaspard** : 자, 모두 퇴근하세요. 내일은 여론조사와 청취율 수치예요, 더 조용한 하루이길 바랍니다.
+**Gaspard** : 자, 모두 퇴근하세요. 내일은 보건과 치안 토론이 있습니다, 더 조용한 저녁이길 바랍니다.
 
 **Mathilde** : 가스파르, 가기 전에 잠깐 괜찮으세요? 브뤼셀발 속보를 보여 드려야 해요.
 
@@ -605,7 +605,7 @@
 
 **Mathilde** : 제 제안도 그래요. 그리고 오늘 저녁 토론과 연결되도록 맥락 한 문장도 넣고요.
 
-**Gaspard** : 쓰세요, 제가 검토하겠습니다. 엘리즈가 도울 수 있어요, 오늘 저녁 가정법을 잘 이해했으니까요.
+**Gaspard** : 쓰세요, 제가 검토하겠습니다. 엘리즈가 도울 수 있어요, 오늘 저녁 가정 화법을 잘 익혔으니까요.
 
 **Élise** : 기꺼이요. 회의가 열렸는데 아무것도 결정되지 않았다면, 그 "아무것도"를 청취자에게 어떻게 전하죠?
 

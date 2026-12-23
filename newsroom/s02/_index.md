@@ -26,15 +26,15 @@
 | Ça fait onze euros vingt | A2 | [주문] 11유로 20센트입니다 | 4 |
 | Ça ne me dit rien qui vaille | C1 | [의심] 느낌이 좋지 않다, 수상하다 | 1 |
 | Ça se perd plus vite que ça ne se gagne | C1 | [신뢰] 얻기보다 잃기가 더 빠르다 | 1 |
+| Ça te paraît clair ? | B1 | [확인] 분명해 보이나요? | 3 |
 | Ça vous convient ? | B1 | [제안] 괜찮으시겠어요? | 1 |
-| Ça vous paraît clair ? | B1 | [확인] 분명해 보이나요? | 3 |
 | Un café noisette, s'il vous plaît | A2 | [주문] 누아제트(우유 한 방울 넣은 에스프레소) 한 잔 부탁합니다 | 1 |
 | Ce n'est pas la même mesure | B2 | [검증] 같은 측정이 아닙니다 | 4 |
-| Ce n'est pas mon périmètre | B2 | [업무] 제 소관이 아닙니다 | 1 |
 | Ce n'est pas un dossier | B2 | [검증] 아직 취재 건이 되지 못한다 | 4 |
 | Ce n'est pas un interrogatoire | B2 | [검증] 심문이 아닙니다 | 4 |
 | Ce n'est pas une critique | B2 | [항의] 비난이 아닙니다 | 5 |
 | Ce n'est pas une promesse, c'est une description | C1 | [대응] 약속이 아니라 서술이다 | 6 |
+| Ce n'est pas votre périmètre | B2 | [업무] 당신 소관이 아닙니다 | 1 |
 | Cela répond à votre question ? | B2 | [인터뷰] 이 답이 질문에 대한 대답이 되었나요? | 3 |
 | Cela vous convient ? | B1 | [합의] 괜찮으십니까? | 5 |
 | C'est à quel nom ? | A2 | [예약] 어느 이름으로 하시겠어요? | 2 |
@@ -108,6 +108,7 @@
 | Je ne peux pas écarter l'hypothèse de... | C1 | [반박] ~의 가능성을 배제할 수 없다 | 9 |
 | Je ne peux pas garantir qu'on publiera... | B2 | [약속] ~라고 보장할 수는 없습니다 | 1 |
 | Je ne peux pas le promettre. | B1 | [협상] 약속드릴 수 없습니다 | 12 |
+| Je ne peux pas vous donner un droit de relecture. | B2 | [협상] 검수권은 드릴 수 없습니다 | 12 |
 | Je ne suis pas en mesure de répondre à cette question. | B2 | [거절] 그 질문에는 답변드릴 수 없습니다 | 7 |
 | Je ne suis pas là pour vous dire « c'est faux » | C1 | [검증] 단정해서 "거짓"이라고 말하려는 게 아닙니다 | 4 |
 | Je ne veux pas jouer au poker avec vous | C1 | [협상] 패를 숨기는 게임은 하고 싶지 않습니다 | 2 |
@@ -126,12 +127,11 @@
 | Je reviendrai vers vous dans quarante-huit heures. | B2 | [약속] 48시간 안에 다시 연락드리겠습니다 | 11 |
 | Je suis en avance | A2 | [약속] 제가 일찍 왔습니다 | 1 |
 | Je suis tenu(e) par le secret de mes sources. | B2 | [거절] 저는 취재원 비밀에 구속되어 있습니다 | 7 |
+| Je te l'accorde. | B2 | [양보] 인정할게 | 10 |
 | Je tiens mon engagement | B2 | [약속] 약속을 지킵니다 | 5 |
 | Je vais être direct | B2 | [협상] 직설적으로 말하겠습니다 | 2 |
 | Je vous crois ou je vous vérifie ? | C1 | [질문] 믿어야 할까요, 확인해야 할까요? | 5 |
-| Je vous écoute. | A2 | [대화] 말씀하세요 | 9 |
 | Je vous entends. | B2 | [공감] 말씀 잘 들었어요 | 12 |
-| Je vous l'accorde. | B2 | [양보] 인정합니다 | 10 |
 | Je vous passe son assistante | B1 | [전화] 비서에게 연결해 드리겠습니다 | 5 |
 | Je vous prie d'agréer, Maître, l'expression de mes salutations distinguées. | C1 | [격식] 경의를 표하며 인사드립니다 | 11 |
 | Je vous rappelle que cet appel peut être enregistré | B2 | [응대] 이 통화는 녹음될 수 있음을 알려 드립니다 | 6 |
@@ -143,6 +143,7 @@
 | **L** | | | |
 | lâcher / céder sur un point | B2 | [협상] 한 가지를 양보하다 | 2 |
 | Laissez-moi poser autrement | B2 | [질문] 질문을 바꿔 볼게요 | 5 |
+| Laissez-moi réfléchir un moment. | B1 | [대화] 잠시 생각 좀 하게 해 주세요 | 9 |
 | le langage de communication | B2 | [홍보] 판에 박힌 말, 홍보 언어 | 5 |
 | Lequel vous arrange ? | B1 | [약속] 어느 쪽이 편하세요? | 3 |
 | avoir les yeux dans le vague | B2 | [일상] 멍하니 있다 | 3 |
@@ -150,7 +151,6 @@
 | **M** | | | |
 | Ma thèse est la suivante : | B2 | [토론] 제 주장은 이렇습니다 | 10 |
 | le maillon le plus fragile | C1 | [설명] 가장 약한 고리 | 3 |
-| Mais sur ce qui vous identifie, oui. | C1 | [협상] 하지만 식별되는 부분에는 가능합니다 | 12 |
 | Marché conclu | B2 | [합의] 합의합시다 | 5 |
 | métadonnées | B2 | [검증] (파일의) 메타데이터 | 4 |
 | mettre sa famille à l'abri | B2 | [조건] 가족을 안전하게 하다 | 1 |
@@ -192,7 +192,7 @@
 | Pourrait-on s'asseoir plus loin du haut-parleur ? | B1 | [카페] 스피커에서 좀 먼 자리에 앉을 수 있을까요? | 10 |
 | Pouvez-vous m'aider à comprendre ? | B2 | [질문] 이해하도록 도와주시겠어요? | 9 |
 | Pouvez-vous me confirmer par retour de courrier ? | B2 | [전화] 회신으로 확인해 주실 수 있나요? | 5 |
-| Pouvez-vous me relire la phrase mot pour mot ? | B2 | [확인] 문장을 한 글자씩 다시 읽어 주실 수 있나요? | 8 |
+| Pouvez-vous me relire la phrase clé, mot pour mot ? | B2 | [확인] 핵심 문장을 한 글자씩 다시 읽어 주실 수 있나요? | 8 |
 | Pouvez-vous m'expliquer concrètement... | B2 | [질문] 구체적으로 설명해 주시겠어요? | 5 |
 | Pouvez-vous préciser en quoi... ? | B2 | [응대] ~가 어떻게 그런지 구체적으로 말씀해 주시겠어요? | 6 |
 | Pouvez-vous répéter la dernière phrase ? | B1 | [되묻기] 마지막 문장을 다시 말해 주시겠어요? | 8 |
@@ -217,7 +217,7 @@
 | qui détient cette information | C1 | [질문] 누가 그 정보를 보유하는지 | 5 |
 | Qui est pour ? | A2 | [표결] 찬성하는 사람? | 10 |
 | **R** | | | |
-| réaffectation des crédits | C1 | [예산] 예산 용도 변경 | 8 |
+| réaffectation | C1 | [예산] 용도 재배정 | 8 |
 | Reconnaître qu'on a été trompé | B2 | [정정] 속았다는 걸 인정하다 | 3 |
 | recouper | B2 | [검증] 교차 확인하다 | 4 |
 | recouper les informations | B2 | [검증] 정보를 교차 확인하다 | 9 |

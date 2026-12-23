@@ -12,7 +12,7 @@ Castan: Élise ? Excusez-moi, je sais qu'il est tôt. Je n'ai pas fermé l'œil 
 Élise: Ne vous excusez pas, Rémi. J'étais justement en train de vous rappeler. Qu'est-ce qui se passe ? || 사과하지 마세요, 레미 씨. 마침 다시 전화드리려던 참이었어요. 무슨 일이에요?
 Castan: Je veux tout arrêter. Je retire mes documents, je retire ma parole. || 전부 멈추고 싶어요. 문서도 말도 거두겠어요.
 Élise: D'accord. Je vous entends. Pouvez-vous me dire ce qui s'est passé depuis hier ? || 알겠어요. 들었어요. 어제부터 무슨 일이 있었는지 말해 주실 수 있나요?
-Castan: Un homme m'a abordé devant chez moi. Poli, souriant, qui connaissait mon prénom. || 한 남자가 집 앞에서 말을 걸었어요. 공손하고 웃는 얼굴로 제 이름을 알고 있었어요.
+Castan: Un homme m'a abordé devant chez moi. Poli, souriant, il connaissait mon prénom. || 한 남자가 집 앞에서 말을 걸었어요. 공손하고 웃는 얼굴로 제 이름을 알고 있었어요.
 Élise: Il vous a menacé ? Il vous a touché ? || 위협했나요? 몸에 손댔나요?
 Castan: Non. Il m'a simplement demandé comment allait ma fille. Je n'avais jamais parlé d'elle à personne. || 아니요. 그냥 딸이 어떻게 지내냐고 물었어요. 아무에게도 딸 얘기를 한 적이 없는데요.
 Élise: C'est effrayant, je comprends parfaitement votre réaction. Où êtes-vous maintenant ? || 무서운 일이군요, 당신의 반응이 충분히 이해돼요. 지금 어디 계세요?
@@ -39,7 +39,7 @@ Castan: Voilà ce que je voulais : qu'on m'écoute sans me dire que tout ira bie
 Castan: C'est déjà moins mauvais que ce que j'attendais. Continuez. || 기대했던 것보다는 덜 나쁘네요. 계속해요.
 
 ## 3. Reformuler la peur — 공원 오솔길, 이어서
-Élise: Si je résume bien : l'homme a prononcé le prénom de votre fille, et vous ne vous sentez plus en sécurité. || 제가 잘 요약한다면, 그 남자가 따님 이름을 말했고 더는 안전하지 않다고 느끼시는 거죠.
+Élise: Si je résume bien : l'homme a évoqué votre fille, et vous ne vous sentez plus en sécurité. || 제가 잘 요약한다면, 그 남자가 따님 얘기를 꺼냈고 더는 안전하지 않다고 느끼시는 거죠.
 Castan: Oui. Il n'a pas menacé, mais ça revenait au même. || 네. 위협은 안 했지만 마찬가지였어요.
 Élise: Vous avez le sentiment que votre vie privée a été franchie, c'est bien cela ? || 사생활이 침범당했다는 느낌이 드시는 거죠?
 Castan: Exactement. Je n'ai plus de refuge. Même mon salon me paraît exposé. || 정확해요. 더는 피난처가 없어요. 거실마저 노출된 느낌이에요.
@@ -47,7 +47,7 @@ Castan: Exactement. Je n'ai plus de refuge. Même mon salon me paraît exposé. 
 Castan: Non, je voulais d'abord vous parler. Je ne sais pas ce que je pourrais dire. || 아니요, 먼저 당신과 얘기하고 싶었어요. 뭐라고 해야 할지 몰라서요.
 Élise: Vous pouvez dire les faits : un inconnu, votre prénom, votre fille, le lieu et l'heure. C'est suffisant. || 사실만 말하면 돼요. 낯선 사람, 이름, 딸, 장소와 시간. 그걸로 충분해요.
 Castan: Et si ça aggrave les choses ? Si l'entreprise l'apprend ? || 상황이 더 나빠지면요? 회사가 알게 되면요?
-Élise: Une plainte est confidentielle dans ses premiers temps. Et c'est un fait en soi, ça laisse une trace. || 고소는 초기에 비공개예요. 그 자체가 하나의 사실이고 기록을 남기죠.
+Élise: Une plainte reste confidentielle dans un premier temps. Et c'est un fait en soi, ça laisse une trace. || 고소는 초기에 비공개예요. 그 자체가 하나의 사실이고 기록을 남기죠.
 Castan: Vous croyez vraiment qu'un policier prendra ça au sérieux ? || 정말로 경찰이 이걸 진지하게 받아들일 거라 보세요?
 Élise: Je ne sais pas, mais je vous accompagne si vous voulez. Maître Cazals peut aussi nous conseiller. || 모르겠지만 원하시면 제가 동행할게요. 카잘 변호사님도 조언해 주실 수 있어요.
 Castan: Vous feriez ça ? Vous perdriez une matinée pour moi ? || 그렇게까지 해 주시겠어요? 저 때문에 아침을 통째로 쓰시려고요?
@@ -90,7 +90,7 @@ Gaspard: Quelles conditions ? Je veux les connaître avant d'en discuter avec Na
 Élise: Anonymat total, relecture limitée aux passages qui l'identifient, et pas de contact en dehors du téléphone prépayé. || 완전한 익명, 본인을 식별하는 부분에 한정된 검수, 선불 휴대폰 외 접촉 금지요.
 Gaspard: Acceptable. Rien là-dedans ne touche à notre indépendance éditoriale. || 받아들일 만하군요. 그 중 어느 것도 우리 편집권을 건드리지 않아요.
 Élise: Il m'a dit une chose qui m'a marquée : il voulait qu'on l'écoute sans le rassurer faussement. || 마음에 남는 말을 했어요. 거짓 위로 없이 들어 주길 바랐다고요.
-Gaspard: Vous avez fait de l'interview une conversation. C'est le métier à son meilleur. || 인터뷰를 대화로 만들었군요. 이 직업의 가장 좋은 모습이에요.
+Gaspard: Tu as fait de l'interview une conversation. C'est le métier à son meilleur. || 인터뷰를 대화로 만들었군요. 이 직업의 가장 좋은 모습이에요.
 Élise: Merci, mais j'ai peur de m'être trop attachée. Clémence m'avait prévenue. || 고맙습니다. 하지만 너무 정이 든 건 아닐까 걱정돼요. 클레망스가 경고했었어요.
 Gaspard: L'attachement n'est pas un défaut tant qu'on ne cache rien au public à cause de lui. || 애착은 그것 때문에 대중에게 숨기는 게 없는 한 결함이 아니에요.
 Élise: Je garderai ça en tête. Est-ce qu'on diffuse toujours jeudi ? || 명심할게요. 여전히 목요일에 방송하나요?
@@ -105,9 +105,9 @@ Gaspard: Et l'entreprise a réagi à cette décision ? || 회사는 이 결정�
 Cazals: Maître Dorval a envoyé la réponse écrite de sa cliente, dix pages. Je vous les ai transmises à sept heures. || 도르발 변호사가 의뢰인의 서면 답변 10쪽을 보냈습니다. 아침 7시에 전달해 드렸어요.
 Nadia: Je les ai lues. Il y a des éléments utiles : un calendrier de travaux, un aveu de retard. || 읽어 봤어요. 유용한 내용이 있어요. 공사 일정표와 지연 인정이요.
 Élise: Un aveu de retard ? Mais ils niaient tout hier. || 지연 인정이요? 어제까지만 해도 전부 부인했잖아요.
-Nadia: Pas de nier, plutôt une explication : ils invoquent un manque de budget depuis deux ans. || 부인이라기보다 해명이야. 2년째 예산 부족을 이유로 들어.
+Nadia: Pas vraiment nier, plutôt expliquer : ils invoquent un manque de budget depuis deux ans. || 부인이라기보다 해명이에요. 2년째 예산 부족을 이유로 들어요.
 Cazals: Et c'est précisément le genre de réponse qu'il faut lire en intégralité à l'antenne. || 바로 그런 답변이 방송에서 전문 낭독되어야 하는 종류입니다.
-Gaspard: Comme promis. Nadia, découpez-la en trois blocs de deux minutes maximum. || 약속대로요. 나디아, 최대 2분씩 세 블록으로 나눠요.
+Gaspard: Comme promis. Nadia, découpe-la en trois blocs de deux minutes maximum. || 약속대로요. 나디아, 최대 2분씩 세 블록으로 나눠요.
 Nadia: C'est fait. Élise, tu liras le premier, Marc-Antoine le deuxième, moi le dernier. || 이미 했어요. 엘리즈는 첫 블록, 마르크앙투안이 둘째, 내가 마지막을 읽을게요.
 Cazals: Parfait. Je reste en ligne dans la cabine, au cas où une phrase pose problème. || 좋습니다. 문장에 문제가 생길 경우를 대비해 부스에 연결을 유지하겠습니다.
 Élise: Merci, Maître. Pour la première fois, je n'ai plus peur d'ouvrir le micro. || 감사합니다, 변호사님. 처음으로 마이크를 여는 게 두렵지 않아요.
@@ -123,7 +123,7 @@ Marc-Antoine: Mesdames et messieurs, j'arrive. Je sens l'odeur du suspense et du
 Élise: Bonjour, Marc-Antoine. Vous êtes en avance. D'habitude, vous arrivez deux minutes avant. || 안녕하세요, 마르크앙투안. 일찍 오셨네요. 보통은 2분 전에 오시잖아요.
 Marc-Antoine: Pour une enquête qui fait trembler une entreprise, je me suis dit qu'il fallait soigner mon entrée. || 한 기업을 떨게 만드는 취재라니 입장에 신경을 써야 한다고 생각했죠.
 Josiane: Marc-Antoine, concentre-toi. Tu lis le deuxième bloc, sans commentaire personnel. || 마르크앙투안, 집중하세요. 두 번째 블록을 개인적 논평 없이 읽어요.
-Marc-Antoine: Sans commentaire ? Josiane, vous me demandez de me bâillonner moi-même. || 논평 없이요? 조지안, 저더러 스스로 재갈을 물리라는 겁니까.
+Marc-Antoine: Sans commentaire ? Josiane, tu me demandes de me bâillonner moi-même. || 논평 없이요? 조지안, 저더러 스스로 재갈을 물리라는 겁니까.
 Josiane: Oui. Rien que la voix. Dans trois minutes, on est à l'antenne. || 네. 목소리만요. 3분 뒤에 방송입니다.
 
 ## 9. Le direct — 스튜디오, 목요일 정오
@@ -149,14 +149,14 @@ Gaspard: Des félicitations ou des reproches ? || 축하인가요, 비난인가�
 Bernard: Un mélange. Mais aucun n'a nié les faits. C'est bon signe, non ? || 섞여 있어요. 하지만 누구도 사실을 부정하진 않았어요. 좋은 신호죠?
 Gaspard: C'est le meilleur signe possible dans notre métier : on discute le sens, plus les chiffres. || 우리 업계에선 최고의 신호예요. 수치가 아니라 의미를 두고 논쟁하니까요.
 Élise: Castan a écrit : « Merci. Ma femme sait tout. Elle est là. » Je n'ai pas pu répondre. || 카스탕이 보냈어요. "고맙습니다. 아내가 모든 걸 알았고 곁에 있어요." 답을 못 했어요.
-Gaspard: Parfois, le silence est la réponse la plus juste. Gardez le message. || 때로는 침묵이 가장 올바른 답이에요. 메시지는 보관해요.
+Gaspard: Parfois, le silence est la réponse la plus juste. Garde le message. || 때로는 침묵이 가장 올바른 답이에요. 메시지는 보관해요.
 Bernard: Autre chose : on vient de me confirmer quelque chose d'inattendu. La mairie de Valmont veut que nous organisions le débat de l'élection municipale. || 또 하나, 뜻밖의 소식이 확인됐어요. 발몽 시청이 지방선거 토론을 우리에게 맡기고 싶답니다.
 Gaspard: Notre petite station ? Avec deux candidats en ordre de bataille ? || 우리 작은 방송국이요? 전투 태세의 후보 둘을 두고요?
 Bernard: Odile Mercier et Karim Delaunay ont tous deux donné leur accord. Ils veulent une radio indépendante. || 오딜 메르시에와 카림 들로네 둘 다 동의했어요. 독립 라디오를 원한대요.
 Élise: Un débat en direct, avec des règles à inventer, des questions à construire... Qui le présentera ? || 생방송 토론, 정해야 할 규칙, 만들어야 할 질문들… 누가 진행하죠?
 Gaspard: Pas Marc-Antoine, trop sensible aux sourires. Nadia et moi pensons à quelqu'un qui sait écouter. || 마르크앙투안은 안 돼요, 웃음에 너무 약해서요. 나디아와 나는 잘 듣는 사람을 생각하고 있어요.
-Élise: Vous me regardez, là ? Attendez, ne me dites pas que... || 지금 저를 보고 계시죠? 잠깐, 설마…
-Gaspard: Si. Rentrez chez vous ce soir, dormez, et lundi, on commence par les règles du jeu. || 맞아요. 오늘 밤은 집에 가서 자고 월요일에 토론 규칙부터 시작합니다.
+Élise: Tu me regardes, là ? Attends, ne me dis pas que... || 지금 저를 보고 계시죠? 잠깐, 설마…
+Gaspard: Si. Rentre chez toi ce soir, dors, et lundi, on commence par les règles du jeu. || 맞아요. 오늘 밤은 집에 가서 자고 월요일에 토론 규칙부터 시작합니다.
 Bernard: Félicitations, mademoiselle Varenne. Une dernière chose : ne me coûtez pas un autre procès. || 축하합니다, 바렌 씨. 마지막으로, 소송을 또 하나 안겨 주진 마세요.
 Élise: Je ferai de mon mieux, monsieur. Sans promesse, mais avec beaucoup de méthode. || 최선을 다하겠습니다. 약속은 못 하지만 방법은 충분히 쓰겠어요.
 
@@ -170,7 +170,7 @@ Je ne dirai jamais que tout ira bien. | B2 | [공감] 다 잘될 거라곤 말�
 chercher un troisième chemin | B2 | [설득] 세 번째 길을 찾다 | 장면 4
 Vous aurez toujours le droit de vous retirer. | B2 | [설득] 언제든 물러날 권리가 있어요 | 장면 4
 Je ne peux pas le promettre. | B1 | [협상] 약속드릴 수 없습니다 | 장면 5
-Mais sur ce qui vous identifie, oui. | C1 | [협상] 하지만 식별되는 부분에는 가능합니다 | 장면 5
+Je ne peux pas vous donner un droit de relecture. | B2 | [협상] 검수권은 드릴 수 없습니다 | 장면 5
 Vous avez eu peur, c'est tout à fait humain. | B2 | [공감] 두려우셨던 건 아주 인간적이에요 | 장면 5
 absence de nécessité impérieuse | C1 | [법률] 절박한 필요의 부재 | 장면 7
 n'est pas proportionnée au but poursuivi | C1 | [법률] 추구하는 목적에 비례하지 않는다 | 장면 7

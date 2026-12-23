@@ -174,7 +174,7 @@
 
 **Anne-Sophie** : Je vous crois. Mais l'intention n'efface pas l'effet, et l'effet est mesurable : dix-sept plaintes.
 
-**Gaspard** : Marc-Antoine, tu as le droit de plaisanter, mais pas sur le dos de ceux qui se font manipuler.
+**Gaspard** : Marc-Antoine, vous avez le droit de plaisanter, mais pas sur le dos de ceux qui se font manipuler.
 
 **Marc-Antoine** : Sur le dos ? Je me moquais de la manipulation, pas des gens !
 
@@ -186,7 +186,7 @@
 
 **Marc-Antoine** : Des excuses en direct ? Mon public va me trouver faible.
 
-**Gaspard** : Ton public te trouvera surtout honnête. Et les auditeurs retiennent mieux l'honnêteté qu'une blague.
+**Gaspard** : Votre public vous trouvera surtout honnête. Et les auditeurs retiennent mieux l'honnêteté qu'une blague.
 
 **Marc-Antoine** : Très bien. Mais c'est Élise qui écrit le brouillon, elle a plus de patience que moi.
 
@@ -246,7 +246,7 @@
 
 **Marc-Antoine** : Une phrase. Je peux faire ça, malgré mon talent pour les longs développements.
 
-**Gaspard** : Ton « talent » nous a coûté dix-sept plaintes. Utilise-le avec parcimonie.
+**Gaspard** : Votre « talent » nous a coûté dix-sept plaintes. Utilisez-le avec parcimonie.
 
 ### 장면 9. Le courrier des auditeurs — 스튜디오, 다음 날 7시 40분
 
@@ -493,7 +493,7 @@
 
 **Anne-Sophie** : 믿어요. 하지만 의도가 효과를 지워 주진 않고, 그 효과는 측정되죠. 열일곱 건요.
 
-**Gaspard** : 마르크앙투안, 농담할 권리는 있지만 속아 넘어간 사람들을 대상으로는 안 돼.
+**Gaspard** : 마르크앙투안, 농담할 권리는 있지만 속아 넘어간 사람들을 대상으로는 안 됩니다.
 
 **Marc-Antoine** : 대상이라니요? 저는 조작을 비웃은 거지 사람들을 비웃은 게 아니에요!
 
@@ -505,7 +505,7 @@
 
 **Marc-Antoine** : 생방송 사과요? 청취자들이 저를 약하다고 생각할 거예요.
 
-**Gaspard** : 청취자들은 널 정직하다고 볼 거야. 정직함을 농담보다 훨씬 오래 기억하거든.
+**Gaspard** : 청취자들은 당신을 정직하다고 볼 겁니다. 정직함을 농담보다 훨씬 오래 기억하거든요.
 
 **Marc-Antoine** : 알겠어요. 하지만 초안은 엘리즈가 쓰는 걸로 하죠, 저보다 인내심이 많으니까.
 
@@ -565,7 +565,7 @@
 
 **Marc-Antoine** : 한 문장이요. 긴 말에 재능이 있지만 그건 할 수 있죠.
 
-**Gaspard** : 그 "재능" 때문에 항의가 열일곱 건 생겼지. 아껴 쓰도록.
+**Gaspard** : 그 "재능" 때문에 항의가 열일곱 건 생겼습니다. 아껴 쓰세요.
 
 ### 장면 9. Le courrier des auditeurs — 스튜디오, 다음 날 7시 40분
 

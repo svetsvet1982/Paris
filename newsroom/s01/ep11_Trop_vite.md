@@ -2,19 +2,19 @@
 
 | 항목 | 내용 |
 |---|---|
-| 무대 | 파리 — 엘리즈의 원룸(전화), Radio Lanterne 편집국·스튜디오, 샌드위치 가게 |
+| 무대 | 파리 — 엘리즈의 집(전화), Radio Lanterne 편집국·스튜디오, 샌드위치 가게 |
 | 말하기 기술 | 시간을 요구하는 협상 (Donnez-moi une heure / à condition que / Je vous propose un compromis) |
 | 일상 장면 | 통신사 요금 문의 전화, 샌드위치 가게 주문 |
 | 난이도 | B1→B2 (일상 50% / 업무 40% / 고급 10%) |
 | 분량 | 대사 132턴 · 장면 11개 · 핵심 표현 16개 |
 
-> 경쟁 라디오가 먼저 산부인과 폐쇄 임박설을 내보낸다. 빌리에는 당장 따라 내보내자고 하고 가스파르는 확인을 고집한다. 엘리즈는 시간을 요구하는 협상으로 두 시간을 얻어 두 번째 출처와 병원 측 답변을 확보한다.
+> 경쟁 라디오가 먼저 산부인과 폐쇄 임박설을 내보낸다. 빌리에는 당장 따라 내보내자고 하고 가스파르는 확인을 고집한다. 엘리즈는 시간을 요구하는 협상으로 한 시간 반을 얻어 두 번째 출처와 병원 측 답변을 확보한다.
 
 ---
 
 ## 1. 원어 대사
 
-### 장면 1. Une facture étrange — 엘리즈의 원룸, 아침 7시 30분, 전화
+### 장면 1. Une facture étrange — 엘리즈의 집, 아침 7시 30분, 전화
 
 **Élise** : Bonjour, je vous appelle au sujet de ma facture de téléphone. Elle me semble beaucoup trop élevée.
 
@@ -28,7 +28,7 @@
 
 **Le conseiller** : Je regarde. Ah, il y a une option « données à l'étranger » activée le douze du mois dernier.
 
-**Élise** : Je suis restée à Nantes ce jour-là. Je n'ai jamais demandé cette option.
+**Élise** : Je n'ai pas quitté la France ce jour-là. Je n'ai jamais demandé cette option.
 
 **Le conseiller** : Vous avez peut-être cliqué par erreur sur l'application. Je comprends votre étonnement.
 
@@ -62,7 +62,7 @@
 
 **Yanis** : Pas encore. Marc-Antoine, lui, a déjà réclamé qu'on reprenne l'info à midi.
 
-**Élise** : Génial. On a donc une heure avant la bagarre. Viens, on va chez Gaspard.
+**Élise** : Génial. On a donc dix minutes avant la bagarre. Viens, on va chez Gaspard.
 
 ### 장면 3. La réunion d'urgence — 편집장실, 9시 25분
 
@@ -80,7 +80,7 @@
 
 **Gaspard** : Les derniers avec l'information vraie, c'est préférable à être les premiers avec la fausse.
 
-**Marc-Antoine** : Et si l'information est vraie ? On perd tout l'avantage d'avoir été les premiers sur ce dossier !
+**Marc-Antoine** : Et si l'information est vraie ? Nous aurons l'air ridicules de l'avoir ignorée toute la matinée !
 
 **Gaspard** : Alors, nous l'aurons vérifiée et nous la publierons avec davantage de précisions. Nous ne perdons rien.
 
@@ -124,9 +124,9 @@
 
 **Gaspard** : Soit. Une heure et demie, une phrase prudente, et je tranche à midi moins le quart.
 
-**Marc-Antoine** : Et si Horizon a raison, je vous le rappellerai toute l'année, Gaspard.
+**Marc-Antoine** : Et si Horizon a raison, je te le rappellerai toute l'année, Gaspard.
 
-**Gaspard** : Vous aurez le droit, et je l'accepterai. Mais l'honneur de cette rédaction n'est pas à vendre.
+**Gaspard** : Tu auras le droit, et je l'accepterai. Mais l'honneur de cette rédaction n'est pas à vendre.
 
 **Élise** : Merci, c'est exactement le temps qu'il me faut. Je commence tout de suite.
 
@@ -194,9 +194,9 @@
 
 **Élise** : Parmi ces scénarios, y en a-t-il un qui prévoit la fermeture du service de naissances ?
 
-**La porte-parole** : Je ne commenterai pas les hypothèses de travail. Un communiqué sera publié après le conseil du cinq.
+**La porte-parole** : Je ne commenterai pas les hypothèses de travail. Un communiqué sera publié après le conseil du cinq janvier.
 
-**Élise** : Je peux donc écrire que l'hôpital dément une annonce la semaine prochaine, mais ne l'exclut pas pour plus tard ?
+**Élise** : Je peux donc écrire que l'hôpital n'a annoncé aucune date, mais n'exclut rien pour plus tard ?
 
 **La porte-parole** : Écrivez que nous n'avons annoncé aucune date, et qu'une décision relève du conseil. Cela me convient.
 
@@ -228,23 +228,23 @@
 
 **Élise** : Un : une soignante confirme une réunion de direction hier soir, avec un plan de réorganisation à l'étude.
 
-**Nadia** : Deux ?
+**Nadia** : Bien. Et du côté de l'hôpital, qu'est-ce que la porte-parole t'a donné ?
 
-**Élise** : Deux : la porte-parole de l'hôpital ne confirme ni ne dément la date de Radio Horizon, et parle d'un conseil le cinq.
+**Élise** : Deux : la porte-parole de l'hôpital ne confirme ni ne dément la date de Radio Horizon, et parle d'un conseil le cinq janvier.
 
-**Nadia** : Trois ?
+**Nadia** : Et sur la décision elle-même, a-t-elle été claire ?
 
-**Élise** : Trois : aucune décision définitive n'a été prise, selon la porte-parole, ce qui contredit « sera annoncée la semaine prochaine ».
+**Élise** : Trois : aucune décision définitive n'a été prise, selon la porte-parole, ce qui ne permet pas d'affirmer « sera annoncée la semaine prochaine ».
 
 **Nadia** : Très bien. Donc à midi, on peut dire que Radio Horizon avance une date que l'hôpital ne confirme pas.
 
-**Élise** : Et on ajoute que le conseil d'administration étudie plusieurs scénarios, avec une réunion le cinq.
+**Élise** : Et on ajoute que le conseil d'administration étudie plusieurs scénarios, avec une réunion le cinq janvier.
 
 **Nadia** : Oui, avec la mention de deux sources, et ta soignante en « soignante du service ».
 
 **Élise** : Je prépare le texte. Gaspard doit le valider avant midi moins le quart.
 
-**Nadia** : Je l'accompagnerai pour la relecture. Tu as géré ton temps comme une vraie professionnelle.
+**Nadia** : Je viendrai avec toi pour la relecture. Tu as géré ton temps comme une vraie professionnelle.
 
 ### 장면 10. Le verdict de Gaspard — 편집장실, 11시 40분
 
@@ -258,9 +258,9 @@
 
 **Gaspard** : Vous voyez, on peut être prudent et intéressant. Allez en cabine, il reste dix minutes.
 
-**Marc-Antoine** : Je file. Élise, tu viens avec moi, je te présente comme l'auteure de l'enquête.
+**Marc-Antoine** : Je file. Élise, tu viens avec moi, je te présente comme la journaliste du dossier.
 
-**Élise** : Avec plaisir. Gaspard, merci de m'avoir laissé ce temps.
+**Élise** : Avec plaisir. Monsieur Delorme, merci de m'avoir laissé ce temps.
 
 **Gaspard** : Je ne vous ai rien donné, vous l'avez négocié. Ce n'est pas la même chose.
 
@@ -276,7 +276,7 @@
 
 **Marc-Antoine** : Alors, que se passe-t-il, concrètement, à l'hôpital ?
 
-**Élise** : Le conseil d'administration étudie plusieurs scénarios, et se réunira le cinq du mois prochain.
+**Élise** : Le conseil d'administration étudie plusieurs scénarios, et se réunira le cinq janvier.
 
 **Marc-Antoine** : Une soignante du service nous a aussi parlé, n'est-ce pas ?
 
@@ -284,7 +284,7 @@
 
 **Marc-Antoine** : Donc, pour nos auditeurs, ce que nous savons, c'est…
 
-**Élise** : Que des scénarios sont discutés, qu'un conseil se tiendra le cinq, et qu'aucune fermeture n'est annoncée à ce jour.
+**Élise** : Que des scénarios sont discutés, qu'un conseil se tiendra le cinq janvier, et qu'aucune fermeture n'est annoncée à ce jour.
 
 **Marc-Antoine** : Merci, Élise. Nous suivrons cela de près. Il est midi cinq, retour à la musique.
 
@@ -292,9 +292,9 @@
 
 **Élise** : Merci, Josiane. J'avais peur de buter sur « ni confirmer ni démentir ».
 
-**Josiane** : Tu l'as dit lentement, c'était parfait. Radio Horizon, eux, ont déjà modifié leur texte.
+**Josiane** : Tu l'as dit lentement, c'était parfait. Yanis surveille Radio Horizon, il a peut-être du nouveau.
 
-**Yanis** : Ils ont retiré « la semaine prochaine » de leur titre, je viens de le voir. Dix-sept minutes après toi.
+**Yanis** : Justement : ils viennent de retirer « la semaine prochaine » de leur titre, juste après ton passage.
 
 **Élise** : Ce n'est pas une victoire, juste une prudence retrouvée. Mais ça fait du bien.
 
@@ -311,7 +311,7 @@
 | 3 | à condition que + subjonctif | B2 | [협상] ~라는 조건으로 | 장면 4 |
 | 4 | Pardon d'intervenir, mais… | B2 | [제안] 끼어들어 죄송하지만… | 장면 3 |
 | 5 | Je tranche à midi moins le quart | C1 | [협상] 열두 시 십오 분 전에 제가 결정합니다 | 장면 4 |
-| 6 | Mieux vaut être les derniers avec l'info vraie | B2 | [반박] 사실인 정보로 마지막이 낫다 | 장면 3 |
+| 6 | Les derniers avec l'information vraie, c'est préférable… | B2 | [반박] 사실인 정보로 마지막이 되는 편이 낫다 | 장면 3 |
 | 7 | On dirait un copier-coller | B2 | [반박] 복사 붙여넣기 같아요 | 장면 2 |
 | 8 | une source proche du dossier | B2 | [인터뷰] 사안에 가까운 소식통 | 장면 2 |
 | 9 | Je ne peux ni confirmer, ni démentir | B2 | [인터뷰] 확인도 부인도 할 수 없습니다 | 장면 7 |
@@ -319,7 +319,7 @@
 | 11 | Puis-je vous citer, sans votre nom ? | B2 | [인터뷰] 이름 없이 인용해도 될까요? | 장면 6 |
 | 12 | Je tiens à mon poste | B2 | [일상] 제 자리를 지켜야 해요 | 장면 6 |
 | 13 | Elle me semble beaucoup trop élevée | B1 | [항의] 너무 높게 나온 것 같아요 | 장면 1 |
-| 14 | Pouvez-vous annuler l'option et me rembourser ? | B1 | [항의] 옵션을 취소하고 환불해 주실 수 있나요? | 장면 1 |
+| 14 | Pouvez-vous annuler l'option et me rembourser la différence ? | B1 | [항의] 옵션을 취소하고 환불해 주실 수 있나요? | 장면 1 |
 | 15 | Chaud ou froid ? Sur du pain complet | A2 | [주문] 따뜻하게 또는 차갑게? 통밀빵으로 | 장면 8 |
 | 16 | Vous payez en espèces ou par carte ? | A2 | [주문] 현금이세요, 카드세요? | 장면 8 |
 
@@ -327,7 +327,7 @@
 
 ## 3. 한글 번역
 
-### 장면 1. Une facture étrange — 엘리즈의 원룸, 아침 7시 30분, 전화
+### 장면 1. Une facture étrange — 엘리즈의 집, 아침 7시 30분, 전화
 
 **Élise** : 안녕하세요, 휴대폰 요금 청구서 때문에 전화드려요. 너무 많이 나온 것 같아서요.
 
@@ -335,13 +335,13 @@
 
 **Élise** : 엘리즈 바렌이고, 번호는 영육 십이 삼십사 오십육 칠십팔이에요.
 
-**Le conseiller** : 감사합니다. 고객 정보를 봤어요. 요금제는 이십 유로인데 청구서는 사십삼 유로네요.
+**Le conseiller** : 감사합니다. 고객님 정보를 확인했어요. 요금제는 이십 유로인데 청구서는 사십삼 유로네요.
 
 **Élise** : 맞아요. 요금제는 바꾸지 않았으니 분명 실수가 있을 거예요.
 
 **Le conseiller** : 확인해 볼게요. 아, 지난달 십이 일에 "해외 데이터" 옵션이 켜졌어요.
 
-**Élise** : 그날 저는 낭트에 있었어요. 그 옵션은 신청한 적이 없어요.
+**Élise** : 그날 저는 프랑스를 떠난 적이 없어요. 그 옵션은 신청한 적이 없어요.
 
 **Le conseiller** : 앱에서 실수로 누르셨을 수도 있어요. 놀라신 점 이해합니다.
 
@@ -375,7 +375,7 @@
 
 **Yanis** : 아직. 마르크앙투안은 벌써 정오에 이 소식을 따라 내보내자고 했어.
 
-**Élise** : 아주 좋네. 그럼 한바탕 싸움 전까지 한 시간 있네. 가자, 가스파르에게 가 보자.
+**Élise** : 아주 좋네. 그럼 한바탕 싸움 전까지 십 분 있네. 가자, 가스파르에게 가 보자.
 
 ### 장면 3. La réunion d'urgence — 편집장실, 9시 25분
 
@@ -393,7 +393,7 @@
 
 **Gaspard** : 사실인 정보로 마지막이 되는 편이 거짓 정보로 처음이 되는 것보다 낫습니다.
 
-**Marc-Antoine** : 만약 사실이면요? 이 사안을 처음 다룬 이점을 몽땅 잃는다고요!
+**Marc-Antoine** : 만약 사실이면요? 아침 내내 무시했다고 우리만 우스워질 겁니다!
 
 **Gaspard** : 그러면 확인해서 더 자세한 내용과 함께 내보내면 됩니다. 잃는 건 없어요.
 
@@ -407,7 +407,7 @@
 
 **Gaspard** : 말씀하세요, 바렌 양. 어쨌든 당신의 사안이니까요.
 
-**Élise** : 두 시간 주세요. 병원 제 취재원과 대변인에게 연락하고 그다음 결정하죠.
+**Élise** : 두 시간 주세요. 병원 쪽 제 취재원과 대변인에게 연락하고 그다음 결정하죠.
 
 **Marc-Antoine** : 두 시간은 속보 환경에서 영원이에요.
 
@@ -507,9 +507,9 @@
 
 **Élise** : 그 시나리오 중에 출산 병동 폐쇄를 포함하는 게 있습니까?
 
-**La porte-parole** : 작업 가설에 대해서는 논평하지 않겠습니다. 오 일 이사회 후에 성명이 나갈 겁니다.
+**La porte-parole** : 작업 가설에 대해서는 논평하지 않겠습니다. 1월 5일 이사회 후에 성명이 나갈 겁니다.
 
-**Élise** : 그럼 병원이 다음 주 발표는 부인하되 이후 가능성은 배제하지 않는다고 써도 되나요?
+**Élise** : 그럼 병원이 어떤 날짜도 발표하지 않았지만 이후 가능성은 배제하지 않는다고 써도 되나요?
 
 **La porte-parole** : 우리가 어떤 날짜도 발표하지 않았고 결정은 이사회 소관이라고 쓰세요. 그건 괜찮습니다.
 
@@ -541,17 +541,17 @@
 
 **Élise** : 하나, 한 의료진이 어제 저녁 경영진 회의에서 재편 계획이 검토되었다고 확인했어요.
 
-**Nadia** : 둘은?
+**Nadia** : 좋아. 병원 쪽은, 대변인이 뭘 줬어?
 
-**Élise** : 둘, 병원 대변인은 라디오 오리종의 날짜를 확인도 부인도 하지 않고 오 일 이사회를 언급했어요.
+**Élise** : 둘, 병원 대변인은 라디오 오리종의 날짜를 확인도 부인도 하지 않고 1월 5일 이사회를 언급했어요.
 
-**Nadia** : 셋은?
+**Nadia** : 결정 자체에 대해서는 분명하게 말했어?
 
-**Élise** : 셋, 대변인에 따르면 최종 결정은 내려지지 않았고, 이는 "다음 주 발표" 주장과 상충해요.
+**Élise** : 셋, 대변인에 따르면 최종 결정은 내려지지 않았고, 이는 "다음 주 발표"라는 주장을 뒷받침하지 않아요.
 
 **Nadia** : 아주 좋아. 그러니 정오에는 라디오 오리종이 병원이 확인하지 않는 날짜를 제시했다고 말할 수 있어.
 
-**Élise** : 그리고 이사회가 여러 시나리오를 검토 중이고 오 일에 회의가 있다고 덧붙이고요.
+**Élise** : 그리고 이사회가 여러 시나리오를 검토 중이고 1월 5일에 회의가 있다고 덧붙이고요.
 
 **Nadia** : 응, 출처 두 곳을 명시하고, 네 취재원은 "병동 의료진"으로.
 
@@ -571,9 +571,9 @@
 
 **Gaspard** : 보세요, 신중하면서도 흥미로울 수 있습니다. 부스로 가세요, 십 분 남았어요.
 
-**Marc-Antoine** : 서둘러 갈게. 엘리즈, 같이 가, 널 취재 기자로 소개할게.
+**Marc-Antoine** : 서둘러 갈게. 엘리즈, 같이 가, 널 이 사안 담당 기자로 소개할게.
 
-**Élise** : 기꺼이요. 가스파르, 시간을 허락해 주셔서 감사합니다.
+**Élise** : 기꺼이요. 들로름 씨, 시간을 허락해 주셔서 감사합니다.
 
 **Gaspard** : 제가 드린 게 아닙니다, 당신이 협상해서 얻은 겁니다. 같은 게 아니에요.
 
@@ -589,7 +589,7 @@
 
 **Marc-Antoine** : 그렇다면 병원에서 실제로 무슨 일이 벌어지고 있습니까?
 
-**Élise** : 이사회가 여러 시나리오를 검토 중이며 다음 달 오 일에 모입니다.
+**Élise** : 이사회가 여러 시나리오를 검토 중이며 1월 5일에 모입니다.
 
 **Marc-Antoine** : 병동의 한 의료진도 저희에게 말씀해 주셨죠?
 
@@ -597,7 +597,7 @@
 
 **Marc-Antoine** : 그러니 청취자 여러분께 우리가 아는 것은…
 
-**Élise** : 시나리오가 논의되고 있고, 오 일에 이사회가 열리며, 현재까지 폐쇄는 발표되지 않았다는 것입니다.
+**Élise** : 시나리오가 논의되고 있고, 1월 5일에 이사회가 열리며, 현재까지 폐쇄는 발표되지 않았다는 것입니다.
 
 **Marc-Antoine** : 고맙습니다, 엘리즈. 이 건은 면밀히 지켜보겠습니다. 열두 시 오 분입니다, 음악으로 돌아갑니다.
 
@@ -605,9 +605,9 @@
 
 **Élise** : 고마워요, 조지안. "확인도 부인도 하지 않는다"에서 걸릴까 봐 무서웠어요.
 
-**Josiane** : 천천히 말해서 완벽했어. 라디오 오리종은 벌써 자기들 기사를 고쳤어.
+**Josiane** : 천천히 말해서 완벽했어. 야니스가 라디오 오리종을 지켜보고 있으니 새 소식이 있을지도 몰라.
 
-**Yanis** : "다음 주"를 제목에서 뺐어, 방금 봤어. 네 방송 십칠 분 뒤에.
+**Yanis** : 마침 그래요. 방금 제목에서 "다음 주"를 뺐어요, 네 방송 직후에.
 
 **Élise** : 승리는 아니고 신중함이 되돌아온 것뿐이야. 그래도 기분 좋네.
 

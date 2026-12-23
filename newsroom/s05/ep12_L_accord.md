@@ -142,7 +142,7 @@
 
 **Élise** : Un grand gâteau au chocolat, des mini-quiches et quelques viennoiseries salées. Ce serait faisable pour dix-neuf heures ?
 
-**La boulangère** : Pour les quiches, il me faut quatre heures. Si vous passez à dix-huit heures trente, c'est possible.
+**La boulangère** : Pour les quiches, il me faut trois heures. Si vous passez à dix-huit heures trente, c'est possible.
 
 **Élise** : Parfait. Pour le gâteau, vous pouvez écrire quelque chose dessus ? « Accord signé », par exemple ?
 
@@ -152,11 +152,11 @@
 
 **La boulangère** : Entendu. Ça fera quarante-cinq euros pour le gâteau et soixante pour le reste. Vous réglez maintenant ou au retrait ?
 
-**Élise** : Je laisse un acompte de vingt euros, et le reste à la livraison. Vous prenez la carte ?
+**Élise** : Je laisse un acompte de vingt euros, et le reste au retrait. Vous prenez la carte ?
 
 **La boulangère** : Oui. Voilà votre reçu. À tout à l'heure, et félicitations pour votre fête.
 
-### 장면 6. Les préparatifs — 스튜디오 홀, 오후 여섯 시
+### 장면 6. Les préparatifs — 스튜디오 홀, 저녁 일곱 시
 
 **Tom** : Alors, la table, on la met contre le mur ou au centre ? Moi, je dis au centre, pour qu'on puisse tourner autour.
 
@@ -232,7 +232,7 @@
 
 **La voisine** : J'ai déjà goûté, elles sont délicieuses. Et ce gâteau, c'est vous qui l'avez commandé ?
 
-**Élise** : Oui, avec trois heures d'avance, ce qui est un exploit dans la région. La boulangère était adorable.
+**Élise** : Oui, le jour même, ce qui est un exploit dans le quartier. La boulangère était adorable.
 
 **La voisine** : Alors donnez-moi une part, et je vous donne mon avis de connaisseuse.
 
@@ -276,7 +276,7 @@
 
 ### 장면 10. La dernière coupe — 스튜디오 홀, 밤 열한 시
 
-**Gaspard** : Nadia, vous voilà. Je vous cherchais pour trinquer. Vous avez le visage d'une femme qui a vu un fantôme.
+**Gaspard** : Nadia, te voilà. Je te cherchais pour trinquer. Tu as le visage d'une femme qui a vu un fantôme.
 
 **Nadia** : Un fantôme, c'est vite dit. Viens avec moi dans ton bureau, j'ai quelque chose à te dire, en privé.
 
@@ -284,13 +284,13 @@
 
 **Nadia** : Maintenant. Cela ne prendra pas dix minutes, mais je préfère que tu l'apprennes de moi.
 
-**Gaspard** : Je te suis. Élise, ne bougez pas, gardez-moi une part.
+**Gaspard** : Je te suis. Élise, ne bouge pas, garde-moi une part.
 
-**Élise** : Je vous la garde. Quelque chose ne va pas ?
+**Élise** : Je te la garde. Quelque chose ne va pas ?
 
 **Nadia** : Non, rien de grave. Un détail administratif. Profite de la soirée.
 
-**Élise** : Un détail administratif, un vendredi à vingt-trois heures. Je vois.
+**Élise** : Un détail administratif, un vendredi à vingt-trois heures. Elle ment très mal.
 
 **Clémence** : Ne te mets pas en tête que le monde s'écroule, ma petite. Les bonnes soirées finissent toujours par un coup de téléphone.
 
@@ -381,15 +381,15 @@
 
 **Gaspard** : 편집국이 나 없이도 돌아갈 수 있을 때까지 남고, 하루도 더 있지 않겠다는 거요.
 
-**Nadia** : 스스로에게 유통기한을 정하는 거네. 자신에게 꽤 가혹해.
+**Nadia** : 스스로에게 유통기한을 정하시는 거네요. 자신에게 꽤 가혹해요.
 
 **Gaspard** : 직업적 위생이라고 하지. 눌러앉는 장은 걸림돌이 되니까.
 
-**Nadia** : 그럼 오른쪽을 보내는 거야?
+**Nadia** : 그럼 오른쪽을 보내시는 거예요?
 
 **Gaspard** : 그렇소. 다른 건 서랍에 보험처럼 둘 거요. 언젠가 써야 하면 준비돼 있겠지.
 
-**Nadia** : 변하지 않았네. 포기에도 대안이 있구나.
+**Nadia** : 변함없으시네요. 포기에도 대안이 있다니.
 
 **Gaspard** : 그걸 경험이라고 하지, 나디아. 마음이 바뀌기 전에 부쳐 줘요.
 
@@ -443,7 +443,7 @@
 
 **Le directeur délégué** : 그럼 제가 먼저 서명하겠습니다. 이 만년필은 일회용 펜을 믿지 않으신 아버지의 선물이죠.
 
-**Gaspard** : 저도 서명합니다. 그리고 기록을 위해 말하지만 제 서명은 나 개인이 아니라 편집국 전체를 구속합니다.
+**Gaspard** : 저도 서명합니다. 그리고 기록을 위해 말하지만 제 서명은 저 혼자가 아니라 편집국 전체를 구속합니다.
 
 **Bernard** : 방송국을 대표해 제 서명을 합니다. 합의가 체결되었음을 선언하며 조정자께 도움에 감사드립니다.
 
@@ -463,7 +463,7 @@
 
 **Élise** : 큰 초콜릿 케이크, 미니 키슈, 짭짤한 빵 몇 가지요. 열아홉 시까지 가능할까요?
 
-**La boulangère** : 키슈는 네 시간 걸려요. 열여덟 시 삼십 분에 오시면 가능해요.
+**La boulangère** : 키슈는 세 시간 걸려요. 열여덟 시 삼십 분에 오시면 가능해요.
 
 **Élise** : 좋아요. 케이크 위에 글씨를 쓰실 수 있나요? 예를 들어 "합의 체결"이라고요?
 
@@ -477,7 +477,7 @@
 
 **La boulangère** : 네. 영수증입니다. 이따 뵙겠습니다, 파티 축하드려요.
 
-### 장면 6. Les préparatifs — 스튜디오 홀, 오후 여섯 시
+### 장면 6. Les préparatifs — 스튜디오 홀, 저녁 일곱 시
 
 **Tom** : 그럼 테이블은 벽에 붙일까요 가운데 둘까요? 저는 돌아다닐 수 있게 가운데에 한 표요.
 
@@ -553,7 +553,7 @@
 
 **La voisine** : 벌써 먹어 봤는데 맛있네요. 그리고 이 케이크는 당신이 주문했어요?
 
-**Élise** : 네, 세 시간 앞서서 했어요, 이 동네에선 대단한 일이죠. 제과점 주인이 정말 친절했어요.
+**Élise** : 네, 당일 주문이었는데 이 동네에선 대단한 일이죠. 제과점 주인이 정말 친절했어요.
 
 **La voisine** : 그럼 한 조각 주세요, 전문가로서 평을 말씀드릴게요.
 
@@ -605,13 +605,13 @@
 
 **Nadia** : 지금요. 십 분도 안 걸려요, 하지만 내가 직접 말하는 게 좋겠어요.
 
-**Gaspard** : 따라가겠소. 엘리즈, 움직이지 말고 내 몫 한 조각 남겨 둬요.
+**Gaspard** : 따라가겠소. 엘리즈, 움직이지 말고 내 몫 한 조각 남겨 둬.
 
 **Élise** : 남겨 둘게요. 무슨 일 있나요?
 
 **Nadia** : 아니, 심각한 건 아니야. 행정적인 세부 사항이야. 저녁을 즐겨.
 
-**Élise** : 금요일 밤 열한 시에 행정적인 세부 사항이라. 알겠어요.
+**Élise** : 금요일 밤 열한 시에 행정적인 세부 사항이라니. 나디아는 거짓말을 정말 못 해.
 
 **Clémence** : 세상이 무너진다고 생각하지 마, 아가. 좋은 저녁은 늘 전화 한 통으로 끝나게 마련이야.
 

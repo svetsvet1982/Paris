@@ -14,7 +14,7 @@
 | Aucune décision définitive n'a été prise | B2 | [인터뷰] 최종 결정은 내려지지 않았다 | 9, 11 |
 | autrement dit | B1 | [정정] 다시 말해, 바꿔 말하면 | 7 |
 | **B** | | | |
-| Une baguette tradition, s'il vous plaît | A2 | [주문] 바게트 트라디시옹 하나 주세요 | 7 |
+| Une baguette tradition et deux croissants, s'il vous plaît | A2 | [주문] 바게트 트라디시옹 하나랑 크루아상 두 개 주세요 | 7 |
 | **C** | | | |
 | Ça fait combien pour | A2 | [주문] 얼마예요? | 3 |
 | Ça fait onze euros vingt | A2 | [주문] 11유로 20센트입니다 | 4 |
@@ -31,7 +31,6 @@
 | c'est le prix de l'honnêteté | C1 | [원칙] 그게 정직함의 값이다 | 6 |
 | Chaud ou froid ? Sur du pain complet | A2 | [주문] 따뜻하게 또는 차갑게? 통밀빵으로 | 11 |
 | un chiffre pour appuyer | B2 | [논증] 뒷받침하는 수치 | 2 |
-| chiffres à l'appui | B2 | [검증] 뒷받침하는 수치 없이 | 3 |
 | Clair et court | B1 | [평가] 명확하고 짧다 | 6 |
 | Comment le savez-vous ? | B1 | [출처 확인] 어떻게 아십니까? | 4 |
 | un conflit d'intérêts | B2 | [윤리] 이해충돌 | 4 |
@@ -39,9 +38,9 @@
 | couper la parole | B1 | [끼어들기] 말을 자르다 | 9 |
 | **D** | | | |
 | d'après… | B1 | [출처] ~에 따르면 | 10 |
-| décaler la virgule | B2 | [정정] 소수점/자리를 잘못 옮기다 | 8 |
-| la décision reste ouverte | B2 | [협상] 결정은 아직 열려 있다 | 12 |
+| une décision encore ouverte | B2 | [협상] 아직 열려 있는 결정 | 12 |
 | un dépôt de garantie | B1 | [집] 보증금 | 4 |
+| Les derniers avec l'information vraie, c'est préférable… | B2 | [반박] 사실인 정보로 마지막이 되는 편이 낫다 | 11 |
 | la direction n'a pas écarté cette hypothèse | C1 | [요약] 경영진은 그 가능성을 배제하지 않았다 | 6 |
 | dis « vous » | B1 | [tu/vous] 존댓말을 쓰다 | 1 |
 | Donnez-moi deux heures | B1 | [협상] 두 시간만 주세요 | 11 |
@@ -93,7 +92,7 @@
 | Je n'y manquerai pas | B2 | [약속] 꼭 그렇게 하겠습니다 | 8 |
 | Je peux le citer tel quel ? | B2 | [인터뷰] 그대로 인용해도 될까요? | 5 |
 | Je peux payer avec | A2 | [주문] ~로 결제해도 되나요? | 1 |
-| Je peux vous revenir | B2 | [제안] 다시 와서 말씀드려도 될까요 | 2 |
+| Je peux venir visiter vendredi | B1 | [약속] 금요일에 방 보러 가도 돼요? | 2 |
 | Je préfère être sincère | B1 | [일상] 솔직하게 말하고 싶어요 | 2 |
 | Je préfère que vous le sachiez | B2 | [윤리] 아시길 바랍니다 | 4 |
 | Je rectifie une erreur | B2 | [정정] 오류를 바로잡겠습니다 | 8 |
@@ -119,7 +118,6 @@
 | **M** | | | |
 | Marché conclu | B2 | [약속] 합의됐다, 그걸로 정하자 | 7 |
 | mettre au point / une mise au point | B2 | [정정] 바로잡는 설명, 해명 | 8 |
-| Mieux vaut être les derniers avec l'info vraie | B2 | [반박] 사실인 정보로 마지막이 낫다 | 11 |
 | un moratoire de six mois | C1 | [협상] 육 개월 유예 | 12 |
 | **N** | | | |
 | n'a pas souhaité répondre | C1 | [정정] 답하길 원하지 않았다 | 5 |
@@ -131,11 +129,10 @@
 | **O** | | | |
 | on coupe des silences, des répétitions | B2 | [편집] 침묵과 반복을 자른다 | 6 |
 | On dirait un copier-coller | B2 | [반박] 복사 붙여넣기 같아요 | 11 |
-| On ne peut ni la confirmer ni la prouver | C1 | [검증] 확인도 입증도 할 수 없다 | 3 |
+| On ne peut ni la confirmer ni l'infirmer | C1 | [검증] 확인도 반증도 할 수 없다 | 3 |
 | On ne réagit pas à chaud | B2 | [판단] 즉각 대응하지 않는다 | 3 |
 | On peut reporter à samedi | B1 | [약속] 토요일로 미룰 수 있어 | 7 |
 | On peut se tutoyer ? | B1 | [tu/vous] 말 놓아도 될까요? | 1 |
-| On peut visiter samedi | B1 | [약속] 토요일에 방 보러 가도 돼요? | 2 |
 | On présente, on ne conclut pas | C1 | [원칙] 제시하되 결론짓지 않는다 | 5 |
 | on se tutoie | B1 | [tu/vous] 서로 말을 놓다 | 1 |
 | On se tutoie, si tu veux bien | B1 | [제안] 괜찮다면 말을 놓자 | 12 |
@@ -150,14 +147,14 @@
 | Plat du jour | A2 | [주문] 오늘의 메뉴 | 1 |
 | Le point central, c'est que | B2 | [요약] 핵심은 ~라는 것이다 | 6 |
 | Poliment, mais fermement | B2 | [재질문] 정중하지만 단호하게 | 5 |
-| Pour conclure | B1 | [정정] 결론적으로 | 12 |
+| pour conclure | B1 | [정정] 결론적으로 (사회자의 질문 속) | 12 |
 | pour être plus claire | B1 | [정정] 더 분명히 말씀드리면 | 7 |
 | Pour les partisans… Pour les sceptiques… | B2 | [반박] 찬성 측은… 회의적인 측은… (양론 병기) | 10 |
 | Pour l'instant | B1 | [tu/vous] 당분간은, 지금은 | 1 |
 | Pour résumer | B1 | [요약] 요약하자면 | 6 |
 | Pourquoi me le dites-vous maintenant ? | B2 | [출처 확인] 왜 지금 말씀하시나요? | 4 |
 | Pourriez-vous nous dire en deux mots… ? | B2 | [인터뷰] 두세 마디로 말씀해 주시겠습니까? | 9 |
-| Pouvez-vous annuler l'option et me rembourser ? | B1 | [항의] 옵션을 취소하고 환불해 주실 수 있나요? | 11 |
+| Pouvez-vous annuler l'option et me rembourser la différence ? | B1 | [항의] 옵션을 취소하고 환불해 주실 수 있나요? | 11 |
 | Pouvez-vous me donner un exemple précis ? | B2 | [질문] 구체적인 예를 들어 주실 수 있나요? | 3 |
 | Précis, oui | B2 | [판단] 정확한 것이다 | 3 |
 | Prenez une cuillère toutes les six heures | B1 | [약국] 6시간마다 한 숟갈 드세요 | 5 |
@@ -174,12 +171,15 @@
 | Qu'est-ce qui vous fait dire cela ? | B2 | [질문] 왜 그렇게 말씀하시죠? | 3 |
 | Qui d'autre est au courant ? | B2 | [출처 확인] 또 누가 알고 있나요? | 4 |
 | **R** | | | |
+| rajouter un zéro par erreur | B2 | [정정] 실수로 영(0)을 하나 더 붙이다 | 8 |
 | reprendre un mot de sa phrase | B2 | [끼어들기] 상대 말의 한 단어를 받아 질문하다 | 9 |
 | Retenons trois choses | B2 | [정정] 세 가지를 기억합시다 | 12 |
+| revenir vers vous | B2 | [제안] 다시 와서 말씀드리다 | 2 |
 | revenons à… si vous le voulez bien | B2 | [제안] 괜찮으시면 …로 돌아가겠습니다 | 9 |
 | Rien ne change pendant six mois | B1 | [약속] 육 개월 동안 아무것도 바뀌지 않는다 | 12 |
 | rien n'est décidé | B1 | [출처] 아무것도 결정되지 않았다 | 10 |
 | **S** | | | |
+| sans chiffres à l'appui | B2 | [검증] 뒷받침할 수치 없이 | 3 |
 | sans mon accord | B1 | [원칙] 제 동의 없이 | 4 |
 | sans toucher aux mots | B2 | [편집] 말은 건드리지 않고 | 6 |
 | Santé ! | A2 | [일상] 건배! | 10 |

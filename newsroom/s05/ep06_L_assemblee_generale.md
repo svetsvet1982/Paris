@@ -6,7 +6,7 @@
 | 말하기 기술 | 발언 순서 지키기와 의견 요약하기 (Je demande la parole, point d'ordre, Si je résume…, 수정안 제안) |
 | 일상 장면 | 문구점에서 투표 용품 사기, 구청 투표소 견학 |
 | 난이도 | C1 |
-| 분량 | 대사 141턴 · 장면 10개 · 핵심 표현 20개 |
+| 분량 | 대사 142턴 · 장면 10개 · 핵심 표현 20개 |
 
 > 알데릭의 수정 제안이 도착하자 직원 총회가 소집된다. 엘리즈와 야니스는 투표 절차를 알아보러 구청 투표소를 견학하고, 총회에서는 클레망스의 사회로 발언 순서와 요약 방식이 시연된다. 열띤 토론 끝에 기본 원칙은 지키되 기간은 협상할 수 있다는 위임안이 표결에 부쳐진다.
 
@@ -76,9 +76,11 @@
 
 **Élise** : Merci, vous nous êtes d'une grande aide. Puis-je vous poser une dernière question ?
 
-**La secrétaire de mairie** : Je vous écoute.
+**La secrétaire de mairie** : Bien sûr, mais soyez brève, le président du bureau m'attend pour la répétition générale.
 
 **Élise** : Quelle est la chose la plus difficile à organiser, selon vous ?
+
+**La secrétaire de mairie** : Le calme des gens qui n'osent pas parler. On y arrive en laissant à chacun le temps de réfléchir, sans le presser.
 
 ### 장면 3. Les règles du jeu — 대회의실, 오후 2시
 
@@ -108,7 +110,7 @@
 
 **Nadia** : Oui, c'est l'article six. Je propose donc d'adopter l'ensemble au début de la séance, à main levée.
 
-**Clémence** : Parfait. Imprimons trente exemplaires. Et que personne ne vienne se plaindre qu'il ne connaissait pas les règles !
+**Clémence** : Parfait. Imprimons soixante exemplaires. Et que personne ne vienne se plaindre qu'il ne connaissait pas les règles !
 
 ### 장면 4. L'ouverture de la séance — 대회의실, 다음 날 오전 10시
 
@@ -124,7 +126,7 @@
 
 **Clémence** : Marc-Antoine, vous n'êtes pas inscrit, vous n'avez pas la parole. Qui est contre ?
 
-**Yanis** : Personne. Adopté à l'unanimité, avec une abstention : celle de Marc-Antoine, apparemment.
+**Yanis** : Personne. Adopté à l'unanimité, avec une réserve : celle de Marc-Antoine, apparemment.
 
 **Clémence** : Merci, Yanis, mais c'est à moi de compter. Le règlement est adopté. Nous passons au point un : l'état des négociations.
 
@@ -132,7 +134,7 @@
 
 **Clémence** : Vous avez trois minutes, et le sablier ne pardonne pas.
 
-**Bernard** : Aldéric a répondu à notre charte. Elle accepte un avis simple de la rédaction, et non un avis conforme, pour les nominations.
+**Bernard** : Le groupe Aldéric a répondu à notre charte. Il accepte un avis simple de la rédaction, et non un avis conforme, pour les nominations.
 
 **Gaspard** : Madame la présidente, point d'ordre : le sablier est tombé, mais j'aimerais que Bernard termine sa phrase.
 
@@ -152,7 +154,7 @@
 
 **Clémence** : Bien. Yanis, vous êtes le suivant.
 
-**Yanis** : Je comprends l'inquiétude de Tom, mais je pense qu'on sous-estime notre force. Nous sommes la seule chose qu'Aldéric ne peut pas copier.
+**Yanis** : Je comprends l'inquiétude de Tom, mais je pense qu'on sous-estime notre force. Nous sommes la seule chose qu'Aldéric ne peut pas copier. Sans avis conforme, cherchons un autre repreneur.
 
 **Clémence** : Merci. Marc-Antoine, vous aviez levé la main.
 
@@ -174,7 +176,7 @@
 
 ### 장면 6. Le résumé de la présidente — 대회의실, 10시 50분
 
-**Clémence** : Si je résume, nous avons entendu trois positions, et je vous demande de me corriger si je les déforme. Première position, défendue par Josiane et Yanis : aucun accord sans avis conforme, quoi qu'il en coûte.
+**Clémence** : Si je résume, nous avons entendu trois positions, et je vous demande de me corriger si je les déforme. Première position, celle de Josiane et Yanis : pas d'accord sans avis conforme.
 
 **Tom** : C'est exact pour Josiane. Pour Yanis, je crois qu'il a dit « sans avis conforme, on cherche un autre repreneur ».
 
@@ -250,13 +252,13 @@
 
 **Clémence** : Tout le monde a voté ? Dernier appel. Personne d'autre ? Je déclare le scrutin clos.
 
-**Nadia** : À peine le scrutin avait-il été clos que la tension est montée d'un cran dans la salle.
+**Nadia** : À peine le scrutin avait-il été clos que j'ai senti la tension monter d'un cran dans la salle.
 
 **Marc-Antoine** : Rassurez-vous, Nadia, c'est le même effet que juste avant une émission en direct.
 
-**Clémence** : Le dépouillement. Josiane ouvre l'urne, Yanis lit les noms inscrits sur les enveloppes, non, les bulletins !
+**Clémence** : Le dépouillement. Josiane ouvre l'urne et sort les enveloppes, Yanis lit chaque bulletin à voix haute.
 
-**Yanis** : Pardon, je me suis trompé de mot. Premier bulletin : pour. Deuxième : pour. Troisième : contre.
+**Yanis** : Entendu. Premier bulletin : pour. Deuxième : pour. Troisième : contre.
 
 ### 장면 9. Le résultat — 대회의실, 12시 15분
 
@@ -411,9 +413,11 @@
 
 **Élise** : 감사합니다, 큰 도움이 됩니다. 마지막으로 하나만 여쭤도 될까요?
 
-**La secrétaire de mairie** : 말씀하세요.
+**La secrétaire de mairie** : 그럼요, 하지만 짧게 부탁해요. 투표소장님이 총연습 때문에 기다리세요.
 
 **Élise** : 가장 조직하기 어려운 건 뭐라고 생각하세요?
+
+**La secrétaire de mairie** : 선뜻 말하지 못하는 사람들이 편안함을 느끼게 하는 거예요. 서두르지 않고 각자 생각할 시간을 주면 돼요.
 
 ### 장면 3. Les règles du jeu — 대회의실, 오후 2시
 
@@ -443,7 +447,7 @@
 
 **Nadia** : 네, 제6조예요. 그래서 회의 시작 때 전체를 거수로 채택하자고 제안해요.
 
-**Clémence** : 좋아요. 서른 부를 인쇄하죠. 그리고 규칙을 몰랐다고 불평하는 사람이 없도록 하세요!
+**Clémence** : 좋아요. 예순 부를 인쇄하죠. 그리고 규칙을 몰랐다고 불평하는 사람이 없도록 하세요!
 
 ### 장면 4. L'ouverture de la séance — 대회의실, 다음 날 오전 10시
 
@@ -459,7 +463,7 @@
 
 **Clémence** : 마르크앙투안, 발언 신청을 안 하셨으니 발언권이 없어요. 반대하시는 분은?
 
-**Yanis** : 없네요. 만장일치로 채택, 기권 한 명, 마르크앙투안이 기권한 모양이에요.
+**Yanis** : 없네요. 만장일치로 채택, 단 유보 조건이 하나 있어요, 마르크앙투안의 것이죠.
 
 **Clémence** : 고마워요, 야니스, 하지만 집계는 제 일이에요. 규칙은 채택되었습니다. 첫 번째 안건, 협상 현황으로 넘어갑니다.
 
@@ -487,7 +491,7 @@
 
 **Clémence** : 좋아요. 야니스, 다음은 당신입니다.
 
-**Yanis** : 톰의 걱정은 이해하지만 우리 힘을 과소평가한다고 생각해요. 알데릭이 복제할 수 없는 건 우리뿐이에요.
+**Yanis** : 톰의 걱정은 이해하지만 우리 힘을 과소평가한다고 생각해요. 알데릭이 복제할 수 없는 건 우리뿐이에요. 구속력 있는 의견이 없으면 다른 인수자를 찾아요.
 
 **Clémence** : 고마워요. 마르크앙투안, 손을 드셨죠.
 
@@ -509,11 +513,11 @@
 
 ### 장면 6. Le résumé de la présidente — 대회의실, 10시 50분
 
-**Clémence** : 요약하면, 세 가지 입장이 나왔습니다. 제가 왜곡하면 정정해 주세요. 첫 번째 입장은 조지안과 야니스가 지지합니다. 대가가 어떻든 구속력 있는 의견 없이는 합의 불가.
+**Clémence** : 요약하면, 세 가지 입장이 나왔습니다. 제가 왜곡하면 정정해 주세요. 첫 번째 입장은 조지안과 야니스의 것입니다. 구속력 있는 의견 없이는 합의 불가.
 
 **Tom** : 조지안은 맞아요. 야니스는 "구속력 있는 의견이 없으면 다른 인수자를 찾자"고 한 것 같아요.
 
-**Yanis** : 맞아요, 고마워 톰. 분명히 해 두는 게 좋아서요.
+**Yanis** : 맞아요, 고마워요 톰. 분명히 해 두는 게 좋아서요.
 
 **Clémence** : 두 분 모두 고마워요. 두 번째 입장은 톰과 마르크앙투안이 내세웁니다. 기간, 그리고 어쩌면 의견 방식에서도 타협을 받아들이자는 것.
 
@@ -573,11 +577,11 @@
 
 **Tom** : 제가 나갈게요. 투표용지를 어디에 넣죠? 봉투에 넣나요, 투표함에 바로 넣나요?
 
-**Yanis** : 불투명 봉투에 넣고 그걸 투표함에 넣어. 먼저 병풍 뒤 기표 구역을 거쳐.
+**Yanis** : 불투명 봉투에 넣고 그걸 투표함에 넣으세요. 먼저 칸막이 뒤 기표 구역을 거치시고요.
 
 **Tom** : 알겠어. 금방 올게. 안 보는 거지?
 
-**Josiane** : 아무도 안 봐, 톰. 서둘러, 줄 서 있어.
+**Josiane** : 아무도 안 봐요, 톰. 서둘러요, 줄 서 있어요.
 
 **Gaspard** : 자기 편집국에서 투표하는 게 묘하군. 작은 나라의 시민이 된 느낌이야.
 
@@ -585,13 +589,13 @@
 
 **Clémence** : 모두 투표했나요? 마지막 호출입니다. 더 안 하신 분 없죠? 투표 마감을 선언합니다.
 
-**Nadia** : 투표가 마감되자마자 방 안의 긴장이 한 단계 올라갔어요.
+**Nadia** : 투표가 마감되자마자 방 안의 긴장이 한 단계 올라가는 게 느껴졌어요.
 
 **Marc-Antoine** : 안심하세요, 나디아, 생방송 직전과 똑같은 효과예요.
 
-**Clémence** : 개표합니다. 조지안이 투표함을 열고 야니스가 봉투의... 아니, 투표용지의 내용을 읽습니다!
+**Clémence** : 개표합니다. 조지안이 투표함을 열어 봉투를 꺼내고, 야니스가 투표용지를 하나씩 소리 내어 읽습니다.
 
-**Yanis** : 죄송해요, 말을 잘못했어요. 첫 번째 표: 찬성. 두 번째: 찬성. 세 번째: 반대.
+**Yanis** : 알겠어요. 첫 번째 표: 찬성. 두 번째: 찬성. 세 번째: 반대.
 
 ### 장면 9. Le résultat — 대회의실, 12시 15분
 
@@ -607,7 +611,7 @@
 
 **Gaspard** : 반대 12표는 적지 않아. 비난 없이, 이유를 말하고 싶은 사람은?
 
-**Tom** : 난 반대표를 던졌고, 숨기지 않고 말할게. 더 유연성을 남겼으면 했거든.
+**Tom** : 저는 반대표를 던졌고, 숨기지 않고 말할게요. 더 유연성을 남겼으면 했거든요.
 
 **Gaspard** : 솔직하게 말해 줘서 고마워. 협상 때 참고할게.
 

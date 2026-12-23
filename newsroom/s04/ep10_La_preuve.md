@@ -282,7 +282,7 @@
 
 **Josiane** : Trente secondes. Marc-Antoine, Nadia est à votre gauche. Élise est en ligne sur le deux.
 
-**Marc-Antoine** : Bonsoir à tous. Depuis une semaine, un enregistrement attribué au ministre est au cœur du débat. Nadia, où en sommes-nous ?
+**Marc-Antoine** : Bonsoir à tous. Depuis plusieurs semaines, un enregistrement attribué au ministre est au cœur du débat. Nadia, où en sommes-nous ?
 
 **Nadia** : Après plusieurs semaines de vérifications, nous pouvons dire que l'enregistrement est très probablement une voix synthétique.
 
@@ -308,7 +308,7 @@
 
 **Marc-Antoine** : Belle formule. Merci, Nadia, merci Élise. Et à vous, merci de nous écouter.
 
-**Josiane** : C'est dans la boîte. Bravo à tous. Gaspard demande un café, Tom doit dormir.
+**Josiane** : Antenne coupée. Bravo à tous. Gaspard demande un café, Tom doit dormir.
 
 ---
 
@@ -605,7 +605,7 @@
 
 **Josiane** : 30초 전입니다. 마르크앙투안, 나디아는 왼쪽에 있어요. 엘리즈는 2번 회선에 연결돼 있고요.
 
-**Marc-Antoine** : 안녕하세요, 여러분. 일주일 전부터 장관의 것으로 알려진 녹음이 논쟁의 중심에 있습니다. 나디아, 지금 어디까지 왔죠?
+**Marc-Antoine** : 안녕하세요, 여러분. 몇 주 전부터 장관의 것으로 알려진 녹음이 논쟁의 중심에 있습니다. 나디아, 지금 어디까지 왔죠?
 
 **Nadia** : 몇 주간의 검증 끝에, 이 녹음은 합성 음성일 가능성이 매우 높다고 말씀드릴 수 있습니다.
 
@@ -631,4 +631,4 @@
 
 **Marc-Antoine** : 멋진 표현이네요. 나디아, 엘리즈 감사합니다. 그리고 청취자 여러분도 들어 주셔서 감사합니다.
 
-**Josiane** : 마쳤습니다. 모두 수고했어요. 가스파르가 커피를 원하고, 톰은 자야 해요.
+**Josiane** : 방송 종료. 모두 수고했어요. 가스파르가 커피를 원하고, 톰은 자야 해요.

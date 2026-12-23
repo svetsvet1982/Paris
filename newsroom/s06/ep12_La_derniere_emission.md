@@ -6,7 +6,7 @@
 | 말하기 기술 | 방송 마무리 (요약, 감사, 다음 예고, 작별 인사) |
 | 일상 장면 | 새벽 출근길, 동네 카페 카운터 |
 | 난이도 | C1 |
-| 분량 | 대사 132턴 · 장면 11개 · 핵심 표현 18개 |
+| 분량 | 대사 133턴 · 장면 11개 · 핵심 표현 18개 |
 
 > 시리즈의 마지막 화. 새벽 첫 지하철을 타고 출근한 엘리즈가 처음으로 아침 방송을 메인으로 진행한다. 조지안의 인컴과 마틸드의 인터뷰, 청취자 전화를 거쳐 방송을 요약·감사·예고·작별로 맺고, 낭트의 제안에 대한 답을 가스파르에게 전한다. 하루가 끝나는 지하철에서 엘리즈는 새내기에게 처음 출근하던 자신의 모습을 본다.
 
@@ -14,13 +14,13 @@
 
 ## 1. 원어 대사
 
-### 장면 1. La première rame — 지하철 안, 새벽 4시 50분
+### 장면 1. La première rame — 지하철 승강장, 새벽 4시 50분
 
-**Un agent du métro** : Mademoiselle, la station est fermée pour quelques minutes, le temps de la première rame.
+**Un agent du métro** : Mademoiselle, vous êtes bien matinale. La première rame arrive dans deux minutes.
 
-**Élise** : Pardon, monsieur, je travaille à la radio, je dois être au studio avant cinq heures trente.
+**Élise** : Oui, je travaille à la radio, je dois être au studio avant cinq heures trente.
 
-**Un agent du métro** : Alors passez, la rame arrive dans deux minutes. Vous êtes la journaliste de la matinale ?
+**Un agent du métro** : À la radio ? Vous êtes la journaliste de la matinale ?
 
 **Élise** : Pour dix jours, oui. Ma première matinale en direct, et je n'ai quasiment pas dormi.
 
@@ -54,7 +54,7 @@
 
 **Élise** : Oh là là, la pression monte. Vous pouvez leur dire de ne pas trop attendre de moi.
 
-**Le patron** : Je leur dirai plutôt qu'ils n'ont qu'à nous écouter avec indulgence. Ça fera deux euros vingt.
+**Le patron** : Je leur dirai plutôt de vous écouter avec indulgence. Ça fera deux euros vingt.
 
 **Élise** : Voilà trois euros, gardez la monnaie. Pour le croissant de tout à l'heure.
 
@@ -62,11 +62,11 @@
 
 ### 장면 3. Le hall de la radio — 라디오 로비, 5시 25분
 
-**Josiane** : Te voilà. Trois minutes d'avance, je suis fière de toi. On reprend le déroulé ensemble ?
+**Josiane** : Te voilà. Cinq minutes d'avance, je suis fière de toi. On reprend le déroulé ensemble ?
 
 **Élise** : Oui, avec plaisir. J'ai tout appris par cœur, et j'ai peur d'avoir tout oublié.
 
-**Josiane** : Voilà : à six heures, ouverture et titres ; à six heures quinze, entretien avec Mathilde ; à sept heures, les auditeurs au téléphone.
+**Josiane** : Alors : à six heures, ouverture et titres ; à six heures quinze, entretien avec Mathilde ; à sept heures, les auditeurs au téléphone.
 
 **Tom** : Et moi, je suis à la régie avec ton micro, ton casque, et un thé tiède que je n'ai pas osé te servir brûlant.
 
@@ -134,9 +134,11 @@
 
 **Élise** : Enfin, une phrase sur une plainte : une journaliste de notre rédaction a porté plainte après des menaces en ligne, l'enquête est en cours.
 
-**Gaspard** : (dans l'oreillette) Merci, Élise. C'était sobre, c'était juste. Passez à l'entretien.
+**Gaspard** : (dans l'oreillette) Merci, Élise. C'était sobre, c'était juste. Passe à l'entretien.
 
 ### 장면 6. L'entretien avec Mathilde — 스튜디오, 6시 15분
+
+*((À l'antenne, Élise et Mathilde se vouvoient, comme avec tout invité.))*
 
 **Élise** : Mathilde Karam, bonjour. Vous dirigez notre service international. Où en est-on à Bruxelles ?
 
@@ -186,7 +188,7 @@
 
 **Josiane** : (dans l'oreillette) Prochaine ligne, un monsieur de Saint-Aubin. Il est un peu pressé.
 
-**Élise** : Bonjour, monsieur, vous êtes à l'antenne. Nous vous écoutons, mais en trente secondes, c'est un peu court pour une question.
+**Élise** : Bonjour, monsieur, vous êtes à l'antenne. On me dit que vous êtes pressé, alors je vous écoute.
 
 **Un auditeur** : Pas de problème. Je suis chauffeur de bus, je vous écoute chaque matin, et je voulais simplement dire : bonne continuation.
 
@@ -218,31 +220,33 @@
 
 ### 장면 9. La réponse à Gaspard — 가스파르의 사무실, 8시 30분
 
-**Gaspard** : Asseyez-vous, Élise. Je vous ai écoutée de bout en bout, et ma critique tient en une ligne : rien à dire.
+**Gaspard** : Assieds-toi, Élise. Je t'ai écoutée de bout en bout, et ma critique tient en une ligne : rien à dire.
 
-**Élise** : Vous avez le droit de critiquer, vous savez. J'ai fait une erreur sur « première instance ».
+**Élise** : Tu as le droit de critiquer, tu sais. J'ai bafouillé sur « première instance ».
 
-**Gaspard** : Et vous l'avez corrigée en direct, sans vous excuser dix fois. C'est exactement ce que j'attendais.
+**Gaspard** : Et tu t'es corrigée en direct, sans t'excuser dix fois. C'est exactement ce que j'attendais.
 
-**Élise** : Gaspard, j'ai appelé Laurent hier soir, à Nantes. Je lui ai dit que je restais ici, avec vous.
+**Élise** : Gaspard, j'ai appelé Laurent hier soir, à Nantes. Je lui ai dit que je restais ici, avec l'équipe.
 
-**Gaspard** : Vous l'avez fait sans me consulter, comme promis. Pourquoi ? J'aurais compris que vous partiez.
+**Gaspard** : Tu l'as fait sans me consulter, comme promis. Pourquoi ? J'aurais compris que tu partes.
 
-**Élise** : Parce que je n'ai pas fini d'apprendre. Et parce qu'à Valmont, on m'a répété : une rédaction, c'est une équipe, pas un titre.
+**Élise** : Parce que je n'ai pas fini d'apprendre. Et parce qu'à Valmont, on m'a répété qu'une rédaction, c'est une équipe, pas un titre.
 
-**Gaspard** : Ne me faites pas pleurer avant neuf heures. Je vous accorde ce que vous voudrez : un bureau, un jour de repos, un titre.
+**Gaspard** : Ne me fais pas pleurer avant neuf heures. Je t'accorde ce que tu voudras : un bureau, un jour de repos, un titre.
 
-**Élise** : Je ne veux ni bureau ni titre. Je voudrais seulement que vous me disiez « tu », comme à Nadia.
+**Élise** : Je ne veux ni bureau ni titre. Je voulais seulement te dire merci : tu as porté cette formule avec moi, et tu ne m'as pas lâchée quand c'était dur.
 
-**Gaspard** : Je te disais « vous » depuis un an par prudence, pas par froideur. D'accord, on se tutoie, si ça te fait plaisir.
+**Gaspard** : Je n'ai fait que mon métier. Le reste, c'est toi : tu as tenu devant une juge, puis devant un micro.
 
-**Élise** : Oui, et je te dirai « tu » aussi, si tu l'acceptes. Ça me convient parfaitement.
+**Élise** : Laisse-moi quand même te le dire une fois, sans que tu changes de sujet. Merci, Gaspard.
 
-**Gaspard** : Alors, Élise, tu viens d'être admise dans la bande. Ne le dis à personne, ma réputation en dépend.
+**Gaspard** : Reçu. Ne le répète à personne, ma réputation en dépend.
 
-**Élise** : Promis, Gaspard. Je dirai seulement que le grincheux a un cœur.
+**Élise** : Promis. Je dirai seulement que le grincheux a un cœur.
 
 **Gaspard** : Sors d'ici avant que je change d'avis. Et prends ce croissant, ton ami du comptoir me l'a fait porter.
+
+**Élise** : À demain, Gaspard. Même heure, même café.
 
 ### 장면 10. Le carnet de Clémence — 편집국, 정오
 
@@ -254,7 +258,7 @@
 
 **Élise** : Un carnet noir, usé aux coins. Il y a des dates, des noms, des numéros de téléphone.
 
-**Clémence** : Trente ans de sources, mon petit. Trois noms sont barrés : les personnes qui m'ont fait confiance et que je n'ai pas pu protéger.
+**Clémence** : Trente ans de sources, ma petite. Trois noms sont barrés : les personnes qui m'ont fait confiance et que je n'ai pas pu protéger.
 
 **Élise** : Je ne peux pas accepter, Clémence. Ce sont vos sources, c'est trop précieux.
 
@@ -276,7 +280,7 @@
 
 ### 장면 11. La rame du soir — 지하철 안, 저녁
 
-**La stagiaire** : Excusez-moi, madame, vous allez dans quelle direction ? Je cherche la rue de la radio, je commence demain.
+**La stagiaire** : Excusez-moi, madame, vous allez dans quelle direction ? Je cherche l'adresse de Radio Lanterne, je commence demain.
 
 **Élise** : Radio Lanterne ? Mais c'est là que je travaille. Vous commencez quand, exactement ?
 
@@ -313,29 +317,29 @@
 | 5 | Demain matin, même heure | B1 | [약속] 내일 아침 같은 시간에 | 장면 8 |
 | 6 | C'était Élise Varenne, sur Radio Lanterne | B2 | [인터뷰] 라디오 랑테른의 엘리즈 바렌이었습니다 (방송 맺음말) | 장면 8 |
 | 7 | nous sommes hors antenne | C1 | [인터뷰] 방송이 끝났습니다 | 장면 8 |
-| 8 | Je tiens à vous remercier / Je voulais vous remercier | B1 | [사과] 감사드리고 싶었습니다 | 장면 7 |
+| 8 | Je tiens à vous remercier / Je voulais vous remercier | B1 | [감사] 감사드리고 싶었습니다 | 장면 7 |
 | 9 | un jugement de première instance | C1 | [정정] 1심 판결 | 장면 5 |
 | 10 | faire appel | B2 | [정정] 항소하다 | 장면 5 |
 | 11 | Je ne pourrai rien avaler avant d'avoir parlé | B2 | [주문] 말하기 전에는 아무것도 못 삼킬 것 같다 | 장면 2 |
 | 12 | C'est la maison qui offre | B1 | [주문] 가게에서 서비스로 드립니다 | 장면 2 |
 | 13 | Ça fera deux euros vingt | A2 | [주문] 2유로 20센트입니다 | 장면 2 |
-| 14 | Vous allez dans quelle direction ? | A2 | [약속] 어느 방향으로 가세요? | 장면 11 |
-| 15 | valider son titre de transport | B1 | [약속] 승차권을 찍다 | 장면 11 |
+| 14 | Vous allez dans quelle direction ? | A2 | [일상] 어느 방향으로 가세요? | 장면 11 |
+| 15 | valider son titre de transport | B1 | [일상] 승차권을 찍다 | 장면 11 |
 | 16 | Dites « je vérifie » | B2 | [제안] "확인하겠습니다"라고 하세요 | 장면 11 |
 | 17 | Le micro n'est pas un public, c'est une oreille | C1 | [제안] 마이크는 청중이 아니라 한 쌍의 귀다 | 장면 4 |
-| 18 | dire « tu » | B2 | [제안] 말을 놓다 | 장면 9 |
+| 18 | tu ne m'as pas lâchée | B2 | [감사] 나를 놓지 않았다, 곁을 지켜 주었다 | 장면 9 |
 
 ---
 
 ## 3. 한글 번역
 
-### 장면 1. La première rame — 지하철 안, 새벽 4시 50분
+### 장면 1. La première rame — 지하철 승강장, 새벽 4시 50분
 
-**Un agent du métro** : 아가씨, 첫 열차를 맞이할 몇 분 동안 역이 닫혀 있습니다.
+**Un agent du métro** : 아가씨, 꽤 일찍 나오셨네요. 첫 열차가 2분 뒤에 옵니다.
 
-**Élise** : 죄송해요, 저는 라디오에서 일하는데 5시 30분 전에 스튜디오에 있어야 해요.
+**Élise** : 네, 저는 라디오에서 일하는데 5시 30분 전에 스튜디오에 있어야 해요.
 
-**Un agent du métro** : 그럼 지나가세요, 열차가 2분 뒤에 옵니다. 아침 방송 기자세요?
+**Un agent du métro** : 라디오요? 아침 방송 기자세요?
 
 **Élise** : 열흘 동안은요. 처음으로 하는 생방송 아침 프로그램인데 거의 못 잤어요.
 
@@ -377,7 +381,7 @@
 
 ### 장면 3. Le hall de la radio — 라디오 로비, 5시 25분
 
-**Josiane** : 왔구나. 3분 일찍 왔네, 대견해. 진행표를 같이 다시 볼까?
+**Josiane** : 왔구나. 5분 일찍 왔네, 대견해. 진행표를 같이 다시 볼까?
 
 **Élise** : 응, 좋아. 전부 외웠는데 다 잊어버렸을까 봐 걱정이야.
 
@@ -449,9 +453,11 @@
 
 **Élise** : 끝으로 한 문장 알려 드립니다. 우리 편집국 기자 한 명이 온라인 협박을 이유로 고소했고 수사가 진행 중입니다.
 
-**Gaspard** : (인컴으로) 고마워요, 엘리즈. 절제됐고 정확했습니다. 인터뷰로 넘어가요.
+**Gaspard** : (인컴으로) 고마워, 엘리즈. 절제됐고 정확했어. 인터뷰로 넘어가.
 
 ### 장면 6. L'entretien avec Mathilde — 스튜디오, 6시 15분
+
+*((방송 중이라 엘리즈와 마틸드는 다른 게스트와 마찬가지로 존댓말을 쓴다.))*
 
 **Élise** : 마틸드 카람 씨, 안녕하세요. 우리 국제부를 이끄십니다. 브뤼셀에서는 어디까지 왔나요?
 
@@ -501,7 +507,7 @@
 
 **Josiane** : (인컴으로) 다음 전화는 생토뱅의 남성분이에요. 조금 급해 보여요.
 
-**Élise** : 안녕하세요, 방송 중입니다. 듣겠습니다만, 질문 하나에 30초면 조금 짧네요.
+**Élise** : 안녕하세요, 방송 중입니다. 급하시다고 들었으니 바로 듣겠습니다.
 
 **Un auditeur** : 괜찮아요. 저는 버스 기사고 매일 아침 방송을 듣는데, 그냥 앞날에 행운이 있기를 말하고 싶었어요.
 
@@ -533,31 +539,33 @@
 
 ### 장면 9. La réponse à Gaspard — 가스파르의 사무실, 8시 30분
 
-**Gaspard** : 앉아요, 엘리즈. 처음부터 끝까지 들었고, 평은 한 줄입니다. 할 말이 없어요.
+**Gaspard** : 앉아, 엘리즈. 처음부터 끝까지 들었고, 평은 한 줄이야. 할 말이 없어.
 
-**Élise** : 비판하셔도 돼요. "1심"에서 실수를 했는걸요.
+**Élise** : 비판하셔도 돼요. "1심"에서 더듬었는걸요.
 
-**Gaspard** : 그리고 방송에서 열 번 사과하지 않고 바로 고쳤죠. 내가 기대하던 바로 그겁니다.
+**Gaspard** : 그리고 방송에서 열 번 사과하지 않고 바로 고쳤지. 내가 기대하던 바로 그거야.
 
-**Élise** : 가스파르, 어제저녁 낭트의 로랑에게 전화했어요. 여기 당신들 곁에 남겠다고 말했어요.
+**Élise** : 가스파르, 어제저녁 낭트의 로랑에게 전화했어요. 여기 팀 곁에 남겠다고 말했어요.
 
-**Gaspard** : 상의 없이 하셨군요, 약속대로. 왜죠? 떠난다 해도 이해했을 겁니다.
+**Gaspard** : 상의 없이 했구나, 약속대로. 왜지? 떠난다 해도 이해했을 거야.
 
 **Élise** : 아직 배우는 중이니까요. 그리고 발몽에서 다들 말했잖아요, 편집국은 직함이 아니라 팀이라고요.
 
-**Gaspard** : 아홉 시 전에 울리지 마요. 원하는 걸 다 드리죠. 책상이든, 하루 휴가든, 직함이든.
+**Gaspard** : 아홉 시 전에 울리지 마. 원하는 건 다 주지. 책상이든, 하루 휴가든, 직함이든.
 
-**Élise** : 책상도 직함도 필요 없어요. 나디아에게처럼 저한테도 말을 놓아 주시기만 하면 돼요.
+**Élise** : 책상도 직함도 필요 없어요. 그냥 고맙다고 말하고 싶었어요. 그 표현을 함께 책임져 줬고, 힘들 때 저를 놓지 않았잖아요.
 
-**Gaspard** : 1년 동안 "당신"이라고 한 건 차가워서가 아니라 조심성 때문이었어. 좋아, 말 놓자, 네가 좋다면.
+**Gaspard** : 내 일을 했을 뿐이야. 나머지는 네가 한 거지. 판사 앞에서도, 마이크 앞에서도 버텼잖아.
 
-**Élise** : 네, 그리고 저도 말 놓을게요, 괜찮다면요. 아주 마음에 들어요.
+**Élise** : 그래도 한 번은 말하게 해 줘요, 화제 돌리지 말고요. 고마워요, 가스파르.
 
-**Gaspard** : 그럼, 엘리즈, 너는 방금 무리에 받아들여졌어. 아무에게도 말하지 마, 내 평판이 달렸으니까.
+**Gaspard** : 접수했어. 아무에게도 말하지 마, 내 평판이 달렸으니까.
 
-**Élise** : 약속할게, 가스파르. 투덜이도 마음이 있다고만 말할게.
+**Élise** : 약속해요. 투덜이도 마음이 있다고만 말할게요.
 
 **Gaspard** : 내가 마음 바꾸기 전에 나가. 그리고 이 크루아상 받아, 카운터 친구가 보내왔어.
+
+**Élise** : 내일 봐요, 가스파르. 같은 시간, 같은 커피로요.
 
 ### 장면 10. Le carnet de Clémence — 편집국, 정오
 
@@ -569,7 +577,7 @@
 
 **Élise** : 모서리가 닳은 검은 수첩이네요. 날짜, 이름, 전화번호가 있어요.
 
-**Clémence** : 삼십 년 치 취재원이란다. 세 이름은 줄이 그어져 있어, 나를 믿었는데 지켜 주지 못한 사람들이야.
+**Clémence** : 삼십 년 치 취재원이란다, 얘야. 세 이름은 줄이 그어져 있어, 나를 믿었는데 지켜 주지 못한 사람들이야.
 
 **Élise** : 받을 수 없어요, 클레망스. 선생님의 취재원인데 너무 소중해요.
 
@@ -591,7 +599,7 @@
 
 ### 장면 11. La rame du soir — 지하철 안, 저녁
 
-**La stagiaire** : 실례합니다, 어느 방향으로 가세요? 라디오 방송국이 있는 길을 찾는데, 내일부터 출근이에요.
+**La stagiaire** : 실례합니다, 어느 방향으로 가세요? 라디오 랑테른 주소를 찾는데, 내일부터 출근이에요.
 
 **Élise** : 라디오 랑테른이요? 제가 일하는 곳이에요. 정확히 언제 시작하세요?
 

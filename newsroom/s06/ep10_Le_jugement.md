@@ -14,7 +14,7 @@
 
 ## 1. 원어 대사
 
-### 장면 1. Le café d'avant — 법원 앞 카페, 아침
+### 장면 1. Le café d'avant — 법원 앞 카페, 점심 무렵
 
 **Le serveur** : Bonjour, bienvenue. Une table pour combien de personnes ?
 
@@ -30,7 +30,7 @@
 
 **Le serveur** : Très bien. Vous attendez un jugement, c'est ça ? Je reconnais le badge.
 
-**Élise** : Ça se voit tant que ça ? Oui, à dix heures. Nous sommes la défense.
+**Élise** : Ça se voit tant que ça ? Oui, à quatorze heures. Nous sommes la défense.
 
 **Le serveur** : Alors c'est la maison qui offre le croissant. Je vous souhaite une bonne issue.
 
@@ -42,7 +42,7 @@
 
 **Nadia** : Et on aura appris à écouter une plaidoirie, ce qui est déjà un gain.
 
-### 장면 2. La salle des pas perdus — 법원 홀, 아침
+### 장면 2. La salle des pas perdus — 법원 홀, 오후 1시 45분
 
 **Cazals** : Ah, vous voilà. Je vous ai réservé cinq places dans la salle, au deuxième rang.
 
@@ -64,15 +64,15 @@
 
 **Nadia** : On nous appelle. L'huissier ouvre les portes de la salle.
 
-**Élise** : Mon Dieu, mes jambes. Gaspard, vous me tenez le bras si je tombe ?
+**Élise** : Mon Dieu, mes jambes. Gaspard, tu me tiens le bras si je tombe ?
 
-**Gaspard** : Je vous tiens le bras, mais vous ne tomberez pas. Les Varenne ne tombent pas devant un tribunal.
+**Gaspard** : Je te tiens le bras, mais tu ne tomberas pas. Les Varenne ne tombent pas devant un tribunal.
 
 **Cazals** : Allons-y. Souvenez-vous : quelle que soit la décision, on garde un visage neutre jusqu'à la fin de la lecture.
 
 **Élise** : Visage neutre, d'accord. Je prends mon visage de poisson, comme Yanis.
 
-### 장면 3. La lecture du jugement, 1 — 법정, 10시
+### 장면 3. La lecture du jugement, 1 — 법정, 14시
 
 **La présidente** : Au nom du peuple français, le tribunal, après en avoir délibéré, rend le jugement suivant.
 
@@ -98,7 +98,7 @@
 
 **Élise** : (à voix basse) Les quatre critères de maître Cazals, dans le même ordre. Elle suit la même grille.
 
-**Cazals** : (à voix basse) C'est bon signe : quand la juge adopte la grille, elle pose rarement la question à l'envers.
+**Cazals** : (à voix basse) C'est bon signe : quand la présidente adopte la grille, elle pose rarement la question à l'envers.
 
 **La présidente** : Sur la légitimité du but poursuivi, le tribunal relève que l'information du public sur la qualité de l'eau relève de l'intérêt général.
 
@@ -106,13 +106,13 @@
 
 **Nadia** : (à voix basse) Respirez, Rémi. Ce n'est que le premier critère, il en reste trois.
 
-### 장면 4. La lecture du jugement, 2 — 법정, 10시 15분
+### 장면 4. La lecture du jugement, 2 — 법정, 14시 15분
 
 **La présidente** : Sur l'absence d'animosité personnelle, le tribunal ne relève aucun élément permettant d'établir une intention de nuire.
 
 **Élise** : (à voix basse) Deux sur quatre. Je n'ose plus regarder la présidente.
 
-**Gaspard** : (à voix basse) Regardez vos mains, ça vaut mieux. Il reste la base factuelle.
+**Gaspard** : (à voix basse) Regarde tes mains, ça vaut mieux. Il reste la base factuelle.
 
 **La présidente** : Sur la base factuelle, le tribunal constate que le rapport interne, bien que partiellement confirmé par les relevés publics, a été présenté comme tel et attribué à sa source.
 
@@ -140,7 +140,7 @@
 
 **La présidente** : En conséquence, le tribunal juge que la preuve de la bonne foi est rapportée.
 
-### 장면 5. Le dispositif — 법정, 10시 25분
+### 장면 5. Le dispositif — 법정, 14시 25분
 
 **Élise** : (à voix basse) Elle a dit « la preuve est rapportée ». Je ne rêve pas, Nadia ?
 
@@ -154,7 +154,7 @@
 
 **Cazals** : (à voix basse) Ne bougez pas. Pas de sourire avant la fin, c'est ma seule consigne.
 
-**La présidente** : Il condamne en outre les demandeurs aux dépens.
+**La présidente** : Le tribunal condamne en outre les demandeurs aux dépens.
 
 **Gaspard** : (à voix basse) La note des frais pour eux. Je dirais bien que la justice existe, mais pas devant elle.
 
@@ -176,9 +176,9 @@
 
 **Gaspard** : Elle a raison, et je prends ma part : c'est moi qui ai laissé passer cette formule. Je l'assume.
 
-**Élise** : Mais c'est moi qui l'ai écrite. Nous la portons ensemble, si vous le voulez bien.
+**Élise** : Mais c'est moi qui l'ai écrite. Nous la portons ensemble, si tu veux bien.
 
-**Gaspard** : Marché conclu. Et maintenant, quelqu'un d'autre veut vous parler, derrière.
+**Gaspard** : Marché conclu. Et maintenant, quelqu'un d'autre veut te parler, derrière.
 
 **Castan** : Élise, merci. Pour moi, pour ma famille, et pour tous ceux qui boivent cette eau.
 
@@ -216,7 +216,7 @@
 
 **Gaspard** : Bien joué. Pas un mot de trop, et une pointe d'humilité. Je n'aurais pas fait mieux.
 
-**Élise** : Vous êtes un menteur, Gaspard. Vous auriez fait mieux, et plus mordant.
+**Élise** : Tu es un menteur, Gaspard. Tu aurais fait mieux, et plus mordant.
 
 ### 장면 8. La poignée de main — 법원 복도, 낮
 
@@ -240,7 +240,7 @@
 
 ### 장면 9. La tournée des cafés — 법원 앞 카페, 오후
 
-**Le serveur** : Alors, bonne nouvelle ? Je vois vos visages, ils n'ont plus rien à voir avec ce matin.
+**Le serveur** : Alors, bonne nouvelle ? Je vois vos visages, ils n'ont plus rien à voir avec tout à l'heure.
 
 **Yanis** : On a gagné, enfin presque. Rejet complet, avec un petit rappel à l'ordre sur une formule.
 
@@ -260,7 +260,7 @@
 
 **Gaspard** : Un instant. Je veux dire une chose, et vous ne me la ferez pas répéter.
 
-**Élise** : Nous vous écoutons, Gaspard. Tout le monde se tait.
+**Élise** : Nous t'écoutons, Gaspard. Tout le monde se tait.
 
 **Gaspard** : Cette rédaction a tenu bon. Pas à cause d'une formule ou d'un jugement, mais parce que vous avez travaillé en équipe. Voilà.
 
@@ -288,17 +288,17 @@
 
 **Le directeur nantais** : À bientôt, Élise. Et félicitations encore pour votre sang-froid.
 
-**Gaspard** : C'était lui, n'est-ce pas ? Ne faites pas cette tête, je ne vous demande rien.
+**Gaspard** : C'était lui, n'est-ce pas ? Ne fais pas cette tête, je ne te demande rien.
 
-**Élise** : Vous étiez au courant ? Nadia vous l'a dit ?
+**Élise** : Tu étais au courant ? Nadia te l'a dit ?
 
 **Gaspard** : Personne ne m'a rien dit. C'est une petite ville, la presse, et les rumeurs voyagent plus vite que les trains.
 
-**Élise** : Alors vous savez que je n'ai pas décidé. Je vous promets de vous le dire avant tout le monde.
+**Élise** : Alors tu sais que je n'ai pas décidé. Je te promets de te le dire avant tout le monde.
 
-**Gaspard** : Je ne vous retiendrai pas, quelle que soit la décision. Mais je vous dirai franchement ce que je pense.
+**Gaspard** : Je ne te retiendrai pas, quelle que soit la décision. Mais je te dirai franchement ce que je pense.
 
-**Élise** : Alors parlez, je préfère l'entendre avant de décider quoi que ce soit.
+**Élise** : Alors parle, je préfère l'entendre avant de décider quoi que ce soit.
 
 ---
 
@@ -311,24 +311,24 @@
 | 3 | Par ces motifs | C1 | [법정] 이상의 이유로 (주문 서두) | 장면 5 |
 | 4 | débouter … de ses demandes | C1 | [법정] …의 청구를 기각하다 | 장면 5 |
 | 5 | condamner aux dépens | C1 | [법정] 소송 비용 부담을 명하다 | 장면 5 |
-| 6 | la preuve est rapportée | C1 | [법정] 증명이 이루어졌다 | 장면 4 |
+| 6 | la preuve est rapportée | C1 | [법정] 증명이 이루어졌다 | 장면 4·5 |
 | 7 | toutefois | B2 | [법정] 그러나, 다만 | 장면 3·4 |
 | 8 | Je tiens à rester mesurée | C1 | [인터뷰] 절제된 태도를 유지하고 싶습니다 | 장면 7 |
-| 9 | Je prends la remarque au sérieux | B2 | [사과] 그 지적을 진지하게 받아들입니다 | 장면 7 |
+| 9 | Je prends la remarque au sérieux | B2 | [인터뷰] 그 지적을 진지하게 받아들입니다 | 장면 7 |
 | 10 | Je ne généraliserais pas à partir d'un cas | C1 | [인터뷰] 한 사례로 일반화하지는 않겠습니다 | 장면 7 |
-| 11 | Sans rancune | B2 | [사과] 감정 없습니다 | 장면 8 |
+| 11 | Sans rancune | B2 | [화해] 감정 없습니다 | 장면 8 |
 | 12 | avec le recul | B2 | [인터뷰] 돌이켜 보면 | 장면 7 |
-| 13 | faire appel | B2 | [법정] 항소하다 | 장면 7·8 |
-| 14 | être au courant | B1 | [약속] 알고 있다 | 장면 10 |
+| 13 | faire appel | B2 | [법정] 항소하다 | 장면 7 |
+| 14 | être au courant | B1 | [확인] 알고 있다 | 장면 10 |
 | 15 | Une table pour combien de personnes ? | A2 | [예약] 몇 분이세요? | 장면 1 |
-| 16 | C'est la maison qui offre | B1 | [주문] 가게에서 서비스로 드립니다 | 장면 1·9 |
+| 16 | C'est la maison qui offre | B1 | [주문] 가게에서 서비스로 드립니다 | 장면 1 |
 | 17 | Qu'est-ce que je vous apporte ? | A2 | [주문] 뭘 갖다 드릴까요? | 장면 9 |
 
 ---
 
 ## 3. 한글 번역
 
-### 장면 1. Le café d'avant — 법원 앞 카페, 아침
+### 장면 1. Le café d'avant — 법원 앞 카페, 점심 무렵
 
 **Le serveur** : 안녕하세요, 어서 오세요. 몇 분이세요?
 
@@ -336,7 +336,7 @@
 
 **Le serveur** : 창가 쪽에 앉으세요. 메뉴판 가져다 드릴까요?
 
-**Élise** : 괜찮아요, 감사합니다. 롱블랙 하나랑 크루아상 하나요, 아마 다 못 먹겠지만요.
+**Élise** : 괜찮아요, 감사합니다. 길게 내린 커피(알롱제) 하나랑 크루아상 하나요, 아마 다 못 먹겠지만요.
 
 **Nadia** : 저는 녹차랑 물 한 잔이요. 한숨도 못 잤어요.
 
@@ -344,7 +344,7 @@
 
 **Le serveur** : 알겠습니다. 판결 기다리시는 거죠? 기자증 알아보겠네요.
 
-**Élise** : 그렇게 티가 나요? 네, 10시에요. 우리가 피고 쪽이에요.
+**Élise** : 그렇게 티가 나요? 네, 2시에요. 우리가 피고 쪽이에요.
 
 **Le serveur** : 그럼 크루아상은 가게에서 낼게요. 좋은 결과 있기를 바랍니다.
 
@@ -356,7 +356,7 @@
 
 **Nadia** : 그리고 변론을 듣는 법도 배웠으니, 그것만으로도 이득이야.
 
-### 장면 2. La salle des pas perdus — 법원 홀, 아침
+### 장면 2. La salle des pas perdus — 법원 홀, 오후 1시 45분
 
 **Cazals** : 아, 다들 오셨군요. 법정 두 번째 줄에 다섯 자리를 잡아 두었습니다.
 
@@ -380,13 +380,13 @@
 
 **Élise** : 세상에, 다리가. 가스파르, 제가 쓰러지면 팔 좀 잡아 주시겠어요?
 
-**Gaspard** : 팔은 잡아 드리죠, 하지만 넘어지진 않을 겁니다. 바렌 집안은 법정 앞에서 안 넘어지니까요.
+**Gaspard** : 팔은 잡아 주지, 하지만 넘어지진 않을 거야. 바렌 집안은 법정 앞에서 안 넘어지니까.
 
 **Cazals** : 갑시다. 기억하세요, 판결이 무엇이든 낭독이 끝날 때까지 무표정을 유지합니다.
 
 **Élise** : 무표정, 알았어요. 야니스처럼 생선 표정을 지을게요.
 
-### 장면 3. La lecture du jugement, 1 — 법정, 10시
+### 장면 3. La lecture du jugement, 1 — 법정, 14시
 
 **La présidente** : 프랑스 국민의 이름으로 재판부는 합의 심리를 거쳐 다음과 같이 판결합니다.
 
@@ -402,7 +402,7 @@
 
 **La présidente** : 명예훼손적 성격에 대하여, 재판부는 "경영진이 알고 있던 부주의"와 "묵살된 경보"라는 표현이 루비에르 씨에게 의무 위반을 지적한다고 봅니다.
 
-**Gaspard** : (낮은 목소리로) 그러니 명예훼손적 성격은 인정하는 거군요. 좋은 신호는 아니지만 계속 들어 보죠.
+**Gaspard** : (낮은 목소리로) 그러니 명예훼손적 성격은 인정하는 거네. 좋은 신호는 아니지만 계속 들어 보자.
 
 **La présidente** : 그러나 명예훼손적 적시는 작성자가 반증하지 않는 한 악의로 이루어진 것으로 추정됩니다.
 
@@ -420,13 +420,13 @@
 
 **Nadia** : (낮은 목소리로) 숨 쉬세요, 레미. 이제 첫째 기준일 뿐이고, 셋이 남았어요.
 
-### 장면 4. La lecture du jugement, 2 — 법정, 10시 15분
+### 장면 4. La lecture du jugement, 2 — 법정, 14시 15분
 
 **La présidente** : 개인적 적의의 부재에 관하여, 재판부는 해를 끼치려는 의도를 입증할 요소를 발견하지 못했습니다.
 
 **Élise** : (낮은 목소리로) 넷 중 둘. 재판장을 더는 못 보겠어요.
 
-**Gaspard** : (낮은 목소리로) 손을 보세요, 그게 낫습니다. 사실적 근거가 남았어요.
+**Gaspard** : (낮은 목소리로) 손을 봐, 그게 나아. 사실적 근거가 남았어.
 
 **La présidente** : 사실적 근거에 관하여, 재판부는 내부 보고서가 공개 측정값과 부분적으로만 일치했으나 그렇게 소개되었고 출처가 명시되었음을 확인합니다.
 
@@ -446,7 +446,7 @@
 
 **La présidente** : 다만 재판부는 "죄 있는 침묵"이 가장 엄한 표현이며 순화되었더라면 더 나았을 것이라고 짚습니다.
 
-**Gaspard** : (낮은 목소리로) 아, 한 번쯤은 찔러야 했겠죠. 당황하기 전에 이어지는 말을 들어 봐요.
+**Gaspard** : (낮은 목소리로) 아, 한 번쯤은 찔러야 했겠지. 당황하기 전에 이어지는 말을 들어 보자.
 
 **La présidente** : 이 형식상의 엄함이 전체의 진중함을 잃게 하기에는 충분하지 않습니다. 방송 중 즉흥 발언은 문제 삼은 발언에 포함되지 않습니다.
 
@@ -454,7 +454,7 @@
 
 **La présidente** : 따라서 재판부는 선의의 증명이 이루어졌다고 판단합니다.
 
-### 장면 5. Le dispositif — 법정, 10시 25분
+### 장면 5. Le dispositif — 법정, 14시 25분
 
 **Élise** : (낮은 목소리로) "증명이 이루어졌다"고 했어요. 나 꿈꾸는 거 아니지, 나디아?
 
@@ -468,9 +468,9 @@
 
 **Cazals** : (낮은 목소리로) 움직이지 마세요. 끝나기 전에는 웃지 마세요, 제 유일한 지침입니다.
 
-**La présidente** : 아울러 원고 측에 소송 비용을 부담시킵니다.
+**La présidente** : 아울러 재판부는 원고 측에 소송 비용을 부담시킵니다.
 
-**Gaspard** : (낮은 목소리로) 비용은 저쪽 몫이군요. 정의가 살아 있다고 말하고 싶지만 재판장 앞에서는 안 하겠습니다.
+**Gaspard** : (낮은 목소리로) 비용은 저쪽 몫이네. 정의가 살아 있다고 말하고 싶지만 재판장 앞에서는 안 하겠어.
 
 **La présidente** : 폐정합니다. 재판부는 알릴 자유에는 엄밀함의 요구가 따르며, 이 사건에서는 그것이 지켜졌음을 상기합니다.
 
@@ -488,11 +488,11 @@
 
 **Cazals** : 우리는 모든 청구의 기각을 얻었습니다. 하지만 재판장이 "죄 있는 침묵"이 지나치게 엄하다고 보았고, 그 지적은 기억해 둘 가치가 있습니다.
 
-**Gaspard** : 재판장 말이 맞고, 내 몫도 인정하죠. 그 표현을 통과시킨 건 나입니다. 내가 책임지겠습니다.
+**Gaspard** : 재판장 말이 맞아, 내 몫도 인정하지. 그 표현을 통과시킨 건 나야. 내가 책임질게.
 
 **Élise** : 하지만 쓴 건 저예요. 괜찮으시면 우리가 함께 지는 걸로 해요.
 
-**Gaspard** : 그러죠. 그리고 지금 뒤에서 다른 사람이 말하고 싶어 하는데.
+**Gaspard** : 그러지. 그리고 지금 뒤에서 다른 사람이 너한테 할 말이 있나 봐.
 
 **Castan** : 엘리즈, 감사해요. 저를 위해, 가족을 위해, 그리고 이 물을 마시는 모든 사람을 위해서요.
 
@@ -528,9 +528,9 @@
 
 **Élise** : 소문은 논평하지 않겠고, 어디서 나왔는지도 모릅니다. 모두 감사합니다.
 
-**Gaspard** : 잘했어요. 군더더기 하나 없고 겸손함도 한 방울 있었죠. 나도 그보다 잘하진 못했을 겁니다.
+**Gaspard** : 잘했어. 군더더기 하나 없고 겸손함도 한 방울 있었어. 나도 그보다 잘하진 못했을 거야.
 
-**Élise** : 거짓말쟁이세요, 가스파르. 당신이라면 더 잘하셨고 더 날카로웠을 거예요.
+**Élise** : 거짓말쟁이세요, 가스파르. 가스파르라면 더 잘하셨을 거고 더 날카로우셨을 거예요.
 
 ### 장면 8. La poignée de main — 법원 복도, 낮
 
@@ -554,7 +554,7 @@
 
 ### 장면 9. La tournée des cafés — 법원 앞 카페, 오후
 
-**Le serveur** : 어때요, 좋은 소식이에요? 표정이 아침과는 전혀 다르네요.
+**Le serveur** : 어때요, 좋은 소식이에요? 표정이 아까와는 전혀 다르네요.
 
 **Yanis** : 이겼어요, 거의요. 전부 기각인데 표현 하나에 대한 작은 주의가 있었어요.
 
@@ -602,7 +602,7 @@
 
 **Le directeur nantais** : 곧 뵙죠, 엘리즈. 침착함에 대해 다시 한번 축하드립니다.
 
-**Gaspard** : 그 사람이었죠, 맞죠? 그런 표정 짓지 말아요, 아무것도 묻는 게 아니니까.
+**Gaspard** : 그 사람이었지, 맞지? 그런 표정 짓지 마, 아무것도 묻는 게 아니니까.
 
 **Élise** : 알고 계셨어요? 나디아가 말했어요?
 
@@ -610,6 +610,6 @@
 
 **Élise** : 그럼 제가 아직 결정하지 않았다는 것도 아시겠네요. 누구보다 먼저 말씀드리겠다고 약속해요.
 
-**Gaspard** : 어떤 결정이든 붙잡지 않을 겁니다. 하지만 내 생각은 솔직히 말해 주죠.
+**Gaspard** : 어떤 결정이든 붙잡지 않을 거야. 하지만 내 생각은 솔직히 말해 주지.
 
 **Élise** : 그럼 말씀해 주세요, 뭔가 결정하기 전에 먼저 듣고 싶으니까요.

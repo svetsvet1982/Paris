@@ -22,11 +22,11 @@
 
 **Bernard** : Ils acceptent la clause éditoriale telle que proposée par le médiateur, sous une seule réserve, qu'ils appellent une « précision ».
 
-**Nadia** : Lis-nous la précision, mot à mot.
+**Nadia** : Lisez-nous la précision, mot à mot.
 
 **Bernard** : « La rédaction veille à ce que les contenus diffusés ne soient pas de nature à porter atteinte aux intérêts commerciaux légitimes du groupe. »
 
-**Gaspard** : « Intérêts commerciaux légitimes ». C'est précisément la porte dérobée dont nous parlions chez le médiateur.
+**Gaspard** : « Intérêts commerciaux légitimes ». C'est précisément la porte dérobée dont nous parlions pendant la médiation.
 
 **Bernard** : Je vous accorde que la formule est large. Mais elle ne contient pas le mot « interdiction ».
 
@@ -114,7 +114,7 @@
 
 **Nadia** : Elle est bien tournée. Tu as ajouté « ne saurait » : c'est du conditionnel de politesse, mais il pèse lourd.
 
-**Gaspard** : Je l'ai choisi exprès. Un impératif aurait fait bondir le directeur.
+**Gaspard** : Je l'ai choisi exprès. Une formule impérative aurait fait bondir le directeur.
 
 **Nadia** : Et s'ils refusent, la porte entrouverte devient une porte ouverte ?
 
@@ -122,7 +122,7 @@
 
 **Nadia** : Je préfère que tu me le dises plutôt que de le découvrir par un courriel d'adieu.
 
-**Gaspard** : Je ne t'aurais jamais fait cela, Nadia. Si je pars, je pars en face.
+**Gaspard** : Je ne t'aurais jamais fait cela, Nadia. Si je pars, je pars à visage découvert.
 
 ### 장면 5. La visite de l'estimateur — 엘리즈의 원룸, 저녁 여섯 시 사십오 분
 
@@ -180,7 +180,7 @@
 
 **Marc-Antoine** : Je dis que j'ai beaucoup de défauts, et que vous les avez tous supportés. C'est une forme de générosité.
 
-**Gaspard** : Merci, Marc-Antoine. C'est la première fois que vous m'avez parlé sans détour.
+**Gaspard** : Merci, Marc-Antoine. C'est la première fois que vous me parlez sans détour.
 
 **Marc-Antoine** : Ne vous y habituez pas. Mon antenne m'attend, et mon ego aussi.
 
@@ -198,7 +198,7 @@
 
 **Clémence** : Pas « merci pour tout », mais « merci de m'avoir demandé de réécrire mon premier papier, trois fois, sans me dire que c'était mauvais ».
 
-**Élise** : Je vois. Et le souvenir ?
+**Élise** : Ça, je peux le faire. Et le souvenir ?
 
 **Clémence** : Un détail visuel ou sonore. « Je me souviens de votre rire dans le couloir le jour de la grève. » On se rappelle les détails, pas les grandes phrases.
 
@@ -260,7 +260,7 @@
 
 **Nadia** : C'est la seule honnête. Quand on est indispensable, on est un poids. Quand on est remplaçable, on est libre.
 
-**Élise** : Je ne suis pas sûre de vouloir qu'il soit libre. J'ai besoin qu'il me dise « Retravaillez cette phrase ».
+**Élise** : Je ne suis pas sûre de vouloir qu'il soit libre. J'ai besoin qu'il me dise « Retravaille cette phrase ».
 
 **Josiane** : Voilà, c'est ça aussi, une rédaction : des gens qui ont besoin les uns des autres, sans l'avouer.
 
@@ -280,7 +280,7 @@
 
 **Josiane** : Je vais vous dire ce que je pense, et je vous demande de ne pas me répondre tout de suite.
 
-**Gaspard** : Je vous écoute.
+**Gaspard** : Soit. Je me tairai jusqu'au bout.
 
 **Josiane** : Si vous partez, nous apprendrons à fonctionner sans vous. Si vous restez, nous apprendrons à vous contredire davantage. Les deux sont bons pour nous.
 
@@ -330,11 +330,11 @@
 
 **Bernard** : 중재자가 제안한 편집 조항을 그대로 수락합니다, 단 하나의 유보만 붙였고 그걸 "명확화"라고 부르더군요.
 
-**Nadia** : 그 명확화를 한 마디도 빼지 말고 읽어 줘요.
+**Nadia** : 그 명확화를 한 마디도 빼지 말고 읽어 주세요.
 
 **Bernard** : "편집국은 방송 내용이 그룹의 정당한 상업적 이익을 침해하지 않도록 유의한다."
 
-**Gaspard** : "정당한 상업적 이익". 중재자 앞에서 말한 바로 그 뒷문이군요.
+**Gaspard** : "정당한 상업적 이익". 중재 때 말한 바로 그 뒷문이군요.
 
 **Bernard** : 문구가 넓다는 건 인정합니다. 하지만 "금지"라는 단어는 없어요.
 
@@ -422,7 +422,7 @@
 
 **Nadia** : 잘 다듬었네요. "~할 수 없다"를 넣었군요. 정중한 조건법이지만 무게가 있어요.
 
-**Gaspard** : 일부러 골랐소. 명령형이면 위임 이사가 펄쩍 뛰었을 거요.
+**Gaspard** : 일부러 골랐소. 명령조였다면 위임 이사가 펄쩍 뛰었을 거요.
 
 **Nadia** : 그들이 거절하면 조금 열린 문이 활짝 열리는 건가요?
 
@@ -506,7 +506,7 @@
 
 **Clémence** : "모든 것에 감사해요"가 아니라 "제 첫 기사를 세 번 고치게 하시면서도 나쁘다고 하지 않아 주셔서 고마워요" 같은 거지.
 
-**Élise** : 알겠어요. 기억은요?
+**Élise** : 그건 할 수 있겠어요. 기억은요?
 
 **Clémence** : 시각이나 청각 디테일 하나. "파업 날 복도에서 들리던 웃음소리가 기억나요." 사람들은 큰 말이 아니라 디테일을 기억하거든.
 
@@ -568,7 +568,7 @@
 
 **Nadia** : 유일하게 정직한 방식이야. 대체 불가능하면 짐이 되고, 대체 가능하면 자유로워져.
 
-**Élise** : 그분이 자유로워지길 바라는지 모르겠어요. "이 문장 다시 써 봐요"라고 말해 주는 사람이 필요해요.
+**Élise** : 그분이 자유로워지길 바라는지 모르겠어요. "이 문장 다시 써"라고 말해 주는 사람이 필요해요.
 
 **Josiane** : 바로 그거예요. 편집국이란 서로 필요하면서도 말하지 않는 사람들이기도 하죠.
 
@@ -588,7 +588,7 @@
 
 **Josiane** : 제 생각을 말씀드릴 테니 바로 답하지는 말아 주세요.
 
-**Gaspard** : 듣겠소.
+**Gaspard** : 좋소. 끝까지 입을 다물고 있겠소.
 
 **Josiane** : 떠나시면 우리는 편집장님 없이 일하는 법을 배울 거예요. 남으시면 더 많이 반박하는 법을 배우겠죠. 둘 다 우리에게 좋아요.
 

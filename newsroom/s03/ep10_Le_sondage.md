@@ -42,13 +42,13 @@
 
 **Élise** : Avec plaisir, mais je dois d'abord apprendre à l'expliquer. J'ai rendez-vous avec notre vérificatrice dans une heure.
 
-**Un client** : Alors revenez me dire ce que vous avez appris. Je suis là tous les mardis.
+**Un client** : Alors revenez me dire ce que vous avez appris. Je suis là tous les vendredis.
 
 ### 장면 2. La conférence — 회의실, 10시
 
 **Gaspard** : Le sondage est arrivé ce matin. Nadia, résumez-nous ça.
 
-**Nadia** : L'institut a interrogé mille personnes du jeudi au samedi. Mercier est à quarante et un pour cent, Delaunay à trente-huit, Marcellin à quatorze.
+**Nadia** : L'institut a interrogé mille personnes du mardi au jeudi. Mercier est à quarante et un pour cent, Delaunay à trente-huit, Marcellin à quatorze.
 
 **Marc-Antoine** : Donc Mercier est en tête. Je peux dire « Mercier en tête » à l'antenne ?
 
@@ -98,7 +98,7 @@
 
 **Élise** : Je dois aussi préciser la méthode ? Combien de personnes, quand, comment ?
 
-**Nadia** : Toujours. « Selon un sondage réalisé du jeudi au samedi, auprès de mille personnes, par téléphone et en ligne. »
+**Nadia** : Toujours. « Selon un sondage réalisé du mardi au jeudi, auprès de mille personnes, par téléphone et en ligne. »
 
 **Élise** : Et les indécis ? Ils sont combien ?
 
@@ -112,7 +112,7 @@
 
 **Élise** : Bonjour, madame. Élise Varenne, de Radio Lanterne. Je vous appelle au sujet de votre dernière enquête.
 
-**La directrice** : Bonjour. Oui, je vous écoute. Vous avez des questions sur la méthodologie ?
+**La directrice** : Bonjour. Oui, j'ai vu votre message. Vous avez des questions sur la méthodologie ?
 
 **Élise** : Oui. Comment l'échantillon a-t-il été constitué ? Aléatoirement ou par quotas ?
 
@@ -152,7 +152,7 @@
 
 **Yanis** : Tenez, dix euros. Dites, madame, vous avez entendu parler du sondage sur les élections ?
 
-**La marchande** : Oh, je ne regarde pas ça. Ici, tous mes clients me disent qu'ils vont voter pour la même personne, et puis ça change.
+**La marchande** : Oh, je ne regarde pas ça. Ici, mes clients me disent un jour qu'ils voteront pour l'un, et le lendemain pour l'autre.
 
 **Yanis** : Justement, c'est pour ça que les sondages ont une marge d'erreur. Les gens changent d'avis.
 
@@ -194,7 +194,7 @@
 
 **Marc-Antoine** : Place à Élise Varenne, qui va nous expliquer le sondage publié ce matin. Élise, par où commencer ?
 
-**Élise** : Par la méthode. Selon un sondage réalisé du jeudi au samedi auprès de mille personnes, environ quatre sur dix choisiraient Odile Mercier.
+**Élise** : Par la méthode. Selon un sondage réalisé du mardi au jeudi auprès de mille personnes, environ quatre sur dix choisiraient Odile Mercier.
 
 **Marc-Antoine** : Et Karim Delaunay ? Un peu moins, non ?
 
@@ -224,7 +224,7 @@
 
 ### 장면 8. Les deux camps — 조정실과 스튜디오, 20시 30분
 
-**Marc-Antoine** : Nous retrouvons les porte-parole des deux campagnes. Monsieur Roux, pour le camp Mercier, votre réaction ?
+**Marc-Antoine** : Nous retrouvons les porte-parole des deux campagnes. Monsieur Garnier, pour le camp Mercier, votre réaction ?
 
 **Le porte-parole de Mercier** : Nous sommes très satisfaits : ce sondage confirme que madame Mercier est en tête.
 
@@ -258,7 +258,7 @@
 
 **Nadia** : Tu as ajouté la météo et le parapluie toute seule, c'était bien trouvé.
 
-**Clémence** : Une image juste vaut dix pourcentages. Mais gardez toujours le chiffre derrière, pour qui veut vérifier.
+**Clémence** : Une image juste vaut dix pourcentages. Mais garde toujours le chiffre derrière, pour qui veut vérifier.
 
 **Yanis** : Côté réseaux, la phrase « une photo du moment » est partagée plusieurs milliers de fois.
 
@@ -357,13 +357,13 @@
 
 **Élise** : 기꺼이요, 하지만 먼저 설명하는 법부터 배워야 해요. 한 시간 뒤 팩트체크 담당과 약속이 있거든요.
 
-**Un client** : 그럼 배운 걸 와서 말해 줘요. 저는 화요일마다 여기 있어요.
+**Un client** : 그럼 배운 걸 와서 말해 줘요. 저는 금요일마다 여기 있어요.
 
 ### 장면 2. La conférence — 회의실, 10시
 
 **Gaspard** : 여론조사가 오늘 아침 도착했습니다. 나디아, 요약해 주세요.
 
-**Nadia** : 연구소가 목요일부터 토요일까지 천 명에게 물었어요. 메르시에 41퍼센트, 들로네 38퍼센트, 마르슬랭 14퍼센트입니다.
+**Nadia** : 연구소가 화요일부터 목요일까지 천 명에게 물었어요. 메르시에 41퍼센트, 들로네 38퍼센트, 마르슬랭 14퍼센트입니다.
 
 **Marc-Antoine** : 그럼 메르시에가 앞섭니다. 방송에서 "메르시에 선두"라고 해도 되죠?
 
@@ -393,7 +393,7 @@
 
 ### 장면 3. La pièce de monnaie — 스튜디오 B, 11시
 
-**Nadia** : 상상해 봐. 동전을 백 번 던져. 정확히 오십 번 앞면이 나오진 않아요.
+**Nadia** : 상상해 봐요. 동전을 백 번 던져. 정확히 오십 번 앞면이 나오진 않아요.
 
 **Élise** : 아마 사십칠 번이나 오십사 번이겠죠. 동전이 조작된 게 아니라 우연 때문이에요.
 
@@ -413,7 +413,7 @@
 
 **Élise** : 방법도 밝혀야 하나요? 몇 명에게, 언제, 어떻게요?
 
-**Nadia** : 항상요. "목요일부터 토요일까지 전화와 온라인으로 천 명을 대상으로 한 여론조사에 따르면."
+**Nadia** : 항상요. "화요일부터 목요일까지 전화와 온라인으로 천 명을 대상으로 한 여론조사에 따르면."
 
 **Élise** : 부동층은요? 몇 명이죠?
 
@@ -427,7 +427,7 @@
 
 **Élise** : 안녕하세요. 라디오 랑테른의 엘리즈 바렌입니다. 최근 조사에 관해 전화드렸습니다.
 
-**La directrice** : 안녕하세요. 네, 말씀하세요. 방법론에 대한 질문인가요?
+**La directrice** : 안녕하세요. 네, 메시지 봤어요. 방법론에 대한 질문인가요?
 
 **Élise** : 네. 표본은 어떻게 구성했나요? 무작위인가요, 할당 방식인가요?
 
@@ -447,7 +447,7 @@
 
 **Élise** : 감사합니다, 정말 친절하시네요.
 
-**La directrice** : 천만에요. 그리고 이런 질문을 해 줘서 고맙습니다, 모든 매체가 하진 않거든요.
+**La directrice** : 천만에요. 그리고 이런 질문을 하시다니 훌륭합니다, 모든 매체가 하진 않거든요.
 
 **Élise** : 최소한이죠, 부인. 이해하지 못한 걸 설명할 순 없으니까요.
 
@@ -467,7 +467,7 @@
 
 **Yanis** : 여기 십 유로요. 그런데 아주머니, 선거 여론조사에 대해 들어 보셨어요?
 
-**La marchande** : 아, 저는 안 봐요. 여기서는 손님들이 다 같은 사람을 찍겠다고 해 놓고 바뀌거든요.
+**La marchande** : 아, 저는 안 봐요. 여기서는 손님들이 하루는 이 사람을 찍겠다 하고 다음 날은 저 사람을 찍겠다고 하거든요.
 
 **Yanis** : 그래서 여론조사에 오차 범위가 있는 거예요. 사람들이 생각을 바꾸니까요.
 
@@ -509,7 +509,7 @@
 
 **Marc-Antoine** : 오늘 아침 발표된 여론조사를 설명해 줄 엘리즈 바렌에게 넘깁니다. 엘리즈, 어디서부터 시작할까요?
 
-**Élise** : 방법부터요. 목요일부터 토요일까지 천 명을 대상으로 한 조사에 따르면 열 명 중 약 네 명이 오딜 메르시에를 택하겠다고 합니다.
+**Élise** : 방법부터요. 화요일부터 목요일까지 천 명을 대상으로 한 조사에 따르면 열 명 중 약 네 명이 오딜 메르시에를 택하겠다고 합니다.
 
 **Marc-Antoine** : 카림 들로네는요? 조금 낮죠?
 
@@ -539,7 +539,7 @@
 
 ### 장면 8. Les deux camps — 조정실과 스튜디오, 20시 30분
 
-**Marc-Antoine** : 두 캠프 대변인을 다시 만납니다. 루 씨, 메르시에 캠프의 반응은요?
+**Marc-Antoine** : 두 캠프 대변인을 다시 만납니다. 가르니에 씨, 메르시에 캠프의 반응은요?
 
 **Le porte-parole de Mercier** : 매우 만족합니다. 이 조사는 메르시에 시장이 선두임을 확인해 줍니다.
 
@@ -573,7 +573,7 @@
 
 **Nadia** : 일기예보와 우산은 혼자 덧붙였잖아요, 잘 생각해 냈어요.
 
-**Clémence** : 정확한 이미지는 열 개의 퍼센트보다 낫죠. 하지만 확인하려는 사람을 위해 늘 수치를 뒤에 두세요.
+**Clémence** : 정확한 이미지는 열 개의 퍼센트보다 낫죠. 하지만 확인하려는 사람을 위해 늘 수치를 뒤에 둬.
 
 **Yanis** : SNS에서는 "그 순간의 사진"이라는 문장이 수천 번 공유됐어요.
 

@@ -8,7 +8,7 @@
 | 난이도 | B2 (불확실성·유보 표현, 속보 어휘) |
 | 분량 | 대사 131턴 · 장면 10개 · 핵심 표현 19개 |
 
-> 시장 선거 개표 밤. 편집부는 "아직 모른다"를 정직하게 말하는 방법을 정하고, 득표 차가 0.8포인트로 좁혀지는 동안 추정과 확정을 구분해 생방송을 진행한다. 마르슬랭이 결과에 의문을 제기하자 마르크앙투안은 증거를 묻고, 들로네는 재집계를 거쳐 결과를 받아들인다. 새벽, 야니스에게 장관 카레르의 목소리라는 의심스러운 음성 파일이 도착하며 다음 시즌의 사건이 시작된다.
+> 시장 선거 개표 밤. 편집부는 "아직 모른다"를 정직하게 말하는 방법을 정하고, 득표 차가 0.8포인트로 좁혀지는 동안 추정과 확정을 구분해 생방송을 진행한다. 마르슬랭이 결과에 의문을 제기하자 마르크앙투안은 증거를 묻고, 들로네는 개표 조서를 확인한 뒤 패배를 인정하겠다고 밝힌다. 새벽, 야니스에게 장관 카레르의 목소리라는 의심스러운 음성 파일이 도착하며 다음 시즌의 사건이 시작된다.
 
 ---
 
@@ -40,15 +40,15 @@
 
 **Josiane** : Je cale l'horloge sur celle de la mairie. Nous ouvrons le micro à vingt heures pile.
 
-**Tom** : Et côté technique, j'ai trois sources de secours, au cas où une ligne tombe.
+**Tom** : Et côté technique, j'ai trois lignes de secours, au cas où une ligne tombe.
 
 ### 장면 2. Dire l'incertain — 스튜디오 B, 17시 45분
 
-**Clémence** : Élise, vous vous souvenez de la première semaine ? Vous disiez « je pense que » sans arrêt.
+**Clémence** : Élise, tu te souviens de ta première semaine ? Tu disais « je pense que » sans arrêt.
 
 **Élise** : Oui, et vous m'avez dit : « Le doute est un instrument, pas un défaut. » Je l'ai noté.
 
-**Clémence** : Ce soir, vous allez le pratiquer. Quelle phrase utilisez-vous quand vous avez un chiffre partiel ?
+**Clémence** : Ce soir, tu vas le pratiquer. Quelle phrase utilises-tu quand tu as un chiffre partiel ?
 
 **Élise** : « Selon les premières estimations, avec trente pour cent des bulletins dépouillés, madame Mercier serait légèrement devant. »
 
@@ -60,15 +60,15 @@
 
 **Élise** : Une raison, c'est ce qui rend l'incertitude crédible.
 
-**Clémence** : Exactement. Dernier outil : « sous réserve de confirmation ». Dites-le dès que vous annoncez quelque chose de non définitif.
+**Clémence** : Exactement. Dernier outil : « sous réserve de confirmation ». Dis-le dès que tu annonces quelque chose de non définitif.
 
 **Élise** : « Sous réserve de confirmation par la commission, l'écart serait de huit cents voix. »
 
-**Clémence** : Parfait. Et si vous avez vraiment peur de vous tromper, vous ralentissez. Le débit est le meilleur signe de sérieux.
+**Clémence** : Parfait. Et si tu as vraiment peur de te tromper, tu ralentis. Le débit est le meilleur signe de sérieux.
 
 **Élise** : Je ralentis, je cite la source, je dis ce qui manque. Trois gestes.
 
-**Clémence** : Et le quatrième : vous souriez à la fin, même à la radio. Ça s'entend.
+**Clémence** : Et le quatrième : tu souris à la fin, même à la radio. Ça s'entend.
 
 ### 장면 3. La commande de pizzas — 전화 통화, 18시 30분
 
@@ -146,7 +146,7 @@
 
 **Yanis** : Non, ils comptent sur leurs propres assesseurs dans les bureaux, ce qui n'est pas un résultat officiel.
 
-**Marc-Antoine** : Merci de le préciser, Yanis. Nous n'annoncerons rien de non confirmé. À toute à l'heure.
+**Marc-Antoine** : Merci de le préciser, Yanis. Nous n'annoncerons rien de non confirmé. À tout à l'heure.
 
 **Josiane** : (dans l'oreillette) Marc-Antoine, la commission annonce quarante pour cent dépouillés dans trois minutes. Préparez-vous.
 
@@ -270,7 +270,7 @@
 
 **Élise** : Moi, je rentre. Mais je ne vais pas beaucoup dormir.
 
-**Gaspard** : Personne ne dormira beaucoup cette saison, mademoiselle Varenne. Allez, un taxi, ce soir, sur le compte de la radio.
+**Gaspard** : Personne ne dormira beaucoup cette saison, Élise. Allez, prends un taxi ce soir, aux frais de la radio.
 
 ### 장면 10. Dans le taxi — 심야 택시, 1시 40분
 
@@ -282,7 +282,7 @@
 
 **Élise** : Comme vous voulez, tant que c'est rapide. Je suis épuisée.
 
-**Le chauffeur** : Vous travaillez tard. C'était la soirée électorale ? J'ai écouté votre radio, tout le long.
+**Le chauffeur** : Vous travaillez tard. C'était la soirée électorale ? J'ai écouté votre radio pendant toute la soirée.
 
 **Élise** : Vraiment ? Qu'en avez-vous pensé ? Dites-moi honnêtement.
 
@@ -354,7 +354,7 @@
 
 **Josiane** : 시청 시계에 맞춰 둘게요. 이십 시 정각에 마이크를 엽니다.
 
-**Tom** : 기술 쪽은 회선이 끊길 경우를 대비해 비상 신호원이 세 개 있어요.
+**Tom** : 기술 쪽은 회선이 끊길 경우를 대비해 비상 회선이 세 개 있어요.
 
 ### 장면 2. Dire l'incertain — 스튜디오 B, 17시 45분
 
@@ -584,7 +584,7 @@
 
 **Élise** : 저는 갈게요. 하지만 잠은 별로 못 잘 것 같아요.
 
-**Gaspard** : 이번 시즌에 푹 자는 사람은 없을 겁니다, 바렌 씨. 자, 오늘 밤은 방송국 비용으로 택시를 타세요.
+**Gaspard** : 이번 시즌에 푹 자는 사람은 없을 거야, 엘리즈. 자, 오늘 밤은 방송국 비용으로 택시 타.
 
 ### 장면 10. Dans le taxi — 심야 택시, 1시 40분
 
@@ -596,7 +596,7 @@
 
 **Élise** : 편하신 대로요, 빠르기만 하다면요. 너무 지쳤어요.
 
-**Le chauffeur** : 늦게까지 일하시네요. 개표 방송이었나요? 계속 그 라디오를 들었어요.
+**Le chauffeur** : 늦게까지 일하시네요. 개표 방송이었나요? 저녁 내내 그 라디오를 들었어요.
 
 **Élise** : 정말요? 어땠어요? 솔직하게 말해 주세요.
 

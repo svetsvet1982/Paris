@@ -79,12 +79,12 @@
 | **I** | | | |
 | Il est garanti combien de temps ? | B1 | [주문] 보증 기간이 얼마나 되나요? | 4 |
 | Il me faut votre carte vitale. | B1 | [접수] 건강보험 카드가 필요합니다 | 8 |
-| Il peut s'agir d'un piège. | B2 | [검증] 함정일 수 있다 | 8 |
+| Il peut s'agir d'un autre piège. | B2 | [검증] 또 다른 함정일 수 있다 | 8 |
 | des indices, pas encore de preuve | C1 | [정정] 정황은 있으나 아직 증거는 아님 | 2 |
 | L'intention n'efface pas l'effet. | C1 | [사과] 의도가 효과를 지워 주지 않는다 | 8 |
 | **J** | | | |
 | J'ai peut-être mal compris, pouvez-vous préciser ? | B2 | [인터뷰] 제가 잘못 이해했을지 모르니 구체적으로 말씀해 주시겠어요? | 2 |
-| Je cherche un studio à louer. | B1 | [문의] 임대할 원룸을 찾고 있어요 | 9 |
+| Je cherche un studio, ou un petit deux-pièces. | B1 | [문의] 임대할 원룸을 찾고 있어요 | 9 |
 | Je comprends que cela vous mette en colère. | B2 | [민원] 화가 나시는 게 이해됩니다 | 8 |
 | Je comprends votre inquiétude. | B2 | [협상] 걱정하시는 건 이해합니다 | 5 |
 | Je crois qu'il y a une erreur sur l'addition. | B1 | [항의] 계산서에 오류가 있는 것 같아요 | 2 |
@@ -100,7 +100,7 @@
 | Je ne te le fais pas dire. | B2 | [약속] 내 말이 그 말이야 | 4 |
 | Je note que vous ne souhaitez pas répondre. | B2 | [인터뷰] 답하지 않으시겠다고 적겠습니다 | 7 |
 | Je peux avoir un siège côté couloir ? | B1 | [체크인] 복도 쪽 좌석 가능한가요? | 11 |
-| Je peux visiter quand ? | B1 | [약속] 언제 방문할 수 있나요? | 9 |
+| Je peux visiter le studio quand ? | B1 | [약속] 언제 방문할 수 있나요? | 9 |
 | Je peux vivre avec ça. | B2 | [합의] 그 정도면 받아들일 수 있습니다 | 12 |
 | Je préfère le prendre ce soir en rentrant. | B1 | [약속] 오늘 저녁 퇴근하면서 가져갈게요 | 5 |
 | Je prendrais… sans… | A2 | [주문] ~로 할게요, ~는 빼고 | 1 |
@@ -122,13 +122,13 @@
 | se mêler de | B2 | [끼어들기] 참견하다, 끼어들다 | 1 |
 | La même faute de frappe | B2 | [인터뷰] 똑같은 오타 | 4 |
 | mieux vaut rougir cinq minutes que se tromper | C1 | [반박] 잠깐 얼굴 붉히는 게 틀리는 것보다 낫다 | 3 |
-| une migraine qui ne me lâche pas | B2 | [예약] 가시지 않는 편두통(약국 상담) | 2 |
-| Mon application n'accepte plus mon code. | B1 | [문의] 앱이 비밀번호를 받아 주지 않아요 | 10 |
+| une migraine qui ne me lâche pas | B2 | [상담] 가시지 않는 편두통(약국 상담) | 2 |
+| Mon application mobile n'accepte plus mon code. | B1 | [문의] 앱이 비밀번호를 받아 주지 않아요 | 10 |
 | **N** | | | |
 | n'a pas souhaité répondre | B2 | [보도] 답하지 않기로 했다 (중립적 표현) | 7 |
 | ne pas conclure / sans conclure | B2 | [검증] 결론 내리지 않고 | 9 |
 | ne pas lui faire dire plus | C1 | [정정] 그 이상을 말하게 만들지 않다 | 3 |
-| ne pas négliger | B2 | [제안] 소홀히 하지 않다 | 2 |
+| ne pas négliger | B2 | [상담] 소홀히 하지 않다 | 2 |
 | ne pas spéculer | B2 | [검증] 추측하지 않다 | 10 |
 | ni confirmer ni infirmer | C1 | [정정] 확인도 부인도 하지 않다 | 1 |
 | notre prudence n'est pas de la lenteur | C1 | [반박] 우리의 신중함은 느림이 아니다 | 5 |
@@ -147,7 +147,7 @@
 | partage du fardeau | C1 | [대외] 부담(분담금) 분담 | 12 |
 | Le petit déjeuner est servi de… à… | A2 | [예약] 조식은 ~시부터 ~시까지입니다 | 6 |
 | une plaisanterie déplacée | B2 | [사과] 부적절한 농담 | 8 |
-| Pour les auditeurs, pouvez-vous expliquer… avec des mots simples ? | B2 | [인터뷰] 쉬운 말로 설명해 주시겠어요? | 10 |
+| Pour les auditeurs, pouvez-vous expliquer… avec une image simple ? | B2 | [인터뷰] 쉬운 비유로 설명해 주시겠어요? | 10 |
 | Pourrais-je laisser ma valise ici ? | B1 | [예약] 짐을 여기 맡겨도 될까요? | 6 |
 | pourrait traduire / indiquer | C1 | [정정] ~을 시사할 수 있다 | 4 |
 | Pourriez-vous me donner un justificatif ? | B1 | [주문] 영수증을 주시겠어요? | 3 |
@@ -177,7 +177,7 @@
 | rectifier / une rectification | B2 | [정정] 정정하다 / 정정 | 11 |
 | Une rédaction se juge à sa manière de se tromper. | C1 | [논증] 편집국은 틀렸을 때의 태도로 평가받는다 | 11 |
 | relever le plafond de ma carte | B2 | [문의] 카드 한도를 올리다 | 10 |
-| remonter la chaîne de partage | C1 | [인터뷰] 공유 사슬을 거슬러 올라가다 | 4 |
+| remonter de maillon en maillon | C1 | [인터뷰] 고리에서 고리로 거슬러 올라가다 | 4 |
 | avoir rendez-vous / Vous avez rendez-vous ? | A2 | [예약] 예약이 있다 / 예약하셨나요? | 8 |
 | rendre des comptes | C1 | [정정] 결과를 보고하다, 책임을 지다 | 5 |
 | rendre des comptes / demander des comptes | C1 | [민원] 해명하다 / 해명을 요구하다 | 8 |
@@ -200,7 +200,7 @@
 | Sur quoi vous fondez-vous pour affirmer cela ? | C1 | [인터뷰] 무엇을 근거로 단언하십니까? | 2 |
 | **T** | | | |
 | Une table près de la fenêtre, si c'est possible. | A2 | [예약] 가능하면 창가 자리로요 | 3 |
-| Une table près d'une prise, si c'est possible | A2 | [예약] 가능하면 콘센트 옆 자리로 | 7 |
+| Une table près d'une prise électrique, si c'est possible | A2 | [예약] 가능하면 콘센트 옆 자리로 | 7 |
 | tant que son authenticité n'est pas établie | C1 | [정정] 진위가 확인될 때까지 | 1 |
 | tenir bon | B2 | [반박] 굳건히 버티다 | 5 |
 | Tout à l'heure, vous disiez… Maintenant, vous dites… | B2 | [반박] 아까는 ~라고 하셨는데 지금은 ~라고 하시네요 | 9 |

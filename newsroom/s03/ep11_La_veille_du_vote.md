@@ -16,7 +16,7 @@
 
 ### 장면 1. À la pharmacie — 약국, 오전 8시 30분
 
-**Le pharmacien** : Bonjour, monsieur. Je vous écoute.
+**Le pharmacien** : Bonjour, monsieur. Qu'est-ce qui vous amène ?
 
 **Marc-Antoine** : Bonjour. J'ai la gorge qui gratte depuis hier soir, et ce soir je dois parler deux heures à l'antenne.
 
@@ -118,7 +118,7 @@
 
 **Gaspard** : Je ne peux pas contrôler ses comptes, mais je contrôle mon antenne. Et mon antenne sera la même pour vous deux.
 
-**Le directeur de campagne** : Je vois. Alors pouvez-vous au moins signaler que son message enfreint la règle ?
+**Le directeur de campagne** : Dans ce cas, pouvez-vous au moins signaler que son message enfreint la règle ?
 
 **Gaspard** : Nous rappellerons la règle à tous, sans désigner personne. Si c'est nécessaire, c'est la commission compétente qui tranchera.
 
@@ -146,7 +146,7 @@
 
 **Nadia** : Voilà la réponse de la mairie : le bureau reste ouvert aux horaires habituels. Seule l'entrée change, côté rue Voltaire.
 
-**Gaspard** : Donc c'est faux sur l'horaire, vrai sur l'entrée. Nous publions la correction, sans aucune allusion à qui a lancé le message.
+**Gaspard** : Donc c'est faux sur l'horaire, vrai sur l'entrée. Nous publions la correction, sans désigner personne comme auteur du message.
 
 **Yanis** : Je rédige : « Information pratique : le bureau de vote reste ouvert aux heures habituelles. Seule l'entrée change. »
 
@@ -212,7 +212,7 @@
 
 **Élise** : Moi, ce silence me met mal à l'aise. J'ai l'impression d'avoir oublié quelque chose.
 
-**Clémence** : C'est normal. Ce qui vous manque, c'est l'action. Mais ne vous trompez pas : le silence est aussi un acte.
+**Clémence** : C'est normal. Ce qui te manque, c'est l'action. Mais ne te trompe pas : le silence est aussi un acte.
 
 **Élise** : Un acte ? Je n'y avais pas pensé comme ça.
 
@@ -334,7 +334,7 @@
 
 ### 장면 1. À la pharmacie — 약국, 오전 8시 30분
 
-**Le pharmacien** : 안녕하세요, 선생님. 말씀하세요.
+**Le pharmacien** : 안녕하세요, 선생님. 어떻게 오셨어요?
 
 **Marc-Antoine** : 안녕하세요. 어젯밤부터 목이 간질거리는데 오늘 저녁 방송에서 두 시간 말해야 해요.
 
@@ -408,7 +408,7 @@
 
 **Élise** : 이해했어요. "누가 그 규칙을 정했나요?"라고 물으면요?
 
-**Nadia** : "후보 간 평등을 지키기 위해 존재하며 우리는 자발적으로 따릅니다"라고 답하세요.
+**Nadia** : "후보 간 평등을 지키기 위해 존재하며 우리는 자발적으로 따릅니다"라고 답해요.
 
 **Élise** : 그리고 누가 "SNS는 아무것도 안 지키는데 왜 당신들만?"이라고 하면요?
 
@@ -416,7 +416,7 @@
 
 **Élise** : 이 답이 마음에 들어요. 다른 이를 판단하지 않고 우리 입장을 설명하니까요.
 
-**Nadia** : 그게 핵심이에요. 남을 겨냥하지 않고 자신을 위해 말하는 것. 이제 제 목소리가 아니라 당신 목소리로 말해 봐요.
+**Nadia** : 그게 핵심이에요. 남을 겨냥하지 않고 자신을 위해 말하는 것. 이제 제 목소리 말고 엘리즈의 목소리로 말해 봐요.
 
 **Élise** : "자정부터 선거 운동은 끝났습니다. 성찰의 날이며 우리는 자발적으로 이를 지킵니다."
 
@@ -436,7 +436,7 @@
 
 **Gaspard** : 그의 계정은 제가 통제할 수 없지만 제 방송은 통제합니다. 그리고 제 방송은 두 분께 똑같을 겁니다.
 
-**Le directeur de campagne** : 알겠습니다. 그럼 적어도 그의 메시지가 규칙을 어긴다고 알려 줄 수 있나요?
+**Le directeur de campagne** : 그렇다면 적어도 그의 메시지가 규칙을 어긴다고 알려 줄 수 있나요?
 
 **Gaspard** : 누구도 지목하지 않고 모두에게 규칙을 상기시키겠습니다. 필요하면 관할 위원회가 판단할 겁니다.
 
@@ -464,7 +464,7 @@
 
 **Nadia** : 시청 답변이에요. 투표소는 평소 시간대에 연다고 합니다. 입구만 볼테르 거리 쪽으로 바뀌어요.
 
-**Gaspard** : 그럼 시간은 거짓이고 입구는 사실이군요. 메시지를 누가 퍼뜨렸는지 언급 없이 정정문을 냅니다.
+**Gaspard** : 그럼 시간은 거짓이고 입구는 사실이군요. 누구도 메시지의 유포자로 지목하지 않고 정정문을 냅니다.
 
 **Yanis** : 쓸게요. "실용 정보: 투표소는 평소 시간에 엽니다. 입구만 바뀝니다."
 

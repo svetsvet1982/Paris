@@ -195,7 +195,7 @@
 | sans désigner personne | C1 | [정정] 누구도 지목하지 않고 | 11 |
 | sans en rajouter | C1 | [완곡] 더 보태지 않고, 과장 없이 | 6 |
 | sans engagement / un mois de préavis | B1 | [헬스장] 약정 없는 / 해지 예고 기간 | 6 |
-| Santé ! / À la vôtre ! | A2 | [건배] 건배 | 7 |
+| Santé ! | A2 | [건배] 건배 | 7 |
 | séance d'essai | B1 | [헬스장] 체험 수업 | 6 |
 | Selon les premières estimations | B2 | [불확실] 첫 추정에 따르면 | 12 |
 | Selon un sondage réalisé… auprès de… | B2 | [출처] ~를 대상으로 한 여론조사에 따르면 | 10 |

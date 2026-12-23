@@ -14,35 +14,7 @@
 
 ## 1. 원어 대사
 
-### 장면 1. Le guichet de la gare — 파리 북역 매표소, 아침
-
-**L'employée** : Bonjour, je vous écoute. Vous partez pour où ?
-
-**Élise** : Bonjour. Un aller-retour Paris-Bruxelles, pour demain matin, avec retour dans deux jours.
-
-**L'employée** : En première ou en seconde classe ?
-
-**Élise** : Seconde, ça suffira. Est-ce qu'il y a encore des places côté fenêtre ?
-
-**L'employée** : Il m'en reste une dans le train de sept heures trente. Je vous la réserve ?
-
-**Élise** : Oui, s'il vous plaît. Je peux modifier mon billet si mon rendez-vous change ?
-
-**L'employée** : Avec le tarif flexible, oui, jusqu'à la veille. C'est vingt euros de plus.
-
-**Élise** : Non, merci, je prendrai le tarif normal. Mon employeur est à cheval sur les notes de frais.
-
-**L'employée** : Alors cela fait quatre-vingt-sept euros. Vous réglez par carte ?
-
-**Élise** : Oui. Voilà. Il faut que je m'enregistre avant, ou je peux monter directement ?
-
-**L'employée** : Vous montez directement, mais composter n'est plus nécessaire. Voici votre billet, quai douze.
-
-**Élise** : Merci beaucoup. Bonne journée !
-
-**L'employée** : Bon voyage, et bon courage pour votre reportage.
-
-### 장면 2. Le briefing de Mathilde — 국제부 사무실, 오전
+### 장면 1. Le briefing de Mathilde — 국제부 사무실, 오전
 
 **Mathilde** : Entre, Élise. Je te vois pressée, donc je serai brève : tu pars demain pour Bruxelles avec Julien.
 
@@ -70,7 +42,35 @@
 
 **Mathilde** : Les mêmes principes valent pour la presse, tu vois. Tiens, voici ton accréditation provisoire.
 
-**Élise** : Merci, Mathilde. J'espère ne pas vous décevoir, ni vous, ni Julien.
+**Élise** : Merci, Mathilde. J'espère ne pas te décevoir, ni toi, ni Julien.
+
+### 장면 2. Le guichet de la gare — 파리 북역 매표소, 오후
+
+**L'employée** : Bonjour. Vous partez pour où ?
+
+**Élise** : Bonjour. Un aller-retour Paris-Bruxelles, pour demain matin, avec retour dans deux jours.
+
+**L'employée** : En première ou en seconde classe ?
+
+**Élise** : Seconde, ça suffira. Est-ce qu'il y a encore des places côté fenêtre ?
+
+**L'employée** : Il m'en reste une dans le train de sept heures trente. Je vous la réserve ?
+
+**Élise** : Oui, s'il vous plaît. Je peux modifier mon billet si mon rendez-vous change ?
+
+**L'employée** : Avec le tarif flexible, oui, jusqu'à la veille. C'est vingt euros de plus.
+
+**Élise** : Non, merci, je prendrai le tarif normal. Mon employeur est à cheval sur les notes de frais.
+
+**L'employée** : Alors cela fait quatre-vingt-sept euros. Vous réglez par carte ?
+
+**Élise** : Oui. Voilà. Il faut que je m'enregistre avant, ou je peux monter directement ?
+
+**L'employée** : Vous montez directement, mais composter n'est plus nécessaire. Voici votre billet, quai douze.
+
+**Élise** : Merci beaucoup. Bonne journée !
+
+**L'employée** : Bon voyage, et bon courage pour votre reportage.
 
 ### 장면 3. L'appel de maman — 엘리즈의 원룸, 저녁
 
@@ -150,13 +150,13 @@
 
 **Une déléguée** : Bien sûr. Tous les pays donnent la même part de leur richesse, pour la même sécurité.
 
-**Julien** : Elle a l'air d'insister sur l'argument de la dissuasion : plus la défense est crédible, moins on risque d'avoir à l'utiliser.
+**Julien** : Vous insistez donc sur la dissuasion : plus la défense est crédible, moins on risque d'avoir à l'utiliser ?
 
 **Une déléguée** : Exactement. Un effort commun protège tout le monde, y compris ceux qui hésitent aujourd'hui.
 
 **Élise** : Dernière question, pour être sûre : pour vous, que se passe-t-il si un pays refuse de payer sa part ?
 
-**Une déléguée** : Nous préférons le dialogue. Mais une alliance qui n'est pas partagée devient fragile, voilà tout.
+**Une déléguée** : Nous préférons le dialogue. Mais une alliance dont le coût n'est pas partagé devient fragile, voilà tout.
 
 **Élise** : Merci, c'est très clair. Puis-je citer vos propos à la radio ?
 
@@ -316,9 +316,9 @@
 
 **Élise** : Et l'autre nouvelle ? Je sens que ça concerne le jugement.
 
-**Mathilde** : Le tribunal a fixé la date : jeudi, à quatorze heures. Tu seras de retour à temps.
+**Mathilde** : Le greffe a fixé la date : jeudi dans quinze jours, à quatorze heures. Cela te laisse le temps de souffler.
 
-**Élise** : Jeudi. Je vais avoir un week-end d'attente, alors. Merci de me le dire sans détour.
+**Élise** : Jeudi dans quinze jours, donc. L'attente continue. Merci de me le dire sans détour.
 
 **Mathilde** : Ne te torture pas, rentre, repose-toi, et viens me raconter Bruxelles autour d'un café.
 
@@ -328,20 +328,20 @@
 
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
-| 1 | Vous partez pour où ? | A2 | [예약] 어디로 가세요? | 장면 1 |
-| 2 | un aller-retour | A2 | [예약] 왕복 (표) | 장면 1 |
-| 3 | Je peux modifier mon billet ? | B1 | [예약] 표를 변경할 수 있나요? | 장면 1 |
+| 1 | Vous partez pour où ? | A2 | [예약] 어디로 가세요? | 장면 2 |
+| 2 | un aller-retour | A2 | [예약] 왕복 (표) | 장면 2 |
+| 3 | Je peux modifier mon billet ? | B1 | [예약] 표를 변경할 수 있나요? | 장면 2 |
 | 4 | Pouvez-vous le dire avec des mots plus simples ? | B2 | [되묻기] 더 쉬운 말로 말씀해 주시겠어요? | 장면 5 |
 | 5 | Pardon, vous voulez dire que… ? | B2 | [되묻기] 죄송하지만 …라는 뜻인가요? | 장면 5 |
 | 6 | Je ne suis pas sûre de bien comprendre | B2 | [되묻기] 제대로 이해했는지 모르겠어요 | 장면 5 |
 | 7 | Combien, pour quoi, qui paie ? | B2 | [질문] 얼마를, 무엇을 위해, 누가 내는가 | 장면 4 |
 | 8 | Pouvez-vous me donner un exemple ? | B1 | [되묻기] 예를 하나 들어 주시겠어요? | 장면 6 |
 | 9 | Puis-je citer vos propos ? | C1 | [인터뷰] 말씀을 인용해도 될까요? | 장면 5 |
-| 10 | une répartition proportionnée | C1 | [협상] 비례적 분담 | 장면 5 |
+| 10 | un effort commun et proportionné | C1 | [협상] 공동의 비례적 노력 | 장면 5 |
 | 11 | une montée progressive | C1 | [협상] 점진적 증액 | 장면 6 |
-| 12 | une alliance fragile | C1 | [인터뷰] 취약한 동맹 | 장면 5 |
-| 13 | une dissuasion crédible | C1 | [인터뷰] 신뢰할 만한 억제력 | 장면 5 |
-| 14 | ne pas trancher | C1 | [인터뷰] 결론을 내리지 않다 | 장면 2·7 |
+| 12 | devenir fragile | B2 | [인터뷰] 취약해지다 | 장면 5 |
+| 13 | plus la défense est crédible | C1 | [인터뷰] 방위가 믿을 만할수록 | 장면 5 |
+| 14 | ne pas trancher | C1 | [인터뷰] 결론을 내리지 않다 | 장면 1·7 |
 | 15 | Prenez le temps | B2 | [제안] 시간을 갖고 생각하세요 | 장면 8 |
 | 16 | Ça te travaille | C1 | [위로] 그게 계속 마음에 걸리는구나 | 장면 9 |
 | 17 | Que puis-je vous servir ? | B1 | [주문] 무엇을 드릴까요? | 장면 9 |
@@ -351,35 +351,7 @@
 
 ## 3. 한글 번역
 
-### 장면 1. Le guichet de la gare — 파리 북역 매표소, 아침
-
-**L'employée** : 안녕하세요, 말씀하세요. 어디로 가세요?
-
-**Élise** : 안녕하세요. 파리-브뤼셀 왕복 한 장, 내일 아침 출발이고 이틀 뒤에 돌아오는 걸로요.
-
-**L'employée** : 일등석이에요, 이등석이에요?
-
-**Élise** : 이등석이면 충분해요. 창가 쪽 자리가 아직 있나요?
-
-**L'employée** : 7시 30분 열차에 하나 남아 있어요. 예약해 드릴까요?
-
-**Élise** : 네, 부탁해요. 일정이 바뀌면 표를 변경할 수 있나요?
-
-**L'employée** : 유연 요금제라면 전날까지 가능해요. 20유로가 추가되고요.
-
-**Élise** : 아니요, 괜찮아요, 일반 요금으로 할게요. 회사가 경비에 엄격해서요.
-
-**L'employée** : 그럼 87유로예요. 카드로 결제하시나요?
-
-**Élise** : 네. 여기요. 미리 체크인해야 하나요, 아니면 바로 탑승해도 되나요?
-
-**L'employée** : 바로 타시면 되고, 펀칭은 더 이상 필요 없어요. 표 여기 있습니다, 12번 승강장이에요.
-
-**Élise** : 정말 감사합니다. 좋은 하루 보내세요!
-
-**L'employée** : 즐거운 여행 되시고, 취재 잘하세요.
-
-### 장면 2. Le briefing de Mathilde — 국제부 사무실, 오전
+### 장면 1. Le briefing de Mathilde — 국제부 사무실, 오전
 
 **Mathilde** : 들어와, 엘리즈. 서두르는 것 같으니 짧게 말할게. 내일 줄리앵과 함께 브뤼셀로 가.
 
@@ -408,6 +380,34 @@
 **Mathilde** : 언론에서도 같은 원칙이 통하는 거야. 자, 임시 출입증이야.
 
 **Élise** : 감사합니다, 마틸드. 실망시키지 않았으면 좋겠어요, 마틸드도 줄리앵도요.
+
+### 장면 2. Le guichet de la gare — 파리 북역 매표소, 오후
+
+**L'employée** : 안녕하세요. 어디로 가세요?
+
+**Élise** : 안녕하세요. 파리-브뤼셀 왕복 한 장, 내일 아침 출발이고 이틀 뒤에 돌아오는 걸로요.
+
+**L'employée** : 일등석이에요, 이등석이에요?
+
+**Élise** : 이등석이면 충분해요. 창가 쪽 자리가 아직 있나요?
+
+**L'employée** : 7시 30분 열차에 하나 남아 있어요. 예약해 드릴까요?
+
+**Élise** : 네, 부탁해요. 일정이 바뀌면 표를 변경할 수 있나요?
+
+**L'employée** : 유연 요금제라면 전날까지 가능해요. 20유로가 추가되고요.
+
+**Élise** : 아니요, 괜찮아요, 일반 요금으로 할게요. 회사가 경비에 엄격해서요.
+
+**L'employée** : 그럼 87유로예요. 카드로 결제하시나요?
+
+**Élise** : 네. 여기요. 미리 체크인해야 하나요, 아니면 바로 탑승해도 되나요?
+
+**L'employée** : 바로 타시면 되고, 펀칭은 더 이상 필요 없어요. 표 여기 있습니다, 12번 승강장이에요.
+
+**Élise** : 정말 감사합니다. 좋은 하루 보내세요!
+
+**L'employée** : 즐거운 여행 되시고, 취재 잘하세요.
 
 ### 장면 3. L'appel de maman — 엘리즈의 원룸, 저녁
 
@@ -441,7 +441,7 @@
 
 ### 장면 4. La gare du Midi — 브뤼셀 남역, 아침
 
-**Julien** : 엘리즈! 여기야! 여행은 괜찮았어? 그 코트 입은 건 못 알아볼 뻔했네.
+**Julien** : 엘리즈! 여기야! 여행은 괜찮았어? 그 코트 때문에 못 알아볼 뻔했어.
 
 **Élise** : 안녕, 줄리앵. 여행은 아주 좋았어. 반은 자고 반은 노트를 다시 읽었어.
 
@@ -471,7 +471,7 @@
 
 **Une déléguée** : 안녕하세요. 어느 매체 소속이세요?
 
-**Élise** : 파리의 라디오 랜턴입니다. 분담금 배분에 관한 입장들을 이해하려고 왔어요.
+**Élise** : 파리의 라디오 랑테른입니다. 분담금 배분에 관한 입장들을 이해하려고 왔어요.
 
 **Une déléguée** : 우리 입장은 알려져 있습니다. 안보에는 공동의 비례적 노력이 필요하다고 봅니다.
 
@@ -487,13 +487,13 @@
 
 **Une déléguée** : 물론이죠. 모든 나라가 같은 안전을 위해 부의 같은 비율을 내는 겁니다.
 
-**Julien** : 억제력 논거를 강조하는 것 같네요. 방위가 믿을 만할수록 쓸 일이 줄어든다는 것.
+**Julien** : 그러니까 억제력을 강조하시는군요. 방위가 믿을 만할수록 쓸 일이 줄어든다는 거죠?
 
 **Une déléguée** : 정확합니다. 공동의 노력은 오늘 망설이는 나라들을 포함해 모두를 보호합니다.
 
 **Élise** : 확실히 하려고 마지막 질문입니다. 어떤 나라가 자기 몫을 내길 거부하면 어떻게 되나요?
 
-**Une déléguée** : 우리는 대화를 선호합니다. 하지만 분담되지 않는 동맹은 취약해집니다, 그뿐입니다.
+**Une déléguée** : 우리는 대화를 선호합니다. 하지만 비용이 분담되지 않는 동맹은 취약해집니다, 그뿐입니다.
 
 **Élise** : 감사합니다, 아주 분명하네요. 방송에서 말씀을 인용해도 될까요?
 
@@ -647,14 +647,14 @@
 
 **Mathilde** : 엘리즈, 지금 통화 괜찮아? 소식이 둘인데, 좋은 소식 하나랑 기다려야 하는 소식 하나야.
 
-**Élise** : 좋은 소식부터 말해 줘. 내 심장은 급반전을 견딜 수 없거든.
+**Élise** : 좋은 소식부터 말해 주세요. 제 심장은 급반전을 견디지 못하거든요.
 
 **Mathilde** : 오늘 아침 네 기사가 정오 뉴스 맨 앞에 나갔고 경영진이 칭찬했어.
 
-**Élise** : 다른 소식은? 판결 얘기 같은 느낌이 드는데.
+**Élise** : 다른 소식은요? 판결 얘기 같은 느낌이 들어요.
 
-**Mathilde** : 법원이 날짜를 정했어, 목요일 오후 2시. 시간 맞춰 돌아오게 될 거야.
+**Mathilde** : 서기관실이 날짜를 정했어, 보름 뒤 목요일 오후 2시. 숨 돌릴 시간은 있는 셈이야.
 
-**Élise** : 목요일이네요. 그럼 주말은 기다림이 되겠네요. 돌려 말하지 않고 알려 줘서 고마워요.
+**Élise** : 보름 뒤 목요일이네요. 기다림은 계속되겠네요. 돌려 말하지 않고 알려 줘서 고마워요.
 
 **Mathilde** : 너무 걱정하지 말고, 돌아와서 쉬고, 커피 마시면서 브뤼셀 얘기를 들려줘.

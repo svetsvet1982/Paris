@@ -72,7 +72,7 @@
 
 **Élise** : Je contacte l'internaute. Je peux le faire sans qu'il se sente traqué ?
 
-**Gaspard** : Appelez-le par le canal le plus doux : un message, un numéro, et la possibilité de ne pas répondre.
+**Gaspard** : Contacte-le par le canal le plus doux : un message, un numéro, et la possibilité de ne pas répondre.
 
 ### 장면 3. Un homme qu'on a nommé à tort — 전화, 월요일 11시
 
@@ -114,11 +114,11 @@
 
 **Gaspard** : Sur ce point précis, oui. Le compte désigné n'a aucun lien avec votre parti, et nous le dirons à l'antenne.
 
-**Le porte-parole** : Alors exigeons plus : une émission entière pour réhabiliter notre mouvement.
+**Le porte-parole** : Alors j'exige davantage : une émission entière pour réhabiliter notre mouvement.
 
 **Gaspard** : Non. Nous corrigerons l'erreur à la hauteur de l'erreur, ni plus ni moins.
 
-**Le porte-parole** : Vous ne trouvez pas curieux que cette erreur arrive au détriment du seul parti d'opposition ?
+**Le porte-parole** : Vous ne trouvez pas curieux que cette erreur nuise précisément à notre mouvement ?
 
 **Gaspard** : Je trouve que c'est une erreur d'horaire, rien de plus. Je n'ai aucune raison d'y chercher un complot.
 
@@ -164,7 +164,7 @@
 
 ### 장면 6. Au marché — 시장, 화요일 아침 6시 30분
 
-*(Élise passe au marché avant le journal du matin pour acheter des fruits pour son déplacement.)*
+*(Élise passe au marché avant le journal du matin pour acheter des fruits pour son voyage de demain.)*
 
 **La marchande** : Bonjour mademoiselle. Je vous sers quoi ? Les fraises sont superbes ce matin.
 
@@ -176,7 +176,7 @@
 
 **La marchande** : Des granny, c'est très acidulé, ou des gala, plus doux. Vous les mangez comment ?
 
-**Élise** : Dans le train, à la main, avec un café. Alors des gala, ce sera plus agréable.
+**Élise** : Demain, dans l'avion, à la main, avec un café. Alors des gala, ce sera plus agréable.
 
 **La marchande** : Un kilo ? Ça vous fait neuf euros pour le tout, fraises comprises.
 
@@ -200,7 +200,7 @@
 
 **Josiane** : Ne dites pas « j'aime », on n'est pas en train de commenter. Continuez.
 
-**Marc-Antoine** : « Nous avions affirmé que le premier compte à publier l'extrait était lié au parti. Cette affirmation est fausse. »
+**Marc-Antoine** : « Nous avions affirmé que le premier compte à publier l'extrait était lié à l'Alliance du Réveil. Cette affirmation est fausse. »
 
 **Josiane** : Plus lentement sur « fausse ». Marquez une pause avant, puis laissez le mot tomber.
 
@@ -226,9 +226,9 @@
 
 **Marc-Antoine** : Avant de poursuivre, une rectification. Nous avons commis une erreur dans notre journal de mercredi dernier.
 
-**Anne-Sophie** : Nous avions affirmé que le premier compte à publier l'extrait était lié à un mouvement politique. Cette affirmation est fausse.
+**Anne-Sophie** : Nous avions affirmé que le premier compte à publier l'extrait était lié à l'Alliance du Réveil. Cette affirmation est fausse.
 
-**Marc-Antoine** : Nous avons confondu l'heure universelle et l'heure de Paris. Ce compte n'a aucun lien avec le mouvement concerné.
+**Marc-Antoine** : Nous avons confondu l'heure universelle et l'heure de Paris. Ce compte n'a aucun lien avec ce mouvement.
 
 **Anne-Sophie** : Nous présentons nos excuses à la personne concernée, et à vous, auditeurs.
 
@@ -266,7 +266,7 @@
 
 **Nadia** : Je propose qu'on écrive cette règle noir sur blanc dans la future charte : « Rectifier vite, clairement, à la même place. »
 
-**Gaspard** : Adopté, dans le principe. Nous en parlerons vendredi quand nous écrirons la charte.
+**Gaspard** : Adopté, dans le principe. Nous en parlerons jeudi quand nous écrirons la charte.
 
 **Yanis** : Je veux ajouter une règle : toute conversion de fuseau horaire est vérifiée à la main, deux fois.
 
@@ -274,7 +274,7 @@
 
 **Yanis** : D'accord. Je prépare une liste de vérifications que tout le monde pourra utiliser.
 
-**Gaspard** : Parfait. Élise, vous partez demain pour Nantes, c'est bien cela ? Bon voyage.
+**Gaspard** : Parfait. Élise, tu pars demain pour Nantes, c'est bien ça ? Bon voyage.
 
 **Élise** : Oui, mon père fête ses soixante ans mercredi soir. Je reviens jeudi, juste à temps pour la charte.
 
@@ -316,7 +316,7 @@
 | 2 | Cette affirmation est fausse. | B2 | [정정] 그 주장은 틀렸습니다 | 장면 5·8 |
 | 3 | Nous avions affirmé que… | B2 | [정정] 저희는 ~라고 말했습니다 (정정 서두) | 장면 5·8 |
 | 4 | Nous présentons nos excuses à… | B2 | [사과] ~께 사과드립니다 | 장면 5·8 |
-| 5 | rectifier / une rectification | B2 | [정정] 정정하다 / 정정 | 장면 3·4·8 |
+| 5 | rectifier / une rectification | B2 | [정정] 정정하다 / 정정 | 장면 4·8 |
 | 6 | à la hauteur de l'erreur, ni plus ni moins | C1 | [정정] 오류의 크기만큼, 더도 덜도 아니게 | 장면 4 |
 | 7 | reconnaître ses torts | B2 | [사과] 잘못을 인정하다 | 장면 4 |
 | 8 | le biais de confirmation | C1 | [검증] 확증 편향 | 장면 2 |
@@ -365,7 +365,7 @@
 
 ### 장면 2. Comment c'est arrivé — 회의실, 월요일 9시
 
-**Gaspard** : 나디아에게 들었어요. 야니스, 세 번씩 사과하지 말고 무슨 일이 있었는지 분명히 설명해 봐요.
+**Gaspard** : 나디아에게 들었어요. 야니스, 세 번씩 사과하지 말고 무슨 일이 있었는지 분명히 설명해 주세요.
 
 **Yanis** : 데이터는 해외 도구에서 왔는데, 그 도구는 기본으로 세계 표준시를 보여 줘요.
 
@@ -391,7 +391,7 @@
 
 **Élise** : 제가 그 사용자에게 연락할게요. 쫓기는 기분이 들지 않게 할 수 있을까요?
 
-**Gaspard** : 가장 부드러운 방법으로 연락하세요. 메시지 하나, 번호 하나, 그리고 답하지 않아도 될 가능성을 열어 두고요.
+**Gaspard** : 가장 부드러운 방법으로 연락해. 메시지 하나, 번호 하나, 그리고 답하지 않아도 되도록 열어 두고.
 
 ### 장면 3. Un homme qu'on a nommé à tort — 전화, 월요일 11시
 
@@ -399,7 +399,7 @@
 
 **L'internaute** : 저를 공범 취급한 게 당신들인가요? 어제 메시지를 300개나 받았어요.
 
-**Élise** : 반박할 수 없네요. 저희가 실수했고 그 결과를 당신이 감당하고 계십니다.
+**Élise** : 반박할 수 없네요. 저희가 실수했고 그 결과를 선생님께서 감당하고 계십니다.
 
 **L'internaute** : 저는 그 정당에 아는 사람도 없어요! 이웃이 얘기해서 호기심에 올린 거예요.
 
@@ -437,7 +437,7 @@
 
 **Gaspard** : 아니요. 오류의 크기만큼 정정하겠습니다, 더도 덜도 아니게요.
 
-**Le porte-parole** : 이 오류가 하필 유일한 야당에 불리하게 났다는 게 이상하지 않습니까?
+**Le porte-parole** : 이 오류가 하필 우리 운동에 불리하게 났다는 게 이상하지 않습니까?
 
 **Gaspard** : 시간 착오라고 생각할 뿐 그 이상은 아닙니다. 거기서 음모를 찾을 이유가 없습니다.
 
@@ -483,7 +483,7 @@
 
 ### 장면 6. Au marché — 시장, 화요일 아침 6시 30분
 
-*(엘리즈는 아침 뉴스 전에 출장길에 가져갈 과일을 사러 시장에 들른다.)*
+*(엘리즈는 아침 뉴스 전에 내일 여행길에 가져갈 과일을 사러 시장에 들른다.)*
 
 **La marchande** : 안녕하세요, 아가씨. 뭘 드릴까요? 오늘 아침 딸기가 아주 좋아요.
 
@@ -495,7 +495,7 @@
 
 **La marchande** : 그래니 스미스는 아주 새콤하고 갈라는 더 달아요. 어떻게 드실 거예요?
 
-**Élise** : 기차에서 손에 들고 커피와 함께 먹을 거예요. 그럼 갈라가 더 좋겠네요.
+**Élise** : 내일 비행기에서 손에 들고 커피와 함께 먹을 거예요. 그럼 갈라가 더 좋겠네요.
 
 **La marchande** : 1킬로로 할까요? 딸기 포함해서 전부 9유로 되겠어요.
 
@@ -519,13 +519,13 @@
 
 **Josiane** : "좋아요"라고 하지 말고요, 해설하는 게 아니에요. 계속하세요.
 
-**Marc-Antoine** : "저희는 발췌본을 처음 올린 계정이 정당과 관련 있다고 말했습니다. 그 주장은 틀렸습니다."
+**Marc-Antoine** : "저희는 발췌본을 처음 올린 계정이 알리앙스 뒤 레베이와 관련 있다고 말했습니다. 그 주장은 틀렸습니다."
 
 **Josiane** : "틀렸습니다"에서 더 천천히요. 앞에서 잠깐 쉬고 그 단어를 떨어뜨리세요.
 
 **Marc-Antoine** : 공개적으로 자책하는 건 별로 좋아하지 않아요. 저는 칭찬 전문이라서요.
 
-**Josiane** : 누구를 비난하는 게 아니라 사실을 말하는 겁니다. 그게 당신의 일이죠. 다시 하세요.
+**Josiane** : 누구를 비난하는 게 아니라 사실을 말하는 겁니다. 그게 진행자의 일이죠. 다시 하세요.
 
 **Marc-Antoine** : "저희는 세계 표준시와 파리 시각을 혼동했습니다. 이 계정은 이 운동과 아무 관련이 없습니다."
 
@@ -537,7 +537,7 @@
 
 **Josiane** : 안 돼요. "약속합니다"라고 하면 아이처럼 들려요. 사실이 말하게 두세요.
 
-**Marc-Antoine** : 인정사정없군요, 조지안. 하지만 방송에서는 늘 당신이 옳아요.
+**Marc-Antoine** : 인정사정없군요, 조지안. 하지만 방송에서는 늘 조지안이 옳아요.
 
 ### 장면 8. En direct, la rectification — 스튜디오, 화요일 7시 40분
 
@@ -545,9 +545,9 @@
 
 **Marc-Antoine** : 계속하기 전에 정정을 하나 드립니다. 저희는 지난 수요일 뉴스에서 오류를 범했습니다.
 
-**Anne-Sophie** : 저희는 발췌본을 처음 게시한 계정이 한 정치 운동과 관련 있다고 말했습니다. 그 주장은 틀렸습니다.
+**Anne-Sophie** : 저희는 발췌본을 처음 게시한 계정이 알리앙스 뒤 레베이와 관련 있다고 말했습니다. 그 주장은 틀렸습니다.
 
-**Marc-Antoine** : 저희는 세계 표준시와 파리 시각을 혼동했습니다. 해당 계정은 해당 운동과 아무 관련이 없습니다.
+**Marc-Antoine** : 저희는 세계 표준시와 파리 시각을 혼동했습니다. 이 계정은 이 운동과 아무 관련이 없습니다.
 
 **Anne-Sophie** : 해당자분과 청취자 여러분께 사과드립니다.
 
@@ -571,7 +571,7 @@
 
 ### 장면 9. Après la tempête — 뉴스룸, 화요일 11시
 
-**Gaspard** : 반응이 들어왔어요. 나디아, 정리해 줘요. 꾸밈없이 읽고 싶습니다.
+**Gaspard** : 반응이 들어왔어요. 나디아, 정리해 주세요. 꾸밈없이 듣고 싶습니다.
 
 **Nadia** : 긍정 42건, 부정 11건이고, 그중 8건은 입을 다물었어야 한다는 내용이에요.
 
@@ -585,7 +585,7 @@
 
 **Nadia** : 앞으로 만들 헌장에 이 규칙을 명문화하자고 제안해요. "빠르고 분명하게, 같은 자리에서 정정한다."
 
-**Gaspard** : 원칙상 채택합니다. 금요일 헌장을 쓸 때 논의하죠.
+**Gaspard** : 원칙상 채택합니다. 목요일에 헌장을 쓸 때 논의하죠.
 
 **Yanis** : 규칙을 하나 추가하고 싶어요. 시간대 변환은 손으로 두 번 확인한다는 거요.
 
@@ -593,7 +593,7 @@
 
 **Yanis** : 알겠어요. 모두가 쓸 수 있는 확인 목록을 준비할게요.
 
-**Gaspard** : 좋아요. 엘리즈, 내일 낭트로 떠나는 거죠? 잘 다녀와요.
+**Gaspard** : 좋아요. 엘리즈, 내일 낭트로 떠나는 거지? 잘 다녀와.
 
 **Élise** : 네, 아버지가 수요일 저녁에 환갑이세요. 목요일에 돌아오니 헌장 작업에 딱 맞춰 올게요.
 

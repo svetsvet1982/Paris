@@ -82,7 +82,7 @@
 
 **Élise** : Je ne veux pas disparaître de l'antenne. Si je me tais, ils auront obtenu ce qu'ils voulaient.
 
-**Gaspard** : Personne ne vous demande de disparaître, on vous demande de ne pas rester seule. Ce n'est pas pareil.
+**Gaspard** : Personne ne te demande de disparaître, on te demande de ne pas rester seule. Ce n'est pas pareil.
 
 **Yanis** : Moi, je propose qu'on publie un communiqué clair, avec les faits seulement et sans surenchère.
 
@@ -98,7 +98,7 @@
 
 **Élise** : Premièrement : condamne-t-il les menaces ? Deuxièmement : que compte-t-il faire des comptes militants qui ont relayé le clip ?
 
-**Gaspard** : Parfait, simples et vérifiables. Nadia, vous les envoyez avant midi, avec un délai jusqu'à demain.
+**Gaspard** : Parfait, simples et vérifiables. Nadia, tu les envoies avant midi, avec un délai jusqu'à demain.
 
 **Nadia** : Je m'en occupe. Et toi, Élise, tu pars au commissariat avec Josiane, on ne discute pas ce point.
 
@@ -250,7 +250,7 @@
 
 **Élise** : Tu as agi, Yanis, tu as tout archivé en deux heures. C'est exactement ce qu'il fallait.
 
-**Nadia** : Mais on fixe une règle ce soir : aucune de nous ne rentre seule tant que ce n'est pas calmé.
+**Nadia** : Mais on fixe une règle ce soir : personne ne rentre seul tant que ce n'est pas calmé.
 
 **Tom** : Je raccompagne Élise ce soir, mon van est en bas. Ça ne se discute pas.
 
@@ -280,27 +280,27 @@
 
 ### 장면 10. Le bureau de Gaspard — 가스파르의 사무실, 이튿날 아침
 
-**Gaspard** : Entrez, Élise. Vous avez dormi ? Ne répondez pas, ça se voit.
+**Gaspard** : Entre, Élise. Tu as dormi ? Ne réponds pas, ça se voit.
 
 **Élise** : Un peu. Tom m'a déposée, Clémence est venue me chercher, et personne n'est resté sur le trottoir.
 
-**Gaspard** : Bien. La police a confirmé que le dossier est transmis à un service spécialisé. Vous ne serez pas oubliée dans une pile.
+**Gaspard** : Bien. La police a confirmé que le dossier est transmis à un service spécialisé. Tu ne seras pas oubliée dans une pile.
 
 **Élise** : Merci de l'avoir demandé. Et la surprise dont parle Tom ? Je préfère savoir tout de suite.
 
 **Gaspard** : Marc-Antoine prend dix jours de repos, sur sa propre demande. Quelqu'un doit tenir la matinale en direct.
 
-**Élise** : Vous voulez que je la présente ? Mais je n'ai jamais été à l'antenne plus d'une chronique de trois minutes.
+**Élise** : Tu veux que je la présente ? Mais je n'ai jamais été à l'antenne plus d'une chronique de trois minutes.
 
-**Gaspard** : Je ne vous le demande pas, je vous le propose, et vous avez le droit de refuser, surtout cette semaine.
+**Gaspard** : Je ne te le demande pas, je te le propose, et tu as le droit de refuser, surtout cette semaine.
 
 **Élise** : Si je dis oui, je serai plus exposée qu'hier. Et si je dis non, je me sentirai vaincue.
 
-**Gaspard** : Alors ne tranchez pas ce matin. Parlez-en à Josiane, à Nadia, à vos parents, et revenez-moi demain.
+**Gaspard** : Alors ne tranche pas ce matin. Parles-en à Josiane, à Nadia, à tes parents, et reviens me voir demain.
 
 **Élise** : Je ferai ça. Et merci de ne pas m'avoir dit que tout irait bien.
 
-**Gaspard** : Je ne mens jamais le matin, c'est trop tôt. Allez, filez, l'équipe vous attend.
+**Gaspard** : Je ne mens jamais le matin, c'est trop tôt. Allez, file, l'équipe t'attend.
 
 ---
 
@@ -308,24 +308,24 @@
 
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
-| 1 | Je viens déposer plainte | B2 | [항의] 고소하러 왔습니다 | 장면 4 |
-| 2 | C'est pour quelle démarche ? | B2 | [약속] 어떤 일로 오셨습니까? | 장면 4 |
+| 1 | Je viens déposer plainte | B2 | [신고] 고소하러 왔습니다 | 장면 4 |
+| 2 | C'est pour quelle démarche ? | B2 | [접수] 어떤 일로 오셨습니까? | 장면 4 |
 | 3 | porter plainte / une main courante | C1 | [신고] 고소하다 / 사실 기록(수첩 기재) | 장면 5 |
 | 4 | la déposition | C1 | [신고] 진술 | 장면 5 |
 | 5 | Depuis hier soir, je reçois… | B2 | [신고] 어제저녁부터 …를 받고 있습니다 | 장면 5 |
-| 6 | J'ai peur de… | B1 | [위로] …가 두렵습니다 | 장면 5·7 |
-| 7 | Je ne peux pas l'affirmer | B2 | [정정] 단정할 수는 없습니다 | 장면 5 |
+| 6 | J'ai peur. Peur de rentrer chez moi | B1 | [신고] 두렵습니다. 집에 들어가는 게 무섭습니다 | 장면 5 |
+| 7 | Je ne peux pas l'affirmer | B2 | [신고] 단정할 수는 없습니다 | 장면 5 |
 | 8 | distinguer les faits de ce qu'on ressent | C1 | [신고] 사실과 느낀 것을 구분하다 | 장면 5 |
 | 9 | ne pas cautionner | C1 | [반박] 용인하지 않다 | 장면 6 |
 | 10 | désavouer | C1 | [반박] 부인하다, 선을 긋다 | 장면 6 |
 | 11 | relayer un contenu | C1 | [검증] 콘텐츠를 퍼 나르다 | 장면 2·6 |
 | 12 | mettre le feu aux poudres | C1 | [반박] 불씨를 붙이다 | 장면 2 |
-| 13 | patienter dans la salle | A2 | [약속] 대기실에서 기다리다 | 장면 4 |
+| 13 | patienter dans la salle | A2 | [접수] 대기실에서 기다리다 | 장면 4 |
 | 14 | Je ne suis pas seule | B1 | [위로] 나는 혼자가 아니다 | 장면 9 |
 | 15 | ne pas faire semblant | B2 | [위로] 아닌 척하지 않다 | 장면 1 |
 | 16 | Tu aurais fait pareil pour chacun de nous | B2 | [위로] 너도 우리 누구에게나 똑같이 했을 거야 | 장면 8 |
 | 17 | Un jugement protège un principe, pas une personne | C1 | [위로] 판결은 원칙을 보호하지 사람을 보호하진 않는다 | 장면 7 |
-| 18 | Ne tranchez pas ce matin | B2 | [제안] 오늘 아침에 결정하지 마세요 | 장면 10 |
+| 18 | Ne tranche pas ce matin | B2 | [제안] 오늘 아침에 결정하지 마 | 장면 10 |
 
 ---
 
@@ -399,7 +399,7 @@
 
 **Élise** : 방송에서 사라지고 싶지 않아요. 제가 입을 다물면 그들이 원하는 걸 얻는 거니까요.
 
-**Gaspard** : 아무도 당신더러 사라지라고 하지 않아요, 혼자 있지 말라는 겁니다. 같은 말이 아니죠.
+**Gaspard** : 아무도 너더러 사라지라고 하지 않아, 혼자 있지 말라는 거야. 같은 말이 아니지.
 
 **Yanis** : 저는 사실만 담아서 과장 없이 명확한 성명을 내자고 제안합니다.
 
@@ -415,7 +415,7 @@
 
 **Élise** : 첫째, 협박을 규탄하는가? 둘째, 클립을 퍼뜨린 활동가 계정들에 대해 어떤 조치를 할 것인가?
 
-**Gaspard** : 완벽해요, 단순하고 검증 가능합니다. 나디아, 정오 전에 보내요, 기한은 내일까지로.
+**Gaspard** : 좋아, 단순하고 검증 가능해. 나디아, 정오 전에 보내, 기한은 내일까지로.
 
 **Nadia** : 내가 처리할게요. 그리고 엘리즈, 너는 조지안과 함께 경찰서에 가, 이건 논의 대상이 아니야.
 
@@ -597,24 +597,24 @@
 
 ### 장면 10. Le bureau de Gaspard — 가스파르의 사무실, 이튿날 아침
 
-**Gaspard** : 들어와요, 엘리즈. 잤어요? 대답하지 마요, 보면 압니다.
+**Gaspard** : 들어와, 엘리즈. 잤어? 대답하지 마, 보면 알아.
 
 **Élise** : 조금요. 톰이 데려다주었고, 클레망스가 데리러 왔고, 인도엔 아무도 없었어요.
 
-**Gaspard** : 좋아요. 경찰이 사건을 전담 부서에 넘겼다고 확인했습니다. 서류 더미 속에 묻히지는 않을 겁니다.
+**Gaspard** : 좋아. 경찰이 사건을 전담 부서에 넘겼다고 확인했어. 서류 더미 속에 묻히지는 않을 거야.
 
 **Élise** : 확인해 주셔서 감사해요. 그런데 톰이 말한 깜짝 소식은요? 바로 알고 싶어요.
 
-**Gaspard** : 마르크앙투안이 본인 요청으로 열흘간 쉽니다. 누군가 아침 생방송을 맡아야 해요.
+**Gaspard** : 마르크앙투안이 본인 요청으로 열흘간 쉬어. 누군가 아침 생방송을 맡아야 해.
 
 **Élise** : 제가 진행하길 바라시는 거예요? 저는 3분짜리 코너 이상으로 방송에 나간 적이 없는데요.
 
-**Gaspard** : 요구가 아니라 제안입니다, 거절할 권리도 있어요. 특히 이번 주에는요.
+**Gaspard** : 요구가 아니라 제안이야, 거절할 권리도 있어. 특히 이번 주에는.
 
 **Élise** : 승낙하면 어제보다 더 노출되고, 거절하면 진 기분이 들 거예요.
 
-**Gaspard** : 그럼 오늘 아침에 결정하지 마요. 조지안, 나디아, 부모님과 이야기하고 내일 다시 오세요.
+**Gaspard** : 그럼 오늘 아침에 결정하지 마. 조지안, 나디아, 부모님과 이야기하고 내일 다시 와.
 
 **Élise** : 그럴게요. 그리고 다 잘될 거라고 말씀하지 않아 주셔서 고마워요.
 
-**Gaspard** : 아침에는 거짓말 안 합니다, 너무 이르니까요. 자, 가요, 팀이 기다립니다.
+**Gaspard** : 아침에는 거짓말 안 해, 너무 이르니까. 자, 가, 팀이 기다려.

@@ -6,7 +6,7 @@
 | 말하기 기술 | 결론 요약하기 (En résumé / Pour conclure / Retenons trois choses) |
 | 일상 장면 | 우체국 소포 발송, 동료들과 비스트로 저녁 |
 | 난이도 | B1→B2 (일상 50% / 업무 40% / 고급 10%) |
-| 분량 | 대사 131턴 · 장면 10개 · 핵심 표현 17개 |
+| 분량 | 대사 132턴 · 장면 10개 · 핵심 표현 17개 |
 
 > 병원 이사회가 산부인과 폐쇄를 여섯 달 유예한다고 발표한다. 완승은 아니다. 엘리즈는 복잡한 결과를 세 가지로 요약해 저녁 톱뉴스로 방송하고, 가스파르와 말을 놓게 된다. 비스트로 저녁 뒤 모르는 번호의 메시지가 도착하며 다음 시즌의 문이 열린다.
 
@@ -40,9 +40,9 @@
 
 **L'employée** : Alors je ne vous retiens pas. Courage pour la journée !
 
-### 장면 2. Le matin du conseil — 편집국, 9시
+### 장면 2. Le matin du conseil — 편집국, 10시 30분
 
-**Gaspard** : Mademoiselle Varenne, le conseil d'administration de l'hôpital siège depuis huit heures.
+**Gaspard** : Mademoiselle Varenne, nous sommes le cinq janvier, et le conseil d'administration de l'hôpital siège depuis huit heures.
 
 **Élise** : Je sais, je surveille mon téléphone. La porte-parole m'a promis d'appeler dès la fin.
 
@@ -108,7 +108,7 @@
 
 **Clémence** : Maintenant, le principe de la conclusion : on ne résume pas tout, on retient trois choses.
 
-**Élise** : Trois choses… comme les trois points d'une chanson, que l'auditeur peut retenir.
+**Élise** : Trois choses… comme un refrain, que l'auditeur peut retenir.
 
 **Clémence** : Exactement. Premier point, ce qui est décidé. Qu'est-ce qui est décidé ?
 
@@ -132,23 +132,25 @@
 
 **Gaspard** : Bien. Ce soir, la maternité sera notre sujet principal, à la une du journal de dix-neuf heures.
 
-**Marc-Antoine** : Je veux un duplex avec l'hôpital, quelqu'un sur place, un parent d'élève, un médecin.
+**Marc-Antoine** : Je veux un duplex avec l'hôpital : quelqu'un sur place, une future maman, un médecin.
 
 **Gaspard** : Raisonnable, mais gardons les voix principales : Élise, deux auditeurs, la porte-parole en enregistré.
 
 **Marc-Antoine** : Deux auditeurs ? Je préférerais un auditeur et une sage-femme, pour avoir les deux côtés.
 
-**Nadia** : Je peux joindre une sage-femme de la région. Elle acceptera de témoigner sous réserve d'un prénom seulement.
+**Nadia** : Je peux joindre une sage-femme de la région. Elle acceptera de témoigner sous réserve qu'on ne cite que son prénom.
 
 **Gaspard** : C'est bien. Élise, vous avez combien de temps pour votre sujet ?
 
 **Élise** : Une minute trente, avec un son de la porte-parole, si Tom peut le monter avant dix-huit heures.
 
-**Gaspard** : Il le fera. Mais avant, une chose : je ne supporte plus ce « vous » entre nous.
+**Gaspard** : Il le fera. Mais avant, une chose : ce « vous » entre nous commence à sonner faux.
 
-**Élise** : Ce « vous » vous dérange ? Je pensais que vous teniez à la distance.
+**Élise** : Ça vous dérange ? Je croyais que vous teniez à la distance.
 
-**Gaspard** : Je tenais à vérifier que vous teniez bon. Maintenant je le sais. On se tutoie, si tu veux bien.
+**Gaspard** : Je voulais vérifier que vous teniez bon. Maintenant je le sais. On se tutoie, si tu veux bien.
+
+**Élise** : Avec plaisir… Gaspard. Il me faudra un peu de temps pour m'habituer.
 
 ### 장면 6. La répétition générale — 스튜디오, 17시
 
@@ -250,9 +252,9 @@
 
 **Gaspard** : Le risque, je le garde pour le travail. Au dîner, je prends ce que je connais.
 
-**Marc-Antoine** : Je lève mon verre à Élise, la nouvelle ! Trois mois à tenir, elle en a déjà gagné deux.
+**Marc-Antoine** : Je lève mon verre à Élise, la nouvelle ! Trois mois de période d'essai, et elle en a déjà gagné deux !
 
-**Élise** : Tu exagères, Marc-Antoine. Je suis arrivée il y a seulement quelques semaines.
+**Élise** : Vous exagérez, Marc-Antoine. Je suis arrivée il y a seulement quelques semaines.
 
 **Marc-Antoine** : Ça compte double dans les rédactions. Alors santé, mes amis, et que les rumeurs nous fichent la paix !
 
@@ -264,7 +266,7 @@
 
 **Élise** : Josiane, sans ton incom, je serais encore en train de bafouiller. Merci pour tout.
 
-**Gaspard** : Élise, on se tutoie maintenant, c'est une décision. Vide ton verre, c'est la dernière gorgée de « vous ».
+**Gaspard** : Élise, à ta santé ! Tu vois, le « tu » vient tout seul. Savoure ce verre, c'est celui de ta première vraie victoire.
 
 **Élise** : Alors, à la tienne, Gaspard. C'est étrange, mais ça me plaît.
 
@@ -298,7 +300,7 @@
 
 *((Élise, en regardant l'écran) Une eau trop claire cache parfois quelque chose.)*
 
-**Élise** : Bonne nuit, Gaspard. À demain, premier arrivé, premier servi.
+**Élise** : Bonne nuit, Gaspard. À demain matin, avec Nadia.
 
 ---
 
@@ -307,9 +309,9 @@
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
 | 1 | En résumé | B1 | [정정] 요약하면 | 장면 7 |
-| 2 | Pour conclure | B1 | [정정] 결론적으로 | 장면 7 |
+| 2 | pour conclure | B1 | [정정] 결론적으로 (사회자의 질문 속) | 장면 7 |
 | 3 | Retenons trois choses | B2 | [정정] 세 가지를 기억합시다 | 장면 7 |
-| 4 | la décision reste ouverte | B2 | [협상] 결정은 아직 열려 있다 | 장면 7 |
+| 4 | une décision encore ouverte | B2 | [협상] 아직 열려 있는 결정 | 장면 7 |
 | 5 | un moratoire de six mois | C1 | [협상] 육 개월 유예 | 장면 3 |
 | 6 | voter à huit voix contre sept | B2 | [협상] 팔 대 칠로 의결하다 | 장면 3 |
 | 7 | pas encore sauvée, elle est suspendue | B2 | [정정] 아직 구해진 게 아니라 정지된 것 | 장면 7 |
@@ -354,9 +356,9 @@
 
 **L'employée** : 그럼 붙잡지 않을게요. 오늘 하루 힘내세요!
 
-### 장면 2. Le matin du conseil — 편집국, 9시
+### 장면 2. Le matin du conseil — 편집국, 10시 30분
 
-**Gaspard** : 바렌 양, 병원 이사회가 여덟 시부터 열리고 있습니다.
+**Gaspard** : 바렌 양, 오늘은 1월 5일이고 병원 이사회가 여덟 시부터 열리고 있습니다.
 
 **Élise** : 알아요, 전화를 계속 보고 있어요. 대변인이 끝나자마자 전화한다고 약속했거든요.
 
@@ -422,7 +424,7 @@
 
 **Clémence** : 이제 결론의 원칙이야. 전부 요약하는 게 아니라 세 가지만 기억하게 하는 거지.
 
-**Élise** : 세 가지라… 청취자가 기억할 수 있는 노래의 세 소절 같네요.
+**Élise** : 세 가지라… 청취자가 기억할 수 있는 노래의 후렴 같네요.
 
 **Clémence** : 맞아. 첫 번째, 무엇이 결정됐는지. 무엇이 결정됐지?
 
@@ -440,35 +442,37 @@
 
 **Élise** : "세 가지를 기억합시다. 육 개월의 유예, 아직 열려 있는 결정, 그리고 저희의 후속 보도."
 
-**Clémence** : 명확하고 짧고 정직해. 한 단어도 빼지 않겠어.
+**Clémence** : 명확하고 짧고 정직해. 한 마디도 안 뺄 거야.
 
 ### 장면 5. Le sommaire du soir — 편집장실, 11시 45분
 
 **Gaspard** : 좋습니다. 오늘 저녁 산부인과가 저녁 일곱 시 뉴스 톱입니다.
 
-**Marc-Antoine** : 병원과 연결해서 현장에 있는 사람, 학부모, 의사까지 원해.
+**Marc-Antoine** : 병원과 연결해서 현장에 있는 사람, 예비 엄마, 의사까지 원해.
 
 **Gaspard** : 합리적이지만 주요 목소리는 유지합시다. 엘리즈, 청취자 두 명, 녹음된 대변인.
 
-**Marc-Antoine** : 청취자 두 명이요? 청취자 한 명과 조산사 한 명이 양쪽을 들을 수 있어서 좋겠어.
+**Marc-Antoine** : 청취자 두 명이라고? 청취자 한 명과 조산사 한 명이 낫겠어, 양쪽 이야기를 들을 수 있게.
 
-**Nadia** : 지역 조산사에게 연락할 수 있어요. 이름 없이 이름만 밝히는 조건으로 증언할 거예요.
+**Nadia** : 지역 조산사에게 연락할 수 있어요. 이름만 밝히고 성은 쓰지 않는 조건으로 증언할 거예요.
 
 **Gaspard** : 좋습니다. 엘리즈, 당신 아이템은 몇 분입니까?
 
 **Élise** : 일 분 삼십 초요, 대변인 음성을 포함해서요, 톰이 여섯 시 전에 편집할 수 있다면요.
 
-**Gaspard** : 할 겁니다. 그런데 그 전에 하나, 우리 사이에 이 "당신"은 이제 못 참겠군요.
+**Gaspard** : 할 겁니다. 그런데 그 전에 하나, 우리 사이의 이 "당신"이 이제 어색하게 들리는군요.
 
 **Élise** : "당신"이 불편하세요? 거리를 두고 싶어 하시는 줄 알았어요.
 
 **Gaspard** : 버티는지 확인하고 싶었던 겁니다. 이제 알겠어. 괜찮다면 말을 놓자.
 
+**Élise** : 좋아요… 아니, 좋아, 가스파르. 익숙해지려면 시간이 좀 걸리겠어.
+
 ### 장면 6. La répétition générale — 스튜디오, 17시
 
 **Josiane** : 엘리즈, 첫 음성부터 순서대로 틀게. 톰, 레벨 확인해 줘.
 
-**Tom** : 레벨 OK, 대변인 목소리가 약간 낮아서 이 데시벨 올릴게.
+**Tom** : 레벨 OK, 대변인 목소리가 약간 낮아서 2데시벨 올릴게.
 
 **Élise** : "팔 대 칠" 부분은 이미 잘 자리 잡았어?
 
@@ -530,7 +534,7 @@
 
 **Nadia** : 수치가 전부 맞았고 오류는 하나도 없었어. 날짜를 적어 둬야겠다, 드문 일이니까.
 
-**Élise** : 고마워요, 나디아. 잘 준비시켜 줬고 오늘 아침 당신 표가 날 구했어요.
+**Élise** : 고마워요, 나디아. 잘 준비시켜 줬고 오늘 아침 나디아의 표가 날 구했어요.
 
 **Josiane** : 하지만 착각하지 마, 완전한 승리는 아니야. 야간 근무는 여전히 위험해.
 
@@ -564,9 +568,9 @@
 
 **Gaspard** : 위험은 일에서 감수하지. 저녁엔 아는 걸 먹어.
 
-**Marc-Antoine** : 신입 엘리즈를 위해 건배! 석 달을 버텨야 하는데 벌써 두 달은 이겼어.
+**Marc-Antoine** : 신입 엘리즈를 위해 건배! 수습 석 달인데 벌써 두 달은 이겼어.
 
-**Élise** : 과장이야, 마르크앙투안. 온 지 겨우 몇 주밖에 안 됐는데.
+**Élise** : 과장이세요, 마르크앙투안. 온 지 겨우 몇 주밖에 안 됐는데요.
 
 **Marc-Antoine** : 편집국에선 두 배로 쳐 줘. 자, 건배, 친구들, 소문이 우릴 좀 가만히 놔뒀으면!
 
@@ -578,7 +582,7 @@
 
 **Élise** : 조지안, 당신 인컴이 없었다면 아직도 더듬고 있었을 거예요. 모두 고마워요.
 
-**Gaspard** : 엘리즈, 이제 우린 말을 놓는 거야, 결정이야. 잔을 비워, 이게 "당신"의 마지막 한 모금이야.
+**Gaspard** : 엘리즈, 네 건강을 위하여! 봐, 말 놓는 거 금방 되지? 이 잔을 음미해, 네 첫 번째 진짜 성과를 위한 잔이야.
 
 **Élise** : 그럼 건배, 가스파르. 낯설지만 마음에 들어.
 
@@ -612,4 +616,4 @@
 
 *((엘리즈, 화면을 바라보며) 너무 맑은 물이 때로는 무언가를 숨긴다.)*
 
-**Élise** : 잘 자, 가스파르. 내일 보자, 먼저 오는 사람이 먼저야.
+**Élise** : 잘 자, 가스파르. 내일 아침 나디아랑 보자.

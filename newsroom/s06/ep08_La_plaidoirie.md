@@ -36,7 +36,7 @@
 
 **Élise** : Je n'ai pas besoin de la présenter pour ça, n'est-ce pas ? Ce n'est pas une ordonnance.
 
-**Le pharmacien** : Exact, c'est en vente libre. Bonne audience, madame, et ménagez votre voix.
+**Le pharmacien** : Exact, c'est en vente libre. Bon courage pour l'audience, madame, et ménagez votre voix.
 
 **Élise** : Comment savez-vous que je vais au tribunal ?
 
@@ -128,11 +128,11 @@
 
 **Aubrac** : Pour ces raisons, nous demandons au tribunal de condamner la station à cent cinquante mille euros de réparation et à la publication du jugement.
 
-**La présidente** : La parole est maintenant à la défense. Nous reprendrons après une courte suspension.
+**La présidente** : Nous entendrons la défense cet après-midi, après la suspension du déjeuner.
 
 ### 장면 5. Le buffet du palais — 법원 매점, 점심
 
-**Le serveur** : Bonjour, je vous écoute. Sandwich, salade ou plat du jour ?
+**Le serveur** : Bonjour, madame. Qu'est-ce que je vous sers ? Sandwich, salade ou plat du jour ?
 
 **Yanis** : Deux sandwichs jambon-beurre et un croque-monsieur, s'il vous plaît.
 
@@ -166,7 +166,7 @@
 
 **Cazals** : Madame la Présidente, ma plaidoirie tiendra en une question : la radio a-t-elle agi de bonne foi ? Quatre critères y répondent.
 
-**Élise** : (à voix basse) Annonce du plan : un critère puis quatre. Il simplifie, c'est élégant.
+**Élise** : (à voix basse) Annonce du plan : une question, quatre critères. Il simplifie, c'est élégant.
 
 **Cazals** : Le but légitime : informer sur la qualité de l'eau, sujet d'intérêt général par excellence.
 
@@ -206,7 +206,7 @@
 
 **Élise** : Je comprends mieux pourquoi tu insistais sur le lien de cause à effet.
 
-**Cazals** : Soyons clairs : l'entreprise n'a pas contesté les relevés publics. Elle conteste qu'on les ait portées à la connaissance du public.
+**Cazals** : Soyons clairs : l'entreprise n'a pas contesté les relevés publics. Elle conteste qu'on les ait portés à la connaissance du public.
 
 **Élise** : C'est le cœur de l'affaire, et il le dit en deux phrases. J'aimerais écrire ainsi.
 
@@ -232,13 +232,13 @@
 
 **Cazals** : Et j'ajouterai une seule phrase : l'exactitude n'exige pas la certitude, elle exige la rigueur.
 
-**La présidente** : Les débats sont clos. L'affaire est mise en délibéré, et le jugement sera rendu dans quinze jours.
+**La présidente** : Les débats sont clos. L'affaire est mise en délibéré, et le jugement sera rendu dans une quinzaine de jours ; le greffe communiquera la date exacte.
 
-**Élise** : Quinze jours. Ça paraît à la fois très court et interminable.
+**Élise** : Une quinzaine de jours. Ça paraît à la fois très court et interminable.
 
 **Nadia** : Tu en profiteras pour dormir. Et pour répondre à Mathilde, elle voulait te parler d'un déplacement.
 
-**Élise** : Dans ce cas, j'écoute, mais pas avant d'avoir mangé quelque chose.
+**Élise** : D'accord, j'irai l'écouter, mais après avoir mangé quelque chose.
 
 **Nadia** : Mathilde t'attend demain à dix heures, rien d'urgent, juste une proposition.
 
@@ -248,11 +248,11 @@
 
 ### 장면 9. Le bilan — 법원 복도, 오후
 
-**Gaspard** : Alors, la leçon d'éloquence ? Dites-moi ce que vous avez retenu, et pas seulement les belles phrases.
+**Gaspard** : Alors, la leçon d'éloquence ? Dis-moi ce que tu as retenu, et pas seulement les belles phrases.
 
 **Élise** : Que les deux avocats ont la même structure, mais qu'ils ne chargent pas les mêmes maillons. L'un insiste sur le préjudice, l'autre sur la méthode.
 
-**Gaspard** : Et lequel vous a convaincue ?
+**Gaspard** : Et lequel t'a convaincue ?
 
 **Élise** : Je ne suis pas juge, mais celui qui a répondu à chaque objection a davantage convaincu qu'une image forte.
 
@@ -266,7 +266,7 @@
 
 **Élise** : Alors je vais vous imiter : je douterai encore quinze jours, mais en travaillant.
 
-**Gaspard** : Voilà un plan sage. Rentrez dormir, votre gorge vous dira merci.
+**Gaspard** : Voilà un plan sage. Rentre dormir, ta gorge te dira merci.
 
 **Élise** : Je dormirai, c'est promis, mais après avoir relu mon tableau une dernière fois.
 
@@ -276,7 +276,7 @@
 
 **Cazals** : À bientôt, Élise. Retenez surtout ceci : on gagne rarement un procès en une phrase, mais on peut le perdre en une.
 
-**Gaspard** : Retenez-le, Élise, c'est plus utile que tous mes sermons.
+**Gaspard** : Retiens-le, Élise, c'est plus utile que tous mes sermons.
 
 ### 장면 10. L'attente — 법원 앞 계단, 저녁
 
@@ -311,14 +311,14 @@
 | 7 | la base factuelle | C1 | [변론] 사실적 근거 | 장면 4·6 |
 | 8 | imputable à | C1 | [변론] …에 기인하는, …의 탓으로 돌릴 수 있는 | 장면 3 |
 | 9 | le préjudice | C1 | [변론] 손해, 피해 | 장면 3·7 |
-| 10 | réparation et publication du jugement | C1 | [변론] 배상과 판결 공시 (청구 취지) | 장면 4 |
+| 10 | la publication du jugement | C1 | [변론] 판결 공시 (청구 취지) | 장면 4 |
 | 11 | mettre une affaire en délibéré | C1 | [법정] 사건을 합의 심리에 부치다 | 장면 8 |
 | 12 | condamner aux dépens | C1 | [법정] 소송 비용 부담을 명하다 | 장면 7 |
 | 13 | réfuter point par point | C1 | [반박] 하나하나 반박하다 | 장면 5·6 |
 | 14 | C'est de bonne guerre | C1 | [반박] 정당한 전술이다, 그럴 만하다 | 장면 6 |
 | 15 | Un journaliste n'est pas un greffier | C1 | [변론] 기자는 서기가 아니다 | 장면 7 |
-| 16 | Qu'est-ce qui vous amène ? | B1 | [약속] 무슨 일로 오셨어요? | 장면 1 |
-| 17 | en vente libre | B2 | [주문] 처방 없이 파는 | 장면 1 |
+| 16 | Qu'est-ce qui vous amène ? | B1 | [문의] 무슨 일로 오셨어요? | 장면 1 |
+| 17 | en vente libre | B2 | [문의] 처방 없이 파는 | 장면 1 |
 | 18 | Vous réglez ensemble ? | A2 | [주문] 같이 계산하세요? | 장면 5 |
 
 ---
@@ -347,7 +347,7 @@
 
 **Élise** : 이건 제시할 필요 없죠? 처방전도 아니고요.
 
-**Le pharmacien** : 맞아요, 처방 없이 파는 겁니다. 재판 잘 받으세요, 그리고 목소리는 아끼세요.
+**Le pharmacien** : 맞아요, 처방 없이 파는 겁니다. 재판 힘내세요, 그리고 목소리는 아끼세요.
 
 **Élise** : 제가 법원에 간다는 걸 어떻게 아세요?
 
@@ -421,9 +421,9 @@
 
 **Aubrac** : 취재의 경솔함으로 넘어가겠습니다. 기자는 몇 달이 필요한 주제에 7주만 썼습니다.
 
-**Nadia** : 기간에 관한 논거야. 어제 너한테도 이미 써 봤지.
+**Nadia** : 기간에 관한 논거야. 어제 너한테도 이미 써 봤고, 네가 직접 숫자를 정정했잖아.
 
-**Élise** : 그래서 내가 대답했잖아, 주장마다 서로 다른 두 근거라고. 그건 반박하지 못했어.
+**Élise** : 그래서 내가 답했잖아, 거의 매일 쓴 검증 일지가 있다고. 그는 그걸 반박하지 못했어.
 
 **Aubrac** : 내부 보고서가 뒷받침된다고들 합니다. 그러나 증거 6번은 헤더도 검증 가능한 출처도 없는 이메일이고, 그것이 모든 것을 바꿉니다.
 
@@ -439,11 +439,11 @@
 
 **Aubrac** : 이상의 이유로, 재판부께서 방송국에 십오만 유로의 배상과 판결 공시를 명하시기를 청구합니다.
 
-**La présidente** : 이제 피고 측 차례입니다. 잠시 휴정한 뒤 재개하겠습니다.
+**La présidente** : 피고 측 변론은 점심 휴정 뒤 오후에 듣겠습니다.
 
 ### 장면 5. Le buffet du palais — 법원 매점, 점심
 
-**Le serveur** : 안녕하세요, 말씀하세요. 샌드위치, 샐러드, 오늘의 요리 중에서요?
+**Le serveur** : 안녕하세요. 뭐로 드릴까요? 샌드위치, 샐러드, 오늘의 요리 중에서요?
 
 **Yanis** : 햄버터 샌드위치 두 개랑 크로크무슈 하나 주세요.
 
@@ -543,29 +543,29 @@
 
 **Cazals** : 저도 한 문장만 더하겠습니다. 정확함은 확실함을 요구하는 것이 아니라 엄밀함을 요구합니다.
 
-**La présidente** : 변론을 종결합니다. 사건은 합의 심리에 들어가며, 판결은 보름 뒤에 선고하겠습니다.
+**La présidente** : 변론을 종결합니다. 사건은 합의 심리에 들어가며, 판결은 약 보름 뒤에 선고하겠습니다. 정확한 날짜는 서기관실이 알려 드릴 것입니다.
 
-**Élise** : 보름이라. 굉장히 짧으면서도 끝이 없을 것 같아.
+**Élise** : 보름 남짓이라. 굉장히 짧으면서도 끝이 없을 것 같아.
 
 **Nadia** : 그동안 잠도 자고. 그리고 마틸드한테 답해 줘, 출장 얘기를 하고 싶어 했어.
 
-**Élise** : 그렇다면 들을게, 하지만 뭘 좀 먹고 나서.
+**Élise** : 알았어, 가서 들어 볼게, 하지만 뭘 좀 먹고 나서.
 
 **Nadia** : 마틸드가 내일 10시에 기다려, 급한 건 아니고 제안이 하나 있대.
 
-**Élise** : 출장이요, 판결을 기다리는 한복판에?
+**Élise** : 출장이라고? 판결을 기다리는 한복판에?
 
 **Nadia** : 맴돌지 않으려고 그러는 거야. 두고 봐, 국제부 아이디어야.
 
 ### 장면 9. Le bilan — 법원 복도, 오후
 
-**Gaspard** : 그래서 웅변 수업은 어땠어요? 멋진 문장 말고, 기억에 남은 걸 말해 봐요.
+**Gaspard** : 그래서 웅변 수업은 어땠어? 멋진 문장 말고, 기억에 남은 걸 말해 봐.
 
-**Élise** : 두 변호사의 구조는 같은데 힘을 싣는 고리가 달랐어. 한쪽은 손해에, 다른 쪽은 방법에 무게를 둬.
+**Élise** : 두 변호사의 구조는 같은데, 힘을 싣는 고리가 달랐어요. 한쪽은 손해에, 다른 쪽은 방법에 무게를 둬요.
 
-**Gaspard** : 그럼 누가 당신을 설득했습니까?
+**Gaspard** : 그럼 누가 널 설득했어?
 
-**Élise** : 나는 판사가 아니지만, 모든 이의에 답한 쪽이 강한 이미지 하나보다 더 설득력 있었어.
+**Élise** : 저는 판사는 아니지만, 모든 이의에 답한 쪽이 강한 이미지 하나보다 더 설득력 있었어요.
 
 **Cazals** : 간접적이어도 칭찬 고맙습니다. 솔직히 저도 반쯤밖에 확신이 없습니다.
 
@@ -577,7 +577,7 @@
 
 **Élise** : 그럼 저도 따라 하겠습니다. 보름 더 의심하되, 일은 하면서요.
 
-**Gaspard** : 현명한 계획이군요. 가서 자요, 목이 고마워할 겁니다.
+**Gaspard** : 현명한 계획이네. 돌아가서 자, 목이 고마워할 거야.
 
 **Élise** : 잘게요, 약속해요, 하지만 표를 마지막으로 한 번 다시 보고 나서요.
 
@@ -587,7 +587,7 @@
 
 **Cazals** : 곧 봅시다, 엘리즈. 특히 이걸 기억하세요. 재판은 한 문장으로 이기기 어렵지만 한 문장으로 질 수는 있습니다.
 
-**Gaspard** : 기억해 둬요, 엘리즈, 내 설교 전부보다 유용하니까.
+**Gaspard** : 기억해 둬, 엘리즈, 내 설교 전부보다 유용하니까.
 
 ### 장면 10. L'attente — 법원 앞 계단, 저녁
 

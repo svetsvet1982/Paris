@@ -28,7 +28,7 @@
 
 **Un passager** : Ah, pardonnez-moi, j'ai fait une gaffe. Je suis vraiment confus.
 
-**Yanis** : Il n'y a pas de mal, monsieur. Prenez-la quand même, vous avez l'air plus fatigué que nous.
+**Yanis** : Il n'y a pas de mal, monsieur. Reprenez-la quand même, vous avez l'air plus fatigué que nous.
 
 **Un passager** : Vous êtes gentils. Je descends à République, de toute façon.
 
@@ -36,7 +36,7 @@
 
 **Yanis** : Elle veut finir ses chantiers, lui veut tout recommencer, et ils s'accusent mutuellement de mentir.
 
-**Élise** : Ça tient en une phrase, mais ça va durer cinquante minutes à l'antenne.
+**Élise** : Ça tient en une phrase, mais ça va durer trois quarts d'heure à l'antenne.
 
 **Yanis** : Surtout si personne ne les arrête. Marc-Antoine a intérêt à avoir de bons réflexes.
 
@@ -70,7 +70,7 @@
 
 **Élise** : D'accord. Je les trie, et je transmets à Josiane les trois meilleures.
 
-**Gaspard** : Parfait. Que personne n'oublie : ce soir, les candidats ne sont pas nos amis, ils ne sont pas nos adversaires.
+**Gaspard** : Parfait. Que personne n'oublie : ce soir, les candidats ne sont ni nos amis ni nos adversaires.
 
 **Nadia** : Ils sont nos invités, et c'est déjà beaucoup de responsabilité.
 
@@ -128,7 +128,7 @@
 
 **Marc-Antoine** : Tant mieux. Un candidat détendu a toujours quelque chose à cacher.
 
-**Josiane** : Cinq, quatre, trois… Jingle. Vous êtes à l'antenne dans dix secondes.
+**Josiane** : Dix secondes. Cinq, quatre, trois… Jingle. Vous êtes à l'antenne.
 
 ### 장면 5. Premier bloc : le tramway — 스튜디오, 20시
 
@@ -152,7 +152,7 @@
 
 **Delaunay** : Douze millions économisés sur un projet qui en a coûté trois cents ! C'est une plaisanterie.
 
-**Marc-Antoine** : Monsieur Delaunay, par souci d'équité, laissez madame Mercier terminer avant de répondre.
+**Marc-Antoine** : Monsieur Delaunay, par souci d'équité, laissez madame Mercier s'expliquer avant de répondre.
 
 **Delaunay** : Je vous en prie, mais elle n'a pas répondu sur les habitants du nord.
 
@@ -168,7 +168,7 @@
 
 **Mercier** : Modeste ? Réhabiliter coûte souvent plus cher que construire, et il n'a jamais chiffré son plan.
 
-**Delaunay** : C'est faux ! J'ai publié mon programme chiffré la semaine dernière, que vous ne lisez visiblement pas, et de plus vous…
+**Delaunay** : C'est faux ! J'ai publié la semaine dernière un programme chiffré, que vous n'avez visiblement pas lu, et de plus vous…
 
 **Marc-Antoine** : Permettez-moi de vous interrompre, monsieur. Si je vous comprends bien, vous affirmez que votre plan est chiffré.
 
@@ -216,7 +216,7 @@
 
 **Marc-Antoine** : Vous me battez avec mes propres armes. Très bien, Josiane.
 
-**Josiane** : Et dernier avertissement : trois minutes de dépassement sur l'ensemble, il faudra rattraper.
+**Josiane** : Dernier avertissement : trois minutes de dépassement sur l'ensemble, il faudra les rattraper.
 
 ### 장면 8. Troisième bloc : la question d'une auditrice — 스튜디오, 20시 45분
 
@@ -238,9 +238,9 @@
 
 **Marc-Antoine** : Monsieur Delaunay, je vous arrête là, par souci d'équité : il nous reste quatre minutes et deux conclusions à entendre.
 
-**Delaunay** : Soit. Je conclurai donc plus tôt, mais je note que vous m'avez coupé trois fois.
+**Delaunay** : Soit. Je conclurai donc plus tôt, mais je note que vous m'avez coupé la parole trois fois.
 
-**Marc-Antoine** : Et madame Mercier, quatre fois, je l'ai compté. Mon but n'est pas de vous gêner, mais de rester juste.
+**Marc-Antoine** : Et madame Mercier quatre fois : j'ai compté. Mon but n'est pas de vous gêner, mais de rester juste.
 
 **Mercier** : Je le reconnais, vous avez été équitable. Un dernier mot : écoutez les habitants, pas seulement les promesses.
 
@@ -288,7 +288,7 @@
 
 **Tom** : Deux, plus une cuisine ouverte. Le loyer est raisonnable, le propriétaire est un monsieur âgé très arrangeant.
 
-**Yanis** : Tom, où est-ce que je pose la bouteille ? Et as-tu des verres ?
+**Yanis** : Tom, où est-ce que je pose la bouteille ? Et tu as des verres ?
 
 **Tom** : Des verres à moutarde, c'est mon style. Sers-toi dans le placard à gauche.
 
@@ -317,7 +317,7 @@
 | 3 | Revenons à la question | B2 | [진행] 질문으로 돌아가죠 | 장면 3·6 |
 | 4 | par souci d'équité | B2 | [진행] 형평을 위해서 | 장면 3·6·8 |
 | 5 | Il vous reste trente secondes | B1 | [시간 환기] 삼십 초 남았습니다 | 장면 6 |
-| 6 | couper la parole | B2 | [끼어들기] 말을 끊다 | 장면 1·3 |
+| 6 | couper la parole | B2 | [끼어들기] 말을 끊다 | 장면 1·8 |
 | 7 | un point de précision | B2 | [정정] 확인(정정) 하나 드립니다 | 장면 6 |
 | 8 | Je le rectifie volontiers | B2 | [정정] 기꺼이 정정하겠습니다 | 장면 6 |
 | 9 | ordre de grandeur | B2 | [수치] 대략의 규모 | 장면 5·8 |
@@ -327,7 +327,7 @@
 | 13 | J'ai fait une gaffe | B1 | [사과] 실수했어요 (구어) | 장면 1 |
 | 14 | Prenez ma place, je vous en prie | A2 | [지하철] 제 자리에 앉으세요 | 장면 1 |
 | 15 | pendaison de crémaillère | B1 | [집들이] 집들이 | 장면 10 |
-| 16 | Santé ! / À la vôtre ! | A2 | [건배] 건배 | 장면 10 |
+| 16 | Santé ! | A2 | [건배] 건배 | 장면 10 |
 
 ---
 
@@ -347,7 +347,7 @@
 
 **Un passager** : 아, 죄송합니다, 제가 실수를 했네요. 정말 민망합니다.
 
-**Yanis** : 괜찮습니다, 선생님. 그래도 앉으세요, 저희보다 더 피곤해 보이세요.
+**Yanis** : 괜찮습니다, 선생님. 그래도 도로 앉으세요, 저희보다 더 피곤해 보이세요.
 
 **Un passager** : 친절하시네요. 어차피 저는 레퓌블리크에서 내립니다.
 
@@ -355,7 +355,7 @@
 
 **Yanis** : 그녀는 공사를 끝내고 싶어 하고, 그는 전부 다시 시작하고 싶어 하며, 서로 거짓말한다고 비난해요.
 
-**Élise** : 한 문장에 담기지만 방송에서는 오십 분은 갈 거예요.
+**Élise** : 한 문장에 담기지만 방송에서는 사십오 분은 갈 거예요.
 
 **Yanis** : 아무도 말리지 않으면 더 그렇죠. 마르크앙투안이 순발력이 좋아야겠어요.
 
@@ -413,7 +413,7 @@
 
 **Clémence** : 맞아요. 그다음 구세주 같은 표현: "질문으로 돌아가죠."
 
-**Élise** : 시간은요? 누구에게 창피 주지 않고 "삼십 초 남았습니다"라고 말하기가 어려워 보여요.
+**Élise** : 시간은요? 누구에게도 창피 주지 않고 "삼십 초 남았습니다"라고 말하기가 어렵다고 생각해요.
 
 **Clémence** : 청중 편에 서는 거예요. "청취자들은 메르시에 씨의 답변도 기다리고 있습니다."
 
@@ -447,7 +447,7 @@
 
 **Marc-Antoine** : 잘됐네요. 느긋한 후보는 늘 뭔가 숨기고 있거든요.
 
-**Josiane** : 오, 사, 삼… 징글. 십 초 뒤 온에어입니다.
+**Josiane** : 십 초 전. 오, 사, 삼… 징글. 온에어입니다.
 
 ### 장면 5. Premier bloc : le tramway — 스튜디오, 20시
 
@@ -471,7 +471,7 @@
 
 **Delaunay** : 삼억 유로가 들어간 사업에서 천이백만 절감이요! 농담이군요.
 
-**Marc-Antoine** : 들로네 씨, 형평을 위해 메르시에 씨가 끝내시게 한 뒤 답해 주시죠.
+**Marc-Antoine** : 들로네 씨, 형평을 위해 메르시에 씨가 설명하게 한 뒤 답해 주시죠.
 
 **Delaunay** : 그러죠, 하지만 시장님은 북부 주민들에 관해서는 답하지 않았습니다.
 
@@ -591,7 +591,7 @@
 
 **Gaspard** : 좋아요. 이제 돌아가서 먹고 자요. 누군가 뭔가를 기념하는 걸로 아는데요?
 
-**Tom** : 저요! 제 아파트요, 드디어 빈 상자와 선반이 생겼어요. 모두 초대합니다, 가스파르 당신도요.
+**Tom** : 저요! 제 아파트요, 드디어 빈 상자와 선반이 생겼어요. 모두 초대합니다, 가스파르 편집장님도요.
 
 **Gaspard** : 분별 있는 걸 가져가죠, 와인 한 병요. 나머지는 여러분 몫입니다.
 

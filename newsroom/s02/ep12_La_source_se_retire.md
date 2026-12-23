@@ -24,7 +24,7 @@
 
 **Élise** : D'accord. Je vous entends. Pouvez-vous me dire ce qui s'est passé depuis hier ?
 
-**Castan** : Un homme m'a abordé devant chez moi. Poli, souriant, qui connaissait mon prénom.
+**Castan** : Un homme m'a abordé devant chez moi. Poli, souriant, il connaissait mon prénom.
 
 **Élise** : Il vous a menacé ? Il vous a touché ?
 
@@ -74,7 +74,7 @@
 
 ### 장면 3. Reformuler la peur — 공원 오솔길, 이어서
 
-**Élise** : Si je résume bien : l'homme a prononcé le prénom de votre fille, et vous ne vous sentez plus en sécurité.
+**Élise** : Si je résume bien : l'homme a évoqué votre fille, et vous ne vous sentez plus en sécurité.
 
 **Castan** : Oui. Il n'a pas menacé, mais ça revenait au même.
 
@@ -90,7 +90,7 @@
 
 **Castan** : Et si ça aggrave les choses ? Si l'entreprise l'apprend ?
 
-**Élise** : Une plainte est confidentielle dans ses premiers temps. Et c'est un fait en soi, ça laisse une trace.
+**Élise** : Une plainte reste confidentielle dans un premier temps. Et c'est un fait en soi, ça laisse une trace.
 
 **Castan** : Vous croyez vraiment qu'un policier prendra ça au sérieux ?
 
@@ -170,7 +170,7 @@
 
 **Élise** : Il m'a dit une chose qui m'a marquée : il voulait qu'on l'écoute sans le rassurer faussement.
 
-**Gaspard** : Vous avez fait de l'interview une conversation. C'est le métier à son meilleur.
+**Gaspard** : Tu as fait de l'interview une conversation. C'est le métier à son meilleur.
 
 **Élise** : Merci, mais j'ai peur de m'être trop attachée. Clémence m'avait prévenue.
 
@@ -198,11 +198,11 @@
 
 **Élise** : Un aveu de retard ? Mais ils niaient tout hier.
 
-**Nadia** : Pas de nier, plutôt une explication : ils invoquent un manque de budget depuis deux ans.
+**Nadia** : Pas vraiment nier, plutôt expliquer : ils invoquent un manque de budget depuis deux ans.
 
 **Cazals** : Et c'est précisément le genre de réponse qu'il faut lire en intégralité à l'antenne.
 
-**Gaspard** : Comme promis. Nadia, découpez-la en trois blocs de deux minutes maximum.
+**Gaspard** : Comme promis. Nadia, découpe-la en trois blocs de deux minutes maximum.
 
 **Nadia** : C'est fait. Élise, tu liras le premier, Marc-Antoine le deuxième, moi le dernier.
 
@@ -232,7 +232,7 @@
 
 **Josiane** : Marc-Antoine, concentre-toi. Tu lis le deuxième bloc, sans commentaire personnel.
 
-**Marc-Antoine** : Sans commentaire ? Josiane, vous me demandez de me bâillonner moi-même.
+**Marc-Antoine** : Sans commentaire ? Josiane, tu me demandes de me bâillonner moi-même.
 
 **Josiane** : Oui. Rien que la voix. Dans trois minutes, on est à l'antenne.
 
@@ -280,7 +280,7 @@
 
 **Élise** : Castan a écrit : « Merci. Ma femme sait tout. Elle est là. » Je n'ai pas pu répondre.
 
-**Gaspard** : Parfois, le silence est la réponse la plus juste. Gardez le message.
+**Gaspard** : Parfois, le silence est la réponse la plus juste. Garde le message.
 
 **Bernard** : Autre chose : on vient de me confirmer quelque chose d'inattendu. La mairie de Valmont veut que nous organisions le débat de l'élection municipale.
 
@@ -292,9 +292,9 @@
 
 **Gaspard** : Pas Marc-Antoine, trop sensible aux sourires. Nadia et moi pensons à quelqu'un qui sait écouter.
 
-**Élise** : Vous me regardez, là ? Attendez, ne me dites pas que...
+**Élise** : Tu me regardes, là ? Attends, ne me dis pas que...
 
-**Gaspard** : Si. Rentrez chez vous ce soir, dormez, et lundi, on commence par les règles du jeu.
+**Gaspard** : Si. Rentre chez toi ce soir, dors, et lundi, on commence par les règles du jeu.
 
 **Bernard** : Félicitations, mademoiselle Varenne. Une dernière chose : ne me coûtez pas un autre procès.
 
@@ -315,7 +315,7 @@
 | 7 | chercher un troisième chemin | B2 | [설득] 세 번째 길을 찾다 | 장면 4 |
 | 8 | Vous aurez toujours le droit de vous retirer. | B2 | [설득] 언제든 물러날 권리가 있어요 | 장면 4 |
 | 9 | Je ne peux pas le promettre. | B1 | [협상] 약속드릴 수 없습니다 | 장면 5 |
-| 10 | Mais sur ce qui vous identifie, oui. | C1 | [협상] 하지만 식별되는 부분에는 가능합니다 | 장면 5 |
+| 10 | Je ne peux pas vous donner un droit de relecture. | B2 | [협상] 검수권은 드릴 수 없습니다 | 장면 5 |
 | 11 | Vous avez eu peur, c'est tout à fait humain. | B2 | [공감] 두려우셨던 건 아주 인간적이에요 | 장면 5 |
 | 12 | absence de nécessité impérieuse | C1 | [법률] 절박한 필요의 부재 | 장면 7 |
 | 13 | n'est pas proportionnée au but poursuivi | C1 | [법률] 추구하는 목적에 비례하지 않는다 | 장면 7 |
@@ -387,7 +387,7 @@
 
 ### 장면 3. Reformuler la peur — 공원 오솔길, 이어서
 
-**Élise** : 제가 잘 요약한다면, 그 남자가 따님 이름을 말했고 더는 안전하지 않다고 느끼시는 거죠.
+**Élise** : 제가 잘 요약한다면, 그 남자가 따님 얘기를 꺼냈고 더는 안전하지 않다고 느끼시는 거죠.
 
 **Castan** : 네. 위협은 안 했지만 마찬가지였어요.
 
@@ -511,7 +511,7 @@
 
 **Élise** : 지연 인정이요? 어제까지만 해도 전부 부인했잖아요.
 
-**Nadia** : 부인이라기보다 해명이야. 2년째 예산 부족을 이유로 들어.
+**Nadia** : 부인이라기보다 해명이에요. 2년째 예산 부족을 이유로 들어요.
 
 **Cazals** : 바로 그런 답변이 방송에서 전문 낭독되어야 하는 종류입니다.
 

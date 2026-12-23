@@ -5,7 +5,7 @@
 @skill: 속보 진행과 불확실성 표현 ("현재 추정으로는", "아직 단정할 수 없다", "확정 시 정정")
 @daily: 피자 배달 주문 전화, 심야 택시
 @level: B2 (불확실성·유보 표현, 속보 어휘)
-@summary: 시장 선거 개표 밤. 편집부는 "아직 모른다"를 정직하게 말하는 방법을 정하고, 득표 차가 0.8포인트로 좁혀지는 동안 추정과 확정을 구분해 생방송을 진행한다. 마르슬랭이 결과에 의문을 제기하자 마르크앙투안은 증거를 묻고, 들로네는 재집계를 거쳐 결과를 받아들인다. 새벽, 야니스에게 장관 카레르의 목소리라는 의심스러운 음성 파일이 도착하며 다음 시즌의 사건이 시작된다.
+@summary: 시장 선거 개표 밤. 편집부는 "아직 모른다"를 정직하게 말하는 방법을 정하고, 득표 차가 0.8포인트로 좁혀지는 동안 추정과 확정을 구분해 생방송을 진행한다. 마르슬랭이 결과에 의문을 제기하자 마르크앙투안은 증거를 묻고, 들로네는 개표 조서를 확인한 뒤 패배를 인정하겠다고 밝힌다. 새벽, 야니스에게 장관 카레르의 목소리라는 의심스러운 음성 파일이 도착하며 다음 시즌의 사건이 시작된다.
 
 ## 1. Préparer la soirée — 회의실, 17시
 Gaspard: Dernière réunion avant le direct. Ce soir, nous n'avons qu'une consigne : dire ce que nous savons, et seulement cela. || 생방송 전 마지막 회의입니다. 오늘 밤 지침은 하나, 아는 것만, 아는 만큼만 말한다는 겁니다.
@@ -20,22 +20,22 @@ Nadia: Un dernier réflexe : si on se trompe, on corrige tout de suite, à l'ant
 Marc-Antoine: Compris. Je préfère dire « je me corrige » trois fois que de rester silencieux. || 알겠습니다. 침묵하느니 "정정합니다"를 세 번 말하겠어요.
 Gaspard: Bien. Et rappelez-vous : à vingt heures, c'est la fin du vote. Pas une seconde avant pour toute annonce. || 좋아요. 그리고 기억하세요. 이십 시가 투표 종료입니다. 어떤 발표도 일 초라도 앞서선 안 됩니다.
 Josiane: Je cale l'horloge sur celle de la mairie. Nous ouvrons le micro à vingt heures pile. || 시청 시계에 맞춰 둘게요. 이십 시 정각에 마이크를 엽니다.
-Tom: Et côté technique, j'ai trois sources de secours, au cas où une ligne tombe. || 기술 쪽은 회선이 끊길 경우를 대비해 비상 신호원이 세 개 있어요.
+Tom: Et côté technique, j'ai trois lignes de secours, au cas où une ligne tombe. || 기술 쪽은 회선이 끊길 경우를 대비해 비상 회선이 세 개 있어요.
 
 ## 2. Dire l'incertain — 스튜디오 B, 17시 45분
-Clémence: Élise, vous vous souvenez de la première semaine ? Vous disiez « je pense que » sans arrêt. || 엘리즈, 첫 주 기억나요? "제 생각엔"을 쉴 새 없이 말했죠.
+Clémence: Élise, tu te souviens de ta première semaine ? Tu disais « je pense que » sans arrêt. || 엘리즈, 첫 주 기억나요? "제 생각엔"을 쉴 새 없이 말했죠.
 Élise: Oui, et vous m'avez dit : « Le doute est un instrument, pas un défaut. » Je l'ai noté. || 네, 그리고 "의심은 결함이 아니라 도구"라고 하셨죠. 적어 뒀어요.
-Clémence: Ce soir, vous allez le pratiquer. Quelle phrase utilisez-vous quand vous avez un chiffre partiel ? || 오늘 밤 실습하게 될 거예요. 부분 수치만 있을 때 어떤 문장을 쓰죠?
+Clémence: Ce soir, tu vas le pratiquer. Quelle phrase utilises-tu quand tu as un chiffre partiel ? || 오늘 밤 실습하게 될 거예요. 부분 수치만 있을 때 어떤 문장을 쓰죠?
 Élise: « Selon les premières estimations, avec trente pour cent des bulletins dépouillés, madame Mercier serait légèrement devant. » || "첫 추정에 따르면 개표율 삼십 퍼센트 기준으로 메르시에 씨가 근소하게 앞서는 것으로 보입니다."
 Clémence: Très bien : « serait » au conditionnel, un pourcentage de dépouillement, un adverbe de prudence. || 아주 좋아요. 조건법 "serait", 개표율, 신중한 부사.
 Élise: Et quand il est vraiment trop tôt ? « Il est trop tôt pour conclure. » Ça paraît un peu faible. || 그리고 정말 너무 이를 때는요? "결론 내리기엔 이릅니다." 약해 보여요.
 Clémence: Pas du tout, à condition de donner la raison : « Les grands bureaux du centre-ville n'ont pas encore transmis leurs chiffres. » || 전혀요, 이유를 댄다는 조건에서는요. "시내 중심의 큰 투표소들이 아직 수치를 보내지 않았습니다."
 Élise: Une raison, c'est ce qui rend l'incertitude crédible. || 이유가 불확실성을 믿을 만하게 만들죠.
-Clémence: Exactement. Dernier outil : « sous réserve de confirmation ». Dites-le dès que vous annoncez quelque chose de non définitif. || 맞아요. 마지막 도구는 "확인을 전제로". 확정되지 않은 걸 알릴 때마다 말하세요.
+Clémence: Exactement. Dernier outil : « sous réserve de confirmation ». Dis-le dès que tu annonces quelque chose de non définitif. || 맞아요. 마지막 도구는 "확인을 전제로". 확정되지 않은 걸 알릴 때마다 말하세요.
 Élise: « Sous réserve de confirmation par la commission, l'écart serait de huit cents voix. » || "위원회 확인을 전제로 차이는 팔백 표로 추정됩니다."
-Clémence: Parfait. Et si vous avez vraiment peur de vous tromper, vous ralentissez. Le débit est le meilleur signe de sérieux. || 완벽해요. 정말 틀릴까 겁나면 속도를 늦추세요. 말의 속도가 진지함의 가장 좋은 표시예요.
+Clémence: Parfait. Et si tu as vraiment peur de te tromper, tu ralentis. Le débit est le meilleur signe de sérieux. || 완벽해요. 정말 틀릴까 겁나면 속도를 늦추세요. 말의 속도가 진지함의 가장 좋은 표시예요.
 Élise: Je ralentis, je cite la source, je dis ce qui manque. Trois gestes. || 속도를 늦추고, 출처를 대고, 빠진 것을 말한다. 세 가지 동작이네요.
-Clémence: Et le quatrième : vous souriez à la fin, même à la radio. Ça s'entend. || 그리고 네 번째는 끝에 미소 짓는 거예요, 라디오에서도요. 들려요.
+Clémence: Et le quatrième : tu souris à la fin, même à la radio. Ça s'entend. || 그리고 네 번째는 끝에 미소 짓는 거예요, 라디오에서도요. 들려요.
 
 ## 3. La commande de pizzas — 전화 통화, 18시 30분
 Tom: Allô, Pizzeria du Canal ? Je voudrais passer une commande à livrer, pour dix personnes. || 여보세요, 피제리아 뒤 카날이죠? 열 명분 배달 주문을 하고 싶어요.
@@ -77,7 +77,7 @@ Marc-Antoine: Merci. Passons chez monsieur Delaunay, où Yanis nous attend. Yani
 Yanis: Ici, l'ambiance est plus électrique. Plusieurs personnes disent déjà : « on est devant ». || 여기는 더 달아올랐어요. 벌써 "우리가 앞선다"고 말하는 사람들이 여럿 있어요.
 Marc-Antoine: Ont-ils des chiffres officiels pour l'affirmer ? || 그렇게 말할 공식 수치가 있나요?
 Yanis: Non, ils comptent sur leurs propres assesseurs dans les bureaux, ce qui n'est pas un résultat officiel. || 아니요, 각 투표소의 자체 참관인 집계에 의존하고 있어서 공식 결과가 아닙니다.
-Marc-Antoine: Merci de le préciser, Yanis. Nous n'annoncerons rien de non confirmé. À toute à l'heure. || 짚어 줘서 고마워요, 야니스. 확인되지 않은 건 전하지 않겠습니다. 이따 봐요.
+Marc-Antoine: Merci de le préciser, Yanis. Nous n'annoncerons rien de non confirmé. À tout à l'heure. || 짚어 줘서 고마워요, 야니스. 확인되지 않은 건 전하지 않겠습니다. 이따 봐요.
 Josiane: (dans l'oreillette) Marc-Antoine, la commission annonce quarante pour cent dépouillés dans trois minutes. Préparez-vous. || (이어폰으로) 마르크앙투안, 위원회가 삼 분 뒤 개표율 사십 퍼센트를 발표해요. 준비하세요.
 Marc-Antoine: Merci, Josiane. Chers auditeurs, un point d'étape arrive. Nadia, vous avez les données ? || 고마워요, 조지안. 청취자 여러분, 중간 점검이 곧 나옵니다. 나디아, 자료 있나요?
 Nadia: Je les reçois à l'instant. Avec quarante pour cent des bulletins dépouillés, Mercier est à quarante-quatre pour cent, Delaunay à quarante-trois, Marcellin à treize. || 방금 받았어요. 개표율 40퍼센트에서 메르시에 44퍼센트, 들로네 43퍼센트, 마르슬랭 13퍼센트입니다.
@@ -143,14 +143,14 @@ Nadia: Nous ne le diffusons pas, nous ne le citons pas, nous ne le partageons pa
 Gaspard: D'accord. Rédaction à neuf heures demain, tous présents. Cette histoire commence mal, et probablement pas seule. || 알겠습니다. 내일 아홉 시 편집회의, 전원 참석. 이 이야기는 나쁘게 시작하고 아마 혼자 오지 않을 겁니다.
 Yanis: Je garde le fichier hors ligne, dans un dossier isolé. || 파일은 오프라인으로, 격리된 폴더에 보관할게요.
 Élise: Moi, je rentre. Mais je ne vais pas beaucoup dormir. || 저는 갈게요. 하지만 잠은 별로 못 잘 것 같아요.
-Gaspard: Personne ne dormira beaucoup cette saison, mademoiselle Varenne. Allez, un taxi, ce soir, sur le compte de la radio. || 이번 시즌에 푹 자는 사람은 없을 겁니다, 바렌 씨. 자, 오늘 밤은 방송국 비용으로 택시를 타세요.
+Gaspard: Personne ne dormira beaucoup cette saison, Élise. Allez, prends un taxi ce soir, aux frais de la radio. || 이번 시즌에 푹 자는 사람은 없을 거야, 엘리즈. 자, 오늘 밤은 방송국 비용으로 택시 타.
 
 ## 10. Dans le taxi — 심야 택시, 1시 40분
 Le chauffeur: Bonsoir, mademoiselle. Où allons-nous ? || 안녕하세요, 아가씨. 어디로 갈까요?
 Élise: Bonsoir. Rue des Martyrs, dans le neuvième, numéro vingt-trois, s'il vous plaît. || 안녕하세요. 파리 9구 마르티르 거리 23번지로 가 주세요.
 Le chauffeur: Très bien. Vous voulez que je passe par les boulevards ? À cette heure, c'est direct. || 알겠습니다. 대로로 갈까요? 이 시간엔 빠릅니다.
 Élise: Comme vous voulez, tant que c'est rapide. Je suis épuisée. || 편하신 대로요, 빠르기만 하다면요. 너무 지쳤어요.
-Le chauffeur: Vous travaillez tard. C'était la soirée électorale ? J'ai écouté votre radio, tout le long. || 늦게까지 일하시네요. 개표 방송이었나요? 계속 그 라디오를 들었어요.
+Le chauffeur: Vous travaillez tard. C'était la soirée électorale ? J'ai écouté votre radio pendant toute la soirée. || 늦게까지 일하시네요. 개표 방송이었나요? 저녁 내내 그 라디오를 들었어요.
 Élise: Vraiment ? Qu'en avez-vous pensé ? Dites-moi honnêtement. || 정말요? 어땠어요? 솔직하게 말해 주세요.
 Le chauffeur: Honnêtement, j'ai aimé que vous disiez « on ne sait pas encore ». Les autres chaînes annonçaient tout trop vite. || 솔직히 "아직 모릅니다"라고 말해 줘서 좋았어요. 다른 채널들은 너무 빨리 모든 걸 발표했거든요.
 Élise: Merci. C'est le plus beau compliment de la soirée. Je le répéterai demain. || 감사합니다. 오늘 밤 최고의 칭찬이에요. 내일 전하겠습니다.

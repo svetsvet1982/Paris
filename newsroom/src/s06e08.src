@@ -18,7 +18,7 @@ Le pharmacien: Aucun risque. Prenez-en une toutes les trois heures, pas plus de 
 Élise: Très bien. Je vous dois combien ? || 알겠습니다. 얼마예요?
 Le pharmacien: Quatre euros cinquante. Vous avez la carte vitale pour la mutuelle ? || 4유로 50센트입니다. 건강보험 카드 있으세요?
 Élise: Je n'ai pas besoin de la présenter pour ça, n'est-ce pas ? Ce n'est pas une ordonnance. || 이건 제시할 필요 없죠? 처방전도 아니고요.
-Le pharmacien: Exact, c'est en vente libre. Bonne audience, madame, et ménagez votre voix. || 맞아요, 처방 없이 파는 겁니다. 재판 잘 받으세요, 그리고 목소리는 아끼세요.
+Le pharmacien: Exact, c'est en vente libre. Bon courage pour l'audience, madame, et ménagez votre voix. || 맞아요, 처방 없이 파는 겁니다. 재판 힘내세요, 그리고 목소리는 아끼세요.
 Élise: Comment savez-vous que je vais au tribunal ? || 제가 법원에 간다는 걸 어떻게 아세요?
 Le pharmacien: Vous avez votre badge de presse autour du cou, et tout le quartier suit le procès. || 목에 기자증을 걸고 계시고, 동네 사람들이 다 이 재판을 지켜보고 있어요.
 Élise: J'espère que cela vous donne une bonne opinion de la presse. || 그게 언론에 대한 좋은 인상을 주면 좋겠네요.
@@ -58,8 +58,8 @@ Aubrac: En définitive, le préjudice est réel, il est chiffré, et il est dire
 ## 4. La plaidoirie du demandeur, 2 — 법정, 오전
 La présidente: Poursuivez, maître, sur votre second point. || 변호사님, 두 번째 논점을 이어 가십시오.
 Aubrac: Venons-en à la légèreté de l'enquête. La journaliste n'a consacré que sept semaines à un sujet qui exigeait des mois. || 취재의 경솔함으로 넘어가겠습니다. 기자는 몇 달이 필요한 주제에 7주만 썼습니다.
-Nadia: Argument de durée. Il a déjà tenté cela hier, avec toi, et tu as corrigé ton chiffre toi-même. || 기간에 관한 논거야. 어제 너한테도 이미 써 봤지.
-Élise: Et j'ai répondu : un cahier de vérification tenu presque chaque jour. Il ne l'a pas réfuté. || 그래서 내가 대답했잖아, 주장마다 서로 다른 두 근거라고. 그건 반박하지 못했어.
+Nadia: Argument de durée. Il a déjà tenté cela hier, avec toi, et tu as corrigé ton chiffre toi-même. || 기간에 관한 논거야. 어제 너한테도 이미 써 봤고, 네가 직접 숫자를 정정했잖아.
+Élise: Et j'ai répondu : un cahier de vérification tenu presque chaque jour. Il ne l'a pas réfuté. || 그래서 내가 답했잖아, 거의 매일 쓴 검증 일지가 있다고. 그는 그걸 반박하지 못했어.
 Aubrac: On nous dit que le rapport interne est corroboré. Or la pièce six est un courriel sans en-tête, sans origine vérifiable, ce qui change tout. || 내부 보고서가 뒷받침된다고들 합니다. 그러나 증거 6번은 헤더도 검증 가능한 출처도 없는 이메일이고, 그것이 모든 것을 바꿉니다.
 Élise: (à voix basse) « On nous dit que… or… » : c'est la réfutation que tu m'as annoncée. || (낮은 목소리로) "…라고들 하지만, 사실은 …": 네가 말한 반박이 이거네.
 Nadia: Oui, et vois comme elle est fragile : la copie a été signalée par une réserve écrite, et Castan témoigne justement de son contenu. || 맞아, 그런데 얼마나 허술한지 봐: 사본이라는 건 유보 메모로 이미 밝혔고, 카스탕이 바로 그 내용을 증언하잖아.
@@ -67,10 +67,10 @@ Aubrac: Dès lors, la bonne foi ne saurait être retenue, faute de base factuell
 Élise: Il récite les critères de la bonne foi, mais il ne les applique qu'à moitié. || 선의의 기준들을 나열하긴 하는데 반만 적용하고 있어.
 Nadia: Note-le. C'est exactement ce que Cazals fera, en les reprenant un par un. || 적어 둬. 카잘 변호사가 바로 그걸 하나씩 짚을 거야.
 Aubrac: Pour ces raisons, nous demandons au tribunal de condamner la station à cent cinquante mille euros de réparation et à la publication du jugement. || 이상의 이유로, 재판부께서 방송국에 십오만 유로의 배상과 판결 공시를 명하시기를 청구합니다.
-La présidente: La parole est maintenant à la défense. Nous reprendrons après une courte suspension. || 이제 피고 측 차례입니다. 잠시 휴정한 뒤 재개하겠습니다.
+La présidente: Nous entendrons la défense cet après-midi, après la suspension du déjeuner. || 피고 측 변론은 점심 휴정 뒤 오후에 듣겠습니다.
 
 ## 5. Le buffet du palais — 법원 매점, 점심
-Le serveur: Bonjour, je vous écoute. Sandwich, salade ou plat du jour ? || 안녕하세요, 말씀하세요. 샌드위치, 샐러드, 오늘의 요리 중에서요?
+Le serveur: Bonjour, madame. Qu'est-ce que je vous sers ? Sandwich, salade ou plat du jour ? || 안녕하세요. 뭐로 드릴까요? 샌드위치, 샐러드, 오늘의 요리 중에서요?
 Yanis: Deux sandwichs jambon-beurre et un croque-monsieur, s'il vous plaît. || 햄버터 샌드위치 두 개랑 크로크무슈 하나 주세요.
 Le serveur: Pour boire ? Il me reste du jus d'orange pressé et des sodas. || 마실 건요? 생오렌지주스랑 탄산음료가 남아 있어요.
 Nadia: Un jus d'orange pour moi, un thé chaud pour Élise, elle a mal à la gorge. || 저는 오렌지주스, 엘리즈한테는 따뜻한 차 주세요, 목이 아프거든요.
@@ -88,7 +88,7 @@ Le serveur: Prenez le temps, la salle ne se remplit qu'à treize heures. || 천�
 
 ## 6. La plaidoirie de la défense, 1 — 법정, 오후
 Cazals: Madame la Présidente, ma plaidoirie tiendra en une question : la radio a-t-elle agi de bonne foi ? Quatre critères y répondent. || 재판장님, 제 변론은 한 가지 물음으로 이루어집니다. 방송국은 선의로 행동했는가? 네 가지 기준이 이에 답합니다.
-Élise: (à voix basse) Annonce du plan : un critère puis quatre. Il simplifie, c'est élégant. || (낮은 목소리로) 계획 예고: 질문 하나에 기준 네 개. 단순화했네, 세련됐어.
+Élise: (à voix basse) Annonce du plan : une question, quatre critères. Il simplifie, c'est élégant. || (낮은 목소리로) 계획 예고: 질문 하나에 기준 네 개. 단순화했네, 세련됐어.
 Cazals: Le but légitime : informer sur la qualité de l'eau, sujet d'intérêt général par excellence. || 첫째, 정당한 목적입니다. 물의 질에 관한 정보 제공은 더없이 공익적인 주제입니다.
 Nadia: Il a commencé par la thèse, sans détour. Regarde les juges, ils prennent des notes. || 바로 주장부터 시작했어, 돌려 말하지 않고. 판사들 좀 봐, 필기하고 있어.
 Cazals: Deuxième critère : l'absence d'animosité personnelle. La journaliste ne connaissait pas l'entreprise avant cette enquête. || 둘째 기준은 개인적 적의의 부재입니다. 기자는 이 취재 전에는 기업을 알지도 못했습니다.
@@ -109,7 +109,7 @@ Cazals: Oui, Madame la Présidente. On nous parle d'une baisse de contrats, mais
 Élise: (à voix basse) Exactement ce que je me demandais ce matin, sur une autre origine possible. || (낮은 목소리로) 오늘 아침에 내가 궁금해한 바로 그 점이야, 다른 원인이 있을 수 있다는 것.
 Nadia: Oui, et sans chiffre à l'appui, la demande de dommages-intérêts se fragilise. Écoute la suite. || 응, 수치가 뒷받침하지 않으면 손해배상 청구는 약해져. 이어서 들어 봐.
 Élise: Je comprends mieux pourquoi tu insistais sur le lien de cause à effet. || 네가 왜 인과 관계를 강조했는지 이제 알겠어.
-Cazals: Soyons clairs : l'entreprise n'a pas contesté les relevés publics. Elle conteste qu'on les ait portées à la connaissance du public. || 분명히 합시다. 기업은 공개 측정값을 반박하지 않았습니다. 그것이 대중에게 알려졌다는 사실을 문제 삼을 뿐입니다.
+Cazals: Soyons clairs : l'entreprise n'a pas contesté les relevés publics. Elle conteste qu'on les ait portés à la connaissance du public. || 분명히 합시다. 기업은 공개 측정값을 반박하지 않았습니다. 그것이 대중에게 알려졌다는 사실을 문제 삼을 뿐입니다.
 Élise: C'est le cœur de l'affaire, et il le dit en deux phrases. J'aimerais écrire ainsi. || 이게 사건의 핵심인데 두 문장으로 말했네. 나도 그렇게 쓰고 싶어.
 Cazals: Un journaliste n'est pas un greffier : il ne se contente pas d'enregistrer ce que l'on veut bien lui dire. || 기자는 서기가 아닙니다. 사람들이 말해 주고 싶은 것만 기록하는 데 그치지 않습니다.
 Nadia: Phrase à retenir. C'est la voix qui baisse, le silence, puis la formule. || 기억할 문장이야. 목소리가 낮아지고, 침묵, 그다음 문구야.
@@ -123,30 +123,30 @@ Nadia: Tu viens de comprendre le métier d'avocat en cinq minutes. Il reste à a
 La présidente: Une brève réplique, maître, du côté de la partie demanderesse ? || 원고 측에서 짧게 반론하시겠습니까, 변호사님?
 Aubrac: Une seule phrase, Madame la Présidente : la liberté d'informer ne dispense pas d'être exact. || 한 문장뿐입니다, 재판장님. 알릴 자유가 정확해야 할 의무를 면해 주지는 않습니다.
 Cazals: Et j'ajouterai une seule phrase : l'exactitude n'exige pas la certitude, elle exige la rigueur. || 저도 한 문장만 더하겠습니다. 정확함은 확실함을 요구하는 것이 아니라 엄밀함을 요구합니다.
-La présidente: Les débats sont clos. L'affaire est mise en délibéré, et le jugement sera rendu dans quinze jours. || 변론을 종결합니다. 사건은 합의 심리에 들어가며, 판결은 보름 뒤에 선고하겠습니다.
-Élise: Quinze jours. Ça paraît à la fois très court et interminable. || 보름이라. 굉장히 짧으면서도 끝이 없을 것 같아.
+La présidente: Les débats sont clos. L'affaire est mise en délibéré, et le jugement sera rendu dans une quinzaine de jours ; le greffe communiquera la date exacte. || 변론을 종결합니다. 사건은 합의 심리에 들어가며, 판결은 약 보름 뒤에 선고하겠습니다. 정확한 날짜는 서기관실이 알려 드릴 것입니다.
+Élise: Une quinzaine de jours. Ça paraît à la fois très court et interminable. || 보름 남짓이라. 굉장히 짧으면서도 끝이 없을 것 같아.
 Nadia: Tu en profiteras pour dormir. Et pour répondre à Mathilde, elle voulait te parler d'un déplacement. || 그동안 잠도 자고. 그리고 마틸드한테 답해 줘, 출장 얘기를 하고 싶어 했어.
-Élise: Dans ce cas, j'écoute, mais pas avant d'avoir mangé quelque chose. || 그렇다면 들을게, 하지만 뭘 좀 먹고 나서.
+Élise: D'accord, j'irai l'écouter, mais après avoir mangé quelque chose. || 알았어, 가서 들어 볼게, 하지만 뭘 좀 먹고 나서.
 Nadia: Mathilde t'attend demain à dix heures, rien d'urgent, juste une proposition. || 마틸드가 내일 10시에 기다려, 급한 건 아니고 제안이 하나 있대.
-Élise: Un déplacement, en pleine attente du verdict ? || 출장이요, 판결을 기다리는 한복판에?
+Élise: Un déplacement, en pleine attente du verdict ? || 출장이라고? 판결을 기다리는 한복판에?
 Nadia: C'est justement pour ne pas tourner en rond. Tu verras, c'est une idée du bureau international. || 맴돌지 않으려고 그러는 거야. 두고 봐, 국제부 아이디어야.
 
 ## 9. Le bilan — 법원 복도, 오후
-Gaspard: Alors, la leçon d'éloquence ? Dites-moi ce que vous avez retenu, et pas seulement les belles phrases. || 그래서 웅변 수업은 어땠어요? 멋진 문장 말고, 기억에 남은 걸 말해 봐요.
-Élise: Que les deux avocats ont la même structure, mais qu'ils ne chargent pas les mêmes maillons. L'un insiste sur le préjudice, l'autre sur la méthode. || 두 변호사의 구조는 같은데 힘을 싣는 고리가 달랐어. 한쪽은 손해에, 다른 쪽은 방법에 무게를 둬.
-Gaspard: Et lequel vous a convaincue ? || 그럼 누가 당신을 설득했습니까?
-Élise: Je ne suis pas juge, mais celui qui a répondu à chaque objection a davantage convaincu qu'une image forte. || 나는 판사가 아니지만, 모든 이의에 답한 쪽이 강한 이미지 하나보다 더 설득력 있었어.
+Gaspard: Alors, la leçon d'éloquence ? Dis-moi ce que tu as retenu, et pas seulement les belles phrases. || 그래서 웅변 수업은 어땠어? 멋진 문장 말고, 기억에 남은 걸 말해 봐.
+Élise: Que les deux avocats ont la même structure, mais qu'ils ne chargent pas les mêmes maillons. L'un insiste sur le préjudice, l'autre sur la méthode. || 두 변호사의 구조는 같은데, 힘을 싣는 고리가 달랐어요. 한쪽은 손해에, 다른 쪽은 방법에 무게를 둬요.
+Gaspard: Et lequel t'a convaincue ? || 그럼 누가 널 설득했어?
+Élise: Je ne suis pas juge, mais celui qui a répondu à chaque objection a davantage convaincu qu'une image forte. || 저는 판사는 아니지만, 모든 이의에 답한 쪽이 강한 이미지 하나보다 더 설득력 있었어요.
 Cazals: Merci du compliment, même indirect. Pour être honnête, je n'en suis qu'à moitié sûr. || 간접적이어도 칭찬 고맙습니다. 솔직히 저도 반쯤밖에 확신이 없습니다.
 Élise: Vous n'en êtes sûr qu'à moitié, alors que toute la salle vous écoutait suspendue à vos lèvres ? || 방청석 모두가 숨죽여 듣고 있었는데도 반쯤만 확신하신다고요?
 Gaspard: Vous, maître, de l'hésitation ? Vous m'inquiétez. || 변호사님이 망설이다니요? 걱정이 되는군요.
 Cazals: Un bon avocat doute toujours un peu, sinon il cesse de chercher l'argument manquant. || 좋은 변호사는 늘 조금은 의심합니다, 안 그러면 빠진 논거를 찾기를 멈추니까요.
 Élise: Alors je vais vous imiter : je douterai encore quinze jours, mais en travaillant. || 그럼 저도 따라 하겠습니다. 보름 더 의심하되, 일은 하면서요.
-Gaspard: Voilà un plan sage. Rentrez dormir, votre gorge vous dira merci. || 현명한 계획이군요. 가서 자요, 목이 고마워할 겁니다.
+Gaspard: Voilà un plan sage. Rentre dormir, ta gorge te dira merci. || 현명한 계획이네. 돌아가서 자, 목이 고마워할 거야.
 Élise: Je dormirai, c'est promis, mais après avoir relu mon tableau une dernière fois. || 잘게요, 약속해요, 하지만 표를 마지막으로 한 번 다시 보고 나서요.
 Nadia: Je te rappelle demain pour le déplacement. Prends les pastilles, ne les oublie pas dans ton sac. || 출장 건으로 내일 전화할게. 사탕 챙겨, 가방에 두고 잊지 말고.
 Élise: Promis. À demain, tout le monde, et merci pour ce cours accéléré. || 약속할게. 다들 내일 봐요, 속성 수업 고마워요.
 Cazals: À bientôt, Élise. Retenez surtout ceci : on gagne rarement un procès en une phrase, mais on peut le perdre en une. || 곧 봅시다, 엘리즈. 특히 이걸 기억하세요. 재판은 한 문장으로 이기기 어렵지만 한 문장으로 질 수는 있습니다.
-Gaspard: Retenez-le, Élise, c'est plus utile que tous mes sermons. || 기억해 둬요, 엘리즈, 내 설교 전부보다 유용하니까.
+Gaspard: Retiens-le, Élise, c'est plus utile que tous mes sermons. || 기억해 둬, 엘리즈, 내 설교 전부보다 유용하니까.
 
 ## 10. L'attente — 법원 앞 계단, 저녁
 Yanis: Alors, ton verdict à toi, avant celui de la présidente ? Gagné ou perdu ? || 그래서 재판장보다 먼저 네가 내리는 판결은? 이겼어, 졌어?
@@ -168,12 +168,12 @@ la bonne foi | C1 | [변론] 선의 | 장면 4·6
 la base factuelle | C1 | [변론] 사실적 근거 | 장면 4·6
 imputable à | C1 | [변론] …에 기인하는, …의 탓으로 돌릴 수 있는 | 장면 3
 le préjudice | C1 | [변론] 손해, 피해 | 장면 3·7
-réparation et publication du jugement | C1 | [변론] 배상과 판결 공시 (청구 취지) | 장면 4
+la publication du jugement | C1 | [변론] 판결 공시 (청구 취지) | 장면 4
 mettre une affaire en délibéré | C1 | [법정] 사건을 합의 심리에 부치다 | 장면 8
 condamner aux dépens | C1 | [법정] 소송 비용 부담을 명하다 | 장면 7
 réfuter point par point | C1 | [반박] 하나하나 반박하다 | 장면 5·6
 C'est de bonne guerre | C1 | [반박] 정당한 전술이다, 그럴 만하다 | 장면 6
 Un journaliste n'est pas un greffier | C1 | [변론] 기자는 서기가 아니다 | 장면 7
-Qu'est-ce qui vous amène ? | B1 | [약속] 무슨 일로 오셨어요? | 장면 1
-en vente libre | B2 | [주문] 처방 없이 파는 | 장면 1
+Qu'est-ce qui vous amène ? | B1 | [문의] 무슨 일로 오셨어요? | 장면 1
+en vente libre | B2 | [문의] 처방 없이 파는 | 장면 1
 Vous réglez ensemble ? | A2 | [주문] 같이 계산하세요? | 장면 5

@@ -26,7 +26,7 @@
 
 **Une voyageuse** : Excusez-moi, madame, vous descendez à la prochaine ?
 
-**Élise** : Non, à Gare de l'Est, c'est encore loin. Mais passez, je vais me décaler.
+**Élise** : Non, à Gare de l'Est, dans quatre ou cinq stations. Mais passez, je vais me décaler.
 
 **Une voyageuse** : Merci, c'est gentil. Bon courage, vous avez l'air d'avoir une grosse journée.
 
@@ -80,7 +80,7 @@
 
 **Nadia** : Et troisièmement, tu ne réponds qu'à la question posée, pas à celle que tu redoutes.
 
-**Cazals** : Exactement. Il aimera vous enfermer dans un « oui ou non ». Que ferez-vous ?
+**Cazals** : Exactement. Il cherchera à vous enfermer dans un « oui ou non ». Que ferez-vous ?
 
 **Élise** : Je dirai que je ne peux pas répondre par oui ou non, et je demanderai la permission de préciser.
 
@@ -194,7 +194,7 @@
 
 **Aubrac** : Votre présentateur a parlé en direct d'un « véritable scandale ». Vous l'assumez ?
 
-**Élise** : Si je comprends bien votre question, vous me demandez si ce mot engageait la rédaction. Il a été prononcé à l'improviste ; il ne figurait pas dans mon texte.
+**Élise** : Si je comprends bien votre question, vous me demandez si ce mot engageait la rédaction. Il a été improvisé en direct ; il ne figurait pas dans mon texte.
 
 **Aubrac** : Donc vous le désavouez ?
 
@@ -252,11 +252,11 @@
 
 **Élise** : J'ai cru que mes jambes allaient me lâcher. Et mon « silence coupable », j'ai peur de l'avoir mal défendu.
 
-**Gaspard** : Vous avez reconnu ce qui était excessif sans reculer sur les faits. Les juges se méfient d'un témoin parfait.
+**Gaspard** : Tu as reconnu ce qui était excessif sans reculer sur les faits. Les juges se méfient d'un témoin parfait.
 
-**Élise** : Vous dites ça pour me consoler, Gaspard.
+**Élise** : Tu dis ça pour me consoler, Gaspard.
 
-**Gaspard** : Moi, consoler ? Vous me connaissez mal. Je constate, c'est tout. Un journaliste qui n'a rien à se reprocher est un menteur ou un imbécile.
+**Gaspard** : Moi, consoler ? Tu me connais mal. Je constate, c'est tout. Un journaliste qui n'a rien à se reprocher est un menteur ou un imbécile.
 
 **Yanis** : De là où j'étais, j'ai vu la présidente hocher la tête quand tu as parlé des trois refus.
 
@@ -278,27 +278,27 @@
 
 ### 장면 10. La rame du soir — 지하철 안, 저녁
 
-**Gaspard** : Asseyez-vous, vous avez les traits tirés. Je ne vais pas vous faire un discours.
+**Gaspard** : Assieds-toi, tu as les traits tirés. Je ne vais pas te faire un discours.
 
-**Élise** : Cela change de votre habitude. Qu'est-ce que vous allez me dire, alors ?
+**Élise** : Cela change de tes habitudes. Qu'est-ce que tu vas me dire, alors ?
 
-**Gaspard** : Que votre phrase sur le mot « coupable », je l'aurais voulue dans mon premier cours de journalisme.
+**Gaspard** : Que ta phrase sur le mot « coupable », je l'aurais voulue dans mon premier cours de journalisme.
 
-**Élise** : Alors que vous me répétiez de ne jamais reconnaître une faiblesse devant un adversaire.
+**Élise** : Alors que tu me répétais de ne jamais reconnaître une faiblesse devant un adversaire.
 
 **Gaspard** : Devant un adversaire de mauvaise foi, oui. Devant un juge, la franchise vaut mieux que l'armure.
 
 **Élise** : Et demain, ce sont les plaidoiries. J'ai peur de ne rien comprendre à leur construction.
 
-**Gaspard** : Vous les écouterez comme un reportage : une thèse, des preuves, une conclusion. Le reste, c'est de la dentelle.
+**Gaspard** : Tu les écouteras comme un reportage : une thèse, des preuves, une conclusion. Le reste, c'est de la dentelle.
 
-**Élise** : Vous êtes étonnamment rassurant ce soir, Gaspard. Il va falloir que je me méfie.
+**Élise** : Tu es étonnamment rassurant ce soir, Gaspard. Il va falloir que je me méfie.
 
-**Gaspard** : Méfiez-vous, oui. Demain, je recommence à être insupportable, c'est promis.
+**Gaspard** : Méfie-toi, oui. Demain, je recommence à être insupportable, c'est promis.
 
 **Élise** : Alors à demain, mon grincheux préféré.
 
-**Gaspard** : Descendez donc, c'est votre station, et ne répétez pas ça devant Nadia.
+**Gaspard** : Descends donc, c'est ta station, et ne répète pas ça devant Nadia.
 
 ---
 
@@ -323,7 +323,7 @@
 | 15 | Ce n'était pas une trahison, c'était un avertissement | C1 | [변론] 배신이 아니라 경고였다 | 장면 8 |
 | 16 | Qu'est-ce que ce sera ? | A2 | [주문] 뭐로 드릴까요? | 장면 2 |
 | 17 | Vous payez par carte ou en espèces ? | A2 | [주문] 카드로 하세요, 현금으로 하세요? | 장면 2 |
-| 18 | Vous descendez à la prochaine ? | A2 | [약속] 다음 역에서 내리세요? | 장면 1 |
+| 18 | Vous descendez à la prochaine ? | A2 | [문의] 다음 역에서 내리세요? | 장면 1 |
 
 ---
 
@@ -341,7 +341,7 @@
 
 **Une voyageuse** : 실례합니다, 다음 역에서 내리세요?
 
-**Élise** : 아니요, 동역에서 내려요, 아직 멀었어요. 그래도 지나가세요, 제가 비켜 드릴게요.
+**Élise** : 아니요, 동역에서 내려요, 네다섯 정거장 남았어요. 그래도 지나가세요, 제가 비켜 드릴게요.
 
 **Une voyageuse** : 고마워요, 친절하시네요. 힘내세요, 큰일이 있는 날 같아 보여요.
 
@@ -395,7 +395,7 @@
 
 **Nadia** : 그리고 셋째, 걱정하는 질문이 아니라 던져진 질문에만 대답하는 거야.
 
-**Cazals** : 그렇습니다. 그는 당신을 "예/아니오"에 가두고 싶어 할 겁니다. 어떻게 하시겠습니까?
+**Cazals** : 그렇습니다. 그는 당신을 "예/아니오"에 가두려 할 겁니다. 어떻게 하시겠습니까?
 
 **Élise** : "예/아니오로는 답할 수 없다"고 말하고, 설명해도 되는지 허락을 구하겠습니다.
 
@@ -485,7 +485,7 @@
 
 **Aubrac** : 보세요, 바렌 양, 벌써 기억이 당신을 배신하고 있습니다.
 
-**Élise** : 일주일 차이의 착오를 바로 바로잡았습니다. 부정확한 채로 두느니 제가 직접 정정하는 편이 낫습니다.
+**Élise** : 일주일 차이의 착오를 즉시 바로잡았습니다. 부정확한 채로 두느니 제가 직접 정정하는 편이 낫습니다.
 
 **Aubrac** : 이 업계에서 경력이 짧으시죠. 이 정도 규모의 취재를 혼자 해 본 건 몇 건입니까?
 
@@ -567,11 +567,11 @@
 
 **Élise** : 다리가 풀리는 줄 알았어. 그리고 "죄 있는 침묵"은 제대로 방어하지 못한 것 같아 걱정돼.
 
-**Gaspard** : 과한 부분은 인정하되 사실에서는 물러서지 않았어요. 판사들은 완벽한 증인을 믿지 않습니다.
+**Gaspard** : 과한 부분은 인정하되 사실에서는 물러서지 않았어. 판사들은 완벽한 증인을 믿지 않아.
 
 **Élise** : 위로하려고 하시는 말씀이죠, 가스파르.
 
-**Gaspard** : 내가 위로를? 나를 잘 모르시는군요. 나는 확인할 뿐입니다. 반성할 게 하나도 없는 기자는 거짓말쟁이거나 바보예요.
+**Gaspard** : 내가 위로를? 나를 잘 모르는구나. 나는 확인할 뿐이야. 반성할 게 하나도 없는 기자는 거짓말쟁이거나 바보야.
 
 **Yanis** : 내가 있던 자리에서 보니까 네가 세 번의 거절을 말할 때 재판장이 고개를 끄덕였어.
 
@@ -593,24 +593,24 @@
 
 ### 장면 10. La rame du soir — 지하철 안, 저녁
 
-**Gaspard** : 앉아요, 얼굴이 상했어요. 연설할 생각은 없습니다.
+**Gaspard** : 앉아, 얼굴이 상했어. 연설할 생각은 없어.
 
 **Élise** : 평소와는 다르시네요. 그럼 무슨 말씀을 하실 건가요?
 
-**Gaspard** : "죄 있는"이라는 말에 대한 당신의 문장, 내 첫 저널리즘 수업에서 쓰고 싶었을 만큼이에요.
+**Gaspard** : "죄 있는"이라는 말에 대한 네 문장, 내 첫 저널리즘 수업에서 쓰고 싶었을 만큼이야.
 
 **Élise** : 상대 앞에서 약점은 절대 인정하지 말라고 늘 말씀하셨으면서요.
 
-**Gaspard** : 악의적인 상대 앞에서는 그렇죠. 판사 앞에서는 갑옷보다 솔직함이 낫습니다.
+**Gaspard** : 악의적인 상대 앞에서는 그렇지. 판사 앞에서는 갑옷보다 솔직함이 나아.
 
 **Élise** : 그리고 내일은 변론이에요. 변론의 구성을 하나도 이해하지 못할까 봐 걱정돼요.
 
-**Gaspard** : 르포처럼 들으세요. 주장, 증거, 결론. 나머지는 레이스 장식입니다.
+**Gaspard** : 르포처럼 들어. 주장, 증거, 결론. 나머지는 레이스 장식이야.
 
 **Élise** : 오늘 밤은 놀랄 만큼 안심되게 해 주시네요, 가스파르. 경계해야겠어요.
 
-**Gaspard** : 그래요, 경계하세요. 내일부터는 다시 견딜 수 없는 사람이 될 테니, 약속하죠.
+**Gaspard** : 그래, 경계해. 내일부터는 다시 견딜 수 없는 사람이 될 테니, 약속하지.
 
 **Élise** : 그럼 내일 뵈어요, 제가 제일 좋아하는 투덜이 씨.
 
-**Gaspard** : 어서 내려요, 당신 역이에요, 그리고 나디아 앞에서는 그 말 하지 마요.
+**Gaspard** : 어서 내려, 네 역이야, 그리고 나디아 앞에서는 그 말 하지 마.

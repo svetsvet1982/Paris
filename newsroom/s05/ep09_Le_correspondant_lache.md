@@ -148,7 +148,7 @@
 
 **Yanis** : Admettons. Mais comment le dire en trois phrases à un auditeur pressé ?
 
-**Mathilde** : Première phrase : des ministres décident à huis clos de ce que chaque pays versera. Deuxième : cela se traduit en impôts ou en coupes ailleurs. Troisième : seul un envoyé sur place peut dire qui a cédé quoi.
+**Mathilde** : Un : des ministres fixent à huis clos ce que chaque pays versera. Deux : cela se traduit en impôts ou en coupes. Trois : seul un envoyé sur place dit qui a cédé quoi.
 
 **Nadia** : J'ajouterais une quatrième : il y a deux positions défendables, et nous devons les présenter avec la même rigueur.
 
