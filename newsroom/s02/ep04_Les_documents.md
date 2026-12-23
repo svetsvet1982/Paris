@@ -238,7 +238,7 @@
 
 **Nadia** : Le trois est une note interne. On ne peut la croire que si deux sources distinctes la confirment.
 
-**Yanis** : Pour le logo, j'ai retrouvé la version ancienne dans les archives du site, datée de l'année précédente.
+**Yanis** : Pour le logo, j'ai retrouvé la version ancienne dans les archives du site, datée d'il y a trois ans.
 
 **Élise** : Donc le document deux est possible, même si rien n'est définitif.
 
@@ -575,7 +575,7 @@
 
 **Nadia** : 3번은 내부 메모야. 서로 다른 두 취재원이 확인해야만 믿을 수 있어.
 
-**Yanis** : 로고는 사이트 자료실에서 옛 버전을 찾았어, 전년도 날짜가 붙어 있어.
+**Yanis** : 로고는 사이트 자료실에서 옛 버전을 찾았어, 3년 전 날짜가 붙어 있어.
 
 **Élise** : 그럼 2번 문서는 가능성은 있지만 확정은 아니네요.
 
