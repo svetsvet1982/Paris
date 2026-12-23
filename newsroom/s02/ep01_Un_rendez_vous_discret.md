@@ -172,7 +172,7 @@
 
 **Castan** : C'est exactement ça. J'ai une fille de huit ans, et j'ai un crédit sur vingt ans.
 
-**Élise** : Alors je ne vous demanderai rien qui vous mette en danger sans que vous en soyez d'accord.
+**Élise** : Alors je ne vous demanderai rien qui vous mette en danger sans que vous soyez d'accord.
 
 **Castan** : Vous dites ça maintenant. Que se passera-t-il si votre rédacteur en chef vous ordonne de me nommer ?
 
@@ -204,7 +204,7 @@
 
 **Castan** : Je le savais. Mais pas avant que j'aie mis ma famille à l'abri.
 
-**Élise** : Alors faisons ainsi : je ne les appellerai pas sans vous en avertir au moins quarante-huit heures à l'avance.
+**Élise** : Alors faisons ainsi : je ne les appellerai pas sans vous avertir au moins quarante-huit heures à l'avance.
 
 **Castan** : Quarante-huit heures, c'est court. Mais c'est mieux que rien.
 
@@ -572,11 +572,11 @@
 
 ### 장면 9. Le compte rendu — salle de rédaction, 20 h
 
-**Gaspard** : 그래, 왔어? 네가 커피 앞에 혼자 남았을까 슬슬 상상하고 있었다.
+**Gaspard** : 그래, 왔어? 네가 커피 앞에 혼자 남았을까 슬슬 상상하고 있었어.
 
 **Élise** : 왔어요. 본인 말로는 발몽 정수장 관리 엔지니어가 맞아요.
 
-**Nadia** : 본인 말로는이지. 그가 진실을 말한다는 증거는 아직 없잖아.
+**Nadia** : 본인 말일 뿐이지. 그가 진실을 말한다는 증거는 아직 없잖아.
 
 **Élise** : 알아요. 오늘 밤은 아무것도 안 보여 줬지만, 방법은 설명했어요. 높은 수치를 보내기 전에 뺀다고요.
 

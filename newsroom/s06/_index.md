@@ -120,7 +120,7 @@
 | Merci à… | A2 | [인터뷰] …에게 감사드립니다 | 12 |
 | mettre le feu aux poudres | C1 | [반박] 불씨를 붙이다 | 11 |
 | mettre une affaire en délibéré | C1 | [법정] 사건을 합의 심리에 부치다 | 8 |
-| Le micro n'est pas un public, c'est une oreille | C1 | [제안] 마이크는 청중이 아니라 한 쌍의 귀다 | 12 |
+| Le micro n'est pas un public, c'est une oreille | C1 | [제안] 마이크는 청중이 아니라 귀 하나다 | 12 |
 | une montée progressive | C1 | [협상] 점진적 증액 | 9 |
 | **N** | | | |
 | ne m'en veuillez pas | B2 | [사과] 원망하지 마세요 | 4 |

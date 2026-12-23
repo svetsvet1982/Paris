@@ -224,7 +224,7 @@
 
 **L'hydrologue** : Alors rapprochez-les. Un pic isolé, c'est suspect ; une courbe qui monte puis redescend, c'est naturel.
 
-**Élise** : Je peux vous les envoyer en confidence, en cachant les en-têtes ?
+**Élise** : Je peux vous les envoyer en confidence, en masquant les logos ?
 
 **L'hydrologue** : Oui, mais je ne signerai rien. Mon avis restera un avis, pas une expertise officielle.
 
@@ -435,11 +435,11 @@
 
 **La vendeuse** : 만들어 드릴게요. 이름만 알려 주세요.
 
-**Élise** : 네가 처리하는 동안 3번 문서 표에 하나 더 적어 둘게.
+**Élise** : 네가 처리하는 동안 3번 문서 표에 하나 더 적어 둘게요.
 
 **Yanis** : 5분도 일에서 못 떨어져? 샌드위치 앞에서도.
 
-**Élise** : 질문이 머릿속에서 맴돌 때는 못 해. 왜 어떤 페이지는 여백이 더 넓지?
+**Élise** : 질문이 머릿속에서 맴돌 때는 못 해요. 왜 어떤 페이지는 여백이 더 넓을까요?
 
 **Yanis** : 복사 방식 때문일 수도 있고, 아니면 두 문서를 붙여서일 수도 있어.
 
@@ -457,7 +457,7 @@
 
 **Yanis** : 미안, 지나가다가. 이 실험실 로고는 2년 전에 바뀌었어, 파란 띠를 뺐거든.
 
-**Élise** : 그럼 문서는 그 이전 것이거나 옛 서식으로 인쇄된 거네.
+**Élise** : 그럼 문서는 그 이전 것이거나 옛 서식으로 인쇄된 거네요.
 
 **Nadia** : 아니면 좋은 서식이 없는 누군가가 위조했거나. 세 가지 가설을 모두 열어 두자.
 
@@ -561,7 +561,7 @@
 
 **L'hydrologue** : 그럼 맞춰 보세요. 고립된 정점은 의심스럽고, 올라갔다 내려가는 곡선은 자연스럽습니다.
 
-**Élise** : 머리글은 가리고 비공개로 보내 드려도 될까요?
+**Élise** : 로고는 가리고 비공개로 보내 드려도 될까요?
 
 **L'hydrologue** : 네, 하지만 서명은 안 합니다. 제 의견은 의견일 뿐 공식 감정이 아니에요.
 

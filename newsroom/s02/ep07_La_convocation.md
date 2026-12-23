@@ -160,7 +160,7 @@
 
 **Élise** : Et si je dis simplement « je ne sais pas » ?
 
-**Cazals** : Surtout pas, vous sauriez. Dites plutôt : « Je ne suis pas en mesure de répondre à cette question. »
+**Cazals** : Surtout pas : ce serait faux. Dites plutôt : « Je ne suis pas en mesure de répondre à cette question. »
 
 **Gaspard** : Tournure parfaite : polie, sans mensonge, et sans porte entrouverte.
 
@@ -176,7 +176,7 @@
 
 **Cazals** : Mieux. Maintenant, je presse. Êtes-vous sûre ? Vous risquez une amende.
 
-**Élise** : J'en ai conscience, monsieur le juge, et ma réponse reste la même.
+**Élise** : J'en ai conscience, et ma réponse reste la même, monsieur le juge.
 
 **Gaspard** : Elle ne s'explique pas, elle ne s'excuse pas. C'est exactement ce qu'il faut.
 
@@ -214,7 +214,7 @@
 
 **Élise** : Ce n'est pas le scénario le plus probable, et j'ai un avocat. Respirez, s'il vous plaît.
 
-**Castan** : Je ne dors plus. Ma femme croit que j'ai une liaison, tant je sors tard.
+**Castan** : Je ne dors plus. Ma femme croit que j'ai une liaison, à force de me voir sortir si tard.
 
 **Élise** : Vous ne lui avez rien dit ? Peut-être qu'elle pourrait vous soutenir.
 
@@ -230,11 +230,11 @@
 
 **Clémence** : Tu manges à peine. Les sandwiches de la cantine ne sont pourtant pas si mauvais.
 
-**Élise** : Excuse-moi, Clémence, j'ai l'estomac noué depuis ce matin.
+**Élise** : Excusez-moi, Clémence, j'ai l'estomac noué depuis ce matin.
 
 **Clémence** : Je connais ça. En quarante ans, j'ai été convoquée deux fois.
 
-**Élise** : Deux fois ? Tu ne m'en as jamais parlé. Et qu'est-ce que tu as fait ?
+**Élise** : Deux fois ? Vous ne m'en avez jamais parlé. Et qu'est-ce que vous avez fait ?
 
 **Clémence** : La première fois, j'ai parlé trop, et j'ai regretté chaque mot. La seconde, presque rien.
 
@@ -246,7 +246,7 @@
 
 **Clémence** : Pas si tu restes aimable. Le ton fait tout : regarde-le dans les yeux, hoche la tête, et ne cède pas.
 
-**Élise** : Tu as eu peur, les deux fois ?
+**Élise** : Vous avez eu peur, les deux fois ?
 
 **Clémence** : Terriblement. La peur ne disparaît pas, on apprend simplement à lui faire de la place à côté de soi.
 
@@ -318,7 +318,7 @@
 | 2 | Je mesure l'importance de votre question, mais... | B2 | [거절] 질문의 중요성은 이해하지만… | 장면 6 |
 | 3 | Je suis tenu(e) par le secret de mes sources. | B2 | [거절] 저는 취재원 비밀에 구속되어 있습니다 | 장면 6 |
 | 4 | J'en ai conscience, et ma réponse reste la même. | B2 | [거절] 알고 있고 제 답변은 그대로입니다 | 장면 6 |
-| 5 | protection des sources | B2 | [법률] 취재원 보호 | 장면 5 |
+| 5 | la protection de ses sources | B2 | [법률] 취재원 보호 | 장면 5 |
 | 6 | un droit encadré | C1 | [법률] 틀이 정해진 권리 | 장면 5 |
 | 7 | convoquer comme témoin | B2 | [법률] 증인으로 소환하다 | 장면 5 |
 | 8 | prendre rendez-vous avec | A2 | [예약] ~와 약속을 잡다 | 장면 3 |
@@ -337,61 +337,61 @@
 
 ### 장면 1. Le pli recommandé — 뉴스룸, 아침
 
-**Yanis** : 엘리즈, 배달원이 등기 우편을 두고 갔어요. 서명해야 해서 제가 대신 했어요.
+**Yanis** : 엘리즈, 배달원이 등기 우편을 두고 갔어. 서명해야 해서 내가 대신 했어.
 
 **Élise** : 고마워요, 야니스. 어디서 온 거예요? 발신인이 읽히지 않네요.
 
-**Yanis** : 도장에 '발몽 법원'이라고 찍혀 있어요. 골치 아픈 냄새가 나는데요.
+**Yanis** : 도장에 '발몽 법원'이라고 찍혀 있어. 골치 아픈 냄새가 나는데.
 
 **Élise** : 알기도 전에 호들갑 떨지 마요. 종이칼 좀 줘요.
 
-**Yanis** : 여기요… 아니, 여기. 불안하면 아직도 존댓말이 나와요.
+**Yanis** : 여기 있어요… 아니, 여기 있어. 불안하면 아직도 존댓말이 튀어나와.
 
 **Élise** : 그럼 나도 불안한 거네요, 전염되나 봐요. 뭐라고 쓰여 있는지 보죠.
 
-**Nadia** : 둘 다 얼굴이 꽤 창백한데요. 무슨 일이에요?
+**Nadia** : 둘 다 얼굴이 꽤 창백하네. 무슨 일이야?
 
 **Élise** : 소환장이에요. 예심판사가 목요일에 저를 증인으로 부르고 싶대요.
 
-**Nadia** : 증인으로요, 아니면 혐의자로요? 그 단어가 아주 중요해요.
+**Nadia** : 증인으로, 아니면 혐의자로? 그 단어가 아주 중요해.
 
 **Élise** : 증인이에요. 그런데 "문서의 출처를 식별할 수 있는 모든 자료"를 가져오라고 하네요.
 
-**Nadia** : 그러니까 그들이 찾는 건 카스탕이군요. 우리 밖의 누구에게도 말하지 마세요.
+**Nadia** : 그러니까 그들이 찾는 건 카스탕이군. 우리 밖의 누구한테도 말하지 마.
 
 **Yanis** : 저는 아무것도 못 들었어요. 우편물 분류하는 척하고 있었거든요.
 
-**Nadia** : 좋아요. 엘리즈, 소환장을 나한테 주고 가스파르에게 가 봐요. 카잘 변호사에겐 내가 알릴게요.
+**Nadia** : 좋아. 엘리즈, 소환장을 나한테 줘, 그리고 가스파르한테 가 봐. 카잘 변호사한텐 내가 알릴게.
 
 **Élise** : 알겠어요. 별일 아니라고 말하지 않아 줘서 고마워요.
 
 ### 장면 2. Le bureau de Gaspard — 편집장실, 아침
 
-**Gaspard** : 앉아요, 엘리즈. 나디아가 벌써 세 문장으로 요약해 줬어요.
+**Gaspard** : 앉아, 엘리즈. 나디아가 벌써 세 문장으로 요약해 줬어.
 
 **Élise** : 제가 직접 보여 드리고 싶었어요. 이런 걸 가져와서 죄송해요.
 
-**Gaspard** : 사과하지 말아요. 자기 일을 했다고 사과하는 법은 없어요.
+**Gaspard** : 사과하지 마. 자기 일을 했다고 사과하는 법은 없어.
 
 **Élise** : 판사는 누가 문서를 줬는지 알고 싶어 해요. 저는 말할 수 없어요.
 
-**Gaspard** : 할 수 없는 것과 하고 싶지 않은 것은 완전히 같지 않아요.
+**Gaspard** : 할 수 없는 것과 하고 싶지 않은 것은 완전히 같지 않아.
 
 **Élise** : 둘 다예요. 비밀 보장을 약속했고, 그 약속엔 유효기간이 없어요.
 
-**Gaspard** : 좋아요. 그럼 내 원칙입니다. 방송국은 당신을 지지하지만 당신 대신 결정하지는 않아요.
+**Gaspard** : 좋아. 그럼 내 원칙이야. 방송국은 널 지지하지만 널 대신해서 결정하진 않아.
 
 **Élise** : 판사가 계속 고집하면요? 저를 처벌할 수 있나요?
 
-**Gaspard** : 그건 변호사에게 물어볼 질문이에요. 나는 원칙에서는 물러서지 않는다는 것만 알아요.
+**Gaspard** : 그건 변호사에게 물어볼 질문이야. 나는 원칙에서는 물러서지 않는다는 것만 알아.
 
 **Élise** : 베르나르가 뭐라고 할지 걱정되지 않아요?
 
-**Gaspard** : 베르나르가 우리 몫까지 걱정하겠죠. 나는 그의 말을 너무 빨리 듣지 않는 것만 맡았어요.
+**Gaspard** : 베르나르가 우리 몫까지 걱정하겠지. 나는 그의 말을 너무 빨리 듣지 않는 것만 맡았어.
 
 **Élise** : 잠깐만 진지해질 수 있어요?
 
-**Gaspard** : 진지해요. 유머는 내가 떨지 않는 방식이에요. 오늘 안에 카잘과 약속을 잡아요.
+**Gaspard** : 진지해. 유머는 내가 떨지 않는 방식이야. 오늘 안에 카잘과 약속 잡아.
 
 ### 장면 3. Prendre rendez-vous — 뉴스룸 복도, 오전
 
@@ -445,11 +445,11 @@
 
 **Élise** : 그럴 필요 없어요, 야니스. 인턴에서 기자가 된 거지 후원자는 아니잖아요.
 
-**Yanis** : 마침 첫 월급 인상이라서 누군가와 축하하고 싶어요.
+**Yanis** : 마침 첫 월급 인상이라서 누군가와 축하하고 싶어.
 
 **Élise** : 그럼 고마워요, 친절하네요. 그런데 소환장에 대해 아무것도 안 물어봐요?
 
-**Yanis** : 안 물어요. 좋은 동료는 묻고 싶은 것보다 덜 묻는 법이라고 생각했어요.
+**Yanis** : 안 물어. 좋은 동료는 묻고 싶은 것보다 덜 묻는 법이라고 생각했거든.
 
 ### 장면 5. Chez Maître Cazals — 변호사 사무실, 다음 날 아침
 
@@ -481,7 +481,7 @@
 
 **Élise** : 그냥 "모릅니다"라고 하면요?
 
-**Cazals** : 절대 안 됩니다, 아시잖아요. 대신 "그 질문에는 답변드릴 수 없습니다"라고 하세요.
+**Cazals** : 절대 안 됩니다, 사실이 아니니까요. 대신 "그 질문에는 답변드릴 수 없습니다"라고 하세요.
 
 **Gaspard** : 완벽한 표현이군요. 정중하고, 거짓이 없고, 문틈도 열어 두지 않고요.
 
@@ -497,7 +497,7 @@
 
 **Cazals** : 더 낫네요. 이제 압박해 보죠. 확실합니까? 벌금을 물 수 있어요.
 
-**Élise** : 알고 있습니다, 판사님. 제 답변은 그대로입니다.
+**Élise** : 알고 있고 제 답변은 그대로입니다, 판사님.
 
 **Gaspard** : 해명도 사과도 하지 않는군요. 바로 필요한 태도입니다.
 
@@ -509,9 +509,9 @@
 
 **Élise** : 아니요, 같은 문구로 갑니다. 성격이 어떻든 취재원에 대한 어떤 설명도 하지 않겠습니다.
 
-**Cazals** : 완벽합니다. 판사가 화를 내도 목소리는 낮게, 손은 탁자 위에 편평하게 두세요.
+**Cazals** : 완벽합니다. 판사가 화를 내도 목소리는 낮게, 손은 탁자 위에 평평하게 두세요.
 
-**Gaspard** : 목요일엔 나도 같이 가지만 복도에 있을 겁니다.
+**Gaspard** : 목요일엔 나도 같이 가지만 복도에 있을 거야.
 
 **Élise** : 고맙습니다. 준비된 문장이 있으니 덜 외로운 기분이 드네요.
 
@@ -535,7 +535,7 @@
 
 **Élise** : 그럴 가능성은 크지 않고, 저에겐 변호사가 있어요. 숨 좀 쉬세요.
 
-**Castan** : 잠을 못 자요. 아내는 제가 밤늦게 나가서 바람피우는 줄 알아요.
+**Castan** : 잠을 못 자요. 밤늦게 나가는 걸 하도 봐서 아내는 제가 바람피우는 줄 알아요.
 
 **Élise** : 아내분께 아무 말도 안 하셨어요? 어쩌면 힘이 되어 주실 수도 있잖아요.
 
@@ -555,7 +555,7 @@
 
 **Clémence** : 알아, 그 기분. 사십 년 동안 두 번 소환당했거든.
 
-**Élise** : 두 번이나요? 한 번도 말 안 했잖아요. 그래서 어떻게 했어요?
+**Élise** : 두 번이나요? 한 번도 말 안 했잖아요. 그래서 어떻게 하셨어요?
 
 **Clémence** : 첫 번째엔 너무 많이 말했고 한마디 한마디 후회했어. 두 번째엔 거의 말하지 않았지.
 
@@ -567,7 +567,7 @@
 
 **Clémence** : 상냥함을 유지하면 아니야. 말투가 전부지. 눈을 보고, 고개를 끄덕이고, 양보하지는 마.
 
-**Élise** : 두 번 다 무서웠어요?
+**Élise** : 두 번 다 무서우셨어요?
 
 **Clémence** : 엄청나게. 두려움은 사라지지 않아, 곁에 자리를 내주는 법을 배울 뿐이야.
 
@@ -603,28 +603,28 @@
 
 ### 장면 10. Rentrer avec Nadia — 지하철역, 저녁
 
-**Nadia** : 엘리즈도 7호선 타요? 같이 한참 가겠네요.
+**Nadia** : 엘리즈도 7호선 타? 같이 한참 가겠네.
 
 **Élise** : 네, 오페라까지 가고 환승해요. 오늘 밤은 사람이 정말 많네요.
 
-**Nadia** : 퇴근 시간이니까요. 저기 빈자리 있어요, 앉아요.
+**Nadia** : 퇴근 시간이잖아. 저기 빈자리 있어, 앉아.
 
 **Élise** : 아니에요, 나디아가 앉아요. 지친 건 나디아잖아요.
 
-**Nadia** : 고마워요. 낮부터 엘리즈 청취 생각만 하고 있어요.
+**Nadia** : 고마워. 낮부터 엘리즈 청취 생각만 하고 있어.
 
 **Élise** : 저도요, 그래도 이제 제 문장이 있어요. 노래처럼 머릿속에서 되풀이해요.
 
-**Nadia** : 말해 봐요, 그냥 한번 들어 보게.
+**Nadia** : 말해 봐, 그냥 한번 들어 보게.
 
 **Élise** : 질문의 중요성은 이해하지만 그 질문에는 답변드릴 수 없습니다.
 
-**Nadia** : 완벽해요. 억양이 월요일보다 훨씬 확신에 차 있어요.
+**Nadia** : 완벽해. 억양이 월요일보다 훨씬 확신에 차 있어.
 
 **Élise** : 두려움 때문이에요. 리듬을 주거든요.
 
-**Nadia** : 오늘 밤엔 푹 자고 노트는 다시 읽지 마요. 내일은 그 문장만 되풀이하면 돼요.
+**Nadia** : 오늘 밤엔 푹 자고 노트는 다시 읽지 마. 내일은 그 문장만 되풀이하면 돼.
 
 **Élise** : 약속해요. 제가 내릴 역은 다음이에요. 내일 봐요, 나디아.
 
-**Nadia** : 내일 봐요, 청취 잘 해내요. 스튜디오 메신저에서 팀 전체와 함께 있을게요.
+**Nadia** : 내일 봐, 청취 잘 해내. 스튜디오 메신저에서 팀 전체와 함께 있을게.

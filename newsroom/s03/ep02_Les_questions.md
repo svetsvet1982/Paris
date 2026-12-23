@@ -38,7 +38,7 @@
 
 **Clémence** : Avec plaisir. Retrouvons-nous dans une heure, après ma pause. Apporte un brouillon.
 
-**Gaspard** : Nadia, vous relirez ses brouillons avant qu'ils partent chez les candidats ?
+**Gaspard** : Nadia, tu reliras ses brouillons avant qu'ils partent chez les candidats ?
 
 **Nadia** : Bien sûr. Mais je préviens : j'enlèverai toute question qui sent le piège ou l'avis du journaliste.
 
@@ -66,11 +66,11 @@
 
 **L'agent** : Non, c'est gratuit. Tapez votre code, voilà. Et la prochaine fois, vous recevrez un message d'alerte.
 
-**Élise** : Merci beaucoup, vous m'avez sauvé ma journée.
+**Élise** : Merci beaucoup, vous m'avez sauvé la journée.
 
 ### 장면 3. Ouvert ou fermé ? — 클레망스의 자리, 오전 늦게
 
-**Clémence** : Montre-moi ton brouillon. Hum… « Le maire a-t-il tenu ses promesses sur le logement ? » Réponse possible ?
+**Clémence** : Montre-moi ton brouillon. Hum… « La maire a-t-elle tenu ses promesses sur le logement ? » Réponse possible ?
 
 **Élise** : Oui ou non. C'est une question fermée, je le sais bien.
 
@@ -84,7 +84,7 @@
 
 **Clémence** : Voilà, la règle du sandwich : une question ouverte pour lancer, une fermée pour vérifier, une ouverte pour expliquer.
 
-**Élise** : Donc : « Comment avez-vous voulu loger les jeunes ? » puis « Combien de logements ? », puis « Pourquoi ce chiffre ? »
+**Élise** : Donc : « Comment avez-vous cherché à loger les jeunes ? » puis « Combien de logements ? », puis « Pourquoi ce chiffre ? »
 
 **Clémence** : Très bien. Garde « pourquoi » pour la fin, sinon le candidat se justifie sans avoir rien dit de concret.
 
@@ -120,7 +120,7 @@
 
 **Yanis** : Oui. Deux cents messages depuis hier. Les gens ont envie de poser eux-mêmes leurs questions aux candidats.
 
-**Élise** : Et ce sont des vraies questions ou des slogans déguisés ?
+**Élise** : Et ce sont de vraies questions ou des slogans déguisés ?
 
 **Yanis** : Moitié-moitié. Beaucoup commencent par « Pourquoi vous ne faites rien pour… ». C'est déjà une accusation.
 
@@ -138,7 +138,7 @@
 
 **Nadia** : J'ai relu ta liste. Celle-ci me pose problème : « Ne pensez-vous pas que votre bilan est désastreux ? »
 
-**Élise** : Je voulais forcer le candidat à se défendre. Je ne m'en suis pas rendu compte.
+**Élise** : Je voulais forcer le candidat à se défendre. Je ne m'en étais pas rendu compte.
 
 **Nadia** : C'est une question orientée. Le mot « désastreux » contient déjà ton jugement.
 
@@ -343,7 +343,7 @@
 
 **Élise** : 주제당 몇 개씩 써야 하죠?
 
-**Gaspard** : 여섯 개, 그중 둘은 예비로요. 후보가 딴소리를 하면 꼭 하나는 소용없어지거든요.
+**Gaspard** : 여섯 개, 그중 둘은 예비로 해. 후보가 딴소리를 하면 꼭 하나는 소용없어지거든.
 
 **Clémence** : 그리고 알아 두렴, 질문의 질은 길이가 아니라 그것이 이끌어 내는 답으로 가늠돼.
 
@@ -351,11 +351,11 @@
 
 **Clémence** : 기꺼이. 한 시간 뒤 내 휴식 끝나고 만나자. 초안을 가져와.
 
-**Gaspard** : 나디아, 후보들에게 가기 전에 초안을 검토해 주겠어요?
+**Gaspard** : 나디아, 후보들에게 가기 전에 초안을 검토해 줄래?
 
 **Nadia** : 물론이죠. 단, 미리 말해 두는데, 함정이나 기자의 의견 냄새가 나는 질문은 전부 지울 거예요.
 
-**Élise** : 저도 그걸 바라요. 방송 중보다 지금 고쳐 주는 편이 낫습니다.
+**Élise** : 저도 그걸 바라요. 방송 중보다 지금 고쳐 주는 편이 나아요.
 
 ### 장면 2. Un billet pour le métro — 지하철역 창구, 오전
 
@@ -417,7 +417,7 @@
 
 **Yanis** : 엘리즈, 이쪽이야! 창가 자리 잡아 놨어. 배고파?
 
-**Élise** : 배고파 죽겠어. 오전이 길었거든. 질문하는 법을 배우느라 한 시간 썼어.
+**Élise** : 배고파 죽겠어요. 오전이 길었거든요. 질문하는 법을 배우느라 한 시간 썼어요.
 
 **Le serveur** : 안녕하세요. 정하셨어요, 아니면 시간이 좀 더 필요하세요?
 
@@ -429,21 +429,21 @@
 
 **Yanis** : 저는 연어로 하고 식후에 커피 주세요. 너 디저트 안 먹어?
 
-**Élise** : 나중에 볼게. 그래, 네가 SNS에서 청취자 메시지를 모으고 있다며?
+**Élise** : 나중에 볼게요. 그런데 SNS에서 청취자 메시지를 모으고 있다면서요?
 
 **Yanis** : 응. 어제부터 200통이 왔어. 사람들이 후보에게 직접 질문하고 싶어 해.
 
-**Élise** : 진짜 질문이야, 아니면 슬로건을 질문으로 위장한 거야?
+**Élise** : 진짜 질문이에요, 아니면 슬로건을 질문으로 위장한 거예요?
 
 **Yanis** : 반반이야. 많은 게 “왜 아무것도 안 하나요…”로 시작해. 이미 비난이지.
 
-**Élise** : 그럼 내용은 바꾸지 말고 중립적인 질문으로 고쳐야겠네.
+**Élise** : 그럼 내용은 바꾸지 말고 중립적인 질문으로 고쳐야겠네요.
 
 **Le serveur** : 요리 나왔습니다. 뜨거우니 조심하세요. 필요한 거 더 있으세요?
 
 **Yanis** : 아뇨, 괜찮습니다. 소금 좀 건네줄래?
 
-**Élise** : 자. 있잖아, 메시지로 봤을 때 젊은 유권자한테는 어떤 주제가 제일 중요해?
+**Élise** : 여기요. 그런데 메시지로 봤을 때 젊은 유권자한테는 어떤 주제가 제일 중요해요?
 
 **Yanis** : 단연 주거야. 그다음은 야간 교통. 예산에 대해 쓰는 사람은 거의 없어.
 
@@ -451,11 +451,11 @@
 
 **Nadia** : 네 목록을 다시 읽었어. 이게 문제야. “당신의 성과가 참담하다고 생각하지 않으십니까?”
 
-**Élise** : 후보가 방어하도록 몰아붙이려던 거였어. 눈치채지 못했네.
+**Élise** : 후보가 방어하도록 몰아붙이려던 거였어요. 눈치채지 못했네요.
 
 **Nadia** : 유도 질문이야. “참담한”이라는 단어에 이미 네 판단이 들어 있어.
 
-**Élise** : 그럼 중립화할게. “6년 임기에서 어떤 성과를 평가하십니까?”
+**Élise** : 그럼 중립화할게요. “6년 임기에서 어떤 성과를 평가하십니까?”
 
 **Nadia** : 나아졌지만 너무 막연해. 분야, 수치, 기간을 구체화해.
 
@@ -463,11 +463,11 @@
 
 **Nadia** : 더 반듯하네. 인용 전에 공식 수치를 확인해. 출처는 어디 거야?
 
-**Élise** : 도청 통계야, 3월에 발표된 거. 여기 있어.
+**Élise** : 도청 통계예요, 3월에 발표된 거요. 여기 있어요.
 
 **Nadia** : 좋아. 그런데 이중 의도가 담긴 질문도 조심해. “세금을 올리지 않고 이 사업을 어떻게 재원 조달합니까?”
 
-**Élise** : 세금을 올려선 안 된다고 전제하는 거네, 맞아?
+**Élise** : 세금을 올려선 안 된다고 전제하는 거네요, 맞죠?
 
 **Nadia** : 정확해. 이렇게 바꿔. “이 사업은 어떻게, 어떤 재원으로 마련합니까?” 후보가 선택하게 두는 거지.
 
@@ -479,53 +479,53 @@
 
 ### 장면 6. La relance — 스튜디오 조정실, 늦은 오후
 
-**Josiane** : 후보가 피한다고 해 보죠. 되묻기 전에 시간을 얼마나 둘 거예요?
+**Josiane** : 후보가 피한다고 해 보자. 되묻기 전에 시간을 얼마나 둘 거야?
 
-**Élise** : 10초쯤이요. 자기가 답을 안 했다는 걸 깨달을 만큼은요.
+**Élise** : 10초쯤요. 자기가 답을 안 했다는 걸 깨달을 만큼은요.
 
-**Josiane** : 방송에서 10초는 영원이에요. 5초면 충분해요. 되묻는 말은 첫 질문보다 짧아야 해요.
+**Josiane** : 방송에서 10초는 영원이야. 5초면 충분해. 되묻는 말은 첫 질문보다 짧아야 해.
 
 **Élise** : 이런 식이요? “제 질문은 구체적이었습니다. 몇 채입니까?”
 
-**Josiane** : 네, 그거예요. 그리고 후보 말을 잘라야 하면 이름을 먼저 불러요. “들로네 후보님, 잠깐만요.”
+**Josiane** : 응, 그거야. 그리고 후보 말을 잘라야 하면 이름을 먼저 불러. “들로네 후보님, 잠깐만요.”
 
 **Élise** : 자르기 전에 이름을 부르는 이유가 뭐죠?
 
-**Josiane** : 후보의 주의를 끌거든요. 이름이 없으면 후보는 계속 말하고 두 사람이 동시에 말하게 돼요.
+**Josiane** : 후보의 주의를 끌거든. 이름이 없으면 후보는 계속 말하고 두 사람이 동시에 말하게 돼.
 
 **Élise** : 적을게요. 이름, 짧은 요청, 되묻기. 그런데 다른 후보가 대답하면요?
 
-**Josiane** : “메르시에 후보님, 곧바로 발언권을 드리겠습니다”라고 해요. 거칠게 끊지는 마요.
+**Josiane** : “메르시에 후보님, 곧바로 발언권을 드리겠습니다”라고 해. 거칠게 끊지는 마.
 
 **Élise** : 규칙은 말하지 않는 사람을 보호하는 역할도 하네요.
 
-**Josiane** : 맞아요. 좋은 진행자는 티 나지 않게 조용히 시키는 사람이에요.
+**Josiane** : 맞아. 좋은 진행자는 티 나지 않게 조용히 시키는 사람이야.
 
 ### 장면 7. Les questions des auditeurs — 편집실, 이튿날 아침
 
 **Yanis** : 내가 추린 거 봐. 청취자 질문 열두 개, 이름과 동네까지 있는 진짜들이야.
 
-**Élise** : 제일 좋은 걸 읽어 줘.
+**Élise** : 제일 좋은 걸 읽어 줘요.
 
 **Yanis** : 생토뱅의 한 부인이 묻네. “어린이집 자리가 나려면 얼마나 기다려야 하나요?”
 
-**Élise** : 훌륭해. 구체적이고 두 후보 모두에게 해당하고 답도 검증할 수 있어.
+**Élise** : 훌륭해요. 구체적이고 두 후보 모두에게 해당하고 답도 검증할 수 있어요.
 
 **Yanis** : 이건 덜 좋아. “낭비하는 시청에 왜 세금을 내야 하죠?”
 
-**Élise** : 의견이잖아. 이렇게 바꿀 수 있어. “시청의 어떤 지출을 줄일 수 있다고 보십니까?”
+**Élise** : 의견이잖아요. 이렇게 바꿀 수 있어요. “시청의 어떤 지출을 줄일 수 있다고 보십니까?”
 
 **Yanis** : 야간 교통 안전에 관한 고등학생의 질문은?
 
-**Élise** : 그대로 두자, 명확하니까. 안전, 밤, 버스. 키워드 셋에 비난은 없어.
+**Élise** : 그대로 둬요, 명확하니까요. 안전, 밤, 버스. 키워드 셋에 비난은 없어요.
 
 **Yanis** : “후보들은 왜 늘 거짓말을 하나요?” 하는 메시지도 있어.
 
-**Élise** : 그건 못 해. 말도 하기 전에 두 사람을 모두 비난하는 거니까.
+**Élise** : 그건 못 해요. 말도 하기 전에 두 사람을 모두 비난하는 거니까요.
 
 **Yanis** : 그 사람에게 왜 선택하지 않았는지 따로 설명해 줘도 될까?
 
-**Élise** : 응, 공손하고 명확하게 하면 우리가 모든 메시지를 읽는다는 걸 보여 줄 거야. 청취자 질문은 모두 여덟 개가 필요해.
+**Élise** : 네, 공손하고 명확하게 하면 우리가 모든 메시지를 읽는다는 걸 보여 줄 거예요. 청취자 질문은 모두 여덟 개가 필요해요.
 
 **Yanis** : 문제없어, 이미 탄탄한 게 여섯 개야. 나머지 둘은 오늘 밤 올 거야.
 
@@ -567,7 +567,7 @@
 
 **Gaspard** : 최종 목록 읽었어. 질문 24개, 그중 8개가 청취자 질문이야. 잘했어, 엘리즈.
 
-**Élise** : 감사합니다. 나디아가 유도 질문 네 개를 지웠고, 클레망스가 되묻기를 도와주셨어요.
+**Élise** : 감사해요. 나디아가 유도 질문 네 개를 지웠고, 클레망스가 되묻기를 도와주셨어요.
 
 **Gaspard** : 이의는 하나뿐이야. 예산 질문이 너무 전문적이야. “부채 비율은 얼마입니까?”
 
@@ -577,7 +577,7 @@
 
 **Nadia** : 저도 동의해요. “예, 아니요”를 다섯 번 이어 가면 토론이 심문이 돼요.
 
-**Élise** : 균형을 다시 보겠습니다. 열린 질문 셋, 닫힌 질문 둘, 되묻기 하나를 준비하죠.
+**Élise** : 균형을 다시 볼게요. 열린 질문 셋, 닫힌 질문 둘, 되묻기 하나를 준비해 둘게요.
 
 **Gaspard** : 좋아. 예비 질문으로 발몽 공장 폐쇄에 관한 것도 하나 준비해 둬, 만일을 대비해서.
 

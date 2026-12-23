@@ -62,15 +62,15 @@
 
 **Clémence** : Tu n'es pas la seule. Mais ne pas oser, c'est laisser l'invité diriger l'émission à ta place.
 
-**Élise** : Je comprends. Mais j'ai grandi dans une famille où on ne coupait jamais les gens.
+**Élise** : Je comprends. Mais j'ai grandi dans une famille où on ne coupait jamais la parole aux gens.
 
 **Clémence** : Et c'est très honorable. Il y a une manière polie de le faire, justement, et ça s'apprend.
 
-**Élise** : Tu pourrais me l'enseigner avant l'émission ? Il nous reste presque deux heures.
+**Élise** : Vous pourriez me l'enseigner avant l'émission ? Il nous reste presque deux heures.
 
 **Clémence** : C'est pour ça que je suis là. Finis ton thé, on monte au bureau.
 
-**Élise** : Je règle les consommations, laisse-moi faire. C'est la moindre des choses.
+**Élise** : Je règle les consommations, laissez-moi faire. C'est la moindre des choses.
 
 **Clémence** : Merci, c'est gentil. Tu apprends vite à Paris, toi.
 
@@ -94,7 +94,7 @@
 
 **Clémence** : Tu reprends un mot de sa phrase, puis tu poses ta vraie question. C'est un pont entre lui et toi.
 
-**Élise** : Tu peux me donner un exemple ? S'il dit « nous étudions toutes les solutions », je réponds quoi ?
+**Élise** : Vous pouvez me donner un exemple ? S'il dit « nous étudions toutes les solutions », je réponds quoi ?
 
 **Clémence** : Tu réponds : « Permettez-moi de vous interrompre : toutes les solutions, y compris la fermeture ? »
 
@@ -258,7 +258,7 @@
 
 **Clémence** : Bravo, Élise ! La dernière série de questions, c'était du beau travail.
 
-**Élise** : J'ai eu peur de passer pour impolie, mais je me suis souvenue de tes conseils.
+**Élise** : J'ai eu peur de passer pour impolie, mais je me suis souvenue de vos conseils.
 
 **Clémence** : Et il t'a même complimentée. Quand un politicien sourit en perdant du terrain, c'est bon signe.
 
@@ -286,7 +286,7 @@
 
 **Le passager** : Je vous ai entendue ce midi à la radio, d'ailleurs. Vous interrogiez le maire.
 
-**Élise** : Vous m'avez reconnue à ma voix ? C'est étonnant, je ne passe qu'une fois par semaine !
+**Élise** : Vous m'avez reconnue à ma voix ? C'est étonnant, je ne passe pas si souvent !
 
 **Le passager** : Vous aviez une façon de dire « permettez-moi » qui m'est restée. Très polie, mais très tenace.
 
@@ -379,13 +379,13 @@
 
 **Clémence** : 아주 훌륭한 태도야. 하지만 정중하게 끊는 방법이 있어, 배우면 돼.
 
-**Élise** : 저한테 가르쳐 줄 수 있어요? 방송까지 두 시간 가까이 남았어요.
+**Élise** : 저한테 가르쳐 주실 수 있나요? 방송까지 두 시간 가까이 남았어요.
 
 **Clémence** : 그래서 내가 여기 있는 거야. 차 마시고 사무실로 올라가자.
 
 **Élise** : 계산은 제가 할게요, 맡겨 주세요. 당연한 도리죠.
 
-**Clémence** : 고맙네, 친절하구나. 넌 파리에서 금방 배우는구나.
+**Clémence** : 고마워, 친절하네. 넌 파리 적응이 빠르구나.
 
 ### 장면 3. La leçon de Clémence — 편집국 회의실, 11시
 
@@ -407,7 +407,7 @@
 
 **Clémence** : 상대 문장에서 단어 하나를 가져와 진짜 질문을 하는 거야. 그와 너 사이의 다리지.
 
-**Élise** : 예를 하나 들어 줄래요? 그가 "우리는 모든 해법을 검토하고 있습니다"라고 하면 전 뭐라고 하죠?
+**Élise** : 예를 하나 들어 주실래요? 그가 "우리는 모든 해법을 검토하고 있습니다"라고 하면 전 뭐라고 하죠?
 
 **Clémence** : 이렇게 답해: "끼어들어 죄송합니다만, 모든 해법에는 폐쇄도 포함됩니까?"
 
@@ -571,7 +571,7 @@
 
 **Clémence** : 잘했어, 엘리즈! 마지막 질문들은 정말 훌륭했어.
 
-**Élise** : 무례해 보일까 봐 겁났지만 선배의 조언이 떠올랐어요.
+**Élise** : 무례해 보일까 봐 겁났지만 선배님 조언이 떠올랐어요.
 
 **Clémence** : 심지어 칭찬까지 했잖아. 정치인이 밀리면서도 웃으면 좋은 신호야.
 
@@ -599,7 +599,7 @@
 
 **Le passager** : 그러고 보니 오늘 낮에 라디오에서 들었어요. 시장을 인터뷰하시던데요.
 
-**Élise** : 목소리로 알아보셨어요? 놀랍네요, 저는 일주일에 한 번밖에 안 나오는데요!
+**Élise** : 목소리로 알아보셨어요? 놀랍네요, 저는 자주 나오지도 않는데요!
 
 **Le passager** : "실례지만"이라고 말하는 방식이 기억에 남았어요. 아주 정중하지만 아주 끈질기더군요.
 

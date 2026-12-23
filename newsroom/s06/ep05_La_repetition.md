@@ -42,7 +42,7 @@
 
 ### 장면 2. Les règles du jeu — cabinet de Cazals, 9 h
 
-**Cazals** : Bonjour, Élise. Aujourd'hui, ma collaboratrice jouera l'avocat adverse, sans pitié.
+**Cazals** : Bonjour, Élise. Aujourd'hui, ma collaboratrice jouera le rôle de l'avocat adverse, sans pitié.
 
 **La collaboratrice** : D'ordinaire, je suis plutôt aimable, mais pendant une heure, je serai votre pire cauchemar.
 
@@ -74,7 +74,7 @@
 
 **La collaboratrice** : Mademoiselle Varenne, vous êtes journaliste depuis combien d'années ?
 
-**Élise** : Six ans, dont quatre dans la presse régionale, à Nantes.
+**Élise** : Huit ans, dont six dans la presse régionale, à Nantes.
 
 **La collaboratrice** : Et à Radio Lanterne, depuis peu seulement ? Vous étiez novice, donc.
 
@@ -188,11 +188,11 @@
 
 ### 장면 7. Marc-Antoine joue l'adversaire — studio, 21 h
 
-**Marc-Antoine** : Mademoiselle Varenne, on m'a dit que vous aviez besoin d'un adversaire de talent.
+**Marc-Antoine** : Élise, on m'a dit que tu avais besoin d'un adversaire de talent.
 
 **Élise** : Josiane vous a raconté ? Je n'osais pas vous le demander.
 
-**Marc-Antoine** : Elle m'a surtout dit que vous aviez la voix qui tremble. Montrez-moi cela.
+**Marc-Antoine** : Elle m'a surtout dit que tu avais la voix qui tremble. Montre-moi cela.
 
 **Élise** : Très bien. Posez-moi une question dure, sans préambule.
 
@@ -200,7 +200,7 @@
 
 **Élise** : Non, jamais, et je trouve la question insultante. Mais je comprends pourquoi on la pose.
 
-**Marc-Antoine** : Bravo, vous donnez la réponse, vous nommez l'attaque, et vous gardez votre sang-froid.
+**Marc-Antoine** : Bravo, tu donnes la réponse, tu nommes l'attaque, et tu gardes ton sang-froid.
 
 **Élise** : C'est ce que j'ai retenu de la matinée, mais sous la pression, tout s'envole.
 
@@ -212,7 +212,7 @@
 
 **Élise** : C'est la phrase la plus rassurante que vous m'ayez dite.
 
-**Marc-Antoine** : Ne le répétez à personne, j'ai une réputation. Encore une question ?
+**Marc-Antoine** : Ne le répète à personne, j'ai une réputation. Encore une question ?
 
 ### 장면 8. Les nerfs — bureau de Gaspard, 22 h
 
@@ -260,7 +260,7 @@
 
 **Cazals** : Excellent. Remarquez, Élise, il a repris le mot « trahi » pour mieux le renverser.
 
-**Castan** : Je l'ai appris hier, en vous écoutant raconter votre matinée, mademoiselle. Merci.
+**Castan** : Je l'ai appris hier soir, quand vous m'avez raconté votre matinée au téléphone, mademoiselle. Merci.
 
 **Élise** : Vous avez fait mieux que moi, Rémi. Votre phrase sonnait comme une évidence.
 
@@ -268,7 +268,7 @@
 
 **Cazals** : Gardez cette idée pour le jour J. La sobriété est votre meilleure alliée.
 
-**Castan** : Et si le juge me demande pourquoi je n'ai pas parlé plus tôt ?
+**Castan** : Et si la présidente me demande pourquoi je n'ai pas parlé plus tôt ?
 
 **Cazals** : Répondez ce qui est vrai : vous avez d'abord essayé les voies internes, puis vous avez eu peur.
 
@@ -278,7 +278,7 @@
 
 ### 장면 10. Le retour en taxi — quais de Seine, 17 h
 
-**Le chauffeur** : Bonsoir ! Bonne journée ? Où va-t-on, cette fois ?
+**Le chauffeur** : Bonsoir ! Bonne journée ? Où va-t-on ?
 
 **Élise** : À Radio Lanterne, dans le dixième, rue du Faubourg-Saint-Martin.
 
@@ -294,9 +294,9 @@
 
 **Élise** : Cela me touche, vraiment. Je vous dois combien ?
 
-**Le chauffeur** : Quatorze euros soixante. Je ne vous fais pas payer le pourboire, c'est pour la cause.
+**Le chauffeur** : Quatorze euros soixante. Et pas de pourboire pour moi aujourd'hui, c'est pour la cause.
 
-**Élise** : Alors gardez au moins la monnaie sur vingt euros. Merci pour votre soutien.
+**Élise** : Alors gardez au moins la monnaie de ces vingt euros. Merci pour votre soutien.
 
 **Le chauffeur** : Merci à vous, mademoiselle. Au revoir, et bonne chance au tribunal !
 
@@ -388,7 +388,7 @@
 
 **La collaboratrice** : 바렌 양, 기자 경력이 몇 년이죠?
 
-**Élise** : 육 년이고, 그중 사 년은 낭트의 지방지에서 했습니다.
+**Élise** : 팔 년이고, 그중 육 년은 낭트의 지방지에서 했습니다.
 
 **La collaboratrice** : 그리고 라디오 랑테른은 얼마 안 됐고요? 그럼 초보였던 거네요.
 
@@ -488,13 +488,13 @@
 
 **La caissière** : 칩을 꽂아서 해 보세요, 그게 더 확실할 때가 있어요.
 
-**Élise** : 됐어요, 통과했네요. 기다려 줘서 고마워요, 정신이 딴 데 있어서요.
+**Élise** : 됐어요, 통과했네요. 기다려 주셔서 고마워요, 정신이 딴 데 있어서요.
 
 **La caissière** : 괜찮아요, 누구나 그런 저녁이 있죠. 영수증 드릴까요?
 
 **Élise** : 네, 보관할게요. 증빙은 절대 버리면 안 된다는 걸 배웠거든요!
 
-**La caissière** : 좋은 저녁 되세요, 그리고 앞으로 일도 힘내세요.
+**La caissière** : 좋은 저녁 되세요, 그리고 앞으로 있을 일도 힘내세요.
 
 **Élise** : 제게 무슨 일이 기다리는지 어떻게 아세요?
 
@@ -502,11 +502,11 @@
 
 ### 장면 7. Marc-Antoine joue l'adversaire — studio, 21 h
 
-**Marc-Antoine** : 바렌 양, 재능 있는 상대역이 필요하다고 들었습니다.
+**Marc-Antoine** : 엘리즈, 재능 있는 상대역이 필요하다고 들었어.
 
 **Élise** : 조지안이 말했나요? 부탁드릴 엄두를 못 냈는데요.
 
-**Marc-Antoine** : 목소리가 떨린다고 하더군요. 보여 주세요.
+**Marc-Antoine** : 목소리가 떨린다고 하더라. 어디 보여 줘 봐.
 
 **Élise** : 좋아요. 서두 없이 어려운 질문을 해 주세요.
 
@@ -514,19 +514,19 @@
 
 **Élise** : 아니요, 절대 없고, 모욕적인 질문이라 생각합니다. 다만 왜 묻는지는 이해합니다.
 
-**Marc-Antoine** : 브라보, 답을 주고, 공격을 명명하고, 침착함을 유지하셨네요.
+**Marc-Antoine** : 브라보, 답을 주고, 공격을 짚어 내고, 침착함까지 유지했어.
 
 **Élise** : 오전에 배운 건데 압박을 받으면 다 날아가요.
 
-**Marc-Antoine** : 저는 생방송이 무서울 때 말을 천천히 합니다. 모든 게 달라지죠.
+**Marc-Antoine** : 나는 생방송이 무서울 때 말을 천천히 해. 모든 게 달라지거든.
 
 **Élise** : 선생님이 생방송을 무서워한다고요? 무서운 게 없는 줄 알았는데요.
 
-**Marc-Antoine** : 진짜 프로는 모두 두려워해요. 나머지는 그저 무감각할 뿐이죠.
+**Marc-Antoine** : 진짜 프로는 모두 두려워해. 나머지는 그저 무감각할 뿐이지.
 
 **Élise** : 지금까지 하신 말씀 중 가장 안심되는 말이에요.
 
-**Marc-Antoine** : 아무한테도 말하지 마요, 평판이 있으니까. 한 문제 더 할까요?
+**Marc-Antoine** : 아무한테도 말하지 마, 평판이 있으니까. 한 문제 더 할까?
 
 ### 장면 8. Les nerfs — bureau de Gaspard, 22 h
 
@@ -574,7 +574,7 @@
 
 **Cazals** : 훌륭해요. 엘리즈, 보세요, '배신'이라는 단어를 받아서 뒤집었어요.
 
-**Castan** : 어제 당신이 그날 아침 이야기를 들려주는 걸 듣고 배웠어요, 아가씨. 고맙습니다.
+**Castan** : 어제 저녁 전화로 당신이 그날 아침 이야기를 들려줬을 때 배웠어요, 아가씨. 고맙습니다.
 
 **Élise** : 저보다 잘하셨어요, 레미. 당신의 문장은 당연한 사실처럼 들렸어요.
 
@@ -582,7 +582,7 @@
 
 **Cazals** : 공판 날에도 그 생각을 간직하세요. 절제가 가장 좋은 아군입니다.
 
-**Castan** : 판사가 왜 더 일찍 말하지 않았느냐고 물으면요?
+**Castan** : 재판장이 왜 더 일찍 말하지 않았느냐고 물으면요?
 
 **Cazals** : 사실대로 답하세요. 먼저 내부 절차를 시도했고, 그다음엔 두려웠다고요.
 
@@ -592,7 +592,7 @@
 
 ### 장면 10. Le retour en taxi — quais de Seine, 17 h
 
-**Le chauffeur** : 안녕하세요! 좋은 하루였나요? 이번엔 어디로 갈까요?
+**Le chauffeur** : 안녕하세요! 좋은 하루였나요? 어디로 갈까요?
 
 **Élise** : 10구 라디오 랑테른으로요, 포부르생마르탱 거리요.
 
@@ -608,7 +608,7 @@
 
 **Élise** : 정말 감동이에요. 얼마를 드리면 되죠?
 
-**Le chauffeur** : 십사 유로 육십입니다. 팁은 안 받을게요, 대의를 위해서요.
+**Le chauffeur** : 십사 유로 육십입니다. 오늘은 팁을 안 받을게요, 대의를 위해서요.
 
 **Élise** : 그럼 이십 유로에서 거스름돈이라도 가지세요. 응원 감사해요.
 

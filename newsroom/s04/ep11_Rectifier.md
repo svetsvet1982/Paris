@@ -46,11 +46,11 @@
 
 ### 장면 2. Comment c'est arrivé — 회의실, 월요일 9시
 
-**Gaspard** : Nadia m'a prévenu. Yanis, expliquez-nous clairement ce qui s'est passé, sans vous excuser trois fois.
+**Gaspard** : Nadia m'a prévenu. Yanis, explique-nous clairement ce qui s'est passé, sans t'excuser trois fois.
 
 **Yanis** : Les données venaient d'un outil étranger, qui affiche l'heure universelle par défaut.
 
-**Gaspard** : Et vous avez comparé ces heures avec les nôtres, qui sont en heure locale, sans convertir ?
+**Gaspard** : Et tu as comparé ces heures avec les nôtres, qui sont en heure locale, sans convertir ?
 
 **Yanis** : Oui. Je n'ai pas vu la petite mention « UTC » en haut de la colonne. C'est une erreur de lecture.
 
@@ -180,7 +180,7 @@
 
 **La marchande** : Un kilo ? Ça vous fait neuf euros pour le tout, fraises comprises.
 
-**Élise** : Neuf euros ? Vous êtes sûre ? J'aurais cru douze avec les fraises.
+**Élise** : Neuf euros ? Vous êtes sûre ? J'aurais cru dix avec les fraises.
 
 **La marchande** : Ah, vous avez raison, je me suis trompée. Les pommes, quatre euros, plus six, ça fait dix.
 
@@ -260,9 +260,9 @@
 
 **Élise** : Je lui ai répondu pour lui demander s'il voulait que nous supprimions notre tableau en ligne.
 
-**Gaspard** : Il le veut ? Alors supprimez-le, puisque nous l'avons corrigé et republié sans son compte.
+**Gaspard** : Il le veut ? Alors supprime-le, puisque nous l'avons corrigé et republié sans son compte.
 
-**Clémence** : Je suis fière de vous, tous. Une rédaction se juge à sa manière de se tromper, pas à sa perfection.
+**Clémence** : Je suis fière de vous tous. Une rédaction se juge à sa manière de se tromper, pas à sa perfection.
 
 **Nadia** : Je propose qu'on écrive cette règle noir sur blanc dans la future charte : « Rectifier vite, clairement, à la même place. »
 
@@ -365,11 +365,11 @@
 
 ### 장면 2. Comment c'est arrivé — 회의실, 월요일 9시
 
-**Gaspard** : 나디아에게 들었어요. 야니스, 세 번씩 사과하지 말고 무슨 일이 있었는지 분명히 설명해 주세요.
+**Gaspard** : 나디아에게 들었어요. 야니스, 세 번씩 사과하지 말고 무슨 일이 있었는지 분명히 설명해 줘.
 
 **Yanis** : 데이터는 해외 도구에서 왔는데, 그 도구는 기본으로 세계 표준시를 보여 줘요.
 
-**Gaspard** : 그런데 그 시각을 우리 현지 시각과 변환 없이 비교한 겁니까?
+**Gaspard** : 그런데 그 시각을 우리 현지 시각과 변환 없이 비교한 거야?
 
 **Yanis** : 네. 열 위쪽의 "UTC"라는 작은 표시를 못 봤어요. 읽기 실수예요.
 
@@ -417,7 +417,7 @@
 
 **Élise** : 한 시간 안에 보내 드릴게요. 거슬리는 단어가 있으면 말씀하세요, 논의하겠습니다.
 
-**L'internaute** : 알겠어요. 전화해 줘서 고마워요, 다른 곳은 페이지 맨 아래에 작은 정정만 달았을 거예요.
+**L'internaute** : 알겠어요. 전화 주셔서 고마워요, 다른 곳은 페이지 맨 아래에 작은 정정만 달았을 거예요.
 
 **Élise** : 그건 저희 방식이 아닙니다. 소리 내어 말한 오류는 소리 내어 바로잡아야죠.
 
@@ -479,7 +479,7 @@
 
 **Yanis** : 소리 내어 읽어 봐도 돼요? 제 실수일 때 어떻게 들리는지 들어 봐야겠어요.
 
-**Élise** : 읽어 봐. 하지만 방송에서 읽는 건 마르크앙투안이야, 네가 아니라. 편집국의 목소리니까.
+**Élise** : 읽어 봐요. 하지만 방송에서 읽는 건 마르크앙투안이에요, 야니스가 아니라요. 편집국의 목소리니까요.
 
 ### 장면 6. Au marché — 시장, 화요일 아침 6시 30분
 
@@ -499,7 +499,7 @@
 
 **La marchande** : 1킬로로 할까요? 딸기 포함해서 전부 9유로 되겠어요.
 
-**Élise** : 9유로요? 확실해요? 딸기 포함하면 12유로일 줄 알았어요.
+**Élise** : 9유로요? 확실해요? 딸기 포함하면 10유로일 줄 알았어요.
 
 **La marchande** : 아, 맞네요, 제가 틀렸어요. 사과 4유로 더하기 6유로면 10유로예요.
 
@@ -563,7 +563,7 @@
 
 **Anne-Sophie** : 대단히 감사합니다. 그리고 질문이 있으면 언제든 편지를 보내 주셔도 됩니다.
 
-**Marc-Antoine** : 다음 코너에서 그 녹음 건으로 돌아오겠습니다. 채널 고정해 주세요.
+**Marc-Antoine** : 다음 코너에서 그 녹음 건으로 돌아오겠습니다. 계속 함께해 주세요.
 
 **Josiane** : 방송 종료. 깔끔하고 명료하고 인간적이었어요. 두 분 다 잘했어요.
 
@@ -579,7 +579,7 @@
 
 **Élise** : 제가 답장해서 온라인 표를 삭제하길 원하는지 물었어요.
 
-**Gaspard** : 원한답니까? 그럼 삭제하세요, 정정해서 그 계정 없이 다시 올렸으니까요.
+**Gaspard** : 원한대? 그럼 삭제해, 정정해서 그 계정 없이 다시 올렸으니까요.
 
 **Clémence** : 모두가 자랑스러워요. 편집국은 완벽함이 아니라 틀렸을 때의 태도로 평가받아요.
 

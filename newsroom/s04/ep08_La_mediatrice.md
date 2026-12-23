@@ -174,7 +174,7 @@
 
 **Anne-Sophie** : Je vous crois. Mais l'intention n'efface pas l'effet, et l'effet est mesurable : dix-sept plaintes.
 
-**Gaspard** : Marc-Antoine, vous avez le droit de plaisanter, mais pas sur le dos de ceux qui se font manipuler.
+**Gaspard** : Marc-Antoine, tu as le droit de plaisanter, mais pas sur le dos de ceux qui se font manipuler.
 
 **Marc-Antoine** : Sur le dos ? Je me moquais de la manipulation, pas des gens !
 
@@ -186,7 +186,7 @@
 
 **Marc-Antoine** : Des excuses en direct ? Mon public va me trouver faible.
 
-**Gaspard** : Votre public vous trouvera surtout honnête. Et les auditeurs retiennent mieux l'honnêteté qu'une blague.
+**Gaspard** : Ton public te trouvera surtout honnête. Et les auditeurs retiennent mieux l'honnêteté qu'une blague.
 
 **Marc-Antoine** : Très bien. Mais c'est Élise qui écrit le brouillon, elle a plus de patience que moi.
 
@@ -246,7 +246,7 @@
 
 **Marc-Antoine** : Une phrase. Je peux faire ça, malgré mon talent pour les longs développements.
 
-**Gaspard** : Votre « talent » nous a coûté dix-sept plaintes. Utilisez-le avec parcimonie.
+**Gaspard** : Ton « talent » nous a coûté dix-sept plaintes. Utilise-le avec parcimonie.
 
 ### 장면 9. Le courrier des auditeurs — 스튜디오, 다음 날 7시 40분
 
@@ -349,11 +349,11 @@
 
 **Élise** : 230통이나요! 대체로 뭐라고들 해요?
 
-**Anne-Sophie** : 세 부류예요. 발췌본을 틀지 않았다고 비난하는 사람들, 그걸 언급했다고 비난하는 사람들.
+**Anne-Sophie** : 세 부류야. 발췌본을 틀지 않았다고 비난하는 사람들, 그걸 언급했다고 비난하는 사람들.
 
 **Élise** : 세 번째는요?
 
-**Anne-Sophie** : 우리의 선택을 이해하지 못해 그냥 설명을 요청하는 사람들이죠.
+**Anne-Sophie** : 우리의 선택을 이해하지 못해서 그냥 설명을 요청하는 사람들이야.
 
 **Nadia** : 그쪽이 가장 설득하기 쉽고, 가장 놓치면 안 되는 사람들이야.
 
@@ -405,7 +405,7 @@
 
 **Mme Gaillard** : 바로 그거예요. 제 의견은 제가 만들 만큼 충분히 컸습니다.
 
-**Anne-Sophie** : 전적으로 옳으십니다. 저희 방송이 오만하게 들렸다면 사과드립니다.
+**Anne-Sophie** : 전적으로 옳으십니다. 저희 안내가 오만하게 들렸다면 사과드립니다.
 
 **Mme Gaillard** : 그럼 왜 틀지 않는 거죠? 무슨 차이인지 모르겠네요.
 
@@ -427,23 +427,23 @@
 
 **Élise** : 그분이 진실을 숨긴다고 몰아붙이는데도 한 번도 화내지 않으셨어요.
 
-**Anne-Sophie** : 공격을 제 개인에게 하는 거라 받아들이지 않으니까요. 기관을 향한 거예요.
+**Anne-Sophie** : 나 개인에게 하는 공격이라고 받아들이지 않거든. 기관을 향한 거야.
 
 **Élise** : 처음 몇 마디에는 정해진 틀이 있나요? 안무 같은 느낌이었어요.
 
-**Anne-Sophie** : 다섯 단계예요. 듣고, 다시 말해 주고, 잘못한 부분을 인정하고, 설명하고, 제안하는 거죠.
+**Anne-Sophie** : 다섯 단계야. 듣고, 다시 말해 주고, 잘못한 부분을 인정하고, 설명하고, 제안하는 거지.
 
 **Élise** : 정말 잘못이 없을 때도 잘못한 부분을 인정하나요?
 
-**Anne-Sophie** : 잘못 없이 사과하는 일은 없어요. 결정이 아니라 어조처럼 실제로 잘못된 부분을 사과하죠.
+**Anne-Sophie** : 잘못 없이 사과하는 일은 없어. 결정이 아니라 어조처럼 실제로 잘못된 부분을 사과하는 거야.
 
 **Élise** : 그럼 "화나셨다니 유감이에요"는 진짜 사과가 아닌가요?
 
-**Anne-Sophie** : 아니에요, 형식적인 사과죠. 진짜 사과는 "우리가 이것을 잘못했다"고 말해요.
+**Anne-Sophie** : 아니, 형식적인 사과야. 진짜 사과는 "우리가 이것을 잘못했다"고 말해.
 
 **Élise** : 그리고 전부 우리가 틀렸다면요? 다른 문구가 있나요?
 
-**Anne-Sophie** : 네. "저희가 잘못했고, 재발하지 않도록 이렇게 하겠습니다."
+**Anne-Sophie** : 응. "저희가 잘못했고, 재발하지 않도록 이렇게 하겠습니다."
 
 **Élise** : 알겠어요. 잘못, 결과, 보상. 거의 작은 계약이네요.
 
@@ -451,7 +451,7 @@
 
 **Élise** : 벌써요? 먼저 상냥한 분과 연습하고 싶었는데요.
 
-**Anne-Sophie** : 상냥한 분은 전화하지 않아요. 전화하는 사람은 화난 사람이라 그래서 훈련이 되죠.
+**Anne-Sophie** : 상냥한 사람은 전화하지 않아. 전화하는 사람은 화가 나 있으니까, 그래서 훈련이 되는 거야.
 
 ### 장면 5. Le sympathisant mécontent — 중재 사무실, 오후 4시
 
@@ -527,17 +527,17 @@
 
 **Élise** : 따로요, 괜찮다면요. 저는 차만, 나머지는 야니스가요.
 
-**Yanis** : 어이! 내가 산다고 한 적 없는데. 좋아요, 엘리즈 크루아상은 내가 낼게요.
+**Yanis** : 어이! 내가 산다고 한 적 없는데. 좋아, 엘리즈 크루아상은 내가 낼게.
 
 **Le serveur** : 문제없습니다, 두 분 합쳐서 모두 9유로 20센트입니다.
 
-**Élise** : 자, 마르크앙투안의 사과 문장은 너라면 어떻게 쓰겠어?
+**Élise** : 자, 마르크앙투안의 사과 문장은 야니스라면 어떻게 쓰겠어요?
 
-**Yanis** : 짧고 직접적으로요. "어제 부적절한 농담을 했습니다. 불쾌함을 느끼신 분들께 사과드립니다."
+**Yanis** : 짧고 직접적으로. "어제 부적절한 농담을 했습니다. 불쾌함을 느끼신 분들께 사과드립니다."
 
-**Élise** : "부적절한"이 좋아. 하지만 사람들을 비웃은 게 아니라 메커니즘을 비웃었다는 말도 넣어야 해.
+**Élise** : "부적절한"이 마음에 들어요. 하지만 사람들을 비웃은 게 아니라 메커니즘을 비웃었다는 말도 넣어야 해요.
 
-**Yanis** : 조심해요, 변명처럼 들려요. 사과 뒤에 넣어요, 앞에는 절대 안 돼요.
+**Yanis** : 조심해, 변명처럼 들려. 사과 뒤에 넣어, 앞에는 절대 안 돼.
 
 ### 장면 8. La conférence du soir — 회의실, 오후 7시 30분
 
@@ -553,7 +553,7 @@
 
 **Élise** : 맞아요, 말하는 방식에 더 가깝네요. 고칠게요.
 
-**Gaspard** : 방송하지 않기로 한 결정에 대해서는 사과하지 않는다는 점은 분명히 합니다. 그 점은 사과 없어요.
+**Gaspard** : 방송하지 않기로 한 결정에 대해서는 사과하지 않는다는 점을 분명히 해 둡니다. 그 점은 사과할 게 없어요.
 
 **Yanis** : 하지만 우리에게 해명을 요구한 분들께 감사는 할 수 있어요.
 
@@ -575,7 +575,7 @@
 
 **Josiane** : 안소피는 옆 마이크에 있어요. 예정대로 대화한 뒤 청취자 편지로 넘어가세요.
 
-**Anne-Sophie** : 안녕하세요, 여러분. 어제 한 농담이 일부 분에게 상처를 줬고, 그 이야기를 하러 왔습니다.
+**Anne-Sophie** : 안녕하세요, 여러분. 어제 한 농담이 여러분 중 일부에게 상처를 줬고, 그 이야기를 하러 왔습니다.
 
 **Marc-Antoine** : 안녕하세요, 안소피. 저는 녹음을 믿은 분들에 대해 농담을 했습니다. 부적절했고 사과드립니다.
 
@@ -605,9 +605,9 @@
 
 **Yanis** : 첫 줄을 읽어 보세요. "장관 녹음을 만든 사람은 접니다."
 
-**Élise** : 뭐라고? 이름은 밝혔어? 전화번호는? 주소는?
+**Élise** : 뭐라고요? 이름은 밝혔어요? 전화번호는요? 주소는요?
 
-**Yanis** : 이름만요, "다미앵"이고, 어제 만든 것 같은 이메일 주소가 있어요.
+**Yanis** : 이름만 있어, "다미앵"이고, 어제 만든 것 같은 이메일 주소가 있어.
 
 **Anne-Sophie** : 편집국에 넘겨야 하지만 신중하고 싶어요. 또 다른 함정일 수 있으니까요.
 
@@ -621,6 +621,6 @@
 
 **Anne-Sophie** : 어떤 답을 하기 전에 가스파르와 나디아에게 알립시다. 단독으로 약속하진 않아요.
 
-**Élise** : 나디아에게 알릴게요. 야니스, 원본 메시지는 그대로 보관해, 아무것도 건드리지 마.
+**Élise** : 나디아에게 알릴게요. 야니스, 원본 메시지는 그대로 보관해 줘요, 아무것도 건드리지 말고요.
 
-**Yanis** : 알겠어요. 시간 표시된 사본을 만들고 폴더를 잠가 둘게요.
+**Yanis** : 알았어. 시간 표시된 사본을 만들고 폴더를 잠가 둘게.

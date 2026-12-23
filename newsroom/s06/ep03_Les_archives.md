@@ -18,7 +18,7 @@
 
 **Josiane** : Attention à la marche, Élise, l'escalier est glissant quand il pleut.
 
-**Élise** : Merci, Josiane. Je n'étais jamais descendue ici depuis mon arrivée.
+**Élise** : Merci, Josiane. Je ne suis jamais descendue ici depuis mon arrivée.
 
 **Josiane** : Personne n'y vient, sauf pour les anniversaires de la station. Voici nos étagères.
 
@@ -268,7 +268,7 @@
 
 **Élise** : Entendu. Je ferai tout pour qu'il sache qu'il n'est pas seul.
 
-**Gaspard** : Bien. Si cette lettre réussit, nous aurons un procès. Sinon, une plaidoirie bancale.
+**Gaspard** : Bien. Si cette lettre réussit, nous aurons une vraie défense. Sinon, une plaidoirie bancale.
 
 **Élise** : Je préfère le premier cas, évidemment.
 
@@ -412,11 +412,11 @@
 
 ### 장면 4. Les notes de Clémence — terrasse de la station, 13 h 30
 
-**Yanis** : 엘리즈 선배, 점심이에요. 힘이 필요하실 것 같아 치킨으로 샀어요.
+**Yanis** : 엘리즈, 점심 가져왔어. 힘이 필요할 것 같아서 치킨으로 샀어.
 
-**Élise** : 고마워, 야니스, 정말 착하네. 얼마 줄까?
+**Élise** : 고마워요, 야니스, 정말 착하네요. 얼마 줄까요?
 
-**Yanis** : 괜찮아요, 방송국 경비 처리예요. 전 영상 편집이 있어서 가 볼게요.
+**Yanis** : 괜찮아, 방송국 경비 처리야. 난 영상 편집이 있어서 가 볼게.
 
 **Clémence** : 설마 날 잊은 건 아니겠지? 너한테 줄 걸 가져왔단다.
 
@@ -434,7 +434,7 @@
 
 **Élise** : 한쪽은 맥락, 다른 쪽은 증거. 적어 둘게요. 고마워요, 클레망스.
 
-**Clémence** : 먹는 것도 잊지 마. 굶주린 조사자는 추론을 잘 못 한단다.
+**Clémence** : 먹는 것도 잊지 마. 배고픈 취재기자는 추론을 잘 못 한단다.
 
 ### 장면 5. La photocopie — bibliothèque municipale, 14 h
 
@@ -578,7 +578,7 @@
 
 **Élise** : 알겠어요. 그가 혼자가 아니라는 걸 알게 하려고 뭐든 할게요.
 
-**Gaspard** : 좋아. 이 편지가 성공하면 우리에겐 재판이 있고, 아니면 어설픈 변론이 있겠죠.
+**Gaspard** : 좋아. 이 편지가 통하면 제대로 된 변호가 가능하고, 아니면 어설픈 변론이 되겠지.
 
 **Élise** : 당연히 첫 번째 경우가 좋아요.
 
@@ -594,15 +594,15 @@
 
 **Nadia** : 그래서 변호사와 한 걸음씩 가는 게 좋은 거야.
 
-**Élise** : 알겠어요, 왜 법이 느리다고들 하는지 이해가 가기 시작해요.
+**Élise** : 있잖아요, 왜 법이 느리다고들 하는지 이해가 가기 시작해요.
 
 **Nadia** : 법이 느린 건 저울질하기 때문이야. 저울질은 시간이 걸리지.
 
 **Élise** : 마지막 질문이에요. 우리 증거 중 어느 것이 가장 강력하다고 보세요?
 
-**Nadia** : 노트요, 주저 없이. 우리의 방법을 보여 주고, 그 방법이 곧 우리의 명예니까.
+**Nadia** : 노트, 주저 없이. 우리의 방법을 보여 주고, 그 방법이 곧 우리의 명예니까.
 
-**Élise** : 그럼 잘 마르게 보관하죠. 안녕히 가세요, 나디아.
+**Élise** : 그럼 습기 안 차게 잘 보관해야죠. 잘 자요, 나디아.
 
 **Nadia** : 잘 가. 그리고 잊지 마. 주장, 증거, 입증 범위.
 

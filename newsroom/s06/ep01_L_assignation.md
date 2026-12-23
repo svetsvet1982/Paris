@@ -2,7 +2,7 @@
 
 | 항목 | 내용 |
 |---|---|
-| 무대 | 파리 9구 엘리즈의 아파트, Radio Lanterne 뉴스룸 |
+| 무대 | 파리 10구 엘리즈의 아파트, Radio Lanterne 뉴스룸 |
 | 말하기 기술 | 충격 소식 정리해 말하기 (핵심 먼저, 순서·근거·남은 질문으로 요약) |
 | 일상 장면 | 우편함 앞 이웃, 동네 카페에서 커피 주문 |
 | 난이도 | C1 |
@@ -74,7 +74,7 @@
 
 **Gaspard** : Entre, Élise, et ferme la porte. Assieds-toi, nous avons lu le document.
 
-**Élise** : Nadia avait une drôle de tête à la fête, vendredi soir. Qui nous assigne, et pour quel motif ?
+**Élise** : Nadia, tu avais une drôle de tête à la fête, vendredi soir. Qui nous assigne, et pour quel motif ?
 
 **Nadia** : Maître Cazals m'a appelée en pleine fête. Le président d'Eaux du Delta, Philippe Rouvière, nous poursuit pour diffamation.
 
@@ -162,7 +162,7 @@
 
 **Élise** : Merci. Je commence par l'essentiel : Eaux du Delta nous assigne en diffamation.
 
-**Marc-Antoine** : Nous ? Comprenez-vous que ma voix est associée à cette radio depuis vingt ans ?
+**Marc-Antoine** : Nous ? Tu comprends que ma voix est associée à cette radio depuis vingt ans ?
 
 **Élise** : Oui, et c'est pourquoi la station est visée en même temps que moi.
 
@@ -178,7 +178,7 @@
 
 **Élise** : Nous ignorons si la partie adverse a d'autres griefs, et si Rémi Castan témoignera.
 
-**Marc-Antoine** : Vous parlez bien, mademoiselle. Presque comme une présentatrice.
+**Marc-Antoine** : Tu parles bien, ma petite. Presque comme une présentatrice.
 
 **Élise** : Disons que j'ai eu une bonne conseillère, monsieur Villiers.
 
@@ -274,7 +274,7 @@
 
 **Le voisin** : Et c'était si grave que ça ? Vous avez l'air plus calme que ce matin.
 
-**Élise** : Une plainte en diffamation contre moi et contre la radio. Rien de moins.
+**Élise** : Une assignation en diffamation contre moi et contre la radio. Rien de moins.
 
 **Le voisin** : Ah, mon Dieu ! Mais vous n'avez rien fait de mal, vous avez dit la vérité !
 
@@ -290,11 +290,11 @@
 
 **Le voisin** : Montez vite vous reposer. Je vous laisse un peu de soupe devant la porte, ce soir.
 
-**Élise** : Vous êtes trop gentil. Je vous la rapporterai propre dimanche, promis.
+**Élise** : Vous êtes trop gentil. Je vous rapporterai la casserole bien propre dimanche, promis.
 
 **Le voisin** : Bonne nuit, mademoiselle Varenne, et courage pour jeudi.
 
-**Élise** : Bonne nuit, monsieur Perrin. Et merci pour le témoin que vous m'avez proposé.
+**Élise** : Bonne nuit, monsieur Perrin. Et merci d'avoir proposé d'être mon témoin.
 
 *((Élise, pensive, lève les yeux vers sa fenêtre éclairée et se dit que trois mois, c'est à la fois très long et très court.))*
 
@@ -358,33 +358,33 @@
 
 **Tom** : 오, 오늘의 스타네! 오늘 아침 분위기 봤어?
 
-**Élise** : 아니, 방금 도착했어. 왜? 다들 속닥거리네.
+**Élise** : 아니요, 방금 도착했어요. 왜요? 다들 속닥거리네요.
 
 **Tom** : 이십 분 전에 집행관이 두툼한 서류를 안내 데스크에 두고 갔어.
 
-**Élise** : 그게 그 부재 통지서였구나! 수신인이 누구야?
+**Élise** : 그게 그 부재 통지서였군요! 수신인이 누구예요?
 
 **Tom** : 방송국, 발행인, 그리고 너, 실명으로.
 
-**Élise** : 나? 실명으로? 평소처럼 네가 과장하는 건 아니고?
+**Élise** : 나요? 실명으로요? 평소처럼 톰이 과장하는 건 아니고요?
 
 **Tom** : 이번만큼은 농담 아니야. 조지안이 낮은 목소리로 읽었는데 얼굴이 창백했어.
 
-**Élise** : 조지안이 창백했다고? 생방송에서도 화 한 번 안 내는 사람인데!
+**Élise** : 조지안이 창백했다고요? 생방송에서도 화 한 번 안 내는 사람인데!
 
 **Tom** : 그래서 더 그렇지. 가스파르가 사장님, 나디아와 함께 자기 사무실에서 기다리고 있어.
 
-**Élise** : 사장님도? 그럼 정말 심각한 거네.
+**Élise** : 사장님도요? 그럼 정말 심각한 거네요.
 
 **Tom** : 숨 한번 크게 쉬어. 혹시 모르니 널 위해 따뜻한 커피 남겨 둘게.
 
-**Élise** : 고마워, 톰. 네가 없으면 이 방송국은 참 쓸쓸할 거야.
+**Élise** : 고마워요, 톰. 톰이 없으면 이 방송국은 참 쓸쓸할 거예요.
 
 ### 장면 3. Le pli de l'huissier — bureau de Gaspard, 8 h 45
 
 **Gaspard** : 들어와, 엘리즈, 문 닫고. 앉아, 우리는 서류를 읽었어.
 
-**Élise** : 나디아가 금요일 밤 파티에서 표정이 이상하더라고요. 누가 우리를 소환했고, 사유가 뭔가요?
+**Élise** : 나디아, 금요일 밤 파티에서 표정이 이상하던데요. 누가 우리를 소환했고, 사유가 뭔가요?
 
 **Nadia** : 카잘 변호사가 파티 한복판에 전화했어. 오 뒤 델타 대표 필리프 루비에르가 우리를 명예훼손으로 고소했어.
 
@@ -472,7 +472,7 @@
 
 **Élise** : 감사합니다. 핵심부터 말씀드리겠습니다. 오 뒤 델타가 우리를 명예훼손으로 소환했습니다.
 
-**Marc-Antoine** : 우리를요? 제 목소리가 이십 년간 이 방송국과 함께해 왔다는 걸 아시나요?
+**Marc-Antoine** : 우리를? 내 목소리가 이십 년간 이 방송국과 함께해 왔다는 걸 알기나 해?
 
 **Élise** : 네, 그래서 저와 함께 방송국도 피고가 된 겁니다.
 
@@ -488,7 +488,7 @@
 
 **Élise** : 상대방에게 다른 불만이 더 있는지, 레미 카스탕이 증언할지는 모릅니다.
 
-**Marc-Antoine** : 말씀 잘하시네요, 아가씨. 거의 진행자 같아요.
+**Marc-Antoine** : 말 잘하네, 아가씨. 거의 진행자 같은걸.
 
 **Élise** : 좋은 조언자가 있었다고 해 두죠, 빌리에 씨.
 
@@ -500,33 +500,33 @@
 
 ### 장면 7. Ce qu'on dit en ligne — poste de Yanis, 11 h
 
-**Yanis** : 엘리즈, 이것 봐요. 해시태그가 아침부터 돌고 있고 거기 선배 이름이 있어요.
+**Yanis** : 엘리즈, 이것 봐. 해시태그가 아침부터 돌고 있는데 거기 네 이름이 있어.
 
-**Élise** : 보여 줘. 최악을 상상하는 것보다 직접 보는 게 나아.
+**Élise** : 보여 줘요. 최악을 상상하는 것보다 직접 보는 게 나아요.
 
-**Yanis** : 응원하는 사람도 있고 방송국이 증거 없이 거짓말을 했다는 사람도 있어요.
+**Yanis** : 응원하는 사람도 있고 방송국이 증거 없이 거짓말을 했다는 사람도 있어.
 
-**Élise** : 증거 없이라고? 우리한텐 증거가 수십 개나 있었는데!
+**Élise** : 증거 없이라고요? 우리한텐 증거가 수십 개나 있었는데!
 
-**Yanis** : 알아요, 하지만 온라인에선 비난이 반박보다 빨라요.
+**Yanis** : 알아, 하지만 온라인에선 비난이 반박보다 빨라.
 
-**Élise** : 그러니 즉흥적으로 대응하지 말자. 날짜가 찍힌 스크린샷을 보관해 둬.
+**Élise** : 그러니 즉흥적으로 대응하지 말아요. 날짜가 찍힌 스크린샷을 보관해 둬요.
 
-**Yanis** : 이미 했어요. 계정별, 시간별로 분류하고 있어요.
+**Yanis** : 벌써 했어. 계정별, 시간별로 분류하고 있어.
 
-**Élise** : 잘했어, 야니스. 너도 조금은 무섭다고 인정해.
+**Élise** : 잘했어요, 야니스. 야니스도 조금은 무섭다고 인정해요.
 
-**Yanis** : 조금은요. 하지만 아무 일 없는 사무실보다 여기가 좋아요.
+**Yanis** : 조금은. 하지만 아무 일 없는 사무실보다 여기가 좋아.
 
-**Élise** : 나도, 이상하게도. 의리 고마워.
+**Élise** : 나도요, 이상하게도. 의리 고마워요.
 
-**Yanis** : 경쟁 사이트 기자 한 명이 벌써 선배 입장을 듣겠다고 제게 메시지를 보냈어요.
+**Yanis** : 경쟁 사이트 기자 한 명이 벌써 네 입장을 듣겠다고 나한테 메시지를 보냈어.
 
-**Élise** : 변호인 의견을 들은 뒤 방송국이 하나의 글로 입장을 낼 거라고 전해 줘.
+**Élise** : 변호인 의견을 들은 뒤 방송국이 하나의 글로 입장을 낼 거라고 전해 줘요.
 
-**Yanis** : 그래도 계속 조르면요? 그 기자는 꽤 끈질기거든요.
+**Yanis** : 그래도 계속 조르면? 그 기자는 꽤 끈질기거든.
 
-**Élise** : 그럼 우리도 마이크 반대편에 서 본다는 게 뭔지 안다고 정중히 답해.
+**Élise** : 그럼 우리도 마이크 반대편에 서 본다는 게 뭔지 안다고 정중히 답해 줘요.
 
 ### 장면 8. Un café pour tenir — café au coin de la rue, 13 h
 
@@ -600,7 +600,7 @@
 
 **Le voisin** : 어서 올라가 쉬세요. 오늘 밤 문 앞에 수프를 조금 놓아둘게요.
 
-**Élise** : 너무 친절하세요. 일요일에 깨끗이 씻어서 돌려드릴게요, 약속해요.
+**Élise** : 너무 친절하세요. 일요일에 냄비를 깨끗이 씻어서 돌려드릴게요, 약속해요.
 
 **Le voisin** : 안녕히 주무세요, 바렌 씨, 목요일에 힘내세요.
 

@@ -244,7 +244,7 @@
 
 **Élise** : Alors je prendrai l'escalier. C'est excellent pour le souffle, et on dit que la voix a besoin d'air.
 
-**Gaspard** : Bonne réponse. Marc-Antoine, vous apprendrez peut-être quelque chose avec elle.
+**Gaspard** : Bonne réponse. Marc-Antoine, tu apprendras peut-être quelque chose avec elle.
 
 **Marc-Antoine** : Je n'ai rien à apprendre, mais je suis ravi de la compagnie. Passons aux sujets ?
 
@@ -278,15 +278,15 @@
 
 ### 장면 10. Le chemin du retour — 엘리베이터 앞과 지하철, 저녁 7시
 
-**Clémence** : Vous n'êtes pas encore partie, mademoiselle Varenne ? La première journée, c'est le moment de rentrer tôt.
+**Clémence** : Tu n'es pas encore partie, mademoiselle Varenne ? La première journée, c'est le moment de rentrer tôt.
 
 **Élise** : Je rangeais mes notes. Vous êtes Clémence Dufour, c'est ça ? J'ai lu vos articles sur le Parlement.
 
-**Clémence** : Appelez-moi Clémence, je ne suis pas encore à la retraite. Enfin, presque. Je descends avec vous.
+**Clémence** : Appelle-moi Clémence, je ne suis pas encore à la retraite. Enfin, presque. Je descends avec toi.
 
 **Élise** : Moi, je prends l'escalier, j'ai une petite phobie des ascenseurs.
 
-**Clémence** : Alors je vous accompagne, ça me fera du bien aux genoux. Vous avez survécu à la conférence ?
+**Clémence** : Alors je t'accompagne, ça me fera du bien aux genoux. Tu as survécu à la conférence ?
 
 **Élise** : Je crois. Il a confondu mon prénom, mais j'ai gardé mon calme.
 
@@ -294,15 +294,15 @@
 
 **Élise** : Ah bon ? Je pensais qu'il avait simplement mauvaise mémoire.
 
-**Clémence** : Il a une mémoire d'éléphant. Il vous a observée pour voir si vous vous énerviez.
+**Clémence** : Il a une mémoire d'éléphant. Il t'a observée pour voir si tu t'énervais.
 
 **Élise** : Dans ce cas, j'ai passé le premier test. Merci de me le dire.
 
-**Clémence** : Pour le reste, venez me voir quand vous voulez. Et vous pouvez me dire « tu », je préfère.
+**Clémence** : Pour le reste, viens me voir quand tu veux. Et tu peux me dire « tu », je préfère.
 
-**Élise** : Alors, merci, Clémence. À demain. Et toi aussi, tu peux me tutoyer, évidemment.
+**Élise** : Alors, merci, Clémence. À demain. Mais permettez-moi de garder le « vous », avec vous c'est plus fort que moi.
 
-**Clémence** : Avec plaisir, ma belle. Rentre bien, et prends un vrai repas ce soir.
+**Clémence** : Comme tu veux, ma belle. Rentre bien, et prends un vrai repas ce soir.
 
 *((Élise, souriante) Un nom, une phrase, un goût, et un « tu » de plus. Pas mal pour un premier jour.)*
 
@@ -328,7 +328,7 @@
 | 14 | Pardonnez-moi | B1 | [사과] 용서하세요 | 장면 8 |
 | 15 | Si on hésite, on dit « vous » | B2 | [tu/vous] 망설여지면 존댓말을 쓴다 | 장면 9 |
 | 16 | On peut se tutoyer ? | B1 | [tu/vous] 말 놓아도 될까요? | 장면 9 |
-| 17 | Vous pouvez me dire « tu » | B1 | [tu/vous] 저한테 말 놓으셔도 돼요 | 장면 10 |
+| 17 | tu peux me dire « tu » | B1 | [tu/vous] 나한테 말 놓아도 돼 | 장면 10 |
 
 ---
 
@@ -384,7 +384,7 @@
 
 **L'agent d'accueil** : 그러면 미안한 표정으로 저를 찾아오시면 새로 만들어 드려요. 대신 10유로예요. 그리고 잊지 마세요, 출입증은 목에 거는 거지 가방 속에 두는 게 아니에요.
 
-**Élise** : 그럼 정말 조심할게요. 이제 어디로 가야 하죠?
+**Élise** : 알겠어요, 바로 걸게요. 그럼 정말 조심할게요. 이제 어디로 가야 하죠?
 
 **L'agent d'accueil** : 7층, 복도 끝으로 가세요. 나디아 베날리 씨가 기다리고 있어요. 지각하는 걸 싫어하세요.
 
@@ -398,7 +398,7 @@
 
 **Élise** : 반갑습니다. 죄송해요, 층을 찾느라 조금 헤맸어요.
 
-**Nadia** : 여기선 '마담'은 빼 줘. 편집국에서는 사장님 빼고 다 말을 놓아.
+**Nadia** : 여기선 '마담'은 빼 줘. 편집국에서는 편집장님 빼고 다 말을 놓아.
 
 **Élise** : 알겠어요. 노력해 볼게요, 모두에게 존댓말을 쓰는 게 버릇이라서요.
 
@@ -426,27 +426,27 @@
 
 **Tom** : 그럼 네가 신입이구나? 난 음향 담당 톰이야. 지직거리면 내 탓이지.
 
-**Élise** : 엘리즈예요. 만나서 반가워. 낭트에서 왔고 지방지에서 6년 일했어.
+**Élise** : 엘리즈예요. 만나서 반가워요. 낭트에서 왔고 지방지에서 6년 일했어요.
 
 **Tom** : 6년간 종이였구나! 그런데 이제 목소리로 넘어오다니, 큰 도약이네.
 
-**Élise** : 솔직히 좀 무서워. 마이크에 대고 말해 본 적이 없거든.
+**Élise** : 솔직히 좀 무서워요. 마이크에 대고 말해 본 적이 없거든요.
 
 **Tom** : 이리 와서 앉아. 헤드폰 끼고 인사 한번 해 봐, 그냥 해 보는 거야.
 
-**Élise** : 안녕하세요... 안녕하세요, 저는 엘리즈입니다. 잘 들려?
+**Élise** : 안녕하세요... 안녕하세요, 저는 엘리즈입니다. 잘 들려요?
 
 **Tom** : 아주 잘 들려, 근데 너무 빨라. 문장 사이에 숨을 쉬어, 목소리엔 공기가 필요해.
 
-**Élise** : 적어 둘게. 이름, 한 문장, 숨 한 번. 그런데 이 빨간 버튼은 뭐야?
+**Élise** : 적어 둘게요. 이름, 한 문장, 숨 한 번. 그런데 이 빨간 버튼은 뭐예요?
 
 **Tom** : 이 버튼은 절대 만지지 마. 방송이 끊기거든.
 
-**Élise** : 알았어, 주머니에 손 넣고 있을게.
+**Élise** : 알겠어요, 주머니에 손 넣고 있을게요.
 
 **Tom** : 좋은 생각이야. 그런데 넌 커피파야, 차파야? 방송 전에 늘 내가 커피를 내리거든.
 
-**Élise** : 망설임 없이 커피. 하지만 너무 진하진 않게, 안 그러면 잠을 못 자.
+**Élise** : 망설임 없이 커피요. 하지만 너무 진하진 않게요, 안 그러면 잠을 못 자요.
 
 **Tom** : 우유 조금, 설탕은 아주 조금. 벌써 널 파악했지.
 
@@ -470,7 +470,7 @@
 
 **Josiane** : 마르크앙투안은 아침마다 그래요. 목소리에 미소를 담아 세 번 반복하죠.
 
-**Élise** : 목소리에 담는 미소, 그게 제가 배워야 할 것일까요?
+**Élise** : 목소리에 담는 미소, 그게 제가 배워야 하는 건가요?
 
 **Josiane** : 그중 하나죠. 목소리가 좋고 또렷해요. 무서울 때도 그 목소리가 꼿꼿이 서 있게만 하면 돼요.
 
@@ -484,19 +484,19 @@
 
 **Yanis** : 안녕! 엘리즈 맞지? 난 야니스, 인턴이야, 아니 거의 인턴 끝났어.
 
-**Élise** : 안녕, 야니스. 거의 인턴 끝났다니, 무슨 뜻이야?
+**Élise** : 안녕하세요, 야니스. 거의 인턴 끝났다니, 무슨 뜻이에요?
 
 **Yanis** : 가스파르 씨가 SNS용 좋은 아이템 세 개를 찾으면 계약을 해 주겠다고 약속했어.
 
-**Élise** : 몇 개나 찾았어?
+**Élise** : 몇 개나 찾았어요?
 
 **Yanis** : 둘 반. 반은 우체부를 구한 고양이 이야기인데 가스파르 씨가 안 쳐 줘.
 
-**Élise** : 가스파르 씨 마음이 이해돼. 나라도 고양이는 안 쳤을 거야.
+**Élise** : 가스파르 씨 마음이 이해돼요. 저라도 고양이는 안 쳤을 거예요.
 
 **Yanis** : 모험심이라곤 없네! 그런데 처음 만난 사람들한테 넌 어떻게 자기소개해?
 
-**Élise** : 최대한 간단하게 해 보려고. 이름, 경력 한 문장, 좋아하는 것.
+**Élise** : 최대한 간단하게 해 보려고요. 이름, 경력 한 문장, 좋아하는 것.
 
 **Yanis** : 너무 딱딱해. 개인적인 디테일을 하나 보태 봐. 사람들은 그걸 기억해.
 
@@ -504,7 +504,7 @@
 
 **Yanis** : 엘리베이터 좋네! 웃음이 나잖아. 회의에서 그렇게 말해.
 
-**Élise** : 확실해? 이상한 사람으로 보일 텐데.
+**Élise** : 확실해요? 이상한 사람으로 보일 텐데요.
 
 **Yanis** : 오히려 반대야. 여기선 조금 이상한 게 거의 필수거든.
 
@@ -526,7 +526,7 @@
 
 **Yanis** : 엘리즈! 여기야! 나디아랑 나랑 같이 앉아.
 
-**Élise** : 고마워. 방해되는 거 아니죠?
+**Élise** : 고마워요. 방해되는 거 아니죠?
 
 **Nadia** : 전혀. 그래서 첫 오전은 어땠어?
 
@@ -564,7 +564,7 @@
 
 **Élise** : 그럼 계단으로 다닐게요. 호흡에 아주 좋죠, 목소리엔 공기가 필요하다고도 하고요.
 
-**Gaspard** : 좋은 대답이네요. 마르크앙투안, 이 사람에게서 뭔가 배울지도 모르겠어요.
+**Gaspard** : 좋은 대답이네요. 마르크앙투안, 자네도 이 사람에게서 뭔가 배울지 모르겠군.
 
 **Marc-Antoine** : 배울 건 없지만 같이 일하게 돼서 기쁘군요. 아이템으로 넘어갈까요?
 
@@ -598,30 +598,30 @@
 
 ### 장면 10. Le chemin du retour — 엘리베이터 앞과 지하철, 저녁 7시
 
-**Clémence** : 아직 안 가셨어요, 바렌 씨? 첫날은 일찍 들어가야 하는 날인데.
+**Clémence** : 아직 안 갔어, 바렌 양? 첫날은 일찍 들어가야 하는 날인데.
 
 **Élise** : 메모를 정리하고 있었어요. 클레망스 뒤푸르 씨 맞으시죠? 의회에 관한 기사들을 읽었어요.
 
-**Clémence** : 그냥 클레망스라고 불러요, 아직 은퇴한 건 아니니까. 아니, 거의. 같이 내려가죠.
+**Clémence** : 그냥 클레망스라고 불러, 아직 은퇴한 건 아니니까. 아니, 거의. 같이 내려가자.
 
 **Élise** : 저는 계단으로 갈게요, 엘리베이터 공포증이 조금 있어서요.
 
-**Clémence** : 그럼 같이 가죠, 무릎 운동에 좋겠네요. 회의는 무사히 넘겼어요?
+**Clémence** : 그럼 같이 가자, 무릎 운동에 좋겠네. 회의는 무사히 넘겼어?
 
 **Élise** : 그런 것 같아요. 제 이름을 잘못 부르셨지만 침착하게 넘겼어요.
 
-**Clémence** : 가스파르는 첫 주에 누구에게나 그래요. 사람을 시험해 보는 그만의 방식이죠.
+**Clémence** : 가스파르는 첫 주에 누구한테나 그래. 사람을 시험해 보는 그 사람 나름의 방식이지.
 
 **Élise** : 그래요? 그냥 기억력이 나쁜 줄 알았는데요.
 
-**Clémence** : 코끼리 같은 기억력이에요. 당신이 화를 내는지 지켜본 거죠.
+**Clémence** : 코끼리 같은 기억력이야. 네가 화를 내는지 지켜본 거지.
 
 **Élise** : 그렇다면 첫 시험은 통과했네요. 알려 주셔서 감사해요.
 
-**Clémence** : 나머지는 언제든 찾아와요. 그리고 말 놓아도 돼요, 그게 더 좋으니까.
+**Clémence** : 나머지는 언제든 찾아와. 그리고 너도 말 놓아도 돼, 그게 더 좋으니까.
 
-**Élise** : 그럼 고마워요, 클레망스. 내일 봬요. 클레망스도 당연히 저한테 말 놓으세요.
+**Élise** : 그럼 고마워요, 클레망스. 내일 봬요. 그래도 존댓말은 계속 쓸게요, 클레망스한테는 그게 더 자연스러워요.
 
-**Clémence** : 그러지, 아가씨. 조심히 들어가고 오늘 저녁은 제대로 챙겨 먹어.
+**Clémence** : 편한 대로 해, 아가씨. 조심히 들어가고 오늘 저녁은 제대로 챙겨 먹어.
 
 *((미소 짓는 엘리즈) 이름, 한 문장, 취향, 그리고 말 놓는 사람이 하나 더. 첫날치고 나쁘지 않아.)*

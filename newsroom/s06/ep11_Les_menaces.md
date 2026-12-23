@@ -112,7 +112,7 @@
 
 **L'agent d'accueil** : Très bien. Vous avez pris rendez-vous, ou vous vous présentez directement ?
 
-**Élise** : Directement. Je n'étais pas sûre qu'on pouvait le faire sans rendez-vous.
+**Élise** : Directement. Je n'étais pas sûre qu'on puisse le faire sans rendez-vous.
 
 **L'agent d'accueil** : On vous prend toujours, surtout dans ce genre de situation. Vous avez une pièce d'identité ?
 
@@ -238,11 +238,11 @@
 
 **Élise** : Merci, Tom. Même ta blague arrive à me faire rire, c'est une prouesse.
 
-**Marc-Antoine** : Je vous avoue que, dans ma carrière, j'ai reçu des critiques sur ma voix, mon style, ma cravate. Mais jamais cela.
+**Marc-Antoine** : Je t'avoue que, dans ma carrière, j'ai reçu des critiques sur ma voix, mon style, ma cravate. Mais jamais cela.
 
 **Élise** : Vous qui avez toujours une repartie, vous ne savez pas quoi dire ?
 
-**Marc-Antoine** : Pas pour une fois. Alors je fais ce que je sais faire : je m'occupe de votre micro, et personne ne le touchera.
+**Marc-Antoine** : Pas pour une fois. Alors je fais ce que je sais faire : je m'occupe de ton micro, et personne ne le touchera.
 
 **Gaspard** : Ce n'est pas rien, venant de lui. Je confirme que c'est la phrase la plus modeste qu'il ait prononcée.
 
@@ -290,7 +290,7 @@
 
 **Gaspard** : Marc-Antoine prend dix jours de repos, sur sa propre demande. Quelqu'un doit tenir la matinale en direct.
 
-**Élise** : Tu veux que je la présente ? Mais je n'ai jamais été à l'antenne plus d'une chronique de trois minutes.
+**Élise** : Tu veux que je la présente ? Mais je n'ai jamais passé plus de trois minutes d'affilée à l'antenne.
 
 **Gaspard** : Je ne te le demande pas, je te le propose, et tu as le droit de refuser, surtout cette semaine.
 
@@ -335,27 +335,27 @@
 
 **Yanis** : 엘리즈, 코트 벗기 전에 앉는 게 좋겠어.
 
-**Élise** : 겁나게 하네. 밤사이 방송에 무슨 문제 있어?
+**Élise** : 겁나게 하네요. 밤사이 방송에 무슨 문제 있어요?
 
 **Yanis** : 아니, 네 계정 문제야. 어제저녁부터 수백 개의 메시지가 오는데 상당수가 친절하지 않아.
 
-**Élise** : "죄 있는 침묵"이라는 표현에 대한 비판이겠지. 재판장도 지적했으니까.
+**Élise** : "죄 있는 침묵"이라는 표현에 대한 비판이겠죠. 재판장도 지적했으니까요.
 
 **Yanis** : 그뿐만이 아니야. 어떤 건 욕설이고, 어떤 건 네가 어디 사는지 안다고 써 놨어.
 
-**Élise** : 내가 사는 곳이라고? 어떻게 그럴 수 있지? 주소를 알려 준 적이 없는데.
+**Élise** : 제가 사는 곳이요? 어떻게 그럴 수 있죠? 주소를 알려 준 적이 없는데요.
 
 **Yanis** : 건물 사진이 네 이름과 함께 돌고 있어. 어디서 나왔는지는 아직 몰라.
 
 **Nadia** : 아무것에도 답하지 마, 엘리즈. 한 마디도, 이모티콘 하나도. 진지하게 하는 말이야.
 
-**Élise** : 답할 생각은 없었어. 그런데 심장이 너무 빨리 뛰어서 생각하기 힘들어.
+**Élise** : 답할 생각은 없었어요. 그런데 심장이 너무 빨리 뛰어서 생각하기 힘들어요.
 
 **Nadia** : 정상이야. 두려워할 권리가 있고, 아닌 척하지 않을 권리도 있어.
 
 **Yanis** : 내가 제일 먼저 본 건 네 이름에 알림을 켜 놨기 때문이야, 모든 진행자에게 하듯이.
 
-**Élise** : 고마워, 야니스. 꾸미지 말고 말해 줘, 계정이 몇 개이고 누구야?
+**Élise** : 고마워요, 야니스. 꾸미지 말고 말해 줘요, 계정이 몇 개고 누구예요?
 
 **Yanis** : 활동 중인 계정이 마흔 개쯤인데, 열 개 정도는 사진 없는 신규 계정이고 문구가 똑같아.
 
@@ -365,35 +365,35 @@
 
 **Nadia** : 첫째 규칙, 아무것도 지우지 않는다. 날짜, 시간, 계정 주소를 붙여서 전부 보관해.
 
-**Élise** : 그냥 차단하고 앱을 닫으면 안 돼?
+**Élise** : 그냥 차단하고 앱을 닫으면 안 돼요?
 
 **Nadia** : 전부 저장한 뒤에 차단해도 돼. 고소는 증거에 기반하는데 메시지는 금방 사라지거든.
 
 **Yanis** : 주소가 보이게 캡처하고, 전체 페이지도 아카이브로 저장할게.
 
-**Élise** : 이 계정들 뒤에 누가 있는지 알고 싶어, 나디아. 답하려는 게 아니라 알기만 하려는 거야.
+**Élise** : 이 계정들 뒤에 누가 있는지 알고 싶어요, 나디아. 답하려는 게 아니라 알기만 하려는 거예요.
 
 **Nadia** : 확인은 좋아. 하지만 조심스럽게, 누구를 추적하는 게 아니라 기록하는 거야. 중요한 차이야.
 
 **Yanis** : 이 그래프를 봐, 첫 공유는 Alliance du Réveil 콘텐츠를 퍼 나르는 계정에서 시작됐어.
 
-**Élise** : 그럼 정당이 연루된 거야? 아니면 지지자들뿐이야?
+**Élise** : 그럼 정당이 연루된 거예요? 아니면 지지자들뿐이에요?
 
 **Nadia** : 알 수 없고, 입증할 수 있는 것 이상은 말하지 않을 거야. 계정 하나가 정당과 같은 건 아니야.
 
 **Yanis** : 하지만 가장 활발한 계정 셋은 이름과 지역 지부가 공개된 알려진 활동가들이야.
 
-**Élise** : 그 사람들이 내 건물 사진을 공유한 거야?
+**Élise** : 그 사람들이 제 건물 사진을 공유한 거예요?
 
 **Yanis** : 법원에서 나오는 네 영상 클립을 공유했고, 설명 문구에서 네가 시민을 무시한다고 비난했어. 그다음에 다른 사람들이 사진을 붙였고.
 
 **Nadia** : 그러니까 협박을 쓴 건 아니지만 불씨를 붙였어. 책임은 거기 있고, 우리가 정확하게 지목할 거야.
 
-**Élise** : 솔직히 소름이 끼쳐. 판결로 보호받는다고 생각했는데 이렇게 됐네.
+**Élise** : 솔직히 소름이 끼쳐요. 판결로 보호받는다고 생각했는데 이렇게 됐네요.
 
 ### 장면 3. La conférence de rédaction — 회의실, 오전
 
-**Gaspard** : 자, 평소와 다른 안건입니다. 어떤 아이템이 아니라 우리 식구 얘기를 합니다.
+**Gaspard** : 자, 평소와 다른 안건이야. 어떤 아이템이 아니라 우리 식구 얘기를 하는 거야.
 
 **Josiane** : 먼저 건물 경비에 알리고, 엘리즈의 편성표 시간을 며칠 바꿀게요.
 
@@ -405,13 +405,13 @@
 
 **Nadia** : 동의하되 유보 하나 있어요. 메시지 표현도, 계정 이름도 옮기지 말자는 겁니다. 그들에게 연단을 주지 말자는 거죠.
 
-**Gaspard** : 맞아요. 협박이 있었고, 경찰에 신고했고, 확인된 계정들이 캠페인을 퍼뜨렸다고 전합니다. 그게 전부입니다.
+**Gaspard** : 맞아. 협박이 있었고, 경찰에 신고했고, 확인된 계정들이 캠페인을 퍼뜨렸다고 전해. 그게 전부야.
 
 **Josiane** : 그럼 Alliance du Réveil 후보를 생방송으로 초대해 해명하게 하면요? 논란이 잠잠해질 텐데요.
 
 **Nadia** : 저는 반대예요. 주제를 돌릴 무대를 그쪽에 주게 돼요, 서면으로 질문 두 개만 하면 되는데.
 
-**Gaspard** : 서면 질문 두 개, 기한을 두고 공개 답변을 요구합시다. 어떤 질문입니까?
+**Gaspard** : 서면 질문 두 개, 기한을 두고 공개 답변을 요구하자. 어떤 질문이지?
 
 **Élise** : 첫째, 협박을 규탄하는가? 둘째, 클립을 퍼뜨린 활동가 계정들에 대해 어떤 조치를 할 것인가?
 
@@ -447,7 +447,7 @@
 
 **Josiane** : 봤지? 여긴 법정이 아니라서 아무도 반대신문 안 해.
 
-**Élise** : 그 말을 곧이곧대로 받아들일게, 조지안. 필요했거든.
+**Élise** : 그 말을 곧이곧대로 받아들일게요, 조지안. 필요했거든요.
 
 ### 장면 5. La déposition — 경찰서 조사실, 오후
 
@@ -495,7 +495,7 @@
 
 **Nadia** : 그럼 질문을 구체화하겠습니다. 비난하는 설명을 붙여 영상을 공유한 활동가들을 부인합니까?
 
-**La conseillère de presse** : 개별 계정은 논평하지 않습니다. 활동가들이 표현의 자유가 있다는 점만 상기시킵니다.
+**La conseillère de presse** : 개별 계정은 논평하지 않습니다. 활동가들에게 표현의 자유가 있다는 점만 상기시킵니다.
 
 **Nadia** : "논평하지 않는다"는 책임에 관한 질문에 대한 답이 아니라는 걸 이해하시겠지요?
 
@@ -507,7 +507,7 @@
 
 **Nadia** : 그가 한 말을 그대로, 더도 덜도 없이 전하겠습니다. 그게 왜곡하지 않는 우리 방식입니다. 안녕히 계세요.
 
-**Gaspard** : 어때요? 규탄한다는 겁니까, 아니라는 겁니까?
+**Gaspard** : 어때? 규탄한다는 거야, 아니라는 거야?
 
 **Nadia** : 일반적으로 폭력은 규탄하지만 클립을 퍼뜨린 사람들을 부인하는 건 거부했어요. 정확히 그렇게 보도할 겁니다.
 
@@ -553,19 +553,19 @@
 
 **Tom** : 수프 나왔어. 댓글은 하나도 안 넣었으니 아주 건강한 수프야.
 
-**Élise** : 고마워, 톰. 네 농담에 웃게 되다니, 대단한 일이야.
+**Élise** : 고마워요, 톰. 톰의 농담에 웃게 되다니, 대단한 일이에요.
 
-**Marc-Antoine** : 고백하자면 내 경력에서 목소리, 스타일, 넥타이에 대한 비판은 받아 봤지만 이런 건 한 번도 없었습니다.
+**Marc-Antoine** : 고백하자면 내 경력에서 목소리, 스타일, 넥타이에 대한 비판은 받아 봤지만 이런 건 한 번도 없었어.
 
 **Élise** : 늘 재치 있는 말을 하시는 분이 할 말이 없으세요?
 
-**Marc-Antoine** : 이번엔 없습니다. 그러니 내가 할 줄 아는 걸 하죠. 당신 마이크를 챙길 거고 아무도 손대지 못하게 할 겁니다.
+**Marc-Antoine** : 이번엔 없어. 그러니 내가 할 줄 아는 걸 하지. 네 마이크를 챙길 거고 아무도 손대지 못하게 할 거야.
 
-**Gaspard** : 그 사람 입에서 나온 거라면 가볍지 않아요. 그가 한 말 중 가장 겸손하다는 걸 확인해 주죠.
+**Gaspard** : 그 사람 입에서 나온 거라면 가볍지 않아. 그가 한 말 중 가장 겸손하다는 걸 확인해 주지.
 
-**Yanis** : 나는 한 가지 말하고 싶어요. 엘리즈 이름이 공격받는 걸 보고 화가 났는데 아무것도 할 수 없었어요.
+**Yanis** : 나는 한 가지 말하고 싶어. 네 이름이 공격받는 걸 보고 화가 났는데 아무것도 할 수 없었어.
 
-**Élise** : 넌 행동했어, 야니스, 두 시간 만에 전부 보관했잖아. 필요했던 바로 그거야.
+**Élise** : 야니스는 행동했어요, 두 시간 만에 전부 보관했잖아요. 필요했던 바로 그거예요.
 
 **Nadia** : 하지만 오늘 밤 규칙을 정하자. 상황이 가라앉을 때까지는 아무도 혼자 귀가하지 않는 거야.
 
@@ -579,19 +579,19 @@
 
 **Tom** : 자, 밴 여기 있어. 타, 네 집 앞까지 데려다줄게.
 
-**Élise** : 잠깐만. 타기 전에 거리를 보고 싶어. 어둠이 무서운 게 아니라 이웃집 창문이 무서워.
+**Élise** : 잠깐만요. 타기 전에 거리를 보고 싶어요. 어둠이 무서운 게 아니라 이웃집 창문이 무서워요.
 
 **Tom** : 천천히 해. 나는 안 움직여, 원하면 시동도 끌게.
 
-**Élise** : 솔직히 말해 줘, 그 사람들이 올 것 같아? 아니면 그저 허공에 뱉은 말일까?
+**Élise** : 솔직히 말해 줘요, 그 사람들이 올 것 같아요? 아니면 그저 허공에 뱉은 말일까요?
 
 **Tom** : 몰라, 거짓말하지는 않을게. 하지만 경찰에 알렸고 오늘 밤 넌 혼자가 아니야.
 
-**Élise** : 그게 내 문장이야. "오늘 밤 나는 혼자가 아니다." 내일 아침에도 되뇔게.
+**Élise** : 그게 제 문장이에요. "오늘 밤 나는 혼자가 아니다." 내일 아침에도 되뇔게요.
 
 **Tom** : 자, 타. 그리고 내일 가스파르가 아침 방송 전에 보고 싶대, 깜짝 소식이 있다나 봐.
 
-**Élise** : 깜짝 소식? 가스파르랑 있으면 좋은 소식도 나쁜 소식도 아니고 대개 의무더라.
+**Élise** : 깜짝 소식이요? 가스파르 쪽 일은 좋은 소식도 나쁜 소식도 아니고 대개 의무더라고요.
 
 **Tom** : 그건 내일 알게 될 거야. 나는 김새지 않게 하겠다고만 약속했어.
 
@@ -607,7 +607,7 @@
 
 **Gaspard** : 마르크앙투안이 본인 요청으로 열흘간 쉬어. 누군가 아침 생방송을 맡아야 해.
 
-**Élise** : 제가 진행하길 바라시는 거예요? 저는 3분짜리 코너 이상으로 방송에 나간 적이 없는데요.
+**Élise** : 제가 진행하길 바라시는 거예요? 저는 한 번에 3분 넘게 방송에 나간 적이 없는데요.
 
 **Gaspard** : 요구가 아니라 제안이야, 거절할 권리도 있어. 특히 이번 주에는.
 

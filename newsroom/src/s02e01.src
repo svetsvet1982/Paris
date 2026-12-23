@@ -91,7 +91,7 @@ Castan: Vous ne me pressez pas ? Mes anciens interlocuteurs voulaient tout, tout
 Castan: Parce que j'ai vu des chiffres que je n'aurais pas dû voir, et que depuis, je ne bois plus l'eau du robinet. || 봐서는 안 될 수치를 봤는데, 그 뒤로 수돗물을 못 마시겠어요.
 Élise: Si je comprends bien, vous avez peur autant pour les habitants que pour vous-même ? || 제가 이해한 게 맞다면, 주민들만큼이나 본인도 걱정되시는 거네요?
 Castan: C'est exactement ça. J'ai une fille de huit ans, et j'ai un crédit sur vingt ans. || 정확히 그거예요. 여덟 살 딸이 있고 20년짜리 대출도 있어요.
-Élise: Alors je ne vous demanderai rien qui vous mette en danger sans que vous en soyez d'accord. || 그럼 동의 없이 당신을 위험에 빠뜨릴 일은 아무것도 요구하지 않겠습니다.
+Élise: Alors je ne vous demanderai rien qui vous mette en danger sans que vous soyez d'accord. || 그럼 동의 없이 당신을 위험에 빠뜨릴 일은 아무것도 요구하지 않겠습니다.
 Castan: Vous dites ça maintenant. Que se passera-t-il si votre rédacteur en chef vous ordonne de me nommer ? || 지금은 그렇게 말씀하시죠. 편집장이 저를 밝히라고 명령하면 어떻게 되죠?
 Élise: Il n'en est pas question. Mon rédacteur en chef a lui-même posé cette règle avant que je sorte. || 그럴 일은 없어요. 편집장님이 제가 나오기 전에 직접 그 규칙을 정하셨어요.
 Castan: Il fait ça souvent, protéger les gens comme moi ? || 저 같은 사람을 보호하는 일, 자주 하시나요?
@@ -108,7 +108,7 @@ Castan: Oui, mais « une source proche de l'entreprise » me ferait moins courir
 Castan: Troisièmement, vous ne contactez jamais Eaux du Delta avant que je vous le dise. || 셋째, 제가 말하기 전에는 오 뒤 델타에 절대 연락하지 않는 겁니다.
 Élise: Là, je dois être honnête avec vous : il faudra bien les interroger avant de diffuser, c'est notre devoir. || 거기에 대해서는 솔직히 말씀드려야겠네요. 방송 전에 그쪽 해명을 들어야 해요, 그게 우리 의무예요.
 Castan: Je le savais. Mais pas avant que j'aie mis ma famille à l'abri. || 알고 있었어요. 하지만 제가 가족을 안전하게 해 두기 전에는 안 됩니다.
-Élise: Alors faisons ainsi : je ne les appellerai pas sans vous en avertir au moins quarante-huit heures à l'avance. || 그럼 이렇게 하죠. 최소 48시간 전에 미리 알리지 않고는 그쪽에 연락하지 않겠어요.
+Élise: Alors faisons ainsi : je ne les appellerai pas sans vous avertir au moins quarante-huit heures à l'avance. || 그럼 이렇게 하죠. 최소 48시간 전에 미리 알리지 않고는 그쪽에 연락하지 않겠어요.
 Castan: Quarante-huit heures, c'est court. Mais c'est mieux que rien. || 48시간은 짧네요. 그래도 없는 것보다는 낫죠.
 Élise: Je vais le noter, et je vous le confirmerai par écrit, sur la messagerie que vous m'avez indiquée. || 적어 두고, 알려 주신 메신저로 서면 확인해 드릴게요.
 Castan: Vous êtes différente de ce que j'imaginais. Moins pressée. || 상상하던 분과는 다르네요. 덜 서두르시고.
@@ -131,9 +131,9 @@ Castan: Plutôt ailleurs. Je vous écrirai le lieu la veille. || 다른 곳이 �
 Élise: Parfait. Et si vous changez d'avis, vous pouvez me le dire sans vous justifier. || 좋아요. 마음이 바뀌면 이유를 대지 않고 말씀하셔도 돼요.
 
 ## 9. Le compte rendu — salle de rédaction, 20 h
-Gaspard: Alors, il est venu ? Je commençais à imaginer que tu étais restée seule devant ton café. || 그래, 왔어? 네가 커피 앞에 혼자 남았을까 슬슬 상상하고 있었다.
+Gaspard: Alors, il est venu ? Je commençais à imaginer que tu étais restée seule devant ton café. || 그래, 왔어? 네가 커피 앞에 혼자 남았을까 슬슬 상상하고 있었어.
 Élise: Il est venu, et il est bien ingénieur de contrôle à l'usine de Valmont, d'après ce qu'il m'a dit. || 왔어요. 본인 말로는 발몽 정수장 관리 엔지니어가 맞아요.
-Nadia: D'après ce qu'il t'a dit. Rien ne prouve encore qu'il dit la vérité. || 본인 말로는이지. 그가 진실을 말한다는 증거는 아직 없잖아.
+Nadia: D'après ce qu'il t'a dit. Rien ne prouve encore qu'il dit la vérité. || 본인 말일 뿐이지. 그가 진실을 말한다는 증거는 아직 없잖아.
 Élise: Je sais. Il n'a rien montré ce soir, mais il m'a expliqué la méthode : les valeurs hautes sont retirées avant l'envoi. || 알아요. 오늘 밤은 아무것도 안 보여 줬지만, 방법은 설명했어요. 높은 수치를 보내기 전에 뺀다고요.
 Gaspard: Retirées ou arrondies ? La nuance sera capitale si un jour on diffuse. || 뺀 건가, 반올림한 건가? 언젠가 방송하게 되면 그 차이가 결정적일 거야.
 Élise: C'est exactement la question que je lui ai posée, et il penche pour « retirées ». || 정확히 제가 한 질문이에요, 그는 "뺐다" 쪽이라고 하네요.

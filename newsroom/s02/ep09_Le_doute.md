@@ -114,7 +114,7 @@
 
 **Élise** : Combien de temps faut-il compter, à peu près ? J'ai un rendez-vous à seize heures.
 
-**La réceptionniste** : Une vingtaine de minutes. Je vous préviens que le docteur a du retard, ce n'est jamais exact.
+**La réceptionniste** : Une vingtaine de minutes. Je vous préviens : le docteur a souvent du retard, l'estimation n'est jamais exacte.
 
 **Élise** : Pas de problème. Vous auriez un verre d'eau ? J'ai le crâne qui bourdonne.
 
@@ -130,7 +130,7 @@
 
 ### 장면 5. La salle d'attente — 병원 대기실, 이어서
 
-**La patiente** : Excusez-moi, vous pouvez me passer le magazine à côté de vous ?
+**La patiente** : Excusez-moi, pourriez-vous me passer le magazine posé à côté de vous ?
 
 **Élise** : Bien sûr, tenez. Il a bien trois ans, mais les photos sont jolies.
 
@@ -256,7 +256,7 @@
 
 **Nadia** : Et la version d'origine du rapport ? Il l'a ?
 
-**Élise** : Non. Donc je ne peux pas prouver que seule la ponctuation a changé.
+**Élise** : Non. Donc je ne peux pas prouver que seule une faute de frappe a été corrigée.
 
 **Nadia** : Alors le rapport devient un élément secondaire, tant qu'on n'a pas un recoupement indépendant.
 
@@ -311,7 +311,7 @@
 | 5 | sans détour, mais doucement | B2 | [조언] 돌려 말하지 않되 부드럽게 | 장면 5 |
 | 6 | Je ne peux pas écarter l'hypothèse de... | C1 | [반박] ~의 가능성을 배제할 수 없다 | 장면 7 |
 | 7 | exclure avec des preuves, pas avec ma confiance | C1 | [검증] 믿음이 아니라 증거로 배제하다 | 장면 7 |
-| 8 | recouper les informations | B2 | [검증] 정보를 교차 확인하다 | 장면 9 |
+| 8 | recouper les informations | B2 | [검증] 정보를 교차 확인하다 | 장면 8 |
 | 9 | juge et partie | C1 | [논증] 이해당사자이면서 심판인 | 장면 7 |
 | 10 | Un motif personnel ne rend pas un document faux. | C1 | [논증] 개인적 동기가 문서를 거짓으로 만들진 않는다 | 장면 8 |
 | 11 | Laissez-moi réfléchir un moment. | B1 | [대화] 잠시 생각 좀 하게 해 주세요 | 장면 6 |
@@ -355,31 +355,31 @@
 
 ### 장면 2. Gaspard hésite — 편집장실, 오전
 
-**Gaspard** : 나디아가 알려 줬어요. 그러니까 취재원을 직접 추궁하겠다는 거죠?
+**Gaspard** : 나디아가 알려 줬어. 그러니까 취재원을 직접 추궁하겠다는 거지?
 
 **Élise** : 추궁이 아니라 설명을 부탁하는 거예요. 그 뉘앙스는 중요해요.
 
-**Gaspard** : 좋아요. 하지만 답이 시원치 않으면 전부 멈출 각오가 돼 있어요?
+**Gaspard** : 좋아. 하지만 답이 시원치 않으면 전부 멈출 각오가 돼 있어?
 
 **Élise** : 보류할 각오는 있어요. 포기는 아니고요. 문서의 진위는 그 사람과 상관없이 정해지니까요.
 
-**Gaspard** : 좋은 대답이군요. 취재원이 거짓말쟁이여도 문서는 정확할 수 있죠.
+**Gaspard** : 좋은 대답이야. 취재원이 거짓말쟁이여도 문서는 정확할 수 있지.
 
 **Élise** : 반대일 수도 있고요. 진실한 취재원이 가짜를 가져올 수도 있어요. 전부 따로 검증해야 해요.
 
-**Gaspard** : 나디아처럼 말하기 시작하는군요, 걱정스럽네요. 언제 만나죠?
+**Gaspard** : 나디아처럼 말하기 시작하네, 걱정스러운데. 언제 만나?
 
 **Élise** : 오늘 오후 공원에서요. 카메라 없는 곳을 원했어요.
 
-**Gaspard** : 더더욱 냉철해야 할 이유군요. 그리고 무엇보다 추가 약속은 하지 말아요.
+**Gaspard** : 더더욱 냉철해야 할 이유네. 그리고 무엇보다 추가 약속은 하지 마.
 
 **Élise** : 지킬 수 없는 건 약속하지 않겠어요. 그건 이미 배웠어요.
 
-**Gaspard** : 가 봐요. 우산 챙기고요, 비가 올 거예요.
+**Gaspard** : 가 봐. 우산 챙기고, 비가 올 거야.
 
 **Élise** : 이제 날씨까지 예측하세요?
 
-**Gaspard** : 구름도 네 초안처럼 의심하면서 보죠.
+**Gaspard** : 구름도 네 초안처럼 의심하면서 보지.
 
 ### 장면 3. Les questions qui fâchent — 구내식당, 점심
 
@@ -407,7 +407,7 @@
 
 **Élise** : 머릿속으로 다섯까지 세는 연습을 할게요.
 
-**Clémence** : 일곱까지 세고, 안 조급하게 커피도 시켜. 자, 샐러드 먹어.
+**Clémence** : 일곱까지 세고, 조급해지지 않게 커피도 시켜. 자, 샐러드 먹어.
 
 ### 장면 4. Chez le médecin — 병원 접수, 오후 이른 시간
 
@@ -425,7 +425,7 @@
 
 **Élise** : 대략 얼마나 걸릴까요? 오후 4시에 약속이 있어서요.
 
-**La réceptionniste** : 20분쯤요. 미리 말씀드리지만 의사 선생님이 늦어지니 정확하진 않아요.
+**La réceptionniste** : 20분쯤요. 미리 말씀드리는데, 선생님이 자주 늦으셔서 정확하진 않아요.
 
 **Élise** : 괜찮아요. 물 한 잔 주실 수 있나요? 머리가 웅웅거려요.
 
@@ -441,7 +441,7 @@
 
 ### 장면 5. La salle d'attente — 병원 대기실, 이어서
 
-**La patiente** : 실례지만 옆에 있는 잡지 좀 건네주실래요?
+**La patiente** : 실례지만 옆에 놓인 잡지 좀 건네주실래요?
 
 **Élise** : 물론이죠, 여기요. 삼 년 전 거지만 사진은 예뻐요.
 
@@ -567,7 +567,7 @@
 
 **Nadia** : 보고서 원본은? 그가 갖고 있어?
 
-**Élise** : 아니요. 그래서 문장 부호만 바뀌었다는 걸 증명할 수 없어요.
+**Élise** : 아니요. 그래서 오타만 고쳐졌다는 걸 증명할 수 없어요.
 
 **Nadia** : 그럼 독립적인 교차 확인이 없는 동안 그 보고서는 부차적 자료가 되겠네.
 
@@ -579,17 +579,17 @@
 
 **Nadia** : 날짜가 적힌 보고서를 써 줘, 네 질문과 그의 답변을 담아서 파일에 보관하게.
 
-**Élise** : 지금 바로 시작할게요. 편두통이 마무리하게 두면 좋겠네요.
+**Élise** : 지금 바로 시작할게요. 편두통이 끝낼 때까지는 봐줬으면 좋겠네요.
 
 **Nadia** : 약 먹고 아홉 시에 들어가 자. 명령이야.
 
 ### 장면 10. La décision de Gaspard — 편집장실, 밤
 
-**Gaspard** : 나디아 말로는 취재원의 서류엔 허점이 있어도 마음엔 허점이 없다더군요.
+**Gaspard** : 나디아 말로는 취재원의 서류엔 허점이 있어도 마음엔 허점이 없다더군.
 
-**Élise** : 멋진 요약이네요. 저는 진심이지만 개인적 사각지대가 있다고 말하겠어요.
+**Élise** : 멋진 요약이네요. 저라면 그가 진심이지만 개인적인 사각지대가 있다고 말하겠어요.
 
-**Gaspard** : 그럼 저수조 보고서는 제쳐 두죠. 다른 건 뭐가 있죠?
+**Gaspard** : 그럼 저수조 보고서는 제쳐 두자. 다른 건 뭐가 있지?
 
 **Élise** : 청구서, 이메일, 그리고 아마도 기술 분야 증인이요. 전부 교차 확인해야 해요.
 

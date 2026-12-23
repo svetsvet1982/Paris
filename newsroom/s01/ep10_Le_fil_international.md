@@ -98,7 +98,7 @@
 
 **Mathilde** : Parfait. Et si vous hésitez sur un nombre, vous le répétez lentement, pas plus vite.
 
-**Élise** : Exactement ce que Josiane m'a appris sur le chiffre de la maternité !
+**Élise** : Exactement ce que Nadia m'a appris après mon erreur sur la maternité !
 
 **Mathilde** : Elle a raison. Notez la règle : un nombre, un repère, une unité, une période.
 
@@ -304,8 +304,8 @@
 
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
-| 1 | selon une dépêche de l'agence… | B2 | [출처] ~통신사 기사에 따르면 | 장면 4 |
-| 2 | d'après… | B1 | [출처] ~에 따르면 | 장면 4 |
+| 1 | d'après une dépêche de l'agence… | B2 | [출처] ~통신사 기사에 의하면 | 장면 4 |
+| 2 | selon l'agence… | B1 | [출처] ~통신사에 따르면 | 장면 4 |
 | 3 | une source diplomatique, qui a requis l'anonymat | C1 | [출처] 익명을 요청한 외교 소식통 | 장면 4 |
 | 4 | Ces informations n'ont pas été confirmées officiellement | B2 | [출처] 이 정보는 공식 확인되지 않았습니다 | 장면 4 |
 | 5 | Nous n'avons pas pu les vérifier de manière indépendante | C1 | [출처] 독립적으로 확인하지 못했습니다 | 장면 4 |
@@ -409,7 +409,7 @@
 
 **Mathilde** : 완벽해요. 숫자가 헷갈리면 더 빨리가 아니라 천천히 반복해요.
 
-**Élise** : 산부인과 수치 때 조지안이 가르쳐 준 것과 똑같네요!
+**Élise** : 제 산부인과 수치 실수 뒤에 나디아가 가르쳐 준 것과 똑같네요!
 
 **Mathilde** : 그녀가 옳아요. 규칙을 적어 둬요: 숫자 하나, 기준 하나, 단위 하나, 기간 하나.
 
@@ -579,7 +579,7 @@
 
 **Élise** : 레모네이드 좋아요. 요리는 구운 닭으로 할게요, 끌리네요.
 
-**Le serveur** : 알겠습니다. 오늘의 주인공 마담께서는요?
+**Le serveur** : 알겠습니다. 오늘의 주인공이신 분께서는요?
 
 **Nadia** : 연어에 제철 채소 곁들여 주세요.
 

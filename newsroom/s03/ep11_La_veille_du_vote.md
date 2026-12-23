@@ -116,7 +116,7 @@
 
 **Le directeur de campagne** : Notre adversaire ne la respecte pas : il vient de publier un message sur ses comptes. Nous serions désavantagés.
 
-**Gaspard** : Je ne peux pas contrôler ses comptes, mais je contrôle mon antenne. Et mon antenne sera la même pour vous deux.
+**Gaspard** : Je ne peux pas contrôler ses comptes, mais je contrôle mon antenne. Et mon antenne sera la même pour votre candidate et pour son adversaire.
 
 **Le directeur de campagne** : Dans ce cas, pouvez-vous au moins signaler que son message enfreint la règle ?
 
@@ -190,7 +190,7 @@
 
 **Élise** : Merci, monsieur. Bonne soirée, et n'oubliez pas votre pièce d'identité demain.
 
-**L'auditeur** : Ah oui, il me faut ma carte. Je la mets près de mes clés dès maintenant.
+**L'auditeur** : Ah oui, il me faut ma pièce d'identité. Je la mets près de mes clés dès maintenant.
 
 ### 장면 7. Au café — 카페, 19시
 
@@ -300,7 +300,7 @@
 
 **Élise** : Rentrer. Demain, la soirée sera longue, et je veux être lucide pour le direct.
 
-**Tom** : Pareil pour moi. Dors bien, et à demain, six heures sur le quai de la radio.
+**Tom** : Pareil pour moi. Dors bien, et à demain, six heures devant la radio.
 
 ---
 
@@ -380,7 +380,7 @@
 
 **Gaspard** : 바로 그래서 설명해야죠. 설명된 규칙은 받아들여지는 규칙입니다. 누가 맡죠?
 
-**Nadia** : 엘리즈, 원한다면요. 스튜디오 B에서 문구 찾는 걸 도와줄게요.
+**Nadia** : 엘리즈, 원한다면. 스튜디오 B에서 문구 찾는 걸 도와줄게.
 
 **Élise** : 기꺼이요. 건물 관리 규약처럼 들리면 안 되니까요.
 
@@ -392,35 +392,35 @@
 
 ### 장면 3. Expliquer la règle — 스튜디오 B, 11시
 
-**Nadia** : 규칙부터 시작해요. "자정부터 선거 운동은 끝났습니다." 단순하고 짧게요.
+**Nadia** : 규칙부터 시작하자. "자정부터 선거 운동은 끝났습니다." 단순하고 짧게.
 
 **Élise** : 그다음 이유요. "누구나 압박 없이 결정하도록 하는 성찰의 날입니다."
 
-**Nadia** : 좋아요. 세 번째 단계는 이게 청취자에게 무엇을 바꾸는지예요. 알겠어요?
+**Nadia** : 좋아. 세 번째 단계는 이게 청취자에게 무엇을 바꾸는지야. 알겠지?
 
 **Élise** : "오늘은 후보에 대한 논평을 듣지 못하시겠지만 투표를 위한 실용 정보를 얻으실 수 있습니다."
 
-**Nadia** : 정확해요. 규칙, 이유, 이익. "금지입니다"라고 딱딱하게 말하지 않고요.
+**Nadia** : 정확해. 규칙, 이유, 이익. "금지입니다"라고 딱딱하게 말하지 않고.
 
 **Élise** : 왜 "금지"를 피하죠? 사실이 그런데요.
 
-**Nadia** : 청취자는 질책으로 들으니까요. "삼가고 있습니다"는 같은 뜻이지만 우리를 규칙에 동참시키죠.
+**Nadia** : 청취자는 질책으로 들으니까. "삼가고 있습니다"는 같은 뜻이지만 우리를 규칙에 동참시키지.
 
 **Élise** : 이해했어요. "누가 그 규칙을 정했나요?"라고 물으면요?
 
-**Nadia** : "후보 간 평등을 지키기 위해 존재하며 우리는 자발적으로 따릅니다"라고 답해요.
+**Nadia** : "후보 간 평등을 지키기 위해 존재하며 우리는 자발적으로 따릅니다"라고 답해.
 
 **Élise** : 그리고 누가 "SNS는 아무것도 안 지키는데 왜 당신들만?"이라고 하면요?
 
-**Nadia** : 사실은 인정하세요. "SNS는 같은 규칙을 따르지 않습니다. 우리는 편집자로서 책임이 있습니다."
+**Nadia** : 사실은 인정해. "SNS는 같은 규칙을 따르지 않습니다. 우리는 편집자로서 책임이 있습니다."
 
 **Élise** : 이 답이 마음에 들어요. 다른 이를 판단하지 않고 우리 입장을 설명하니까요.
 
-**Nadia** : 그게 핵심이에요. 남을 겨냥하지 않고 자신을 위해 말하는 것. 이제 제 목소리 말고 엘리즈의 목소리로 말해 봐요.
+**Nadia** : 그게 핵심이야. 남을 겨냥하지 않고 자신을 위해 말하는 것. 이제 내 목소리 말고 네 목소리로 말해 봐.
 
 **Élise** : "자정부터 선거 운동은 끝났습니다. 성찰의 날이며 우리는 자발적으로 이를 지킵니다."
 
-**Nadia** : 아주 좋아요. 열어 주려고 "여러분은요? 실용적인 질문이 있으신가요?"만 덧붙이세요.
+**Nadia** : 아주 좋아. 열어 주려고 "여러분은요? 실용적인 질문이 있으신가요?"만 덧붙여.
 
 ### 장면 4. La demande — 조정실, 15시
 
@@ -434,7 +434,7 @@
 
 **Le directeur de campagne** : 상대는 지키지 않아요. 방금 자기 계정에 메시지를 올렸습니다. 우리만 불리해질 겁니다.
 
-**Gaspard** : 그의 계정은 제가 통제할 수 없지만 제 방송은 통제합니다. 그리고 제 방송은 두 분께 똑같을 겁니다.
+**Gaspard** : 그의 계정은 제가 통제할 수 없지만 제 방송은 통제합니다. 그리고 제 방송은 그쪽 후보에게도 상대에게도 똑같을 겁니다.
 
 **Le directeur de campagne** : 그렇다면 적어도 그의 메시지가 규칙을 어긴다고 알려 줄 수 있나요?
 
@@ -472,19 +472,19 @@
 
 **Yanis** : 혼란을 막으려고 경로 지도도 올릴게요.
 
-**Élise** : 내가 검토해 줄까요? 정정 메시지 자체가 모호한 건 싫어서요.
+**Élise** : 검토해 줄까요? 정정 메시지 자체가 모호한 건 싫어서요.
 
-**Yanis** : 좋아요. 자, 읽어 봐요.
+**Yanis** : 좋아. 자, 읽어 봐.
 
 **Élise** : "걱정 마세요"는 모호해요. 차라리 "평소 시간에 투표하실 수 있습니다"라고 써요. 더 명확해요.
 
-**Yanis** : 맞아요. 바꿔서 올릴게요. 십 초면 돼요.
+**Yanis** : 맞아. 바꿔서 올릴게. 십 초면 돼.
 
 **Gaspard** : 잘했어요. 바로 투표 전날의 일입니다. 확인하고, 바로잡고, 절제하는 것.
 
 ### 장면 6. Un appel d'auditeur — 조정실, 17시
 
-**Josiane** : 청취자 연결 열렸어요. 엘리즈, 불만 있는 청취자가 넘어왔어요. 받을 수 있어요?
+**Josiane** : 청취자 연결 열렸어요. 엘리즈, 불만 있는 청취자가 넘어왔어요. 받을 수 있어?
 
 **Élise** : 네. 여보세요, 선생님? 라디오 랑테른 방송에 연결되셨습니다.
 
@@ -508,7 +508,7 @@
 
 **Élise** : 감사합니다, 선생님. 좋은 저녁 보내시고 내일 신분증 잊지 마세요.
 
-**L'auditeur** : 아 맞다, 카드가 필요하죠. 지금 바로 열쇠 옆에 둘게요.
+**L'auditeur** : 아 맞다, 신분증이 필요하죠. 지금 바로 열쇠 옆에 둘게요.
 
 ### 장면 7. Au café — 카페, 19시
 
@@ -530,7 +530,7 @@
 
 **Élise** : 저는 그 고요함이 불편해요. 뭔가를 잊은 것 같은 느낌이에요.
 
-**Clémence** : 당연해요. 부족한 건 행동이에요. 하지만 착각하지 마요. 침묵도 하나의 행위예요.
+**Clémence** : 당연해요. 부족한 건 행동이에요. 하지만 착각하지 말아요. 침묵도 하나의 행위예요.
 
 **Élise** : 행위요? 그렇게 생각해 본 적 없어요.
 
@@ -558,11 +558,11 @@
 
 **Élise** : 같은 지자체에 등록된 신뢰할 만한 사람을 지정하고 온라인이나 경찰서에서 절차를 밟아야 합니다.
 
-**Marc-Antoine** : 톰이 신호를 보내네요. 전화가 왔습니다. 안녕하세요, 부인, 방송 중입니다.
+**Marc-Antoine** : 톰이 신호를 보내네요. 전화가 왔습니다. 안녕하세요, 청취자님, 방송 중입니다.
 
 **Une auditrice** : 안녕하세요. 저는 휠체어를 씁니다. 우리 동네 투표소는 접근 가능한가요?
 
-**Élise** : 훌륭한 질문입니다, 부인. 모든 투표소는 접근 가능해야 하고 시청이 번호를 안내합니다. 지금 알려 드리겠습니다.
+**Élise** : 훌륭한 질문입니다. 모든 투표소는 접근 가능해야 하고 시청이 번호를 안내합니다. 지금 알려 드리겠습니다.
 
 **Marc-Antoine** : 접근에 문제가 있으면 투표 사무원이 도울 수 있나요?
 
@@ -570,7 +570,7 @@
 
 **Une auditrice** : 정말 감사합니다. 후보 이야기 없이 이런 것에 답해 주는 방송이 있어 안심돼요.
 
-**Marc-Antoine** : 이 저녁의 의미가 바로 그겁니다, 부인. 안녕히 주무시고 내일 기표소에서 뵙죠.
+**Marc-Antoine** : 이 저녁의 의미가 바로 그겁니다. 안녕히 주무시고 내일 기표소에서 뵙죠.
 
 ### 장면 9. Une demande de dernière minute — 복도, 22시
 
@@ -614,8 +614,8 @@
 
 **L'agent** : 네, 여기에 꽂으세요. 자, 묶음 나왔어요. 티켓마다 개찰하는 걸 잊지 마세요.
 
-**Tom** : 감사합니다. 엘리즈, 바로 집에 가요, 아니면 마지막 허브차 한잔할래요?
+**Tom** : 감사합니다. 엘리즈, 바로 집에 가, 아니면 마지막 허브차 한잔할래?
 
 **Élise** : 집에 가야죠. 내일 저녁은 길 테고 생방송 때 머리가 맑았으면 해요.
 
-**Tom** : 나도 그래. 잘 자, 내일 여섯 시에 라디오 앞 플랫폼에서 봐.
+**Tom** : 나도 그래. 잘 자, 내일 여섯 시에 라디오 앞에서 봐.

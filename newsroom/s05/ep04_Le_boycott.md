@@ -68,7 +68,7 @@
 
 **Élise** : Voici ma carte. Vous avez déjà entendu parler de ce qui se passe sur les réseaux, à propos de notre radio ?
 
-**La serveuse** : Un peu, ma fille m'en a parlé. Moi, je dis que je vous écoute depuis dix ans et que vous n'avez jamais menti.
+**La serveuse** : Un peu, ma fille m'en a parlé. Moi, je vous écoute depuis dix ans, et vous n'avez jamais menti.
 
 **Tom** : Merci, c'est précieux à entendre. Bonne journée !
 
@@ -124,7 +124,7 @@
 
 **Nadia** : Surtout eux. Une méthode ouverte est la meilleure réponse à un soupçon.
 
-**Gaspard** : Et nous ne retirons rien, ni ne corrigeons rien, tant que personne n'a prouvé que nous nous sommes trompés.
+**Gaspard** : Et nous ne retirons ni ne corrigeons rien, tant que personne n'a prouvé que nous nous sommes trompés.
 
 **Élise** : En revanche, si une erreur est démontrée, nous la corrigerons publiquement, comme pour n'importe qui.
 
@@ -345,7 +345,7 @@
 
 **Yanis** : 맞아요. 메시지들은 라디오가 편파적이며 후보를 깎아내리려 한다고 주장해요.
 
-**Nadia** : 그들의 표현을 반복하지 말고 바꿔 말해요. 슬로건은 비판하려는 목적이라도 따라 하지 않습니다.
+**Nadia** : 그들의 표현을 반복하지 말고 바꿔 말해요. 슬로건은 비판하려는 목적이라도 되풀이하지 않아요.
 
 **Yanis** : 알겠어요. 요약하면, 라디오 광고주들에게 편지를 써서 광고를 빼라고 요구하자고 호소하는 거예요.
 
@@ -367,7 +367,7 @@
 
 **La serveuse** : 안녕하세요! 뭘 드릴까요?
 
-**Élise** : 크림 커피 두 잔과 팽오쇼콜라 하나 주세요. 톰, 뭐 먹을래?
+**Élise** : 크림 커피 두 잔과 팽오쇼콜라 하나 주세요. 톰, 뭐 좀 먹을래요?
 
 **Tom** : 빵 하나쯤 괜찮겠네. 브리오슈 있으면요.
 
@@ -387,11 +387,11 @@
 
 **Élise** : 카드 여기요. 라디오와 관련해서 SNS에서 벌어지는 일 들어 보셨어요?
 
-**La serveuse** : 조금요, 딸이 얘기하더라고요. 저는 10년째 듣고 있는데 한 번도 거짓말을 하신 적이 없다고 해요.
+**La serveuse** : 조금요, 딸이 얘기하더라고요. 저는 10년째 듣고 있는데 한 번도 거짓말을 하신 적이 없잖아요.
 
 **Tom** : 고마워요, 정말 힘이 되는 말이네요. 좋은 하루 보내세요!
 
-**Élise** : 가요, 가스파르가 9시에 기다리고, 벌써 광고주 세 곳과 통화 중일 것 같아요.
+**Élise** : 가요, 9시에 가스파르가 기다리는데 벌써 광고주 세 곳과 통화 중일 것 같아요.
 
 ### 장면 3. Les premiers appels — 편집장실, 9시
 
@@ -415,9 +415,9 @@
 
 **Gaspard** : 핵심이야. 광고주들에게 이렇게 말하자. 문제는 "잘못했느냐"가 아니라 "공격받고 있느냐"라고.
 
-**Bernard** : 인정하지. 하지만 일부는 라디오가 더 눈치 있게 처신할 수 있었다고 할 거야.
+**Bernard** : 인정하지. 하지만 일부는 라디오가 더 요령 있게 처신할 수 있었다고 할 거야.
 
-**Nadia** : 눈치란 오류에 대해 입을 다무는 걸 말하나요? 틀린 수치는 마음에 들든 안 들든 틀린 수치예요.
+**Nadia** : 요령이란 오류에 대해 입을 다무는 걸 말하나요? 틀린 수치는 마음에 들든 안 들든 틀린 수치예요.
 
 **Bernard** : 그런 말이 아니야. 최악을 피하려는 것뿐이지.
 

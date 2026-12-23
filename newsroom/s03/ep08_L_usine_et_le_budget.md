@@ -90,7 +90,7 @@
 
 **Marc-Antoine** : Personnellement, je craindrais de poser la question de l'éthique de façon trop brutale.
 
-**Gaspard** : Alors, tournez-la au conditionnel : « Si l'usine rouvrait, que se passerait-il pour la ville ? »
+**Gaspard** : Alors, tourne-la au conditionnel : « Si l'usine rouvrait, que se passerait-il pour la ville ? »
 
 **Mathilde** : C'est précisément ce que je voulais expliquer à Élise : l'art de poser les scénarios.
 
@@ -419,7 +419,7 @@
 
 **Mathilde** : 첫 번째 규칙: 입장은 "찬성"과 "반대"로 제시하지, "좋다"와 "나쁘다"로 하지 않아요.
 
-**Élise** : 그러니 공장에 대해서는 이렇게 말하겠네요. 일자리를 지키고 산업 자립을 강화할 거라고 보는 사람들이 있다.
+**Élise** : 그러니 공장에 대해서는 이렇게 말하겠네요. "일자리를 지키고 산업 자립을 강화할 거라고 보는 사람들이 있습니다."
 
 **Mathilde** : 아주 좋아요. 반대하는 사람들은요?
 
@@ -449,7 +449,7 @@
 
 ### 장면 5. Devant l'usine — 발몽, 문 닫은 공장 앞, 14시
 
-**Yanis** : 도착했어요. 철문은 녹슬었지만 안에 아직 트럭들이 세워져 있어요.
+**Yanis** : 도착했어. 철문은 녹슬었지만 안에 아직 트럭들이 세워져 있어.
 
 **Élise** : 봐요, 한 분이 손짓하네요. 안녕하세요, 이곳에서 일하셨나요?
 
@@ -459,7 +459,7 @@
 
 **L'ancien ouvrier** : 다시 열리면 이 동네 가족들에겐 좋죠. 하지만 거기서 뭘 만드는지 따져 보는 것도 이해합니다.
 
-**Yanis** : 자리가 있다면 다시 돌아가실 의향이 있나요?
+**Yanis** : 자리가 있다면 다시 돌아가실 의향이 있으신가요?
 
 **L'ancien ouvrier** : 이 나이엔 아니죠. 하지만 제 아들은 갈 겁니다, 제대로 된 직업 교육과 안정된 계약이 있다면요.
 
@@ -531,7 +531,7 @@
 
 **Marcellin** : 제 공약은 우리 돈이 먼저 우리 주민을 위해 쓰여야 하고 더는 남의 결정을 따르지 않아야 한다고 말합니다.
 
-**Marc-Antoine** : 그리고 당신의 표현으로는 동맹 공동 지휘 체계에서 나온다는 뜻이기도 하죠. 맞습니까?
+**Marc-Antoine** : 그리고 당신의 표현으로는 동맹 공동 지휘 체계에서 탈퇴한다는 뜻이기도 하죠. 맞습니까?
 
 **Marcellin** : 제가 감수하는 가능성입니다. 국민은 자기 방위의 주인이어야 합니다.
 
@@ -541,7 +541,7 @@
 
 **Nadia** : 고마워요, 마르크앙투안. 마르슬랭 씨, 이 공약에 대해 간단한 질문 세 가지를 드리고 싶습니다.
 
-**Marcellin** : 그러세요, 부인. 숨길 건 없습니다.
+**Marcellin** : 그러세요. 숨길 건 없습니다.
 
 **Nadia** : 첫째, 시장에게 국가 방위 분담금 액수를 결정할 권한이 있습니까?
 

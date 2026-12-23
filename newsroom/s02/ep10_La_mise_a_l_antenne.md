@@ -18,7 +18,7 @@
 
 *(Élise téléphone à Clémence en préparant son café.)*
 
-**Élise** : Allô, Clémence ? Je suis désolée de te déranger si tôt.
+**Élise** : Allô, Clémence ? Je suis désolée de vous déranger si tôt.
 
 **Clémence** : Tu ne déranges pas, je suis déjà debout. Dis-moi ce qui se passe.
 
@@ -64,7 +64,7 @@
 
 **Le serveur** : Pas de problème. Je vous apporte tout ça dans cinq minutes.
 
-**Élise** : Merci. Il fait chaud ici, j'enlève ma veste. Tu veux que je prenne la tienne ?
+**Élise** : Merci. Il fait chaud ici, j'enlève ma veste. Voulez-vous que je prenne aussi la vôtre ?
 
 **Clémence** : Garde-la sur ta chaise, ça ira. Alors, cette réunion, raconte.
 
@@ -130,7 +130,7 @@
 
 ### 장면 5. L'argument contre — 회의실
 
-**Nadia** : Ma thèse est que nous ne sommes pas prêts. Je ne dis pas jamais, je dis pas encore.
+**Nadia** : Ma thèse est que nous ne sommes pas prêts. Je ne dis pas « jamais », je dis « pas encore ».
 
 **Gaspard** : Ton argument principal ?
 
@@ -258,7 +258,7 @@
 
 **Gaspard** : Oui, ce sera une condition non négociable. Qui est pour ?
 
-**Yanis** : Pour ! Même si j'aurais préféré mercredi.
+**Yanis** : Pour ! J'aurais préféré mercredi, mais tant pis.
 
 **Clémence** : Pour, à condition que chaque chiffre soit relu par deux personnes.
 
@@ -266,7 +266,7 @@
 
 **Bernard** : Pour, du bout des lèvres. Ne m'obligez pas à le dire plus fort.
 
-**Gaspard** : Quatre voix pour, aucune contre. Adopté, avec les conditions que j'ai énoncées.
+**Gaspard** : Avec Élise et moi, six voix pour, aucune contre. Adopté, avec les conditions que j'ai énoncées.
 
 **Élise** : Merci à tous. Je sais que ce n'était pas facile pour vous, Bernard.
 
@@ -312,7 +312,7 @@
 | 2 | Je te l'accorde. | B2 | [양보] 인정할게 | 장면 4 |
 | 3 | Je concède que... | C1 | [양보] ~는 인정합니다 | 장면 6 |
 | 4 | Concession faite : | C1 | [양보] 양보할게요 | 장면 5 |
-| 5 | Je ne dis pas jamais, je dis pas encore. | B2 | [토론] 영원히가 아니라 아직이라는 겁니다 | 장면 5 |
+| 5 | Je ne dis pas « jamais », je dis « pas encore ». | B2 | [토론] 영원히가 아니라 아직이라는 겁니다 | 장면 5 |
 | 6 | Nous divergeons sur le calendrier, pas sur la finalité. | C1 | [토론] 일정엔 이견이 있지만 목적엔 없습니다 | 장면 9 |
 | 7 | Je résume, et vous me dites si je trahis quelqu'un. | B2 | [요약] 요약할 테니 왜곡하면 말해 주세요 | 장면 9 |
 | 8 | une thèse, un argument, un exemple, une concession, une conclusion | B2 | [토론] 주장·근거·예시·양보·결론 | 장면 3 |
@@ -324,7 +324,7 @@
 | 14 | On peut le repousser à onze heures. | B1 | [약속] 11시로 미룰 수 있어요 | 장면 1 |
 | 15 | Retrouvons-nous plutôt rue des Récollets. | B1 | [약속] 차라리 레콜레 길에서 만나요 | 장면 1 |
 | 16 | Vous avez réservé ? | A2 | [카페] 예약하셨나요? | 장면 2 |
-| 17 | Pourrait-on s'asseoir plus loin du haut-parleur ? | B1 | [카페] 스피커에서 좀 먼 자리에 앉을 수 있을까요? | 장면 2 |
+| 17 | Pourrait-on s'asseoir un peu plus loin du haut-parleur ? | B1 | [카페] 스피커에서 좀 먼 자리에 앉을 수 있을까요? | 장면 2 |
 
 ---
 
@@ -380,7 +380,7 @@
 
 **Le serveur** : 문제없어요. 5분 안에 가져다드릴게요.
 
-**Élise** : 감사해요. 여긴 덥네요, 겉옷 벗을게요. 클레망스 것도 받아 줄까요?
+**Élise** : 감사해요. 여긴 덥네요, 겉옷 벗을게요. 클레망스 것도 받아 드릴까요?
 
 **Clémence** : 의자에 걸어 둬도 돼. 그래, 그 회의는 어땠는지 말해 봐.
 
@@ -420,7 +420,7 @@
 
 **Élise** : 제 주장은 이렇습니다. 모든 주의를 기울여 지금 취재를 방송해야 합니다.
 
-**Gaspard** : 첫 번째 근거는요? 서두 없이 핵심으로 가요.
+**Gaspard** : 첫 번째 근거는? 서두 없이 곧장 핵심으로 가.
 
 **Élise** : 대중은 발몽의 물이 불완전하게 관리되고 있다는 걸 알 권리가 있습니다.
 
@@ -428,21 +428,21 @@
 
 **Élise** : 그건 제 주된 근거가 아니에요. 경쟁이 서두름을 정당화하진 않아요.
 
-**Gaspard** : 좋은 정정이에요. 이제 예시를요. 구체적인 걸로.
+**Gaspard** : 좋은 정정이야. 이제 예시를. 구체적인 걸로.
 
 **Élise** : 두 번째 엔지니어가 같은 수치를 확인했고, 수리 청구서 두 건은 회사가 누수를 알고 있었음을 보여 줍니다.
 
-**Nadia** : 하지만 위생 위험까지 알았을까요? 그건 다른 문제예요.
+**Nadia** : 하지만 회사가 위생 위험까지 알았을까? 그건 다른 문제야.
 
 **Élise** : 인정해요, 그건 우리 증거의 한계예요. 그러니 위험을 숨겼다고는 말하지 않겠어요.
 
-**Gaspard** : 양보를 잘했네요. 결론은요?
+**Gaspard** : 양보를 잘했네. 결론은?
 
 **Élise** : 우리가 아는 것, 모르는 것, 회사의 답변을 기술하는 보도를 내보내는 겁니다.
 
 **Yanis** : 솔직히 듣고 싶어지는데요.
 
-**Gaspard** : 고마워요, 야니스, 하지만 네 차례도 와요. 나디아, 나디아 차례예요.
+**Gaspard** : 고마워요, 야니스. 하지만 야니스 차례도 올 거예요. 나디아, 이제 말해 봐요.
 
 ### 장면 5. L'argument contre — 회의실
 
@@ -472,7 +472,7 @@
 
 **Gaspard** : 48시간 더라면 검토할 만한 타협입니다. 적어 두죠.
 
-**Nadia** : 고마워요. 쓸모없는 앞섬보다 쓸모 있는 늦춤이 좋아요.
+**Nadia** : 고마워요. 쓸모없는 성급함보다 쓸모 있는 지연이 낫다고 생각해요.
 
 ### 장면 6. Les voix de la maison — 회의실
 
@@ -480,7 +480,7 @@
 
 **Gaspard** : 근거는요, 베르나르? 가능하면 숫자로요.
 
-**Bernard** : 소송 비용은 최소 4만 유로예요. 우리 예비비는 석 달 치 급여를 겨우 메웁니다.
+**Bernard** : 소송 비용은 최소 4만 유로예요. 우리 예비비로는 석 달 치 급여밖에 못 댑니다.
 
 **Élise** : 하지만 누수에 대해 침묵하면 신뢰 면에서 더 큰 대가를 치러요. 대중은 용서하지 않을 거예요.
 
@@ -532,25 +532,25 @@
 
 ### 장면 8. La forme de l'émission — 스튜디오, 점심 무렵
 
-**Josiane** : 방송한다면 하나의 주제 흐름으로 12분 포맷이 좋겠어요.
+**Josiane** : 방송한다면 하나의 주제 흐름으로 12분 포맷이 좋겠어.
 
 **Élise** : 어떤 흐름으로요? 저는 주민 증언으로 시작하려고 했어요.
 
-**Josiane** : 훌륭해요. 목소리 하나, 수도꼭지 하나, 물 한 잔이면 청취자가 바로 이해해요.
+**Josiane** : 훌륭해. 목소리 하나, 수도꼭지 하나, 물 한 잔이면 청취자가 바로 이해해.
 
-**Tom** : 물 떨어지는 소리를 녹음할 수 있어요. 과장 없이 분위기를 만들죠.
+**Tom** : 물 떨어지는 소리를 녹음할 수 있어. 과장 없이 분위기를 만들어 줄 거야.
 
-**Josiane** : 하지만 선정적으로 흐르지는 않게 해요. 불안감을 주는 음악은 안 돼요.
+**Josiane** : 하지만 선정적으로 흐르지 않게 조심해. 불안감을 주는 음악은 안 돼.
 
 **Tom** : 알겠어요. 은은한 배경음을 넣거나, 가스파르가 원하면 아예 안 넣을게요.
 
 **Élise** : 저는 안 넣는 게 좋아요. 침묵이 말에 무게를 줘요.
 
-**Josiane** : 그럼 각 구간 사이에 2초 공백을 둘게요. 해낼 자신 있어요?
+**Josiane** : 그럼 각 구간 사이에 2초 공백을 둘게. 해낼 자신 있어?
 
 **Élise** : 머릿속으로 일곱까지 세는 사람인데 2초쯤은 견딜 수 있죠.
 
-**Tom** : 회사 답변은 늦게 올 경우를 대비해 비워 둘 구간을 만들어 둘게요.
+**Tom** : 회사 답변은 늦게 올 경우를 대비해 비워 둘 구간을 만들어 둘게.
 
 **Josiane** : 좋은 생각이에요. 나머지 리듬을 깨지 않고 생방송에서 읽을 수 있겠죠.
 
@@ -574,7 +574,7 @@
 
 **Gaspard** : 네, 협상 불가능한 조건입니다. 찬성하는 사람?
 
-**Yanis** : 찬성! 수요일이 더 좋았겠지만요.
+**Yanis** : 찬성! 수요일이 더 좋았겠지만, 어쩔 수 없죠.
 
 **Clémence** : 찬성, 단 모든 수치를 두 사람이 다시 확인한다는 조건으로요.
 
@@ -582,7 +582,7 @@
 
 **Bernard** : 마지못해 찬성. 더 크게 말하라고 하지는 마세요.
 
-**Gaspard** : 찬성 넷, 반대 없음. 제가 말한 조건과 함께 가결합니다.
+**Gaspard** : 엘리즈와 저까지 찬성 여섯, 반대 없음. 제가 말한 조건과 함께 가결합니다.
 
 **Élise** : 모두 고마워요. 사장님께는 쉽지 않았다는 걸 알아요, 베르나르.
 

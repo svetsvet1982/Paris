@@ -66,7 +66,7 @@
 
 **Mathilde** : Tu ne peux pas en déduire que le document est vrai. C'est une formule de protection, pas un aveu.
 
-**Élise** : Mais ce n'est pas non plus un démenti, donc.
+**Élise** : Donc ce n'est pas non plus un démenti.
 
 **Mathilde** : Exactement. Entre les deux, tout un espace gris où il faut rester prudente.
 
@@ -84,9 +84,9 @@
 
 **Le réceptionniste** : Bonjour monsieur, bienvenue à l'hôtel. Vous avez une réservation ?
 
-**Julien** : Oui, au nom de Brandt, Julien Brandt. Pour deux nuits, une chambre simple.
+**Julien** : Oui, au nom de Brandt, Julien Brandt. Pour une nuit, une chambre simple.
 
-**Le réceptionniste** : Un instant, je regarde. Oui, je vous ai trouvé : chambre simple, deux nuits, petit déjeuner inclus.
+**Le réceptionniste** : Un instant, je regarde. Oui, je vous ai trouvé : chambre simple, une nuit, petit déjeuner inclus.
 
 **Julien** : Parfait. Est-ce qu'il est possible d'avoir une chambre calme, loin de l'ascenseur ?
 
@@ -156,7 +156,7 @@
 
 **Mathilde** : Attention : « propos prêtés » est correct, « propos tenus » serait une affirmation. Bravo.
 
-**Élise** : Et si l'attachée répond « nous prenons note » à tout ?
+**Élise** : Et si la porte-parole répond « nous prenons note » à tout ?
 
 **Mathilde** : Tu relances avec : « Autrement dit, vous ne confirmez pas, mais vous ne contestez pas non plus ? »
 
@@ -200,7 +200,7 @@
 
 **Julien** : Voilà qui est sage. On devrait l'engager à la rédaction.
 
-**Le chauffeur** : Non merci, je préfère ma voiture. Voilà, on arrive. Vingt-trois euros quarante.
+**Le chauffeur** : Non merci, je préfère mon taxi. Voilà, on arrive. Vingt-trois euros quarante.
 
 ### 장면 7. Première partie de l'entretien — 대사관 응접실, 15시
 
@@ -380,7 +380,7 @@
 
 **Élise** : 그럼 장관이 '내지 않겠다'고 하면 아주 강한 입장 표명이겠네요.
 
-**Mathilde** : 아주 강하죠, 그래서 이 음성이 이 점을 겨냥하는 거예요. 만약 가짜라면, 효과적인 가짜는 아픈 곳을 누르니까요.
+**Mathilde** : 아주 강하죠, 그래서 이 음성이 이 점을 겨냥하는 거예요. 만약 가짜라면, 그건 아픈 곳을 정확히 누르는 셈이에요.
 
 **Élise** : 그런데 동맹국 대사관은 그런 파일에 어떻게 반응할까요?
 
@@ -424,9 +424,9 @@
 
 **Le réceptionniste** : 안녕하세요, 어서 오십시오. 예약하셨습니까?
 
-**Julien** : 네, 브랑, 줄리앵 브랑 이름으로요. 이틀 밤, 싱글룸입니다.
+**Julien** : 네, 브랑, 줄리앵 브랑 이름으로요. 하룻밤, 싱글룸입니다.
 
-**Le réceptionniste** : 잠시만요, 확인하겠습니다. 네, 찾았습니다. 싱글룸 이틀, 조식 포함입니다.
+**Le réceptionniste** : 잠시만요, 확인하겠습니다. 네, 찾았습니다. 싱글룸 하룻밤, 조식 포함입니다.
 
 **Julien** : 좋아요. 엘리베이터에서 먼 조용한 방으로 받을 수 있을까요?
 
@@ -470,7 +470,7 @@
 
 **Julien** : 그렇죠. 그래서 외교관들이 공개 답변에서 아주아주 신중한 거예요.
 
-**Élise** : 본질적으로는 줄리앵은 방위 예산이 늘어날 거라 봐요?
+**Élise** : 그럼 본질적으로, 방위 예산은 늘어날 거라고 봐요?
 
 **Julien** : 나는 예산에는 절대 내기하지 않아요. 연설이 숫자보다 빨리 올라간다는 것만 적어 두죠.
 
@@ -502,7 +502,7 @@
 
 **Élise** : '다시 말해'를 적어 둘게요. 이게 내 열쇠예요.
 
-**Mathilde** : 반쯤 열린 문이에요. 상대가 수긍하거나 정정하거나 선택하게 만들죠.
+**Mathilde** : 반쯤 열린 문이에요. 상대가 수긍할지 정정할지 고르게 만들죠.
 
 **Élise** : 완전히 답을 거부하면요?
 
@@ -540,7 +540,7 @@
 
 **Julien** : 현명하시네요. 편집실에 모셔야겠어요.
 
-**Le chauffeur** : 아뇨 괜찮습니다, 제 차가 낫네요. 자, 도착합니다. 23유로 40센트입니다.
+**Le chauffeur** : 아뇨 괜찮습니다, 제 택시가 낫네요. 자, 도착합니다. 23유로 40센트입니다.
 
 ### 장면 7. Première partie de l'entretien — 대사관 응접실, 15시
 
@@ -624,7 +624,7 @@
 
 **Mathilde** : 맞아요. 지어내지 않고 해독했어요. 내가 해 줄 수 있는 최고의 칭찬이에요.
 
-**Élise** : 그래도 네 번째 질문에서 당황해 중심을 잃는 줄 알았다는 건 고백해야겠어요.
+**Élise** : 그래도 네 번째 질문에서는 중심을 잃는 줄 알았다고 고백해야겠어요.
 
 **Julien** : 아주 침착해 보였어요. 나는 내 마이크가 걱정됐는데요.
 
@@ -652,13 +652,13 @@
 
 **Élise** : 없어요. 부사를 지우려고 원고를 세 번 다시 읽었어요.
 
-**Nadia** : 원고는 승인할게요. 제목만 주의해요. '공식 확인 없음'이지 '대사관 부인'이 아니에요.
+**Nadia** : 원고는 내가 승인할게. 제목만 주의해. '공식 확인 없음'이지 '대사관 부인'이 아니야.
 
 **Clémence** : 덜 반가운 소식이 있어. 파일을 가져다가 동맹이 끝났다고 말하는 계정들이 생겼어.
 
 **Yanis** : 네, 한 정당과 연결된 계정들이에요. 연결 관계를 보고 내일 말씀드릴게요.
 
-**Gaspard** : 정당이라고요? 방정식이 복잡해지는군요. 내일 전원이 모여 이야기합시다.
+**Gaspard** : 정당이라고? 방정식이 복잡해지는군. 내일 전원이 모여 이야기하자.
 
 *((엘리즈, 생각에 잠겨) 그녀는 대사관의 문장을 다시 읽는다. '공식 확인 없음'. 말하는 만큼만 말하고 그 이상은 말하지 않는 말이다.)*
 

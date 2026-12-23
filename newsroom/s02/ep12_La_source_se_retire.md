@@ -78,7 +78,7 @@
 
 **Castan** : Oui. Il n'a pas menacé, mais ça revenait au même.
 
-**Élise** : Vous avez le sentiment que votre vie privée a été franchie, c'est bien cela ?
+**Élise** : Vous avez le sentiment qu'on a franchi la limite de votre vie privée, c'est bien cela ?
 
 **Castan** : Exactement. Je n'ai plus de refuge. Même mon salon me paraît exposé.
 
@@ -90,7 +90,7 @@
 
 **Castan** : Et si ça aggrave les choses ? Si l'entreprise l'apprend ?
 
-**Élise** : Une plainte reste confidentielle dans un premier temps. Et c'est un fait en soi, ça laisse une trace.
+**Élise** : Une plainte n'a pas à être rendue publique. Et c'est un fait en soi, ça laisse une trace.
 
 **Castan** : Vous croyez vraiment qu'un policier prendra ça au sérieux ?
 
@@ -126,7 +126,7 @@
 
 **Élise** : Même ça. Je dirai « une source technique, ayant connu l'entreprise de l'intérieur ». Rien de plus.
 
-**Castan** : Et si ça ne suffit pas, vous pourrez me dire de me retirer, sans que je me sente lâche ?
+**Castan** : Et si ça ne suffit pas, pourrai-je me retirer sans me sentir lâche ?
 
 **Élise** : Vous aurez toujours le droit de vous retirer. Jamais de honte, de ma part.
 
@@ -142,7 +142,7 @@
 
 **Castan** : C'est déjà beaucoup. Troisième condition : vous ne m'appelez plus à la maison.
 
-**Élise** : Vous n'avez jamais été appelé chez vous, mais je note. Un seul canal : votre numéro prépayé.
+**Élise** : Je ne vous ai jamais appelé chez vous, mais je note. Un seul canal : votre numéro prépayé.
 
 **Castan** : Voilà. Si vous acceptez ces trois choses, je reste. Mais je préviendrai la police.
 
@@ -335,7 +335,7 @@
 
 **Castan** : 전부 멈추고 싶어요. 문서도 말도 거두겠어요.
 
-**Élise** : 알겠어요. 들었어요. 어제부터 무슨 일이 있었는지 말해 주실 수 있나요?
+**Élise** : 알겠어요. 말씀 잘 듣고 있어요. 어제부터 무슨 일이 있었는지 말해 주실 수 있나요?
 
 **Castan** : 한 남자가 집 앞에서 말을 걸었어요. 공손하고 웃는 얼굴로 제 이름을 알고 있었어요.
 
@@ -391,7 +391,7 @@
 
 **Castan** : 네. 위협은 안 했지만 마찬가지였어요.
 
-**Élise** : 사생활이 침범당했다는 느낌이 드시는 거죠?
+**Élise** : 누군가 사생활의 선을 넘었다는 느낌이 드시는 거죠?
 
 **Castan** : 정확해요. 더는 피난처가 없어요. 거실마저 노출된 느낌이에요.
 
@@ -403,7 +403,7 @@
 
 **Castan** : 상황이 더 나빠지면요? 회사가 알게 되면요?
 
-**Élise** : 고소는 초기에 비공개예요. 그 자체가 하나의 사실이고 기록을 남기죠.
+**Élise** : 고소가 공개돼야 하는 건 아니에요. 그 자체가 하나의 사실이고 기록을 남기죠.
 
 **Castan** : 정말로 경찰이 이걸 진지하게 받아들일 거라 보세요?
 
@@ -439,7 +439,7 @@
 
 **Élise** : 그것도요. "회사를 내부에서 알던 기술 분야 취재원"이라고만 하겠어요. 그 이상은 없어요.
 
-**Castan** : 그래도 충분치 않다면, 비겁하다고 느끼지 않고 물러나겠다고 말해도 될까요?
+**Castan** : 그래도 충분치 않으면 비겁하다고 느끼지 않고 물러날 수 있을까요?
 
 **Élise** : 언제든 물러날 권리가 있어요. 제 쪽에선 절대 수치심 같은 건 없어요.
 
@@ -471,27 +471,27 @@
 
 ### 장면 6. Rendre compte — 편집장실, 오전
 
-**Gaspard** : 그래서요? 한 시간 동안 최악을 상상했어요. 철회하나요?
+**Gaspard** : 그래서? 한 시간 동안 최악을 상상했어. 철회한대?
 
 **Élise** : 아니요. 조건부로 남고, 카잘 변호사와 함께 고소장을 낼 거예요.
 
-**Gaspard** : 어떤 조건이죠? 나디아와 얘기하기 전에 알고 싶어요.
+**Gaspard** : 어떤 조건이야? 나디아와 얘기하기 전에 알고 싶어.
 
 **Élise** : 완전한 익명, 본인을 식별하는 부분에 한정된 검수, 선불 휴대폰 외 접촉 금지요.
 
-**Gaspard** : 받아들일 만하군요. 그 중 어느 것도 우리 편집권을 건드리지 않아요.
+**Gaspard** : 받아들일 만해. 그중 어느 것도 우리 편집권을 건드리지 않아.
 
 **Élise** : 마음에 남는 말을 했어요. 거짓 위로 없이 들어 주길 바랐다고요.
 
-**Gaspard** : 인터뷰를 대화로 만들었군요. 이 직업의 가장 좋은 모습이에요.
+**Gaspard** : 인터뷰를 대화로 만들었네. 이 직업의 가장 좋은 모습이야.
 
-**Élise** : 고맙습니다. 하지만 너무 정이 든 건 아닐까 걱정돼요. 클레망스가 경고했었어요.
+**Élise** : 고마워요. 하지만 너무 정이 든 건 아닐까 걱정돼요. 클레망스가 경고했었어요.
 
-**Gaspard** : 애착은 그것 때문에 대중에게 숨기는 게 없는 한 결함이 아니에요.
+**Gaspard** : 애착은 그것 때문에 대중에게 숨기는 게 없는 한 결함이 아니야.
 
 **Élise** : 명심할게요. 여전히 목요일에 방송하나요?
 
-**Gaspard** : 네, 도르발 변호사가 새로운 걸 가져오지 않는다면요. 나디아가 지금 대본을 검토하고 있어요.
+**Gaspard** : 응, 도르발 변호사가 새로운 걸 가져오지 않는다면. 나디아가 지금 대본을 검토하고 있어.
 
 **Élise** : 그럼 가 볼게요. 도입 문장을 더 다듬어야 해요.
 
@@ -511,13 +511,13 @@
 
 **Élise** : 지연 인정이요? 어제까지만 해도 전부 부인했잖아요.
 
-**Nadia** : 부인이라기보다 해명이에요. 2년째 예산 부족을 이유로 들어요.
+**Nadia** : 부인이라기보다 해명이야. 2년째 예산 부족을 이유로 들어.
 
 **Cazals** : 바로 그런 답변이 방송에서 전문 낭독되어야 하는 종류입니다.
 
 **Gaspard** : 약속대로요. 나디아, 최대 2분씩 세 블록으로 나눠요.
 
-**Nadia** : 이미 했어요. 엘리즈는 첫 블록, 마르크앙투안이 둘째, 내가 마지막을 읽을게요.
+**Nadia** : 이미 했어. 엘리즈는 첫 블록, 마르크앙투안이 둘째, 내가 마지막을 읽을게.
 
 **Cazals** : 좋습니다. 문장에 문제가 생길 경우를 대비해 부스에 연결을 유지하겠습니다.
 
@@ -525,17 +525,17 @@
 
 ### 장면 8. Avant le direct — 스튜디오, 목요일 오전
 
-**Tom** : 마이크 테스트 했어요, 목소리가 더 둥글게 나오도록 컴프레서를 살짝 걸었어요.
+**Tom** : 마이크 테스트 했어, 목소리가 더 둥글게 나오게 컴프레서를 살짝 걸었어.
 
 **Élise** : 고마워요, 톰. 배 속이 뭉쳐 있지만 꽤 즐거운 뭉침이에요.
 
-**Tom** : 아드레날린이에요, 힘이 될 거예요. 조지안, 부스에서 준비됐죠?
+**Tom** : 아드레날린이야, 힘이 될 거야. 조지안, 부스에서 준비됐지?
 
 **Josiane** : 네, 타이머와 세 블록, 대본이 날아갈 때 쓸 차선책도 있어요.
 
 **Élise** : 차선책이 정확히 뭐죠? 제 머릿속에 없어요.
 
-**Josiane** : 열고, 회사 답변을 인용하고, 취재가 계속된다고 알리는 거예요. 그 이상은 없어요.
+**Josiane** : 열고, 회사 답변을 인용하고, 취재가 계속된다고 알리는 거야. 그 이상은 없어.
 
 **Marc-Antoine** : 숙녀 신사 여러분, 제가 왔습니다. 서스펜스와 탄 커피 냄새가 나는군요.
 
@@ -563,7 +563,7 @@
 
 **Élise** : 아닙니다. 위생상 위험의 증거는 없고 그렇게 단정하는 건 틀린 일입니다.
 
-**Josiane** : (엘리즈의 이어폰으로) 2분 남았어요, 회사 답변 블록을 준비해요.
+**Josiane** : (엘리즈의 이어폰으로) 2분 남았어, 회사 답변 블록을 준비해.
 
 **Élise** : 알겠습니다, 오늘 아침 받은 회사의 답변으로 넘어가죠. 자르지 않고 읽겠습니다.
 
@@ -593,7 +593,7 @@
 
 **Élise** : 카스탕이 보냈어요. "고맙습니다. 아내가 모든 걸 알았고 곁에 있어요." 답을 못 했어요.
 
-**Gaspard** : 때로는 침묵이 가장 올바른 답이에요. 메시지는 보관해요.
+**Gaspard** : 때로는 침묵이 가장 올바른 답이야. 메시지는 보관해 둬.
 
 **Bernard** : 또 하나, 뜻밖의 소식이 확인됐어요. 발몽 시청이 지방선거 토론을 우리에게 맡기고 싶답니다.
 
@@ -603,12 +603,12 @@
 
 **Élise** : 생방송 토론, 정해야 할 규칙, 만들어야 할 질문들… 누가 진행하죠?
 
-**Gaspard** : 마르크앙투안은 안 돼요, 웃음에 너무 약해서요. 나디아와 나는 잘 듣는 사람을 생각하고 있어요.
+**Gaspard** : 마르크앙투안은 안 돼, 웃음에 너무 약하거든. 나디아와 나는 잘 듣는 사람을 생각하고 있어.
 
 **Élise** : 지금 저를 보고 계시죠? 잠깐, 설마…
 
-**Gaspard** : 맞아요. 오늘 밤은 집에 가서 자고 월요일에 토론 규칙부터 시작합니다.
+**Gaspard** : 맞아. 오늘 밤은 집에 가서 자고, 월요일에 토론 규칙부터 시작하자.
 
 **Bernard** : 축하합니다, 바렌 씨. 마지막으로, 소송을 또 하나 안겨 주진 마세요.
 
-**Élise** : 최선을 다하겠습니다. 약속은 못 하지만 방법은 충분히 쓰겠어요.
+**Élise** : 최선을 다하겠습니다. 약속은 못 드리지만 방법은 충분히 쓰겠습니다.

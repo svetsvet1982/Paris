@@ -74,7 +74,7 @@
 
 **Gaspard** : Bonjour, Bernard. Asseyez-vous, je vous en prie. Voulez-vous un café ?
 
-**Bernard** : Je ne veux pas de café, je veux des auditeurs ! Dix mille d'entre eux sont partis chez eux ce matin.
+**Bernard** : Je ne veux pas de café, je veux des auditeurs ! Dix mille d'entre eux sont partis chez Horizon ce matin.
 
 **Nadia** : Je comprends votre inquiétude, Bernard. Mais ils ont diffusé un fichier qui n'est peut-être pas authentique.
 
@@ -198,7 +198,7 @@
 
 **L'auditeur** : Bonjour. Je vous écoute depuis dix ans, et ce matin, vous me décevez.
 
-**Marc-Antoine** : Je suis désolé de l'entendre. Qu'est-ce qui vous déçoit exactement ?
+**Marc-Antoine** : Je suis désolé de vous entendre dire cela. Qu'est-ce qui vous déçoit exactement ?
 
 **L'auditeur** : On sait tous que c'est sa voix. Vous protégez le ministre, voilà la vérité !
 
@@ -252,13 +252,13 @@
 
 ### 장면 9. La cantine — 구내식당, 12시
 
-**Tom** : Alors, la star du jour, tu as survécu à Bernard ? Je suis devant le bac, je te sers de la ratatouille.
+**Tom** : Alors, la star du jour, tu as survécu à Bernard ? Viens, je t'ai gardé une place dans la file.
 
-**Élise** : Oui, avec les sourcils froncés pendant une demi-heure. Sans ail, s'il te plaît.
+**Élise** : Oui, avec les sourcils froncés pendant une demi-heure. Mais j'ai une faim de loup, merci de m'attendre.
 
 **La serveuse** : Plat du jour, c'est poulet rôti ou poisson. Vous prenez lequel, mademoiselle ?
 
-**Élise** : Le poisson, avec du riz. Et un yaourt, si vous en avez.
+**Élise** : Le poisson, avec du riz, sans ail, s'il vous plaît. Et un yaourt, si vous en avez.
 
 **La serveuse** : Il y en a. Voilà, quatre euros cinquante, le tarif du personnel. Bon appétit !
 
@@ -331,8 +331,8 @@
 | 13 | rendre des comptes | C1 | [정정] 결과를 보고하다, 책임을 지다 | 장면 7 |
 | 14 | conteste l'authenticité | C1 | [정정] 진위를 부인하다 | 장면 8 |
 | 15 | sans triomphalisme | C1 | [정정] 승리감 없이 | 장면 8 |
-| 16 | C'est quatre euros cinquante, le tarif du personnel. | A2 | [주문] 직원 요금으로 4유로 50센트입니다 | 장면 9 |
-| 17 | Sans ail, s'il te plaît. | A2 | [주문] 마늘은 빼 줘 | 장면 9 |
+| 16 | Quatre euros cinquante, le tarif du personnel. | A2 | [주문] 직원 요금으로 4유로 50센트입니다 | 장면 9 |
+| 17 | Sans ail, s'il vous plaît. | A2 | [주문] 마늘은 빼 주세요 | 장면 9 |
 
 ---
 
@@ -344,7 +344,7 @@
 
 **Élise** : 안녕하세요, 르브룅 씨. 죄송해요, 오늘은 일이 많아서 아주 일찍 나가요.
 
-**Le voisin** : 어제 저녁에 배달원이 당신 앞으로 택배를 두고 갔어요. 안 계시다고 하더군요.
+**Le voisin** : 어제 저녁에 배달원이 바렌 양 앞으로 택배를 두고 갔어요. 안 계시다고 하더군요.
 
 **Élise** : 아, 맡아 주셔서 정말 감사합니다! 전혀 예상 못 했고 주문한 것도 없어서 뜻밖이네요.
 
@@ -398,7 +398,7 @@
 
 **Gaspard** : 안녕하십니까, 베르나르. 앉으시지요. 커피 드릴까요?
 
-**Bernard** : 커피는 필요 없고 청취자가 필요합니다! 오늘 아침 만 명이 그쪽으로 넘어갔어요.
+**Bernard** : 커피는 필요 없고 청취자가 필요합니다! 오늘 아침 만 명이 오리종으로 넘어갔어요.
 
 **Nadia** : 걱정은 이해해요, 베르나르. 하지만 그쪽은 진짜가 아닐 수도 있는 파일을 방송했어요.
 
@@ -576,13 +576,13 @@
 
 ### 장면 9. La cantine — 구내식당, 12시
 
-**Tom** : 자, 오늘의 스타, 베르나르한테서 살아남았어? 내가 배식대 앞이니까 라타투이 담아 줄게.
+**Tom** : 자, 오늘의 스타, 베르나르한테서 살아남았어? 이리 와, 줄에 자리 잡아 놨어.
 
-**Élise** : 응, 삼십 분 동안 눈썹 찌푸린 채로. 마늘은 빼 줘.
+**Élise** : 응, 삼십 분 동안 눈썹 찌푸린 채로. 그래도 배가 엄청 고파, 기다려 줘서 고마워.
 
 **La serveuse** : 오늘의 요리는 구운 닭 아니면 생선이에요. 어느 걸로 하시겠어요, 아가씨?
 
-**Élise** : 생선이요, 밥하고요. 그리고 요거트도 있으면 하나 주세요.
+**Élise** : 생선이요, 밥하고요, 마늘은 빼 주세요. 그리고 요거트도 있으면 하나 주세요.
 
 **La serveuse** : 있어요. 자, 4유로 50센트, 직원 요금이에요. 맛있게 드세요!
 

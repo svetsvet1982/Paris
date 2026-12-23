@@ -166,7 +166,7 @@
 
 **Tom** : Tu es sortie de là plus vite que moi. Tu as tenu bon face à Bernard, bravo.
 
-**Élise** : J'avais surtout peur qu'on en sorte sans avoir rien demandé. Et toi, tu en penses quoi ?
+**Élise** : J'avais surtout peur qu'on en sorte sans rien avoir demandé. Et toi, tu en penses quoi ?
 
 **Tom** : Honnêtement ? Je n'ai pas de réaction toute faite. Je suis un peu sonné, comme après un concert trop fort.
 
@@ -228,7 +228,7 @@
 
 **Yanis** : Un sandwich jambon-beurre et une bouteille d'eau pétillante, s'il vous plaît.
 
-**Élise** : Pour moi, un poulet-crudités, sans mayonnaise. Vous avez des cornichons en plus ?
+**Élise** : Pour moi, un poulet-crudités, sans mayonnaise. Vous pouvez m'ajouter des cornichons ?
 
 **La vendeuse** : Bien sûr, je vous en rajoute. Vous voulez un dessert ? Les tartelettes viennent d'arriver.
 
@@ -390,13 +390,13 @@
 
 **Nadia** : 단서 세 개로 벌써 연속극을 짓고 있네요. 에너지는 방송에 아껴 두세요.
 
-**Yanis** : 나디아 너도 아무것도 몰라? 정말로?
+**Yanis** : 나디아는 아무것도 몰라요? 정말로요?
 
 **Nadia** : 가스파르가 밤새 사무실에 있었고 차에 입도 안 댔다는 건 알아요. 그건 사실이에요.
 
 **Tom** : 차를 안 마시는 사람이라니, 적색 경보네.
 
-**Nadia** : 가요. 반쪽만 짐작하느니 전체를 듣는 편이 나아요.
+**Nadia** : 가자. 반쪽만 짐작하느니 전체를 듣는 편이 나아.
 
 **Élise** : 맞아요. 적어도 뭘 걱정해야 하는지는 알게 되겠죠.
 
@@ -498,55 +498,55 @@
 
 **Tom** : 솔직히? 정해 둔 반응이 없어. 너무 큰 공연을 보고 나온 것처럼 멍해.
 
-**Josiane** : 아주 훌륭한 반응이에요. 전 절대 바로 반응하지 않는 법을 배웠어요, 커피 한 잔 하고 기다리죠.
+**Josiane** : 아주 훌륭한 반응이야. 난 절대 바로 반응하지 않는 법을 배웠어, 커피 한 잔 하고 기다리지.
 
 **Élise** : 조지안은 인수를 겪어 본 적 있어요?
 
-**Josiane** : 두 번요. 지방 라디오 하나, 그리고 TV 채널 하나. 첫 번째는 안도였고, 두 번째는 재앙이었어요.
+**Josiane** : 두 번. 지방 라디오 하나, 그리고 TV 채널 하나. 첫 번째는 안도였고, 두 번째는 재앙이었어.
 
 **Tom** : 뭐가 차이를 만들었어요?
 
-**Josiane** : 첫 번째 인수자는 서명 전에 우리 말을 들었어요. 두 번째는 서명 후에 통보했죠.
+**Josiane** : 첫 번째 인수자는 서명 전에 우리 말을 들었어. 두 번째는 서명 후에 통보했지.
 
 **Élise** : 그러니까 펜이 움직이기 전에 우리가 그 자리에 있어야 하네요.
 
-**Josiane** : 맞아요. 그리고 하나 더, 방송에서 나쁜 소식을 떨지 않고 전하는 법을 익혀 두세요.
+**Josiane** : 맞아. 그리고 하나 더, 방송에서 나쁜 소식을 떨지 않고 전하는 법을 익혀 둬.
 
 **Tom** : 이 일을 방송에서 다뤄야 할 거란 말이야?
 
-**Josiane** : 우리가 안 하면 누군가 대신 하겠죠, 더 못하게요.
+**Josiane** : 우리가 안 하면 누군가 대신 하겠지, 더 못하게.
 
 **Élise** : 그럼 같이 원고를 한 줄씩 쓰자고 제안할게요.
 
-**Josiane** : 좋은 생각이에요. 가장 어려운 것부터 해요. 과장하지도 축소하지도 않고 어떻게 알릴지.
+**Josiane** : 좋은 생각이야. 가장 어려운 것부터 하자. 과장하지도 축소하지도 않고 어떻게 알릴지.
 
 ### 장면 7. Comment annoncer — 스튜디오 조정실, 이어서
 
 **Élise** : 그럼 어떻게 하죠? 먼저 사실 그대로를 말해야 한다고 봐요.
 
-**Josiane** : 네, 하지만 먼저 아주 짧게 쉬세요. 반 초면 청취자가 마음의 준비를 하기에 충분해요.
+**Josiane** : 그래, 하지만 먼저 아주 짧게 쉬어. 반 초면 청취자가 마음의 준비를 하기에 충분해.
 
 **Tom** : 마이크는 침묵을 좋아하지, 길어지지만 않는다면.
 
 **Élise** : "알데릭 그룹이 Radio Lanterne 인수 제안을 냈습니다." 직설적으로, 형용사 없이.
 
-**Josiane** : 좋아요. 이제 다음 단계, 달라지는 점이에요. "현 단계에서는 아무것도 서명되지 않았으며 편성은 그대로입니다."
+**Josiane** : 좋아. 이제 다음 단계, 달라지는 점이야. "현 단계에서는 아무것도 서명되지 않았으며 편성은 그대로입니다."
 
 **Tom** : 마지막으로 앞으로의 절차. "이사회는 이달 말 전에 결정을 내릴 예정입니다."
 
 **Élise** : 세 단계네요, 사실, 영향, 다음 절차. 오늘 아침 베르나르가 쓴 방식이에요.
 
-**Josiane** : 맞아요, 그는 잘했죠, 비록 기밀 유지 조항은 용서할 수 없지만요.
+**Josiane** : 맞아, 그는 잘했지, 비록 기밀 유지 조항은 용서할 수 없지만.
 
 **Tom** : 청취자가 "충격받았습니다"라고 써 보내면? 어떻게 답하지?
 
-**Josiane** : 정보를 주기 전에 감정부터 인정해요. "걱정되시는 마음 이해합니다, 지금까지 알려진 내용은 이렇습니다."
+**Josiane** : 정보를 주기 전에 감정부터 인정해. "걱정되시는 마음 이해합니다, 지금까지 알려진 내용은 이렇습니다."
 
 **Élise** : 먼저 이해하고, 그다음에 알린다. 수첩에 적어 둘게요.
 
 **Tom** : 넌 틀림없이 학교 다닐 때 나보다 성실했겠다.
 
-**Josiane** : 자, 마이크 켜고 시험해 봐요. 톰, 테스트 테이프 틀어요.
+**Josiane** : 자, 마이크 켜고 시험해 보자. 톰, 테스트 테이프 틀어.
 
 **Élise** : 셋, 둘, 하나... "청취자 여러분, 여러분의 라디오와 직접 관련된 소식입니다."
 
@@ -556,7 +556,7 @@
 
 **Yanis** : 햄버터 샌드위치 하나랑 탄산수 한 병 주세요.
 
-**Élise** : 저는 치킨 채소로 마요네즈는 빼 주세요. 피클은 더 있나요?
+**Élise** : 저는 치킨 채소로 마요네즈는 빼 주세요. 피클은 더 넣어 주실 수 있어요?
 
 **La vendeuse** : 물론이죠, 더 넣어 드릴게요. 디저트는요? 타르트가 막 나왔어요.
 
@@ -608,7 +608,7 @@
 
 **Élise** : 알데릭이 질문에 답하길 거부하면요?
 
-**Nadia** : 그럼 방송에서 간단히 말하면 돼요. "그룹은 답변을 원치 않았습니다."
+**Nadia** : 그럼 방송에서 간단히 말하면 돼. "그룹은 답변을 원치 않았습니다."
 
 ### 장면 10. Le soir, dans le bureau — 가스파르의 사무실, 저녁 8시
 

@@ -80,7 +80,7 @@
 
 **Marc-Antoine** : Que le ministre a dérapé, voyons ! Ça va faire la une de tous les journaux.
 
-**Gaspard** : Marc-Antoine, je vous ai demandé ce que nous savons, pas ce que nous ressentons.
+**Gaspard** : Marc-Antoine, je t'ai demandé ce que nous savons, pas ce que nous ressentons.
 
 **Nadia** : Ce que nous savons : un fichier de quarante-sept secondes circule depuis cinq heures du matin.
 
@@ -90,13 +90,13 @@
 
 **Clémence** : Moi, ça me rappelle des affaires de ma jeunesse : l'extrait court, le contexte absent, et la colère qui monte.
 
-**Gaspard** : Clémence, vous croyez qu'il faut attendre ?
+**Gaspard** : Clémence, tu crois qu'il faut attendre ?
 
 **Clémence** : Je crois qu'une erreur diffusée à deux millions de personnes ne se rattrape jamais complètement.
 
 **Marc-Antoine** : Mais si la concurrence le diffuse avant nous, on aura l'air de dormir !
 
-**Gaspard** : Mieux vaut avoir l'air de dormir qu'avoir l'air d'avoir menti. Nadia, à vous.
+**Gaspard** : Mieux vaut avoir l'air de dormir qu'avoir l'air d'avoir menti. Nadia, à toi.
 
 **Nadia** : Merci. Je propose qu'on ne décide rien avant d'avoir classé chaque élément dans le bon tiroir.
 
@@ -202,7 +202,7 @@
 
 **Élise** : Moi, je prendrais un sandwich poulet-crudités, sans mayonnaise, si c'est possible.
 
-**La boulangère** : Pas de problème. Vous le voulez dans du pain complet ou du pain blanc ?
+**La boulangère** : Pas de problème. Vous le voulez au pain complet ou au pain blanc ?
 
 **Élise** : Complet, merci. Et une bouteille d'eau plate.
 
@@ -352,7 +352,7 @@
 
 **Un passager** : 기자라도 되시나요?
 
-**Élise** : 저는 맞아요. 라디오 랑테른에서 일해요. 열 초만 들어 봐도 될까요?
+**Élise** : 네, 기자예요. 라디오 랑테른에서 일해요. 열 초만 들어 봐도 될까요?
 
 **Un passager** : 여기요. 하지만 미리 경고 안 했다고는 하지 마세요. 시끄러워질 테니까.
 
@@ -398,7 +398,7 @@
 
 **Marc-Antoine** : 장관이 막말을 했다는 거죠, 뭐! 모든 신문 1면에 나올 겁니다.
 
-**Gaspard** : 마르크앙투안, 내가 물은 건 우리가 아는 것이지 느끼는 것이 아닙니다.
+**Gaspard** : 마르크앙투안, 내가 물은 건 우리가 아는 것이지 느끼는 것이 아니야.
 
 **Nadia** : 우리가 아는 것: 47초짜리 파일이 새벽 다섯 시부터 돌고 있다는 점이에요.
 
@@ -408,13 +408,13 @@
 
 **Clémence** : 내 젊은 시절 사건들이 떠오르네. 짧은 발췌, 빠진 맥락, 그리고 치솟는 분노.
 
-**Gaspard** : 클레망스, 기다려야 한다고 보십니까?
+**Gaspard** : 클레망스, 기다려야 한다고 봐요?
 
 **Clémence** : 이백만 명에게 퍼진 오류는 결코 완전히 만회되지 않는다고 생각해.
 
 **Marc-Antoine** : 하지만 경쟁사가 우리보다 먼저 틀면 우리가 자는 것처럼 보일 텐데요!
 
-**Gaspard** : 거짓말한 것처럼 보이느니 자는 것처럼 보이는 편이 낫습니다. 나디아, 당신 차례입니다.
+**Gaspard** : 거짓말한 것처럼 보이느니 자는 것처럼 보이는 편이 낫지. 나디아, 네 차례야.
 
 **Nadia** : 고마워요. 모든 요소를 알맞은 서랍에 분류하기 전에는 아무것도 결정하지 말자고 제안합니다.
 
@@ -456,7 +456,7 @@
 
 **Marc-Antoine** : 배배 꼬였네요. 사람들은 발췌본을 듣고 싶어 할 텐데.
 
-**Gaspard** : 우리가 그걸 틀면, 출처도 모르는 문서의 확성기가 하나 더 될 뿐입니다.
+**Gaspard** : 우리가 그걸 틀면, 출처도 모르는 문서의 확성기가 하나 더 될 뿐이야.
 
 **Marc-Antoine** : 불이 났는데 불꽃이 있다는 말은 하지 말라는 거군요!
 
@@ -574,7 +574,7 @@
 
 **Nadia** : '알려진'이 너무 약한가? 아니면 딱 맞나? 중요한 건 정확해야 한다는 거야.
 
-**Gaspard** : 나는 '장관의 것으로 제시된'이 낫다고 봅니다. 우리의 무지에 대해 더 정직하니까요.
+**Gaspard** : 나는 '장관의 것으로 제시된'이 낫다고 봐. 우리의 무지에 대해 더 정직하니까.
 
 **Élise** : 그다음은요. '장관실은 문서를 분석 중이며 확인도 부인도 하지 않았다고 밝혔습니다.'
 
@@ -586,7 +586,7 @@
 
 **Élise** : 일부 청취자는 그걸 검열로 볼까 봐 걱정돼요.
 
-**Gaspard** : 그럼 우리 방식을 차분히 설명합시다. 방어적으로 구는 것보다 투명한 게 낫습니다.
+**Gaspard** : 그럼 우리 방식을 차분히 설명하자. 방어적으로 구는 것보다 투명한 게 낫지.
 
 **Josiane** : 속보는 열여덟 시에 넣을게요. 30초, 1초도 더 안 돼요.
 

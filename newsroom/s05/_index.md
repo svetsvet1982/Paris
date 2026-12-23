@@ -11,7 +11,7 @@
 | a déposé une plainte en diffamation | C1 | [법] 명예훼손 고소를 제기하다 | 12 |
 | à huis clos | B2 | [보도] 비공개로 | 9 |
 | à parité | C1 | [협상] 동수로 | 7 |
-| À peine le scrutin avait-il été clos que… | C1 | [문어체] 투표가 마감되자마자 | 6 |
+| À peine le scrutin a-t-il été clos que… | C1 | [문어체] 투표가 마감되자마자 | 6 |
 | à prendre avant ou après les repas | B1 | [약국] 식전/식후 복용 | 2 |
 | à prendre ou à laisser | B2 | [협상] 받아들이든가 말든가 | 11 |
 | à titre exceptionnel | B2 | [협상] 예외적으로 | 9 |
@@ -88,7 +88,6 @@
 | **I** | | | |
 | Il aurait mieux valu que tu nous aies prévenus | C1 | [항의] 미리 알렸어야 했어 (접속법 과거) | 1 |
 | Il est hors de question que + 접속법 | C1 | [조건 요구] ~는 절대 안 됩니다 | 2 |
-| Il faut prendre la correspondance | B1 | [지하철] 갈아타야 해요 | 3 |
 | il nous faut du matériel de vote | B1 | [구매] 투표 용품이 필요해요 | 6 |
 | Il serait dommage que + 접속법 | C1 | [완곡 압박] ~하면 아쉬울 텐데요 (속뜻: 위협) | 3 |
 | irréversibilité | C1 | [논증] 비가역성 | 9 |
@@ -171,6 +170,7 @@
 | porter un toast | B2 | [축하] 건배를 제안하다 | 12 |
 | pour le procès-verbal | C1 | [협상] 회의록을 위해 | 12 |
 | Pouvez-vous aller jusqu'à… ? | B1 | [흥정] ~까지 해 주실 수 있나요? | 7 |
+| prendre la correspondance | B1 | [지하철] 환승하다, 갈아타다 | 3 |
 | prendre rendez-vous | A2 | [예약] 예약하다 | 8 |
 | présumer les intentions | C1 | [중재] 의도를 단정하다 | 10 |
 | un principe est un principe | B2 | [선 긋기] 원칙은 원칙입니다 | 3 |

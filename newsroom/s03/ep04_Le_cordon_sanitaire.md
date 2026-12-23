@@ -78,7 +78,7 @@
 
 **Nadia** : Moi, je suis contre. Ses propos stigmatisent des groupes entiers. Lui offrir deux heures d'antenne revient à banaliser cela.
 
-**Gaspard** : Vous défendez donc un cordon sanitaire : aucun micro, quoi qu'il dise. C'est bien votre position ?
+**Gaspard** : Tu défends donc un cordon sanitaire : aucun micro, quoi qu'il dise. C'est bien ta position ?
 
 **Nadia** : Oui, c'est un cordon sanitaire, et je l'assume. Certains débats ne devraient pas être mis sur le même plan.
 
@@ -160,7 +160,7 @@
 
 **La voisine** : Parfait, je ferai un gâteau. Bonne soirée, et bon courage pour votre travail.
 
-### 장면 6. Face à face avec Marcellin — 편집회의실, 오후
+### 장면 6. Face à face avec Marcellin — 편집회의실, 이튿날 오후
 
 **Marcellin** : Bonjour à tous. Je vous remercie de m'accorder cet entretien, je sais que mon nom ne fait pas l'unanimité ici.
 
@@ -198,7 +198,7 @@
 
 **Nadia** : C'est possible. Mais interpréter n'est pas inventer, et nous marquerons la différence.
 
-**Marcellin** : J'en prends acte. Je signerai la charte dès que vous me l'enverrez. Au revoir, madame, messieurs.
+**Marcellin** : J'en prends acte. Je signerai la charte dès que vous me l'enverrez. Au revoir, mesdames, messieurs.
 
 **Gaspard** : Au revoir, monsieur Marcellin. Josiane vous enverra les modalités techniques demain.
 
@@ -359,9 +359,9 @@
 
 **Élise** : 그의 명단에 대한 자료를 준비해야 할까요? 공약, 선출직, 공개 발언 같은 것이요.
 
-**Gaspard** : 응, 확인 가능한 주장들을 정리해 줘. 수치, 공약, 인용 말이야. 안개 속에서 결정하지 않습니다.
+**Gaspard** : 응, 확인 가능한 주장들을 정리해 줘. 수치, 공약, 인용 말이야. 안개 속에서 결정하진 않아.
 
-**Élise** : 정오까지 하겠습니다. 주장마다 출처를 나란히 달게요.
+**Élise** : 정오까지 할게요. 주장마다 출처를 나란히 달게요.
 
 **Nadia** : 시의회에서의 표결 이력이 있으면 추가해. 연설보다 단단한 사실이니까.
 
@@ -399,7 +399,7 @@
 
 **Nadia** : 저는 반대합니다. 그의 발언은 특정 집단 전체를 낙인찍습니다. 방송 두 시간을 주는 건 그걸 일상으로 만드는 거예요.
 
-**Gaspard** : 그러니까 차단선을 옹호하는 거군요. 그가 무슨 말을 하든 마이크는 없다는 거죠. 그게 입장입니까?
+**Gaspard** : 그러니까 차단선을 옹호하는 거네. 그가 무슨 말을 하든 마이크는 없다는 거지. 그게 네 입장이야?
 
 **Nadia** : 네, 차단선이고 저는 그걸 감수합니다. 어떤 논쟁은 같은 선상에 놓아서는 안 돼요.
 
@@ -407,9 +407,9 @@
 
 **Yanis** : 저는 젊은 사람들이 우리가 그를 두려워한다고 비난할 거라고 생각해요. 우리가 감히 그에게 질문한다는 걸 보여 주는 게 더 강하죠.
 
-**Nadia** : 답하지 않는 사람에게 질문하는 건 마이크를 쥐여 주는 거야. 10초를 구호 반복에 쓸 거라고.
+**Nadia** : 답하지 않는 사람에게 질문하는 건 마이크를 쥐여 주는 거야. 10초를 구호 반복에 쓸 거야.
 
-**Gaspard** : 나디아, 시험대는 바로 그가 그렇게 못 하게 하는 겁니다. 초청과 찬성을 혼동하지 맙시다.
+**Gaspard** : 나디아, 시험대는 바로 그가 그렇게 못 하게 하는 거야. 초청과 찬성을 혼동하지 말자.
 
 **Josiane** : 기술적으로 세 번째 후보는 문제가 돼요. 발언 시간, 배치, 타이머요. 하지만 극복할 수 없는 건 아니죠.
 
@@ -419,7 +419,7 @@
 
 **Élise** : 한마디 해도 될까요? 방금 그의 편지를 끝까지 읽었어요. 특혜가 아니라 똑같은 대우를 요구합니다.
 
-**Gaspard** : 저도 같은 인상이에요. 그리고 바로 그게 함정이죠. 거절하면 누가 말할 자격이 있는지 우리가 정하는 것처럼 보일 겁니다.
+**Gaspard** : 나도 같은 인상이야. 그리고 바로 그게 함정이지. 거절하면 누가 말할 자격이 있는지 우리가 정하는 것처럼 보일 거야.
 
 **Nadia** : 우린 매일 그렇게 하고 있어요. 관련성과 진지함이라는 기준으로 초대 손님을 고르잖아요.
 
@@ -431,9 +431,9 @@
 
 **Nadia** : 거기에 하나 더요. 혐오 선동으로 유죄 판결을 받은 적이 없을 것. 이것도 객관적 기준이에요.
 
-**Gaspard** : 좋은 생각이에요. 엘리즈, 그 점을 확인해 줘. 유죄 판결이 없으면 기준을 통과하고 우리는 그를 맞이할 겁니다.
+**Gaspard** : 좋은 생각이야. 엘리즈, 그 점을 확인해 줘. 유죄 판결이 없으면 기준을 통과하는 거고, 우리는 그를 맞이할 거야.
 
-**Nadia** : 우려는 그대로지만, 검증이 체계적이라면 받아들이겠습니다.
+**Nadia** : 우려는 그대로지만, 검증이 체계적이라면 받아들일게요.
 
 ### 장면 4. Défendre un principe — 복도, 점심 전
 
@@ -463,7 +463,7 @@
 
 ### 장면 5. Sur le palier — 아파트 층계참, 저녁
 
-**La voisine** : 안녕하세요, 바렌 씨. 밤늦게 음악을 듣는 게 혹시 당신인지 여쭤보려고 했어요.
+**La voisine** : 안녕하세요, 바렌 씨. 밤늦게 음악을 듣는 게 혹시 바렌 씨인지 여쭤보려고 했어요.
 
 **Élise** : 안녕하세요, 루 부인. 저 때문이라면 죄송해요, 연습하느라 가끔 인터뷰를 소리 내어 보거든요.
 
@@ -481,7 +481,7 @@
 
 **La voisine** : 좋아요, 케이크 만들어 둘게요. 좋은 저녁 보내고 일 힘내요.
 
-### 장면 6. Face à face avec Marcellin — 편집회의실, 오후
+### 장면 6. Face à face avec Marcellin — 편집회의실, 이튿날 오후
 
 **Marcellin** : 모두 안녕하세요. 이 면담을 허락해 주셔서 감사합니다. 제 이름이 여기서 만장일치를 얻지 못한다는 건 압니다.
 
@@ -581,27 +581,27 @@
 
 **Yanis** : 엘리즈, SNS가 뜨거워. 한 시간에 300통이야. 축하하는 사람도 있고 욕하는 사람도 있어.
 
-**Élise** : 비판하는 사람들은 뭐라고 해?
+**Élise** : 비판하는 사람들은 뭐라고 해요?
 
 **Yanis** : 우리가 극우를 평범하게 만든다는 거야. 반대로 초대하지 않았다면 검열에 굴복한 거라는 사람도 있고. 모두 자기가 옳다고 외치고 있어.
 
-**Élise** : 그럼 차분히 한 번만, 공개한 기준을 붙여서 답하자. 논쟁은 하지 말고.
+**Élise** : 그럼 차분하게 한 번만, 공개한 기준을 붙여서 답해요. 논쟁은 하지 말고요.
 
 **Yanis** : 네가 메시지 써 줄래? 1분 안에 올릴게.
 
-**Élise** : “다음은 모든 후보에게 같은 우리의 기준입니다. 모든 주장은 검증됩니다. 출처는 공개됩니다.” 그게 전부야.
+**Élise** : “다음은 모든 후보에게 똑같이 적용되는 우리의 기준입니다. 모든 주장은 검증됩니다. 출처는 공개됩니다.” 그게 전부예요.
 
 **Yanis** : 짧고 사실적이네. 헌장 링크를 붙일까?
 
-**Élise** : 응, 그리고 메시지를 맨 위에 고정해 줘. 사람들이 찾지 않고도 읽을 수 있어야 해.
+**Élise** : 네, 그리고 메시지를 맨 위에 고정해 줘요. 사람들이 찾지 않고도 읽을 수 있어야 하니까요.
 
 **Yanis** : 됐어. 한 청취자는 벌써 마르슬랭에게 다른 후보와 같은 질문을 할 거냐고 묻네.
 
-**Élise** : 물론이지. 이렇게 답해야겠다. “네, 한 마디도 다르지 않게.” 거울 테스트는 그에게도 적용돼.
+**Élise** : 물론이죠. 이렇게 답할게요. “네, 한 마디도 다르지 않게.” 거울 테스트는 그에게도 적용돼요.
 
 **Yanis** : 마지막 메시지야. 한 부인이 방송국 앞에서 피켓이 금지되냐고 묻네. 뭐라고 답할까?
 
-**Élise** : 길은 모두의 것이지만 스튜디오는 헌장을 따른다고. 인도에 대해서는 우리에게 아무 권한이 없다고.
+**Élise** : 길은 모두의 것이지만 스튜디오는 헌장을 따른다고 해요. 인도에 대해서는 우리에게 아무 권한이 없다고요.
 
 ### 장면 10. Se préparer — 클레망스의 자리, 늦은 밤
 

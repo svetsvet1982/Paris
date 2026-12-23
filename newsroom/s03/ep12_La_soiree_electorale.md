@@ -82,7 +82,7 @@
 
 **Tom** : Une végétarienne, sans oignon, pour notre rédactrice qui n'aime pas ça.
 
-**Le pizzaïolo** : Notez-moi l'adresse, et un numéro où je peux vous joindre.
+**Le pizzaïolo** : Donnez-moi l'adresse, et un numéro où je peux vous joindre.
 
 **Tom** : Radio Lanterne, rue des Récollets, troisième étage, interphone « Rédaction ». Mon numéro, c'est le zéro six, douze, trente-quatre, cinquante-six, quatre-vingts.
 
@@ -92,7 +92,7 @@
 
 **Le pizzaïolo** : Oui. Ça fera cent vingt-deux euros, avec la livraison offerte pour cette commande.
 
-**Tom** : D'accord. Pouvez-vous nous les envoyer pour vingt et une heures trente, pas avant ? On ne peut pas descendre à vingt heures.
+**Tom** : D'accord. Pouvez-vous nous les envoyer pour vingt et une heures trente, mais pas avant ? On ne peut pas descendre à vingt heures.
 
 **Le pizzaïolo** : Je note vingt et une heures trente. Si je suis en retard, je vous appelle.
 
@@ -258,7 +258,7 @@
 
 **Tom** : Je l'ouvre. Hm. Étrange. La voix est parfaite, trop parfaite : aucune respiration, aucun bruit de fond.
 
-**Gaspard** : Cela veut dire quoi, pour vous ? Un enregistrement truqué ?
+**Gaspard** : Ça veut dire quoi, pour toi ? Un enregistrement truqué ?
 
 **Tom** : Je ne peux pas l'affirmer encore. Mais ça ne ressemble pas à une prise de salle. Je veux l'analyser demain matin.
 
@@ -276,7 +276,7 @@
 
 **Le chauffeur** : Bonsoir, mademoiselle. Où allons-nous ?
 
-**Élise** : Bonsoir. Rue des Martyrs, dans le neuvième, numéro vingt-trois, s'il vous plaît.
+**Élise** : Bonsoir. Rue des Vinaigriers, dans le dixième, numéro vingt-trois, s'il vous plaît.
 
 **Le chauffeur** : Très bien. Vous voulez que je passe par les boulevards ? À cette heure, c'est direct.
 
@@ -309,7 +309,7 @@
 | 3 | Vous payez à la livraison ? | B1 | [주문] 배달 시 결제하세요? | 장면 3 |
 | 4 | Je note vingt et une heures trente | B1 | [약속] 이십일 시 삼십 분으로 적어 둘게요 | 장면 3 |
 | 5 | Selon les premières estimations | B2 | [불확실] 첫 추정에 따르면 | 장면 2 |
-| 6 | serait (조건법 보도) | B2 | [불확실] ~인 것으로 보인다 | 장면 2·4 |
+| 6 | serait (조건법 보도) | B2 | [불확실] ~인 것으로 보인다 | 장면 2 |
 | 7 | Il est trop tôt pour conclure | B2 | [불확실] 결론 내리기엔 이르다 | 장면 2 |
 | 8 | sous réserve de confirmation | C1 | [불확실] 확인을 전제로 | 장면 2·4 |
 | 9 | dans un mouchoir de poche | C1 | [수치] 간발의 차로 | 장면 4 |
@@ -406,7 +406,7 @@
 
 **Le pizzaïolo** : 네. 배달비 면제로 백이십이 유로입니다.
 
-**Tom** : 알겠습니다. 이십일 시 삼십 분에 보내 주시겠어요, 그 전은 안 돼요? 이십 시에는 내려갈 수 없어요.
+**Tom** : 알겠습니다. 이십일 시 삼십 분에 보내 주시겠어요? 그 전엔 안 됩니다. 이십 시에는 내려갈 수 없어서요.
 
 **Le pizzaïolo** : 이십일 시 삼십 분으로 적어 둘게요. 늦으면 전화드릴게요.
 
@@ -424,7 +424,7 @@
 
 **Marc-Antoine** : 첫 추세는요? 출구조사 추정을 연구소들이 발표했나요?
 
-**Nadia** : 네, 하지만 메르시에와 들로네가 손수건 하나 크기 차이로 나오고 오차는 이 포인트입니다.
+**Nadia** : 네, 하지만 메르시에와 들로네가 간발의 차로 나오고 오차는 이 포인트입니다.
 
 **Marc-Antoine** : 그럼 누가 이기는지 말할 수 없다는 건가요?
 
@@ -522,7 +522,7 @@
 
 **Marc-Antoine** : 한 청취자가 쓰셨어요. "오지 않는 기차를 기다리는 기분이에요."
 
-**Élise** : 기차는 올 겁니다, 부인. 하지만 빠르고 틀린 것보다 늦더라도 정확한 게 낫죠.
+**Élise** : 기차는 올 겁니다, 청취자님. 하지만 빠르고 틀린 것보다 늦더라도 정확한 게 낫죠.
 
 **Marc-Antoine** : 멋진 말입니다. 톰, 기다리는 동안 음악 좀 틀어 줄래요?
 
@@ -572,7 +572,7 @@
 
 **Tom** : 열어 볼게요. 음. 이상한데요. 목소리가 완벽해요, 너무 완벽해요. 숨소리도 배경 소음도 없어요.
 
-**Gaspard** : 무슨 뜻입니까? 조작된 녹음이라는 겁니까?
+**Gaspard** : 무슨 뜻이죠? 조작된 녹음이란 말인가요?
 
 **Tom** : 아직 단정할 수는 없어요. 하지만 회의실 녹음 같지 않아요. 내일 아침 분석해 보고 싶어요.
 
@@ -590,7 +590,7 @@
 
 **Le chauffeur** : 안녕하세요, 아가씨. 어디로 갈까요?
 
-**Élise** : 안녕하세요. 파리 9구 마르티르 거리 23번지로 가 주세요.
+**Élise** : 안녕하세요. 파리 10구 비네그리에 거리 23번지로 가 주세요.
 
 **Le chauffeur** : 알겠습니다. 대로로 갈까요? 이 시간엔 빠릅니다.
 

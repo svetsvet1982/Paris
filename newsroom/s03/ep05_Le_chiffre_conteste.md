@@ -30,7 +30,7 @@
 
 **Nadia** : Il y a un risque : si Marc-Antoine se trompe d'un point, Delaunay aura le beau rôle. Donne-moi jusqu'à vingt heures pour sécuriser le chiffre.
 
-**Gaspard** : Vous l'avez. Josiane, prévoyez un écran dans le studio avec le tableau, lisible d'un coup d'œil.
+**Gaspard** : Tu l'as. Josiane, prévoyez un écran dans le studio avec le tableau, lisible d'un coup d'œil.
 
 **Josiane** : Je demande à Tom de l'installer. Il mettra les deux courbes côte à côte, en couleurs différentes.
 
@@ -116,7 +116,7 @@
 
 **Élise** : Certes, le chômage des jeunes a augmenté, c'est incontestable. Toutefois, il n'a pas doublé : il a progressé de trente-sept pour cent.
 
-**Marc-Antoine** : Beaucoup mieux. Tu lui donnes raison sur le fond, ce qui désarme son argument, puis tu corriges sur la forme.
+**Marc-Antoine** : Beaucoup mieux. Tu lui donnes raison sur le fond, ce qui désarme son argument, puis tu corriges le chiffre.
 
 **Élise** : C'est ce qu'on appelle la concession tactique ?
 
@@ -140,7 +140,7 @@
 
 **Élise** : Je note la formule : « Vous avez raison sur un point… » Elle me plaît beaucoup.
 
-### 장면 5. Le plan de vol — 조정실, 이튿날 7시 30분
+### 장면 5. Le plan de vol — 조정실, 이튿날 7시 35분
 
 **Josiane** : Dix minutes avant l'antenne. Monsieur Delaunay est arrivé, il est en cabine avec Marc-Antoine.
 
@@ -174,7 +174,7 @@
 
 **Marc-Antoine** : Vous avez raison sur un point : la situation s'est dégradée, la préfecture l'indique. En revanche, elle parle de trente-sept pour cent, pas de cent.
 
-**Delaunay** : Ces chiffres sont arrangés. On compte les gens au rabais, on ne compte pas ceux qui ont renoncé à chercher.
+**Delaunay** : Ces chiffres sont arrangés. On ne compte pas ceux qui ont renoncé à chercher, ni ceux qui enchaînent les petits contrats.
 
 **Marc-Antoine** : C'est une objection sérieuse, et je la retiens. Mais pouvez-vous m'indiquer une source qui donne un doublement ?
 
@@ -347,7 +347,7 @@
 
 **Nadia** : 위험이 있어요. 1포인트라도 틀리면 그가 유리해져요. 수치를 확정할 수 있게 저녁 8시까지 시간을 주세요.
 
-**Gaspard** : 드리죠. 조지안, 스튜디오에 한눈에 읽히는 도표 화면을 준비하세요.
+**Gaspard** : 그래, 줄게. 조지안, 스튜디오에 한눈에 읽히는 도표 화면을 준비하세요.
 
 **Josiane** : 톰에게 설치를 맡길게요. 두 곡선을 서로 다른 색으로 나란히 보여 주겠습니다.
 
@@ -433,7 +433,7 @@
 
 **Élise** : 물론 청년 실업은 증가했습니다, 부인할 수 없습니다. 다만 두 배가 된 것은 아니고 37퍼센트 늘었습니다.
 
-**Marc-Antoine** : 훨씬 좋아. 본질에서는 그에게 동의해 주니까 논거가 무장 해제되고, 그다음 표현을 바로잡는 거야.
+**Marc-Antoine** : 훨씬 좋아. 본질에서는 그에게 동의해 주니까 논거가 무장 해제되고, 그다음 수치를 바로잡는 거야.
 
 **Élise** : 그게 전술적 양보라는 건가요?
 
@@ -457,7 +457,7 @@
 
 **Élise** : 표현을 적어 둘게요. “한 가지는 옳으십니다…” 마음에 들어요.
 
-### 장면 5. Le plan de vol — 조정실, 이튿날 7시 30분
+### 장면 5. Le plan de vol — 조정실, 이튿날 7시 35분
 
 **Josiane** : 방송 10분 전이에요. 들로네 후보가 도착해서 마르크앙투안과 부스에 있어요.
 
@@ -491,7 +491,7 @@
 
 **Marc-Antoine** : 한 가지는 옳으십니다. 상황이 나빠졌고 도청도 그렇게 밝히고 있습니다. 반면 도청 수치는 100퍼센트가 아니라 37퍼센트입니다.
 
-**Delaunay** : 그 수치는 손본 겁니다. 값싸게 집계하고 구직을 포기한 사람은 세지도 않아요.
+**Delaunay** : 그 수치는 손본 겁니다. 구직을 포기한 사람도, 단기 계약을 전전하는 사람도 세지 않아요.
 
 **Marc-Antoine** : 진지한 이의이고 받아들이겠습니다. 그렇다면 두 배라고 나오는 출처를 하나 알려 주시겠습니까?
 
@@ -531,11 +531,11 @@
 
 **Élise** : 저는 진지한 이의에 “받아들이겠습니다”라고 한 표현이 인상 깊었어요. 듣고 있다는 걸 보여 주네요.
 
-**Nadia** : 하지만 약속은 지켜야죠. 그가 단체 수치를 보내 주면 확인할 거예요.
+**Nadia** : 하지만 약속은 지켜야지. 그가 단체 수치를 보내 주면 확인할 거야.
 
 **Élise** : 구직을 포기한 사람들에 대한 그의 지적은 타당한가요?
 
-**Nadia** : 네, 통계의 진짜 사각지대예요. 추정치가 있는지 도청에 물어볼게요.
+**Nadia** : 응, 통계의 진짜 사각지대야. 추정치가 있는지 도청에 물어볼게.
 
 **Élise** : 광고 뒤에 방송에서 언급할 수 있을까요?
 
@@ -579,11 +579,11 @@
 
 **Yanis** : 나 여기 있어. “40퍼센트 가까이”라고 올렸어. 삭제하고 정정할까?
 
-**Élise** : 지우지 마, 오류를 감추는 거니까. 아래에 답글로 달아. “정정: 37퍼센트, 출처 도청.”
+**Élise** : 지우지 말아요, 오류를 감추는 게 되니까요. 아래에 답글로 달아 줘요. “정정: 37퍼센트, 출처 도청.”
 
 **Yanis** : 알았어. 오류가 내 탓이라고 쓸까, 팀 탓이라고 쓸까?
 
-**Élise** : 간단히 “우리 메모에 반올림 오류가 있었습니다”라고 해. 탓하지는 않되 모호하게도 쓰지 마.
+**Élise** : 간단히 “우리 메모에 반올림 오류가 있었습니다”라고 해요. 탓하지는 않되 모호하게도 쓰지 말고요.
 
 **Nadia** : 잘 대응했어. 빨리 인정한 오류는 남이 발견한 오류보다 비용이 적게 들어.
 

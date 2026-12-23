@@ -54,13 +54,13 @@
 
 **Élise** : Non, pas encore. Je viens d'emménager dans le quartier.
 
-**La caissière** : Je peux vous en faire une, ça prend deux minutes. Vous aurez dix pour cent sur le premier passage.
+**La caissière** : Je peux vous en faire une, ça prend deux minutes. Vous aurez dix pour cent sur votre premier passage.
 
 **Élise** : Dix pour cent, ça vaut le coup. Allez-y, je vous donne mon nom.
 
 **La caissière** : Voilà. Vous voulez un sac ? Il est à vingt centimes.
 
-**Élise** : Non merci, j'ai apporté le mien. Mais pouvez-vous me vérifier le prix des yaourts ? L'étiquette indiquait un euro vingt.
+**Élise** : Non merci, j'ai apporté le mien. Mais pouvez-vous vérifier le prix des yaourts ? L'étiquette indiquait un euro vingt.
 
 **La caissière** : Ah oui, vous avez raison, ils sont en promotion. Je corrige tout de suite.
 
@@ -152,7 +152,7 @@
 
 **Nadia** : Et les réponses des candidats aux auditeurs ? Josiane voulait réserver un quart d'heure pour les appels.
 
-**Élise** : Je l'ai prévu : cinq minutes pour l'ouverture et la clôture, quinze pour les appels. Mais je ne l'ai pas encore annoncé aux équipes. Si je le fais trop tôt, ils voudront filtrer les appels.
+**Élise** : Je l'ai prévu : cinq minutes pour l'ouverture et la clôture, quinze pour les appels. Je ne l'ai pas encore annoncé aux équipes : ils voudraient filtrer les appels.
 
 **Nadia** : Bien vu. Gardons cela pour la dernière réunion. Il vaut mieux négocier les règles une par une.
 
@@ -238,7 +238,7 @@
 
 **Tom** : Vingt-huit secondes pile. C'est bon, tu as de la marge.
 
-**Josiane** : Et ton ton était plus naturel. Garde cette énergie le soir du débat.
+**Josiane** : Et ta voix était plus naturelle. Garde cette énergie le soir du débat.
 
 **Élise** : Merci, tous les deux. Je n'aurais jamais cru qu'une règle pouvait se travailler comme une chanson.
 
@@ -284,9 +284,9 @@
 
 **Élise** : Premièrement, le temps de parole est strictement égal. Deuxièmement, l'ordre est tiré au sort avant l'émission. Troisièmement, il n'y a ni public partisan ni logo.
 
-**La directrice** : Et le quart d'heure pour les questions des auditeurs ? Vous nous l'aviez promis.
+**La directrice** : Et ce quart d'heure pour les questions des auditeurs ? C'est la première fois que j'en entends parler.
 
-**Élise** : Il est maintenu. Les appels seront sélectionnés par la rédaction, de façon aléatoire, sans consigne d'aucun camp.
+**Élise** : Il est prévu depuis le début. Les appels seront sélectionnés par la rédaction, de façon aléatoire, sans consigne d'aucun camp.
 
 **Le conseiller** : Je n'aime pas que nous ne puissions pas filtrer, mais je reconnais que c'est la même règle pour tous.
 
@@ -361,7 +361,7 @@
 
 **Gaspard** : 좋습니다. 마지막으로, 편집의 독립성에 관한 건 어떤 것도 양보하지 않습니다.
 
-**Élise** : 알겠습니다. 누구부터 만날까요?
+**Élise** : 알겠어요. 누구부터 만날까요?
 
 **Gaspard** : 현직부터요. 메르시에 시장은 6년째 시장이라서 자기 일정을 밀어붙이는 데 익숙합니다.
 
@@ -459,27 +459,27 @@
 
 **Nadia** : 어땠는지 얘기해 봐. 복도에서 메르시에 측 보좌관을 마주쳤는데 짜증 난 표정이더라.
 
-**Élise** : 그쪽은 시장이 매 주제마다 마지막 발언을 하길 원했어. 추첨으로 정하는 교대제를 제안했어.
+**Élise** : 그쪽은 시장이 매 주제마다 마지막 발언을 하길 원했어요. 추첨으로 정하는 교대제를 제안했고요.
 
 **Nadia** : 좋은 생각이야. 그럼 상대 캠프는? 들로네 쪽은 늘 상징적인 이점을 요구하잖아.
 
-**Élise** : 편파적 방청객을 요구했는데 거절했고, 캠페인 색 없는 스튜디오는 받아들였어.
+**Élise** : 편파적 방청객을 요구해서 거절했고, 캠페인 색 없는 스튜디오는 받아들였어요.
 
 **Nadia** : 훌륭해. 이제 시간 문제가 남았네. 똑같은 시간이면 주제당 30분이야?
 
-**Élise** : 주제 넷, 각 25분이면 100분이야. 방송의 나머지에 20분이 남아서, 합쳐서 딱 두 시간이야.
+**Élise** : 주제 넷, 각 25분이면 100분이에요. 방송의 나머지에 20분이 남아서, 합쳐서 딱 두 시간이에요.
 
 **Nadia** : 청취자 전화에 후보들이 답하는 시간은? 조지안이 전화 연결에 15분을 따로 두고 싶어 했어.
 
-**Élise** : 계획해 뒀어. 개막과 마무리에 5분, 전화에 15분. 하지만 아직 캠프에는 안 알렸어. 너무 일찍 말하면 전화를 걸러 내겠다고 나올 거야.
+**Élise** : 계획해 뒀어요. 개막과 마무리에 5분, 전화에 15분이요. 아직 캠프에는 안 알렸어요. 알리면 전화를 걸러 내겠다고 나올 테니까요.
 
 **Nadia** : 날카롭네. 마지막 회의 때까지 아껴 두자. 규칙은 하나씩 협상하는 게 나아.
 
-**Élise** : 시장이 추첨을 받아들일 것 같아?
+**Élise** : 시장이 추첨을 받아들일 것 같아요?
 
 **Nadia** : 아마도. 거절하면 반칙하려는 걸로 보일 테니까. 선거 전에 그런 소문이 나기를 아무도 원치 않아.
 
-**Élise** : 그럼 발언 시간표는 접어 두고 걱정 없이 답을 기다릴게.
+**Élise** : 그럼 발언 시간표는 접어 두고 걱정 없이 답을 기다릴게요.
 
 **Nadia** : 그래도 가방에는 넣어 둬. 그 사람들은 늘 마지막 순간에 논의를 다시 열거든.
 
@@ -539,25 +539,25 @@
 
 **Tom** : 자, 규칙의 스타님, 준비됐어? 진짜 리허설로 타이머 돌린다.
 
-**Élise** : 준비됐어. 하지만 내가 틀려도 웃지 마, 알겠지?
+**Élise** : 준비됐어요. 하지만 제가 틀려도 웃지 마요, 알겠죠?
 
 **Tom** : 약속해. 난 프로라서 속으로만 웃어. 자, 시작.
 
-**Josiane** : 이어폰으로 신호 줄게요. 셋, 둘, 하나, 방송입니다.
+**Josiane** : 이어폰으로 신호 줄게. 셋, 둘, 하나, 방송이야.
 
 **Élise** : 안녕하세요. 오늘 밤 후보 둘, 주제 넷, 같은 시간입니다. 우선 두 사람 시간은 똑같습니다. 그다음 타이머가 초를 보여 줍니다.
 
 **Tom** : 34초. 4초 초과야. 한 문장 줄여야 해.
 
-**Élise** : “타이머가 초를 보여 줍니다”를 뺄까?
+**Élise** : “타이머가 초를 보여 줍니다”를 뺄까요?
 
-**Josiane** : 아니, 오히려 그건 남겨요. 차라리 “오늘 밤”을 빼요. 생방송이라는 건 청취자도 아니까요.
+**Josiane** : 아니, 오히려 그건 남겨. 차라리 “오늘 밤”을 빼. 생방송이라는 건 청취자도 아니까.
 
 **Élise** : 알겠어요, 다시 할게요. 안녕하세요. 후보 둘, 주제 넷, 같은 시간입니다. 우선 두 사람 시간은 똑같습니다. 그다음 타이머가 초를 보여 줍니다. 마지막으로 10초 넘게 말을 끊지 않습니다.
 
 **Tom** : 28초 딱이야. 좋아, 여유도 있네.
 
-**Josiane** : 말투도 훨씬 자연스러웠어요. 목요일에도 이 에너지를 유지해요.
+**Josiane** : 목소리도 훨씬 자연스러웠어. 토론 날 밤에도 이 에너지를 유지해.
 
 **Élise** : 둘 다 고마워요. 규칙이 노래처럼 다듬어야 하는 거라고는 생각도 못 했어요.
 
@@ -565,9 +565,9 @@
 
 **Nadia** : 시장 측 보좌관이 9시에 다시 전화했어. 추첨은 받아들이고, 시간만 바꿔 달래.
 
-**Élise** : 몇 시를 원한대? 말한 대로 8시 30분이야?
+**Élise** : 몇 시를 원한대요? 말한 대로 8시 30분이에요?
 
-**Nadia** : 8시요. 다음 날 아침 10시에 시장이 행사가 있다고 주장해.
+**Nadia** : 8시야. 다음 날 아침 10시에 시장이 행사가 있다고 주장해.
 
 **Gaspard** : 8시면 우리는 괜찮아요. 상대 캠프 얘기를 들어 봐야죠.
 
@@ -579,15 +579,15 @@
 
 **Gaspard** : 좋아요. 헌장에 넣으세요. 아직 하나 빠졌어요, 깜짝 손님들.
 
-**Élise** : 토론에 끼어들려는 지지자들 말씀이세요?
+**Élise** : 토론에 끼어들려는 지지자들을 말하는 거예요?
 
-**Gaspard** : 아니면 마지막 순간에 자리를 요구하는 세 번째 후보요. 화요일까지는 결정해야 합니다.
+**Gaspard** : 아니면 마지막 순간에 자리를 요구하는 세 번째 후보지. 화요일까지는 결정해야 해.
 
 **Nadia** : 초대 기준에 관한 메모를 준비할게요. 무슨 일이 있어도 투명해야 합니다.
 
 **Gaspard** : 좋아. 그동안 엘리즈, 목요일 서명을 위해 두 캠프를 소집해 줘.
 
-**Élise** : 오후 3시에 여기 회의실로 초대하겠습니다. 헌장 세 부를 준비해서요.
+**Élise** : 오후 3시에 여기 회의실로 초대할게요. 헌장 세 부도 준비해서요.
 
 **Nadia** : 오늘 밤 헌장을 다시 읽을게요. 서명 날 애매한 쉼표 하나도 원치 않아요.
 
@@ -603,9 +603,9 @@
 
 **Élise** : 첫째, 발언 시간은 엄격히 동일합니다. 둘째, 순서는 방송 전에 추첨으로 정합니다. 셋째, 편향된 방청객도 로고도 없습니다.
 
-**La directrice** : 청취자 질문 15분은요? 약속하셨잖아요.
+**La directrice** : 청취자 질문 15분이라니요? 처음 듣는 얘기입니다.
 
-**Élise** : 유지됩니다. 전화는 편집부가 무작위로 선별하고, 어느 캠프의 지시도 받지 않습니다.
+**Élise** : 처음부터 계획돼 있습니다. 전화는 편집부가 무작위로 선별하고, 어느 캠프의 지시도 받지 않습니다.
 
 **Le conseiller** : 우리가 걸러 낼 수 없다는 건 마음에 들지 않지만, 모두에게 같은 규칙이라는 점은 인정합니다.
 

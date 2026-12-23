@@ -80,7 +80,7 @@
 
 **Élise** : Quelle est la chose la plus difficile à organiser, selon vous ?
 
-**La secrétaire de mairie** : Le calme des gens qui n'osent pas parler. On y arrive en laissant à chacun le temps de réfléchir, sans le presser.
+**La secrétaire de mairie** : Mettre à l'aise les gens qui n'osent pas parler. On y arrive en laissant à chacun le temps de réfléchir, sans le presser.
 
 ### 장면 3. Les règles du jeu — 대회의실, 오후 2시
 
@@ -136,7 +136,7 @@
 
 **Bernard** : Le groupe Aldéric a répondu à notre charte. Il accepte un avis simple de la rédaction, et non un avis conforme, pour les nominations.
 
-**Gaspard** : Madame la présidente, point d'ordre : le sablier est tombé, mais j'aimerais que Bernard termine sa phrase.
+**Gaspard** : Madame la présidente, point d'ordre : le sablier est vide, mais j'aimerais que Bernard termine sa phrase.
 
 **Clémence** : Accordé. Terminez, Bernard, en une phrase.
 
@@ -218,7 +218,7 @@
 
 **Élise** : Parce que certains pourraient craindre les conséquences de leur vote. Le secret protège chacun, comme dans un vrai bureau de vote.
 
-**Marc-Antoine** : Vous avez visité un bureau de vote, ça se voit ! D'accord, je me rallie.
+**Marc-Antoine** : Tu as visité un bureau de vote, ça se voit ! D'accord, je me rallie.
 
 **Nadia** : Nous avons aussi préparé un procès-verbal, que chaque assesseur signera.
 
@@ -252,9 +252,9 @@
 
 **Clémence** : Tout le monde a voté ? Dernier appel. Personne d'autre ? Je déclare le scrutin clos.
 
-**Nadia** : À peine le scrutin avait-il été clos que j'ai senti la tension monter d'un cran dans la salle.
+**Nadia** : À peine le scrutin a-t-il été clos que j'ai senti la tension monter d'un cran dans la salle.
 
-**Marc-Antoine** : Rassurez-vous, Nadia, c'est le même effet que juste avant une émission en direct.
+**Marc-Antoine** : Rassure-toi, Nadia, c'est le même effet que juste avant une émission en direct.
 
 **Clémence** : Le dépouillement. Josiane ouvre l'urne et sort les enveloppes, Yanis lit chaque bulletin à voix haute.
 
@@ -338,7 +338,7 @@
 | 10 | à bulletin secret | C1 | [투표] 비밀투표로 | 장면 7 |
 | 11 | je me rallie | C1 | [합의] 그 입장에 동참합니다 | 장면 7 |
 | 12 | dépouillement | C1 | [투표] 개표 | 장면 8 |
-| 13 | À peine le scrutin avait-il été clos que… | C1 | [문어체] 투표가 마감되자마자 | 장면 8 |
+| 13 | À peine le scrutin a-t-il été clos que… | C1 | [문어체] 투표가 마감되자마자 | 장면 8 |
 | 14 | La motion est adoptée | C1 | [투표] 결의안이 채택되었습니다 | 장면 9 |
 | 15 | Je prends acte du mandat | C1 | [회의] 위임을 접수합니다 | 장면 9 |
 | 16 | La séance est levée | B2 | [회의] 폐회를 선언합니다 | 장면 9 |
@@ -417,7 +417,7 @@
 
 **Élise** : 가장 조직하기 어려운 건 뭐라고 생각하세요?
 
-**La secrétaire de mairie** : 선뜻 말하지 못하는 사람들이 편안함을 느끼게 하는 거예요. 서두르지 않고 각자 생각할 시간을 주면 돼요.
+**La secrétaire de mairie** : 선뜻 말하지 못하는 사람들을 편안하게 해 주는 거예요. 서두르지 않고 각자 생각할 시간을 주면 돼요.
 
 ### 장면 3. Les règles du jeu — 대회의실, 오후 2시
 
@@ -473,7 +473,7 @@
 
 **Bernard** : 알데릭이 우리 헌장에 답했습니다. 임명에 관해 구속력 있는 의견이 아닌 단순 의견은 받아들이겠다고 합니다.
 
-**Gaspard** : 의장님, 의사진행 발언입니다. 모래시계가 다 떨어졌지만 베르나르가 문장은 끝내게 해 주세요.
+**Gaspard** : 의장님, 의사진행 발언입니다. 모래시계가 다 비었지만 베르나르가 문장은 끝내게 해 주세요.
 
 **Clémence** : 허락합니다. 한 문장으로 마무리하세요, 베르나르.
 
@@ -555,7 +555,7 @@
 
 **Élise** : 일부는 자기 투표의 결과를 걱정할 수 있어서요. 진짜 투표소처럼 비밀이 모두를 보호해요.
 
-**Marc-Antoine** : 투표소에 다녀오셨군요, 티가 나요! 알겠어요, 동의합니다.
+**Marc-Antoine** : 투표소에 다녀왔구나, 티가 나! 좋아, 나도 동참할게.
 
 **Nadia** : 보조 위원마다 서명할 조서도 준비했어요.
 
@@ -575,7 +575,7 @@
 
 **Yanis** : 저는 서명 명부를 맡을게요. 투표자는 서명하고 투표용지를 받습니다.
 
-**Tom** : 제가 나갈게요. 투표용지를 어디에 넣죠? 봉투에 넣나요, 투표함에 바로 넣나요?
+**Tom** : 제가 나갈게요. 투표용지를 어디에 넣어? 봉투에 넣어, 투표함에 바로 넣어?
 
 **Yanis** : 불투명 봉투에 넣고 그걸 투표함에 넣으세요. 먼저 칸막이 뒤 기표 구역을 거치시고요.
 
@@ -591,7 +591,7 @@
 
 **Nadia** : 투표가 마감되자마자 방 안의 긴장이 한 단계 올라가는 게 느껴졌어요.
 
-**Marc-Antoine** : 안심하세요, 나디아, 생방송 직전과 똑같은 효과예요.
+**Marc-Antoine** : 안심해요, 나디아, 생방송 직전과 똑같은 효과예요.
 
 **Clémence** : 개표합니다. 조지안이 투표함을 열어 봉투를 꺼내고, 야니스가 투표용지를 하나씩 소리 내어 읽습니다.
 

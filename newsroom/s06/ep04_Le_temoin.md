@@ -94,7 +94,7 @@
 
 **Castan** : Mais vous ne pouvez pas me garantir que je ne serai pas condamné.
 
-**Élise** : Non, je ne peux pas. Je préfère vous dire la vérité plutôt que vous bercer d'illusions.
+**Élise** : Non, je ne peux pas. Je préfère vous dire la vérité plutôt que de vous bercer d'illusions.
 
 **Castan** : C'est étonnant. D'habitude, tout le monde me promet que tout ira bien.
 
@@ -118,7 +118,7 @@
 
 **Clémence** : C'est normal. Les gens méfiants détestent les promesses trop belles.
 
-**Élise** : Alors la recette serait : reconnaître la peur, dire ce qu'on peut, taire ce qu'on ne peut pas.
+**Élise** : Alors la recette serait : reconnaître la peur, dire ce qu'on peut, avouer ce qu'on ne peut pas.
 
 **Clémence** : Et ne jamais le pousser. Un témoin poussé finit par reculer, tôt ou tard.
 
@@ -256,7 +256,7 @@
 
 **Gaspard** : Je suis d'accord. Dossier, dates, numéros, tout doit être conservé.
 
-**Nadia** : Je lui ferai remplir un formulaire de dépôt de main courante, avec un avocat à ses côtés.
+**Nadia** : Je l'accompagnerai pour déposer une main courante, avec un avocat à ses côtés.
 
 **Élise** : Merci. J'ai peur qu'il se sente traité comme un objet de procédure.
 
@@ -566,7 +566,7 @@
 
 **Gaspard** : 동의해. 자료, 날짜, 번호, 전부 보관해야 해.
 
-**Nadia** : 변호사를 동석시켜 사실 기록 접수 서식을 작성하게 할게요.
+**Nadia** : 변호사를 동석시키고, 제가 같이 가서 경찰에 신고 기록(main courante)을 남기게 할게요.
 
 **Élise** : 고마워요. 그가 소송 절차의 한 대상처럼 취급받는다고 느낄까 봐 걱정이에요.
 

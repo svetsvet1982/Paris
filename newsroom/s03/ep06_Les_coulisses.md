@@ -100,7 +100,7 @@
 
 **Marc-Antoine** : Alors vous voulez que je m'excuse devant tout le monde ? Que je me justifie comme un écolier ?
 
-**Gaspard** : Je veux surtout qu'on arrête de perdre des auditeurs. Et vous retirez la phrase et la photo, aujourd'hui même.
+**Gaspard** : Je veux surtout qu'on arrête de perdre des auditeurs. Et vous retirez la photo, aujourd'hui même.
 
 **Marc-Antoine** : Pas question que j'efface une photo pour faire plaisir à un candidat. Ce serait céder à la pression.
 
@@ -164,7 +164,7 @@
 
 **Clémence** : Parce qu'un compromis proposé trop tôt sonne comme un ordre. Les gens doivent d'abord se sentir entendus.
 
-**Élise** : Je vais m'entraîner avec Tom, il est toujours d'accord avec tout le monde, c'est un bon test.
+**Élise** : Je vais m'entraîner avec Tom. Il est toujours d'accord avec tout le monde : ce sera facile, trop facile peut-être.
 
 **Clémence** : Bonne idée. Demande-lui de jouer l'avocat du diable, tu verras la différence.
 
@@ -282,7 +282,7 @@
 
 **Marc-Antoine** : Élise, une minute. Merci de ne pas avoir pris parti, ce matin. Tout le monde a une opinion sur moi, sauf toi.
 
-**Élise** : J'en ai une, mais elle ne concerne pas l'affaire. Je trouve que vous avez eu le courage de le dire en direct.
+**Élise** : J'en ai une, mais elle porte sur votre courage, pas sur l'affaire. Je trouve que vous avez eu raison de le dire en direct.
 
 **Marc-Antoine** : Ça m'a coûté plus que quarante minutes de gym. J'ai même perdu mon sourire quatre secondes.
 
@@ -415,7 +415,7 @@
 
 **Marc-Antoine** : 그럼 모두 앞에서 사과하라는 겁니까? 학생처럼 변명하라고요?
 
-**Gaspard** : 무엇보다 청취자를 잃는 걸 멈추고 싶어요. 그 문장과 사진을 오늘 안에 철회하세요.
+**Gaspard** : 무엇보다 청취자를 잃는 걸 멈추고 싶어요. 그리고 사진은 오늘 안에 내리세요.
 
 **Marc-Antoine** : 후보 비위 맞추려고 사진을 지울 수는 없습니다. 압력에 굴복하는 거예요.
 
@@ -431,7 +431,7 @@
 
 **Marc-Antoine** : 정확해요. 제 힘은 즉흥성입니다. 그게 없으면 전 그저 속보 읽는 사람이에요.
 
-**Nadia** : 가스파르, 당신이 걱정하는 건 즉흥성이 아니라 청취자 신뢰에 미치는 영향이죠?
+**Nadia** : 가스파르, 걱정하는 건 즉흥성이 아니라 청취자 신뢰에 미치는 영향이죠?
 
 **Gaspard** : 네. 일부 청취자가 우리를 한쪽 편이라고 생각하면 우리가 하는 모든 말이 그 필터로 읽혀요.
 
@@ -479,7 +479,7 @@
 
 **Clémence** : 너무 일찍 내놓은 타협안은 명령처럼 들리거든. 사람들은 먼저 자기 말이 들렸다고 느껴야 해.
 
-**Élise** : 톰과 연습해 볼게요. 누구와도 늘 동의하는 사람이라 좋은 시험 대상이에요.
+**Élise** : 톰과 연습해 볼게요. 누구한테나 늘 동의하는 사람이라 쉽겠죠, 너무 쉬울지도요.
 
 **Clémence** : 좋은 생각이야. 일부러 반대 입장을 맡으라고 해 봐, 차이를 알 거야.
 
@@ -513,7 +513,7 @@
 
 ### 장면 7. À l'antenne, avec franchise — 스튜디오, 이튿날 아침
 
-**Josiane** : 이어폰으로 알립니다. 방송 10초 전. 마르크앙투안, 숨 쉬어요, 준비됐어요? 
+**Josiane** : 이어폰으로 알립니다. 방송 10초 전. 마르크앙투안, 숨 쉬어요, 준비됐어요?
 
 **Marc-Antoine** : 준비됐어. 그리고 긴장했어, 나한테는 절대 없는 일인데, 알잖아.
 
@@ -597,7 +597,7 @@
 
 **Marc-Antoine** : 엘리즈, 잠깐. 오늘 아침 편을 들지 않아 줘서 고마워. 다들 나에 대해 의견이 있는데 너만 없네.
 
-**Élise** : 있어요, 하지만 이 사건에 대한 건 아니에요. 생방송에서 말할 용기를 낸 점이 훌륭하다고 생각해요.
+**Élise** : 있어요, 하지만 사건에 대한 게 아니라 용기에 대한 거예요. 생방송에서 말씀하신 건 잘하신 일이라고 생각해요.
 
 **Marc-Antoine** : 헬스장 40분보다 힘들었어. 내 미소가 4초나 사라졌다니까.
 

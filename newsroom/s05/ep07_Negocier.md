@@ -28,7 +28,7 @@
 
 **Josiane** : Je veux que ma réalisation ne soit pas sacrifiée en échange de ces gestes. Je le dis tout de suite, pour que ce soit clair.
 
-**Gaspard** : Personne ne le propose, Josiane. Mais je note que ce point vous tient à cœur.
+**Gaspard** : Personne ne le propose, Josiane. Mais je note que ce point te tient à cœur.
 
 **Clémence** : Retiens une règle simple : ne jamais concéder sans demander quelque chose en retour.
 
@@ -154,7 +154,61 @@
 
 **Josiane** : Ce n'est pas une garantie, c'est un sursis. Mais c'est mieux que rien, et je préfère le dire franchement.
 
-### 장면 6. Le bureau en chêne — 사 층 아파트 계단, 저녁
+### 장면 6. Le retour de séance — 삼 층 회의실, 오후 네 시
+
+**Gaspard** : Reprenons, monsieur le directeur. Nous avons convenu de trois points : le comité à parité, les quinze mois, le sursis jusqu'à la revue budgétaire.
+
+**Le directeur délégué** : Exact. Il reste la clause du dernier mot. C'est là que nous bloquons.
+
+**Nadia** : Qu'est-ce qui vous gêne exactement ? La formulation, ou le principe ?
+
+**Le directeur délégué** : La formulation. « Dernier mot » donne à mes actionnaires l'impression d'un droit de veto.
+
+**Clémence** : Alors proposons autre chose : « responsabilité éditoriale pleine et entière de la rédaction ». Le sens ne change pas.
+
+**Le directeur délégué** : C'est plus acceptable. Je ne vous promets pas que ce sera accepté tel quel, mais je le porterai.
+
+**Gaspard** : Nous ne signerons rien ce soir, nous sommes d'accord. En revanche, je veux que les trois points soient consignés dans un relevé commun.
+
+**Le directeur délégué** : Un relevé de conclusions, oui. Je le rédige, vous le relisez.
+
+**Nadia** : Plutôt l'inverse : nous le rédigeons, vous le relisez. Nous connaissons nos mots.
+
+**Le directeur délégué** : Vous ne lâchez rien, vous. Soit, c'est vous qui rédigez.
+
+**Bernard** : Je trouve cela raisonnable. Nous nous revoyons jeudi pour la signature éventuelle ?
+
+**Le directeur délégué** : Jeudi, quatorze heures. Et d'ici là, pas de communiqué de presse de part et d'autre.
+
+**Gaspard** : D'accord pour le silence, tant qu'il est réciproque.
+
+### 장면 7. Dans le bureau du patron — 사장실, 저녁 여섯 시
+
+**Bernard** : Gaspard, je vous dois des excuses. J'étais convaincu que vous alliez tout faire échouer.
+
+**Gaspard** : Vous aviez de bonnes raisons de le craindre. Mais une négociation n'est pas un affrontement, c'est une construction.
+
+**Bernard** : Reste que j'aurais voulu obtenir davantage pour Josiane.
+
+**Gaspard** : Nous obtiendrons un sursis écrit. Pour le reste, il faudra continuer à se battre, mais autour d'une table.
+
+**Bernard** : Je voudrais qu'on réfléchisse à ce que nous accepterions de lâcher, si la clause du dernier mot saute.
+
+**Gaspard** : Rien, Bernard. C'est la limite que nous avons fixée à l'assemblée, et je n'ai pas mandat pour la franchir.
+
+**Bernard** : Et si nous perdons l'acquéreur ? Vous avez pensé à cette éventualité ?
+
+**Gaspard** : J'y pense chaque nuit. Mais une station qui renonce à son indépendance pour survivre n'est plus la même station.
+
+**Bernard** : Vous savez que certains, parmi les salariés, ne vous suivront pas jusque-là.
+
+**Gaspard** : Je le sais. D'où l'importance de leur expliquer ce que nous avons obtenu, et pourquoi.
+
+**Bernard** : Je vous accompagnerai à la prochaine réunion. Je voudrais entendre moi-même leurs objections.
+
+**Gaspard** : Ce sera la meilleure façon de leur montrer que vous êtes de leur côté.
+
+### 장면 8. Le bureau en chêne — 사 층 아파트 계단, 저녁 일곱 시
 
 *(Élise sonne chez le vendeur, accompagnée de Clémence venue l'aider.)*
 
@@ -186,61 +240,7 @@
 
 **Élise** : Pas d'inquiétude. À trois ? Un, deux, trois !
 
-### 장면 7. Le retour de séance — 삼 층 회의실, 오후 네 시
-
-**Gaspard** : Reprenons, monsieur le directeur. Nous avons convenu de trois points : le comité à parité, les quinze mois, le sursis jusqu'à la revue budgétaire.
-
-**Le directeur délégué** : Exact. Il reste la clause du dernier mot. C'est là que nous bloquons.
-
-**Nadia** : Qu'est-ce qui vous gêne exactement ? La formulation, ou le principe ?
-
-**Le directeur délégué** : La formulation. « Dernier mot » donne à mes actionnaires l'impression d'un droit de veto.
-
-**Clémence** : Alors proposons autre chose : « responsabilité éditoriale pleine et entière de la rédaction ». Le sens ne change pas.
-
-**Le directeur délégué** : C'est plus acceptable. Je ne vous promets pas que ce sera accepté tel quel, mais je le porterai.
-
-**Gaspard** : Nous ne signerons rien ce soir, nous sommes d'accord. En revanche, je veux que les trois points soient consignés dans un relevé commun.
-
-**Le directeur délégué** : Un relevé de conclusions, oui. Je le rédige, vous le relisez.
-
-**Nadia** : Plutôt l'inverse : nous le rédigeons, vous le relisez. Nous connaissons nos mots.
-
-**Le directeur délégué** : Vous ne lâchez rien, vous. Soit, c'est vous qui rédigez.
-
-**Bernard** : Je trouve cela raisonnable. Nous nous revoyons jeudi pour la signature éventuelle ?
-
-**Le directeur délégué** : Jeudi, quatorze heures. Et d'ici là, pas de communiqué de presse de part et d'autre.
-
-**Gaspard** : D'accord pour le silence, tant qu'il est réciproque.
-
-### 장면 8. Dans le bureau du patron — 사장실, 저녁
-
-**Bernard** : Gaspard, je vous dois des excuses. J'étais convaincu que vous alliez tout faire échouer.
-
-**Gaspard** : Vous aviez de bonnes raisons de le craindre. Mais une négociation n'est pas un affrontement, c'est une construction.
-
-**Bernard** : Reste que j'aurais voulu obtenir davantage pour Josiane.
-
-**Gaspard** : Nous obtiendrons un sursis écrit. Pour le reste, il faudra continuer à se battre, mais autour d'une table.
-
-**Bernard** : Je voudrais qu'on réfléchisse à ce que nous accepterions de lâcher, si la clause du dernier mot saute.
-
-**Gaspard** : Rien, Bernard. C'est la limite que nous avons fixée à l'assemblée, et je n'ai pas mandat pour la franchir.
-
-**Bernard** : Et si nous perdons l'acquéreur ? Vous avez pensé à cette éventualité ?
-
-**Gaspard** : J'y pense chaque nuit. Mais une station qui renonce à son indépendance pour survivre n'est plus la même station.
-
-**Bernard** : Vous savez que certains, parmi les salariés, ne vous suivront pas jusque-là.
-
-**Gaspard** : Je le sais. D'où l'importance de leur expliquer ce que nous avons obtenu, et pourquoi.
-
-**Bernard** : Je vous accompagnerai à la prochaine réunion. Je voudrais entendre moi-même leurs objections.
-
-**Gaspard** : Ce sera la meilleure façon de leur montrer que vous êtes de leur côté.
-
-### 장면 9. Le relevé de conclusions — 편집국 작은 방, 저녁 여덟 시
+### 장면 9. Le relevé de conclusions — 편집국 작은 방, 밤 아홉 시
 
 **Nadia** : Je commence par le préambule. « Les parties se sont rencontrées ce jour, dans un esprit de dialogue. » Trop mou ?
 
@@ -314,18 +314,18 @@
 | 2 | contre quelque chose | B1 | [협상] 대가로, 맞바꿔서 | 장면 1 |
 | 3 | à condition que + subjonctif | B2 | [협상] ~라는 조건으로 | 장면 3 |
 | 4 | un pas pour un pas | B2 | [협상] 한 걸음에 한 걸음, 맞교환으로 | 장면 4 |
-| 5 | dans ces conditions | B1 | [흥정] 그런 상태라면, 그런 조건이라면 | 장면 6 |
-| 6 | Pouvez-vous aller jusqu'à… ? | B1 | [흥정] ~까지 해 주실 수 있나요? | 장면 6 |
-| 7 | Marché conclu. | B1 | [협상] 거래 성사입니다. | 장면 6 |
-| 8 | tel quel | B2 | [흥정] 있는 그대로 | 장면 6 |
+| 5 | dans ces conditions | B1 | [흥정] 그런 상태라면, 그런 조건이라면 | 장면 8 |
+| 6 | Pouvez-vous aller jusqu'à… ? | B1 | [흥정] ~까지 해 주실 수 있나요? | 장면 8 |
+| 7 | Marché conclu. | B1 | [협상] 거래 성사입니다. | 장면 8 |
+| 8 | tel quel | B2 | [흥정] 있는 그대로 | 장면 8 |
 | 9 | droit de regard | C1 | [협상] 간섭·감독할 권한 | 장면 5 |
 | 10 | à parité | C1 | [협상] 동수로 | 장면 5 |
 | 11 | clause de retour à meilleure fortune | C1 | [협상] 형편이 나아지면 되돌리는 조항 | 장면 5 |
-| 12 | consignés dans un relevé commun | C1 | [협상] 결론 요약본에 기록하다 | 장면 7 |
-| 13 | je le porterai | C1 | [협상] ~에게 안건으로 가져가겠습니다 | 장면 7 |
+| 12 | consignés dans un relevé commun | C1 | [협상] 결론 요약본에 기록하다 | 장면 6 |
+| 13 | je le porterai | C1 | [협상] ~에게 안건으로 가져가겠습니다 | 장면 6 |
 | 14 | se braque | C1 | [협상] 완강하게 굴다 | 장면 1 |
 | 15 | sursis | C1 | [협상] 유예 | 장면 5 |
-| 16 | mandat | B2 | [협상] 위임 권한 | 장면 8 |
+| 16 | mandat | B2 | [협상] 위임 권한 | 장면 7 |
 
 ---
 
@@ -345,7 +345,7 @@
 
 **Josiane** : 제 연출 자리가 그 양보의 대가로 희생되지 않았으면 해요. 처음부터 분명히 해 두려고 말씀드립니다.
 
-**Gaspard** : 아무도 그걸 제안하지 않아요, 조지안. 하지만 그 점이 당신에게 중요하다는 건 적어 두겠소.
+**Gaspard** : 아무도 그걸 제안하지 않아요, 조지안. 하지만 그 점이 중요하다는 건 적어 두겠소.
 
 **Clémence** : 단순한 규칙 하나만 기억해. 대가 없이는 절대 양보하지 말 것.
 
@@ -383,13 +383,13 @@
 
 *(그녀는 전화를 끊고 가스파르의 메시지를 읽는다. "늦지 마.")*
 
-**Yanis** : 누구랑 통화한 거예요? 전동차 전체에 들렸어요.
+**Yanis** : 누구랑 통화한 거야? 전동차 전체에 들렸어.
 
-**Élise** : 야니스! 거기 있었어? 중고 책상 사는 거야, 놀리지 마.
+**Élise** : 야니스! 거기 있었어요? 중고 책상 사는 거예요, 놀리지 마요.
 
-**Yanis** : 안 놀려요. 그런데 흥정하세요. 이런 광고에서는 아무도 표시된 가격을 다 내지 않아요.
+**Yanis** : 안 놀려. 그런데 흥정해. 이런 광고에서는 아무도 표시된 가격을 다 내지 않아.
 
-**Élise** : 마침 잘됐네. 가스파르는 하루 종일 협상하고, 나는 오늘 저녁 그 판매자와 협상하니까 연습 중이야.
+**Élise** : 마침 잘됐네요. 가스파르는 하루 종일 협상하고, 저는 오늘 저녁 그 판매자와 협상하니까 연습 중이에요.
 
 ### 장면 3. L'ouverture — 삼 층 회의실, 오전
 
@@ -471,7 +471,61 @@
 
 **Josiane** : 그건 보장이 아니라 유예예요. 하지만 없는 것보다는 낫고, 솔직히 그렇게 말씀드리고 싶네요.
 
-### 장면 6. Le bureau en chêne — 사 층 아파트 계단, 저녁
+### 장면 6. Le retour de séance — 삼 층 회의실, 오후 네 시
+
+**Gaspard** : 재개합시다, 위임 이사님. 세 가지는 합의했습니다. 동수 위원회, 열다섯 달, 예산 검토까지의 유예.
+
+**Le directeur délégué** : 맞습니다. 최종 결정권 조항이 남았습니다. 거기서 우리가 막혀 있습니다.
+
+**Nadia** : 정확히 무엇이 마음에 걸리시나요? 문구인가요, 원칙인가요?
+
+**Le directeur délégué** : 문구입니다. "최종 결정권"이라고 하면 우리 주주들은 거부권처럼 느낍니다.
+
+**Clémence** : 그럼 다른 표현을 제안하죠. "편집국의 온전하고 전적인 편집 책임". 뜻은 변하지 않습니다.
+
+**Le directeur délégué** : 그건 더 받아들이기 쉽군요. 그대로 통과된다고 약속은 못 하지만 제가 가져가겠습니다.
+
+**Gaspard** : 오늘 저녁에 서명하지는 않을 겁니다, 거기엔 동의합니다. 대신 세 가지를 공동 회의록에 기록해 두고 싶습니다.
+
+**Le directeur délégué** : 결론 요약본이라면 좋습니다. 제가 쓰고 당신들이 검토하세요.
+
+**Nadia** : 오히려 반대로요. 우리가 쓰고 당신들이 검토하세요. 우리 용어는 우리가 아니까요.
+
+**Le directeur délégué** : 하나도 안 놓으시는군요. 좋습니다, 쓰시죠.
+
+**Bernard** : 합리적이라고 봅니다. 목요일에 서명 가능성을 두고 다시 보지요?
+
+**Le directeur délégué** : 목요일 열네 시로 하죠. 그때까지는 양측 모두 보도자료를 내지 않기로요.
+
+**Gaspard** : 침묵에는 동의합니다, 서로 지킨다면요.
+
+### 장면 7. Dans le bureau du patron — 사장실, 저녁 여섯 시
+
+**Bernard** : 가스파르, 사과드려야겠어요. 당신이 모든 걸 망칠 거라고 확신했거든요.
+
+**Gaspard** : 걱정할 이유는 충분했죠. 하지만 협상은 대결이 아니라 쌓아 가는 겁니다.
+
+**Bernard** : 그래도 조지안을 위해 더 얻어 냈으면 했습니다.
+
+**Gaspard** : 서면으로 된 유예는 얻을 겁니다. 나머지는 계속 싸워야겠지만, 테이블 위에서 해야죠.
+
+**Bernard** : 최종 결정권 조항이 무산된다면 우리가 무엇을 내줄 수 있을지 생각해 봤으면 합니다.
+
+**Gaspard** : 아무것도요, 베르나르. 총회에서 정한 한계선이고, 그걸 넘을 위임을 나는 받지 못했습니다.
+
+**Bernard** : 인수자를 잃으면요? 그런 가능성도 생각해 보셨습니까?
+
+**Gaspard** : 매일 밤 생각합니다. 하지만 살아남으려고 독립성을 포기한 방송국은 더 이상 같은 방송국이 아니죠.
+
+**Bernard** : 직원 중 일부는 거기까지 따라오지 않으리란 걸 아시죠.
+
+**Gaspard** : 압니다. 그래서 우리가 무엇을 얻었고 왜 그랬는지 설명하는 게 중요해요.
+
+**Bernard** : 다음 모임에 함께 가겠습니다. 직원들의 반대를 직접 듣고 싶어요.
+
+**Gaspard** : 그게 사장님이 그들 편이라는 걸 보여 주는 가장 좋은 방법이 될 겁니다.
+
+### 장면 8. Le bureau en chêne — 사 층 아파트 계단, 저녁 일곱 시
 
 *(엘리즈가 도움을 주러 온 클레망스와 함께 판매자의 집 벨을 누른다.)*
 
@@ -503,61 +557,7 @@
 
 **Élise** : 걱정 마세요. 셋에 갈까요? 하나, 둘, 셋!
 
-### 장면 7. Le retour de séance — 삼 층 회의실, 오후 네 시
-
-**Gaspard** : 재개합시다, 위임 이사님. 세 가지는 합의했습니다. 동수 위원회, 열다섯 달, 예산 검토까지의 유예.
-
-**Le directeur délégué** : 맞습니다. 최종 결정권 조항이 남았습니다. 거기서 우리가 막혀 있습니다.
-
-**Nadia** : 정확히 무엇이 마음에 걸리시나요? 문구인가요, 원칙인가요?
-
-**Le directeur délégué** : 문구입니다. "최종 결정권"이라고 하면 우리 주주들은 거부권처럼 느낍니다.
-
-**Clémence** : 그럼 다른 표현을 제안하죠. "편집국의 온전하고 전적인 편집 책임". 뜻은 변하지 않습니다.
-
-**Le directeur délégué** : 그건 더 받아들이기 쉽군요. 그대로 통과된다고 약속은 못 하지만 제가 가져가겠습니다.
-
-**Gaspard** : 오늘 저녁에 서명하지는 않을 겁니다, 거기엔 동의합니다. 대신 세 가지를 공동 회의록에 기록해 두고 싶습니다.
-
-**Le directeur délégué** : 결론 요약본이라면 좋습니다. 제가 쓰고 당신들이 검토하세요.
-
-**Nadia** : 오히려 반대로요. 우리가 쓰고 당신들이 검토하세요. 우리 용어는 우리가 아니까요.
-
-**Le directeur délégué** : 하나도 안 놓으시는군요. 좋습니다, 쓰시죠.
-
-**Bernard** : 합리적이라고 봅니다. 목요일에 서명 가능성을 두고 다시 보지요?
-
-**Le directeur délégué** : 목요일 열네 시로 하죠. 그때까지는 양측 모두 보도자료를 내지 않기로요.
-
-**Gaspard** : 침묵에는 동의합니다, 서로 지킨다면요.
-
-### 장면 8. Dans le bureau du patron — 사장실, 저녁
-
-**Bernard** : 가스파르, 사과드려야겠어요. 당신이 모든 걸 망칠 거라고 확신했거든요.
-
-**Gaspard** : 걱정할 이유는 충분했죠. 하지만 협상은 대결이 아니라 쌓아 가는 겁니다.
-
-**Bernard** : 그래도 조지안을 위해 더 얻어 냈으면 했습니다.
-
-**Gaspard** : 서면으로 된 유예는 얻을 겁니다. 나머지는 계속 싸워야겠지만, 테이블 위에서 해야죠.
-
-**Bernard** : 최종 결정권 조항이 무산된다면 우리가 무엇을 내줄 수 있을지 생각해 봤으면 합니다.
-
-**Gaspard** : 아무것도요, 베르나르. 총회에서 정한 한계선이고, 그걸 넘을 위임을 나는 받지 못했습니다.
-
-**Bernard** : 인수자를 잃으면요? 그런 가능성도 생각해 보셨습니까?
-
-**Gaspard** : 매일 밤 생각합니다. 하지만 살아남으려고 독립성을 포기한 방송국은 더 이상 같은 방송국이 아니죠.
-
-**Bernard** : 직원 중 일부는 거기까지 따라오지 않으리란 걸 아시죠.
-
-**Gaspard** : 압니다. 그래서 우리가 무엇을 얻었고 왜 그랬는지 설명하는 게 중요해요.
-
-**Bernard** : 다음 모임에 함께 가겠습니다. 직원들의 반대를 직접 듣고 싶어요.
-
-**Gaspard** : 그게 사장님이 그들 편이라는 걸 보여 주는 가장 좋은 방법이 될 겁니다.
-
-### 장면 9. Le relevé de conclusions — 편집국 작은 방, 저녁 여덟 시
+### 장면 9. Le relevé de conclusions — 편집국 작은 방, 밤 아홉 시
 
 **Nadia** : 서문부터 쓸게요. "양측은 이날 대화의 정신으로 만났다." 너무 밋밋한가요?
 
@@ -603,20 +603,20 @@
 
 **Tom** : 어, 이 판자는 뭐야? 스튜디오를 개조해?
 
-**Élise** : 내 책상이야, 톰. 칠십팔 유로에 사 층 계단의 땀까지 치렀지. 집으로 올리기 전에 열쇠를 가지러 잠깐 들렀어.
+**Élise** : 제 책상이에요, 톰. 칠십팔 유로에 사 층 계단의 땀까지 치렀죠. 집으로 올리기 전에 열쇠를 가지러 잠깐 들렀어요.
 
 **Tom** : 칠십팔? 네가 흥정했다고? 대단하네, 실력이 늘었어.
 
-**Élise** : 한 걸음에 한 걸음, 나디아가 가르쳐 준 대로야. 나는 십이 유로를 깎았고 판매자는 그날 저녁에 바로 팔았지.
+**Élise** : 한 걸음에 한 걸음, 나디아가 가르쳐 준 대로예요. 저는 십이 유로를 깎았고 판매자는 그날 저녁에 바로 팔았죠.
 
 **Tom** : 위층은 어떻게 됐어? 가스파르가 이겼어?
 
-**Élise** : 아무도 이기지 않았지만 아무도 지지도 않았어. 목요일에 서명할지도 몰라.
+**Élise** : 아무도 이기지 않았지만 아무도 지지도 않았어요. 목요일에 서명할지도 몰라요.
 
 **Tom** : "어쩌면"은 프랑스어에서 가장 긴 단어야.
 
-**Élise** : 맞아. 하지만 이번엔 "어쩌면"이 "예"로 바뀔 가능성이 있다고 생각해.
+**Élise** : 맞아요. 하지만 이번엔 "어쩌면"이 "예"로 바뀔 가능성이 있다고 생각해요.
 
 **Tom** : 자, 조지안이 복도 비우라고 하기 전에 이거 올리는 걸 도와줄게.
 
-**Élise** : 고마워, 톰. 하나, 둘, 셋, 간다!
+**Élise** : 고마워요, 톰. 하나, 둘, 셋, 간다!

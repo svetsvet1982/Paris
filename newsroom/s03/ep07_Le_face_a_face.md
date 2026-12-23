@@ -50,13 +50,13 @@
 
 **Nadia** : Les chiffres. Mercier cite le coût du tramway, et Delaunay conteste son calcul.
 
-**Gaspard** : Vous avez les documents de la mairie ?
+**Gaspard** : Tu as les documents de la mairie ?
 
 **Nadia** : Oui, et le rapport de la chambre des comptes aussi. Je serai en régie avec les deux.
 
 **Marc-Antoine** : Gaspard, entre nous, je voudrais être ferme avec eux, mais pas hargneux. Vous comprenez la nuance ?
 
-**Gaspard** : Parfaitement. Ferme sur le temps, souple sur le ton. Clémence va vous donner deux ou trois astuces.
+**Gaspard** : Parfaitement. Ferme sur le temps, souple sur le ton. Clémence va te donner deux ou trois astuces.
 
 **Clémence** : Avec plaisir. J'ai passé trente ans à interrompre des ministres, et ils m'invitent encore à dîner.
 
@@ -80,11 +80,11 @@
 
 **Marc-Antoine** : Facile à dire. Quand Delaunay s'emballe, il n'y a pas de fin de phrase.
 
-**Clémence** : Alors on utilise son souffle. Il inspire, vous entrez : « Permettez-moi de vous interrompre. »
+**Clémence** : Alors on utilise son souffle. Il inspire, tu entres : « Permettez-moi de vous interrompre. »
 
 **Marc-Antoine** : Et s'il continue quand même ? Il le fait souvent.
 
-**Clémence** : Vous répétez son nom, calmement : « Monsieur Delaunay, un instant. » Puis vous reformulez.
+**Clémence** : Tu répètes son nom, calmement : « Monsieur Delaunay, un instant. » Puis tu reformules.
 
 **Élise** : Pourquoi reformuler ? Ça ne fait pas perdre du temps ?
 
@@ -100,7 +100,7 @@
 
 **Marc-Antoine** : Je préfère « par souci d'équité ». Ça sonne plus sérieux.
 
-**Clémence** : Gardez les deux. Et surtout, jamais de sarcasme : le public se range toujours du côté de celui qu'on rabaisse.
+**Clémence** : Garde les deux. Et surtout, jamais de sarcasme : le public se range toujours du côté de celui qu'on rabaisse.
 
 **Marc-Antoine** : Compris. Fermeté, reformulation, équité. Je vais le noter sur mon poignet, comme un écolier.
 
@@ -182,7 +182,7 @@
 
 **Marc-Antoine** : Madame Mercier, par souci d'équité, il vous reste trente secondes pour détailler cette hausse éventuelle.
 
-**Mercier** : Je parle d'environ deux pour cent, selon le simple calcul de mon service financier.
+**Mercier** : Je parle d'environ deux pour cent, selon un simple calcul de mon service financier.
 
 **Delaunay** : Deux pour cent inventés ! Montrez-nous le tableau, madame.
 
@@ -202,7 +202,7 @@
 
 **Tom** : Petite alerte : Delaunay a bougé son micro, je le remets à bonne distance.
 
-**Élise** : Josiane, les auditeurs réagissent beaucoup sur la hausse des impôts. Voici la meilleure question.
+**Élise** : Josiane, les auditeurs réagissent beaucoup à la hausse des impôts. Voici la meilleure question.
 
 **Josiane** : Lis-la-moi. Je décide si elle passe au dernier bloc.
 
@@ -250,7 +250,7 @@
 
 ### 장면 9. Le débriefing — 편집회의실, 21시 30분
 
-**Gaspard** : Beau travail, tout le monde. Marc-Antoine, vous avez tenu le temps sans humilier personne.
+**Gaspard** : Beau travail, tout le monde. Marc-Antoine, tu as tenu le temps sans humilier personne.
 
 **Marc-Antoine** : J'ai suivi les conseils de Clémence. Reformuler d'abord, couper ensuite : c'est presque magique.
 
@@ -258,7 +258,7 @@
 
 **Nadia** : Un bémol : j'ai dû vous souffler le chiffre des trois pour cent. On aurait pu le vérifier avant.
 
-**Gaspard** : Certes, mais la vérification en direct est aussi un service rendu. Vous avez corrigé sans bruit.
+**Gaspard** : Certes, mais la vérification en direct est aussi un service rendu. Tu as corrigé sans bruit.
 
 **Yanis** : Sur les réseaux, ça réagit fort. Beaucoup de gens disent qu'ils ont enfin compris la différence entre les deux programmes.
 
@@ -272,7 +272,7 @@
 
 **Gaspard** : Parfait. Maintenant rentrez, mangez, dormez. Quelqu'un fête quelque chose, je crois ?
 
-**Tom** : Moi ! Mon appartement, enfin des cartons vides et des étagères. Vous êtes tous invités, même vous, Gaspard.
+**Tom** : Moi ! Mon appartement, enfin des cartons vides et des étagères. Vous êtes tous invités, même toi, Gaspard.
 
 **Gaspard** : J'apporterai quelque chose de sensé, une bouteille. Le reste, c'est votre affaire.
 
@@ -335,11 +335,11 @@
 
 ### 장면 1. Dans le métro — 지하철 5호선, 아침
 
-**Yanis** : 엘리즈, 봤어요? 두 캠프가 벌써 마지막 자료를 보냈어요.
+**Yanis** : 엘리즈, 봤어? 두 캠프가 벌써 마지막 자료를 보냈어.
 
 **Élise** : 네, 보비니 역부터 읽고 있어요. 둘 다 마지막에 말하고 싶어 해요.
 
-**Yanis** : 당연하죠. 마지막에 말하는 사람이 사람들 머릿속에 마지막 인상을 남기니까요.
+**Yanis** : 당연하지. 마지막에 말하는 사람이 사람들 머릿속에 마지막 인상을 남기니까.
 
 **Un passager** : 실례합니다, 아가씨, 임신하셨죠? 제 자리에 앉으세요.
 
@@ -353,15 +353,15 @@
 
 **Élise** : 그럼 교대로 앉죠. 야니스, 메르시에와 들로네의 대립을 한 문장으로 요약해 줘요.
 
-**Yanis** : 그녀는 공사를 끝내고 싶어 하고, 그는 전부 다시 시작하고 싶어 하며, 서로 거짓말한다고 비난해요.
+**Yanis** : 그녀는 공사를 끝내고 싶어 하고, 그는 전부 다시 시작하고 싶어 하며, 서로 거짓말한다고 비난해.
 
 **Élise** : 한 문장에 담기지만 방송에서는 사십오 분은 갈 거예요.
 
-**Yanis** : 아무도 말리지 않으면 더 그렇죠. 마르크앙투안이 순발력이 좋아야겠어요.
+**Yanis** : 아무도 말리지 않으면 더 그렇지. 마르크앙투안이 순발력이 좋아야겠어.
 
 **Élise** : 순발력은 있어요. 걱정은 예의예요, 무례해 보이지 않으면서 말을 끊는 거요.
 
-**Yanis** : 우리 역이에요. 자, 힘내요, 라디오까지 경주할까요?
+**Yanis** : 우리 역이야. 자, 힘내, 라디오까지 경주할까?
 
 ### 장면 2. La conférence de rédaction — 회의실, 오전 9시 30분
 
@@ -523,7 +523,7 @@
 
 **Élise** : 조지안, 청취자들이 세금 인상에 반응이 많아요. 이게 가장 좋은 질문이에요.
 
-**Josiane** : 읽어 줘요. 마지막 블록에 넣을지 제가 정할게요.
+**Josiane** : 읽어 줘. 마지막 블록에 넣을지는 내가 정할게.
 
 **Élise** : 생토뱅의 은퇴자가 묻습니다. "평균 가구는 연간 구체적으로 얼마를 내게 되나요?"
 

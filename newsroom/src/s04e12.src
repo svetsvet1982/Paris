@@ -11,13 +11,13 @@
 Gaspard: Asseyez-vous, tout le monde. Élise est revenue de Nantes, nous sommes enfin au complet. || 모두 앉으세요. 엘리즈가 낭트에서 돌아와서 드디어 다 모였네요.
 Élise: Bonjour à tous. Me voilà, mon vol de ce matin a atterri à huit heures et j'ai couru jusqu'ici. || 모두 안녕하세요. 저 왔어요, 오늘 아침 비행기가 8시에 착륙해서 여기까지 뛰어왔어요.
 Gaspard: Pas de souci. Aujourd'hui, nous écrivons la charte de la rédaction. Anne-Sophie animera la discussion. || 괜찮아요. 오늘은 편집국 헌장을 씁니다. 토론은 안소피가 진행해요.
-Anne-Sophie: Merci. Mon rôle sera simple : proposer, écouter les objections, résumer, puis vérifier que chacun peut vivre avec le texte. || 감사해요. 제 역할은 간단해요. 제안하고, 반대를 듣고, 요약하고, 각자가 그 문장으로 지낼 수 있는지 확인하는 거예요.
-Clémence: « Peut vivre avec », pas « est enthousiaste ». C'est une bonne définition du consensus. || "함께 지낼 수 있다"지 "열광한다"가 아니군요. 합의의 좋은 정의네요.
+Anne-Sophie: Merci. Mon rôle sera simple : proposer, écouter les objections, résumer, puis vérifier que chacun peut vivre avec le texte. || 감사해요. 제 역할은 간단해요. 제안하고, 반대를 듣고, 요약하고, 각자가 그 문구를 받아들일 수 있는지 확인하는 거예요.
+Clémence: « Peut vivre avec », pas « est enthousiaste ». C'est une bonne définition du consensus. || "받아들일 수 있다"지 "열광한다"가 아니군요. 합의의 좋은 정의네요.
 Anne-Sophie: Exactement. On ne cherche pas l'unanimité parfaite, on cherche l'absence d'opposition forte. || 그렇습니다. 완벽한 만장일치가 아니라 강한 반대가 없는 상태를 찾는 거죠.
 Marc-Antoine: Et si je ne suis pas d'accord avec une formule, j'ai le droit de crier ? || 문구에 동의하지 않으면 소리쳐도 되나요?
 Anne-Sophie: Vous avez le droit de dire « je ne peux pas vivre avec ça, voici pourquoi, voici ma proposition ». || "나는 이걸 받아들일 수 없다, 이유는 이것, 내 제안은 이것"이라고 말할 권리가 있어요.
 Nadia: Ça évite les cris et ça oblige à proposer autre chose que son refus. J'adopte cette règle. || 소리 지를 일은 줄고, 거부 말고 다른 대안을 내게 만드네요. 이 규칙을 채택하겠어요.
-Yanis: On écrit à la main sur le tableau, ou je tape directement sur l'écran ? || 칠판에 손으로 쓸까요, 제가 바로 화면에 칠까요?
+Yanis: On écrit à la main sur le tableau, ou je tape directement sur l'écran ? || 칠판에 손으로 쓸까요, 제가 바로 화면에 입력할까요?
 Anne-Sophie: Sur l'écran, avec le texte visible pour tous. Je propose sept articles maximum, pour qu'on s'en souvienne. || 화면에요, 모두가 볼 수 있게. 기억할 수 있도록 조항은 최대 일곱 개로 제안합니다.
 Gaspard: Sept, c'est raisonnable. Plus, on ne les lit plus ; moins, on oublie ce qui compte. || 일곱 개면 합리적이죠. 더 많으면 아무도 안 읽고, 더 적으면 중요한 걸 빠뜨려요.
 Tom: Et on commence par quoi ? Par le plus facile ou par le plus douloureux ? || 어디서부터 시작해요? 쉬운 것부터요, 아픈 것부터요?
@@ -33,7 +33,7 @@ Tom: Non, pas de fièvre. Juste la gorge qui gratte et un peu de fatigue. || 아
 Le pharmacien: Je vous propose un sirop sans sucre, deux cuillères le soir. Et des pastilles pour la journée. || 설탕 없는 시럽을 추천해요, 저녁에 두 숟갈. 낮에는 목캔디를 드시고요.
 Tom: Y a-t-il des contre-indications ? Je prends parfois des anti-allergiques au printemps. || 금기 사항이 있나요? 봄에 가끔 항알레르기약을 먹거든요.
 Le pharmacien: Pas avec celui-ci. Mais si la toux dure plus d'une semaine, consultez un médecin. || 이 약은 괜찮아요. 하지만 기침이 일주일 넘게 가면 진료를 받으세요.
-Tom: Entendu. Ça fait combien pour le sirop et les pastilles ? || 알겠어요. 시럽이랑 알약 합쳐서 얼마예요?
+Tom: Entendu. Ça fait combien pour le sirop et les pastilles ? || 알겠어요. 시럽이랑 목캔디 합쳐서 얼마예요?
 Le pharmacien: Onze euros quatre-vingts. Vous avez une carte vitale à passer pour le remboursement ? || 11유로 80센트예요. 환급을 위해 건강보험 카드를 대시겠어요?
 Tom: Oui, voilà. Ma mutuelle rembourse une partie, je crois. || 네, 여기요. 보충보험이 일부 돌려줄 거예요.
 Le pharmacien: Voici votre ticket et la notice. Reposez-vous bien, et buvez beaucoup d'eau tiède. || 영수증과 설명서 여기 있어요. 푹 쉬시고 미지근한 물을 많이 드세요.
@@ -70,7 +70,7 @@ Yanis: Hmm. C'est correct, mais j'ajouterais : « Nous ne relayons pas une affir
 Clémence: Je peux vivre avec ça, à condition d'ajouter « sans la décrire de manière à la renforcer ». || 그건 받아들일 수 있어요, "그것을 강화하는 방식으로 묘사하지 않으면서"를 붙인다는 조건이면요.
 Anne-Sophie: Je résume : mêmes règles pour tous, on contredit avec rigueur, on ne relaie pas ce que l'on sait faux. D'accord ? || 요약하죠. 모두에게 같은 규칙, 엄밀하게 반박, 거짓임을 아는 건 전하지 않는다. 동의하시죠?
 Yanis: D'accord. Je pensais être plus radical, mais je vois que la rigueur est une arme plus solide. || 동의해요. 더 급진적이어야 한다고 생각했는데, 엄밀함이 더 단단한 무기라는 걸 알겠어요.
-Gaspard: Article trois adopté. Yanis, vous venez de gagner un point de maturité. || 제3조 채택. 야니스, 성숙함 점수를 하나 얻었군요.
+Gaspard: Article trois adopté. Yanis, tu viens de gagner un point de maturité. || 제3조 채택. 야니스, 성숙함 점수를 하나 얻었네.
 Yanis: Je le garde pour la fin de l'année. Pour ma prochaine augmentation. || 연말까지 보관할게요. 다음 월급 인상 때 쓰려고요.
 
 ## 5. Article quatre : le grand large — 대회의실, 12시 15분
@@ -82,7 +82,7 @@ Marc-Antoine: Mais si l'un des camps dit une chose fausse, on ne va pas la prés
 Mathilde: Évidemment. Égalité de traitement, pas d'équivalence des faits. Les chiffres, nous les vérifions des deux côtés. || 당연하죠. 동등한 처우지 사실의 동일시가 아니에요. 수치는 양쪽 모두 검증합니다.
 Élise: Par exemple, sur le partage du fardeau, certains veulent payer plus, d'autres moins. Chacun a des arguments. || 예를 들어 방위비 분담에서는 더 내자는 쪽과 덜 내자는 쪽이 있고, 각각 논거가 있어요.
 Mathilde: Oui, ceux qui disent qu'il faut investir davantage pour dissuader, et ceux qui craignent une course aux armements. || 맞아요. 억제를 위해 더 투자해야 한다는 쪽, 군비 경쟁을 우려하는 쪽이 있죠.
-Nadia: Et l'affaire de l'enregistrement du ministre touche à ce débat de plein fouet. || 그리고 장관 녹음 건이 이 논쟁을 정면으로 건드렸어요.
+Nadia: Et l'affaire de l'enregistrement du ministre touche ce débat de plein fouet. || 그리고 장관 녹음 건이 이 논쟁을 정면으로 건드렸어요.
 Mathilde: Précisément : un faux sur une question aussi sensible empoisonne le débat réel. Il faut séparer les deux. || 바로 그거예요. 이렇게 민감한 문제에 대한 가짜는 진짜 논쟁을 오염시켜요. 둘을 분리해야 합니다.
 Gaspard: Rédigeons : « Sur les sujets de défense, nous présentons les positions contraires avec la même précision et la même rigueur. » || 이렇게 씁시다. "국방 문제에서는 상반된 입장을 같은 정확성과 엄밀함으로 제시한다."
 Mathilde: J'ajouterais : « Nous citons nos sources et nos chiffres, et nous distinguons ce qui est annoncé de ce qui est confirmé. » || 이렇게 덧붙이겠어요. "출처와 수치를 밝히고, 발표된 것과 확인된 것을 구분한다."
@@ -106,11 +106,11 @@ Le traiteur: C'est noté. On vous livre à treize heures vingt, plus ou moins ci
 Élise: Merci beaucoup, vous me sauvez. Je ferai attention à bien accueillir le livreur. || 정말 고맙습니다, 큰 도움이 돼요. 배달원분을 잘 맞이하겠습니다.
 
 ## 7. Article cinq : l'humour — 대회의실, 13시 30분
-Anne-Sophie: Article cinq : le ton à l'antenne. Marc-Antoine a une proposition, je crois. || 제5조, 방송의 어조입니다. 마르크앙투안이 제안이 있다고 알아요.
+Anne-Sophie: Article cinq : le ton à l'antenne. Marc-Antoine a une proposition, je crois. || 제5조, 방송의 어조입니다. 마르크앙투안이 제안이 있다고 들었어요.
 Marc-Antoine: Oui. Je veux qu'on protège l'humour. Sans humour, la radio devient un registre d'état civil. || 네. 유머를 보호하고 싶어요. 유머가 없으면 라디오는 호적 대장이 됩니다.
 Nadia: Je n'ai rien contre l'humour, mais pas sur le dos des personnes. Souviens-toi des dix-sept plaintes. || 유머에 반대하진 않지만 사람을 대상으로 삼으면 안 돼. 열일곱 건의 항의를 기억해.
 Marc-Antoine: Une blague pour dix-sept plaintes, c'est un ratio très honorable, vu le nombre d'auditeurs. || 농담 하나에 열일곱 건이면 청취자 수를 보면 아주 훌륭한 비율이에요.
-Gaspard: Marc-Antoine, je vous aime bien, mais ce n'est pas une question de pourcentage. || 마르크앙투안, 좋아하긴 합니다만 이건 비율 문제가 아니에요.
+Gaspard: Marc-Antoine, je t'aime bien, mais ce n'est pas une question de pourcentage. || 마르크앙투안, 좋아하긴 합니다만 이건 비율 문제가 아니에요.
 Anne-Sophie: Je reformule le désaccord : Marc-Antoine veut préserver la légèreté ; Nadia veut protéger les personnes. || 이견을 다시 말할게요. 마르크앙투안은 가벼움을 지키고 싶고, 나디아는 사람들을 보호하고 싶은 거죠.
 Marc-Antoine: C'est exact. Et je trouve que ces deux objectifs ne sont pas incompatibles. || 맞아요. 그리고 그 두 목표가 양립 불가능하다고 생각하지 않아요.
 Nadia: Je suis d'accord, si on précise que l'on rit des idées et des situations, pas des gens qui les subissent. || 동의해, 우리가 웃는 대상이 생각과 상황이지 그걸 겪는 사람들이 아니라고 명시한다면.
@@ -132,7 +132,7 @@ Josiane: C'est tenable. Je peux organiser un créneau hebdomadaire à l'antenne 
 Tom: Et je me charge du petit jingle, « Le courrier des auditeurs ». Pas de chanson, juste trois notes. || 그리고 "청취자 편지" 시그널은 제가 맡을게요. 노래 없이 세 음만요.
 Élise: Je voudrais un huitième article, très court, à la fin : « Nous pouvons nous tromper. » || 여덟 번째 조항을 아주 짧게 마지막에 넣고 싶어요. "우리는 틀릴 수 있다."
 Gaspard: Nous avons dit sept. Mais je l'accepte comme préambule, non numéroté. || 일곱 개라고 했지만, 번호 없는 서문으로 받아들입니다.
-Anne-Sophie: Tout le monde peut vivre avec ce texte ? Levez la main si ce n'est pas le cas. || 모두 이 문서로 지낼 수 있습니까? 아니라면 손을 드세요.
+Anne-Sophie: Tout le monde peut vivre avec ce texte ? Levez la main si ce n'est pas le cas. || 모두 이 문서를 받아들일 수 있습니까? 아니라면 손을 드세요.
 Nadia: Aucune main levée. Je crois qu'il y a même un sourire ou deux. || 손 든 사람이 없네요. 심지어 웃는 사람도 한둘 있고요.
 Gaspard: Alors la charte est adoptée à l'unanimité. Imprimez-la, affichez-la dans le couloir. || 그럼 헌장은 만장일치로 채택되었습니다. 인쇄해서 복도에 붙이세요.
 
@@ -144,12 +144,12 @@ Bernard: Je la signe volontiers. Cela dit, une charte coûte cher à faire respe
 Nadia: Mais elle coûte moins cher qu'une affaire de diffamation ou un scandale de fausse information. || 하지만 명예훼손 사건이나 허위 정보 스캔들보다는 덜 비싸죠.
 Bernard: C'est un argument de comptable que j'apprécie. Où dois-je signer ? || 제가 좋아하는 회계사식 논리군요. 어디에 서명하면 됩니까?
 Anne-Sophie: Ici, en bas, après la signature de Gaspard. Chacun ensuite pourra signer, s'il le souhaite. || 여기 아래, 가스파르 서명 뒤에요. 그다음엔 원하는 사람은 누구나 서명할 수 있어요.
-Élise: Je signe en dernier, alors, si je peux. C'est la plus récente d'entre vous. || 그럼 저는 마지막에 서명할게요, 괜찮다면요. 제가 가장 신참이니까요.
-Clémence: Sers-toi du stylo de Gaspard, il porte chance. Il a signé tous les articles que j'ai jamais aimés. || 가스파르의 펜을 써, 행운을 가져다줘. 내가 좋아했던 모든 기사에 그걸로 서명했거든.
+Élise: Je signe en dernier, alors, si je peux. Je suis la dernière arrivée. || 그럼 저는 마지막에 서명할게요, 괜찮다면요. 제가 가장 신참이니까요.
+Clémence: Sers-toi du stylo de Gaspard, il porte chance. Il a signé tous les articles que j'ai aimés. || 가스파르의 펜을 써, 행운을 가져다줘. 내가 좋아했던 모든 기사에 그걸로 서명했거든.
 Gaspard: Ce stylo a surtout signé des notes de frais. Mais soit, prends-le. || 이 펜은 주로 경비 청구서에 서명했지. 하지만 좋아, 가져가.
 Élise: Voilà. Élise Varenne, avec toutes mes hésitations, et une bonne dose de conviction. || 됐어요. 엘리즈 바렌, 모든 망설임과 함께, 확신도 듬뿍 담아서요.
 Yanis: On devrait prendre une photo. Pas pour les réseaux, juste pour nous. || 사진 찍어야 해요. SNS용이 아니라 우리끼리요.
-Tom: Je prends. Regardez l'objectif, souriez, et pensez à une chose qui vous rend fiers. || 제가 찍을게요. 렌즈 보시고 웃으시고 자랑스러운 일을 하나 떠올려요.
+Tom: Je prends. Regardez l'objectif, souriez, et pensez à une chose qui vous rend fiers. || 제가 찍을게요. 렌즈를 보고 웃고, 자랑스러운 일을 하나 떠올리세요.
 Bernard: Je vous invite à dîner ce soir, tous. Il y a quelque chose dont je voudrais vous parler. || 오늘 저녁에 모두 식사에 초대합니다. 드릴 말씀이 하나 있어요.
 
 ## 10. Le dîner — 레스토랑 "Chez Marcel", 저녁 8시
@@ -157,7 +157,7 @@ Le serveur: Bonsoir à tous. Une table pour onze, c'est bien cela ? Suivez-moi, 
 Bernard: Merci. Installez-vous où vous voulez. Gaspard, venez à côté de moi. || 감사합니다. 편한 데 앉으세요. 가스파르, 내 옆으로 와요.
 Le serveur: Pour commencer, un apéritif ? Nous avons un crémant de la maison, très apprécié. || 먼저 식전주 드릴까요? 저희 집 크레망이 인기가 많습니다.
 Bernard: Du crémant pour tout le monde, et des jus de fruits pour ceux qui n'en veulent pas. || 모두에게 크레망, 원치 않는 분에게는 과일 주스로 주세요.
-Tom: Pour moi, juste de l'eau chaude au miel. Le pharmacien m'a mis au régime. || 저는 꿀 탄 뜨거운 물만요. 약사가 저를 식이요법에 넣었어요.
+Tom: Pour moi, juste de l'eau chaude au miel. Le pharmacien m'a conseillé des boissons tièdes. || 저는 꿀 탄 뜨거운 물만요. 약사가 따뜻한 음료를 권했거든요.
 Le serveur: Bien sûr. Ensuite, voici la carte. Pour les plats, je vous conseille le bœuf bourguignon et le poisson du jour. || 알겠습니다. 이어서 메뉴입니다. 요리는 부르고뉴식 소고기 찜과 오늘의 생선을 추천드려요.
 Gaspard: Quatre bourguignons, trois poissons, et pour les végétariens, la tarte aux légumes. Un résumé suffira. || 소고기 찜 넷, 생선 셋, 채식하는 분들은 야채 타르트로요. 요약하면 이렇습니다.
 Bernard: Et une bouteille de rouge pour la table, un bourgogne, si vous en avez un correct. || 그리고 테이블에 레드 와인 한 병, 부르고뉴로요, 괜찮은 게 있다면.

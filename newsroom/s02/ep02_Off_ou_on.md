@@ -264,7 +264,7 @@
 
 **Marc-Antoine** : Touché ! Tu as de l'humour, c'est nouveau. Mais je m'inquiète pour toi, tu as l'air épuisée.
 
-**Élise** : Merci de vous en soucier. Je préfère simplement ne pas mélanger les sujets avec ceux de l'antenne.
+**Élise** : Merci de vous en soucier. Je préfère simplement ne pas mélanger mes pistes avec les sujets de l'antenne.
 
 **Marc-Antoine** : Compris, compris. Mais si tu as besoin d'une voix pour un sujet, n'hésite pas, je suis disponible.
 
@@ -272,7 +272,7 @@
 
 **Marc-Antoine** : Je n'ai rien vu, rien entendu. Je suis aveugle et sourd, un vrai mur.
 
-**Élise** : Un mur qui parle à cinq cent mille personnes tous les matins. Rassurez-moi, c'est possible ?
+**Élise** : Un mur qui parle à cinq cent mille personnes tous les matins. Vous croyez vraiment pouvoir vous taire ?
 
 **Marc-Antoine** : Tu marques un point. Disons que je suis un mur très bien informé, mais très silencieux.
 
@@ -350,7 +350,7 @@
 
 ### 장면 1. Le vocabulaire des sources — bureau de Nadia, matin
 
-**Élise** : 나디아, 목요일 전에 정확한 용어를 설명해 줘. "오프", "온", "익명 조건"... 자꾸 섞여.
+**Élise** : 나디아, 목요일 전에 정확한 용어를 설명해 주세요. "오프", "온", "익명 조건"... 자꾸 섞여요.
 
 **Nadia** : 정리부터 하는 게 좋지. "온 더 레코드"는 그 사람이 실명으로 인용되는 걸 받아들이는 내용이야.
 
@@ -542,7 +542,7 @@
 
 **Castan** : 일주일, 확실해요? 언론은 한 시간 만에 날짜를 앞당기기도 하잖아요.
 
-**Élise** : "확실"하다고는 안 할게요. 경쟁사가 먼저 내보내지 않는 한이고, 그런 경우엔 즉시 전화드린다고 할게요.
+**Élise** : "확실"이라고는 안 하고 이렇게 말할게요. 경쟁사가 먼저 내보내지 않는 한이라고요. 그럴 땐 즉시 전화드릴게요.
 
 **Castan** : 솔직히 "~하지 않는 한"이라는 말은 처음 들어요. "약속해요"보다 더 믿음이 가네요.
 
@@ -550,7 +550,7 @@
 
 **Castan** : 좋아요. 그래도 회사가 저를 찾아내면요? 누가 저를 지켜 주죠?
 
-**Élise** : 우리 변호사 카잘 선생님이요. 방송국에서 급여를 받지만 취재원 보호를 아주 잘 알아요.
+**Élise** : 우리 변호사 카잘 변호사님이요. 방송국에서 급여를 받지만 취재원 보호를 아주 잘 알아요.
 
 **Castan** : 방송국 변호사는 방송국을 변호하지 저를 변호하지는 않죠.
 
@@ -598,7 +598,7 @@
 
 **Marc-Antoine** : 한 방 맞았네! 유머가 늘었군, 새롭네. 그래도 걱정돼, 많이 지쳐 보여.
 
-**Élise** : 걱정해 주셔서 감사해요. 그냥 방송 주제와 섞지 않는 걸 선호해요.
+**Élise** : 걱정해 주셔서 감사해요. 그냥 제 취재 단서를 방송 주제와 섞지 않으려는 거예요.
 
 **Marc-Antoine** : 알았어, 알았어. 하지만 어떤 아이템에 목소리가 필요하면 주저 말고 말해, 난 시간 돼.
 
@@ -606,9 +606,9 @@
 
 **Marc-Antoine** : 아무것도 못 봤고 못 들었어. 눈도 귀도 먼 진짜 벽이지.
 
-**Élise** : 매일 아침 오십만 명에게 말하는 벽이네요. 말이 되는지 알려 주세요.
+**Élise** : 매일 아침 오십만 명에게 말하는 벽이네요. 정말 입을 다물 수 있으세요?
 
-**Marc-Antoine** : 일리 있어. 아주 정보에 밝지만 아주 조용한 벽이라고 하지.
+**Marc-Antoine** : 일리 있어. 아주 정보에 밝지만 아주 조용한 벽이라고 해 두자.
 
 **Élise** : 그렇게 말씀하시면 안심이에요. 침묵해 주셔서 고맙습니다, 소중해요.
 
@@ -626,7 +626,7 @@
 
 **Tom** : 끼어들어서 미안. 네 취재원이 언젠가 방송에서 말하고 싶어 하면, 부자연스럽지 않게 목소리를 변조해 줄 수 있어. 
 
-**Élise** : 고마워, 톰. 말은 해 보겠지만 그가 먼저 원할 때만이야.
+**Élise** : 고마워요, 톰. 말은 해 볼게요, 그가 먼저 원할 때만요.
 
 **Tom** : 되돌릴 수 있고 원본은 내 디스크에 안 남긴다고 말해 줘.
 

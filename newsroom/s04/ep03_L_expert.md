@@ -54,7 +54,7 @@
 
 **Aubertin** : Pas de souci, c'est très courant. Je vais essayer d'être clair.
 
-**Élise** : Si un mot technique vous échappe, je vous arrêterai poliment. Ça vous va ?
+**Élise** : Si un mot technique m'échappe, je vous arrêterai poliment. Ça vous va ?
 
 **Aubertin** : Avec plaisir. Les gens n'osent jamais, et ils repartent sans avoir compris.
 
@@ -100,7 +100,7 @@
 
 **Élise** : Comme un motif qui revient ? Un peu comme un papier peint ?
 
-**Aubertin** : Oui, un papier peint, parfait. Une vraie voix humaine ne tapisse jamais aussi régulièrement.
+**Aubertin** : Oui, un papier peint, parfait. Une vraie voix humaine ne se répète jamais aussi régulièrement.
 
 **Élise** : Mais là encore, vous n'affirmez pas que c'est faux ?
 
@@ -378,7 +378,7 @@
 
 **Aubertin** : 걱정 마세요, 흔한 일입니다. 명확하게 말하도록 노력할게요.
 
-**Élise** : 전문 용어가 튀어나오면 정중하게 끊을게요. 괜찮으시죠?
+**Élise** : 제가 모르는 전문 용어가 나오면 정중하게 끊을게요. 괜찮으시죠?
 
 **Aubertin** : 기꺼이요. 사람들은 절대 끊지 못하고 이해 못 한 채로 돌아가거든요.
 
@@ -424,7 +424,7 @@
 
 **Élise** : 반복되는 무늬 같은 건가요? 벽지처럼요?
 
-**Aubertin** : 네, 벽지, 딱 맞아요. 진짜 사람 목소리는 그렇게 규칙적으로 도배되지 않죠.
+**Aubertin** : 네, 벽지, 딱 맞아요. 진짜 사람 목소리는 그렇게 규칙적으로 반복되지 않죠.
 
 **Élise** : 하지만 이 경우에도 가짜라고 단언하시진 않는군요?
 
@@ -496,11 +496,11 @@
 
 **Élise** : 하나, 고음의 깔끔한 절단. 둘, 벽지처럼 반복되는 무늬. 셋, 지나치게 완벽한 호흡.
 
-**Nadia** : 각각에 무고한 설명도 가능하고?
+**Nadia** : 각각에 악의 없는 설명도 가능하고?
 
 **Élise** : 네. 메신저 압축, 녹음 프로그램의 버릇, 아니면 아주 절제된 목소리요.
 
-**Gaspard** : 그러니까 정황 다발은 있지만 '가짜'라고 말할 근거는 없군요.
+**Gaspard** : 그러니까 정황 다발은 있지만 '가짜'라고 말할 근거는 없다는 거네.
 
 **Élise** : 맞습니다. 전문가는 장관의 기준 녹음과 비교해 보자고 제안해요.
 
@@ -610,13 +610,13 @@
 
 **Élise** : '전문가가 음성이 조작됐다고 말한다'로 제목을 달지 않는다는 조건에서요.
 
-**Gaspard** : 당연하죠. 제목은 지름길이고, 지름길은 거짓말이 될 수 있습니다.
+**Gaspard** : 당연하지. 제목은 지름길이고, 지름길은 거짓말이 될 수 있어.
 
 **Clémence** : 나는 두 번째 연구소 이야기를 덧붙이겠어. 우리가 한 사람 의견에 머물지 않는다는 걸 청취자에게 보여 주니까.
 
 **Élise** : 이렇게 쓸 수 있어요. '이 관찰 내용을 다른 두 연구소에 의뢰합니다.'
 
-**Gaspard** : 좋습니다. 전문가 신원은요? 익명으로 남길 원합니까?
+**Gaspard** : 좋아. 전문가 신원은? 익명으로 남고 싶대?
 
 **Élise** : 이름 공개는 받아들이지만, 그의 문장을 통째로 인용하는 조건이에요.
 

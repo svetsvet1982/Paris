@@ -106,7 +106,7 @@
 
 **La présidente** : Mademoiselle Varenne, veuillez vous avancer à la barre et décliner votre identité.
 
-**Élise** : Élise Varenne, vingt-neuf ans, journaliste à Radio Lanterne.
+**Élise** : Élise Varenne, trente ans, journaliste à Radio Lanterne.
 
 **La présidente** : Avez-vous un lien de subordination ou de parenté avec l'une des parties ?
 
@@ -186,7 +186,7 @@
 
 **La présidente** : Faites, mademoiselle, mais soyez brève.
 
-**Élise** : C'est une copie, je le reconnais, et nous l'avons signalé par une note de réserve. Mais son contenu est corroboré par les relevés publics et, tout à l'heure, par le témoin.
+**Élise** : C'est une copie, je le reconnais, et nous l'avons signalé par une note de réserve. Mais son contenu est corroboré par les relevés publics et, tout à l'heure, par monsieur Castan.
 
 **Aubrac** : Le témoin refuse donc de garantir ?
 
@@ -198,7 +198,7 @@
 
 **Aubrac** : Donc vous le désavouez ?
 
-**Élise** : Je ne le désavoue pas et je ne le reprends pas à mon compte. Je dis seulement qu'il n'est pas celui dont vous poursuivez les propos.
+**Élise** : Je ne le désavoue pas et je ne le reprends pas à mon compte. Je dis seulement qu'il ne fait pas partie des propos que vous poursuivez.
 
 **Aubrac** : Parlons de ceux que je poursuis. « Une alerte étouffée » : qui a étouffé quoi, mademoiselle ?
 
@@ -264,7 +264,7 @@
 
 **Yanis** : Mon visage était de poisson, mes yeux étaient d'espion. Je vais chercher des cafés au distributeur, qui en veut ?
 
-**Nadia** : Un thé pour moi, s'il en reste. Et pour Élise, un café serré, vu l'après-midi qui l'attend.
+**Nadia** : Un thé pour moi, s'il en reste. Et pour Élise, un café serré, vu l'après-midi qui nous attend.
 
 **Cazals** : Un mot, Élise : maître Aubrac a voulu vous piéger sur l'« aveu », et il n'a obtenu qu'une phrase raisonnable. Gardez cette sérénité.
 
@@ -333,11 +333,11 @@
 
 **Yanis** : 엘리즈, 서류 가방을 누가 훔쳐 가기라도 할 것처럼 꽉 쥐고 있네.
 
-**Élise** : 샤틀레부터 노트를 다시 읽고 있는데, 읽을수록 기억이 안 나.
+**Élise** : 샤틀레부터 노트를 다시 읽고 있는데, 읽을수록 기억이 안 나요.
 
 **Yanis** : 당연해, 뇌가 포화 상태인 거야. 차라리 소리 내어 말해 보는 게 좋아.
 
-**Élise** : 여기서? 사람들 앞에서? 미친 사람 취급받겠다.
+**Élise** : 여기서요? 사람들 앞에서요? 미친 사람 취급받겠어요.
 
 **Une voyageuse** : 실례합니다, 다음 역에서 내리세요?
 
@@ -351,15 +351,15 @@
 
 **Yanis** : 봐, 모르는 사람들까지 지침을 주잖아. 그나저나 나는 어디에 앉지?
 
-**Élise** : 방청석 뒤쪽에, 나디아랑 같이. 나한테 무슨 말을 하든 얼굴 찡그리지 마.
+**Élise** : 방청석 뒤쪽에 나디아랑 같이요. 저한테 무슨 말이 나와도 얼굴 찡그리지 마세요.
 
 **Yanis** : 약속할게. 아무것도 드러내지 않는 생선 표정으로 있을게.
 
-**Élise** : 좋아. 어, 우리 역이다, 기자증은 챙겼어?
+**Élise** : 좋아요. 어, 우리 역이에요, 기자증은 챙겼어요?
 
 **Yanis** : 주머니에 있어. 자, 가자, 발몽행 기차가 20분 뒤에 떠나.
 
-**Élise** : 그럼 가자. 숨 쉬어, 엘리즈, 숨 쉬어.
+**Élise** : 그럼 가요. 숨 쉬어, 엘리즈, 숨 쉬어.
 
 ### 장면 2. La boulangerie de la gare — 발몽 역 앞 빵집, 아침
 
@@ -421,7 +421,7 @@
 
 **La présidente** : 바렌 양, 증인석으로 나오셔서 신원을 밝혀 주십시오.
 
-**Élise** : 엘리즈 바렌, 스물아홉 살, 라디오 랑테른 기자입니다.
+**Élise** : 엘리즈 바렌, 서른 살, 라디오 랑테른 기자입니다.
 
 **La présidente** : 당사자 중 한쪽과 종속 관계나 친족 관계가 있습니까?
 
@@ -461,7 +461,7 @@
 
 **Élise** : 전혀 없습니다. 이 공판 전에는 만난 적이 없습니다.
 
-**Cazals** : 감사합니다, 바렌 양. 재판장님, 더 질문은 없습니다.
+**Cazals** : 감사합니다, 바렌 양. 재판장님, 더 이상 질문은 없습니다.
 
 **La présidente** : 오브락 변호사님, 반대신문 하십시오. 정확히 해 주십시오.
 
@@ -501,7 +501,7 @@
 
 **La présidente** : 하세요, 바렌 양. 다만 간결하게요.
 
-**Élise** : 사본이라는 건 인정하고 유보 메모로 표시해 두었습니다. 하지만 그 내용은 공개 측정값과, 잠시 후 증인으로 나올 분의 진술로 뒷받침됩니다.
+**Élise** : 사본이라는 건 인정하고 유보 메모로 표시해 두었습니다. 하지만 그 내용은 공개 측정값과, 잠시 후 나올 카스탕 씨의 증언으로 뒷받침됩니다.
 
 **Aubrac** : 증인이 보증을 거부하는 겁니까?
 
@@ -513,7 +513,7 @@
 
 **Aubrac** : 그럼 그 말을 부인하는 겁니까?
 
-**Élise** : 부인하지도 제 것으로 받아들이지도 않습니다. 다만 당신이 문제 삼은 발언이 아니라는 것만 말씀드립니다.
+**Élise** : 부인하지도 제 것으로 받아들이지도 않습니다. 다만 당신이 문제 삼은 발언에 속하지 않는다는 것만 말씀드립니다.
 
 **Aubrac** : 제가 문제 삼은 것들을 이야기하죠. "묵살된 경보": 누가 무엇을 묵살했습니까?
 
@@ -523,7 +523,7 @@
 
 **Élise** : 가장 강한 표현임은 인정합니다. 돌이켜 보면 완화했을 테지만, 답이 오지 않았다는 사실은 그대로 두었을 겁니다.
 
-**Aubrac** : 감사합니다, 흥미로운 시인이군요. 더 질문은 없습니다.
+**Aubrac** : 감사합니다, 흥미로운 시인이군요. 더 이상 질문은 없습니다.
 
 **Cazals** : 재판장님, 이는 시인이 아니라 변호인 측이 주장하는 비판적 사고임을 짚어 둡니다.
 
@@ -565,21 +565,21 @@
 
 **Nadia** : 탄탄했어. "예도 아니오도 아니다"라는 말이 정곡을 찔렀고, 7주 정정도 그랬어.
 
-**Élise** : 다리가 풀리는 줄 알았어. 그리고 "죄 있는 침묵"은 제대로 방어하지 못한 것 같아 걱정돼.
+**Élise** : 다리가 풀리는 줄 알았어요. 그리고 "죄 있는 침묵"은 제대로 방어하지 못한 것 같아 걱정돼요.
 
 **Gaspard** : 과한 부분은 인정하되 사실에서는 물러서지 않았어. 판사들은 완벽한 증인을 믿지 않아.
 
-**Élise** : 위로하려고 하시는 말씀이죠, 가스파르.
+**Élise** : 위로하려고 하는 말이죠, 가스파르.
 
 **Gaspard** : 내가 위로를? 나를 잘 모르는구나. 나는 확인할 뿐이야. 반성할 게 하나도 없는 기자는 거짓말쟁이거나 바보야.
 
 **Yanis** : 내가 있던 자리에서 보니까 네가 세 번의 거절을 말할 때 재판장이 고개를 끄덕였어.
 
-**Élise** : 생선 표정 짓겠다고 약속했잖아, 야니스. 재판장도 관찰하고 있었어?
+**Élise** : 생선 표정 짓겠다고 약속했잖아요, 야니스. 재판장도 관찰하고 있었어요?
 
 **Yanis** : 얼굴은 생선이었고 눈은 스파이였지. 자판기에서 커피 사 올게, 마실 사람?
 
-**Nadia** : 나는 차, 남아 있으면. 그리고 엘리즈에겐 진한 커피, 오후가 남았으니까.
+**Nadia** : 나는 차, 남아 있으면. 그리고 엘리즈에겐 진한 커피, 우리 앞에 남은 오후를 생각하면.
 
 **Cazals** : 한마디만, 엘리즈. 오브락 변호사는 "시인"으로 당신을 함정에 빠뜨리려 했는데 합리적인 문장 하나밖에 얻지 못했습니다. 그 침착함을 유지하세요.
 
@@ -589,7 +589,7 @@
 
 **Nadia** : 그걸 연습시켰지만 정확한 말을 찾은 건 그분이야. 잘했다고 말해 줘야겠어.
 
-**Élise** : 나가는 길에 만나러 갈게, 혼자 돌아가시면 안 돼.
+**Élise** : 나가는 길에 만나러 갈게요, 혼자 돌아가시면 안 되니까요.
 
 ### 장면 10. La rame du soir — 지하철 안, 저녁
 

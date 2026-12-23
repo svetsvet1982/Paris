@@ -52,7 +52,7 @@
 
 **Élise** : Bonne ou mauvaise question, selon vous ?
 
-**Cazals** : Une question n'est jamais un verdict. Elle montre que la cour prend la défense au sérieux.
+**Cazals** : Une question n'est jamais un verdict. Elle montre que le tribunal prend la défense au sérieux.
 
 **Castan** : Pardon d'arriver à la dernière minute. J'ai pris le premier train, je ne voulais pas manquer ça.
 
@@ -100,7 +100,7 @@
 
 **Cazals** : (à voix basse) C'est bon signe : quand la présidente adopte la grille, elle pose rarement la question à l'envers.
 
-**La présidente** : Sur la légitimité du but poursuivi, le tribunal relève que l'information du public sur la qualité de l'eau relève de l'intérêt général.
+**La présidente** : Sur la légitimité du but poursuivi, le tribunal constate que l'information du public sur la qualité de l'eau relève de l'intérêt général.
 
 **Castan** : (à voix basse) Intérêt général. Elle a dit intérêt général. Je n'ose pas respirer.
 
@@ -228,7 +228,7 @@
 
 **Cazals** : Chacun use de ses droits. Nous nous retrouverons, le cas échéant, avec le même respect.
 
-**Aubrac** : Mademoiselle Varenne, un mot à vous aussi : vous avez été un bon témoin, claire et courtoise.
+**Aubrac** : Mademoiselle Varenne, un mot à vous aussi : vous avez témoigné avec clarté et courtoisie.
 
 **Élise** : Merci, maître. Vous m'avez poussée dans mes retranchements, et c'était votre rôle. Sans rancune.
 
@@ -252,7 +252,7 @@
 
 **Nadia** : Je lève mon verre à Cazals, qui n'est pas là, et à la rigueur de trois sollicitations.
 
-**Yanis** : Et à Élise, qui a corrigé son chiffre devant la juge sans que le sol ne s'ouvre.
+**Yanis** : Et à Élise, qui a corrigé son chiffre devant la présidente sans que le sol ne s'ouvre.
 
 **Élise** : Arrêtez, vous allez me faire pleurer. À Rémi, d'abord, et à ceux qui parlent quand c'est risqué.
 
@@ -350,7 +350,7 @@
 
 **Nadia** : 정말 고마워요. 엘리즈, 너 떨고 있어, 잔에 파도가 쳐.
 
-**Élise** : 이 순간이 제일 싫어. 할 건 다 했는데 더 할 일이 없다는 게.
+**Élise** : 이 순간이 제일 싫어요. 할 건 다 했는데 더 할 일이 없다는 게요.
 
 **Yanis** : 숨 쉬어. 어떻게 되든 우리는 사실을 말했고, 그건 누구도 빼앗을 수 없어.
 
@@ -414,7 +414,7 @@
 
 **Cazals** : (낮은 목소리로) 좋은 신호입니다. 판사가 그 틀을 채택하면 질문을 거꾸로 던지는 일은 드뭅니다.
 
-**La présidente** : 추구한 목적의 정당성에 관하여, 재판부는 수질에 대한 대중 정보 제공이 공익에 속한다고 봅니다.
+**La présidente** : 추구한 목적의 정당성에 관하여, 재판부는 수질에 대한 대중 정보 제공이 공익에 속함을 확인합니다.
 
 **Castan** : (낮은 목소리로) 공익이라고 했어요. 공익이라고. 숨도 못 쉬겠습니다.
 
@@ -442,7 +442,7 @@
 
 **La présidente** : 남은 것은 표현의 신중함 기준입니다. 재판부는 조건법의 사용과 내부 보고서에 대한 귀속을 주목합니다.
 
-**Élise** : (낮은 목소리로) "남은 것은." 이라고 했어요. 유보 냄새가 나요.
+**Élise** : (낮은 목소리로) "남은 것은"이라고 했어요. 유보 냄새가 나요.
 
 **La présidente** : 다만 재판부는 "죄 있는 침묵"이 가장 엄한 표현이며 순화되었더라면 더 나았을 것이라고 짚습니다.
 
@@ -456,7 +456,7 @@
 
 ### 장면 5. Le dispositif — 법정, 14시 25분
 
-**Élise** : (낮은 목소리로) "증명이 이루어졌다"고 했어요. 나 꿈꾸는 거 아니지, 나디아?
+**Élise** : (낮은 목소리로) "증명이 이루어졌다"고 했어요. 저 꿈꾸는 거 아니죠, 나디아?
 
 **Nadia** : (낮은 목소리로) 꿈 아니야, 하지만 주문(主文)을 기다려, 마지막 문장이 중요하니까.
 
@@ -502,7 +502,7 @@
 
 **Nadia** : 자, 칭찬도 좋지만, 밖에 기자들이 우르르 널 기다리고 있어, 엘리즈.
 
-**Élise** : 아, 벌써? 뭐라고 하지? 준비한 게 하나도 없는데.
+**Élise** : 아, 벌써요? 뭐라고 하죠? 준비한 게 하나도 없는데요.
 
 **Cazals** : 짧게, 절제해서 말하고, 승리를 뽐내지 마세요. 판결이 스스로 말해 줍니다.
 
@@ -524,7 +524,7 @@
 
 **Élise** : 그건 기업의 권리이고, 우리는 사법부의 결정이 어떤 것이든 존중합니다. 무엇보다 물이 검사되고 설명되기를 바랍니다.
 
-**Un journaliste** : 마지막 질문입니다. 일부에서 말하듯 라디오 랜턴을 떠나실 겁니까?
+**Un journaliste** : 마지막 질문입니다. 일부에서 말하듯 라디오 랑테른을 떠나실 겁니까?
 
 **Élise** : 소문은 논평하지 않겠고, 어디서 나왔는지도 모릅니다. 모두 감사합니다.
 
@@ -542,9 +542,9 @@
 
 **Cazals** : 각자 권리를 행사하는 것이지요. 필요하면 같은 존중으로 다시 만나겠습니다.
 
-**Aubrac** : 바렌 양, 당신께도 한마디. 좋은 증인이었습니다, 명료하고 예의 바르셨어요.
+**Aubrac** : 바렌 양, 당신께도 한마디. 명료하고 예의 바르게 증언하셨습니다.
 
-**Élise** : 감사합니다, 변호사님. 저를 궁지로 몰아넣으셨지만 그게 당신의 역할이었지요. 감정은 없습니다.
+**Élise** : 감사합니다, 변호사님. 저를 궁지로 몰아넣으셨지만 그게 변호사님의 역할이었지요. 감정은 없습니다.
 
 **Aubrac** : 감정 없습니다. 당신과 방송국의 앞날에 행운이 있기를.
 
@@ -582,9 +582,9 @@
 
 **Yanis** : 나는 읽을 메시지가 있어요. 마이크 앞에서 나온 뒤로 전화가 쉬지 않고 울려요.
 
-**Élise** : 축하 메시지면 좋겠다. 무슨 일인지 보여 줘 봐.
+**Élise** : 축하 메시지면 좋겠어요. 무슨 일인지 보여 줘요.
 
-**Yanis** : 그것만은 아니에요. 이상한 댓글도 있어요. 조금 있다 보죠, 이 순간을 망치지 말고요.
+**Yanis** : 그것만은 아니야. 이상한 댓글도 있어. 이따 보자, 이 순간을 망치지 말고.
 
 ### 장면 10. L'appel de Nantes — 법원 앞 거리, 저녁
 
@@ -596,7 +596,7 @@
 
 **Élise** : 오늘 밤은 답할 준비가 안 됐어요. 먼저 방송국에 돌아가서 편집장님과 이야기하고 싶습니다.
 
-**Le directeur nantais** : 아주 훌륭한 태도입니다. 며칠 생각해 보세요, 하지만 너무 길지는 않게요, 새 학기를 준비해야 하니까요.
+**Le directeur nantais** : 아주 훌륭한 태도입니다. 며칠 생각해 보세요, 하지만 너무 길지는 않게요, 가을 개편을 준비해야 하니까요.
 
 **Élise** : 이번 주말 전까지 답을 드리겠습니다, 약속해요. 좋은 저녁 되세요.
 

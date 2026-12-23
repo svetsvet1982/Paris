@@ -184,7 +184,7 @@
 
 **La boulangère** : Treize euros dix. Vous avez la monnaie ? Je n'ai plus beaucoup de pièces.
 
-**Élise** : J'ai quinze euros pile, gardez le reste pour le pourboire.
+**Élise** : Tenez, quinze euros. Gardez la monnaie.
 
 **La boulangère** : Merci, c'est gentil. Dites, vous êtes de la radio, n'est-ce pas ? Je vous ai reconnues à vos badges.
 
@@ -220,7 +220,7 @@
 
 **Bernard** : Dix minutes d'émission perdues ou de préparation ajoutée ?
 
-**Josiane** : De préparation. Soit une heure de plus par semaine pour chaque animateur. À six animateurs, cela fait six heures hebdomadaires.
+**Josiane** : De préparation. Soit une heure de plus par semaine pour chaque animateur. Avec six animateurs, cela fait six heures hebdomadaires.
 
 **Bernard** : Je ne l'avais pas évalué ainsi. C'est un argument sérieux.
 
@@ -409,7 +409,7 @@
 
 **Nadia** : 수치는 주어진 것만 반영해요. 그녀가 없을 때 드는 비용은 계산해 보셨나요?
 
-**Bernard** : 아니, 인정해요. 그리고 소문이 퍼지기 전에 내가 직접 말해야겠어요.
+**Bernard** : 아뇨, 인정해요. 그리고 소문이 퍼지기 전에 제가 직접 말해야겠어요.
 
 **Gaspard** : 같이 가겠어. 이런 일을 혼자 듣게 두면 안 돼.
 
@@ -479,7 +479,7 @@
 
 **Élise** : 조지안, 저 왔어요. 톰이 얘기해 줬어요. 아무 말 안 할게요, 곁에 앉고 싶었어요.
 
-**Josiane** : 고마워요, 엘리즈. 연설보다 훨씬 다정하네요.
+**Josiane** : 고마워, 엘리즈. 연설보다 훨씬 다정하네.
 
 **Nadia** : 저도 왔어요. 마음에 안 들 수도 있는 제안을 하나 갖고요.
 
@@ -499,7 +499,7 @@
 
 **Élise** : 베르나르가 조지안이 떠날 때의 비용을 계산하지 않았다는 것도 알잖아요. 나디아가 지적한 거예요.
 
-**Josiane** : 맞아요. 생각을 못 했네요. 내가 직접 계산해야겠어요.
+**Josiane** : 맞아. 생각을 못 했네. 내가 직접 계산해야겠어.
 
 **Nadia** : 작년에 몇 번의 방송 사고를 막았죠? 몇 번의 생방송을 아슬아슬하게 구했나요?
 
@@ -521,7 +521,7 @@
 
 **La boulangère** : 13유로 10센트입니다. 잔돈 있으세요? 동전이 얼마 없어서요.
 
-**Élise** : 딱 15유로예요, 나머지는 팁으로 가지세요.
+**Élise** : 여기 15유로예요. 거스름돈은 가지세요.
 
 **La boulangère** : 고마워요, 친절하시네요. 그런데 라디오 방송국 분들이죠? 배지 보고 알았어요.
 
@@ -627,17 +627,17 @@
 
 **Marc-Antoine** : 분부대로 하죠. 그리고 조지안... 힘내요.
 
-**Josiane** : 고마워요, 마르크앙투안. 마르크앙투안이 해 준 말이라 더 의미 있어요.
+**Josiane** : 고마워요, 마르크앙투안. 당신이 해 준 말이라 더 의미 있어요.
 
 ### 장면 10. Le soir — 스튜디오 조정실, 저녁 7시
 
 **Élise** : 이 하루를 보내고 어때요? 괜찮냐고 묻는 건 아니에요.
 
-**Josiane** : 피곤하고, 후련하고, 조금은 자랑스러워요. 감정 칸은 이거예요.
+**Josiane** : 피곤하고, 후련하고, 조금은 자랑스러워. 감정 칸은 이거야.
 
 **Élise** : 사실 칸은요?
 
-**Josiane** : 아무것도 이기지 못했다는 건 알아요. 베르나르가 제 말을 들었고 마르크앙투안이 품위 있을 수 있다는 것도요. 하루에 놀랄 일이 둘이에요.
+**Josiane** : 아무것도 이기지 못했다는 건 알아. 베르나르가 내 말을 들었고 마르크앙투안이 품위 있을 수 있다는 것도. 하루에 놀랄 일이 둘이야.
 
 **Tom** : 저는요? 저는 사실에 안 들어가요? 문도 지키고 물 한 잔도 권했잖아요.
 
@@ -647,7 +647,7 @@
 
 **Élise** : 진지하게 말하자면 이 방법을 알려 줘서 고마워요. 특히 생방송에서 쓸 거예요.
 
-**Josiane** : 알려 준 건 나디아예요, 전 적용했을 뿐이고요. 처음엔 서툴렀죠.
+**Josiane** : 알려 준 건 나디아야, 난 적용했을 뿐이고. 처음엔 서툴렀지.
 
 **Tom** : 자, 집에 가요. 조정실은 제가 닫을게요, 오늘 저녁은 쉴 자격이 있어요.
 

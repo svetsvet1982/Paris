@@ -146,7 +146,7 @@
 
 **Clémence** : Ensemble, par carte. Et gardez la monnaie pour le café de demain.
 
-**Élise** : Clémence, j'ai reçu un tuyau ce matin, et je voudrais ton avis de vieille journaliste.
+**Élise** : Clémence, j'ai reçu un tuyau ce matin, et je voudrais votre avis de journaliste expérimentée.
 
 **Clémence** : Alors on s'assoit dehors, il fait doux. Mais ne me donne pas de noms.
 
@@ -190,7 +190,7 @@
 
 **Élise** : Voilà le résumé : la communication ne confirme rien, mais ne dément pas non plus.
 
-**Nadia** : « Aucune décision annoncée ». Elle a bien choisi ses mots. Ça ne vaut pas démenti.
+**Nadia** : « Aucune décision annoncée ». Elle a bien choisi ses mots. Ça ne vaut pas un démenti.
 
 **Élise** : Je cherche un deuxième élément, indépendant du premier. Un document, un autre témoin.
 
@@ -238,7 +238,7 @@
 
 **Élise** : C'est exact. Si ça t'embête, on peut en discuter. Moi, ça ne me dérange pas de rajouter une clause.
 
-**Camille** : Non, c'est correct. J'ai surtout besoin de calme. Je travaille beaucoup, et en ce moment, c'est tendu.
+**Camille** : Non, ça me va. J'ai surtout besoin de calme. Je travaille beaucoup, et en ce moment, c'est tendu.
 
 **Élise** : Tendu à l'hôpital ?
 
@@ -321,7 +321,7 @@
 | 9 | Vous payez ensemble ? | A2 | [주문] 같이 계산하세요? | 장면 5 |
 | 10 | Je ne peux pas commenter | B2 | [인터뷰] 논평할 수 없습니다 | 장면 6 |
 | 11 | Envoyez-moi vos questions par écrit | B2 | [인터뷰] 질문을 서면으로 보내 주세요 | 장면 6 |
-| 12 | Ça ne vaut pas démenti | C1 | [검증] 부인이 아니다 | 장면 7 |
+| 12 | Ça ne vaut pas un démenti | C1 | [검증] 부인이 아니다 | 장면 7 |
 | 13 | ce qui soutient, ce qui contredit | B2 | [검증] 뒷받침하는 것과 반하는 것 | 장면 7 |
 | 14 | un dépôt de garantie | B1 | [집] 보증금 | 장면 8 |
 | 15 | Je dois être honnête avec toi | B1 | [일상] 솔직하게 말하고 싶어요 | 장면 9 |
@@ -340,23 +340,23 @@
 
 **Yanis** : 뭐? 보여 줘! 이름도 서명도 없어?
 
-**Élise** : 없어. 마지막 문장만 있어. "여기서는 전화드릴 수 없습니다."
+**Élise** : 없어요. 마지막 문장만 있어요. "여기서는 전화드릴 수 없습니다."
 
 **Yanis** : 이 사람이 네 번호를 어떻게 알았지? 시장에서 누구한테 줬어?
 
-**Élise** : 바텐더, 은퇴한 할머니, 그 밖에 두세 명. 내 업무용 번호는 사이트에도 올라 있어.
+**Élise** : 바텐더, 은퇴한 할머니, 그 밖에 두세 명이요. 제 업무용 번호는 사이트에도 올라 있어요.
 
 **Yanis** : 그럼 누구든 될 수 있네. 주민일 수도, 직원일 수도, 장난꾼일 수도.
 
-**Élise** : 맞아. 남자인지 여자인지도 몰라.
+**Élise** : 맞아요. 남자인지 여자인지도 몰라요.
 
 **Yanis** : 답장할 거야?
 
-**Élise** : 아직은. 먼저 나디아한테 말할게, 어떻게 대응할지 알 거야.
+**Élise** : 아직은요. 먼저 나디아한테 말할게요, 어떻게 대응할지 알 거예요.
 
 **Yanis** : 나라면 지금 바로 시각이 잘 보이게 화면 캡처부터 해 둘 거야.
 
-**Élise** : 좋은 생각이야. 그리고 당분간 이 메시지는 다른 누구에게도 전달하지 않을게.
+**Élise** : 좋은 생각이에요. 그리고 당분간 이 메시지는 다른 누구에게도 전달하지 않을게요.
 
 ### 장면 2. La méthode de Nadia — 나디아의 자리, 오전 8시 45분
 

@@ -42,11 +42,11 @@
 
 ### 장면 2. Le brief dans le couloir — 방송국 복도, 7시 30분
 
-**Josiane** : Élise, te voilà. Tu es en avance, c'est bien. Viens, on prend cinq minutes avant l'émission.
+**Josiane** : Élise, vous voilà. Vous êtes en avance, c'est bien. Venez, on prend cinq minutes avant l'émission.
 
 **Élise** : Bonjour, Josiane. Je n'ai presque pas dormi, je dois vous l'avouer.
 
-**Josiane** : Tutoie-moi, on se tutoie ici. Et ne t'excuse pas, tout le monde passe par là.
+**Josiane** : Tutoyons-nous, ici tout le monde se tutoie. Et ne t'excuse pas, tout le monde passe par là.
 
 **Élise** : D'accord, merci. Alors, qu'est-ce que je dois faire exactement ?
 
@@ -184,7 +184,7 @@
 
 **Josiane** : Reformule. Dis : « Autrement dit… » et donne la conséquence simple.
 
-**Élise** : Autrement dit, les futures mamans devraient accoucher dans une autre ville, à trente kilomètres.
+**Élise** : Autrement dit, les futures mamans pourraient devoir accoucher dans une autre ville, à trente kilomètres.
 
 **Marc-Antoine** : Trente kilomètres, ce n'est pas rien. Merci, Élise. Nous suivrons ce dossier avec vous.
 
@@ -218,7 +218,7 @@
 
 **Élise** : Alors je note : ne jamais inventer, et toujours promettre un moment précis pour la suite.
 
-**Josiane** : Bravo. Et ton « comment dire », c'est un petit remplisseur, garde-le pour les conversations normales.
+**Josiane** : Bravo. Et ton « comment dire », c'est un simple mot de remplissage, garde-le pour les conversations normales.
 
 **Élise** : Compris. À l'antenne, je préfère une vraie pause à un « euh ».
 
@@ -236,7 +236,7 @@
 
 **Élise** : J'ai promis un chiffre sur les familles concernées dans le journal de neuf heures. Il est neuf heures quinze.
 
-**Gaspard** : Le journal est passé, et Nadia a fait le point pendant que vous débriefiez. Regardez ça.
+**Gaspard** : Le journal est passé, et Nadia a fait le point pendant que vous repreniez vos esprits. Regardez ça.
 
 **Élise** : Cent quarante naissances par an… Je n'aurais pas dû m'engager sans vérifier.
 
@@ -278,7 +278,7 @@
 
 ### 장면 11. Un soir d'entraînement — 엘리즈의 집, 저녁 7시, 전화(카미유는 병원 야간 근무 중)
 
-**Camille** : Alors, la star de la radio ! Je t'ai écoutée ce matin, finalement, pendant ma pause.
+**Camille** : Alors, la star de la radio ! Je t'ai écoutée ce matin, finalement, en buvant mon café.
 
 **Élise** : Tu m'as écoutée ? Et tu ne m'as pas écrit un mot de la journée, c'est cruel !
 
@@ -351,11 +351,11 @@
 
 ### 장면 2. Le brief dans le couloir — 방송국 복도, 7시 30분
 
-**Josiane** : 엘리즈, 왔네. 일찍 왔구나, 좋아. 이리 와, 방송 전에 오 분만 얘기하자.
+**Josiane** : 엘리즈, 왔군요. 일찍 왔네요, 좋아요. 이리 와요, 방송 전에 오 분만 얘기해요.
 
 **Élise** : 안녕하세요, 조지안. 거의 못 잤다고 고백해야겠네요.
 
-**Josiane** : 말 놔도 돼, 여기선 다들 말을 놓거든. 그리고 사과할 것 없어, 다들 그렇게 시작해.
+**Josiane** : 우리 말 놓자, 여기선 다들 말을 놓거든. 그리고 사과할 것 없어, 다들 그렇게 시작해.
 
 **Élise** : 알겠어요, 고마워요. 그럼 정확히 제가 뭘 해야 하죠?
 
@@ -545,7 +545,7 @@
 
 **Élise** : 아홉 시 뉴스에서 해당 가정 수를 약속했는데요. 지금 아홉 시 십오 분이에요.
 
-**Gaspard** : 뉴스는 이미 나갔고, 나디아가 디브리핑 중에 정리해 놨습니다. 이걸 보십시오.
+**Gaspard** : 뉴스는 이미 나갔고, 나디아가 당신이 숨을 돌리는 동안 정리해 놨습니다. 이걸 보십시오.
 
 **Élise** : 연간 출산 백사십 건… 확인 없이 약속하는 게 아니었어요.
 
@@ -559,35 +559,35 @@
 
 **Yanis** : 엘리즈! 오늘 아침 지하철에서 이어폰으로 네 방송 들었어. 잘하더라!
 
-**Élise** : 그만해, 얼굴 빨개지잖아. 세 번이나 더듬었는데 분명 눈치챘을 거야.
+**Élise** : 그만해요, 얼굴 빨개지잖아요. 세 번이나 더듬었는데 분명 눈치챘을 거예요.
 
 **Yanis** : 솔직히 아니야. 난 처음에 이 분 동안 "음"을 스물두 번 했어. 톰이 세어 봤지.
 
-**Élise** : 스물두 번이라니! 그럼 정말 안심되네. 오늘 뭐 먹을 거야?
+**Élise** : 스물두 번이라니! 그럼 정말 안심돼요. 오늘 뭐 먹을 거예요?
 
 **Yanis** : 오늘의 요리, 늘 그렇듯이. 구운 닭이랑 껍질콩이야, 별로 신나진 않지.
 
-**Élise** : 나도 같은 걸로 할래. 여기선 어떻게 계산해, 출입증으로 해?
+**Élise** : 저도 같은 걸로 할래요. 여기선 어떻게 계산해요, 출입증으로요?
 
 **Yanis** : 응, 출입증을 리더기에 대면 월말에 월급에서 빠져나가.
 
-**Élise** : 편하네. 음료는 따로야?
+**Élise** : 편하네요. 음료는 따로예요?
 
 **Yanis** : 물은 포함이야. 나머지는 계산대에서 코인을 받아야 해.
 
-**Élise** : 고마워, 야니스. 있잖아, 오늘 오후에 내가 소리 내서 연습할 때 들어 줄 수 있어?
+**Élise** : 고마워요, 야니스. 있잖아요, 오늘 오후에 제가 소리 내서 연습할 때 들어 줄 수 있어요?
 
 **Yanis** : 기꺼이. 그런데 미리 말해 두는데, 난 가차 없는 관객이야.
 
-**Élise** : 딱 내게 필요한 거야. 두 시에 작은 방에서 만날까?
+**Élise** : 딱 제게 필요한 거예요. 두 시에 작은 방에서 만날까요?
 
 **Yanis** : 두 시, 알았어. 그리고 먹어, 아직도 얼굴이 하얘.
 
-**Élise** : 네, 대장님! 소금 좀 건네줘, 부탁해.
+**Élise** : 네, 대장님! 소금 좀 건네줘요, 부탁해요.
 
 ### 장면 11. Un soir d'entraînement — 엘리즈의 집, 저녁 7시, 전화(카미유는 병원 야간 근무 중)
 
-**Camille** : 자, 라디오 스타! 결국 오늘 아침에 쉬는 시간에 네 방송 들었어.
+**Camille** : 자, 라디오 스타! 결국 오늘 아침에 커피 마시면서 네 방송 들었어.
 
 **Élise** : 들었다고? 그런데 하루 종일 문자 한 통 없었네, 잔인해!
 

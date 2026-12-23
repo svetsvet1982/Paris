@@ -34,7 +34,7 @@
 
 **Tom** : Exactement. Toutes les quatre secondes, le même fragment de bruit revient, au détail près.
 
-**Nadia** : Et la troisième ?
+**Nadia** : Une boucle de bruit, on peut aussi l'ajouter au montage. Qu'est-ce qui est plus difficile à expliquer ?
 
 **Tom** : La fréquence de la voix présente de petits « pas d'escalier » au lieu d'une courbe douce.
 
@@ -130,7 +130,7 @@
 
 **L'expert** : Excellent. Envoyez-les-moi dès que possible, je les analyserai dans la journée.
 
-**Tom** : Je les prépare et je vous les envoie ce midi, au format brut, sans compression.
+**Tom** : Dès qu'ils arrivent, je vous les envoie, au format brut, sans compression.
 
 **L'expert** : Merci, Tom. Et ne vous inquiétez pas, Élise : même les experts hésitent avant de conclure.
 
@@ -232,7 +232,7 @@
 
 **Tom** : Dans l'extrait contesté, aucune de ces marques. En revanche, il y a des motifs que les vrais discours n'ont pas.
 
-**Élise** : Donc la comparaison confirme tes trois anomalies d'hier. On peut conclure ?
+**Élise** : Donc la comparaison confirme tes trois anomalies de lundi. On peut conclure ?
 
 **L'expert** : Vous pouvez dire que tout converge, et que l'hypothèse d'une voix authentique devient très improbable.
 
@@ -272,7 +272,7 @@
 
 **Nadia** : Elle les a fait travailler, aussi. Tom n'a pas dormi depuis trois jours.
 
-**Gaspard** : Qu'il rentre se reposer dès que l'émission est finie. Josiane, vous prévoyez un segment de six minutes.
+**Gaspard** : Qu'il rentre se reposer dès que l'émission est finie. Josiane, prévois un segment de six minutes.
 
 **Josiane** : C'est déjà dans la grille. Marc-Antoine et Nadia en plateau, Élise en renfort au téléphone.
 
@@ -321,7 +321,7 @@
 | 3 | très probablement | B2 | [검증] 가능성이 매우 높다 (확신의 정도 표현) | 장면 4·10 |
 | 4 | sans aucun doute / sans doute possible | B2 | [논증] 의심의 여지 없이 | 장면 4 |
 | 5 | La nuance n'est pas de la lâcheté, c'est de l'exactitude. | C1 | [논증] 뉘앙스는 비겁이 아니라 정확성이다 | 장면 5 |
-| 6 | une anomalie / un indice | B2 | [검증] 이상 징후 / 단서 | 장면 1·5 |
+| 6 | une anomalie / un indice | B2 | [검증] 이상 징후 / 단서 | 장면 1 |
 | 7 | au détail près | B2 | [검증] 세부까지 똑같이 | 장면 1 |
 | 8 | Pour les auditeurs, pouvez-vous expliquer… avec une image simple ? | B2 | [인터뷰] 쉬운 비유로 설명해 주시겠어요? | 장면 4 |
 | 9 | rester joignable | B2 | [약속] 연락 가능한 상태로 있다 | 장면 8 |
@@ -345,7 +345,7 @@
 
 **Tom** : 결과는요, 발췌본에 진짜 목소리에서는 본 적 없는 이상 징후가 세 가지 있어요.
 
-**Élise** : 세 가지라니 구체적이네. 쉬운 말로 하나씩 말해 줄래?
+**Élise** : 세 가지라니 구체적이네요. 쉬운 말로 하나씩 말해 줄래요?
 
 **Tom** : 하나, 숨 쉬는 소리가 없어요. 30초 동안 숨도 안 쉬고 말하는 연설가는 없죠.
 
@@ -355,15 +355,15 @@
 
 **Élise** : 루프요? 긁힌 음반이 처음으로 돌아가는 것처럼요?
 
-**Tom** : 정확해요. 4초마다 똑같은 소음 조각이 세부까지 똑같이 돌아와요.
+**Tom** : 정확해. 4초마다 똑같은 소음 조각이 세부까지 똑같이 돌아와.
 
-**Nadia** : 세 번째는?
+**Nadia** : 소음 루프도 편집으로 넣을 수 있잖아. 설명하기 더 어려운 건 뭐야?
 
 **Tom** : 목소리의 주파수가 부드러운 곡선 대신 작은 "계단"처럼 보여요.
 
 **Élise** : 그럼 다미앵이 썼다는 프로그램이 이런 흔적을 남겼을 거라는 거예요?
 
-**Tom** : 그럴 수도요, 하지만 무료 프로그램이면 더 거친 흔적이 남아요. 이건 더 정교해요.
+**Tom** : 그럴 수도 있어, 하지만 무료 프로그램이면 더 거친 흔적이 남아. 이건 더 정교해.
 
 **Nadia** : 좋아. 아직 확정된 건 없지만 단서가 세 개야. 두 번째 의견을 원해.
 
@@ -387,7 +387,7 @@
 
 **Le serveur** : 오늘은 오리 가슴살이 훌륭하고, 버섯 리소토는 채식 메뉴입니다.
 
-**Élise** : 나는 리소토로 할게. 톰, 배고파? 전채도 시켜, 내가 사는 거니까.
+**Élise** : 저는 리소토로 할게요. 톰, 배고파요? 전채도 시켜요, 제가 사는 거니까요.
 
 **Tom** : 그럼 양파 수프 먼저, 그다음 오리 가슴살은 레어로. 디저트는 나눠 먹을까?
 
@@ -453,13 +453,13 @@
 
 **L'expert** : 훌륭합니다. 가능한 한 빨리 보내 주세요, 오늘 안에 분석하겠습니다.
 
-**Tom** : 준비해서 오늘 낮에 압축 없는 원본 형식으로 보낼게요.
+**Tom** : 도착하는 대로 압축 없는 원본 형식으로 보내 드릴게요.
 
 **L'expert** : 고마워요, 톰. 걱정 말아요, 엘리즈. 전문가도 결론 내리기 전엔 망설이니까요.
 
 ### 장면 5. Construire une conclusion — 뉴스룸, 화요일 11시 30분
 
-**Nadia** : 엘리즈, 버티는 결론을 쓰는 법을 가르쳐 줄게. 종이랑 펜 있어?
+**Nadia** : 엘리즈, 흔들리지 않는 결론을 쓰는 법을 가르쳐 줄게. 종이랑 펜 있어?
 
 **Élise** : 네. 적을까요, 기억할까요? 적는 게 좋아요, 피곤하면 기억이 저를 배신하거든요.
 
@@ -555,7 +555,7 @@
 
 **Tom** : 문제의 발췌본에는 그런 표지가 하나도 없어요. 반면 진짜 연설엔 없는 무늬가 있어요.
 
-**Élise** : 그럼 비교로 어제 네가 찾은 세 가지 이상이 확인된 거네요. 결론 내려도 되나요?
+**Élise** : 그럼 비교로 월요일에 톰이 찾은 세 가지 이상이 확인된 거네요. 결론 내려도 되나요?
 
 **L'expert** : 모든 것이 한 방향으로 모인다고, 진짜 목소리라는 가설은 매우 희박해졌다고 말할 수 있습니다.
 

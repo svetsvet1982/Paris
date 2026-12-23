@@ -286,11 +286,11 @@
 
 ### 장면 10. Le rapport final — 회의실, 20시
 
-**Gaspard** : Yanis, à vous. Je veux entendre votre rapport sans une phrase de trop.
+**Gaspard** : Yanis, à toi. Je veux entendre ton rapport sans une phrase de trop.
 
 **Yanis** : D'accord. Premier bloc, ce qui est établi : le compte d'origine a été supprimé vingt-trois minutes après la publication.
 
-**Gaspard** : Bien. Précisez le deuxième fait, s'il vous plaît.
+**Gaspard** : Bien. Précise le deuxième fait, s'il te plaît.
 
 **Yanis** : Deuxième point établi : neuf comptes relais utilisent la même introduction, avec la même faute.
 
@@ -330,7 +330,7 @@
 | 4 | remonter de maillon en maillon | C1 | [인터뷰] 고리에서 고리로 거슬러 올라가다 | 장면 2 |
 | 5 | brouiller la piste | C1 | [반박] 흔적을 흐리다 | 장면 2 |
 | 6 | des caractéristiques typiques de | C1 | [정정] ~의 전형적 특징 | 장면 2 |
-| 7 | Ce qui est établi / supposé / reste à trouver | C1 | [제안] 확인된 것 / 추정 / 찾아야 할 것 | 장면 3 |
+| 7 | Ce que nous avons établi / supposons / ce qu'il reste à trouver | C1 | [제안] 확인된 것 / 추정 / 찾아야 할 것 | 장면 3 |
 | 8 | Premier indice… Deuxième indice… En résumé… | B2 | [제안] 첫째 단서… 둘째 단서… 요약하면… | 장면 3 |
 | 9 | confondre effet et intention | C1 | [반박] 효과와 의도를 혼동하다 | 장면 4 |
 | 10 | pourrait traduire / indiquer | C1 | [정정] ~을 시사할 수 있다 | 장면 4 |
@@ -458,7 +458,7 @@
 
 **Nadia** : 결과로 생기는 것이 누군가의 의도였다고 할 수는 없어. 너는 효과와 의도를 혼동하고 있어.
 
-**Élise** : 도움이 되는 문장이 있어. '효과는 묘사할 수 있지만 의도는 짐작할 수 없다.'
+**Élise** : 도움이 되는 문장이 하나 있어요. '효과는 묘사할 수 있지만 의도는 짐작할 수 없다.'
 
 **Yanis** : 알겠어요, 알겠다고요. 다시 쓸게요. '같은 날 만들어지고 생성된 사진을 쓰는 열두 계정이 파일을 가장 먼저 퍼 날랐다.'
 
@@ -618,15 +618,15 @@
 
 ### 장면 10. Le rapport final — 회의실, 20시
 
-**Gaspard** : 야니스, 당신 차례입니다. 한 문장도 더하지 말고 보고를 들읍시다.
+**Gaspard** : 야니스, 네 차례야. 한 문장도 더하지 말고 보고를 듣고 싶어.
 
 **Yanis** : 알겠습니다. 첫 번째 블록, 확인된 것. 최초 계정은 게시 23분 뒤에 삭제됐습니다.
 
-**Gaspard** : 좋습니다. 두 번째 사실도 짚어 주세요.
+**Gaspard** : 좋아. 두 번째 사실도 짚어 줘.
 
 **Yanis** : 두 번째 확인된 점. 중계 계정 아홉 개가 같은 도입 문장과 같은 오타를 씁니다.
 
-**Gaspard** : 분명하군요. 이 블록은 확인된 점 두 개면 충분합니다, 다음으로 넘어갑시다.
+**Gaspard** : 분명하군. 이 블록은 확인된 점 두 개면 충분해, 다음으로 넘어가자.
 
 **Yanis** : 감사합니다. 이어서 나디아에게 넘기겠습니다.
 

@@ -22,7 +22,7 @@
 
 **Le propriétaire** : Volontiers, merci. Je viens vous parler du renouvellement du bail, qui arrive à échéance en février.
 
-**Élise** : Je vous écoute. J'aimerais le renouveler, à condition que les termes restent raisonnables.
+**Élise** : Je m'en doutais. J'aimerais le renouveler, à condition que les termes restent raisonnables.
 
 **Le propriétaire** : Je dois augmenter le loyer de quatre-vingts euros. Les charges de copropriété ont beaucoup monté.
 
@@ -180,7 +180,7 @@
 
 **Marc-Antoine** : Je le ferai avec plaisir, à condition que mon rôle soit mentionné dans le communiqué.
 
-**Élise** : Tu poses une condition pour défendre la liberté de la presse ? Cela me semble un peu contradictoire.
+**Élise** : Vous posez une condition pour défendre la liberté de la presse ? Cela me semble un peu contradictoire.
 
 **Marc-Antoine** : Disons que c'est ma façon de négocier. Je me suis entraîné avec les producteurs pendant vingt ans.
 
@@ -272,7 +272,7 @@
 
 **Élise** : Alors nous nous entendons très bien. Bonne soirée, monsieur.
 
-**Le propriétaire** : Bonne soirée. Et soignez cette gorge, j'ai entendu que vous toussiez ce matin.
+**Le propriétaire** : Bonne soirée. Et soignez cette gorge, je vous ai entendue tousser ce matin.
 
 **Élise** : C'est promis, j'ai acheté du sirop. À bientôt.
 
@@ -352,7 +352,7 @@
 
 **Le propriétaire** : 그러죠, 고마워요. 2월에 만료되는 임대 계약 갱신 때문에 왔어요.
 
-**Élise** : 말씀하세요. 갱신하고 싶어요, 조건이 합리적이라면요.
+**Élise** : 그럴 줄 알았어요. 갱신하고 싶어요, 조건이 합리적이라면요.
 
 **Le propriétaire** : 월세를 80유로 올려야 해요. 공동주택 관리비가 많이 올랐거든요.
 
@@ -376,31 +376,31 @@
 
 ### 장면 2. L'idée de la charte — 뉴스룸, 9시
 
-**Nadia** : 얼굴이 피곤해 보이네요, 엘리즈. 잠을 못 잤어요?
+**Nadia** : 얼굴이 피곤해 보이네, 엘리즈. 잠을 못 잤어?
 
 **Élise** : 아침 일곱 시 월세 협상은 에스프레소보다 잠이 잘 깨요.
 
-**Nadia** : 벌써 훈련을 시작했군요. 진짜 주제를 얘기하죠, 헌장이요.
+**Nadia** : 벌써 훈련을 시작했구나. 진짜 주제를 얘기하자, 헌장 말이야.
 
 **Élise** : 편집권 독립 헌장을 문서로 명확히 쓰는 거죠. 가스파르가 요청한 게 그거 맞죠?
 
-**Nadia** : 네. 하지만 헌장은 막연한 바람이 아니에요. 정확하고 검증 가능한 조건이 있어야 해요.
+**Nadia** : 응. 하지만 헌장은 막연한 바람이 아니야. 정확하고 검증 가능한 조건이 있어야 해.
 
 **Élise** : 예를 들어 소유주가 편집국 의견 없이 편집장을 임명하거나 해임하지 못하게 하는 거요.
 
-**Nadia** : 좋은 출발이에요. 법률 용어로는 '구속력 있는 의견'이에요. 적어 두세요.
+**Nadia** : 좋은 출발이야. 법률 용어로는 '구속력 있는 의견'이라고 해. 적어 둬.
 
 **Élise** : 구속력 있는 의견. 그러니까 소유주가 편집국 의견을 듣기만 하는 게 아니라 따라야 한다는 거죠.
 
-**Nadia** : 정확해요. 그다음은 광고 대행사와 편집국의 분리예요.
+**Nadia** : 정확해. 그다음은 광고 대행사와 편집국의 분리야.
 
 **Élise** : 어떤 광고주도 특정 주제를 다루라거나 피하라고 요구할 수 없어야 해요.
 
-**Nadia** : 그게 신빙성을 가지려면 제재가 있어야 해요. 아니면 의향 선언에 불과하죠.
+**Nadia** : 그게 신빙성을 가지려면 제재가 있어야 해. 아니면 의향 선언에 불과하지.
 
 **Élise** : 그럼 해지 조항이 필요하네요. 헌장이 깨지면 편집국이 보상금을 받고 떠날 수 있게요.
 
-**Nadia** : 방금 세 번째 조건을 말했네요. 초보치고 빨리 배우네요.
+**Nadia** : 방금 세 번째 조건을 말했네. 초보치고 빨리 배우는데.
 
 **Élise** : 좋은 선생님들이 계셨어요. 좀 고집 센 집주인도 포함해서요.
 
@@ -510,7 +510,7 @@
 
 **Marc-Antoine** : 기꺼이 하죠, 성명서에 제 역할이 언급된다는 조건으로요.
 
-**Élise** : 언론 자유를 지키는 데 조건을 거는 거예요? 좀 모순처럼 보이는데요.
+**Élise** : 언론 자유를 지키는 데 조건을 거시는 거예요? 좀 모순처럼 보이는데요.
 
 **Marc-Antoine** : 제 협상 방식이라고 해 두죠. 20년 동안 제작자들을 상대로 단련됐거든요.
 

@@ -76,7 +76,7 @@
 
 **Élise** : Douze lits, mais selon une infirmière, seulement huit sont ouverts en ce moment.
 
-**Nadia** : Attention, ça, c'est une seule source. Je préfère qu'on dise « selon une soignante ».
+**Nadia** : Attention, ça, ce n'est qu'une seule source. Je préfère qu'on dise « selon une soignante ».
 
 **Élise** : D'accord, j'ajuste. Je corrige la phrase dans mon papier tout de suite.
 
@@ -130,7 +130,7 @@
 
 **Josiane** : D'accord, mais ne tardons pas. Chaque minute, des auditeurs retiennent ce chiffre.
 
-**Nadia** : Je sais. Je vais le voir maintenant, dis à Élise de nous rejoindre dans le bureau de Gaspard.
+**Nadia** : Je sais. Je vais le voir maintenant, dis juste à Élise de nous rejoindre dans le bureau de Gaspard.
 
 **Josiane** : Je m'en occupe. Courage, ça arrive à tout le monde.
 
@@ -140,7 +140,7 @@
 
 **Nadia** : Élise, à l'antenne tout à l'heure, tu as dit « mille quatre cents naissances par an ».
 
-**Élise** : Oui, c'est… non, attendez. Dans mon carnet, c'est cent quarante. Oh non.
+**Élise** : Oui, c'est… non, attends. Dans mon carnet, c'est cent quarante. Oh non.
 
 **Nadia** : Exactement. Tu as ajouté un zéro. Tu peux expliquer comment ça s'est produit ?
 
@@ -188,7 +188,7 @@
 
 **Nadia** : Oui, répète l'ancien chiffre une seule fois, en disant clairement qu'il est erroné.
 
-**Élise** : D'accord. « Il ne fallait pas retenir mille quatre cents, mais cent quarante. »
+**Élise** : D'accord. « Il ne faut pas retenir mille quatre cents, mais cent quarante. »
 
 **Nadia** : Très bien. Va voir Marc-Antoine, il doit lire la phrase de lancement avec toi.
 
@@ -322,10 +322,10 @@
 | 4 | Je suis désolée, vraiment désolée | A2 | [사과] 죄송해요, 정말 죄송합니다 | 장면 6 |
 | 5 | mettre au point / une mise au point | B2 | [정정] 바로잡는 설명, 해명 | 장면 8 |
 | 6 | et non | B1 | [정정] ~가 아니라 | 장면 8 |
-| 7 | rajouter un zéro par erreur | B2 | [정정] 실수로 영(0)을 하나 더 붙이다 | 장면 5 |
+| 7 | rajouter un zéro | B2 | [정정] 영(0)을 하나 더 붙이다 | 장면 5 |
 | 8 | vite, précis, sobre | B2 | [정정] 빠르게·정확하게·담백하게 (정정 원칙) | 장면 6 |
-| 9 | il ne fallait pas retenir… mais | B2 | [정정] ~이 아니라 …을 기억해야 합니다 | 장면 7 |
-| 10 | selon l'agence régionale de santé | B2 | [정정] 지역 보건청에 따르면 (출처 표기) | 장면 8 |
+| 9 | il ne faut pas retenir… mais | B2 | [정정] ~이 아니라 …을 기억해야 합니다 | 장면 7 |
+| 10 | selon l'agence régionale de santé | B2 | [정정] 지역 보건청에 따르면 (출처 표기) | 장면 7 |
 | 11 | Il y a une fuite sous l'évier | A2 | [항의] 싱크대 아래에서 물이 새요 | 장면 1 |
 | 12 | fermer le robinet d'arrêt | B1 | [항의] 차단 밸브를 잠그다 | 장면 1 |
 | 13 | Est-ce que vous pouvez envoyer un plombier ? | B1 | [예약] 배관공을 보내 주실 수 있나요? | 장면 1 |
@@ -375,7 +375,7 @@
 
 **Élise** : 분명 좋은 놀라움이었겠죠, 아니면 나쁜 쪽이거나, 모르겠네요.
 
-**Le serveur** : 아주 좋은 쪽이요. 아내가 말하길 분명하게, 사람들을 내려다보지 않고 말한대요.
+**Le serveur** : 아주 좋은 쪽이요. 아내 말로는 말이 또렷하고 사람들을 깔보지 않는대요.
 
 **Élise** : 정말 감동이에요. 계속 그러도록 노력할게요. 얼마죠?
 
@@ -383,7 +383,7 @@
 
 **Élise** : 카드로요, 비접촉으로. 자, 됐어요. 좋은 하루 보내세요!
 
-**Le serveur** : 감사합니다, 당신도요. 방송 힘내세요!
+**Le serveur** : 감사합니다, 좋은 하루 되세요. 방송 힘내세요!
 
 ### 장면 3. Les chiffres du dossier — 편집국, 9시
 
@@ -409,7 +409,7 @@
 
 **Nadia** : 아주 좋아. 그럼 "삼십 킬로미터 남짓"이라고 해도 되겠네. 원고에 표시해 둬.
 
-**Élise** : 됐어요. 인내심 가져 줘서 고마워요, 나디아.
+**Élise** : 됐어요. 참을성 있게 봐 줘서 고마워요, 나디아.
 
 ### 장면 4. Le direct de onze heures — 스튜디오, 11시
 
@@ -453,7 +453,7 @@
 
 **Josiane** : 알겠어, 하지만 지체하지 말자. 일 분 일 분 청취자들이 그 수치를 기억하고 있어.
 
-**Nadia** : 알아. 지금 가서 말할게, 엘리즈에게 가스파르 사무실로 오라고 전해 줘.
+**Nadia** : 알아. 지금 가서 말할게, 엘리즈에게는 그냥 가스파르 사무실로 오라고만 전해 줘.
 
 **Josiane** : 내가 할게. 힘내, 누구에게나 있는 일이야.
 
@@ -559,7 +559,7 @@
 
 **Nadia** : 응, 더 좋은 건 나나 다른 사람에게 읽어 주는 거야. 두 번째 귀가 구해 줘.
 
-**Élise** : 알겠어요. 내일은 스튜디오 가기 전에 원고를 읽어 드릴게요.
+**Élise** : 알겠어요. 내일은 스튜디오 가기 전에 원고를 읽어 줄게요.
 
 **Nadia** : 기꺼이. 그리고 기억해: 틀리는 건 인간적이지만 정정하지 않는 건 직업적 과실이야.
 
@@ -579,13 +579,13 @@
 
 **Tom** : 조정실에서 들었어. 난 언젠가 "파리"를 "베이징"으로 잘못 정정한 적도 있어.
 
-**Élise** : 농담이지? 그럼 어떻게 수습했어?
+**Élise** : 농담이죠? 그럼 어떻게 수습했어요?
 
 **Tom** : "제 정정을 다시 정정합니다."라고 했지. 청취자들이 웃었고 난 자리를 지켰어.
 
 **Nadia** : 톰, 엘리즈한테 이상한 거 가르치지 마. 엘리즈, 가서 밥 먹어, 지쳐 보여.
 
-**Élise** : 두 분 다 감사해요. 다시는 영을 잘못 붙이지 않겠다고 약속할게요.
+**Élise** : 둘 다 고마워요. 다시는 영을 잘못 붙이지 않겠다고 약속할게요.
 
 ### 장면 11. Le plombier passe ce soir — 지하철 승강장, 저녁 6시 10분, 전화
 
@@ -605,7 +605,7 @@
 
 **Élise** : 잊지 않을게요. 다시 한번 감사하고, 오늘 아침 너무 일찍 전화해서 죄송해요.
 
-**Le propriétaire** : 전혀요, 잘하셨어요. 곧 또 봐요, 아가씨.
+**Le propriétaire** : 전혀요, 잘하셨어요. 또 연락해요, 아가씨.
 
 ### 장면 12. Le plombier — 엘리즈의 집, 저녁 7시 20분
 

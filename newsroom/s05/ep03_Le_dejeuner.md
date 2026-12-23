@@ -98,7 +98,7 @@
 
 **Gaspard** : Parfait, je suis fan de poisson. Et si nous pouvions éviter la musique de fond, ce serait idéal.
 
-**L'hôtesse** : Il n'y en a pas au fond de la salle. Vous serez au calme. Voilà vos invités.
+**L'hôtesse** : Il n'y en a pas au fond de la salle. Vous serez au calme. Voilà vos hôtes.
 
 **L'annonceur** : Gaspard ! Quel plaisir de vous voir. Et voici la fameuse Élise Varenne, dont on parle tant.
 
@@ -321,7 +321,7 @@
 | # | 표현 | 레벨 | 뜻 | 등장 |
 |---|---|---|---|---|
 | 1 | Cette rame va bien à Stalingrad ? | A2 | [지하철] 이 열차가 스탈랭그라드로 가나요? | 장면 2 |
-| 2 | Il faut prendre la correspondance | B1 | [지하철] 갈아타야 해요 | 장면 2 |
+| 2 | prendre la correspondance | B1 | [지하철] 환승하다, 갈아타다 | 장면 2 |
 | 3 | Vous avez réservé ? | A2 | [예약] 예약하셨나요? | 장면 3 |
 | 4 | une table pour quatre | A2 | [예약] 4인석 | 장면 3 |
 | 5 | Souhaitez-vous un apéritif ? | B1 | [주문] 식전주 드시겠어요? | 장면 4 |
@@ -356,7 +356,7 @@
 
 **Élise** : 그럼 "물론 뭘 하라고 말씀드리는 건 아닙니다"는요?
 
-**Clémence** : 보통 바로 그 뒤에 원하는 바를 정확히 말하는 문장이죠.
+**Clémence** : 보통 그 문장 바로 뒤에, 원하는 바가 그대로 나오죠.
 
 **Élise** : 그러니까 표현이 정중할수록 요구는 더 단호하다는 거네요.
 
@@ -428,7 +428,7 @@
 
 **Gaspard** : 좋네요, 전 생선을 좋아해요. 배경음악이 없으면 더 좋겠고요.
 
-**L'hôtesse** : 안쪽에는 음악이 없습니다. 조용하실 거예요. 손님들 여기 계시네요.
+**L'hôtesse** : 안쪽에는 음악이 없습니다. 조용하실 거예요. 초대하신 분들 여기 계시네요.
 
 **L'annonceur** : 가스파르! 뵙게 돼서 반갑습니다. 그리고 소문이 자자한 엘리즈 바렌 씨군요.
 
@@ -450,7 +450,7 @@
 
 **Le serveur** : 좋습니다. 특별한 굽기 정도나 알려 주실 알레르기가 있나요?
 
-**Élise** : 견과류 알레르기가 있어서 건과일 소스는 빼 주세요.
+**Élise** : 견과류 알레르기가 있어서 견과 소스는 빼 주세요.
 
 **Le serveur** : 주방에 알리겠습니다. 손님은요?
 
@@ -624,9 +624,9 @@
 
 **Gaspard** : "업계 전체가 손가락질받으면 안타깝습니다": 취재를 보도하지 마세요.
 
-**Élise** : "미래 소유주와의 교류가 늘고 있습니다": 우리에게는 새 동맹이 있고 그들은 강력하다.
+**Élise** : "미래 소유주와의 교류가 늘고 있습니다": 우리에게 새 동맹이 생겼고 그들은 강력해요.
 
-**Gaspard** : 그리고 가장 중요한 것: "어떤 결정은 저 혼자에게 달려 있지 않습니다": 돈이 빠져나갈 수 있다. 말은 하지 않으면서.
+**Gaspard** : 그리고 가장 중요한 것: "어떤 결정은 저 혼자에게 달려 있지 않습니다": 돈이 빠져나갈 수 있다는 거야. 말은 하지 않으면서.
 
 **Élise** : 그런데 아무도 위협이라는 말을 한 적이 없어요. 이야기하려 한다면 어떻게 증명하죠?
 

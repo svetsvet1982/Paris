@@ -37,13 +37,12 @@
 | Ce n'est pas faux, mais… | B2 | [양보] 틀린 말은 아니지만… | 7 |
 | ce n'est pas une preuve | B2 | [반박] 그건 증거가 아니다 | 1 |
 | Ce n'est pas une preuve. | B2 | [검증] 그건 증거가 아닙니다 | 9 |
+| Ce que nous avons établi / supposons / ce qu'il reste à trouver | C1 | [제안] 확인된 것 / 추정 / 찾아야 할 것 | 4 |
 | Ce que nous savons et ce que nous ignorons | C1 | [보도] 아는 것과 모르는 것 | 10 |
-| Ce qui est établi / supposé / reste à trouver | C1 | [제안] 확인된 것 / 추정 / 찾아야 할 것 | 4 |
 | Cela fait soixante-quinze euros quarante. | A2 | [주문] 75유로 40센트입니다 | 3 |
 | Ces deux objectifs ne sont pas incompatibles. | C1 | [합의] 두 목표는 양립 불가능하지 않다 | 12 |
 | C'est combien, les fraises ? | A2 | [주문] 딸기 얼마예요? | 11 |
 | c'est moi qui régale | B1 | [주문] 내가 쏠게 | 1 |
-| C'est quatre euros cinquante, le tarif du personnel. | A2 | [주문] 직원 요금으로 4유로 50센트입니다 | 5 |
 | Cette affirmation est fausse. | B2 | [정정] 그 주장은 틀렸습니다 | 11 |
 | Une chambre calme, loin de l'ascenseur. | B1 | [예약] 엘리베이터에서 먼 조용한 방 | 6 |
 | Comment le savez-vous ? | B2 | [인터뷰] 어떻게 아십니까? | 2 |
@@ -84,7 +83,7 @@
 | L'intention n'efface pas l'effet. | C1 | [사과] 의도가 효과를 지워 주지 않는다 | 8 |
 | **J** | | | |
 | J'ai peut-être mal compris, pouvez-vous préciser ? | B2 | [인터뷰] 제가 잘못 이해했을지 모르니 구체적으로 말씀해 주시겠어요? | 2 |
-| Je cherche un studio, ou un petit deux-pièces. | B1 | [문의] 임대할 원룸을 찾고 있어요 | 9 |
+| Je cherche un petit deux-pièces | B1 | [문의] 작은 투룸을 찾고 있어요 | 9 |
 | Je comprends que cela vous mette en colère. | B2 | [민원] 화가 나시는 게 이해됩니다 | 8 |
 | Je comprends votre inquiétude. | B2 | [협상] 걱정하시는 건 이해합니다 | 5 |
 | Je crois qu'il y a une erreur sur l'addition. | B1 | [항의] 계산서에 오류가 있는 것 같아요 | 2 |
@@ -160,6 +159,7 @@
 | proposer / écouter les objections | B2 | [합의] 제안하다 / 반대 의견을 듣다 | 12 |
 | proposer un compromis | B2 | [제안] 절충안을 내놓다 | 7 |
 | **Q** | | | |
+| Quatre euros cinquante, le tarif du personnel. | A2 | [주문] 직원 요금으로 4유로 50센트입니다 | 5 |
 | Que puis-je faire pour vous ? | B1 | [문의] 무엇을 도와드릴까요? | 12 |
 | Quel est votre budget ? | A2 | [주문] 예산이 얼마세요? | 4 |
 | Qu'est-ce que ce sera ? | A2 | [주문] 뭘 드릴까요? | 9 |
@@ -188,7 +188,7 @@
 | rire des idées, pas des personnes | B2 | [논증] 생각은 웃되 사람은 웃지 않는다 | 12 |
 | une rumeur | B2 | [정정] 소문 | 1 |
 | **S** | | | |
-| Sans ail, s'il te plaît. | A2 | [주문] 마늘은 빼 줘 | 5 |
+| Sans ail, s'il vous plaît. | A2 | [주문] 마늘은 빼 주세요 | 5 |
 | sans aucun doute / sans doute possible | B2 | [논증] 의심의 여지 없이 | 10 |
 | sans perdre la face | B2 | [협상] 체면을 잃지 않고 | 2 |
 | sans triomphalisme | C1 | [정정] 승리감 없이 | 5 |

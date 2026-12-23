@@ -74,7 +74,7 @@
 
 **L'agent** : Bonjour, entrez. Vous voulez acheter ou louer ?
 
-**Élise** : À louer. Mon bail se termine, je cherche un studio, ou un petit deux-pièces, dans le dixième ou le neuvième.
+**Élise** : À louer. Mon studio est trop petit pour travailler le soir, je cherche un petit deux-pièces, dans le dixième ou le neuvième.
 
 **L'agent** : Quel budget ? Charges comprises, évidemment.
 
@@ -116,7 +116,7 @@
 
 **Élise** : Et un faux faussaire les invente, et se contredit. C'est cela ?
 
-**Nadia** : Pas forcément. Même un menteur très bon peut rester cohérent. Alors cherche aussi les trous.
+**Nadia** : Pas forcément. Même un très bon menteur peut rester cohérent. Alors cherche aussi les trous.
 
 **Élise** : Et pour pointer une contradiction sans l'accuser, je dis quoi ?
 
@@ -320,7 +320,7 @@
 | 2 | Aidez-moi à comprendre. | B2 | [인터뷰] 이해할 수 있게 도와주세요 (모순 짚기) | 장면 4·6 |
 | 3 | Or, … | B2 | [반박] 그런데 (대조·모순 제시) | 장면 6 |
 | 4 | revenir sur un détail | B2 | [인터뷰] 세부를 다시 짚다 | 장면 4·5 |
-| 5 | se contredire / une incohérence | B2 | [검증] 모순되다 / 앞뒤가 안 맞는 점 | 장면 4·7 |
+| 5 | se contredire / une incohérence | B2 | [검증] 모순되다 / 앞뒤가 안 맞는 점 | 장면 4 |
 | 6 | Ça fait beaucoup de trous. | B2 | [검증] 빈틈이 너무 많다 | 장면 7 |
 | 7 | un récit sur mesure | C1 | [검증] 맞춤형으로 지어낸 이야기 | 장면 7 |
 | 8 | à qui profite… ? | C1 | [논증] 누구에게 이득이 되는가 | 장면 9 |
@@ -329,7 +329,7 @@
 | 11 | Nous publions ce que nous savons, pas ce que nous croyons. | C1 | [논증] 믿는 것이 아니라 아는 것을 보도한다 | 장면 9 |
 | 12 | se défiler | C1 | [검증] 얼버무리며 빠져나가다 | 장면 9 |
 | 13 | Qu'est-ce que ce sera ? | A2 | [주문] 뭘 드릴까요? | 장면 2 |
-| 14 | Je cherche un studio, ou un petit deux-pièces. | B1 | [문의] 임대할 원룸을 찾고 있어요 | 장면 3 |
+| 14 | Je cherche un petit deux-pièces | B1 | [문의] 작은 투룸을 찾고 있어요 | 장면 3 |
 | 15 | un dépôt de garantie / un bail | B2 | [계약] 보증금 / 임대차 계약 | 장면 3 |
 | 16 | Je peux visiter le studio quand ? | B1 | [약속] 언제 방문할 수 있나요? | 장면 3 |
 
@@ -395,9 +395,9 @@
 
 ### 장면 3. À l'agence immobilière — 부동산 중개소, 점심시간
 
-**L'agent** : 안녕하세요, 들어오세요. 사실 건가요, 임대하실 건가요?
+**L'agent** : 안녕하세요, 들어오세요. 매매하실 건가요, 임대하실 건가요?
 
-**Élise** : 임대요. 계약이 끝나서 10구나 9구에 원룸이나 작은 투룸을 찾고 있어요.
+**Élise** : 임대요. 지금 원룸은 밤에 일하기엔 너무 좁아서, 10구나 9구에 작은 투룸을 찾고 있어요.
 
 **L'agent** : 예산은요? 당연히 관리비 포함으로요.
 
@@ -539,7 +539,7 @@
 
 **Nadia** : 아무 생각 안 해. 그의 이야기가 대중이 자백에서 기대하는 모양과 닮았다는 걸 확인할 뿐이야.
 
-**Élise** : 맞춤형 이야기네요, 단순하고, 통제할 수 있는 기술적 세부가 없는.
+**Élise** : 맞춤형 이야기네요, 단순하고, 검증할 수 있는 기술적 세부가 없는.
 
 **Nadia** : 정확해. 그리고 하나 더, 그는 카페를 바꾸자는 말에 아무 질문 없이 응했어.
 
@@ -551,9 +551,9 @@
 
 **Yanis** : 그의 메시지의 기술적 머리글을 살펴봤어요. 찾은 걸 보여 드릴게요.
 
-**Élise** : 머리글요? 아무것도 모르는 사람에게 말하듯 설명해 줘.
+**Élise** : 머리글요? 아무것도 모르는 사람에게 말하듯 설명해 줘요.
 
-**Yanis** : 편지 뒷면의 우체국 소인 같은 거예요. 지나온 경로가 보여요.
+**Yanis** : 편지 뒷면의 우체국 소인 같은 거야. 지나온 경로가 보여.
 
 **Nadia** : 그 경로가 뭘 말해?
 
@@ -561,7 +561,7 @@
 
 **Élise** : 거짓말의 증거는 아니죠, 많은 사람이 그렇게 자신을 보호하니까요.
 
-**Yanis** : 맞아요, 하지만 그 주소는 첫 메시지 3시간 전에 만들어졌고 그전엔 쓰인 적이 없어요.
+**Yanis** : 맞아, 하지만 그 주소는 첫 메시지 3시간 전에 만들어졌고 그전엔 쓰인 적이 없어.
 
 **Nadia** : 즉 편집국에 연락하려고 만든 일회용 주소라는 거네. 이해는 돼.
 
@@ -569,7 +569,7 @@
 
 **Élise** : "양심의 짐을 덜기 위해"요? 카페에서도 들었어요, 기억나요.
 
-**Yanis** : 네, 그리고 세 게시물에서 똑같이 나왔는데 그중 둘이 알리앙스 쪽 중계 계정 하나의 것이에요.
+**Yanis** : 응, 그리고 세 게시물에서 똑같이 나왔는데 그중 둘이 알리앙스 쪽 중계 계정 하나의 것이야.
 
 **Nadia** : 조심해, 야니스. 흔한 문구가 연결의 증거는 아니야. 얼마나 많은 사람이 쓰는지 확인해.
 
@@ -585,7 +585,7 @@
 
 **Élise** : 하지만 다른 데서 그가 나타나면 말을 안 한 게 부인처럼 보일 수 있어요.
 
-**Gaspard** : 좋은 지적이에요. 연락을 받았고 그의 주장을 검증 중이라고 말할 수는 있겠네요.
+**Gaspard** : 좋은 지적이야. 연락을 받았고 그의 주장을 검증 중이라고 말할 수는 있겠지.
 
 **Clémence** : 이름도 밝히지 않고, 이야기를 묘사하지도 않고, 좋은 역할을 주지도 않고요.
 
@@ -597,7 +597,7 @@
 
 **Élise** : 검증이 실패하면요? 얼버무리지 말고 분명히 말해야 해요.
 
-**Gaspard** : 당연하죠. 규칙은 그대로예요. 믿는 것이 아니라 아는 것을 보도합니다.
+**Gaspard** : 당연하지. 규칙은 그대로야. 믿는 것이 아니라 아는 것을 보도해.
 
 **Clémence** : 그리고 아무도 묻지 않은 질문도 생각해 봅시다. 이 자백은 누구에게 이득이 되죠?
 
@@ -609,26 +609,26 @@
 
 **Tom** : 엘리즈, 5분 있어? 원본 파일에 대해 보여 줄 게 있어.
 
-**Élise** : 물론이지. 편집 흔적을 찾았어?
+**Élise** : 물론이죠. 편집 흔적을 찾았어요?
 
 **Tom** : 아직 증거는 아니야. 이 곡선을 봐, 반복되는 무늬가 너무 규칙적이야.
 
-**Élise** : 사람 목소리는 그렇게 규칙적이지 않다는 거야?
+**Élise** : 사람 목소리는 그렇게 규칙적이지 않다는 거죠?
 
-**Tom** : 절대. 배우도 변해. 여긴 숨겨진 메트로놈처럼 박동 같아.
+**Tom** : 절대. 배우도 변해. 여기선 숨겨진 메트로놈 같은 박동이 들려.
 
-**Élise** : 그럼 무료 프로그램이라는 다미앵의 설명과 어긋나네.
+**Élise** : 그럼 무료 프로그램이라는 다미앵의 설명과 어긋나네요.
 
 **Tom** : 그럴 수 있어. 하지만 신중하고 싶어서 다른 녹음들과 비교해 보려고.
 
-**Élise** : 얼마나 걸려? 벌써 금요일 저녁인데.
+**Élise** : 얼마나 걸려요? 벌써 금요일 저녁인데요.
 
 **Tom** : 주말에 집에 필요한 장비가 있어. 월요일 아침에 믿을 만한 답을 줄게.
 
-**Élise** : 고마워, 톰. 초과 근무가 네 일이 아닌 건 알아.
+**Élise** : 고마워요, 톰. 초과 근무가 톰의 일이 아니라는 건 알아요.
 
 **Tom** : 일이 아니라 호기심이지. 두 배로 쳐 주지만 돈은 안 나와.
 
-**Élise** : 그럼 월요일에 저녁 살게. 적어도 호기심은 배불리 먹이게.
+**Élise** : 그럼 월요일에 저녁 살게요. 적어도 호기심은 배불리 먹일 수 있게요.
 
 **Tom** : 거래 성립. 하지만 허락 없이 시작했다고 나디아에게는 말하지 마.

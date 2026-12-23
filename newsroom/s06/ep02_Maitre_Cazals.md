@@ -28,7 +28,7 @@
 
 **Nadia** : Un thé pour moi, merci, et un verre d'eau pour monsieur Delorme.
 
-**Gaspard** : Je ne bois jamais avant un rendez-vous important, cela m'énerve.
+**Gaspard** : Je ne bois jamais avant un rendez-vous important, cela me rend nerveux.
 
 **La secrétaire** : Comme vous voulez. Le maître vous recevra dans cinq minutes, pas davantage.
 
@@ -156,7 +156,7 @@
 
 **Le serveur** : Bien sûr, je vous l'apporte avec la carafe.
 
-**Élise** : Gaspard, tu as remarqué : maître Cazals ne pose jamais une question pour rien, chacune pèse lourd.
+**Élise** : Gaspard, tu as remarqué : maître Cazals ne pose jamais de question pour rien, chacune pèse lourd.
 
 **Gaspard** : C'est une méthode que je te recommande. Une question juste vaut dix remarques.
 
@@ -168,7 +168,7 @@
 
 **Cazals** : Parlons du témoin clé. Où en est vraiment Rémi Castan ?
 
-**Élise** : Il a coupé les ponts depuis l'annonce de la plainte. Son téléphone sonne dans le vide.
+**Élise** : Il a coupé les ponts depuis l'assignation. Son téléphone sonne dans le vide.
 
 **Cazals** : Pourquoi aurait-il peur ? Il a été licencié, n'est-ce pas ?
 
@@ -392,7 +392,7 @@
 
 **Élise** : 그가 메시지로요. 수질 검사에 관한 제 기사를 보고 제 이름을 알았대요.
 
-**Cazals** : 그가 진실을 말한다고 무엇이 확신하게 했습니까?
+**Cazals** : 무엇이 그가 진실을 말하고 있다고 확신하게 만들었습니까?
 
 **Élise** : 우선 차분한 말투요. 그다음엔 그가 가져온 문서들이요.
 
@@ -478,7 +478,7 @@
 
 **Cazals** : 핵심 증인 얘기를 합시다. 레미 카스탕은 정말 지금 어떤 상태입니까?
 
-**Élise** : 소송 소식이 알려진 뒤로 연락을 끊었어요. 전화는 허공에서 울리기만 해요.
+**Élise** : 소환장이 나온 뒤로 연락을 끊었어요. 전화는 허공에서 울리기만 해요.
 
 **Cazals** : 왜 그가 두려워할까요? 해고되었잖습니까?
 
@@ -522,7 +522,7 @@
 
 **Élise** : 변호사님, 이 모든 걸 거짓 없이 분명히 설명해 주셔서 감사합니다.
 
-**Cazals** : 의뢰인에게 거짓말하는 건 최악의 전략입니다. 곧 뵙겠습니다, 아가씨.
+**Cazals** : 의뢰인에게 거짓말하는 건 최악의 전략입니다. 곧 뵙겠습니다, 바렌 양.
 
 ### 장면 8. Un carnet pour la bataille — papeterie, 17 h 15
 
@@ -538,13 +538,13 @@
 
 **Élise** : 그럼 두 개 주세요. 번지지 않는 잉크 펜도 있나요?
 
-**Le vendeur** : 이쪽이에요, 파랑과 검정 있고요. 왼손잡이도 잘 마르는 잉크예요.
+**Le vendeur** : 이쪽이에요, 파랑과 검정 있고요. 왼손잡이가 써도 빨리 마르는 잉크예요.
 
 **Élise** : 그럼 검정 두 개요. 카드로 결제해도 되나요?
 
 **Le vendeur** : 물론이죠, 비접촉으로요. 봉투 드릴까요, 아니면 손님 가방에 넣어 드릴까요?
 
-**Élise** : 제 가방에 넣어 주세요, 고마워요. 아무것도 흘리고 싶지 않거든요.
+**Élise** : 제 가방에 넣어 주세요, 고마워요. 아무것도 아무 데나 두고 싶지 않아서요.
 
 **Le vendeur** : 여기 있습니다, 좋은 저녁 되세요. 이 노트들이 대단한 일에 쓰일 것 같네요!
 
@@ -582,28 +582,28 @@
 
 **Tom** : 아직 있었어? 내가 건물에서 마지막인 줄 알았는데.
 
-**Élise** : 카잘 변호사가 제 보도를 한 단어씩 들어 보래. 도와줄 수 있어?
+**Élise** : 카잘 변호사님이 내 보도를 한 단어씩 들어 보라고 하셔서요. 도와줄 수 있어요?
 
 **Tom** : 물론이지. 첫 번째 대목을 파형이랑 같이 헤드폰으로 틀어 줄게.
 
-**Élise** : '내부 보고서에 따르면' 바로 뒤에서 멈춰 줘. 그래, 거기.
+**Élise** : '내부 보고서에 따르면' 바로 뒤에서 멈춰 줘요. 네, 거기요.
 
 **Tom** : 분명하게 말했어, 앞에 숨도 쉬고. 잘 들려.
 
-**Élise** : 그럼 유보 표현이 존재하는 거고 판사도 들을 수 있겠네.
+**Élise** : 그럼 유보 표현이 있는 거고 판사도 들을 수 있겠네요.
 
 **Tom** : 이 대목을 방송 날짜와 네 이름이 붙은 시간 기록 파일로 내보낼 수 있어.
 
-**Élise** : 좋아, 나디아가 변호인 자료에 첨부할 거야.
+**Élise** : 좋아요, 나디아가 변호인 자료에 첨부할 거예요.
 
 **Tom** : 두 번째 대목은? 더 길고 인터뷰 발췌가 들어 있어.
 
-**Élise** : 틀어 줘, 대신 배경음은 빼고. 단어 하나하나가 들리게.
+**Élise** : 틀어 줘요, 대신 배경음은 빼고요. 단어 하나하나가 들리게요.
 
 **Tom** : 네가 보스야. 밤샘용으로 샌드위치 하나 준비해 줄까?
 
-**Élise** : 천사네. 하지만 피클은 빼, 톰, 절대 피클은 안 돼.
+**Élise** : 천사네요. 하지만 피클은 빼요, 톰, 절대 피클은 안 돼요.
 
-**Tom** : 알겠어요, 까다로우신 아가씨. 오늘 밤엔 진실을 위해 듣자고.
+**Tom** : 알겠어, 까다로운 아가씨. 오늘 밤엔 진실을 위해 듣자고.
 
 *((엘리즈는 생각에 잠긴 채 새 노트를 펴고 첫 장에 쓴다. «내가 아는 것. 내가 모르는 것.»))*

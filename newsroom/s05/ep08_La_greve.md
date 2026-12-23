@@ -18,7 +18,7 @@
 
 **Nadia** : Vous avez vu le courriel de la direction du groupe ? Ils refusent la formule « responsabilité éditoriale pleine et entière ».
 
-**Gaspard** : Je l'ai lu deux fois, et j'ai espéré que la deuxième lecture dirait autre chose.
+**Gaspard** : Je l'ai lu deux fois, et j'espérais que la deuxième lecture dirait autre chose.
 
 **Yanis** : Ils proposent quoi, à la place ?
 
@@ -194,7 +194,7 @@
 
 **Marc-Antoine** : Je m'incline devant la majorité. Je ne ferai pas campagne contre, mais je lirai le message d'explication à ma façon.
 
-**Gaspard** : Je vous demande seulement qu'il soit fidèle au texte que nous aurons arrêté ensemble.
+**Gaspard** : Je te demande seulement qu'il soit fidèle au texte que nous aurons arrêté ensemble.
 
 **Marc-Antoine** : Vous avez ma parole. Je suis vaniteux, pas déloyal.
 
@@ -284,11 +284,11 @@
 
 **Gaspard** : Bien tourné. Et ne dis pas « nous nous battons » : on se bat contre un ennemi, or ils ne sont pas des ennemis, ce sont des interlocuteurs.
 
-**Élise** : Tu as raison, la nuance compte. Je corrige : « nous défendons ».
+**Élise** : Tu as raison, la nuance compte. Je retiens « nous défendons ».
 
 *(Le téléphone du standard sonne : c'est un appel de Bruxelles.)*
 
-**Josiane** : Gaspard, c'est Julien Brandt, depuis Bruxelles. Il demande à vous parler de toute urgence.
+**Josiane** : Gaspard, c'est Julien Brandt, depuis Bruxelles. Il demande à te parler de toute urgence.
 
 **Gaspard** : Passez-le-moi dans mon bureau. Nadia, tu viens avec moi.
 
@@ -395,7 +395,7 @@
 
 **Le médecin** : 요즘 일이 많으신가요?
 
-**Élise** : 일하는 방송국이 어수선한 시기를 지나고 있는데, 내 소관도 아닌 많은 일에 책임을 느끼고 있어요.
+**Élise** : 일하는 방송국이 어수선한 시기를 지나고 있는데, 제 소관도 아닌 많은 일에 책임을 느끼고 있어요.
 
 **Le médecin** : 이해합니다. 식사는 규칙적인가요? 커피는 드시나요?
 
@@ -421,7 +421,7 @@
 
 ### 장면 4. La salle d'attente — 진료소 대기실, 오후 세 시
 
-**La patiente** : 실례지만 의자에 있는 코트 당신 건가요? 앉아도 될까요?
+**La patiente** : 실례지만 의자에 있는 코트, 그쪽 거예요? 앉아도 될까요?
 
 **Élise** : 네, 물론이죠, 죄송해요, 치울게요.
 
@@ -463,7 +463,7 @@
 
 **Yanis** : 그럼 설명하죠. 공동 성명, 영상, 전날 방송 중 안내 멘트.
 
-**Marc-Antoine** : 야니스, 사전 설명이라는 생각이 훌륭하다는 건 인정해요. 하지만 청취율에 대한 내 걱정에 대한 답은 안 되네요.
+**Marc-Antoine** : 야니스, 사전 설명이라는 생각이 훌륭하다는 건 인정해요. 하지만 청취율에 대한 내 걱정은 그걸로 풀리지 않네요.
 
 **Tom** : 청취율은 돌아와요. 신뢰는 한번 떠나면 돌아오지 않고요.
 
@@ -523,7 +523,7 @@
 
 **Élise** : 마르크앙투안을 설득한 게 아니에요. 질문을 옮겨 놓았을 뿐이에요.
 
-**Clémence** : 같은 거야, 아가. 질문을 옮기는 게 이 직업이야.
+**Clémence** : 같은 거야, 얘야. 질문을 옮기는 게 이 직업이야.
 
 ### 장면 8. Le message de la veille — 스튜디오, 목요일 저녁
 
@@ -599,13 +599,13 @@
 
 **Gaspard** : 잘 다듬었군. 그리고 "싸운다"는 말은 쓰지 마. 싸움은 적을 향한 건데 그들은 적이 아니라 대화 상대니까.
 
-**Élise** : 맞아요, 뉘앙스가 중요하죠. 고칠게요. "지킵니다"로요.
+**Élise** : 맞아요, 뉘앙스가 중요하죠. "지킵니다"라는 말을 쓸게요.
 
 *(접수대 전화가 울린다. 브뤼셀에서 온 전화다.)*
 
 **Josiane** : 가스파르, 브뤼셀의 줄리앵 브랑이에요. 급히 통화하고 싶어 해요.
 
-**Gaspard** : 내 사무실로 돌려 주세요. 나디아, 같이 갑시다.
+**Gaspard** : 내 사무실로 돌려 주세요. 나디아, 같이 가지.
 
 **Nadia** : 갈게요. 엘리즈, 답글 마무리하고 정오 속보 때 보자.
 

@@ -80,7 +80,7 @@
 
 **Gaspard** : Et pourquoi es-tu restée ?
 
-**Clémence** : Parce que j'ai compris que partir était une réponse, mais pas forcément la meilleure. La clause de conscience protège ta dignité, pas la qualité du journal.
+**Clémence** : Parce que j'ai compris que partir était une réponse, mais pas forcément la meilleure. La clause de conscience protège ta dignité, pas la qualité de l'antenne.
 
 **Gaspard** : C'est une distinction que je n'avais pas faite.
 
@@ -132,7 +132,7 @@
 
 **L'estimateur** : C'est parfait, vous m'avez facilité le travail. Voyons : le lit, le bureau, les étagères. Le bureau en chêne, il se démonte ?
 
-**Élise** : En deux parties, oui. Je l'ai remonté moi-même la semaine dernière, avec l'aide de collègues.
+**Élise** : En deux parties, oui. Je l'ai remonté moi-même il y a quelques semaines, avec l'aide de collègues.
 
 **L'estimateur** : Bravo. Pour les cartons de livres, je vous recommande de ne pas les remplir à ras bord : ils sont trop lourds pour les manutentionnaires.
 
@@ -160,7 +160,7 @@
 
 **Marc-Antoine** : Gaspard, je peux entrer ? Je n'ai que cinq minutes avant mon antenne.
 
-**Gaspard** : Entrez. Vous avez l'air plus grave que d'habitude. Quelqu'un est mort ?
+**Gaspard** : Entre. Tu as l'air plus grave que d'habitude. Quelqu'un est mort ?
 
 **Marc-Antoine** : Non, mais le bruit court que vous songez à partir, avec la clause de conscience.
 
@@ -168,7 +168,7 @@
 
 **Marc-Antoine** : Écoutez-moi. J'ai passé des années à vous reprocher votre rigidité. Mais c'est elle qui m'a empêché de dire des bêtises à l'antenne.
 
-**Gaspard** : Venant de vous, c'est un compliment que je ne saurais accepter sans suspicion.
+**Gaspard** : Venant de toi, c'est un compliment que je ne saurais accepter sans suspicion.
 
 **Marc-Antoine** : Prenez-le comme vous voulez. Je ne suis pas là pour vous convaincre de rester, je suis là pour vous dire que, si vous partez, je ne le prendrai pas comme une défaite.
 
@@ -176,11 +176,11 @@
 
 **Marc-Antoine** : Et si vous restez, je vous promets d'arrêter de réécrire les titres de mes chroniques sans vous prévenir.
 
-**Gaspard** : Vous sous-entendez que je vous ai laissé faire pendant des années ?
+**Gaspard** : Tu sous-entends que je t'ai laissé faire pendant des années ?
 
 **Marc-Antoine** : Je dis que j'ai beaucoup de défauts, et que vous les avez tous supportés. C'est une forme de générosité.
 
-**Gaspard** : Merci, Marc-Antoine. C'est la première fois que vous me parlez sans détour.
+**Gaspard** : Merci, Marc-Antoine. C'est la première fois que tu me parles sans détour.
 
 **Marc-Antoine** : Ne vous y habituez pas. Mon antenne m'attend, et mon ego aussi.
 
@@ -270,7 +270,7 @@
 
 ### 장면 10. Les deux lettres — 가스파르의 사무실, 밤
 
-**Josiane** : Je vois de la lumière chez vous. Vous ne rentrez pas ?
+**Josiane** : Je vois de la lumière dans ton bureau. Tu ne rentres pas ?
 
 **Gaspard** : Je rédige deux lettres, Josiane. Une de démission, l'autre d'acceptation. Je ne sais pas encore laquelle j'enverrai.
 
@@ -278,23 +278,23 @@
 
 **Gaspard** : Je n'ai pas le droit de décider à la hâte. Trop de gens dépendent de ce choix.
 
-**Josiane** : Je vais vous dire ce que je pense, et je vous demande de ne pas me répondre tout de suite.
+**Josiane** : Je vais te dire ce que je pense, et je te demande de ne pas me répondre tout de suite.
 
 **Gaspard** : Soit. Je me tairai jusqu'au bout.
 
-**Josiane** : Si vous partez, nous apprendrons à fonctionner sans vous. Si vous restez, nous apprendrons à vous contredire davantage. Les deux sont bons pour nous.
+**Josiane** : Si tu pars, nous apprendrons à fonctionner sans toi. Si tu restes, nous apprendrons à te contredire davantage. Les deux sont bons pour nous.
 
-**Gaspard** : Vous me rendez la décision plus difficile en me rendant la perspective plus agréable.
+**Gaspard** : Tu me rends la décision plus difficile en me rendant la perspective plus agréable.
 
 **Josiane** : C'est le but. Je ne voulais pas qu'elle soit facile.
 
-**Gaspard** : Demain, le conseil répond à notre phrase. Je déciderai ce soir-là.
+**Gaspard** : Demain, le conseil répond à notre phrase. Je déciderai dès que je l'aurai lue.
 
-**Josiane** : Alors rentrez dormir, et laissez les deux lettres sur le bureau : elles ne se disputeront pas pendant la nuit.
+**Josiane** : Alors rentre dormir, et laisse les deux lettres sur le bureau : elles ne se disputeront pas pendant la nuit.
 
-**Gaspard** : Vous avez le sens de la formule. Bonne nuit, Josiane.
+**Gaspard** : Tu as le sens de la formule. Bonne nuit, Josiane.
 
-**Josiane** : Bonne nuit, patron. Et quoi que vous choisissiez, merci.
+**Josiane** : Bonne nuit, patron. Et quoi que tu choisisses, merci.
 
 ---
 
@@ -344,11 +344,11 @@
 
 **Gaspard** : 받아들이든가 말든가. 이 표현이 싫소. 선택권을 준다면서 선택할 방법은 다 빼앗으니까.
 
-**Bernard** : 짜증나시는 건 이해합니다. 하지만 답하시기 전에 숙고해 주세요.
+**Bernard** : 언짢으신 건 이해합니다. 하지만 답하시기 전에 숙고해 주세요.
 
 **Gaspard** : 숙고하겠소. 그리고 한 번도 생각해 본 적 없는 방안을 검토하겠소. 양심 조항 말이오.
 
-**Bernard** : 가스파르, 설마요. 퇴직금이 있긴 하지만 당신이 떠난다는 뜻입니다.
+**Bernard** : 가스파르, 설마요. 퇴직금이 나오긴 하지만 결국 떠나시는 겁니다.
 
 **Gaspard** : 떠난다는 게 아니라 결정하기 전에 법이 내게 무엇을 허용하는지 알고 싶다는 말이오.
 
@@ -388,7 +388,7 @@
 
 **Gaspard** : 왜 남았소?
 
-**Clémence** : 떠나는 건 하나의 대답이지만 반드시 최선은 아니란 걸 깨달았거든. 양심 조항은 네 존엄을 지켜 주지, 신문의 질을 지켜 주진 않아.
+**Clémence** : 떠나는 건 하나의 대답이지만 반드시 최선은 아니란 걸 깨달았거든. 양심 조항은 네 존엄을 지켜 주지, 방송의 질을 지켜 주진 않아.
 
 **Gaspard** : 내가 하지 못했던 구분이군.
 
@@ -440,7 +440,7 @@
 
 **L'estimateur** : 완벽하네요, 일을 쉽게 해 주셨어요. 보죠. 침대, 책상, 선반. 오크 책상은 분해되나요?
 
-**Élise** : 두 부분으로 분리돼요. 지난주에 동료들 도움으로 제가 직접 조립했어요.
+**Élise** : 두 부분으로 분리돼요. 몇 주 전에 동료들 도움으로 제가 직접 조립했어요.
 
 **L'estimateur** : 대단하세요. 책 상자는 가득 채우지 마세요. 운반 직원에게 너무 무겁거든요.
 
@@ -514,13 +514,13 @@
 
 **Clémence** : 미래를 향한 소박한 말, "안녕"이 아니라 "곧 봐요"라고 하는 거야. "다음 방송 때나 벤치에서나 어디서든 널 보길 바라."
 
-**Élise** : 지금 바로 선생님한테 해 봐도 될까요?
+**Élise** : 지금 바로 해 봐도 될까요?
 
 **Clémence** : 해 봐, 울지 않을게. 식 전에는 절대 안 울거든.
 
 **Élise** : 클레망스, 질문하기 전에 듣는 법을 가르쳐 주셔서 고마워요. 첫날 제 수첩에 커피를 쏟으신 게 기억나요. 알람 없는 아침들이 이어지길 바라요.
 
-**Clémence** : 벌써 나보다 잘하네. 고마워, 아가.
+**Clémence** : 벌써 나보다 잘하네. 고마워, 얘야.
 
 ### 장면 8. La contre-proposition — 사장실, 오후 네 시
 
@@ -548,7 +548,7 @@
 
 **Bernard** : 고맙습니다. 어느 쪽이든 저는 당신에게 빚이 있어요. 방송국을 버티게 해 주셨으니까.
 
-**Gaspard** : 서둘러 고마워하진 마시오. 아직 물에서 나온 게 아니니까.
+**Gaspard** : 서둘러 고마워하진 마시오. 아직 위기를 벗어난 게 아니니까.
 
 ### 장면 9. Sur le trottoir — 방송국 앞 인도, 저녁
 
@@ -596,7 +596,7 @@
 
 **Josiane** : 그게 목적이에요. 쉬운 결정이길 바라지 않았어요.
 
-**Gaspard** : 내일 이사회가 우리의 문장에 답합니다. 그날 저녁에 정하겠소.
+**Gaspard** : 내일 이사회가 우리의 문장에 답합니다. 답을 읽는 즉시 정하겠소.
 
 **Josiane** : 그럼 들어가 주무세요, 두 편지는 책상에 두고요. 밤새 서로 다투지는 않을 테니까요.
 

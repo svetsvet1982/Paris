@@ -170,7 +170,7 @@
 
 **La présidente** : Vos nom, âge et profession, pour le procès-verbal.
 
-**Élise** : Élise Varenne, vingt-neuf ans, journaliste à Radio Lanterne.
+**Élise** : Élise Varenne, trente ans, journaliste à Radio Lanterne.
 
 **La présidente** : Avez-vous un lien de parenté ou d'alliance avec l'une des parties ?
 
@@ -356,7 +356,7 @@
 
 ### 장면 2. La salle d'audience — salle numéro trois, 9 h
 
-**Josiane** : 방청석 자리예요. 우리는 두 번째 줄에 앉자.
+**Josiane** : 여기가 방청석 자리야. 우리는 두 번째 줄에 앉자.
 
 **Tom** : 봐, 구석구석 기자들이야. 기자회견인 줄 알겠어.
 
@@ -482,7 +482,7 @@
 
 **La présidente** : 조서를 위해 성명, 나이, 직업을 말하세요.
 
-**Élise** : 엘리즈 바렌, 스물아홉 살, 라디오 랑테른 기자입니다.
+**Élise** : 엘리즈 바렌, 서른 살, 라디오 랑테른 기자입니다.
 
 **La présidente** : 당사자 중 누구와 친족이나 인척 관계가 있습니까?
 

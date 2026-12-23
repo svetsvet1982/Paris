@@ -64,7 +64,7 @@
 
 **Clémence** : Alors on évite de l'empêcher, on le recadre. On ne l'interdit pas, on répond.
 
-**Gaspard** : Clémence, vous voulez présenter votre méthode à Marc-Antoine ? Trois étapes, c'est ça ?
+**Gaspard** : Clémence, tu veux présenter ta méthode à Marc-Antoine ? Trois étapes, c'est ça ?
 
 **Clémence** : Oui. Un : nommer le problème sans répéter le propos. Deux : refuser clairement. Trois : revenir aux faits.
 
@@ -78,11 +78,11 @@
 
 ### 장면 3. La ligne rouge — 스튜디오 B, 15시
 
-**Clémence** : Entraînons-nous. Je fais Marcellin, je glisse une généralité sur « ces gens-là ». Vous réagissez.
+**Clémence** : Entraînons-nous. Je fais Marcellin, je glisse une généralité sur « ces gens-là ». Tu réagis.
 
-**Marc-Antoine** : Je commence par nommer : « Madame, ce que vous venez de dire met en cause tout un groupe de personnes. »
+**Marc-Antoine** : Je commence par nommer : « Monsieur Marcellin, ce que vous venez de dire met en cause tout un groupe de personnes. »
 
-**Clémence** : Bien. Mais n'ajoutez pas de jugement sur moi, parlez du propos, pas de la personne.
+**Clémence** : Bien. Mais n'ajoute pas de jugement sur moi, parle du propos, pas de la personne.
 
 **Marc-Antoine** : Compris. Alors : « Je ne peux pas laisser passer cette généralisation, elle est injuste et elle n'est pas fondée. »
 
@@ -94,7 +94,7 @@
 
 **Marc-Antoine** : Et si l'invité répond : « Vous ne me laissez pas parler » ?
 
-**Clémence** : Vous répondez calmement : « Vous avez parlé pendant trois minutes, voici ma question. » Les chiffres du temps de parole sont là pour ça.
+**Clémence** : Tu réponds calmement : « Vous avez parlé pendant trois minutes, voici ma question. » Les chiffres du temps de parole sont là pour ça.
 
 **Élise** : Moi, je me demande si on ne devrait pas aussi dire que cette phrase est inacceptable.
 
@@ -102,7 +102,7 @@
 
 **Marc-Antoine** : Je la garde, celle-là. Elle est élégante.
 
-**Clémence** : Dernier point : respirez. Votre voix doit rester basse. Plus l'autre crie, plus vous baissez.
+**Clémence** : Dernier point : respire. Ta voix doit rester basse. Plus l'autre crie, plus tu baisses.
 
 **Marc-Antoine** : Merci, Clémence. Pour la première fois de ma vie, je redoute un peu une émission.
 
@@ -150,7 +150,7 @@
 
 **Josiane** : Ça veut dire : ça va, continuez. Je n'aurai pas à la dire souvent, j'espère.
 
-**Gaspard** : Je serai derrière vous. Si on franchit la ligne, je prends la décision d'éditeur, pas vous.
+**Gaspard** : Je serai derrière toi. Si on franchit la ligne, je prends la décision d'éditeur, pas toi.
 
 **Marc-Antoine** : Merci, patron. Ça me rassure de savoir que je ne porte pas tout.
 
@@ -391,9 +391,9 @@
 
 ### 장면 3. La ligne rouge — 스튜디오 B, 15시
 
-**Clémence** : 연습해 봐요. 제가 마르슬랭을 맡고 "그런 사람들"에 대한 일반화를 슬쩍 끼워 넣을게요. 당신이 반응하세요.
+**Clémence** : 연습해 봐요. 제가 마르슬랭을 맡고 "그런 사람들"에 대한 일반화를 슬쩍 끼워 넣을게요. 마르크앙투안이 반응해 봐요.
 
-**Marc-Antoine** : 이름부터 붙이죠. "부인, 방금 하신 말씀은 한 집단 전체를 문제 삼고 있습니다."
+**Marc-Antoine** : 이름부터 붙이죠. "마르슬랭 씨, 방금 하신 말씀은 한 집단 전체를 문제 삼고 있습니다."
 
 **Clémence** : 좋아요. 하지만 저에 대한 판단은 덧붙이지 말고 발언에 대해서만 말하세요, 사람 말고요.
 
@@ -463,7 +463,7 @@
 
 **Josiane** : 괜찮으니 계속하라는 뜻이에요. 자주 말할 일은 없길 바라요.
 
-**Gaspard** : 제가 뒤에 있겠습니다. 선을 넘으면 편집자 결정은 제가 하지, 당신이 하지 않습니다.
+**Gaspard** : 제가 뒤에 있겠습니다. 선을 넘으면 편집자 결정은 제가 합니다, 마르크앙투안 몫이 아닙니다.
 
 **Marc-Antoine** : 고마워요, 편집장님. 제가 전부 짊어지지 않는다는 걸 아니 안심이 되네요.
 
@@ -537,7 +537,7 @@
 
 ### 장면 8. Le standard — 조정실, 21시
 
-**Josiane** : 전화가 폭주해요. 양쪽에서 스무 통쯤요. 엘리즈, 하나 받아 줄래요?
+**Josiane** : 전화가 폭주해요. 양쪽에서 스무 통쯤요. 엘리즈, 하나 받아 줄래?
 
 **Élise** : 라디오 랑테른입니다, 안녕하세요. 엘리즈 바렌과 연결되셨습니다.
 
@@ -547,17 +547,17 @@
 
 **Un auditeur** : 납득되지 않네요. 편들기를 한 것 같아요.
 
-**Élise** : 우리는 후보 편을 든 게 아니라 한 집단에 대한 일반화를 두고 보지 않았어요. 서로 다른 일입니다.
+**Élise** : 우리는 후보 편을 든 게 아니라 한 집단 전체에 대한 일반화를 거부한 겁니다. 서로 다른 일입니다.
 
 **Un auditeur** : 그럴지도요. 해당 부분을 다시 들어 볼게요.
 
 **Élise** : 그러세요, 우리 사이트에 올라와 있어요. 전화 주셔서 감사합니다, 중요한 일이에요.
 
-**Josiane** : 잘했어요. 차분하고 정확하고 과하게 변명하지 않았어요. 정확히 그 어조예요.
+**Josiane** : 잘했어. 차분하고 정확하고 과하게 변명하지 않았어. 정확히 그 어조야.
 
 **Élise** : 고마워요. 말하고 싶어 하는 게 틀리지 않은 사람에게 안 된다고 하긴 힘들어요.
 
-**Josiane** : 거기서 일이 흥미로워지죠. 말할 권리가 모든 걸 말하게 두라는 뜻은 아니에요.
+**Josiane** : 거기서 일이 흥미로워지지. 말할 권리가 모든 걸 말하게 두라는 뜻은 아니야.
 
 **Tom** : 참고로 발췌분은 벌써 삼 분짜리로 편집했고, 투명성을 위해 전체본 링크도 달았어요.
 
@@ -585,7 +585,7 @@
 
 **Nadia** : 그리고 검증 자료를 공개했어요. 판단하려는 사람은 근거를 보고 판단할 수 있죠.
 
-**Gaspard** : 이게 기억할 점입니다. 사람이 아니라 발언을 거부하고, 항상 사실이 말하게 한다.
+**Gaspard** : 이게 기억할 점입니다. 사람이 아니라 발언을 거부하고, 항상 사실이 말하게 하는 겁니다.
 
 **Marc-Antoine** : 그 순간이 마음에 들진 않았지만 잘했다고 생각합니다.
 
@@ -593,22 +593,22 @@
 
 ### 장면 10. Sur le trottoir — 방송국 앞, 22시 15분
 
-**Yanis** : 엘리즈, 잠깐 시간 있어요? 생방송 중에 무서웠다고 말하고 싶었어요.
+**Yanis** : 엘리즈, 잠깐 시간 있어? 생방송 중에 무서웠다고 말하고 싶었어.
 
 **Élise** : 나도 그랬어요, 야니스. 그런 순간은 늘 남에게 일어난다고 생각하죠.
 
-**Yanis** : 부모님은 제가 네 살 때 프랑스에 오셨어요. 듣고 있으면서 부모님 생각을 했어요.
+**Yanis** : 부모님은 내가 네 살 때 프랑스에 오셨어. 듣고 있으면서 부모님 생각을 했어.
 
 **Élise** : 말해 줘서 고마워요. 이야기하고 싶어요? 강요하진 않을게요.
 
-**Yanis** : 조금요. 도움이 된 건 나디아의 대답이었어요, 사실로 하는. 분노 없이 그냥 사실이요.
+**Yanis** : 조금. 도움이 된 건 나디아의 대답이었어, 사실로 하는. 분노 없이 그냥 사실.
 
 **Élise** : 사실은 고함보다 더 단단해요, 손짓 한 번으로 쓸어 낼 수 없으니까요.
 
-**Yanis** : 그걸로 정말 사람들 생각을 바꿀 수 있다고 믿어요?
+**Yanis** : 그걸로 정말 사람들 생각을 바꿀 수 있다고 믿어?
 
 **Élise** : 전부는 아니죠. 하지만 상처 주는 말 앞에서 누군가가 혼자라고 느끼지 않게는 할 수 있어요. 그것만으로도 큰일이에요.
 
-**Yanis** : 지하철역까지 바래다줄까요? 늦었어요.
+**Yanis** : 지하철역까지 바래다줄까? 늦었어.
 
-**Élise** : 좋아요. 그리고 내일 커피 살게요, 오늘 밤 아주 잘했으니까.
+**Élise** : 좋아요. 그리고 내일 커피 살게요, 오늘 밤 아주 잘했으니까요.

@@ -20,7 +20,7 @@
 
 **Julien** : Je sors d'un échange avec les ressources humaines du groupe. Mon contrat de correspondant ne sera pas renouvelé : il s'arrête dans cinq jours, trois jours avant la réunion.
 
-**Nadia** : Ils vous l'ont annoncé comme ça, au téléphone, sans en avertir la rédaction ?
+**Nadia** : Ils te l'ont annoncé comme ça, au téléphone, sans en avertir la rédaction ?
 
 **Julien** : Ils parlent d'une « rationalisation des implantations à l'étranger ». Mon bureau coûte cher, c'est vrai.
 
@@ -32,11 +32,11 @@
 
 **Julien** : Un peu moins de deux cent mille euros par an, avec le loyer, la liaison satellite et mon salaire.
 
-**Gaspard** : Deux cent mille euros pour regarder ce qui se décide dans les couloirs du Conseil. Ils ne mesurent pas ce qu'ils éteignent.
+**Gaspard** : Deux cent mille euros pour regarder ce qui se décide dans les couloirs de ces réunions. Ils ne mesurent pas ce qu'ils éteignent.
 
 **Julien** : Je vous le dis aussi parce que la réunion des ministres de la Défense des pays alliés se tient dans huit jours. Je suis le seul de la station sur place.
 
-**Nadia** : Vous voulez que nous vous défendions pour votre poste, ou pour la couverture ?
+**Nadia** : Tu veux qu'on te défende pour ton poste, ou pour la couverture ?
 
 **Julien** : Pour la couverture. Pour mon poste, je me débrouillerai.
 
@@ -222,7 +222,7 @@
 
 **Gaspard** : Il ne cédera pas pour Julien, mais pour la couverture des trois semaines, oui. Il est plus malin qu'il n'en a l'air.
 
-**Mathilde** : Alors nous avons trois semaines pour trouver une autre solution, une mutualisation avec un autre média, peut-être.
+**Mathilde** : Alors nous aurons trois semaines pour trouver une autre solution, une mutualisation avec un autre média, peut-être.
 
 **Gaspard** : Une mutualisation, c'est une idée. Sans promettre quoi que ce soit, étudions-la sérieusement.
 
@@ -266,7 +266,7 @@
 
 **Élise** : Je note cette phrase, elle est trop belle pour que je la laisse passer.
 
-**Mathilde** : Allez, au travail. Une semaine, ce n'est pas long.
+**Mathilde** : Allez, au travail. Cinq jours, ce n'est pas long.
 
 **Julien** : Je vous rappelle demain avec les premiers éléments. Bonne soirée à tous.
 
@@ -276,7 +276,7 @@
 
 **Yanis** : Lis-le à voix haute, je te dirai à quel moment je décroche.
 
-**Élise** : « Dans une semaine, des ministres se réuniront à Bruxelles pour décider qui paiera quoi pour la défense commune. »
+**Élise** : « Dans cinq jours, des ministres se réuniront à Bruxelles pour décider qui paiera quoi pour la défense commune. »
 
 **Yanis** : Bon début. « Qui paiera quoi », c'est concret. Après ?
 
@@ -346,11 +346,11 @@
 
 **Julien** : 임대료와 위성 회선, 제 급여를 합쳐 연 이십만 유로가 조금 안 됩니다.
 
-**Gaspard** : 이사회 복도에서 결정되는 걸 지켜보는 데 이십만 유로라. 그들은 자기들이 무엇을 끄는지 가늠도 못 하는군.
+**Gaspard** : 그 회의 복도에서 결정되는 걸 지켜보는 데 이십만 유로라. 그들은 자기들이 무엇을 끄는지 가늠도 못 하는군.
 
 **Julien** : 이 말씀을 드리는 이유는 동맹국 국방장관 회의가 팔 일 뒤라서이기도 해요. 현지에 있는 방송국 사람은 저뿐입니다.
 
-**Nadia** : 직책 때문에 변호해 주길 바라세요, 취재 때문에요?
+**Nadia** : 자리를 지켜 주길 바라는 거예요, 취재를 지켜 주길 바라는 거예요?
 
 **Julien** : 취재 때문에요. 제 자리는 제가 알아서 하겠습니다.
 
@@ -490,7 +490,7 @@
 
 **Julien** : 알지만 두 번째 취재원의 확인 없이는 말할 수 없어요. 제 원칙입니다.
 
-**Nadia** : 우리도 공유하는 원칙이네요. 팔 일 안에 다른 어떤 취재원을 기대하나요?
+**Nadia** : 우리도 공유하는 원칙이네요. 팔 일 안에 다른 어떤 취재원을 기대해요?
 
 **Julien** : 한 대표단의 자문관, 연구소 전문가, 그리고 산업계 책임자요. 각자 이해관계가 있어서 교차 확인합니다.
 
@@ -538,7 +538,7 @@
 
 **Mathilde** : 그럼 다른 해법을 찾을 시간이 삼 주 있네요. 다른 매체와의 공동 운영 같은 거요.
 
-**Gaspard** : 공동 운영은 하나의 생각이군요. 약속은 하지 않고 진지하게 검토해 봅시다.
+**Gaspard** : 공동 운영, 생각해 볼 만하군요. 약속은 하지 않고 진지하게 검토해 봅시다.
 
 ### 장면 8. La décision de Bernard — 사장실, 월요일 아침
 
@@ -580,27 +580,27 @@
 
 **Élise** : 그 말은 적어 둘게요, 그냥 넘기기엔 너무 좋은 말이에요.
 
-**Mathilde** : 자, 일하자. 일주일은 길지 않아.
+**Mathilde** : 자, 일하자. 닷새는 길지 않아.
 
 **Julien** : 내일 첫 소식 들고 다시 전화할게요. 모두 좋은 저녁 보내세요.
 
 ### 장면 10. Le papier d'explication — 편집국, 월요일 저녁
 
-**Élise** : 야니스, 네 눈이 필요해. 회의 전날 내보낼 이 분짜리 해설을 쓰고 있어. 명확한지 말해 줘.
+**Élise** : 야니스, 눈이 필요해요. 회의 전날 내보낼 이 분짜리 해설을 쓰고 있어요. 명확한지 말해 줘요.
 
-**Yanis** : 소리 내어 읽어 주세요, 어디서 흥미가 떨어지는지 말씀드릴게요.
+**Yanis** : 소리 내서 읽어 봐, 어디서 흥미가 떨어지는지 말해 줄게.
 
-**Élise** : "일주일 뒤, 장관들이 브뤼셀에 모여 공동 방위에 누가 무엇을 낼지 결정합니다."
+**Élise** : "닷새 뒤, 장관들이 브뤼셀에 모여 공동 방위에 누가 무엇을 낼지 결정합니다."
 
-**Yanis** : 좋은 시작이에요. "누가 무엇을 낼지"는 구체적이죠. 그다음은요?
+**Yanis** : 좋은 시작이야. "누가 무엇을 낼지"는 구체적이네. 그다음은?
 
 **Élise** : "어떤 이들은 군사 예산을 늘려야 한다고 말합니다. 다른 이들은 사회·민간 지출을 지켜야 한다고 말합니다."
 
-**Yanis** : 추상적이지 않게 수치를 하나 넣을 수도 있겠어요.
+**Yanis** : 추상적이지 않게 수치를 하나 넣을 수도 있겠어.
 
-**Élise** : 아직은 아니야, 줄리앵이 취재원 둘을 못 구했어. 대신 "국부 대비 비율로 표시된 금액은 확인되지 않았습니다"라고 쓸게.
+**Élise** : 아직은 아니에요, 줄리앵이 취재원 둘을 못 구했어요. 대신 "국부 대비 비율로 표시된 금액은 확인되지 않았습니다"라고 쓸게요.
 
-**Yanis** : 진지하지만 지루하진 않네요. 두 진영 문장은 유지할래요, 양쪽 댓글러가 다 좋아할 거예요.
+**Yanis** : 진지한데 지루하진 않네. 두 진영 문장은 유지할래, 양쪽 댓글러가 다 좋아할 거야.
 
 **Nadia** : 어깨 너머로 들었어. "어떤 이들"과 "다른 이들"을 논거로 바꿔. 한쪽엔 안보와 주권, 다른 쪽엔 사회적 비용.
 
@@ -610,6 +610,6 @@
 
 **Yanis** : "아직 모르는 것"은 좋은 팟캐스트 제목이 되겠어요.
 
-**Élise** : 주간 코너로 쓸 수도 있겠네. 가스파르의 동의를 받아서 이어 가 보자.
+**Élise** : 주간 코너로 쓸 수도 있겠네요. 가스파르의 동의를 받아서 이어 가 봐요.
 
 **Nadia** : 소 앞에 쟁기를 매지는 말자, 순서대로 하자고. 먼저 원고부터 써.

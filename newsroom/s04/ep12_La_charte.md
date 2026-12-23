@@ -134,7 +134,7 @@
 
 **Yanis** : D'accord. Je pensais être plus radical, mais je vois que la rigueur est une arme plus solide.
 
-**Gaspard** : Article trois adopté. Yanis, vous venez de gagner un point de maturité.
+**Gaspard** : Article trois adopté. Yanis, tu viens de gagner un point de maturité.
 
 **Yanis** : Je le garde pour la fin de l'année. Pour ma prochaine augmentation.
 
@@ -156,7 +156,7 @@
 
 **Mathilde** : Oui, ceux qui disent qu'il faut investir davantage pour dissuader, et ceux qui craignent une course aux armements.
 
-**Nadia** : Et l'affaire de l'enregistrement du ministre touche à ce débat de plein fouet.
+**Nadia** : Et l'affaire de l'enregistrement du ministre touche ce débat de plein fouet.
 
 **Mathilde** : Précisément : un faux sur une question aussi sensible empoisonne le débat réel. Il faut séparer les deux.
 
@@ -208,7 +208,7 @@
 
 **Marc-Antoine** : Une blague pour dix-sept plaintes, c'est un ratio très honorable, vu le nombre d'auditeurs.
 
-**Gaspard** : Marc-Antoine, je vous aime bien, mais ce n'est pas une question de pourcentage.
+**Gaspard** : Marc-Antoine, je t'aime bien, mais ce n'est pas une question de pourcentage.
 
 **Anne-Sophie** : Je reformule le désaccord : Marc-Antoine veut préserver la légèreté ; Nadia veut protéger les personnes.
 
@@ -272,9 +272,9 @@
 
 **Anne-Sophie** : Ici, en bas, après la signature de Gaspard. Chacun ensuite pourra signer, s'il le souhaite.
 
-**Élise** : Je signe en dernier, alors, si je peux. C'est la plus récente d'entre vous.
+**Élise** : Je signe en dernier, alors, si je peux. Je suis la dernière arrivée.
 
-**Clémence** : Sers-toi du stylo de Gaspard, il porte chance. Il a signé tous les articles que j'ai jamais aimés.
+**Clémence** : Sers-toi du stylo de Gaspard, il porte chance. Il a signé tous les articles que j'ai aimés.
 
 **Gaspard** : Ce stylo a surtout signé des notes de frais. Mais soit, prends-le.
 
@@ -296,7 +296,7 @@
 
 **Bernard** : Du crémant pour tout le monde, et des jus de fruits pour ceux qui n'en veulent pas.
 
-**Tom** : Pour moi, juste de l'eau chaude au miel. Le pharmacien m'a mis au régime.
+**Tom** : Pour moi, juste de l'eau chaude au miel. Le pharmacien m'a conseillé des boissons tièdes.
 
 **Le serveur** : Bien sûr. Ensuite, voici la carte. Pour les plats, je vous conseille le bœuf bourguignon et le poisson du jour.
 
@@ -359,9 +359,9 @@
 
 **Gaspard** : 괜찮아요. 오늘은 편집국 헌장을 씁니다. 토론은 안소피가 진행해요.
 
-**Anne-Sophie** : 감사해요. 제 역할은 간단해요. 제안하고, 반대를 듣고, 요약하고, 각자가 그 문장으로 지낼 수 있는지 확인하는 거예요.
+**Anne-Sophie** : 감사해요. 제 역할은 간단해요. 제안하고, 반대를 듣고, 요약하고, 각자가 그 문구를 받아들일 수 있는지 확인하는 거예요.
 
-**Clémence** : "함께 지낼 수 있다"지 "열광한다"가 아니군요. 합의의 좋은 정의네요.
+**Clémence** : "받아들일 수 있다"지 "열광한다"가 아니군요. 합의의 좋은 정의네요.
 
 **Anne-Sophie** : 그렇습니다. 완벽한 만장일치가 아니라 강한 반대가 없는 상태를 찾는 거죠.
 
@@ -371,7 +371,7 @@
 
 **Nadia** : 소리 지를 일은 줄고, 거부 말고 다른 대안을 내게 만드네요. 이 규칙을 채택하겠어요.
 
-**Yanis** : 칠판에 손으로 쓸까요, 제가 바로 화면에 칠까요?
+**Yanis** : 칠판에 손으로 쓸까요, 제가 바로 화면에 입력할까요?
 
 **Anne-Sophie** : 화면에요, 모두가 볼 수 있게. 기억할 수 있도록 조항은 최대 일곱 개로 제안합니다.
 
@@ -401,7 +401,7 @@
 
 **Le pharmacien** : 이 약은 괜찮아요. 하지만 기침이 일주일 넘게 가면 진료를 받으세요.
 
-**Tom** : 알겠어요. 시럽이랑 알약 합쳐서 얼마예요?
+**Tom** : 알겠어요. 시럽이랑 목캔디 합쳐서 얼마예요?
 
 **Le pharmacien** : 11유로 80센트예요. 환급을 위해 건강보험 카드를 대시겠어요?
 
@@ -471,7 +471,7 @@
 
 **Yanis** : 동의해요. 더 급진적이어야 한다고 생각했는데, 엄밀함이 더 단단한 무기라는 걸 알겠어요.
 
-**Gaspard** : 제3조 채택. 야니스, 성숙함 점수를 하나 얻었군요.
+**Gaspard** : 제3조 채택. 야니스, 성숙함 점수를 하나 얻었네.
 
 **Yanis** : 연말까지 보관할게요. 다음 월급 인상 때 쓰려고요.
 
@@ -537,7 +537,7 @@
 
 ### 장면 7. Article cinq : l'humour — 대회의실, 13시 30분
 
-**Anne-Sophie** : 제5조, 방송의 어조입니다. 마르크앙투안이 제안이 있다고 알아요.
+**Anne-Sophie** : 제5조, 방송의 어조입니다. 마르크앙투안이 제안이 있다고 들었어요.
 
 **Marc-Antoine** : 네. 유머를 보호하고 싶어요. 유머가 없으면 라디오는 호적 대장이 됩니다.
 
@@ -587,7 +587,7 @@
 
 **Gaspard** : 일곱 개라고 했지만, 번호 없는 서문으로 받아들입니다.
 
-**Anne-Sophie** : 모두 이 문서로 지낼 수 있습니까? 아니라면 손을 드세요.
+**Anne-Sophie** : 모두 이 문서를 받아들일 수 있습니까? 아니라면 손을 드세요.
 
 **Nadia** : 손 든 사람이 없네요. 심지어 웃는 사람도 한둘 있고요.
 
@@ -619,7 +619,7 @@
 
 **Yanis** : 사진 찍어야 해요. SNS용이 아니라 우리끼리요.
 
-**Tom** : 제가 찍을게요. 렌즈 보시고 웃으시고 자랑스러운 일을 하나 떠올려요.
+**Tom** : 제가 찍을게요. 렌즈를 보고 웃고, 자랑스러운 일을 하나 떠올리세요.
 
 **Bernard** : 오늘 저녁에 모두 식사에 초대합니다. 드릴 말씀이 하나 있어요.
 
@@ -633,7 +633,7 @@
 
 **Bernard** : 모두에게 크레망, 원치 않는 분에게는 과일 주스로 주세요.
 
-**Tom** : 저는 꿀 탄 뜨거운 물만요. 약사가 저를 식이요법에 넣었어요.
+**Tom** : 저는 꿀 탄 뜨거운 물만요. 약사가 따뜻한 음료를 권했거든요.
 
 **Le serveur** : 알겠습니다. 이어서 메뉴입니다. 요리는 부르고뉴식 소고기 찜과 오늘의 생선을 추천드려요.
 

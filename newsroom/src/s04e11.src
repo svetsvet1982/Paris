@@ -24,9 +24,9 @@ Nadia: Alors nous rectifions dès aujourd'hui, avec la même visibilité que l'e
 Yanis: Je m'y mets. Et je documente aussi comment j'ai fait l'erreur, pour que cela ne se reproduise pas. || 시작할게요. 그리고 어떻게 실수했는지도 기록해서 되풀이되지 않게 하겠어요.
 
 ## 2. Comment c'est arrivé — 회의실, 월요일 9시
-Gaspard: Nadia m'a prévenu. Yanis, expliquez-nous clairement ce qui s'est passé, sans vous excuser trois fois. || 나디아에게 들었어요. 야니스, 세 번씩 사과하지 말고 무슨 일이 있었는지 분명히 설명해 주세요.
+Gaspard: Nadia m'a prévenu. Yanis, explique-nous clairement ce qui s'est passé, sans t'excuser trois fois. || 나디아에게 들었어요. 야니스, 세 번씩 사과하지 말고 무슨 일이 있었는지 분명히 설명해 줘.
 Yanis: Les données venaient d'un outil étranger, qui affiche l'heure universelle par défaut. || 데이터는 해외 도구에서 왔는데, 그 도구는 기본으로 세계 표준시를 보여 줘요.
-Gaspard: Et vous avez comparé ces heures avec les nôtres, qui sont en heure locale, sans convertir ? || 그런데 그 시각을 우리 현지 시각과 변환 없이 비교한 겁니까?
+Gaspard: Et tu as comparé ces heures avec les nôtres, qui sont en heure locale, sans convertir ? || 그런데 그 시각을 우리 현지 시각과 변환 없이 비교한 거야?
 Yanis: Oui. Je n'ai pas vu la petite mention « UTC » en haut de la colonne. C'est une erreur de lecture. || 네. 열 위쪽의 "UTC"라는 작은 표시를 못 봤어요. 읽기 실수예요.
 Nadia: Et moi, j'ai validé le tableau parce qu'il était cohérent avec ce que nous espérions. Voilà mon erreur. || 그리고 나는 우리가 바라던 것과 일치해서 표를 승인했어. 그게 내 잘못이야.
 Gaspard: Ce biais de confirmation est dangereux. Nous aurions dû nous méfier d'un résultat trop confortable. || 그 확증 편향은 위험해요. 지나치게 편한 결과를 의심했어야 합니다.
@@ -51,7 +51,7 @@ L'internaute: Vous allez dire quoi, alors, sans me nommer ? || 그럼 저를 부
 Élise: Que nous avons confondu deux horaires, que le compte désigné n'a aucun lien politique, et que nous présentons nos excuses. || 시각 두 개를 혼동했고, 지목된 계정은 정치적 관련이 없으며, 사과한다고요.
 L'internaute: Bon... Je préfère ça. Mais je veux lire le texte avant que vous le disiez à la radio. || 음... 그게 낫네요. 하지만 방송 전에 그 문구를 먼저 읽고 싶습니다.
 Élise: Je vous l'envoie dans l'heure. Si un mot vous gêne, dites-le-moi, nous en discuterons. || 한 시간 안에 보내 드릴게요. 거슬리는 단어가 있으면 말씀하세요, 논의하겠습니다.
-L'internaute: D'accord. Merci d'avoir appelé, d'autres auraient seulement publié un petit correctif en bas de page. || 알겠어요. 전화해 줘서 고마워요, 다른 곳은 페이지 맨 아래에 작은 정정만 달았을 거예요.
+L'internaute: D'accord. Merci d'avoir appelé, d'autres auraient seulement publié un petit correctif en bas de page. || 알겠어요. 전화 주셔서 고마워요, 다른 곳은 페이지 맨 아래에 작은 정정만 달았을 거예요.
 Élise: Ce n'est pas notre façon de faire. Une erreur dite à voix haute se corrige à voix haute. || 그건 저희 방식이 아닙니다. 소리 내어 말한 오류는 소리 내어 바로잡아야죠.
 
 ## 4. L'appel du parti — 편집장실, 월요일 12시
@@ -84,7 +84,7 @@ Nadia: Il faut le nommer, puisqu'on l'avait accusé à tort. La justice, c'est d
 Élise: Alors : « Ce compte n'a aucun lien avec ce mouvement. » Puis la dernière phrase, sur la méthode. || 그럼 "이 계정은 이 운동과 아무 관련이 없습니다." 그리고 마지막 문장은 방법에 대해서요.
 Nadia: Oui : « Désormais, tout horaire sera vérifié par deux personnes avant d'être diffusé. » Une promesse concrète. || 그래: "앞으로 모든 시각은 방송 전 두 사람이 확인하겠습니다." 구체적인 약속이야.
 Yanis: Je peux lire ça à voix haute ? J'ai besoin d'entendre comment ça sonne quand c'est mon erreur. || 소리 내어 읽어 봐도 돼요? 제 실수일 때 어떻게 들리는지 들어 봐야겠어요.
-Élise: Vas-y. Mais ce sera Marc-Antoine qui lira à l'antenne, pas toi : c'est la voix de la rédaction. || 읽어 봐. 하지만 방송에서 읽는 건 마르크앙투안이야, 네가 아니라. 편집국의 목소리니까.
+Élise: Vas-y. Mais ce sera Marc-Antoine qui lira à l'antenne, pas toi : c'est la voix de la rédaction. || 읽어 봐요. 하지만 방송에서 읽는 건 마르크앙투안이에요, 야니스가 아니라요. 편집국의 목소리니까요.
 
 ## 6. Au marché — 시장, 화요일 아침 6시 30분
 > Élise passe au marché avant le journal du matin pour acheter des fruits pour son voyage de demain. || 엘리즈는 아침 뉴스 전에 내일 여행길에 가져갈 과일을 사러 시장에 들른다.
@@ -95,7 +95,7 @@ La marchande: Six euros la barquette de cinq cents grammes, et oui, elles vienne
 La marchande: Des granny, c'est très acidulé, ou des gala, plus doux. Vous les mangez comment ? || 그래니 스미스는 아주 새콤하고 갈라는 더 달아요. 어떻게 드실 거예요?
 Élise: Demain, dans l'avion, à la main, avec un café. Alors des gala, ce sera plus agréable. || 내일 비행기에서 손에 들고 커피와 함께 먹을 거예요. 그럼 갈라가 더 좋겠네요.
 La marchande: Un kilo ? Ça vous fait neuf euros pour le tout, fraises comprises. || 1킬로로 할까요? 딸기 포함해서 전부 9유로 되겠어요.
-Élise: Neuf euros ? Vous êtes sûre ? J'aurais cru douze avec les fraises. || 9유로요? 확실해요? 딸기 포함하면 12유로일 줄 알았어요.
+Élise: Neuf euros ? Vous êtes sûre ? J'aurais cru dix avec les fraises. || 9유로요? 확실해요? 딸기 포함하면 10유로일 줄 알았어요.
 La marchande: Ah, vous avez raison, je me suis trompée. Les pommes, quatre euros, plus six, ça fait dix. || 아, 맞네요, 제가 틀렸어요. 사과 4유로 더하기 6유로면 10유로예요.
 Élise: Dix euros, ça me paraît correct. Vous voyez, tout le monde peut se tromper dans les additions. || 10유로, 맞는 것 같아요. 보세요, 누구나 계산에서 틀릴 수 있어요.
 La marchande: Et le plus important, c'est de le dire quand on s'en aperçoit. Voilà votre sac. || 그리고 알았을 때 말하는 게 가장 중요하죠. 봉지 여기 있어요.
@@ -129,7 +129,7 @@ L'auditeur: Bonjour. Je voulais dire que j'ai apprécié votre rectificatif. Rar
 Marc-Antoine: Merci, monsieur Perrin. Mais vous auriez préféré qu'il n'y ait pas d'erreur, je suppose ? || 감사합니다, 페랭 씨. 하지만 오류가 아예 없는 편이 좋으셨겠죠?
 L'auditeur: Évidemment. Mais une erreur reconnue vaut mieux qu'un silence. Continuez comme ça. || 당연하죠. 그래도 인정한 오류가 침묵보다 낫습니다. 계속 그렇게 하세요.
 Anne-Sophie: Merci beaucoup. Et nous vous rappelons que vous pouvez nous écrire pour toute question. || 대단히 감사합니다. 그리고 질문이 있으면 언제든 편지를 보내 주셔도 됩니다.
-Marc-Antoine: Nous reviendrons sur l'enregistrement dans notre prochain point. Restez avec nous. || 다음 코너에서 그 녹음 건으로 돌아오겠습니다. 채널 고정해 주세요.
+Marc-Antoine: Nous reviendrons sur l'enregistrement dans notre prochain point. Restez avec nous. || 다음 코너에서 그 녹음 건으로 돌아오겠습니다. 계속 함께해 주세요.
 Josiane: Antenne coupée. Propre, net, humain. Bravo à tous les deux. || 방송 종료. 깔끔하고 명료하고 인간적이었어요. 두 분 다 잘했어요.
 Marc-Antoine: Humain ? Le mot me flatte et m'inquiète à la fois. || 인간적이라고요? 기쁘기도 하고 걱정되기도 하는 말이네요.
 
@@ -138,8 +138,8 @@ Gaspard: Les réactions sont arrivées. Nadia, le bilan ? J'attends une lecture 
 Nadia: Quarante-deux messages positifs, onze négatifs, dont huit disent que nous aurions dû nous taire. || 긍정 42건, 부정 11건이고, 그중 8건은 입을 다물었어야 한다는 내용이에요.
 Yanis: Et l'internaute a écrit. Il remercie, il dit qu'on lui a rendu son nom. || 그리고 그 사용자가 메일을 보냈어요. 감사하다고, 이름을 되찾아 줬다고요.
 Élise: Je lui ai répondu pour lui demander s'il voulait que nous supprimions notre tableau en ligne. || 제가 답장해서 온라인 표를 삭제하길 원하는지 물었어요.
-Gaspard: Il le veut ? Alors supprimez-le, puisque nous l'avons corrigé et republié sans son compte. || 원한답니까? 그럼 삭제하세요, 정정해서 그 계정 없이 다시 올렸으니까요.
-Clémence: Je suis fière de vous, tous. Une rédaction se juge à sa manière de se tromper, pas à sa perfection. || 모두가 자랑스러워요. 편집국은 완벽함이 아니라 틀렸을 때의 태도로 평가받아요.
+Gaspard: Il le veut ? Alors supprime-le, puisque nous l'avons corrigé et republié sans son compte. || 원한대? 그럼 삭제해, 정정해서 그 계정 없이 다시 올렸으니까요.
+Clémence: Je suis fière de vous tous. Une rédaction se juge à sa manière de se tromper, pas à sa perfection. || 모두가 자랑스러워요. 편집국은 완벽함이 아니라 틀렸을 때의 태도로 평가받아요.
 Nadia: Je propose qu'on écrive cette règle noir sur blanc dans la future charte : « Rectifier vite, clairement, à la même place. » || 앞으로 만들 헌장에 이 규칙을 명문화하자고 제안해요. "빠르고 분명하게, 같은 자리에서 정정한다."
 Gaspard: Adopté, dans le principe. Nous en parlerons jeudi quand nous écrirons la charte. || 원칙상 채택합니다. 목요일에 헌장을 쓸 때 논의하죠.
 Yanis: Je veux ajouter une règle : toute conversion de fuseau horaire est vérifiée à la main, deux fois. || 규칙을 하나 추가하고 싶어요. 시간대 변환은 손으로 두 번 확인한다는 거요.

@@ -102,7 +102,7 @@
 | Je n'ai pas saisi la fin. | B2 | [되묻기] 끝부분을 못 알아들었어요 | 8 |
 | Je ne céderai pas dans la minute | C1 | [협상] 그 자리에서 굴복하지는 않겠습니다 | 6 |
 | Je ne dirai jamais que tout ira bien. | B2 | [공감] 다 잘될 거라곤 말하지 않겠습니다 | 12 |
-| Je ne dis pas jamais, je dis pas encore. | B2 | [토론] 영원히가 아니라 아직이라는 겁니다 | 10 |
+| Je ne dis pas « jamais », je dis « pas encore ». | B2 | [토론] 영원히가 아니라 아직이라는 겁니다 | 10 |
 | Je ne dis pas non, mais je ne dis pas oui | B2 | [협상] 거절도 승낙도 아닙니다 | 6 |
 | Je ne minimise pas | B2 | [대응] 축소하려는 게 아닙니다 | 6 |
 | Je ne peux pas écarter l'hypothèse de... | C1 | [반박] ~의 가능성을 배제할 수 없다 | 9 |
@@ -189,7 +189,7 @@
 | poser ça à plat | B2 | [협상] 정리해서 펼쳐 놓다 | 2 |
 | Pour faire simple, ... | B2 | [설명] 간단히 말해, ... | 3 |
 | Pourquoi le document n'a-t-il pas la même police ? | B2 | [검증] 왜 서체가 다르죠? | 4 |
-| Pourrait-on s'asseoir plus loin du haut-parleur ? | B1 | [카페] 스피커에서 좀 먼 자리에 앉을 수 있을까요? | 10 |
+| Pourrait-on s'asseoir un peu plus loin du haut-parleur ? | B1 | [카페] 스피커에서 좀 먼 자리에 앉을 수 있을까요? | 10 |
 | Pouvez-vous m'aider à comprendre ? | B2 | [질문] 이해하도록 도와주시겠어요? | 9 |
 | Pouvez-vous me confirmer par retour de courrier ? | B2 | [전화] 회신으로 확인해 주실 수 있나요? | 5 |
 | Pouvez-vous me relire la phrase clé, mot pour mot ? | B2 | [확인] 핵심 문장을 한 글자씩 다시 읽어 주실 수 있나요? | 8 |
@@ -200,9 +200,9 @@
 | prendre rendez-vous avec | A2 | [예약] ~와 약속을 잡다 | 7 |
 | prendre son temps | B1 | [대화] 천천히 하다 | 9 |
 | un prêt personnel | B1 | [은행] 개인 대출 | 11 |
-| Prévenez-nous vingt-quatre heures à l'avance | B1 | [예약] 24시간 전에 알려 주세요 | 3 |
+| Prévenez-nous au moins vingt-quatre heures à l'avance | B1 | [예약] 24시간 전에 알려 주세요 | 3 |
 | une promesse d'effort maximal | C1 | [약속] 최대한 노력하겠다는 약속 | 3 |
-| protection des sources | B2 | [법률] 취재원 보호 | 7 |
+| la protection de ses sources | B2 | [법률] 취재원 보호 | 7 |
 | Puis-je résumer ce qu'on s'est dit ? | B2 | [합의] 우리가 말한 걸 정리해도 될까요? | 2 |
 | **Q** | | | |
 | Quand faudrait-il se décider ? | B2 | [집] 언제까지 결정해야 하나요? | 8 |

@@ -26,7 +26,7 @@
 
 **Mathilde** : Oui. Les délégations se réunissent deux jours pour discuter de la part que chaque pays doit consacrer à la défense.
 
-**Élise** : Pour être claire : certains veulent augmenter les budgets, d'autres craignent d'y laisser leurs budgets sociaux ?
+**Élise** : Pour être claire : certains veulent augmenter les budgets de défense, d'autres craignent d'y sacrifier leurs budgets sociaux ?
 
 **Mathilde** : C'est une bonne synthèse, mais ne tranche pas. Ton rôle est de rapporter les deux arguments aussi précisément que possible.
 
@@ -66,7 +66,7 @@
 
 **Élise** : Oui. Voilà. Il faut que je m'enregistre avant, ou je peux monter directement ?
 
-**L'employée** : Vous montez directement, mais composter n'est plus nécessaire. Voici votre billet, quai douze.
+**L'employée** : Vous montez directement, et il n'y a plus rien à composter. Voici votre billet, quai douze.
 
 **Élise** : Merci beaucoup. Bonne journée !
 
@@ -90,7 +90,7 @@
 
 **Élise** : Oui, oui, je mange. La semaine du procès, j'ai surtout mangé des sandwichs de buffet.
 
-**La mère** : Reprends le téléphone, je veux te demander un truc. Tu viens à Nantes pour l'anniversaire de mamie ?
+**La mère** : Rends-moi le téléphone, je veux te demander un truc. Tu viens à Nantes pour l'anniversaire de mamie ?
 
 **Élise** : Je ne sais pas encore, ça dépend du jugement. Je te dis ça dès que je connais la date.
 
@@ -182,7 +182,7 @@
 
 **Un délégué** : Disons qu'un pays passe de un virgule cinq à trois pour cent en trois ans : c'est énorme pour un budget déjà tendu.
 
-**Julien** : Il parle d'un cas général, n'est-ce pas ? Pas de son propre pays ?
+**Julien** : Vous parlez d'un cas général, n'est-ce pas ? Pas de votre propre pays ?
 
 **Un délégué** : Exactement, c'est un exemple pédagogique, vous ne devez pas le rattacher à un pays précis.
 
@@ -202,7 +202,7 @@
 
 **Élise** : Mais je me demande si je n'ai pas trop simplifié. L'argument du second délégué est plus nuancé que mon résumé.
 
-**Julien** : Alors dans ton papier, rapporte ses mots exacts et cite-le avec ses conditions. Le fond reste prudent.
+**Julien** : Alors dans ton papier, rapporte ses mots exacts et cite-le avec ses conditions. Reste prudente sur le fond.
 
 **Élise** : Je note : « montée progressive, étapes, aide aux pays qui partent de plus bas ». Rien de plus.
 
@@ -266,7 +266,7 @@
 
 **Julien** : Alors laisse le verdict tomber, rentre à Paris, et écoute-toi après. Tu n'es pas obligée de répondre ce soir.
 
-**Élise** : Tu as raison. Et si je me trompais, au moins j'aurai eu le courage de poser des questions simples.
+**Élise** : Tu as raison. Et si je me trompe, au moins j'aurai eu le courage de poser des questions simples.
 
 **Julien** : À ton courage, alors. Et à la liberté de ne pas savoir tout de suite.
 
@@ -363,7 +363,7 @@
 
 **Mathilde** : 맞아. 대표단들이 이틀간 모여 각 나라가 국방에 얼마를 써야 하는지 논의해.
 
-**Élise** : 정리하자면, 어떤 쪽은 예산을 늘리자고 하고 다른 쪽은 사회 예산을 잃을까 걱정한다는 거죠?
+**Élise** : 정리하자면, 어떤 쪽은 국방 예산을 늘리자고 하고 다른 쪽은 사회 예산을 희생시킬까 걱정한다는 거죠?
 
 **Mathilde** : 좋은 요약이야, 하지만 결론을 내리진 마. 네 역할은 두 주장을 가능한 한 정확히 전하는 거야.
 
@@ -403,7 +403,7 @@
 
 **Élise** : 네. 여기요. 미리 체크인해야 하나요, 아니면 바로 탑승해도 되나요?
 
-**L'employée** : 바로 타시면 되고, 펀칭은 더 이상 필요 없어요. 표 여기 있습니다, 12번 승강장이에요.
+**L'employée** : 바로 타시면 되고, 펀칭할 것도 더는 없어요. 표 여기 있습니다, 12번 승강장이에요.
 
 **Élise** : 정말 감사합니다. 좋은 하루 보내세요!
 
@@ -525,7 +525,7 @@
 
 **Élise** : 알겠습니다. 억제력과 사회 지출 중에서 고르라고 하면 뭐라고 답하시겠어요?
 
-**Un délégué** : 저는 그 선택을 거부합니다, 부인. 안전이 없으면 조용한 학교도 없지만, 학교가 없으면 지킬 나라도 없습니다.
+**Un délégué** : 저는 그 선택을 거부합니다, 기자님. 안전이 없으면 조용한 학교도 없지만, 학교가 없으면 지킬 나라도 없습니다.
 
 **Élise** : 아주 좋은 표현이네요. 감사합니다, 귀중했습니다.
 
@@ -533,13 +533,13 @@
 
 **Julien** : 인정해야겠네. 네 "더 쉬운 말로"가 6년을 일한 내 질문들보다 대표를 더 잘 말하게 했어.
 
-**Élise** : 정말로 헷갈렸으니까. 이해 못한 게 진심이었지, 전술이 아니었어.
+**Élise** : 정말로 헷갈렸으니까. 이해 못 한 게 진심이었지, 전술이 아니었어.
 
 **Julien** : 그게 종종 최고의 전술이야. 이해 못 한다고 인정하면 대표들이 긴장을 풀거든.
 
 **Élise** : 하지만 너무 단순화한 건 아닌지 모르겠어. 두 번째 대표의 논거는 내 요약보다 훨씬 뉘앙스가 있어.
 
-**Julien** : 그럼 기사에서 그의 정확한 말을 옮기고 조건까지 함께 인용해. 내용은 신중하게 두자.
+**Julien** : 그럼 기사에서 그의 정확한 말을 옮기고 조건까지 함께 인용해. 내용은 신중하게 다뤄.
 
 **Élise** : 적어 둘게. "점진적 증액, 단계, 더 낮은 출발선의 나라 지원". 그 이상은 없어.
 
@@ -561,7 +561,7 @@
 
 **Élise** : 정말 과분한 말씀입니다. 하지만 제가 재판 중이라 지금은 답을 드릴 수 없다는 건 아시죠.
 
-**Le directeur nantais** : 압니다. 시간을 갖고 생각해 보세요. 자리는 새 학기에 채울 거라 이달 말까지 기다리겠습니다.
+**Le directeur nantais** : 압니다. 시간을 갖고 생각해 보세요. 자리는 가을 개편 때 채울 거라 이달 말까지 기다리겠습니다.
 
 **Élise** : 조건은 어떻게 되나요? 팀, 예산, 독립적인 편집 방침이 있나요?
 

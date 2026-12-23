@@ -50,7 +50,7 @@
 
 **Élise** : Nadia, j'ai rendez-vous à dix heures avec le directeur adjoint de l'hôpital. Je dois préparer mes questions.
 
-**Nadia** : Il va vouloir t'occuper avec des généralités. Tu as une question principale ?
+**Nadia** : Il va vouloir te noyer sous les généralités. Tu as une question principale ?
 
 **Élise** : Oui : « La maternité de Saint-Aubin va-t-elle fermer, et à quelle date ? »
 
@@ -218,7 +218,7 @@
 
 **Yanis** : Tu as enregistré les refus de répondre ? Ce sont aussi des informations.
 
-**Élise** : Tout est enregistré. Le moment où il dit « je ne ferai pas de commentaire sur des scénarios », par exemple.
+**Élise** : Tout est enregistré. Le moment où il dit « je ne vais pas commenter des scénarios », par exemple.
 
 **Yanis** : On n'en fera pas un scandale. Mais on peut dire qu'il n'a pas démenti.
 
@@ -374,7 +374,7 @@
 
 **Élise** : 나디아, 10시에 병원 부원장과 약속이 있어요. 질문을 준비해야 해요.
 
-**Nadia** : 그 사람은 일반론으로 시간을 때우려 할 거야. 핵심 질문은 있어?
+**Nadia** : 그 사람은 일반론으로 얼버무리려 할 거야. 핵심 질문은 있어?
 
 **Élise** : 네. "생토뱅 산부인과는 문을 닫습니까, 닫는다면 언제입니까?"
 
@@ -526,27 +526,27 @@
 
 **Yanis** : 그래서 어땠어? 이긴 사람 얼굴이야, 지친 사람 얼굴이야?
 
-**Élise** : 둘 다야. 30분간 질문 주위를 맴돌았지만 정보는 세 개 얻었어.
+**Élise** : 둘 다예요. 30분간 질문 주위를 맴돌았지만 정보는 세 개 얻었어요.
 
 **Yanis** : 뭔데? 말해 봐.
 
-**Élise** : 하나, 결정은 보건청 동의를 받아 경영진이 한다. 둘, "확정되지 않았다". 셋, 이사회는 1월 5일에 열린다.
+**Élise** : 하나, 결정은 보건청 동의를 받아 경영진이 한대요. 둘, "확정되지 않았다". 셋, 이사회는 1월 5일에 열린대요.
 
 **Yanis** : 폐쇄를 안 한다고는 하지 않았네.
 
-**Élise** : 한다고도 안 했어. 그게 어려운 점이야, 아무것도 단정할 수 없어.
+**Élise** : 한다고도 안 했어요. 그게 어려운 점이에요, 아무것도 단정할 수 없거든요.
 
 **Yanis** : 잘 버텼을 거야. 나였다면 결국 화를 냈을 거야.
 
-**Élise** : 나디아가 말했어. 부드러운 목소리로 하되 집요하게. 그래서 같은 걸 세 가지 방식으로 세 번 물었지.
+**Élise** : 나디아가 그랬어요. 부드러운 목소리로 하되 집요하게. 그래서 같은 걸 세 가지 방식으로 세 번 물었죠.
 
 **Yanis** : 답을 피한 것도 녹음했어? 그것도 정보야.
 
-**Élise** : 전부 녹음했어. "시나리오에 대해선 논평하지 않겠다"고 말한 대목 같은 거.
+**Élise** : 전부 녹음했어요. "시나리오는 논평하지 않겠다"고 말한 대목 같은 거요.
 
 **Yanis** : 그걸로 스캔들을 만들진 않을 거야. 하지만 부인하지 않았다고는 말할 수 있지.
 
-**Élise** : 그가 한 말 이상은 한 마디도 안 보탤 거야. 침묵을 해석하고 싶지 않아.
+**Élise** : 그가 한 말 이상은 한 마디도 안 보탤 거예요. 침묵을 해석하고 싶지 않아요.
 
 **Yanis** : 자, 가자, 커피 한 잔 살게. 그런데 기침은 좀 나았어?
 

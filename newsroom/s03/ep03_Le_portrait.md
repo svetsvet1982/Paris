@@ -134,7 +134,7 @@
 
 **Mercier** : Terriblement, mais on n'a pas le droit de le montrer. Les gens regardent le maire pour savoir s'ils doivent paniquer.
 
-### 장면 5. La question de famille — 시장 공용차 안, 오전 중반
+### 장면 5. La question de famille — 시장 공용차 안, 9시 반 무렵
 
 **Élise** : Parlons un peu de votre quotidien. À quelle heure vous levez-vous ?
 
@@ -168,7 +168,7 @@
 
 **Mercier** : Une femme m'a écrit que sa rue n'avait pas été déneigée pendant trois jours. Elle avait raison. Nous avons réorganisé le service.
 
-### 장면 6. La question délicate — 시장 공용차 안, 정오 무렵
+### 장면 6. La question délicate — 시장 공용차 안, 10시 직전
 
 **Élise** : Je dois maintenant vous poser une question moins agréable, et sans signal, comme je vous l'ai dit.
 
@@ -194,7 +194,7 @@
 
 **Mercier** : Alors permettez-moi de vous donner un conseil, en tant qu'ancienne enseignante : n'ayez jamais peur du silence.
 
-**Élise** : Ma collègue Clémence me l'a dit hier. Il faut croire que le métier a ses règles.
+**Élise** : Mon collègue Marc-Antoine me l'a dit hier. Il faut croire que le métier a ses règles.
 
 **Mercier** : Derrière dix règles, il y a toujours un seul secret : c'est de s'intéresser vraiment à l'autre.
 
@@ -250,7 +250,7 @@
 
 **Tom** : J'ai écouté les quarante minutes. Il y a environ douze minutes de très bon son. Le reste, c'est du bruit de circulation.
 
-**Élise** : Les passages que je voudrais garder : la maison rasée, l'inondation, la phrase sur la peur de perdre.
+**Élise** : Les passages que je voudrais garder : la rue rasée, l'inondation, la phrase sur la peur de perdre.
 
 **Tom** : Et la rumeur sur la santé ? Elle est solide, elle répond franchement.
 
@@ -266,9 +266,9 @@
 
 **Nadia** : Tu as bien fait. C'est un engagement, on le tient même si personne ne le saura.
 
-**Tom** : Efface la piste, c'est fait. Maintenant, un petit défi : un portrait de trois minutes avec trois temps forts.
+**Tom** : J'ai effacé la piste, c'est fait. Maintenant, un petit défi : un portrait de trois minutes avec trois temps forts.
 
-**Élise** : Je commence par le quartier rasé, puis l'inondation, et je finis sur la phrase du « peur de perdre ».
+**Élise** : Je commence par la rue rasée, puis l'inondation, et je finis sur la phrase sur la « peur de perdre ».
 
 **Tom** : Pas mal, ça fait un arc. Je te prépare une musique légère en fond, pas plus de dix pour cent du volume.
 
@@ -284,7 +284,7 @@
 
 **Gaspard** : Soit. Mais je veux un témoignage contradictoire : une habitante critique, par exemple. On ne fait pas de portrait sans contrepoint.
 
-**Élise** : Je peux rappeler la dame du déneigement. Elle avait raison dans sa lettre, elle a un avis nuancé.
+**Élise** : Je peux interroger une habitante du quartier où la neige n'avait pas été déblayée. Elle dira si le service a vraiment changé.
 
 **Gaspard** : Parfait. Et pour Delaunay, même durée, même nombre de séquences, et la même question sur la santé.
 
@@ -445,9 +445,9 @@
 
 **Élise** : 두려우셨나요?
 
-**Mercier** : 몹시요. 하지만 보여 줄 권리는 없어요. 사람들은 자기들이 당황해도 되는지 알려고 시장을 쳐다보니까요.
+**Mercier** : 몹시요. 하지만 그걸 드러낼 수는 없어요. 사람들은 자기들이 당황해도 되는지 알려고 시장을 쳐다보니까요.
 
-### 장면 5. La question de famille — 시장 공용차 안, 오전 중반
+### 장면 5. La question de famille — 시장 공용차 안, 9시 반 무렵
 
 **Élise** : 일상 얘기를 좀 해 보죠. 몇 시에 일어나십니까?
 
@@ -481,7 +481,7 @@
 
 **Mercier** : 한 여성이 자기 동네 길이 사흘 동안 제설이 안 됐다고 썼어요. 맞는 말이었죠. 우리는 제설 업무를 재편했습니다.
 
-### 장면 6. La question délicate — 시장 공용차 안, 정오 무렵
+### 장면 6. La question délicate — 시장 공용차 안, 10시 직전
 
 **Élise** : 이제 덜 유쾌한 질문을 드려야 합니다. 말씀드린 대로 신호는 없습니다.
 
@@ -507,7 +507,7 @@
 
 **Mercier** : 그럼 전직 교사로서 조언 하나 드리죠. 침묵을 절대 두려워 마세요.
 
-**Élise** : 어제 동료 클레망스도 같은 말을 했어요. 이 직업에는 법칙이 있나 봅니다.
+**Élise** : 어제 동료 마르크앙투안도 같은 말을 했어요. 이 직업에는 법칙이 있나 봅니다.
 
 **Mercier** : 열 가지 법칙 뒤에는 늘 하나의 비밀이 있어요. 상대에게 진심으로 관심을 갖는 거죠.
 
@@ -563,25 +563,25 @@
 
 **Tom** : 40분 다 들었어. 아주 좋은 소리는 12분 정도야. 나머지는 차 소리로 시끄러워.
 
-**Élise** : 남기고 싶은 부분은 허물린 동네, 홍수, 그리고 지는 게 두렵다는 문장이야.
+**Élise** : 남기고 싶은 부분은 철거된 거리, 홍수, 그리고 지는 게 두렵다는 문장이에요.
 
 **Tom** : 건강 소문 부분은? 탄탄하고 솔직하게 답했어.
 
-**Élise** : 모르겠어. 넣으면 소문을 퍼뜨리는 셈이고, 안 넣으면 감추는 것처럼 보이잖아.
+**Élise** : 모르겠어요. 넣으면 소문을 퍼뜨리는 셈이고, 안 넣으면 감추는 것처럼 보이잖아요.
 
 **Nadia** : 따져 봐야지. 답변은 넣되 소문의 구체 내용은 빼. 뭐가 돌고 있는지 말하지 않아도 청취자는 이해할 거야.
 
-**Élise** : “건강에 대한 우려에 답합니다”라고만 말하면 되겠네. 부풀리지 않고도 정직하지.
+**Élise** : “건강에 대한 우려에 답합니다”라고만 말하면 되겠네요. 부풀리지 않고도 정직하니까요.
 
 **Tom** : 실무적인 질문 하나. 딸 얘기는 마이크 밖 대화였는데 녹음돼 있어. 쓸 거야?
 
-**Élise** : 아니, 지워 줘. 메르시에 시장이 딸을 캠페인에 끌어들이지 말라고 했고 우리가 받아들였어.
+**Élise** : 아뇨, 지워 줘요. 메르시에 시장이 딸을 캠페인에 끌어들이지 말라고 했고 우리가 받아들였잖아요.
 
 **Nadia** : 잘했어. 약속이니까 아무도 모르더라도 지켜야 해.
 
 **Tom** : 트랙 지웠어. 이제 작은 과제야. 하이라이트 셋이 있는 3분짜리 인물 소개.
 
-**Élise** : 허물린 동네로 시작해서 홍수, 마지막은 “지는 게 두렵다” 문장으로 끝낼래.
+**Élise** : 철거된 거리로 시작해서 홍수, 마지막은 “지는 게 두렵다” 문장으로 끝낼게요.
 
 **Tom** : 괜찮네, 하나의 흐름이 돼. 배경으로 가벼운 음악을 깔게, 볼륨은 10퍼센트 이하로.
 
@@ -597,7 +597,7 @@
 
 **Gaspard** : 좋아요. 하지만 반대 증언이 필요합니다. 비판적인 주민 한 명이라도요. 대조 없이 인물 소개는 하지 않아요.
 
-**Élise** : 제설 편지를 쓴 부인에게 다시 연락할 수 있어요. 편지에서 옳았고 균형 잡힌 의견을 갖고 있어요.
+**Élise** : 눈이 치워지지 않았던 동네의 주민 한 분께 물어볼 수 있어요. 제설 업무가 정말 달라졌는지 말해 줄 거예요.
 
 **Gaspard** : 좋아. 들로네에게도 같은 길이, 같은 수의 대목, 똑같은 건강 질문을 해.
 
@@ -605,7 +605,7 @@
 
 **Gaspard** : 응. 한쪽에 물으면 다른 쪽에도 같은 말로 물어야 해. 거울 테스트야.
 
-**Élise** : 알겠습니다. 내일 아침부터 들로네 인물 소개를 준비하겠습니다.
+**Élise** : 알겠어요. 내일 아침부터 들로네 인물 소개를 준비할게요.
 
 **Nadia** : 그리고 택시 기사 이름 적어 둬, 인물 소개가 방송되면 커피 한잔 대접하게.
 

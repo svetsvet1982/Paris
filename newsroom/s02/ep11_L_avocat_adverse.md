@@ -104,6 +104,8 @@
 
 ### 장면 4. Le registre formel — 편집국, 오후
 
+*(Maître Cazals est en ligne sur le haut-parleur de la rédaction.)*
+
 **Yanis** : Pardon, une question d'étudiant : pourquoi on écrit « courant » et pas « de ce mois » ?
 
 **Cazals** : Ah, une question de linguiste ! C'est une formule d'usage, plus sobre.
@@ -128,7 +130,7 @@
 
 **Cazals** : Avec un propriétaire, tout est permis, sauf les points d'exclamation.
 
-**Gaspard** : Messieurs-dames, la leçon est instructive, mais la lettre doit partir avant dix-sept heures.
+**Gaspard** : Messieurs-dames, la leçon est instructive, mais la lettre doit partir ce soir, avant la fermeture de la poste.
 
 **Cazals** : Pour moi, le texte est prêt. J'ai juste remplacé « malheureusement » par « à ce jour ».
 
@@ -146,7 +148,7 @@
 
 **Élise** : Oui, depuis ma période d'essai, validée en début d'année. Voici mes trois dernières fiches de paie.
 
-**Le conseiller** : Merci. Vous avez d'autres crédits en cours ? Un prêt étudiant, une carte à crédit ?
+**Le conseiller** : Merci. Vous avez d'autres crédits en cours ? Un prêt étudiant, une carte de crédit ?
 
 **Élise** : Rien. Seulement le découvert autorisé, que je n'utilise presque jamais.
 
@@ -336,7 +338,7 @@
 
 **Élise** : 최고장인가요? 진짜 최고장은 본 적이 없어요.
 
-**Gaspard** : 이제 읽게 될 거예요. 들어 봐요. "귀사에 의뢰인의 명예를 훼손하는 어떤 발언도 방송하지 말 것을 최고합니다."
+**Gaspard** : 이제 하나 읽게 될 거야. 들어 봐. "귀사에 의뢰인의 명예를 훼손하는 어떤 발언도 방송하지 말 것을 최고합니다."
 
 **Nadia** : 흔한 문구예요. 구체적인 사실은 하나도 안 짚었는데, 그게 많은 걸 말해 주죠.
 
@@ -396,7 +398,7 @@
 
 **Nadia** : 정확하고 비난이 없어. 일어난 일만 이야기하는 거지.
 
-**Élise** : 입장은 이렇게요. "귀사 의뢰인의 답변권을 인정하며 이를 제공합니다."
+**Élise** : 입장은 이렇게요. "귀하의 의뢰인께 답변할 권리가 있음을 인정하며, 그 기회를 제공합니다."
 
 **Nadia** : 훌륭해. 그리고 분명한 문장 하나. "일반적 최고장만을 근거로 어떤 보도도 철회하지 않을 것입니다."
 
@@ -413,6 +415,8 @@
 **Nadia** : 보내기 전에 소리 내어 읽어 봐. 걸리는 문장은 너무 무거운 거야.
 
 ### 장면 4. Le registre formel — 편집국, 오후
+
+*(카잘 변호사가 편집국 스피커폰으로 연결되어 있다.)*
 
 **Yanis** : 죄송해요, 학생 같은 질문인데요. 왜 "de ce mois"가 아니라 "courant"이라고 쓰죠?
 
@@ -438,7 +442,7 @@
 
 **Cazals** : 집주인에게는 느낌표만 빼면 다 됩니다.
 
-**Gaspard** : 여러분, 수업은 유익하지만 편지는 5시 전에 나가야 합니다.
+**Gaspard** : 여러분, 수업은 유익하지만 편지는 오늘 저녁 우체국이 닫기 전에 나가야 합니다.
 
 **Cazals** : 제 보기엔 원고가 준비됐어요. "불행히도"를 "현재까지"로만 바꿨습니다.
 
@@ -528,17 +532,17 @@
 
 **Élise** : 복도에서 다 들었어요. 놀랄 만큼 침착함을 유지하셨어요.
 
-**Gaspard** : 분노는 사생활에 아껴 두죠. 공적으로는 종속절로 대체합니다.
+**Gaspard** : 분노는 사생활에 아껴 두지. 공적으로는 종속절로 대체해.
 
 **Élise** : 여러 표현을 받아 적었어요. "Permettez-moi de constater", "si je puis me permettre".
 
-**Gaspard** : 방어적 예의 표현이에요. 부탁처럼 보이지만 사실을 확정하죠.
+**Gaspard** : 방어적 예의 표현이야. 부탁처럼 보이지만 사실을 확정하지.
 
-**Nadia** : 그리고 "je ne suis pas en mesure"는 카잘 씨가 네게 가르친 표현의 쌍둥이네요.
+**Nadia** : 그리고 "je ne suis pas en mesure"는 카잘 씨가 네게 가르친 표현의 쌍둥이야.
 
 **Élise** : 변호사든 기자든 다들 같은 문장에 기대는 것 같아요.
 
-**Gaspard** : 그 문장들이 효과가 입증됐으니까요. 말하는 사람을 보호하거든요.
+**Gaspard** : 그 문장들은 효과가 입증됐으니까. 말하는 사람을 보호하거든.
 
 **Nadia** : 남은 질문이 있어요. 왜 이유도 안 대고 연기를 요구할까요?
 
@@ -552,7 +556,7 @@
 
 **Élise** : 잘라야 할 경우를 대비해 대본 단축본도 준비할 수 있어요.
 
-**Gaspard** : 좋은 생각이에요. 신중한 판과 완전한 판, 두 가지로요. 목요일 아침에 고르죠.
+**Gaspard** : 좋은 생각이야. 신중한 판과 완전한 판, 두 가지로. 목요일 아침에 고르자.
 
 ### 장면 9. Bernard s'inquiète — 사장실, 저녁
 
@@ -586,13 +590,13 @@
 
 **Élise** : 네. 카잘 변호사님 조언대로 수신 확인이 되는 등기로 보낼게요.
 
-**Yanis** : 우체국에 같이 갈까요? 8시에 닫아요.
+**Yanis** : 우체국까지 같이 갈까? 8시에 닫아.
 
 **Élise** : 좋아요. 하지만 서둘러요, 15분밖에 안 남았어요.
 
 **Nadia** : 가 봐. 그리고 영수증 손에 쥐면 전화해.
 
-**Yanis** : 뛰어요! 제가 우편물 들었어요, 주소 갖고 있죠?
+**Yanis** : 뛰자! 내가 우편물 들었어, 주소 갖고 있지?
 
 **Élise** : 봉투에 타자로 쳐 있어요. 요청대로 수정 흔적 없이요.
 
@@ -604,4 +608,4 @@
 
 **Élise** : 길에서 할게요. 좋은 신호가 아니라는 예감이 들어요.
 
-**Yanis** : 자, 우선 뛰어요. 걱정은 우체국 다음이에요.
+**Yanis** : 자, 우선 뛰자. 걱정은 우체국 다음이야.

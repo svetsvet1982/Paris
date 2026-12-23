@@ -166,7 +166,7 @@
 
 **Josiane** : C'est peut-être la seule façon de les dissiper. Les craintes qu'on écoute rétrécissent.
 
-**Tom** : Josiane, ça sent la philosophie du matin. Tu as bu quoi ?
+**Tom** : Josiane, ça sent la philosophie de comptoir. Tu as bu quoi ?
 
 **Josiane** : Trois cafés, comme d'habitude. Le médiateur n'a rien à voir là-dedans.
 
@@ -292,7 +292,7 @@
 
 **Nadia** : Tu n'es pas obligé de me la dire ce soir. Mais je serai là quand tu voudras.
 
-**Gaspard** : Merci. Demain, les réponses, après-demain, les signatures. Et ensuite, on verra.
+**Gaspard** : Merci. Demain, notre réponse ; dans cinq jours ouvrés, la leur. Et ensuite, on verra.
 
 **Nadia** : Entendu. Rentre te reposer. Même les chefs ont le droit de dormir.
 
@@ -435,7 +435,7 @@
 
 **Le médiateur** : 그에게 전달할 수 있도록 세 문장으로 설명해 주시겠어요?
 
-**Nadia** : 민감한 취재는 두 번의 검토를 거치고, 하나는 제가 합니다. 모든 비판에는 반론권이 따르고, 방송국 법무 담당이 방송 전에 의견을 줍니다.
+**Nadia** : 민감한 취재는 두 번의 검토를 거치고, 하나는 제가 합니다. 모든 의혹 제기에는 반론권이 따르고, 방송국 법무 담당이 방송 전에 의견을 줍니다.
 
 **Le médiateur** : 명확하군요. 그대로 제시하되 절차상의 약속으로 소개하겠습니다.
 
@@ -479,7 +479,7 @@
 
 **Josiane** : 어쩌면 그것이 두려움을 없애는 유일한 방법이겠죠. 들어 주는 두려움은 작아져요.
 
-**Tom** : 조지안, 아침 철학 냄새가 나는데요. 뭐 마셨어요?
+**Tom** : 조지안, 술자리 철학 냄새가 나는데요. 뭐 마셨어요?
 
 **Josiane** : 늘 그렇듯 커피 세 잔요. 조정자와는 상관없어요.
 
@@ -519,15 +519,15 @@
 
 **Élise** : 조지안, 개인적인 질문 하나 드려도 될까요? 요즘 평온해 보이세요.
 
-**Josiane** : 평온한 건 아니고, 어쩌면 냉철해진 거겠죠. 내가 통제할 수 없는 게 있다는 걸 받아들였어요.
+**Josiane** : 평온한 건 아니고, 어쩌면 냉철해진 거겠지. 내가 통제할 수 없는 게 있다는 걸 받아들였어.
 
 **Élise** : 자리가 걱정되지 않으세요?
 
-**Josiane** : 걱정되죠, 물론. 하지만 소리 내어 말한 두려움은 작아져요. 이번 중재에서 배운 거예요.
+**Josiane** : 걱정되지, 물론. 하지만 소리 내어 말한 두려움은 작아져. 이번 중재에서 배운 거야.
 
 **Élise** : 그럼 저도 말씀드릴게요. 방송에서 말해 달라고 할 때 제 역량이 부족할까 봐 두려워요.
 
-**Josiane** : 말해 줘서 고마워요. 그런데 알아요? 파업 이야기를 할 때 전혀 두려워 보이지 않았어요.
+**Josiane** : 말해 줘서 고마워. 그런데 알아? 파업 이야기를 할 때 전혀 두려워 보이지 않았어.
 
 **Élise** : 두려웠지만 논거가 있었어요. 논거가 있으면 태도가 서요.
 
@@ -605,7 +605,7 @@
 
 **Nadia** : 오늘 밤 말할 필요는 없어요. 하지만 원할 때 곁에 있을게요.
 
-**Gaspard** : 고맙소. 내일은 답변, 모레는 서명. 그다음에는 두고 봅시다.
+**Gaspard** : 고맙소. 내일은 우리 답변, 닷새 뒤엔 그쪽 답변. 그다음에는 두고 봅시다.
 
 **Nadia** : 알겠어요. 들어가서 쉬세요. 편집장도 잘 권리가 있어요.
 

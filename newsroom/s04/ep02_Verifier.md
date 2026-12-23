@@ -74,7 +74,7 @@
 
 ### 장면 3. La répartition — 회의실, 10시
 
-**Gaspard** : Nadia, votre protocole est solide. Qui fait quoi ?
+**Gaspard** : Nadia, ton protocole est solide. Qui fait quoi ?
 
 **Nadia** : Yanis remonte la chaîne de partage. Élise appelle les témoins et le cabinet. Moi, je trouve l'expert du son.
 
@@ -90,7 +90,7 @@
 
 **Clémence** : Il y a un autre point. Nous devons aussi vérifier que notre vérification ne fait pas le jeu de quelqu'un.
 
-**Gaspard** : Vous voulez dire que même nos questions peuvent amplifier le bruit ?
+**Gaspard** : Tu veux dire que même nos questions peuvent amplifier le bruit ?
 
 **Clémence** : Oui. À chaque appel que nous passons, nous risquons que l'interlocuteur aille répéter : « Radio Lanterne enquête sur… »
 
@@ -196,7 +196,7 @@
 
 **Le serveur** : Voilà, votre addition. Vous réglez à la table ?
 
-**Nadia** : Oui, par carte. Mais je crois qu'il y a une erreur : on n'a pas pris de dessert.
+**Nadia** : Oui, par carte. Mais je crois qu'il y a une erreur sur l'addition : on n'a pas pris de dessert.
 
 **Le serveur** : Ah bon ? Je regarde. Deux plats du jour, deux cafés, et… deux crèmes brûlées.
 
@@ -394,7 +394,7 @@
 
 ### 장면 3. La répartition — 회의실, 10시
 
-**Gaspard** : 나디아, 당신 절차는 탄탄하군요. 누가 무엇을 합니까?
+**Gaspard** : 나디아, 네 절차는 탄탄하군. 누가 뭘 하지?
 
 **Nadia** : 야니스는 공유 경로를 거슬러 올라가요. 엘리즈는 증인들과 장관실에 전화하고요. 저는 음향 전문가를 찾겠습니다.
 
@@ -410,7 +410,7 @@
 
 **Clémence** : 또 하나 있어. 우리의 검증이 누군가에게 이용당하지 않는지도 확인해야 해.
 
-**Gaspard** : 우리의 질문조차 소음을 키울 수 있다는 뜻입니까?
+**Gaspard** : 우리의 질문조차 소음을 키울 수 있다는 뜻이에요?
 
 **Clémence** : 그래. 우리가 전화를 걸 때마다 상대가 '라디오 랑테른이 ~를 조사 중'이라고 떠벌릴 위험이 있어.
 
@@ -470,7 +470,7 @@
 
 **Élise** : 최초 게시 시각을 정확히 찾을 수 있어?
 
-**Yanis** : 5시 17분. 보이는 메타데이터로는 파일이 3분 전에 올라왔어.
+**Yanis** : 5시 17분. 보이는 메타데이터로는 파일은 그보다 3분 먼저 올라왔어.
 
 **Nadia** : 그럼 파일 자체의 생성 날짜는? 종종 출처를 드러내거든.
 
@@ -516,7 +516,7 @@
 
 **Le serveur** : 계산서 여기 있습니다. 테이블에서 결제하시겠어요?
 
-**Nadia** : 네, 카드로요. 그런데 잘못된 것 같아요. 저희는 디저트를 안 시켰는데요.
+**Nadia** : 네, 카드로요. 그런데 계산서가 잘못된 것 같아요. 저희는 디저트를 안 시켰는데요.
 
 **Le serveur** : 그래요? 확인해 볼게요. 오늘의 요리 둘, 커피 둘, 그리고… 크렘 브륄레 둘이네요.
 
@@ -616,7 +616,7 @@
 
 **Élise** : 적어 둘게요. '멋진 문장보다 좋은 질문이 먼저.'
 
-**Gaspard** : 내일은 음향 전문가입니다. 나디아, 확정됐습니까?
+**Gaspard** : 내일은 음향 전문가야. 나디아, 확정됐어?
 
 **Nadia** : 확정됐어요, 아홉 시에. '기술자 말투'로 말할 거라고 미리 알려 줬으니 엘리즈, 질문 준비해 둬.
 

@@ -14,7 +14,7 @@ La secrétaire: Parfait. Maître Cazals termine un appel. Puis-je vous proposer 
 Élise: Volontiers, avec un peu de lait, s'il vous plaît. || 감사합니다, 우유를 조금 넣어서 부탁드려요.
 La secrétaire: Et vous, monsieur ? Madame ? Je vous apporte aussi de l'eau. || 선생님은요? 부인은요? 물도 갖다 드릴게요.
 Nadia: Un thé pour moi, merci, et un verre d'eau pour monsieur Delorme. || 저는 차 부탁드려요, 들로름 씨에게는 물 한 잔 주시고요.
-Gaspard: Je ne bois jamais avant un rendez-vous important, cela m'énerve. || 중요한 약속 전에는 아무것도 안 마십니다, 신경이 곤두서서요.
+Gaspard: Je ne bois jamais avant un rendez-vous important, cela me rend nerveux. || 중요한 약속 전에는 아무것도 안 마십니다, 신경이 곤두서서요.
 La secrétaire: Comme vous voulez. Le maître vous recevra dans cinq minutes, pas davantage. || 편하실 대로요. 변호사님이 오 분 안에 맞이하실 겁니다.
 Élise: Dites-moi, est-ce qu'il reçoit beaucoup d'affaires de presse ? || 하나 여쭤볼게요, 언론 사건을 많이 받으시나요?
 La secrétaire: Une dizaine par an. Il adore ça, mais il en exige beaucoup de ses clients. || 일 년에 열 건쯤요. 아주 좋아하시지만 의뢰인에게 요구하는 것도 많아요.
@@ -43,7 +43,7 @@ Cazals: Mademoiselle Varenne, parlez-moi de votre première rencontre avec Rémi
 Élise: C'était au café Le Rideau, rue du Faubourg-Saint-Martin, un jeudi soir de pluie. || 포부르생마르탱 거리의 카페 르 리도였어요, 비 오는 목요일 저녁에요.
 Cazals: Qui avait pris contact avec qui, et comment ? || 누가 누구에게, 어떻게 연락했습니까?
 Élise: Lui, par message. Il connaissait mon nom grâce à mes articles sur les analyses d'eau. || 그가 메시지로요. 수질 검사에 관한 제 기사를 보고 제 이름을 알았대요.
-Cazals: Qu'est-ce qui vous a convaincue qu'il disait vrai ? || 그가 진실을 말한다고 무엇이 확신하게 했습니까?
+Cazals: Qu'est-ce qui vous a convaincue qu'il disait vrai ? || 무엇이 그가 진실을 말하고 있다고 확신하게 만들었습니까?
 Élise: D'abord son ton, calme. Ensuite, les documents qu'il avait apportés avec lui. || 우선 차분한 말투요. 그다음엔 그가 가져온 문서들이요.
 Cazals: Le ton, ce n'est pas une preuve. Qu'avez-vous fait des documents ? || 말투는 증거가 아닙니다. 문서는 어떻게 하셨습니까?
 Élise: Je les ai photographiés, puis comparés avec les relevés publics, avec Nadia. || 사진으로 찍어서 나디아와 함께 공개 측정값과 대조했어요.
@@ -82,14 +82,14 @@ Gaspard: Et moi, un steak-frites, saignant. Et un verre de rouge. || 저는 스�
 Le serveur: Entendu. Un verre de rouge pour monsieur, et pour ces dames de l'eau. Un dessert ? || 알겠습니다. 선생님은 레드와인 한 잔, 두 분은 물요. 디저트는요?
 Nadia: On verra tout à l'heure. Pouvez-vous nous apporter du pain tout de suite ? || 이따 볼게요. 빵은 지금 바로 갖다 주시겠어요?
 Le serveur: Bien sûr, je vous l'apporte avec la carafe. || 물론이죠, 물병과 함께 가져다 드리겠습니다.
-Élise: Gaspard, tu as remarqué : maître Cazals ne pose jamais une question pour rien, chacune pèse lourd. || 가스파르, 보셨어요? 카잘 변호사님은 쓸데없는 질문을 절대 안 하는데 하나하나가 무겁더라고요.
+Élise: Gaspard, tu as remarqué : maître Cazals ne pose jamais de question pour rien, chacune pèse lourd. || 가스파르, 보셨어요? 카잘 변호사님은 쓸데없는 질문을 절대 안 하는데 하나하나가 무겁더라고요.
 Gaspard: C'est une méthode que je te recommande. Une question juste vaut dix remarques. || 내가 추천하는 방법이야. 정확한 질문 하나가 열 마디 지적보다 나아.
 Nadia: Et le résumé à la fin pour vérifier qu'on s'est compris. J'aime cela. || 그리고 마지막의 요약으로 서로 이해했는지 확인하는 것. 마음에 들어요.
 Élise: Je vais l'adopter. « Si je résume… » devient ma formule de la semaine. || 저도 써야겠어요. '요약하면…'이 이번 주 제 입버릇이 되겠네요.
 
 ## 6. Castan, la pièce manquante — bureau de Cazals, 14 h 30
 Cazals: Parlons du témoin clé. Où en est vraiment Rémi Castan ? || 핵심 증인 얘기를 합시다. 레미 카스탕은 정말 지금 어떤 상태입니까?
-Élise: Il a coupé les ponts depuis l'annonce de la plainte. Son téléphone sonne dans le vide. || 소송 소식이 알려진 뒤로 연락을 끊었어요. 전화는 허공에서 울리기만 해요.
+Élise: Il a coupé les ponts depuis l'assignation. Son téléphone sonne dans le vide. || 소환장이 나온 뒤로 연락을 끊었어요. 전화는 허공에서 울리기만 해요.
 Cazals: Pourquoi aurait-il peur ? Il a été licencié, n'est-ce pas ? || 왜 그가 두려워할까요? 해고되었잖습니까?
 Gaspard: Oui, et la société pourrait lui réclamer des dommages pour violation de confidentialité. || 네, 회사가 기밀 유지 위반으로 그에게 배상을 청구할 수도 있어요.
 Cazals: Si je résume : un témoin indispensable, effrayé, injoignable, et exposé à des représailles. Voilà notre problème. || 요약하자면, 필수적이지만 겁에 질려 연락이 안 되고 보복에 노출된 증인. 그게 우리 문제군요.
@@ -112,7 +112,7 @@ Nadia: Une dernière précision : qui rédigera le communiqué de presse de la s
 Cazals: Moi, ou du moins je le relirai. Un adjectif de trop peut coûter cher. || 제가 쓰거나 최소한 검토하겠습니다. 형용사 하나가 과하면 값비싼 대가를 치릅니다.
 Gaspard: Entendu. Nous ne publierons rien sans votre accord écrit. || 알겠습니다. 변호사님의 서면 동의 없이는 아무것도 공개하지 않겠습니다.
 Élise: Maître, merci d'avoir expliqué tout cela clairement, sans nous mentir. || 변호사님, 이 모든 걸 거짓 없이 분명히 설명해 주셔서 감사합니다.
-Cazals: Mentir à un client est la plus mauvaise des stratégies. À bientôt, mademoiselle. || 의뢰인에게 거짓말하는 건 최악의 전략입니다. 곧 뵙겠습니다, 아가씨.
+Cazals: Mentir à un client est la plus mauvaise des stratégies. À bientôt, mademoiselle. || 의뢰인에게 거짓말하는 건 최악의 전략입니다. 곧 뵙겠습니다, 바렌 양.
 
 ## 8. Un carnet pour la bataille — papeterie, 17 h 15
 Le vendeur: Bonsoir, je peux vous aider ? Vous cherchez quelque chose en particulier ? || 안녕하세요, 도와드릴까요? 특별히 찾으시는 게 있나요?
@@ -121,10 +121,10 @@ Le vendeur: Ah, comme pour un journal de bord. Voici deux modèles, format A5 ou
 Élise: Plutôt A5, pour qu'il tienne dans mon sac. Quel est le prix ? || A5가 좋겠어요, 가방에 들어가게요. 가격이 얼마예요?
 Le vendeur: Douze euros quatre-vingts, et il y a une promotion : le deuxième à moitié prix. || 십이 유로 팔십이고 행사 중이에요. 두 번째는 반값입니다.
 Élise: Alors j'en prends deux. Avez-vous aussi des stylos à encre qui ne bavent pas ? || 그럼 두 개 주세요. 번지지 않는 잉크 펜도 있나요?
-Le vendeur: Ceux-ci, en bleu ou en noir. Ils sèchent vite, même pour les gauchers. || 이쪽이에요, 파랑과 검정 있고요. 왼손잡이도 잘 마르는 잉크예요.
+Le vendeur: Ceux-ci, en bleu ou en noir. Ils sèchent vite, même pour les gauchers. || 이쪽이에요, 파랑과 검정 있고요. 왼손잡이가 써도 빨리 마르는 잉크예요.
 Élise: Deux noirs, alors. Je peux payer par carte ? || 그럼 검정 두 개요. 카드로 결제해도 되나요?
 Le vendeur: Bien sûr, sans contact. Voulez-vous un sac, ou je les glisse dans le vôtre ? || 물론이죠, 비접촉으로요. 봉투 드릴까요, 아니면 손님 가방에 넣어 드릴까요?
-Élise: Dans le mien, merci. Je ne veux rien laisser traîner. || 제 가방에 넣어 주세요, 고마워요. 아무것도 흘리고 싶지 않거든요.
+Élise: Dans le mien, merci. Je ne veux rien laisser traîner. || 제 가방에 넣어 주세요, 고마워요. 아무것도 아무 데나 두고 싶지 않아서요.
 Le vendeur: Voilà, bonne soirée. Ces carnets ont l'air de servir à une grande cause ! || 여기 있습니다, 좋은 저녁 되세요. 이 노트들이 대단한 일에 쓰일 것 같네요!
 
 ## 9. Si je résume — bureau de Gaspard, 18 h
@@ -145,18 +145,18 @@ Gaspard: Non, simplement réaliste. Bonne soirée, Élise. || 아니, 그냥 현
 
 ## 10. La réécoute — studio de montage, 20 h
 Tom: Tu es encore là ? Je pensais être le dernier de la maison. || 아직 있었어? 내가 건물에서 마지막인 줄 알았는데.
-Élise: Maître Cazals veut que j'écoute mon reportage mot à mot. Tu peux m'aider ? || 카잘 변호사가 제 보도를 한 단어씩 들어 보래. 도와줄 수 있어?
+Élise: Maître Cazals veut que j'écoute mon reportage mot à mot. Tu peux m'aider ? || 카잘 변호사님이 내 보도를 한 단어씩 들어 보라고 하셔서요. 도와줄 수 있어요?
 Tom: Évidemment. Je te mets le premier passage au casque, avec la forme d'onde. || 물론이지. 첫 번째 대목을 파형이랑 같이 헤드폰으로 틀어 줄게.
-Élise: Arrête juste après « selon un rapport interne ». Voilà, là. || '내부 보고서에 따르면' 바로 뒤에서 멈춰 줘. 그래, 거기.
+Élise: Arrête juste après « selon un rapport interne ». Voilà, là. || '내부 보고서에 따르면' 바로 뒤에서 멈춰 줘요. 네, 거기요.
 Tom: Tu l'as dit, clairement, avec une respiration avant. Ça s'entend bien. || 분명하게 말했어, 앞에 숨도 쉬고. 잘 들려.
-Élise: Alors la réserve existe, et un juge pourra l'entendre lui aussi. || 그럼 유보 표현이 존재하는 거고 판사도 들을 수 있겠네.
+Élise: Alors la réserve existe, et un juge pourra l'entendre lui aussi. || 그럼 유보 표현이 있는 거고 판사도 들을 수 있겠네요.
 Tom: Je peux exporter ce passage en fichier horodaté, avec ton nom et la date de diffusion. || 이 대목을 방송 날짜와 네 이름이 붙은 시간 기록 파일로 내보낼 수 있어.
-Élise: Parfait, Nadia le joindra au dossier de l'avocat. || 좋아, 나디아가 변호인 자료에 첨부할 거야.
+Élise: Parfait, Nadia le joindra au dossier de l'avocat. || 좋아요, 나디아가 변호인 자료에 첨부할 거예요.
 Tom: Et le deuxième passage ? Il est plus long, avec l'extrait d'interview. || 두 번째 대목은? 더 길고 인터뷰 발췌가 들어 있어.
-Élise: Mets-le, mais sans le son d'ambiance, je veux entendre le moindre mot. || 틀어 줘, 대신 배경음은 빼고. 단어 하나하나가 들리게.
+Élise: Mets-le, mais sans le son d'ambiance, je veux entendre le moindre mot. || 틀어 줘요, 대신 배경음은 빼고요. 단어 하나하나가 들리게요.
 Tom: C'est toi la patronne. Tu veux que je prépare un sandwich pour la nuit ? || 네가 보스야. 밤샘용으로 샌드위치 하나 준비해 줄까?
-Élise: Tu es un ange. Mais pas de cornichons, Tom, jamais de cornichons. || 천사네. 하지만 피클은 빼, 톰, 절대 피클은 안 돼.
-Tom: Noté, mademoiselle la difficile. Ce soir, on écoute pour la vérité. || 알겠어요, 까다로우신 아가씨. 오늘 밤엔 진실을 위해 듣자고.
+Élise: Tu es un ange. Mais pas de cornichons, Tom, jamais de cornichons. || 천사네요. 하지만 피클은 빼요, 톰, 절대 피클은 안 돼요.
+Tom: Noté, mademoiselle la difficile. Ce soir, on écoute pour la vérité. || 알겠어, 까다로운 아가씨. 오늘 밤엔 진실을 위해 듣자고.
 > (Élise, pensive, ouvre son nouveau carnet et écrit sur la première page : « Ce que je sais. Ce que je ne sais pas. ») || (엘리즈는 생각에 잠긴 채 새 노트를 펴고 첫 장에 쓴다. «내가 아는 것. 내가 모르는 것.»)
 
 @expressions
