@@ -74,7 +74,7 @@
 
 ### 장면 3. La consultation — 진료소, 오후 두 시 반
 
-**Le médecin** : Entrez, Mademoiselle Varenne. Asseyez-vous. Qu'est-ce qui vous amène ?
+**Le médecin** : Entrez, mademoiselle Varenne. Asseyez-vous. Qu'est-ce qui vous amène ?
 
 **Élise** : Des maux de tête presque tous les soirs, et un sommeil en pointillé depuis une semaine.
 
@@ -244,11 +244,11 @@
 
 *(Élise rentre tard et croise sa voisine sur le palier.)*
 
-**La voisine** : Tiens, mademoiselle Varenne ! On ne vous voit plus. Vous avez une mine fatiguée.
+**La voisine** : Tiens, mademoiselle Varenne ! On ne vous voit plus. Vous avez l'air fatiguée.
 
 **Élise** : Je sors d'une journée un peu longue. Demain, nous faisons grève, vous le saurez en allumant la radio.
 
-**La voisine** : Grève ? Vous ? Ah ça, c'est nouveau. Mais je comprends. Mon mari a fait grève aux chemins de fer, il y a trente ans.
+**La voisine** : Grève ? Vous ? Ah ça, c'est nouveau. Mais je comprends. Mon mari a fait grève quand il était cheminot, il y a trente ans.
 
 **Élise** : Et il en garde quel souvenir ?
 
@@ -563,7 +563,7 @@
 
 **Élise** : 좀 긴 하루였어요. 내일 저희가 파업을 해서 라디오를 켜시면 아시게 될 거예요.
 
-**La voisine** : 파업이요? 당신들이? 그건 새롭네요. 하지만 이해해요. 우리 남편도 삼십 년 전에 철도 파업을 했어요.
+**La voisine** : 파업이요? 당신들이? 그건 새롭네요. 하지만 이해해요. 우리 남편도 삼십 년 전 철도 노동자일 때 파업을 했어요.
 
 **Élise** : 어떤 기억으로 남아 있나요?
 

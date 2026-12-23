@@ -156,7 +156,7 @@
 
 **La présidente** : Le tribunal condamne en outre les demandeurs aux dépens.
 
-**Gaspard** : (à voix basse) La note des frais pour eux. Je dirais bien que la justice existe, mais pas devant elle.
+**Gaspard** : (à voix basse) Les frais sont à leur charge. Je dirais bien que la justice existe, mais pas devant elle.
 
 **La présidente** : L'audience est levée. Le tribunal rappelle que la liberté d'informer s'accompagne d'une exigence de rigueur, qui a été respectée en l'espèce.
 
@@ -250,7 +250,7 @@
 
 **Le serveur** : Du cidre brut pour la table. Je vous le prépare avec des galettes, si vous avez faim.
 
-**Nadia** : Je lève mon verre à Cazals, qui n'est pas là, et à la rigueur de trois sollicitations.
+**Nadia** : Je lève mon verre à Cazals, qui n'est pas là, et à la rigueur de nos trois sollicitations.
 
 **Yanis** : Et à Élise, qui a corrigé son chiffre devant la présidente sans que le sol ne s'ouvre.
 

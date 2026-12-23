@@ -168,7 +168,7 @@
 
 **Élise** : Je voudrais proposer une distinction : certaines conditions sont des principes, d'autres sont des modalités. Seule la durée me semble négociable.
 
-**Clémence** : Intéressant, nous y reviendrons. Y a-t-il d'autres inscrits dans la liste ? Je résume donc.
+**Clémence** : Intéressant, nous y reviendrons. Y a-t-il d'autres inscrits sur la liste ? Je résume donc.
 
 **Gaspard** : Un instant, madame la présidente. Je souhaite m'inscrire aussi.
 
@@ -182,7 +182,7 @@
 
 **Yanis** : C'est cela, merci Tom. Je préfère que ce soit précisé.
 
-**Clémence** : Merci des deux. Deuxième position, portée par Tom et Marc-Antoine : accepter un compromis sur la durée et peut-être sur l'avis.
+**Clémence** : Merci à tous les deux. Deuxième position, portée par Tom et Marc-Antoine : accepter un compromis sur la durée et peut-être sur l'avis.
 
 **Marc-Antoine** : Je tiens à préciser : sur la durée, pas sur l'avis. Je n'ai jamais parlé de brader l'avis conforme.
 
@@ -268,7 +268,7 @@
 
 **Clémence** : Bien. Passons maintenant au résultat de la motion.
 
-**Yanis** : Sur quarante-sept votants : trente-et-un pour, douze contre, quatre blancs. La motion est adoptée.
+**Yanis** : Sur quarante-sept votants : trente et un pour, douze contre, quatre blancs. La motion est adoptée.
 
 **Clémence** : Je proclame donc le résultat. La délégation est mandatée pour négocier sur les bases que nous venons d'adopter.
 
@@ -304,7 +304,7 @@
 
 **Clémence** : Alors on recommence, sans s'énerver. C'est la meilleure façon de montrer qu'on l'écoute vraiment.
 
-**Gaspard** : Je vous prends une minute à toutes les deux. Aldéric veut une rencontre dans trois jours, pour la vraie négociation.
+**Gaspard** : Je vous emprunte une minute, à toutes les deux. Aldéric veut une rencontre dans trois jours, pour la vraie négociation.
 
 **Élise** : Nous sommes prêts ? Nous avons un mandat, mais pas de stratégie détaillée.
 

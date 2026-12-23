@@ -94,11 +94,11 @@
 
 **L'agent** : Oui, tant qu'ils ont des revenus stables et fournissent leurs justificatifs.
 
-**Élise** : D'accord. Je peux visiter le studio quand ? J'ai un horaire de travail assez irrégulier.
+**Élise** : D'accord. Je peux visiter le studio quand ? J'ai des horaires de travail assez irréguliers.
 
 **L'agent** : Samedi matin ou mercredi soir après dix-huit heures. Je note votre nom et votre numéro ?
 
-**Élise** : Varenne, avec deux « n ». Ma ligne est le zéro six, douze, quarante-cinq, soixante-dix-huit, trente.
+**Élise** : Varenne, avec deux « n ». Mon numéro est le zéro six, douze, quarante-cinq, soixante-dix-huit, trente.
 
 **L'agent** : C'est noté. Je vous envoie le dossier par mail, avec les photos du studio.
 
@@ -146,7 +146,7 @@
 
 **Nadia** : Racontez-nous comment, depuis le début. Nous ne vous interromprons pas pour l'instant.
 
-**Damien** : J'ai pris une vingtaine d'heures de discours du ministre sur internet, avec un logiciel gratuit. J'ai écrit la phrase moi-même, le logiciel l'a lue avec sa voix, sans aucun effet. C'était pour rigoler.
+**Damien** : J'ai téléchargé une vingtaine d'heures de discours du ministre et utilisé un logiciel gratuit. J'ai écrit la phrase moi-même, le logiciel l'a lue avec sa voix, sans effet. C'était pour rigoler.
 
 **Élise** : Combien de temps cela vous a-t-il pris, du début à la fin ?
 
@@ -300,7 +300,7 @@
 
 **Élise** : Combien de temps pour ça ? Nous sommes déjà vendredi soir.
 
-**Tom** : Le week-end, j'ai ce qu'il me faut chez moi. Lundi matin, je te donne une réponse sérieuse.
+**Tom** : Ce week-end, j'ai chez moi ce qu'il me faut. Lundi matin, je te donne une réponse sérieuse.
 
 **Élise** : Merci, Tom. Je sais que ce n'est pas ton travail de faire des heures supplémentaires.
 

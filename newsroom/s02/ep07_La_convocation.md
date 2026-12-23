@@ -122,13 +122,13 @@
 
 **Yanis** : Merci. L'addition ensemble, s'il vous plaît, c'est moi qui invite.
 
-**Élise** : Tu n'as pas à faire ça, Yanis. Tu es stagiaire devenu journaliste, pas mécène.
+**Élise** : Tu n'as pas à faire ça, Yanis. Tu es un stagiaire devenu journaliste, pas un mécène.
 
 **Yanis** : Justement, c'est ma première augmentation, je veux la fêter avec quelqu'un.
 
 **Élise** : Alors merci, c'est gentil. Mais tu ne me demandes rien sur la convocation ?
 
-**Yanis** : Non. Je me suis dit qu'un bon collègue pose moins de questions qu'il n'en a envie.
+**Yanis** : Non. Je me suis dit qu'un bon collègue pose moins de questions qu'il n'a envie d'en poser.
 
 ### 장면 5. Chez Maître Cazals — 변호사 사무실, 다음 날 아침
 
@@ -174,7 +174,7 @@
 
 **Élise** : Je mesure l'importance de votre question, mais je ne peux pas y répondre.
 
-**Cazals** : Mieux. Maintenant, je presse. Êtes-vous sûre ? Vous risquez une amende.
+**Cazals** : Mieux. Maintenant, je vous mets la pression. Êtes-vous sûre ? Vous risquez une amende.
 
 **Élise** : J'en ai conscience, et ma réponse reste la même, monsieur le juge.
 
@@ -220,7 +220,7 @@
 
 **Castan** : Je n'ose pas. Moins il y a de gens au courant, moins il y a de risques.
 
-**Élise** : Je comprends ce raisonnement, mais ne portez pas tout ça tout seul. Je vous rappelle ce soir, d'accord ?
+**Élise** : Je comprends ce raisonnement, mais ne portez pas tout ça seul. Je vous rappelle ce soir, d'accord ?
 
 **Castan** : Pas ce soir. Je vous recontacterai moi-même, demain, au même endroit.
 
@@ -298,7 +298,7 @@
 
 **Élise** : Je mesure l'importance de votre question, mais je ne suis pas en mesure d'y répondre.
 
-**Nadia** : Parfait. Ton intonation est même plus assurée que lundi.
+**Nadia** : Parfait. Ton intonation est encore plus assurée que lundi.
 
 **Élise** : C'est l'effet de la peur. Elle donne du rythme.
 

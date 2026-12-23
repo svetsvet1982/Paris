@@ -38,7 +38,7 @@
 
 **Élise** : Dix jours, très bien. Vous pouvez m'envoyer une confirmation écrite par courriel ?
 
-**Le conseiller** : Bien sûr, vous la recevrez dans les cinq minutes. Autre chose pour vous aider ?
+**Le conseiller** : Bien sûr, vous la recevrez dans les cinq minutes. Puis-je vous aider pour autre chose ?
 
 **Élise** : Non, c'est tout. Merci pour votre aide, bonne journée.
 
@@ -146,11 +146,11 @@
 
 **Élise** : Alors je promets de vous donner de quoi parler à midi, même si la phrase est prudente.
 
-**Marc-Antoine** : Compris. Mais si tu as mieux avant, tu me préviens par l'incom. Je prends tout, je ne boude pas.
+**Marc-Antoine** : Compris. Mais si tu as mieux avant, tu me préviens par l'intercom. Je prends tout, je ne boude pas.
 
 **Élise** : D'accord, c'est un accord de principe. Merci de ne pas m'en vouloir.
 
-**Marc-Antoine** : Va, je te laisse. Et appelle ta source, avant qu'elle ne dise rien à personne d'autre.
+**Marc-Antoine** : Va, je te laisse. Et appelle ta source, avant qu'elle n'en parle à quelqu'un d'autre.
 
 **Élise** : C'est ce que je fais. À tout à l'heure, Marc-Antoine.
 
@@ -459,7 +459,7 @@
 
 **Élise** : 그럼 정오에 말씀하실 거리를 드리겠다고 약속할게요, 문장이 신중하더라도요.
 
-**Marc-Antoine** : 알았어. 하지만 그전에 더 좋은 게 있으면 인컴으로 알려 줘. 난 뭐든 받아, 토라지지 않아.
+**Marc-Antoine** : 알았어. 하지만 그전에 더 좋은 게 있으면 인터컴으로 알려 줘. 난 뭐든 받아, 토라지지 않아.
 
 **Élise** : 좋아요, 원칙적으로 합의됐네요. 원망하지 않아 줘서 고마워요.
 

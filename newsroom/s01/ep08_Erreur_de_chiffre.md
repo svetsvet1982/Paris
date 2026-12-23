@@ -76,7 +76,7 @@
 
 **Élise** : Douze lits, mais selon une infirmière, seulement huit sont ouverts en ce moment.
 
-**Nadia** : Attention, ça, ce n'est qu'une seule source. Je préfère qu'on dise « selon une soignante ».
+**Nadia** : Attention, ça, ce n'est qu'une source. Je préfère qu'on dise « selon une soignante ».
 
 **Élise** : D'accord, j'ajuste. Je corrige la phrase dans mon papier tout de suite.
 

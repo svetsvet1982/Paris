@@ -24,7 +24,7 @@
 
 **Nadia** : Le budget, c'est trop abstrait. Nous perdrons les auditeurs au bout de dix minutes.
 
-**Clémence** : Pas si on le relie à des exemples. Quand on parle de la piscine fermée, tout le monde comprend ce que coûte un budget.
+**Clémence** : Pas si on le relie à des exemples. Quand on parle de la piscine fermée, tout le monde comprend ce que représente un budget.
 
 **Gaspard** : Bon point. Gardons l'emploi, mais incluons-y la question du budget : les deux sont liés dans cette ville.
 

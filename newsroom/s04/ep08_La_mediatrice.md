@@ -150,7 +150,7 @@
 
 **Élise** : Non. J'ai posé trois questions précises et rapporté fidèlement qu'elles étaient restées sans réponse.
 
-**L'auditeur** : Vous auriez pu mettre aussi leur point de vue sur la liberté de partage.
+**L'auditeur** : Vous auriez pu aussi présenter leur point de vue sur la liberté de partage.
 
 **Élise** : Vous avez raison sur un point : nous aurions pu citer davantage leur position. Je le note pour la suite.
 
@@ -164,7 +164,7 @@
 
 ### 장면 6. La plaisanterie — 편집회의실, 오후 5시
 
-**Anne-Sophie** : Marc-Antoine, j'ai dix-sept plaintes sur votre phrase de ce matin. Je vous la relis ?
+**Anne-Sophie** : Marc-Antoine, j'ai dix-sept plaintes à propos de votre phrase de ce matin. Je vous la relis ?
 
 **Marc-Antoine** : Je m'en souviens : j'ai dit que les gens qui croient à ce faux ont « un grand besoin de sommeil ».
 

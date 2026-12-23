@@ -94,7 +94,7 @@
 
 **Clémence** : Exactement. Ensuite, la formule qui sauve : « Revenons à la question. »
 
-**Élise** : Et pour le temps ? Je trouve difficile de dire « il vous reste trente secondes » sans humilier quelqu'un.
+**Élise** : Et pour le temps ? J'ai du mal à dire « il vous reste trente secondes » sans humilier quelqu'un.
 
 **Clémence** : On se met du côté du public : « Les auditeurs attendent aussi la réponse de madame Mercier. »
 
@@ -108,7 +108,7 @@
 
 **Josiane** : Tom, niveau micro de madame Mercier ?
 
-**Tom** : Un peu bas. Elle parle doucement quand elle est fatiguée. Je compense de trois décibels.
+**Tom** : Un peu bas. Elle parle doucement quand elle est fatiguée. Je rajoute trois décibels.
 
 **Josiane** : Et monsieur Delaunay ?
 
@@ -413,7 +413,7 @@
 
 **Clémence** : 맞아요. 그다음 구세주 같은 표현: "질문으로 돌아가죠."
 
-**Élise** : 시간은요? 누구에게도 창피 주지 않고 "삼십 초 남았습니다"라고 말하기가 어렵다고 생각해요.
+**Élise** : 시간은요? 누구에게도 창피 주지 않고 "삼십 초 남았습니다"라고 말하기가 쉽지 않아요.
 
 **Clémence** : 청중 편에 서는 거예요. "청취자들은 메르시에 씨의 답변도 기다리고 있습니다."
 

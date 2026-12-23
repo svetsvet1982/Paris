@@ -266,7 +266,7 @@
 
 **Élise** : Merci. Donc un élément de plus à recouper, et pas une conclusion.
 
-**Le conseiller** : C'est exactement ce que je voulais dire sans l'exprimer. Bonsoir, mademoiselle.
+**Le conseiller** : C'est exactement ce que je voulais dire sans avoir à le dire. Bonsoir, mademoiselle.
 
 **Élise** : Bonsoir. Je vérifierai moi-même l'agenda et je vous recontacterai si une question demeure.
 
@@ -290,7 +290,7 @@
 
 **Gaspard** : Et c'est la différence entre un journal et une rumeur : savoir dire laquelle des deux on tient.
 
-**Élise** : Je voudrais retenir une chose : poser la bonne question vaut mieux que donner vite une réponse.
+**Élise** : Je voudrais retenir une chose : poser la bonne question vaut mieux que répondre vite.
 
 **Clémence** : Écris ça quelque part. Dans trente ans, tu le répéteras à une stagiaire en pensant l'avoir inventé.
 
@@ -586,7 +586,7 @@
 
 **Élise** : 감사합니다. 그러니까 대조할 요소가 하나 늘었을 뿐 결론은 아니군요.
 
-**Le conseiller** : 제가 말로 표현하지 않고 하려던 말이 바로 그겁니다. 안녕히 계세요, 아가씨.
+**Le conseiller** : 굳이 말하지 않고도 전하려던 말이 바로 그겁니다. 안녕히 계세요, 아가씨.
 
 **Élise** : 안녕히 계세요. 일정은 제가 직접 확인하고, 의문이 남으면 다시 연락드리겠습니다.
 

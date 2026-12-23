@@ -26,7 +26,7 @@
 
 **Mathilde** : Sur un événement lointain, on ne dit jamais « il s'est passé » sans dire qui nous l'affirme.
 
-**Élise** : Parce que nous ne sommes pas sur place, on dépend de nos sources.
+**Élise** : Parce que nous ne sommes pas sur place, nous dépendons de nos sources.
 
 **Mathilde** : Exactement. Notre correspondant à Bruxelles, les agences de presse, les communiqués officiels.
 

@@ -86,7 +86,7 @@
 
 **La collaboratrice** : Qui a décidé de la diffusion, vous, ou lui ?
 
-**Élise** : La décision s'est prise collectivement, lors de la conférence de rédaction.
+**Élise** : La décision a été prise collectivement, lors de la conférence de rédaction.
 
 **La collaboratrice** : Qu'est-ce que cela signifie ? Que personne n'est responsable ?
 
@@ -118,7 +118,7 @@
 
 **La collaboratrice** : Vous détestez Eaux du Delta, n'est-ce pas ? Vous le disiez à vos collègues.
 
-**Élise** : Je ne m'en souviens pas. Et même dite un soir de fatigue, une telle phrase ne changerait rien à mes vérifications.
+**Élise** : Je ne m'en souviens pas. Et même si je l'avais dite un soir de fatigue, une telle phrase ne changerait rien à mes vérifications.
 
 **La collaboratrice** : Pourtant, un témoin dit le contraire. Voulez-vous que je le cite ?
 
@@ -156,7 +156,7 @@
 
 **Cazals** : Un silence de deux secondes passe pour de la réflexion. Il impressionne plus qu'il ne dérange.
 
-**Élise** : J'essaierai, mais ce n'est pas mon instinct de journaliste de radio, qui déteste les blancs.
+**Élise** : J'essaierai, mais cela va contre l'instinct d'une journaliste de radio, qui déteste les blancs.
 
 ### 장면 6. Les courses du soir — supermarché, 19 h 15
 
@@ -270,7 +270,7 @@
 
 **Castan** : Et si la présidente me demande pourquoi je n'ai pas parlé plus tôt ?
 
-**Cazals** : Répondez ce qui est vrai : vous avez d'abord essayé les voies internes, puis vous avez eu peur.
+**Cazals** : Dites ce qui est vrai : vous avez d'abord essayé les voies internes, puis vous avez eu peur.
 
 **Castan** : Avouer ma peur à la barre, cela ne me fera pas paraître faible ?
 

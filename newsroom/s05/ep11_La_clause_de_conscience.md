@@ -100,7 +100,7 @@
 
 ### 장면 4. Le bureau de Nadia — 편집국, 오후 두 시
 
-**Nadia** : Tu as vu Clémence. Je le sais, elle t'a laissé l'air d'un homme qui a retrouvé un cap.
+**Nadia** : Tu as vu Clémence. Ça se voit : tu as l'air d'un homme qui a retrouvé un cap.
 
 **Gaspard** : Elle m'a surtout rappelé que la clause de conscience est une porte et non une solution.
 
@@ -408,7 +408,7 @@
 
 ### 장면 4. Le bureau de Nadia — 편집국, 오후 두 시
 
-**Nadia** : 클레망스 만났죠. 알아요, 방향을 되찾은 사람 얼굴이에요.
+**Nadia** : 클레망스 만났죠. 티가 나요, 방향을 되찾은 사람 얼굴이에요.
 
 **Gaspard** : 양심 조항은 해결책이 아니라 문이라는 걸 일깨워 줬소.
 

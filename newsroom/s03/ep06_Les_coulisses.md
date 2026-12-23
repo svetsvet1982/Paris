@@ -34,7 +34,7 @@
 
 **La réceptionniste** : Avec un mois de préavis, par courrier ou depuis l'application. Il faut aussi un certificat médical.
 
-**Élise** : Je peux vous l'apporter la semaine prochaine ? Je commence quand même cette semaine ?
+**Élise** : Je peux vous l'apporter la semaine prochaine ? Et je peux quand même commencer cette semaine ?
 
 **La réceptionniste** : Oui, je vous offre une séance d'essai gratuite jeudi, avec un coach. Voulez-vous réserver un créneau ?
 
@@ -44,7 +44,7 @@
 
 **Élise** : Une dernière question : puis-je venir avec un collègue pour l'essai ?
 
-**La réceptionniste** : Bien sûr, la première séance est gratuite pour lui aussi. À jeudi !
+**La réceptionniste** : Bien sûr, la première séance est gratuite pour lui aussi. Au plaisir de vous voir jeudi !
 
 ### 장면 2. Une plaisanterie de trop — 조정실, 이튿날 아침
 
@@ -238,7 +238,7 @@
 
 **Gaspard** : Je n'en doute pas. Je tiens à ce qu'elle sache qu'elle n'est pas en cause. C'est une question de règles internes.
 
-**Le conseiller** : Nous apprécions. Mais permettez-moi un conseil : ne laissez pas ce genre d'incident abîmer la confiance.
+**Le conseiller** : Nous l'apprécions. Mais permettez-moi un conseil : ne laissez pas ce genre d'incident abîmer la confiance.
 
 **Gaspard** : C'est précisément ce que nous essayons de faire. Nous avons rédigé un texte pour les présentateurs, je vous l'envoie.
 

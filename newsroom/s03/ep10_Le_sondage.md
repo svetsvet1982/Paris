@@ -56,7 +56,7 @@
 
 **Marc-Antoine** : La marge d'erreur est de combien ?
 
-**Nadia** : Environ plus ou moins trois points pour un échantillon de mille personnes, à un niveau de confiance de quatre-vingt-quinze pour cent.
+**Nadia** : Plus ou moins trois points environ, pour un échantillon de mille personnes, à un niveau de confiance de quatre-vingt-quinze pour cent.
 
 **Gaspard** : Traduction pour les gens normaux ?
 
@@ -72,7 +72,7 @@
 
 **Élise** : Quelle phrase ? « L'écart est inférieur à la marge d'erreur » ? C'est un peu sec.
 
-**Gaspard** : Il faudra la rendre vivante. Nadia, tu la formes aujourd'hui ?
+**Gaspard** : Il faudra la rendre vivante. Nadia, tu formes Élise là-dessus aujourd'hui ?
 
 **Nadia** : Oui, avec Élise, en studio B, et une pièce de monnaie pour l'exemple.
 

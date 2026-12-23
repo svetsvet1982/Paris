@@ -24,7 +24,7 @@
 
 **Nadia** : Notre vérification de vendredi. Elle montrait que le chiffre qu'il citait datait de trois ans.
 
-**Yanis** : Exactement. Les messages affirment que la radio serait partiale et qu'elle cherche à salir un candidat.
+**Yanis** : Exactement. Les messages affirment que la radio serait partiale et chercherait à salir un candidat.
 
 **Nadia** : Reformule sans reprendre leurs mots. Nous ne répétons pas les slogans, même pour les dénoncer.
 
@@ -236,7 +236,7 @@
 
 **Le responsable** : Un argument commercial, vraiment ?
 
-**Gaspard** : Un argument de bon sens. Vos clients vous font confiance parce que vous êtes là où l'on dit la vérité, pas où l'on dit ce qui plaît.
+**Gaspard** : Un argument de bon sens. Vos clients vous font confiance parce que vous êtes présent là où l'on dit la vérité, et non là où l'on dit ce qui plaît.
 
 **Le responsable** : Hm. Je ne suis pas sûr que mes clients soient aussi nuancés, mais je vous suis.
 
@@ -254,7 +254,7 @@
 
 **Nadia** : Je propose de traiter la campagne comme un fait : des comptes appellent à des pressions, voici ce qu'on sait, voici ce qu'on ignore.
 
-**Élise** : Sans citer les slogans, en résumant leur teneur. Et sans minimiser, ni dramatiser.
+**Élise** : Sans citer les slogans, en résumant leur teneur. Et sans minimiser ni dramatiser.
 
 **Clémence** : Et il faut préciser que les annonceurs n'ont pas été informés de la méthode avant d'être sollicités par ces comptes.
 
@@ -272,7 +272,7 @@
 
 **Nadia** : Je l'enverrai avec la mention « lecture stricte ». Il comprendra.
 
-**Gaspard** : Et Josiane lui rappellera dans l'oreille. Voilà notre garde-fou.
+**Gaspard** : Et Josiane le rappellera à l'ordre dans son oreillette. Voilà notre garde-fou.
 
 ### 장면 10. Au micro — 스튜디오, 저녁 8시
 

@@ -242,7 +242,7 @@
 
 **Élise** : Vous qui avez toujours une repartie, vous ne savez pas quoi dire ?
 
-**Marc-Antoine** : Pas pour une fois. Alors je fais ce que je sais faire : je m'occupe de ton micro, et personne ne le touchera.
+**Marc-Antoine** : Pour une fois, non. Alors je fais ce que je sais faire : je m'occupe de ton micro, et personne ne le touchera.
 
 **Gaspard** : Ce n'est pas rien, venant de lui. Je confirme que c'est la phrase la plus modeste qu'il ait prononcée.
 

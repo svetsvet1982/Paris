@@ -72,7 +72,7 @@
 
 **Yanis** : Pas à cent pour cent. Je dis « des caractéristiques typiques de comptes artificiels ».
 
-**Élise** : Bonne prudence. Alors comment on présente tout ça ? Parce que j'ai déjà du mal à le suivre.
+**Élise** : C'est prudent. Alors comment on présente tout ça ? Parce que j'ai déjà du mal à le suivre.
 
 **Yanis** : C'est justement pour ça que Nadia veut nous voir. Elle a une méthode pour les rapports.
 
@@ -310,7 +310,7 @@
 
 **Nadia** : Oui, avec une règle : on décrit le mode de diffusion, on ne désigne personne.
 
-**Clémence** : Et on garde le plus important pour la fin du papier : les auditeurs doivent savoir qu'ils ne doivent pas relayer ce qu'ils ne peuvent pas vérifier.
+**Clémence** : Et on garde le plus important pour la fin du papier : les auditeurs doivent savoir qu'il ne faut pas relayer ce qu'ils ne peuvent pas vérifier.
 
 **Gaspard** : Bien. Clémence écrira, Élise relira. Bravo à vous trois : vous avez travaillé comme on rêve de le faire.
 

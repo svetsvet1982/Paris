@@ -184,7 +184,7 @@
 
 **Nadia** : Oui. Et si tu as un doute, tu rappelles la personne et tu lui fais écouter.
 
-**Élise** : Comme ce que j'ai fait avec Lavigne. Je lui ai envoyé la citation hier.
+**Élise** : Comme je l'ai fait avec Lavigne. Je lui ai envoyé la citation hier.
 
 **Nadia** : Parfait. Maintenant, remettez-vous au travail, il vous reste vingt-deux secondes à gagner.
 
@@ -218,7 +218,7 @@
 
 ### 장면 8. L'accroche de Marc-Antoine — 스튜디오 앞 복도, 오후 3시
 
-**Marc-Antoine** : Élisa, j'ai lu l'introduction que je dois lire à l'antenne. Elle est trop longue !
+**Marc-Antoine** : Élisa, j'ai vu l'introduction que je dois lire à l'antenne. Elle est trop longue !
 
 **Élise** : Elle fait trente secondes. Vous avez raison, c'est beaucoup. Qu'est-ce que vous me conseillez ?
 
@@ -258,7 +258,7 @@
 
 **Josiane** : Il accepte la citation ?
 
-**Élise** : Il avait demandé de changer un mot. Je lui ai répondu que la citation est conforme à l'enregistrement.
+**Élise** : Il avait demandé de changer un mot. Je lui ai répondu que la citation était conforme à l'enregistrement.
 
 **Tom** : Il l'a pris comment ?
 
@@ -278,7 +278,7 @@
 
 **Le teinturier** : Bonsoir ! Vous êtes à l'heure. J'ai votre manteau, il est prêt.
 
-**Élise** : Bonsoir. J'ai le reçu, le voici. Est-ce que la tache est partie ?
+**Élise** : Bonsoir. Voici mon reçu. Est-ce que la tache est partie ?
 
 **Le teinturier** : Regardez vous-même. Elle a complètement disparu, on ne voit plus rien.
 

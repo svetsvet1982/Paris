@@ -124,7 +124,7 @@
 
 **La pharmacienne** : Aucun risque de somnolence. Si cela dure plus de cinq jours, consultez un médecin.
 
-**Élise** : C'est noté. Combien je vous dois ? J'ai ma carte vitale avec moi.
+**Élise** : C'est noté. Combien je vous dois ? J'ai ma carte Vitale avec moi.
 
 **La pharmacienne** : Neuf euros quarante, avec le remboursement partiel. Vous voulez un sac ?
 

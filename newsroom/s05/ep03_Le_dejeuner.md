@@ -56,7 +56,7 @@
 
 **La passagère** : Pardon, messieurs-dames, cette rame va bien à Stalingrad ? Je dois ensuite rejoindre République, et je me perds toujours dans ce métro.
 
-**Élise** : Oui, madame, vous êtes dans le bon sens. Il faut descendre à Stalingrad et prendre la correspondance.
+**Élise** : Oui, madame, vous allez dans la bonne direction. Il faut descendre à Stalingrad et prendre la correspondance.
 
 **La passagère** : Ah, tant mieux, je ne suis pas en retard. Vous savez quelle ligne il faut prendre ensuite ?
 

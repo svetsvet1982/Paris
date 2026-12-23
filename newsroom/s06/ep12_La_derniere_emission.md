@@ -150,7 +150,7 @@
 
 **Élise** : Deux logiques, donc, que vous refusez de hiérarchiser ?
 
-**Mathilde** : Mon métier est de les exposer, pas de choisir. Les électeurs trancheront par leurs gouvernements, pas par nos micros.
+**Mathilde** : Mon métier est de les exposer, pas de choisir. Les électeurs trancheront à travers leurs gouvernements, pas à travers nos micros.
 
 **Élise** : Josiane me signale un auditeur qui demande : « Que pouvons-nous faire, nous, citoyens ordinaires ? »
 

@@ -104,7 +104,7 @@
 
 **Élise** : Vous avez gardé de la rancœur ?
 
-**Mercier** : Non, plutôt une méthode. Quand on a vu disparaître son quartier, on se méfie des promesses sur la ville de demain.
+**Mercier** : Non, plutôt une méthode. Quand on a vu son quartier disparaître, on se méfie des promesses sur la ville de demain.
 
 **Élise** : Vos parents travaillaient à Valmont ?
 
@@ -160,7 +160,7 @@
 
 **Mercier** : Les gens que je croise au marché. Ils me disent : « Continuez, on a besoin de quelqu'un qui écoute. »
 
-**Élise** : Mais ils ne vous diront pas ce qu'ils pensent vraiment, non ? Les gens sont gentils avec le maire en face.
+**Élise** : Mais ils ne vous diront pas ce qu'ils pensent vraiment, non ? Les gens sont gentils avec le maire quand ils l'ont devant eux.
 
 **Mercier** : Vous avez raison, c'est un piège. C'est pour ça que je lis aussi les courriers anonymes, même les plus durs.
 
@@ -242,7 +242,7 @@
 
 **Élise** : Merci. Je prends aussi une boîte de pastilles pour la gorge, j'ai beaucoup parlé.
 
-**Le pharmacien** : Voilà. Sept euros quatre-vingts en tout. Vous avez une carte vitale ?
+**Le pharmacien** : Voilà. Sept euros quatre-vingts en tout. Vous avez une carte Vitale ?
 
 **Élise** : Oui, la voici. Je règle par carte.
 

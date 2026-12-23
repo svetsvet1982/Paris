@@ -38,7 +38,7 @@
 
 **Élise** : Non merci, le suivi me suffit. Je paie par carte ici ?
 
-**La guichetière** : Oui, appuyez sur le terminal. Voilà, votre reçu avec le numéro de suivi. Gardez-le précieusement.
+**La guichetière** : Oui, approchez votre carte du terminal. Voilà, votre reçu avec le numéro de suivi. Gardez-le précieusement.
 
 **Élise** : Je prends une photo, par précaution. Je voudrais aussi des timbres, un carnet de dix.
 

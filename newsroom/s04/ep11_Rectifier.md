@@ -36,7 +36,7 @@
 
 **Yanis** : Ça ne change rien : je suis l'auteur de la carte. Je suis vraiment désolé.
 
-**Nadia** : Je ne veux pas des remords, je veux une solution. Combien de personnes ont entendu l'info ?
+**Nadia** : Je ne veux pas de remords, je veux une solution. Combien de personnes ont entendu l'info ?
 
 **Yanis** : Le journal de mercredi a deux cent mille auditeurs. Plus la reprise sur nos réseaux.
 
@@ -216,7 +216,7 @@
 
 **Marc-Antoine** : « Désormais, tout horaire sera vérifié par deux personnes avant d'être diffusé. » Je peux ajouter « promis » ?
 
-**Josiane** : Non. Une promesse qui se dit « promis » sonne comme un enfant. Laissez les faits parler.
+**Josiane** : Non. Une promesse qu'on appuie d'un « promis » sonne comme celle d'un enfant. Laissez les faits parler.
 
 **Marc-Antoine** : Vous êtes impitoyable, Josiane. Mais à l'antenne, vous avez toujours raison.
 

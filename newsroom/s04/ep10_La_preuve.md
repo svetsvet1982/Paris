@@ -64,7 +64,7 @@
 
 **Le serveur** : Le magret de canard est excellent ce soir, et le risotto aux champignons est végétarien.
 
-**Élise** : Je prends le risotto. Tom, tu as faim ? Tu peux prendre l'entrée, c'est moi qui invite.
+**Élise** : Je prends le risotto. Tom, tu as faim ? Tu peux prendre une entrée, c'est moi qui invite.
 
 **Tom** : Alors une soupe à l'oignon, puis le magret, saignant. Et on partage un dessert ?
 
@@ -88,7 +88,7 @@
 
 **Le conseiller** : Je comprends. Je vais d'abord vérifier votre identité. Pouvez-vous me donner votre date de naissance ?
 
-**Élise** : Le douze mars, mille neuf cent quatre-vingt-seize. Et mon code postal est le soixante-quinze mille neuf.
+**Élise** : Le douze mars, mille neuf cent quatre-vingt-seize. Et mon code postal est le sept, cinq, zéro, zéro, neuf.
 
 **Le conseiller** : Merci. Je vois que vous avez changé de téléphone le mois dernier, c'est la cause probable.
 
@@ -114,7 +114,7 @@
 
 **L'expert** : Imaginez un tableau : une vraie voix est une peinture à l'huile, avec des nuances. Une voix de synthèse ressemble à une mosaïque.
 
-**Tom** : Et la boucle de fond, vous l'avez vue aussi ? Moi, je l'avais repérée toutes les quatre secondes.
+**Tom** : Et la boucle de fond, vous l'avez vue aussi ? Moi, je l'avais repérée : elle revient toutes les quatre secondes.
 
 **L'expert** : Oui, avec une période de quatre secondes et douze centièmes. C'est typique d'un fond ajouté par un outil.
 
@@ -136,7 +136,7 @@
 
 ### 장면 5. Construire une conclusion — 뉴스룸, 화요일 11시 30분
 
-**Nadia** : Élise, on va t'apprendre à écrire une conclusion qui tient. Tu as un papier et un stylo ?
+**Nadia** : Élise, je vais t'apprendre à écrire une conclusion qui tient. Tu as un papier et un stylo ?
 
 **Élise** : Oui. Je note ou je retiens ? Je préfère noter, la mémoire me trahit quand je suis fatiguée.
 
@@ -174,7 +174,7 @@
 
 **Yanis** : Le premier est évident, il sonne métallique. Le deuxième est plus doux, plus naturel.
 
-**Clémence** : J'aurais parié sur le troisième comme étant le vrai ministre. Il a le rythme que je connais.
+**Clémence** : J'aurais parié que le troisième était le vrai ministre. Il a le rythme que je connais.
 
 **Tom** : Voilà le résultat : le premier est le synthétique grossier, le deuxième l'authentique, le troisième le faux de l'enquête.
 
@@ -198,7 +198,7 @@
 
 **Élise** : Trois discours prononcés par le ministre le mois dernier, au format le plus brut possible.
 
-**La chargée de communication** : Nous avons déjà publié ces vidéos en ligne. Pourquoi ne pas utiliser celles-ci ?
+**La chargée de communication** : Nous avons déjà publié ces vidéos en ligne. Pourquoi ne pas utiliser ces versions ?
 
 **Élise** : Parce qu'elles sont compressées, et pour une comparaison technique, il nous faut la source.
 
@@ -256,7 +256,7 @@
 
 **Nadia** : Moi, comme responsable de la vérification, et la rédaction, collectivement, comme toujours.
 
-**Gaspard** : Le risque, c'est qu'on nous reproche d'accuser quelqu'un sans preuve de l'auteur.
+**Gaspard** : Le risque, c'est qu'on nous reproche d'accuser quelqu'un sans avoir prouvé qui est l'auteur.
 
 **Élise** : Nous n'accusons personne. Nous disons que la voix est synthétique, et que l'origine reste inconnue.
 

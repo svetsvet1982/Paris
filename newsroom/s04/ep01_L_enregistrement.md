@@ -144,7 +144,7 @@
 
 **Josiane** : Non : tu diras qu'il y a de la fumée, que nous cherchons d'où elle vient, et que nous ne savons pas encore si c'est un feu.
 
-**Tom** : Je peux prévoir un fond sonore très sobre, pour que ça ne sonne pas comme une alerte alarmiste.
+**Tom** : Je peux prévoir un fond sonore très sobre, pour que ça ne sonne pas comme une alarme exagérée.
 
 **Marc-Antoine** : Tom, vous voulez dire que mon ton fera peur ?
 

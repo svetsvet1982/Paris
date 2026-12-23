@@ -200,13 +200,13 @@
 
 **Élise** : Trois extraits ? Je dois deviner lesquels sont vrais ?
 
-**Tom** : Oui. Un est un vrai enregistrement, un est un acteur qui imite, un est généré par ordinateur.
+**Tom** : Oui. Un est un vrai enregistrement, un autre est imité par un acteur, le dernier est généré par ordinateur.
 
 **Élise** : Le deuxième me paraît le plus naturel. Le troisième est un peu métallique.
 
 **Tom** : Bravo pour l'intuition, mais le métallique, c'est l'enregistrement réel, pris avec un vieux micro.
 
-**Élise** : Sérieusement ? Alors l'extrait le plus « parfait » est l'imitation générée ?
+**Élise** : Sérieusement ? Alors l'extrait le plus « parfait » est celui qui est généré ?
 
 **Tom** : Voilà. Notre cerveau confond souvent « propre » et « vrai ». Ça fait réfléchir.
 
@@ -530,7 +530,7 @@
 
 **Tom** : 직감은 훌륭한데, 금속성인 건 오래된 마이크로 녹음한 진짜 녹음이야.
 
-**Élise** : 정말? 그럼 가장 '완벽한' 발췌본이 생성된 모방이라고?
+**Élise** : 정말? 그럼 가장 '완벽한' 발췌본이 컴퓨터가 생성한 거라고?
 
 **Tom** : 그렇지. 우리 뇌는 '깨끗함'과 '진짜'를 자주 혼동해. 생각해 볼 만하지.
 

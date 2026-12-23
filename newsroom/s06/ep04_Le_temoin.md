@@ -30,7 +30,7 @@
 
 **Castan** : Pourtant, on m'a dit qu'un témoin cité peut être contraint de venir.
 
-**Élise** : C'est vrai, mais je préfère que vous veniez par choix. Cela ne se joue pas pareil.
+**Élise** : C'est vrai, mais je préfère que vous veniez par choix. Ce n'est pas pareil.
 
 **Castan** : Je peux vous voir ? Pas à la radio, ni chez moi, et sans caméra.
 
@@ -340,7 +340,7 @@
 
 **Castan** : 하지만 소환된 증인은 강제로 출석할 수도 있다고 들었습니다.
 
-**Élise** : 사실이지만, 저는 당신이 선택해서 오길 바라요. 그건 전혀 다르게 작용하니까요.
+**Élise** : 사실이지만, 저는 당신이 선택해서 오길 바라요. 그건 전혀 다르니까요.
 
 **Castan** : 만날 수 있을까요? 방송국도, 우리 집도 안 되고 카메라 없이요.
 

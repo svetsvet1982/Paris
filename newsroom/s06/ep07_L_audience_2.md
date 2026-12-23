@@ -76,7 +76,7 @@
 
 **Élise** : Même si je devine la fin de la phrase ?
 
-**Cazals** : Surtout dans ce cas. Deuxièmement, vous marquez une pause avant de répondre, ça désamorce le rythme de maître Aubrac.
+**Cazals** : Surtout dans ce cas. Deuxièmement, vous marquez une pause avant de répondre, ça casse le rythme de maître Aubrac.
 
 **Nadia** : Et troisièmement, tu ne réponds qu'à la question posée, pas à celle que tu redoutes.
 
@@ -282,7 +282,7 @@
 
 **Élise** : Cela change de tes habitudes. Qu'est-ce que tu vas me dire, alors ?
 
-**Gaspard** : Que ta phrase sur le mot « coupable », je l'aurais voulue dans mon premier cours de journalisme.
+**Gaspard** : Que j'aurais aimé citer ta phrase sur le mot « coupable » dans mon premier cours de journalisme.
 
 **Élise** : Alors que tu me répétais de ne jamais reconnaître une faiblesse devant un adversaire.
 
@@ -391,7 +391,7 @@
 
 **Élise** : 문장의 끝이 짐작이 되더라도요?
 
-**Cazals** : 특히 그럴 때요. 둘째, 대답하기 전에 한 박자 쉬세요, 오브락 변호사의 리듬이 무뎌집니다.
+**Cazals** : 특히 그럴 때요. 둘째, 대답하기 전에 한 박자 쉬세요, 오브락 변호사의 리듬이 깨집니다.
 
 **Nadia** : 그리고 셋째, 걱정하는 질문이 아니라 던져진 질문에만 대답하는 거야.
 
@@ -597,7 +597,7 @@
 
 **Élise** : 평소와는 다르시네요. 그럼 무슨 말씀을 하실 건가요?
 
-**Gaspard** : "죄 있는"이라는 말에 대한 네 문장, 내 첫 저널리즘 수업에서 쓰고 싶었을 만큼이야.
+**Gaspard** : "죄 있는"이라는 말에 대한 네 문장을 내 첫 저널리즘 수업에서 인용하고 싶었을 정도라는 거야.
 
 **Élise** : 상대 앞에서 약점은 절대 인정하지 말라고 늘 말씀하셨으면서요.
 

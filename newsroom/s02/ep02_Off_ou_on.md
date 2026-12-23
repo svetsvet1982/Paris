@@ -26,7 +26,7 @@
 
 **Élise** : Donc je peux m'en servir pour chercher ailleurs, mais je ne peux pas le citer ?
 
-**Nadia** : Oui, à condition que la confirmation vienne d'une autre source indépendante. Sinon, tu reprends l'information de lui et tu trahis la règle.
+**Nadia** : Oui, à condition que la confirmation vienne d'une autre source indépendante. Sinon, tu reprends son information telle quelle et tu trahis la règle.
 
 **Élise** : Et « sous couvert d'anonymat » ? C'est ce qu'il me demande, non ?
 
@@ -36,7 +36,7 @@
 
 **Nadia** : Bien sûr : « à titre d'information générale », sans citer personne ni la fonction. Tu t'en sers pour construire ton récit.
 
-**Élise** : Et le sujet de l'embargo ? J'ai lu qu'on peut accepter d'attendre une date pour diffuser.
+**Élise** : Et la question de l'embargo ? J'ai lu qu'on peut accepter d'attendre une date pour diffuser.
 
 **Nadia** : C'est possible, mais méfie-toi : un embargo de confort pour la source peut bloquer toute la rédaction.
 
@@ -150,7 +150,7 @@
 
 **Élise** : Alors on les « nettoie » : je ne cite que les chiffres, et je ne reproduis jamais l'en-tête.
 
-**Castan** : Même les chiffres peuvent me trahir si peu de gens y ont accès.
+**Castan** : Même les chiffres peuvent me trahir quand si peu de gens y ont accès.
 
 **Élise** : Justement, je vous demanderai de me dire combien de personnes les voient. Ça m'aide à mesurer le risque.
 
@@ -162,7 +162,7 @@
 
 **Élise** : C'est aussi ma protection : une seule source, c'est trop fragile pour un sujet de cette taille.
 
-**Castan** : Là-dessus, nous sommes d'accord. Mon off reste pour ce que je dis, vos documents passent par un contrôle.
+**Castan** : Là-dessus, nous sommes d'accord. Mon off vaut pour ce que je dis, vos documents passent par un contrôle.
 
 **Élise** : Parfait. Sur ce point, c'est réglé. Passons au suivant.
 

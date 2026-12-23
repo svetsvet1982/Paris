@@ -230,9 +230,9 @@
 
 **Élise** : Excusez-moi, monsieur Delorme, c'est Élise. Élise Varenne.
 
-**Gaspard** : Élise, bien sûr. Pardonnez-moi, j'ai la mémoire des noms d'un poisson rouge.
+**Gaspard** : Élise, bien sûr. Pardonnez-moi, j'ai une mémoire de poisson rouge pour les noms.
 
-**Marc-Antoine** : Moi aussi, je l'avais comprise comme Élodie. Bienvenue, Élisa !
+**Marc-Antoine** : Moi aussi, j'avais compris Élodie. Bienvenue, Élisa !
 
 **Élise** : Élise, avec un « e » à la fin. Mais ne vous excusez pas, ça arrive souvent.
 

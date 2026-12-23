@@ -168,7 +168,7 @@
 
 **Élise** : Mais un silence sur les fuites coûterait plus cher, en confiance. Le public ne le pardonnerait pas.
 
-**Bernard** : Je concède que la confiance est un capital. Mais un capital qu'on ne peut plus dépenser s'il y a faillite.
+**Bernard** : Je concède que la confiance est un capital. Mais c'est un capital qu'on ne peut plus dépenser en cas de faillite.
 
 **Clémence** : Puis-je ajouter une expérience ? Les enquêtes que j'ai arrêtées trop tôt, je les regrette plus que celles qui ont fait du bruit.
 

@@ -33,7 +33,7 @@ Tom: Pour moi, une bière pression, blonde si possible. || 저는 생맥주 한 
 Le serveur: Très bien. Pendant que vous réfléchissez, je vous signale que la sole n'est plus disponible. || 알겠습니다. 고르시는 동안 알려 드리면, 서대기는 다 나갔습니다.
 Tom: Dommage. Qu'est-ce que vous nous conseillez à la place ? || 아쉽네요. 대신 뭘 추천하세요?
 Le serveur: Le magret de canard est excellent ce soir, et le risotto aux champignons est végétarien. || 오늘은 오리 가슴살이 훌륭하고, 버섯 리소토는 채식 메뉴입니다.
-Élise: Je prends le risotto. Tom, tu as faim ? Tu peux prendre l'entrée, c'est moi qui invite. || 저는 리소토로 할게요. 톰, 배고파요? 전채도 시켜요, 제가 사는 거니까요.
+Élise: Je prends le risotto. Tom, tu as faim ? Tu peux prendre une entrée, c'est moi qui invite. || 저는 리소토로 할게요. 톰, 배고파요? 전채도 시켜요, 제가 사는 거니까요.
 Tom: Alors une soupe à l'oignon, puis le magret, saignant. Et on partage un dessert ? || 그럼 양파 수프 먼저, 그다음 오리 가슴살은 레어로. 디저트는 나눠 먹을까?
 Le serveur: Je note. Le magret est servi avec des pommes sautées ou des haricots verts ? || 적었습니다. 오리 가슴살에는 볶은 감자와 껍질콩 중 뭘 곁들일까요?
 Tom: Les pommes sautées, bien dorées. Et merci de ne pas oublier ma bière ! || 볶은 감자요, 노릇하게요. 맥주 잊지 마시고요!
@@ -46,7 +46,7 @@ Le conseiller: Banque du Nord, bonjour. Je suis Hugo, que puis-je faire pour vou
 Le conseiller: Vous avez un message d'erreur précis ? Ou l'application se ferme toute seule ? || 구체적인 오류 메시지가 뜨나요? 아니면 앱이 저절로 종료되나요?
 Élise: Elle affiche « identifiant non reconnu », même si je suis sûre de mon code. || "식별자를 인식할 수 없음"이라고 떠요, 비밀번호는 확실한데도요.
 Le conseiller: Je comprends. Je vais d'abord vérifier votre identité. Pouvez-vous me donner votre date de naissance ? || 알겠습니다. 먼저 본인 확인을 하겠습니다. 생년월일을 말씀해 주시겠어요?
-Élise: Le douze mars, mille neuf cent quatre-vingt-seize. Et mon code postal est le soixante-quinze mille neuf. || 1996년 3월 12일이고요, 우편번호는 75009예요.
+Élise: Le douze mars, mille neuf cent quatre-vingt-seize. Et mon code postal est le sept, cinq, zéro, zéro, neuf. || 1996년 3월 12일이고요, 우편번호는 75009예요.
 Le conseiller: Merci. Je vois que vous avez changé de téléphone le mois dernier, c'est la cause probable. || 감사합니다. 지난달에 휴대폰을 바꾸셨네요, 그게 원인일 수 있어요.
 Élise: Effectivement. Dois-je réinstaller l'application ou refaire un enrôlement complet ? || 맞아요. 앱을 다시 설치해야 하나요, 아니면 전체 등록을 다시 해야 하나요?
 Le conseiller: Un nouvel enrôlement suffit. Je vous envoie un code par SMS, vous le saisirez dans l'appli. || 새 등록만 하시면 됩니다. 문자로 코드를 보내 드릴 테니 앱에 입력해 주세요.
@@ -60,7 +60,7 @@ Nadia: Docteur, merci de nous recevoir au téléphone. Je vous mets sur haut-par
 L'expert: Avec plaisir. J'ai écouté vos trois fichiers. Je peux déjà vous dire des choses. || 기꺼이요. 보내 주신 파일 세 개를 들어 봤습니다. 벌써 말씀드릴 게 있어요.
 Élise: Pour les auditeurs, pouvez-vous expliquer les trois anomalies de Tom avec une image simple ? || 청취자를 위해 톰이 찾은 세 가지 이상을 쉬운 비유로 설명해 주실 수 있나요?
 L'expert: Imaginez un tableau : une vraie voix est une peinture à l'huile, avec des nuances. Une voix de synthèse ressemble à une mosaïque. || 그림에 비유해 보죠. 진짜 목소리는 유화처럼 농담이 있고, 합성 음성은 모자이크 같아요.
-Tom: Et la boucle de fond, vous l'avez vue aussi ? Moi, je l'avais repérée toutes les quatre secondes. || 그리고 배경음 루프도 보셨나요? 저는 4초마다 반복되는 걸 찾았거든요.
+Tom: Et la boucle de fond, vous l'avez vue aussi ? Moi, je l'avais repérée : elle revient toutes les quatre secondes. || 그리고 배경음 루프도 보셨나요? 저는 4초마다 반복되는 걸 찾았거든요.
 L'expert: Oui, avec une période de quatre secondes et douze centièmes. C'est typique d'un fond ajouté par un outil. || 네, 주기는 4.12초였어요. 도구로 덧붙인 배경음에서 전형적이죠.
 Nadia: Peut-on affirmer que cet enregistrement est un faux, sans doute possible ? || 이 녹음이 가짜라고 의심의 여지 없이 단언할 수 있습니까?
 L'expert: Je ne dirai jamais « sans doute possible ». Je dirai : il est très probablement synthétique. || 저는 "의심의 여지 없이"라고는 절대 말하지 않습니다. "합성일 가능성이 매우 높다"고 하겠어요.
@@ -72,7 +72,7 @@ Tom: Dès qu'ils arrivent, je vous les envoie, au format brut, sans compression.
 L'expert: Merci, Tom. Et ne vous inquiétez pas, Élise : même les experts hésitent avant de conclure. || 고마워요, 톰. 걱정 말아요, 엘리즈. 전문가도 결론 내리기 전엔 망설이니까요.
 
 ## 5. Construire une conclusion — 뉴스룸, 화요일 11시 30분
-Nadia: Élise, on va t'apprendre à écrire une conclusion qui tient. Tu as un papier et un stylo ? || 엘리즈, 흔들리지 않는 결론을 쓰는 법을 가르쳐 줄게. 종이랑 펜 있어?
+Nadia: Élise, je vais t'apprendre à écrire une conclusion qui tient. Tu as un papier et un stylo ? || 엘리즈, 흔들리지 않는 결론을 쓰는 법을 가르쳐 줄게. 종이랑 펜 있어?
 Élise: Oui. Je note ou je retiens ? Je préfère noter, la mémoire me trahit quand je suis fatiguée. || 네. 적을까요, 기억할까요? 적는 게 좋아요, 피곤하면 기억이 저를 배신하거든요.
 Nadia: Cinq étapes. Un : le fait. Deux : la preuve de ce fait. Trois : ce que cela permet de déduire. || 다섯 단계야. 하나, 사실. 둘, 그 사실의 증거. 셋, 거기서 추론되는 것.
 Élise: Quatre, c'est la limite, c'est ça ? Ce que l'on ne sait pas encore ? || 넷은 한계죠? 아직 모르는 것이요?
@@ -92,7 +92,7 @@ Yanis: Et on doit deviner lequel est lequel, sans savoir ? Je suis sûr de recon
 Clémence: Moi, je suis sûre que je ne saurai pas. Mes oreilles ont soixante-deux ans. || 나는 못 맞힐 게 확실해요. 내 귀는 예순두 살이니까.
 Tom: C'est justement l'intérêt : la plupart des auditeurs n'ont pas d'oreilles d'experts. Écoutez. || 바로 그게 핵심이에요. 대부분의 청취자는 전문가의 귀가 없으니까요. 들어 보세요.
 Yanis: Le premier est évident, il sonne métallique. Le deuxième est plus doux, plus naturel. || 첫 번째는 뻔해요, 금속성이에요. 두 번째가 더 부드럽고 자연스러워요.
-Clémence: J'aurais parié sur le troisième comme étant le vrai ministre. Il a le rythme que je connais. || 난 세 번째를 진짜 장관이라고 걸었을 거예요. 내가 아는 리듬이 있어요.
+Clémence: J'aurais parié que le troisième était le vrai ministre. Il a le rythme que je connais. || 난 세 번째를 진짜 장관이라고 걸었을 거예요. 내가 아는 리듬이 있어요.
 Tom: Voilà le résultat : le premier est le synthétique grossier, le deuxième l'authentique, le troisième le faux de l'enquête. || 결과예요. 첫 번째는 조잡한 합성, 두 번째가 진짜, 세 번째가 이번 건의 가짜죠.
 Yanis: Aïe. J'ai repéré le grossier, mais le troisième m'a trompé aussi. Cela ne me rassure pas du tout. || 아이고. 조잡한 건 알아봤지만 세 번째에는 저도 속았어요. 전혀 안심이 안 되네요.
 Clémence: Ce test démontre ce qu'on craignait : l'oreille seule ne protège pas. Il faut des outils. || 이 테스트는 우리가 걱정하던 걸 보여 줘요. 귀만으로는 지켜 낼 수 없어요. 도구가 필요하죠.
@@ -105,7 +105,7 @@ Tom: Bien vu. Je prépare un extrait pédagogique, sans aucune phrase de l'enreg
 Élise: Bonjour, Élise Varenne, Radio Lanterne. J'appelle au sujet de notre demande d'archives sonores. || 안녕하세요, 라디오 랑테른의 엘리즈 바렌입니다. 저희가 요청한 음성 기록물 건으로 전화드렸습니다.
 La chargée de communication: Bonjour, je suis en train de regarder votre demande. Vous voulez quoi, précisément ? || 안녕하세요, 지금 요청서를 보고 있어요. 정확히 뭘 원하시죠?
 Élise: Trois discours prononcés par le ministre le mois dernier, au format le plus brut possible. || 지난달 장관이 한 연설 세 개를, 최대한 가공 안 된 형식으로요.
-La chargée de communication: Nous avons déjà publié ces vidéos en ligne. Pourquoi ne pas utiliser celles-ci ? || 이미 그 영상들은 온라인에 공개했어요. 그걸 쓰지 그러세요?
+La chargée de communication: Nous avons déjà publié ces vidéos en ligne. Pourquoi ne pas utiliser ces versions ? || 이미 그 영상들은 온라인에 공개했어요. 그걸 쓰지 그러세요?
 Élise: Parce qu'elles sont compressées, et pour une comparaison technique, il nous faut la source. || 압축돼 있어서요. 기술적 비교를 하려면 원본이 필요합니다.
 La chargée de communication: Je comprends. Je dois demander l'accord du ministre, c'est une question de principe. || 이해합니다. 장관의 동의를 구해야 해요, 원칙의 문제라서요.
 Élise: Je vous le demande poliment mais fermement : nous voulons établir la vérité, pour lui comme pour nous. || 정중하지만 분명히 요청드립니다. 장관님에게도 저희에게도 진실을 밝히려는 겁니다.
@@ -136,7 +136,7 @@ L'expert: Je reste joignable cet après-midi, si Gaspard veut me parler avant de
 ## 9. La décision de Gaspard — 편집장실, 수요일 정오
 Gaspard: Je vous ai lus. Votre logique est claire, mais elle est lourde. Qui en assume la responsabilité ? || 읽었어요. 논리는 분명하지만 무겁군요. 누가 책임집니까?
 Nadia: Moi, comme responsable de la vérification, et la rédaction, collectivement, comme toujours. || 검증 책임자인 제가요, 그리고 늘 그렇듯 편집국 전체가요.
-Gaspard: Le risque, c'est qu'on nous reproche d'accuser quelqu'un sans preuve de l'auteur. || 위험은 작성자 증거도 없이 누군가를 비난한다는 말을 듣는 거예요.
+Gaspard: Le risque, c'est qu'on nous reproche d'accuser quelqu'un sans avoir prouvé qui est l'auteur. || 위험은 작성자 증거도 없이 누군가를 비난한다는 말을 듣는 거예요.
 Élise: Nous n'accusons personne. Nous disons que la voix est synthétique, et que l'origine reste inconnue. || 우리는 아무도 비난하지 않아요. 목소리가 합성이고 출처는 모른다고 말하는 거죠.
 Gaspard: Et Damien ? Il va crier qu'on a la preuve qu'il a menti, ou qu'on a étouffé sa version. || 다미앵은요? 우리가 그가 거짓말한 증거를 가졌다거나 그의 이야기를 묻었다고 소리칠 텐데요.
 Nadia: Nous ne le mentionnons pas. Si nous le mentionnons, il obtient exactement ce qu'il cherche. || 언급하지 않습니다. 언급하면 그가 노리는 바로 그걸 얻게 돼요.

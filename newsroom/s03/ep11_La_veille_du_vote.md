@@ -66,7 +66,7 @@
 
 **Élise** : Avec plaisir. Je ne veux pas que ça ressemble à un règlement de copropriété.
 
-**Gaspard** : Parfait. Josiane, la grille de ce soir est une émission de service, sans polémique.
+**Gaspard** : Parfait. Josiane, ce soir, la grille propose une émission de service, sans polémique.
 
 **Josiane** : Oui : horaires des bureaux de vote, pièces d'identité, procuration. Et de la musique.
 
@@ -124,7 +124,7 @@
 
 **Le directeur de campagne** : Cela me paraît frustrant, mais je prends note. Vous saurez que nous avons demandé.
 
-**Gaspard** : Tout à fait, et je vous remercie d'avoir appelé plutôt que de contourner. Bon courage pour ce soir.
+**Gaspard** : Tout à fait, et je vous remercie d'avoir appelé plutôt que de contourner la règle. Bon courage pour ce soir.
 
 **Le directeur de campagne** : Merci. Bonne fin de journée, monsieur Delorme.
 
@@ -136,7 +136,7 @@
 
 ### 장면 5. Une rumeur — 편집부, 16시
 
-**Yanis** : Gaspard, regardez : un message circule disant qu'un bureau de vote ferme plus tôt à cause de travaux.
+**Yanis** : Gaspard, regardez : un message circule, selon lequel un bureau de vote ferme plus tôt à cause de travaux.
 
 **Gaspard** : Vrai ou faux ? Nadia ?
 
@@ -230,7 +230,7 @@
 
 **Marc-Antoine** : Première question pratique : à quelle heure ouvrent les bureaux de vote ?
 
-**Élise** : De huit heures à dix-neuf heures dans la plupart des communes, et dix-huit heures dans certaines petites communes.
+**Élise** : De huit heures à dix-neuf heures dans la plupart des communes, et jusqu'à dix-huit heures dans certaines petites communes.
 
 **Marc-Antoine** : Que faut-il apporter ? On nous demande souvent si une carte d'électeur suffit.
 
@@ -264,9 +264,9 @@
 
 **Nadia** : Faux : les mêmes principes s'appliquent, et même davantage. On répond poliment, sans argumenter à l'infini.
 
-**Gaspard** : Rédigez : « Radio Lanterne n'accorde aucun entretien à un candidat le jour du scrutin, et ce pour tous. » Envoyé à vingt-deux heures cinq.
+**Gaspard** : Rédigez : « Radio Lanterne n'accorde aucun entretien à un candidat le jour du scrutin, et cela vaut pour tous. » Envoyé à vingt-deux heures cinq.
 
-**Josiane** : C'est fait. Il a répondu « bien noté », un point final. Pas de remarque.
+**Josiane** : C'est fait. Il a répondu « bien noté », point final. Pas de remarque.
 
 **Gaspard** : Il sait qu'il n'a rien à gagner à insister. Mais gardez la trace.
 

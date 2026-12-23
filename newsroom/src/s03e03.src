@@ -55,7 +55,7 @@ Mercier: Bonjour, mademoiselle. Montez, je vous en prie, on a peu de temps. Inst
 Élise: Bonjour, madame. Merci d'avoir accepté. Pour commencer, une question simple : où êtes-vous née ? || 안녕하세요, 시장님. 수락해 주셔서 감사합니다. 시작으로 간단한 질문입니다. 어디서 태어나셨습니까?
 Mercier: À Valmont-sur-Seine, dans une rue qui n'existe plus. On l'a rasée quand j'avais douze ans pour construire un parking. || 발몽쉬르센이요, 지금은 없는 거리에서요. 제가 열두 살 때 주차장을 짓느라 허물었죠.
 Élise: Vous avez gardé de la rancœur ? || 원망이 남아 있으신가요?
-Mercier: Non, plutôt une méthode. Quand on a vu disparaître son quartier, on se méfie des promesses sur la ville de demain. || 아니요, 오히려 하나의 방식이 생겼죠. 자기 동네가 사라지는 걸 본 사람은 내일의 도시에 대한 약속을 경계하게 됩니다.
+Mercier: Non, plutôt une méthode. Quand on a vu son quartier disparaître, on se méfie des promesses sur la ville de demain. || 아니요, 오히려 하나의 방식이 생겼죠. 자기 동네가 사라지는 걸 본 사람은 내일의 도시에 대한 약속을 경계하게 됩니다.
 Élise: Vos parents travaillaient à Valmont ? || 부모님은 발몽에서 일하셨나요?
 Mercier: Mon père était ouvrier à l'usine, mais je préfère ne pas m'étendre sur le sujet, il y a beaucoup de choses à dire. || 아버지는 공장 노동자였어요. 하지만 이 얘기를 길게 하고 싶진 않군요, 할 말이 많거든요.
 Élise: Je respecte cela. Dites-moi plutôt ce que vous vouliez faire, enfant. || 존중하겠습니다. 대신 어렸을 때 무엇이 되고 싶으셨는지 말씀해 주세요.
@@ -84,7 +84,7 @@ Mercier: Oui. Manquer des anniversaires, répondre au téléphone pendant les d�
 Mercier: Oui, après l'été dernier. Une campagne de critiques très dures sur les réseaux m'a atteinte plus que je ne le pensais. || 네, 지난여름 이후에요. SNS에서의 아주 거센 비난이 생각보다 큰 상처를 줬어요.
 Élise: Qu'est-ce qui vous a fait rester ? || 무엇이 시장님을 남게 했나요?
 Mercier: Les gens que je croise au marché. Ils me disent : « Continuez, on a besoin de quelqu'un qui écoute. » || 시장에서 마주치는 사람들이요. “계속하세요, 들어 주는 사람이 필요해요”라고 하세요.
-Élise: Mais ils ne vous diront pas ce qu'ils pensent vraiment, non ? Les gens sont gentils avec le maire en face. || 하지만 속마음은 말하지 않을 것 아닙니까? 사람들은 시장 앞에서는 친절하니까요.
+Élise: Mais ils ne vous diront pas ce qu'ils pensent vraiment, non ? Les gens sont gentils avec le maire quand ils l'ont devant eux. || 하지만 속마음은 말하지 않을 것 아닙니까? 사람들은 시장 앞에서는 친절하니까요.
 Mercier: Vous avez raison, c'est un piège. C'est pour ça que je lis aussi les courriers anonymes, même les plus durs. || 맞아요, 함정이죠. 그래서 익명의 편지도 읽어요, 가장 모진 것들까지.
 Élise: Pourriez-vous nous en citer un qui vous a marquée, sans le nommer ? || 인상 깊었던 것을 이름 없이 하나 인용해 주시겠습니까?
 Mercier: Une femme m'a écrit que sa rue n'avait pas été déneigée pendant trois jours. Elle avait raison. Nous avons réorganisé le service. || 한 여성이 자기 동네 길이 사흘 동안 제설이 안 됐다고 썼어요. 맞는 말이었죠. 우리는 제설 업무를 재편했습니다.
@@ -128,7 +128,7 @@ Le pharmacien: Je vous donne du paracétamol : un comprimé toutes les six heure
 Élise: Dois-je les prendre pendant le repas ? || 식사 중에 먹어야 하나요?
 Le pharmacien: Ce n'est pas obligatoire, mais avec un verre d'eau. Si la douleur dure plus de deux jours, consultez un médecin. || 의무는 아니지만 물 한 잔과 함께 드세요. 통증이 이틀 넘게 계속되면 의사를 만나 보세요.
 Élise: Merci. Je prends aussi une boîte de pastilles pour la gorge, j'ai beaucoup parlé. || 감사합니다. 목 사탕도 한 통 주세요, 말을 많이 했거든요.
-Le pharmacien: Voilà. Sept euros quatre-vingts en tout. Vous avez une carte vitale ? || 여기 있습니다. 모두 7유로 80입니다. 건강보험 카드 있으세요?
+Le pharmacien: Voilà. Sept euros quatre-vingts en tout. Vous avez une carte Vitale ? || 여기 있습니다. 모두 7유로 80입니다. 건강보험 카드 있으세요?
 Élise: Oui, la voici. Je règle par carte. || 네, 여기요. 카드로 낼게요.
 
 ## 9. Que garder ? — 편집실, 오후

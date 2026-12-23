@@ -24,7 +24,7 @@
 
 **Élise** : Ils sont combien, ces comptes ? Je n'en vois qu'une vingtaine.
 
-**Yanis** : Vingt-trois exactement. Mais ils ont ensemble plus de neuf cent mille abonnés.
+**Yanis** : Vingt-trois exactement. Mais à eux tous, ils ont plus de neuf cent mille abonnés.
 
 **Nadia** : Et ils se connaissent entre eux ? Ils se suivent mutuellement ?
 
@@ -152,7 +152,7 @@
 
 **Élise** : Du fait que la diffusion est organisée, et non du contenu de la phrase.
 
-**Nadia** : Concrètement, on ne rejoue jamais l'audio, on ne cite aucun extrait, on décrit seulement.
+**Nadia** : En pratique, on ne rejoue jamais l'audio, on ne cite aucun extrait, on décrit seulement.
 
 **Clémence** : Admettons. Mais « décrire » peut déjà être une façon de faire de la publicité.
 

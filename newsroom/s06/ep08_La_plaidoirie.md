@@ -236,7 +236,7 @@
 
 **Élise** : Une quinzaine de jours. Ça paraît à la fois très court et interminable.
 
-**Nadia** : Tu en profiteras pour dormir. Et pour répondre à Mathilde, elle voulait te parler d'un déplacement.
+**Nadia** : Tu en profiteras pour dormir. Et pense à répondre à Mathilde : elle voulait te parler d'un déplacement.
 
 **Élise** : D'accord, j'irai l'écouter, mais après avoir mangé quelque chose.
 
@@ -547,7 +547,7 @@
 
 **Élise** : 보름 남짓이라. 굉장히 짧으면서도 끝이 없을 것 같아요.
 
-**Nadia** : 그동안 잠도 자고. 그리고 마틸드한테 답해 줘, 출장 얘기를 하고 싶어 했어.
+**Nadia** : 그동안 잠도 자고. 그리고 마틸드한테 답하는 것도 잊지 마, 출장 얘기를 하고 싶어 했어.
 
 **Élise** : 알겠어요, 가서 들어 볼게요, 하지만 뭘 좀 먹고 나서요.
 

@@ -194,7 +194,7 @@
 
 ### 장면 7. L'échange de notes — 프레스룸 구석, 오후
 
-**Julien** : Je dois l'avouer : tes « mots plus simples » ont fait parler la déléguée mieux que mes questions après six ans de métier.
+**Julien** : Je dois l'avouer : tes « mots plus simples » ont fait parler la déléguée mieux que mes questions, et pourtant j'ai six ans de métier.
 
 **Élise** : Parce que j'étais vraiment perdue. Mon incompréhension était sincère, ce n'était pas une tactique.
 
@@ -286,7 +286,7 @@
 
 **Élise** : Les pays qui voulaient un seuil commun ont-ils obtenu quelque chose ?
 
-**Le porte-parole** : Ils ont obtenu que le principe de proportion soit inscrit au texte, sans fixer de pourcentage.
+**Le porte-parole** : Ils ont obtenu que le principe de proportion soit inscrit dans le texte, sans fixer de pourcentage.
 
 **Élise** : Et ceux qui demandaient un rythme progressif ?
 
@@ -531,7 +531,7 @@
 
 ### 장면 7. L'échange de notes — 프레스룸 구석, 오후
 
-**Julien** : 인정해야겠네. 네 "더 쉬운 말로"가 6년을 일한 내 질문들보다 대표를 더 잘 말하게 했어.
+**Julien** : 인정해야겠네. 네 "더 쉬운 말로"가 내 질문들보다 대표를 더 잘 말하게 했어, 나는 6년 차인데도 말이야.
 
 **Élise** : 정말로 헷갈렸으니까. 이해 못 한 게 진심이었지, 전술이 아니었어.
 

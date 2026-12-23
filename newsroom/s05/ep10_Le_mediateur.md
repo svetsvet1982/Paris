@@ -268,7 +268,7 @@
 
 **Josiane** : C'est mieux que ce que je craignais. Pas parfait, mais réel.
 
-**Bernard** : Je vous remercie, monsieur le médiateur. Je n'aurais jamais cru que l'on pût sortir de cette impasse.
+**Bernard** : Je vous remercie, monsieur le médiateur. Je n'aurais jamais cru que l'on puisse sortir de cette impasse.
 
 **Le médiateur** : Ne me remerciez pas trop vite, le plus dur est de tenir ce qu'on a écrit. Mais j'ai confiance.
 

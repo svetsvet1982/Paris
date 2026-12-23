@@ -116,7 +116,7 @@
 
 **Clémence** : Ne confondons pas les sentiments et les faits, mes chers amis. Pour l'instant, nous ignorons tout du prix.
 
-**Marc-Antoine** : Vous êtes bien placée pour parler de sérénité, Clémence, vous partez bientôt à la retraite.
+**Marc-Antoine** : Vous êtes bien placée pour prêcher le calme, Clémence, vous partez bientôt à la retraite.
 
 **Clémence** : Justement, je n'ai plus rien à défendre pour moi. C'est vous que je défends.
 
@@ -220,7 +220,7 @@
 
 **Josiane** : Allez, un essai à micro ouvert. Tom, lance la bande de test.
 
-**Élise** : Trois, deux, un... « Mesdames et messieurs, une nouvelle concerne directement votre radio. »
+**Élise** : Trois, deux, un... « Mesdames et messieurs, nous avons une nouvelle qui concerne directement votre radio. »
 
 ### 장면 8. Un sandwich sur le pouce — 점심 샌드위치 가게, 정오
 
@@ -444,7 +444,7 @@
 
 **Clémence** : 감정과 사실을 혼동하지 맙시다, 여러분. 지금은 대가가 뭔지 아무것도 모릅니다.
 
-**Marc-Antoine** : 평정심을 말씀하시기엔 딱 좋은 처지시군요, 클레망스. 곧 은퇴하시니까요.
+**Marc-Antoine** : 침착하라고 말씀하시기엔 딱 좋은 처지시군요, 클레망스. 곧 은퇴하시니까요.
 
 **Clémence** : 바로 그래서예요. 이제 저 자신을 위해 지킬 건 없어요. 제가 지키려는 건 여러분입니다.
 

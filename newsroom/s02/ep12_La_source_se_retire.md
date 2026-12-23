@@ -56,7 +56,7 @@
 
 **Castan** : C'est étrange de vous entendre dire ça. Je pensais que pour vous, je n'étais qu'un dossier.
 
-**Élise** : Vous n'avez jamais été un dossier. Vous êtes quelqu'un qui a pris un risque pour que de l'eau soit contrôlée.
+**Élise** : Vous n'avez jamais été un dossier. Vous êtes quelqu'un qui a pris un risque pour que l'eau soit contrôlée.
 
 **Castan** : Un risque dont je ne mesurais pas les conséquences. Ma fille a huit ans, vous comprenez ?
 
@@ -260,7 +260,7 @@
 
 **Marc-Antoine** : Voilà qui est inattendu. Et la suite, dans la réponse ?
 
-**Élise** : « Nous contestons toute volonté de dissimulation et nous engageons à publier un calendrier public. »
+**Élise** : « Nous contestons toute volonté de dissimulation et nous nous engageons à publier un calendrier public. »
 
 **Marc-Antoine** : Donc l'entreprise reconnaît les retards, mais rejette le mot « dissimulation ».
 
@@ -276,7 +276,7 @@
 
 **Bernard** : Un mélange. Mais aucun n'a nié les faits. C'est bon signe, non ?
 
-**Gaspard** : C'est le meilleur signe possible dans notre métier : on discute le sens, plus les chiffres.
+**Gaspard** : C'est le meilleur signe possible dans notre métier : on discute du sens, plus des chiffres.
 
 **Élise** : Castan a écrit : « Merci. Ma femme sait tout. Elle est là. » Je n'ai pas pu répondre.
 

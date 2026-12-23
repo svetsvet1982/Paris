@@ -222,7 +222,7 @@
 
 **Gaspard** : Excellente discipline. Nous venons de décider ce qui compte : un principe, des critères, des vérifications. Le reste, c'est du travail.
 
-**Nadia** : Je continue à penser que nous prenons un risque. Mais je préfère le prendre avec des règles qu'en l'esquivant.
+**Nadia** : Je continue à penser que nous prenons un risque. Mais je préfère le prendre avec des règles plutôt qu'en l'esquivant.
 
 **Élise** : Moi, je prépare une fiche avec ses phrases les plus ambiguës et une question pour chacune.
 

@@ -77,7 +77,7 @@ Roche: Nous disposons d'un dispositif rigoureux, conforme aux normes en vigueur,
 Roche: C'est un processus technique, très encadré, mais je ne voudrais pas vous noyer dans les détails. || 기술적이고 아주 엄격히 관리되는 절차예요, 하지만 세부 사항에 파묻히게 하고 싶진 않군요.
 Élise: Je préfère les détails, ils m'aident à bien expliquer aux auditeurs. Où et à quelle fréquence prélève-t-on ? || 저는 세부 사항이 좋아요, 청취자에게 정확히 설명하는 데 도움이 되니까요. 어디서 얼마나 자주 채취하나요?
 Roche: Plusieurs points du réseau, régulièrement. Les fréquences sont fixées par la réglementation. || 관망의 여러 지점에서 정기적으로요. 빈도는 규정으로 정해져 있습니다.
-Élise: Régulièrement, c'est-à-dire une fois par jour, par semaine ? Je ne veux pas vous faire dire ce que vous n'avez pas dit. || 정기적이라면 하루 한 번인가요, 한 주에 한 번인가요? 하지 않은 말을 하게 만들고 싶진 않아요.
+Élise: Régulièrement, c'est-à-dire une fois par jour ou par semaine ? Je ne veux pas vous faire dire ce que vous n'avez pas dit. || 정기적이라면 하루 한 번인가요, 한 주에 한 번인가요? 하지 않은 말을 하게 만들고 싶진 않아요.
 Roche: Je n'ai pas les chiffres en tête. Mon équipe technique pourra vous les communiquer. || 숫자는 기억나지 않아요. 기술팀이 알려 드릴 수 있을 겁니다.
 Élise: Ce serait précieux. Pourriez-vous me dire le nom du responsable qualité à Valmont ? || 큰 도움이 되겠습니다. 발몽의 품질 책임자 이름을 알려 주시겠어요?
 Roche: Ce n'est pas une information que je communique. Les échanges passent par mon service. || 제가 알려 드리는 정보가 아닙니다. 소통은 우리 부서를 거칩니다.
@@ -91,11 +91,11 @@ Roche: Je vous en prie. Je suppose que vous avez d'autres questions ? || 천만�
 Roche: Nous respectons l'ensemble des seuils fixés par la réglementation européenne et nationale. || 우리는 유럽과 국내 규정이 정한 모든 기준치를 지킵니다.
 Élise: Je n'en doute pas, mais je voudrais le chiffre. Le seuil pour cette substance, c'est zéro virgule cinq milligramme par litre, n'est-ce pas ? || 의심하는 건 아니지만 수치를 알고 싶어요. 이 물질의 기준치가 리터당 0.5밀리그램 맞죠?
 Roche: Écoutez, je ne suis pas ingénieur. Je ne veux pas me prononcer sur un chiffre sans vérification. || 저는 엔지니어가 아닙니다. 확인 없이 수치에 대해 말하고 싶지 않습니다.
-Élise: C'est tout à fait légitime. Alors laissez-moi poser autrement : y a-t-il déjà eu un dépassement de ce seuil à Valmont ? || 충분히 정당합니다. 그럼 질문을 바꿔 볼게요. 발몽에서 이 기준치를 넘은 적이 있나요?
+Élise: C'est tout à fait légitime. Alors laissez-moi poser la question autrement : y a-t-il déjà eu un dépassement de ce seuil à Valmont ? || 충분히 정당합니다. 그럼 질문을 바꿔 볼게요. 발몽에서 이 기준치를 넘은 적이 있나요?
 Roche: Nous prenons chaque écart très au sérieux et nous agissons immédiatement lorsque c'est nécessaire. || 우리는 모든 편차를 매우 심각하게 받아들이고 필요하면 즉시 조치합니다.
 Élise: Je vous crois. Mais ma question était simple : oui ou non, y a-t-il eu un dépassement ? || 믿습니다. 하지만 제 질문은 간단했어요. 기준치를 넘은 적이 있습니까, 없습니까?
 Roche: Je ne peux pas répondre par oui ou par non à une question aussi complexe. || 그렇게 복잡한 질문에 예 아니오로 대답할 수는 없습니다.
-Élise: Alors je le reformule : au cours des deux dernières années, avez-vous communiqué à l'agence de santé une valeur supérieure au seuil ? || 그럼 다시 묻죠. 지난 2년간 기준치를 넘는 수치를 보건 기관에 보고한 적이 있습니까?
+Élise: Alors je la reformule : au cours des deux dernières années, avez-vous communiqué à l'agence de santé une valeur supérieure au seuil ? || 그럼 다시 묻죠. 지난 2년간 기준치를 넘는 수치를 보건 기관에 보고한 적이 있습니까?
 Roche: Nous communiquons systématiquement tous les résultats, c'est une obligation que nous respectons. || 우리는 모든 결과를 체계적으로 보고합니다, 우리가 지키는 의무입니다.
 Élise: Tous les résultats, ou les résultats d'un point précis ? Le mot « tous » me semble important. || 모든 결과인가요, 특정 지점의 결과인가요? "모든"이라는 단어가 중요해 보입니다.
 Roche: Tous ceux que la réglementation demande. Je ne vois pas où vous voulez en venir. || 규정이 요구하는 모든 결과입니다. 어디로 가려는 건지 모르겠군요.
@@ -106,7 +106,7 @@ Roche: Cette nuance ne change rien à notre conformité, croyez-moi. || 그 뉘�
 ## 7. Le chiffre de mars — siège d'Eaux du Delta, 14 h 25
 Élise: Je vous pose maintenant une question très précise. En mars, quelle a été la valeur maximale mesurée en sortie de la station ? || 이제 아주 구체적으로 묻겠습니다. 3월에 정수장 출구에서 측정된 최댓값은 얼마였습니까?
 Roche: Je n'ai pas ce chiffre sous les yeux. Je ne peux pas spéculer. || 지금 그 수치가 눈앞에 없습니다. 추측할 수는 없어요.
-Élise: Je ne vous demande pas de spéculer, mais de nous dire qui détient cette information, et sous quel délai vous pouvez la fournir. || 추측하라는 게 아니라 누가 그 정보를 갖고 있고 언제까지 제공할 수 있는지 말해 달라는 겁니다.
+Élise: Je ne vous demande pas de spéculer, mais de nous dire qui détient cette information, et dans quel délai vous pouvez la fournir. || 추측하라는 게 아니라 누가 그 정보를 갖고 있고 언제까지 제공할 수 있는지 말해 달라는 겁니다.
 Roche: Le service technique. Je pourrais demander, mais je ne m'engage pas sur un délai. || 기술 부서입니다. 요청은 해 볼 수 있지만 기한은 약속하지 않습니다.
 Élise: Alors je note : « le service technique détient la valeur de mars, la direction de la communication ne peut pas s'engager sur un délai ». C'est exact ? || 그럼 적겠습니다. "기술 부서가 3월 수치를 가지고 있고 홍보국은 기한을 약속하지 못한다." 맞습니까?
 Roche: Ne mettez pas ça comme ça. Cela donne l'impression que nous cachons quelque chose. || 그렇게 쓰지 마세요. 우리가 뭔가 숨기는 것처럼 보입니다.
@@ -184,7 +184,7 @@ Je vous passe son assistante | B1 | [전화] 비서에게 연결해 드리겠습
 Pouvez-vous m'expliquer concrètement... | B2 | [질문] 구체적으로 설명해 주시겠어요? | 장면 5
 Je ne veux pas vous faire dire ce que vous n'avez pas dit | C1 | [질문] 하지 않은 말을 하게 만들고 싶지 않습니다 | 장면 5
 Régulièrement, c'est-à-dire ? | B2 | [질문] 정기적이라면 구체적으로 어떻다는 거죠? | 장면 5
-Laissez-moi poser autrement | B2 | [질문] 질문을 바꿔 볼게요 | 장면 6
+Laissez-moi poser la question autrement | B2 | [질문] 질문을 바꿔 볼게요 | 장면 6
 Oui ou non ? | B1 | [질문] 예입니까 아니오입니까? | 장면 6
 Je ne vois pas où vous voulez en venir | B2 | [반박] 무슨 말씀을 하려는지 모르겠군요 | 장면 6
 Je vous crois ou je vous vérifie ? | C1 | [질문] 믿어야 할까요, 확인해야 할까요? | 장면 6

@@ -44,7 +44,7 @@
 
 **Nadia** : Fais voir. Hmm. Précis sur la date, vague sur la source. C'est typique d'un tuyau.
 
-**Élise** : Un tuyau, c'est quoi, exactement, la différence avec une information ?
+**Élise** : Quelle est la différence, exactement, entre un tuyau et une information ?
 
 **Nadia** : Un tuyau, c'est ce qu'on te dit. Une information, c'est ce que tu as vérifié. Entre les deux, il y a du travail.
 

@@ -142,7 +142,7 @@
 | justificatif de domicile | B1 | [은행] 거주 증명서 | 11 |
 | **L** | | | |
 | lâcher / céder sur un point | B2 | [협상] 한 가지를 양보하다 | 2 |
-| Laissez-moi poser autrement | B2 | [질문] 질문을 바꿔 볼게요 | 5 |
+| Laissez-moi poser la question autrement | B2 | [질문] 질문을 바꿔 볼게요 | 5 |
 | Laissez-moi réfléchir un moment. | B1 | [대화] 잠시 생각 좀 하게 해 주세요 | 9 |
 | le langage de communication | B2 | [홍보] 판에 박힌 말, 홍보 언어 | 5 |
 | Lequel vous arrange ? | B1 | [약속] 어느 쪽이 편하세요? | 3 |

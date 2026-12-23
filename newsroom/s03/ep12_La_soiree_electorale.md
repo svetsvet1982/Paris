@@ -36,7 +36,7 @@
 
 **Marc-Antoine** : Compris. Je préfère dire « je me corrige » trois fois que de rester silencieux.
 
-**Gaspard** : Bien. Et rappelez-vous : à vingt heures, c'est la fin du vote. Pas une seconde avant pour toute annonce.
+**Gaspard** : Bien. Et rappelez-vous : à vingt heures, c'est la fin du vote. Aucune annonce, pas une seconde avant.
 
 **Josiane** : Je cale l'horloge sur celle de la mairie. Nous ouvrons le micro à vingt heures pile.
 
@@ -106,7 +106,7 @@
 
 **Marc-Antoine** : Première donnée : la participation. Nadia Benali, vous avez le chiffre ?
 
-**Nadia** : À dix-huit heures, elle était de cinquante-huit pour cent, légèrement supérieure à la dernière élection. Chiffre confirmé par la mairie.
+**Nadia** : À dix-huit heures, elle était de cinquante-huit pour cent, légèrement supérieure à celle de la dernière élection. Chiffre confirmé par la mairie.
 
 **Marc-Antoine** : Et les premières tendances ? Les instituts ont-ils publié des estimations à la sortie des urnes ?
 
@@ -116,7 +116,7 @@
 
 **Nadia** : Impossible à ce stade. Il serait imprudent de désigner un favori, et nous ne le ferons pas.
 
-**Clémence** : J'ajouterai que le troisième candidat, monsieur Marcellin, semble autour de douze à quatorze pour cent. C'est une estimation, sans plus.
+**Clémence** : J'ajouterai que le troisième candidat, monsieur Marcellin, semble se situer entre douze et quatorze pour cent. C'est une estimation, sans plus.
 
 **Marc-Antoine** : Josiane me dit qu'on a le premier bureau, celui de l'école Voltaire. Élise ?
 
@@ -260,7 +260,7 @@
 
 **Gaspard** : Ça veut dire quoi, pour toi ? Un enregistrement truqué ?
 
-**Tom** : Je ne peux pas l'affirmer encore. Mais ça ne ressemble pas à une prise de salle. Je veux l'analyser demain matin.
+**Tom** : Je ne peux pas encore l'affirmer. Mais ça ne ressemble pas à une prise de salle. Je veux l'analyser demain matin.
 
 **Nadia** : Nous ne le diffusons pas, nous ne le citons pas, nous ne le partageons pas. Jusqu'à vérification, il n'existe pas.
 

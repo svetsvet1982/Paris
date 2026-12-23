@@ -214,7 +214,7 @@
 
 **Gaspard** : Nous l'attendrons, et nous maintenons notre calendrier. Je vous souhaite une bonne fin de journée, Maître.
 
-**Dorval** : À vous également, monsieur Delorme. Et pardonnez cette âpreté, elle est dans mon métier.
+**Dorval** : À vous également, monsieur Delorme. Et pardonnez cette âpreté, elle fait partie de mon métier.
 
 ### 장면 8. Débriefer l'appel — 편집장실, 이어서
 
@@ -288,7 +288,7 @@
 
 **Élise** : Sur l'enveloppe, tapée à la machine. Pas de ratures, comme demandé.
 
-**Nadia** : Bravo à tous les deux. Une dernière chose : Castan a rappelé deux fois cet après-midi.
+**Nadia** : Bravo à tous les deux. Une dernière chose : Castan a appelé deux fois cet après-midi.
 
 **Élise** : Deux fois ? Il n'appelle jamais à la rédaction. Il a dit pourquoi ?
 

@@ -128,7 +128,7 @@
 
 **Clémence** : Et ça marche mieux, parce que tu lui laisses sa dignité. On n'humilie personne.
 
-**Élise** : Et si malgré tout, il continue de parler sans s'arrêter ?
+**Élise** : Et si, malgré tout, il continue de parler sans s'arrêter ?
 
 **Clémence** : Tu répètes ta formule, et tu nommes le sujet : « Monsieur le maire, la maternité, s'il vous plaît. »
 
@@ -148,7 +148,7 @@
 
 **Le maire** : Enchanté. Vous êtes la jeune collègue qui a révélé l'affaire de la maternité, n'est-ce pas ?
 
-**Élise** : Disons que j'ai relayé les inquiétudes des familles. Nous n'avons rien révélé encore.
+**Élise** : Disons que j'ai relayé les inquiétudes des familles. Nous n'avons encore rien révélé.
 
 **Le maire** : Bien dit. Sachez que je suis ouvert à toutes les questions, y compris les plus difficiles.
 
@@ -230,7 +230,7 @@
 
 **Élise** : Excusez-moi de vous couper, monsieur le maire : quand a lieu cette réunion, précisément ?
 
-**Le maire** : Elle est prévue début janvier, je crois, autour du cinq.
+**Le maire** : Elle est prévue début janvier, je crois, vers le cinq.
 
 **Élise** : Vous « croyez » ? Si je puis me permettre, ne devriez-vous pas connaître la date, en tant que maire ?
 
@@ -262,7 +262,7 @@
 
 **Clémence** : Et il t'a même complimentée. Quand un politicien sourit en perdant du terrain, c'est bon signe.
 
-**Élise** : Il a quand même évité l'engagement sur la maternité, non ? Je l'ai senti.
+**Élise** : Il a quand même évité de s'engager sur la maternité, non ? Je l'ai senti.
 
 **Clémence** : Oui, il a dit « proximité », mais pas « maternité ». Tu as bien relevé la nuance.
 

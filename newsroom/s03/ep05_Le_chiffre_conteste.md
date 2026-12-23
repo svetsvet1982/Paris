@@ -224,7 +224,7 @@
 
 **Nadia** : Pas le temps, mais on le mettra en ligne avec la source dès qu'on aura la réponse.
 
-**Josiane** : Dans deux minutes, retour à l'antenne. Je regarde la publicité, tout est prêt ?
+**Josiane** : Dans deux minutes, retour à l'antenne. Côté publicité, tout est prêt ?
 
 **Tom** : Tout est calé. Les trois spots sont dans l'ordre.
 
@@ -541,7 +541,7 @@
 
 **Nadia** : 시간은 없지만 답이 오는 대로 출처와 함께 온라인에 올릴 거야.
 
-**Josiane** : 2분 뒤 방송 복귀예요. 광고 확인할게요, 준비됐죠?
+**Josiane** : 2분 뒤 방송 복귀예요. 광고 쪽은 준비됐죠?
 
 **Tom** : 다 맞춰 놨어요. 광고 세 개 순서대로예요.
 

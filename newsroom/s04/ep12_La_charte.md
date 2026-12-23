@@ -144,7 +144,7 @@
 
 **Mathilde** : Excusez mon retard. Je viens de raccrocher avec Bruxelles, Julien vous salue.
 
-**Anne-Sophie** : Parfait timing. Article quatre : comment traiter les sujets de défense et de réarmement.
+**Anne-Sophie** : Vous tombez à pic. Article quatre : comment traiter les sujets de défense et de réarmement.
 
 **Mathilde** : C'est mon sujet. Je propose : exposer à égalité les arguments pour et contre, sans désigner de camp.
 
@@ -174,7 +174,7 @@
 
 *(Élise appelle le traiteur du coin pour commander les plateaux du déjeuner.)*
 
-**Le traiteur** : Allô, chez Maison Arnaud, bonjour. Je vous écoute.
+**Le traiteur** : Allô, Maison Arnaud, bonjour. Je vous écoute.
 
 **Élise** : Bonjour, je voudrais commander douze plateaux repas pour une réunion, à livrer avant treize heures trente.
 
@@ -218,7 +218,7 @@
 
 **Marc-Antoine** : Je peux vivre avec « rire des idées, pas des personnes ». C'est même joli.
 
-**Clémence** : Et ajoutons : « Et savoir s'excuser vite, quand on se trompe de cible. »
+**Clémence** : Ajoutons aussi : « Savoir s'excuser vite, quand on se trompe de cible. »
 
 **Marc-Antoine** : Vous me faites écrire mes propres excuses dans la loi fondamentale de la maison. Quelle cruauté !
 

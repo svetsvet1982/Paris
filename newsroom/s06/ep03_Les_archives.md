@@ -142,7 +142,7 @@
 
 **Le bibliothécaire** : Oui, mais c'est dix fois plus cher. Je vous conseille le noir et blanc pour le texte.
 
-**Élise** : Bonne idée. Je ferai les graphiques en couleur seulement, une dizaine de pages.
+**Élise** : Bonne idée. Je ne ferai en couleur que les graphiques, une dizaine de pages.
 
 **Le bibliothécaire** : Posez le document face vers le bas, et appuyez ici pour lancer.
 
@@ -234,9 +234,9 @@
 
 **Nadia** : Dites-le exactement comme cela devant le tribunal, calmement.
 
-**Marc-Antoine** : Vous m'enseignez mon métier, maintenant ? Quelle époque !
+**Marc-Antoine** : Vous m'apprenez mon métier, maintenant ? Quelle époque !
 
-**Élise** : Personne ne vous enseigne rien, monsieur. Nous voulons juste vous protéger aussi.
+**Élise** : Personne ne vous apprend rien, monsieur. Nous voulons juste vous protéger aussi.
 
 **Marc-Antoine** : Hmm. Bien dit. Je consens à y réfléchir, mais pas à m'excuser.
 

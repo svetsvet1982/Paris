@@ -36,7 +36,7 @@
 
 **L'employée** : Voilà votre reçu. Le colis part ce soir. Bonne journée, mademoiselle !
 
-**Élise** : Merci beaucoup, vous aussi. Je suis un peu pressée, il y a une grande journée à la radio.
+**Élise** : Merci beaucoup, vous aussi. Je suis un peu pressée, j'ai une grande journée à la radio.
 
 **L'employée** : Alors je ne vous retiens pas. Courage pour la journée !
 
@@ -76,7 +76,7 @@
 
 **Élise** : Six mois. À partir de quelle date, précisément ? Et que se passera-t-il à l'issue de ce délai ?
 
-**La porte-parole** : À partir d'aujourd'hui. Une étude indépendante sera menée sur la sécurité des soins, et le conseil se prononcera à l'issue.
+**La porte-parole** : À partir d'aujourd'hui. Une étude indépendante sera menée sur la sécurité des soins, et le conseil se prononcera à l'issue de celle-ci.
 
 **Élise** : Donc la fermeture n'est ni annulée ni confirmée, c'est bien cela ?
 
@@ -170,7 +170,7 @@
 
 **Josiane** : Tu as raison. Reformule ton début en une phrase, et on y va.
 
-**Élise** : « Le conseil de l'hôpital suspend six mois la décision sur la maternité de Saint-Aubin. »
+**Élise** : « Le conseil de l'hôpital suspend pour six mois la décision sur la maternité de Saint-Aubin. »
 
 **Tom** : Parfait, ça tient en six secondes. On dit que la radio est l'art de la brièveté.
 
@@ -264,7 +264,7 @@
 
 **Josiane** : Je fais un vœu : que le prochain direct se passe sans « euh » ni trou noir.
 
-**Élise** : Josiane, sans ton incom, je serais encore en train de bafouiller. Merci pour tout.
+**Élise** : Josiane, sans ton intercom, je serais encore en train de bafouiller. Merci pour tout.
 
 **Gaspard** : Élise, à ta santé ! Tu vois, le « tu » vient tout seul. Savoure ce verre, c'est celui de ta première vraie victoire.
 
@@ -580,7 +580,7 @@
 
 **Josiane** : 소원 하나 빌게: 다음 생방송은 "음"이나 머릿속 하얘짐 없이 지나가길.
 
-**Élise** : 조지안, 인컴으로 도와주지 않았다면 아직도 더듬고 있었을 거예요. 모두 고마워요.
+**Élise** : 조지안, 인터컴으로 도와주지 않았다면 아직도 더듬고 있었을 거예요. 모두 고마워요.
 
 **Gaspard** : 엘리즈, 네 건강을 위하여! 봐, 말 놓는 거 금방 되지? 이 잔을 음미해, 네 첫 번째 진짜 성과를 위한 잔이야.
 

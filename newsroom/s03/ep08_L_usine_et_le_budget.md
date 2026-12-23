@@ -82,7 +82,7 @@
 
 **Mathilde** : Justement. C'est notre rôle d'expliquer qui décide quoi, et ce qui est hors de portée d'un maire.
 
-**Clémence** : Je rappelle que le débat sur le partage du fardeau en matière de défense divise sincèrement les gens, y compris dans nos familles.
+**Clémence** : Je rappelle que le débat sur le partage du fardeau en matière de défense divise réellement les gens, y compris dans nos familles.
 
 **Gaspard** : Donc aucune thèse ne sera présentée comme la bonne. Chacun a droit à ses arguments.
 
@@ -104,13 +104,13 @@
 
 ### 장면 4. L'art des scénarios — 스튜디오 B, 11시
 
-**Mathilde** : Première règle : une position se présente avec « pour » et « contre », jamais avec « bon » et « mauvais ».
+**Mathilde** : Première règle : une position se présente en termes de « pour » et de « contre », jamais de « bon » et de « mauvais ».
 
 **Élise** : Donc, pour l'usine, je dirais : certains estiment qu'elle sauverait des emplois et renforcerait l'autonomie industrielle.
 
 **Mathilde** : Très bien. Et ceux qui s'y opposent ?
 
-**Élise** : D'autres considèrent que l'argent public irait mieux à l'éducation, et que l'on ne devrait pas fonder une économie locale sur l'armement.
+**Élise** : D'autres considèrent que l'argent public serait mieux employé dans l'éducation, et que l'on ne devrait pas fonder une économie locale sur l'armement.
 
 **Mathilde** : Parfait, et tu n'as pas pris parti. Deuxième règle : le conditionnel pour les scénarios. « Si l'usine rouvrait, elle embaucherait… »
 
@@ -132,7 +132,7 @@
 
 **Élise** : Compris. Hypothèse, conséquence, question. Je le note comme une recette de cuisine.
 
-**Mathilde** : Ce n'est pas si éloigné. Il faut des bons ingrédients, et ne rien laisser brûler.
+**Mathilde** : Ce n'est pas si éloigné. Il faut de bons ingrédients, et ne rien laisser brûler.
 
 ### 장면 5. Devant l'usine — 발몽, 문 닫은 공장 앞, 14시
 
@@ -395,7 +395,7 @@
 
 **Mathilde** : 바로 그래서요. 누가 무엇을 결정하는지, 시장이 손댈 수 없는 게 뭔지 설명하는 게 우리 역할이죠.
 
-**Clémence** : 방위 부담 분담 논쟁은 우리 가족 안에서도 진심으로 사람들을 갈라놓는다는 점을 상기시킬게요.
+**Clémence** : 방위 부담 분담 논쟁은 우리 가족 안에서도 실제로 사람들을 갈라놓는다는 점을 상기시킬게요.
 
 **Gaspard** : 그러니 어떤 입장도 정답으로 제시하지 않습니다. 누구나 자기 논거를 말할 권리가 있어요.
 

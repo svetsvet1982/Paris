@@ -108,7 +108,7 @@
 
 **Élise** : On peut dire qu'un autre média a diffusé l'extrait, et expliquer pourquoi nous ne le faisons pas.
 
-**Marc-Antoine** : Expliquer pourquoi on ne fait pas, c'est avouer qu'on est en retard !
+**Marc-Antoine** : Expliquer pourquoi on ne le fait pas, c'est avouer qu'on est en retard !
 
 **Élise** : Non, c'est affirmer qu'on a choisi. Le retard, c'est ce qu'on subit ; le choix, c'est ce qu'on assume.
 
@@ -206,7 +206,7 @@
 
 **L'auditeur** : Et si ça traîne un mois ? Pendant ce temps, tout le monde juge sans vous.
 
-**Marc-Antoine** : Nous publierons ce que nous aurons établi dès que nous le saurons, qu'il s'agisse d'un faux ou d'un vrai.
+**Marc-Antoine** : Nous publierons nos conclusions dès qu'elles seront établies, que le fichier soit faux ou authentique.
 
 **L'auditeur** : Vous me promettez de ne pas enterrer l'affaire ?
 
@@ -256,7 +256,7 @@
 
 **Élise** : Oui, avec les sourcils froncés pendant une demi-heure. Mais j'ai une faim de loup, merci de m'attendre.
 
-**La serveuse** : Plat du jour, c'est poulet rôti ou poisson. Vous prenez lequel, mademoiselle ?
+**La serveuse** : Le plat du jour, c'est poulet rôti ou poisson. Vous prenez lequel, mademoiselle ?
 
 **Élise** : Le poisson, avec du riz, sans ail, s'il vous plaît. Et un yaourt, si vous en avez.
 

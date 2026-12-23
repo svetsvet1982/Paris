@@ -284,7 +284,7 @@
 
 **Élise** : Je voudrais bien le croire. Et il avait raison, en général ?
 
-**Le voisin** : Disons que souvent, mais pas toujours, et qu'il fallait un bon avocat.
+**Le voisin** : Disons que oui, souvent, mais pas toujours, et qu'il fallait un bon avocat.
 
 **Élise** : Alors j'ai de la chance : notre avocat est excellent.
 

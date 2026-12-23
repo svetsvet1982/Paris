@@ -22,7 +22,7 @@
 
 **La coiffeuse** : Très bien. Installez-vous, je vais vous faire un shampoing d'abord. L'eau est assez chaude ?
 
-**Élise** : Un peu trop chaude, si ça ne vous dérange pas. Voilà, c'est parfait.
+**Élise** : Un peu trop chaude, je crois. Voilà, c'est parfait.
 
 **La coiffeuse** : Vous avez l'air stressée. Une grosse journée ?
 
@@ -50,7 +50,7 @@
 
 **Gaspard** : Parlons de ce soir. Le scrutin de dimanche approche, et Marcellin sera au micro. Qu'est-ce qu'on prévoit s'il dérape ?
 
-**Nadia** : Je crois qu'il faut définir ce qui est une opinion contestable et ce qui est un propos qui dénigre des gens.
+**Nadia** : Je crois qu'il faut distinguer une opinion contestable d'un propos qui dénigre des gens.
 
 **Clémence** : La frontière n'est pas toujours claire. On peut critiquer une politique, mais pas rabaisser un groupe entier.
 
@@ -58,7 +58,7 @@
 
 **Marc-Antoine** : Et si je me trompe ? S'il dit une chose limite et que je m'interpose trop vite, on m'accusera de censure.
 
-**Nadia** : On le dira après coup, avec les enregistrements. Mieux vaut un reproche de rigueur que de laisser dire.
+**Nadia** : On le dira après coup, avec les enregistrements. Mieux vaut se voir reprocher de la rigueur que laisser dire n'importe quoi.
 
 **Yanis** : D'accord, mais l'argument « on nous empêche de parler » est ce que ces gens attendent.
 
@@ -102,7 +102,7 @@
 
 **Marc-Antoine** : Je la garde, celle-là. Elle est élégante.
 
-**Clémence** : Dernier point : respire. Ta voix doit rester basse. Plus l'autre crie, plus tu baisses.
+**Clémence** : Dernier point : respire. Ta voix doit rester basse. Plus l'autre crie, plus tu la baisses.
 
 **Marc-Antoine** : Merci, Clémence. Pour la première fois de ma vie, je redoute un peu une émission.
 
@@ -246,7 +246,7 @@
 
 **Josiane** : C'est là que le métier devient intéressant. Le droit de parler n'oblige pas à tout laisser dire.
 
-**Tom** : Pour info, l'extrait est déjà monté en trois minutes, avec la version complète en lien pour la transparence.
+**Tom** : Pour info, l'extrait de trois minutes est déjà monté, avec la version complète en lien pour la transparence.
 
 **Josiane** : Parfait. On publie les deux, avec un mot de contexte de Nadia.
 
@@ -262,7 +262,7 @@
 
 **Gaspard** : Oui, un droit de réponse de cinq minutes. Je le lui ai accordé, avec une condition : pas de reprise du propos contesté.
 
-**Marc-Antoine** : Un droit de réponse à lui, après ce qu'il a dit ? Certains le trouveront généreux.
+**Marc-Antoine** : Un droit de réponse pour lui, après ce qu'il a dit ? Certains le trouveront généreux.
 
 **Gaspard** : Le principe est simple : on ne le prive pas d'une réponse, mais on ne lui offre pas une tribune sans contrôle.
 
@@ -335,7 +335,7 @@
 
 **La coiffeuse** : 알겠습니다. 앉으세요, 먼저 샴푸를 해 드릴게요. 물 온도 괜찮으세요?
 
-**Élise** : 조금 뜨거워요, 괜찮으시다면요. 네, 딱 좋아요.
+**Élise** : 조금 뜨거운 것 같아요. 네, 딱 좋아요.
 
 **La coiffeuse** : 긴장돼 보이시네요. 바쁜 날이세요?
 

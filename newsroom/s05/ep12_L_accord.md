@@ -88,7 +88,7 @@
 
 **Josiane** : « Jusqu'à la revue ». Je retiens ces trois mots-là.
 
-**Gaspard** : Ce que nous avons concédé : la formule des intérêts commerciaux, atténuée par la validation du chef de la rédaction sur tout report de sujet.
+**Gaspard** : Ce que nous avons concédé : la formule des intérêts commerciaux, atténuée par la validation du rédacteur en chef sur tout report de sujet.
 
 **Tom** : Et les primes ? On va rire jaune pendant quinze mois ?
 

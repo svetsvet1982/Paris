@@ -180,7 +180,7 @@
 
 **Julien** : Un conseiller d'une délégation, un expert d'un institut de recherche, et un responsable d'industrie. Chacun a un intérêt, donc je croise.
 
-**Yanis** : Tu peux nous envoyer des fragments sonores pour les réseaux ? Trente secondes, avec une phrase claire.
+**Yanis** : Tu peux nous envoyer des extraits sonores pour les réseaux ? Trente secondes, avec une phrase claire.
 
 **Julien** : Oui, mais je ne veux pas qu'on les découpe pour leur faire dire autre chose.
 

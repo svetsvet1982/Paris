@@ -146,7 +146,7 @@
 
 **Roche** : Plusieurs points du réseau, régulièrement. Les fréquences sont fixées par la réglementation.
 
-**Élise** : Régulièrement, c'est-à-dire une fois par jour, par semaine ? Je ne veux pas vous faire dire ce que vous n'avez pas dit.
+**Élise** : Régulièrement, c'est-à-dire une fois par jour ou par semaine ? Je ne veux pas vous faire dire ce que vous n'avez pas dit.
 
 **Roche** : Je n'ai pas les chiffres en tête. Mon équipe technique pourra vous les communiquer.
 
@@ -172,7 +172,7 @@
 
 **Roche** : Écoutez, je ne suis pas ingénieur. Je ne veux pas me prononcer sur un chiffre sans vérification.
 
-**Élise** : C'est tout à fait légitime. Alors laissez-moi poser autrement : y a-t-il déjà eu un dépassement de ce seuil à Valmont ?
+**Élise** : C'est tout à fait légitime. Alors laissez-moi poser la question autrement : y a-t-il déjà eu un dépassement de ce seuil à Valmont ?
 
 **Roche** : Nous prenons chaque écart très au sérieux et nous agissons immédiatement lorsque c'est nécessaire.
 
@@ -180,7 +180,7 @@
 
 **Roche** : Je ne peux pas répondre par oui ou par non à une question aussi complexe.
 
-**Élise** : Alors je le reformule : au cours des deux dernières années, avez-vous communiqué à l'agence de santé une valeur supérieure au seuil ?
+**Élise** : Alors je la reformule : au cours des deux dernières années, avez-vous communiqué à l'agence de santé une valeur supérieure au seuil ?
 
 **Roche** : Nous communiquons systématiquement tous les résultats, c'est une obligation que nous respectons.
 
@@ -200,7 +200,7 @@
 
 **Roche** : Je n'ai pas ce chiffre sous les yeux. Je ne peux pas spéculer.
 
-**Élise** : Je ne vous demande pas de spéculer, mais de nous dire qui détient cette information, et sous quel délai vous pouvez la fournir.
+**Élise** : Je ne vous demande pas de spéculer, mais de nous dire qui détient cette information, et dans quel délai vous pouvez la fournir.
 
 **Roche** : Le service technique. Je pourrais demander, mais je ne m'engage pas sur un délai.
 
@@ -335,7 +335,7 @@
 | 15 | Pouvez-vous m'expliquer concrètement... | B2 | [질문] 구체적으로 설명해 주시겠어요? | 장면 5 |
 | 16 | Je ne veux pas vous faire dire ce que vous n'avez pas dit | C1 | [질문] 하지 않은 말을 하게 만들고 싶지 않습니다 | 장면 5 |
 | 17 | Régulièrement, c'est-à-dire ? | B2 | [질문] 정기적이라면 구체적으로 어떻다는 거죠? | 장면 5 |
-| 18 | Laissez-moi poser autrement | B2 | [질문] 질문을 바꿔 볼게요 | 장면 6 |
+| 18 | Laissez-moi poser la question autrement | B2 | [질문] 질문을 바꿔 볼게요 | 장면 6 |
 | 19 | Oui ou non ? | B1 | [질문] 예입니까 아니오입니까? | 장면 6 |
 | 20 | Je ne vois pas où vous voulez en venir | B2 | [반박] 무슨 말씀을 하려는지 모르겠군요 | 장면 6 |
 | 21 | Je vous crois ou je vous vérifie ? | C1 | [질문] 믿어야 할까요, 확인해야 할까요? | 장면 6 |

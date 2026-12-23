@@ -242,7 +242,7 @@
 
 **Élise** : Parfait, je t'envoie le brouillon dans l'après-midi pour relecture.
 
-**Nadia** : Et rapporte les enregistrements au bureau, que Tom puisse les trier. À tout à l'heure.
+**Nadia** : Et rapporte les enregistrements au bureau, pour que Tom puisse les trier. À tout à l'heure.
 
 ### 장면 9. Doit-on diffuser ? — 회의실, 오후 3시
 
@@ -264,7 +264,7 @@
 
 **Élise** : Je peux dire qu'il s'est référé à un candidat, M. Marcellin, mais qu'il n'a pas entendu ses chiffres lui-même ?
 
-**Gaspard** : Non, pas le nom du candidat. Ce serait lui donner une tribune dans un sujet qui n'a rien à voir avec lui.
+**Gaspard** : Non, pas le nom du candidat. Ce serait lui donner une tribune sur un sujet qui n'a rien à voir avec lui.
 
 **Yanis** : Et la vidéo qui tourne sur les réseaux, on réagit ?
 
@@ -284,7 +284,7 @@
 
 **Tom** : Je garde sa phrase sur les infirmières, et le père de famille qui parle de la sage-femme.
 
-**Élise** : Et pour l'extrait du monsieur, je ne l'utilise pas à l'antenne. Je fais un résumé de ma voix, avec les chiffres de Nadia.
+**Élise** : Et pour l'extrait du monsieur, je ne l'utilise pas à l'antenne. Je fais un résumé en voix off, avec les chiffres de Nadia.
 
 **Tom** : Tu veux garder le fichier ? On ne l'efface pas, ça peut servir de preuve si on nous accuse de l'avoir truqué.
 
@@ -602,7 +602,7 @@
 
 **Tom** : 간호사 얘기하는 대목이랑 조산사 얘기한 아버지 부분을 살릴게.
 
-**Élise** : 그 남자분 부분은 방송에 안 써요. 제 목소리로 요약하고 나디아의 수치를 붙일 거예요.
+**Élise** : 그 남자분 부분은 방송에 안 써요. 내레이션으로 요약하고 나디아의 수치를 붙일 거예요.
 
 **Tom** : 파일은 보관할 거지? 지우지 않고 둬, 조작했다고 비난받으면 증거로 쓸 수 있으니까.
 

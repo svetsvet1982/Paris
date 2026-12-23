@@ -62,7 +62,7 @@
 
 **Mathilde** : C'est un avertissement sérieux, plus fort qu'il n'en a l'air. Quand ils sont « profondément préoccupés », ça devient très tendu.
 
-**Élise** : Et si on me dit : « Nous ne commentons pas des documents non authentifiés » ?
+**Élise** : Et si on me dit : « Nous ne commentons pas les documents non authentifiés » ?
 
 **Mathilde** : Tu ne peux pas en déduire que le document est vrai. C'est une formule de protection, pas un aveu.
 
@@ -272,13 +272,13 @@
 
 **Mathilde** : Alors, qu'est-ce que tu retiens, Élise ? À toi de décoder.
 
-**Élise** : Quand elle a dit « nous avons pris note », c'était un « non » poli. Quand elle a dit « discussions franches », il y a des désaccords.
+**Élise** : Quand elle a dit « nous avons pris note », c'était un « non » poli. Quand elle a dit « discussions franches », cela voulait dire qu'il y avait des désaccords.
 
 **Mathilde** : Et quand elle a dit « aucune confirmation officielle » ?
 
 **Élise** : C'est la phrase la plus importante, parce que c'est la seule qui soit claire. Elle est citable telle quelle.
 
-**Julien** : Et la formule « plus haut niveau » ? Ça veut dire quoi ?
+**Julien** : Et la formule « au plus haut niveau » ? Ça veut dire quoi ?
 
 **Élise** : Qu'ils attendraient un mot du gouvernement lui-même, pas d'un conseiller. Mais je ne peux pas en déduire une colère.
 

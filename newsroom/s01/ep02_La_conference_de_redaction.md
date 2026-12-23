@@ -38,7 +38,7 @@
 
 **Le barman** : Moi, non, mais ma sœur, peut-être. Je vous donne son numéro après le service.
 
-**Élise** : Génial. Voici votre pourboire, et mon contact, au cas où.
+**Élise** : Génial. Voici un pourboire, et mon contact, au cas où.
 
 **Le barman** : Voilà votre croissant. Bonne chance pour la réunion !
 

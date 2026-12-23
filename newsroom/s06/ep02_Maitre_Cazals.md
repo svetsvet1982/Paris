@@ -34,7 +34,7 @@
 
 **Élise** : Dites-moi, est-ce qu'il reçoit beaucoup d'affaires de presse ?
 
-**La secrétaire** : Une dizaine par an. Il adore ça, mais il en exige beaucoup de ses clients.
+**La secrétaire** : Une dizaine par an. Il adore ça, mais il exige beaucoup de ses clients.
 
 **Nadia** : Cela tombe bien, nous aussi, nous sommes exigeants avec nos sources.
 

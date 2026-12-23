@@ -54,7 +54,7 @@
 
 **Élise** : Non, pas encore. Je viens d'emménager dans le quartier.
 
-**La caissière** : Je peux vous en faire une, ça prend deux minutes. Vous aurez dix pour cent sur votre premier passage.
+**La caissière** : Je peux vous en faire une, ça prend deux minutes. Vous aurez dix pour cent de réduction sur votre premier achat.
 
 **Élise** : Dix pour cent, ça vaut le coup. Allez-y, je vous donne mon nom.
 
@@ -84,21 +84,21 @@
 
 **Le conseiller** : Elle est sortante, elle a un bilan à défendre. Ce serait normal qu'elle ait le dernier mot.
 
-**Élise** : Certes, elle a un bilan, mais le défi de l'autre candidat est justement de le contester. Je propose plutôt un tirage au sort.
+**Élise** : Certes, elle a un bilan, mais le rôle de l'autre candidat est justement de le contester. Je propose plutôt un tirage au sort.
 
 **Le conseiller** : Un tirage au sort, pour chaque thème ? C'est un peu léger.
 
-**Élise** : Non, une seule fois, avant l'émission, devant les deux équipes. Le premier à parler au thème un parlera en dernier au thème deux.
+**Élise** : Non, une seule fois, avant l'émission, devant les deux équipes. Celui qui parle en premier sur le premier thème parlera en dernier sur le deuxième.
 
 **Le conseiller** : Une alternance. Je dois en parler à la maire, mais cela me paraît acceptable.
 
 **Élise** : Autre point : les interruptions. Chaque candidat aura le droit d'interrompre une fois par thème, dix secondes maximum.
 
-**Le conseiller** : Dix secondes, c'est court. Notre candidate préfère un débat vif plutôt qu'une récitation.
+**Le conseiller** : Dix secondes, c'est court. Notre candidate préfère un débat vif à une récitation.
 
 **Élise** : Le débat restera vif, mais personne ne doit couvrir la voix de l'autre. Les auditeurs n'y comprendraient plus rien.
 
-**Le conseiller** : Admettons. Mais je veux voir les questions avant. Il serait honnête que nous les connaissions à l'avance.
+**Le conseiller** : Admettons. Mais je veux voir les questions avant. Il serait loyal que nous les connaissions à l'avance.
 
 **Élise** : Je regrette, c'est non. Ni vous ni le camp adverse ne verrez les questions. Seuls les thèmes seront communiqués.
 
@@ -152,7 +152,7 @@
 
 **Nadia** : Et les réponses des candidats aux auditeurs ? Josiane voulait réserver un quart d'heure pour les appels.
 
-**Élise** : Je l'ai prévu : cinq minutes pour l'ouverture et la clôture, quinze pour les appels. Je ne l'ai pas encore annoncé aux équipes : ils voudraient filtrer les appels.
+**Élise** : Je l'ai prévu : cinq minutes pour l'ouverture et la clôture, quinze pour les appels. Je ne l'ai pas encore annoncé aux équipes : elles voudraient filtrer les appels.
 
 **Nadia** : Bien vu. Gardons cela pour la dernière réunion. Il vaut mieux négocier les règles une par une.
 
@@ -244,13 +244,13 @@
 
 ### 장면 9. La réponse des deux camps — 회의실, 다음 날
 
-**Nadia** : Le conseiller de la maire a rappelé à neuf heures. Elle accepte le tirage au sort, sous réserve de changer l'heure.
+**Nadia** : Le conseiller de la maire a rappelé à neuf heures. Elle accepte le tirage au sort, sous réserve d'un changement d'horaire.
 
 **Élise** : Quelle heure veulent-ils ? Vingt heures trente, comme ils le disaient ?
 
 **Nadia** : Vingt heures. Ils prétendent que la maire a une cérémonie à dix heures le lendemain matin.
 
-**Gaspard** : Vingt heures, c'est correct pour nous. Reste à savoir ce que dit l'autre camp.
+**Gaspard** : Vingt heures, ça nous convient. Reste à savoir ce que dit l'autre camp.
 
 **Élise** : Delaunay a répondu par message ce matin. Il accepte vingt heures, mais exige que la maire n'utilise pas le logo de la ville.
 

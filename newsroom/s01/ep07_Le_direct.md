@@ -54,11 +54,11 @@
 
 **Élise** : Je lis le texte mot à mot, ou je peux parler plus librement ?
 
-**Josiane** : Un peu des deux. Garde ton texte sous les yeux, mais ne le récite pas comme une poésie.
+**Josiane** : Un peu des deux. Garde ton texte sous les yeux, mais ne le récite pas comme un poème.
 
 **Élise** : Et si je perds le fil ? Je n'ose même pas y penser.
 
-**Josiane** : Alors je serai dans ton casque. Je te parlerai par l'incom, et toi, tu ne réponds pas, tu écoutes.
+**Josiane** : Alors je serai dans ton casque. Je te parlerai par l'intercom, et toi, tu ne réponds pas, tu écoutes.
 
 **Élise** : Vous… tu me souffleras les mots ?
 
@@ -367,7 +367,7 @@
 
 **Élise** : 그리고 흐름을 놓치면요? 생각만 해도 무서워요.
 
-**Josiane** : 그럼 내가 네 헤드폰 안에 있을게. 인컴으로 말할 테니, 넌 대답하지 말고 들어.
+**Josiane** : 그럼 내가 네 헤드폰 안에 있을게. 인터컴으로 말할 테니, 넌 대답하지 말고 들어.
 
 **Élise** : 당신이… 네가 단어를 불러 주는 거예요?
 
