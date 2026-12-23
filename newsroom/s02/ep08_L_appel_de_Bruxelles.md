@@ -134,9 +134,9 @@
 
 **Mathilde** : Je disais : bonjour, je suis avec Élise Varenne. On a une question sur un fonds européen.
 
-**Julien** : Bonjour Élise ... bienvenue ... le fonds ... de cohésion ... c'est bien ça ?
+**Julien** : Bonjour Élise ... bienvenue ... le fonds ... de développement ... c'est bien ça ?
 
-**Élise** : Pardon, la ligne est mauvaise. Vous avez dit « fonds de cohésion », c'est bien cela ?
+**Élise** : Pardon, la ligne est mauvaise. Vous avez dit « fonds de développement », c'est bien cela ?
 
 **Julien** : Oui, c'est ça. Une partie ... a été ... réaffectée en mars ...
 
@@ -453,9 +453,9 @@
 
 **Mathilde** : 인사했어요. 엘리즈 바렌과 함께 있어요. 유럽 기금에 대해 물어볼 게 있어요.
 
-**Julien** : 안녕하세요, 엘리즈 … 반가워요 … 그 기금 … 결속 기금 … 맞죠?
+**Julien** : 안녕하세요, 엘리즈 … 반가워요 … 그 기금 … 개발 기금 … 맞죠?
 
-**Élise** : 죄송해요, 회선이 나쁘네요. "결속 기금"이라고 하셨죠, 맞나요?
+**Élise** : 죄송해요, 회선이 나쁘네요. "개발 기금"이라고 하셨죠, 맞나요?
 
 **Julien** : 네, 맞아요. 일부가 … 3월에 … 재배정됐어요 …
 

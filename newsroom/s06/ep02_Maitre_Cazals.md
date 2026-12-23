@@ -76,7 +76,7 @@
 
 **Cazals** : Mademoiselle Varenne, parlez-moi de votre première rencontre avec Rémi Castan.
 
-**Élise** : C'était dans un café de Saint-Aubin-les-Marais, un soir de pluie.
+**Élise** : C'était au café Le Rideau, rue du Faubourg-Saint-Martin, un jeudi soir de pluie.
 
 **Cazals** : Qui avait pris contact avec qui, et comment ?
 
@@ -386,7 +386,7 @@
 
 **Cazals** : 바렌 양, 레미 카스탕과의 첫 만남에 대해 말해 주세요.
 
-**Élise** : 생토뱅레마레의 한 카페였어요, 비 오는 저녁에요.
+**Élise** : 포부르생마르탱 거리의 카페 르 리도였어요, 비 오는 목요일 저녁에요.
 
 **Cazals** : 누가 누구에게, 어떻게 연락했습니까?
 

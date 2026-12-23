@@ -192,7 +192,7 @@
 
 ### 장면 7. Un devis pour le déménagement — chez Élise, 20 h
 
-*(Le bail d'Élise se termine à la fin du mois. Elle appelle une entreprise de déménagement.)*
+*(Élise a quitté la colocation de Camille en janvier pour une sous-location meublée de trois mois, qui se termine à la fin du mois. Elle appelle une entreprise de déménagement.)*
 
 **Le conseiller** : Déménagements Lasalle, bonsoir. C'est pour un devis, un transport, un garde-meuble ?
 
@@ -524,7 +524,7 @@
 
 ### 장면 7. Un devis pour le déménagement — chez Élise, 20 h
 
-*(엘리즈의 임대 계약이 월말에 끝난다. 이삿짐 업체에 전화를 건다.)*
+*(엘리즈는 1월에 카미유와 함께 살던 집을 나와 석 달짜리 가구 포함 전대 원룸으로 옮겼고, 그 계약이 월말에 끝난다. 이삿짐 업체에 전화를 건다.)*
 
 **Le conseiller** : 라살 이삿짐센터입니다, 안녕하세요. 견적이세요, 운송이세요, 보관이세요?
 

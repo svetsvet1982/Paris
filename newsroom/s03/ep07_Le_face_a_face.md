@@ -48,7 +48,7 @@
 
 **Gaspard** : Bien. Ce soir, vingt heures, face-à-face en direct. Qu'est-ce qui peut mal tourner ?
 
-**Nadia** : Les chiffres. Mercier cite toujours le coût du tramway, et Delaunay conteste toujours son calcul.
+**Nadia** : Les chiffres. Mercier cite le coût du tramway, et Delaunay conteste son calcul.
 
 **Gaspard** : Vous avez les documents de la mairie ?
 
@@ -367,7 +367,7 @@
 
 **Gaspard** : 좋아요. 오늘 저녁 여덟 시, 생방송 맞대결입니다. 뭐가 잘못될 수 있죠?
 
-**Nadia** : 수치요. 메르시에는 늘 트램 비용을 인용하고, 들로네는 늘 그 계산을 반박해요.
+**Nadia** : 수치요. 메르시에는 트램 비용을 인용하고, 들로네는 그 계산을 반박해요.
 
 **Gaspard** : 시청 문서는 가지고 있나요?
 
