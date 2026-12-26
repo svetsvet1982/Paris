@@ -17,8 +17,8 @@ D = [
 (E, "Il m'a souhaité mes quarante ans, en latin, sur une carte qui ressemblait à un faire-part de décès, mais tu as raison : la question arrive un peu vite.", "마흔 살 생일은 축하해 줬어. 라틴어로, 부고장 같은 카드에다가. 하지만 네 말이 맞아. 질문이 좀 빨리 오긴 했지."),
 (None, "Étienne tape lentement sa réponse, puis montre l'écran à Lucas.", "에티엔이 천천히 답장을 입력하고 뤼카에게 화면을 보여 준다."),
 (E, "Je lui réponds que je vais à Belle-Île, chez un ami pêcheur qui n'a ni télévision ni réseau, et que je compte bien ne lire que des romans policiers.", "벨일에 간다고 답할 거야. 텔레비전도 안 되고 전화도 안 터지는 어부 친구 집에 가서 추리소설만 읽을 거라고."),
-(None, "Le haut-parleur annonce l'embarquement du vol pour Tokyo-Narita, première étape d'un voyage d'environ vingt-deux heures.", "스피커에서 약 22시간 여정의 첫 구간인 도쿄 나리타행 탑승 안내가 나온다."),
-(LU, "Vingt-deux heures de voyage avec une escale, ça me laisse le temps de regarder une saison entière de série et de te battre trois fois aux échecs.", "경유 포함 22시간이면 드라마 한 시즌 다 보고 체스로 너를 세 번은 이길 시간이 되겠네."),
+(None, "Le haut-parleur annonce l'embarquement du vol pour Tokyo-Narita, première étape d'un voyage d'près de vingt-six heures.", "스피커에서 약 26시간 여정의 첫 구간인 도쿄 나리타행 탑승 안내가 나온다."),
+(LU, "Vingt-six heures de voyage avec une escale, ça me laisse le temps de regarder une saison entière de série et de te battre trois fois aux échecs.", "경유 포함 26시간이면 드라마 한 시즌 다 보고 체스로 너를 세 번은 이길 시간이 되겠네."),
 (E, "Ça te laisse surtout le temps de préparer le rendez-vous de demain matin à Narita, parce que notre ami ne dort jamais et qu'il déteste qu'on le fasse attendre.", "그보다는 내일 아침 나리타 약속을 준비할 시간이지. 우리 친구는 잠도 안 자는 데다 기다리게 하는 걸 질색하거든."),
 
 (None, "— Scène 2 : à bord du vol pour Tokyo, quelque part au-dessus de l'Asie centrale. Vendredi, 17 h, heure de Paris —", "— 장면 2: 도쿄행 기내, 중앙아시아 상공 어딘가. 금요일 오후 5시(파리 시각) —"),
@@ -158,7 +158,7 @@ D = [
 
 (None, "— Scène 5 : aéroport de Nouméa-La Tontouta. Samedi 2 octobre, 21 h 45 —", "— 장면 5: 누메아 라 통투타 공항. 10월 2일 토요일 밤 9시 45분 —"),
 (None, "La porte de l'avion s'ouvre sur une nuit tiède qui sent le kérosène, la terre sèche et la mer. Sur le tarmac, des employés en chemisette déchargent les bagages sous les projecteurs. Lucas s'étire comme un chat.", "비행기 문이 열리자 등유와 마른 흙과 바다 냄새가 섞인 미지근한 밤공기가 밀려든다. 활주로에서는 반소매 셔츠 차림의 직원들이 조명 아래에서 짐을 내린다. 뤼카가 고양이처럼 기지개를 켠다."),
-(LU, "Vingt-deux heures et quelques de voyage, deux plateaux-repas et une crise internationale à dix mille mètres d'altitude : j'ai l'impression d'avoir vieilli de trois ans.", "22시간 조금 넘는 여정에, 기내식 두 번, 고도 1만 미터에서 국제 위기 하나. 3년은 늙은 기분이야."),
+(LU, "Près de vingt-six heures de voyage, deux plateaux-repas et une crise internationale à dix mille mètres d'altitude : j'ai l'impression d'avoir vieilli de trois ans.", "26시간 가까운 여정에, 기내식 두 번, 고도 1만 미터에서 국제 위기 하나. 3년은 늙은 기분이야."),
 (E, "Profite de cette impression, parce qu'à partir de demain matin, nous allons devoir apprendre à écouter des gens qui ont toutes les raisons de se méfier de nous.", "그 기분 즐겨 둬. 내일 아침부터는 우리를 경계할 이유가 충분한 사람들의 말을 듣는 법을 배워야 하니까."),
 (None, "Dans la file du contrôle, le téléphone d'Étienne se connecte au réseau local. Les messages arrivent les uns après les autres.", "입국 심사 줄에서 에티엔의 휴대폰이 현지 통신망에 연결된다. 메시지가 하나씩 연달아 도착한다."),
 (E, "Fabre confirme les deux mille comptes et dit qu'il réveille son équipe, mais il y a un autre message, envoyé d'un numéro que je ne connais pas.", "파브르가 계정 2천 개를 확인했고 팀을 깨우고 있대. 그런데 메시지가 하나 더 있어. 모르는 번호에서 온 거야."),
