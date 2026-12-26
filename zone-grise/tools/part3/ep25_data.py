@@ -223,7 +223,7 @@ CULTURE = [
 
 META = dict(part=3, ep=25, part_label="제3부 칸의 계단 · Les Marches de Cannes", title_fr="Marc Aubry, producteur", title_ko="제작자 마르크 오브리",
  place="파리 6구 아베 거리 마르소 필름 → 모르티에 대로 DGSE 본부 → A8 고속도로 → 칸 크루아제트 대로 리비에라 팔라스 호텔 · 2027년 5월 8일(토)~11일(화)",
- chars="Étienne Lacroix (에티엔, 47세, DGSE 공작관, 위장명 마르크 오브리) · Hélène Marceau (엘렌, 58세, 영화 제작자·DGSE 명예 통신원) · Bertrand Hallier (알리에, 61세, DGSE 부국장) · Lucas Ferrier (뤼카, 29세, 기술 요원, 위장 '제작 보조') · Réceptionniste (호텔 프런트 직원)",
+ chars="Étienne Lacroix (에티엔, 47세, DGSE 공작관, 위장명 마르크 오브리) · Hélène Marceau (엘렌, 58세, 영화 제작자·DGSE 명예 통신원) · Bertrand Hallier (알리에, 61세, DGSE 부국장) · Lucas Ferrier (뤼카, 30세, 기술 요원, 위장 '제작 보조') · Réceptionniste (호텔 프런트 직원)",
  situation="엘렌 마르소에게 독립 제작자 '마르크 오브리'가 되는 특훈을 받는 에티엔. 알리에는 '뤼미에르 작전'을 브리핑하며 티무르 벨카소프의 세 조건(가족, 자산 이전, 베라 사마린의 안전)과 그를 추천한 사람이 베라라는 사실을 알린다. 에티엔은 보고 라인마다 다른 도착 일정을 흘리고 새벽에 차로 출발해 칸에 도착하지만, 호텔에는 이미 '크루아제트엔 절대 비가 안 와'라고 적힌 서명 없는 엽서가 기다리고 있다",
  focus="영화 산업·투자 어휘와 위장 연기의 화법: ne … ni … ni, quant à, 최상급·la seule 뒤의 접속법, que je le veuille ou non, 전언·과거 속 미래의 조건법, 비교의 허사 ne, 강세형 대명사 강조",
  jargon="honorable correspondant, transfuge, caviarder, rendre compte, balader qqn, préachat, minimum garanti, avance sur recettes, vendeur international, boucler un financement, Coupez !, monter un film",
