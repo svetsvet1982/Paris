@@ -2,8 +2,8 @@
 # (speaker, french, korean); speaker None => stage direction (not a turn)
 E, V, LU, H = "Étienne", "Véra", "Lucas", "Hallier"
 D = [
-(None, "— Scène 1 : Le Suquet, rue Saint-Antoine, 22 h 35 —", "— 장면 1: 르 쉬케, 생탕투안 거리, 22시 35분 —"),
-(None, "La ruelle pavée grimpe en escaliers entre les façades ocre. Les dernières terrasses rangent leurs chaises. Tout en bas, la musique d'une fête monte de la Croisette, et le Palais des Festivals brille comme un paquebot à quai.", "포석 깔린 골목이 황토색 건물 사이로 계단을 이루며 올라간다. 마지막 테라스들이 의자를 정리하고 있다. 저 아래 크루아제트에서 파티 음악이 올라오고, 팔레 데 페스티발은 부두에 댄 여객선처럼 반짝인다."),
+(None, "— Scène 1 : Cannes, le Suquet, rue Saint-Antoine. Mardi 18 mai 2027, 22 h 35 —", "— 장면 1: 칸, 르 쉬케, 생탕투안 거리. 2027년 5월 18일 화요일 22시 35분 —"),
+(None, "La ruelle pavée grimpe en escaliers entre les façades ocre. Les dernières terrasses rangent leurs chaises. Tout en bas, la musique d'une fête monte de la Croisette, et le Palais des Festivals brille comme un paquebot à quai.", "포석 깔린 골목이 황토색 건물 사이로 계단을 이루며 올라간다. 마지막 테라스들이 의자를 정리하고 있다. 저 아래 크루아제트에서 파티 음악이 올라오고, 팔레 데 페스티벌은 부두에 댄 여객선처럼 반짝인다."),
 (LU, "Je te préviens que si ces escaliers continuent comme ça, j'arriverai là-haut avant toi, mais en pièces détachées, et tu devras me redescendre à l'hôtel sur ton dos.", "미리 말해 두는데, 이 계단이 계속 이런 식이면 나 너보다 먼저 꼭대기에 도착할 거야. 다만 부품 단위로 분해된 채로. 그럼 날 업고 호텔까지 내려가야 할걸."),
 (E, "C'est toi qui as tenu à porter tout le matériel dans ton sac à dos, alors arrête de te plaindre et dis-moi plutôt si quelqu'un monte derrière nous.", "장비 전부 네 배낭에 넣어 메겠다고 고집한 건 너잖아. 그러니까 투덜대지 말고, 우리 뒤로 누가 올라오는지나 말해 봐."),
 (LU, "Personne ne monte derrière nous, à part un couple d'Allemands qui cherche un restaurant encore ouvert et un chat qui a l'air beaucoup plus détendu que moi.", "우리 뒤로 올라오는 사람 없어. 아직 문 연 식당을 찾는 독일인 커플이랑, 나보다 훨씬 느긋해 보이는 고양이 한 마리 빼고는."),
@@ -112,7 +112,7 @@ D = [
 (V, "Il y a quelque chose de tout petit, qu'on ne lit pas à l'œil nu et que ton technicien saura agrandir. Ne le décolle pas ici, et surtout pas avec tes gros doigts de Parisien.", "아주 작은 게 있어. 맨눈으로는 못 읽지만 네 기술자라면 확대할 수 있을 거야. 여기서 떼지 마. 특히 그 투박한 파리 사람 손가락으로는."),
 (E, "Et qui l'a mis là ? Toi, en 2006, avant de partir, ou quelqu'un d'autre, plus tard, pendant que la carte dormait au fond de mon tiroir ?", "그럼 그걸 누가 넣었어? 2006년에 떠나기 전의 너야, 아니면 그 뒤에 엽서가 내 서랍 속에서 잠자는 동안 다른 누군가야?"),
 (V, "Tu vois, tu commences déjà à douter, et c'est très bien : ce que tu vas lire, n'importe qui aurait pu l'écrire, et je ne te demande pas de le croire, seulement de le lire.", "봐, 벌써 의심하기 시작했잖아. 아주 잘하는 거야. 네가 읽게 될 건 누구라도 쓸 수 있었던 거야. 믿으라는 게 아니야. 읽기만 하라는 거지."),
-(E, "Tu sais que ça ressemble à toutes les manipulations qu'on m'a apprises à l'école, ces confidences qu'on vous donne à moitié pour que vous fassiez le reste du travail tout seul ?", "이게 내가 훈련소에서 배운 온갖 조종 기법이랑 똑같다는 거 알아? 절반만 털어놓고 나머지 일은 상대가 알아서 하게 만드는 그런 고백 말이야."),
+(E, "Tu sais que ça ressemble à toutes les manipulations qu'on m'a apprises à l'école, ces confidences qu'on vous donne à moitié pour que vous fassiez le reste du travail tout seul ?", "이게 내가 학교에서 배운 온갖 조종 기법이랑 똑같다는 거 알아? 절반만 털어놓고 나머지 일은 상대가 알아서 하게 만드는 그런 고백 말이야."),
 (V, "Bien sûr que ça y ressemble, puisque c'est comme ça qu'on fait parler les gens qui ne veulent plus rien croire. Toi, on t'a formé à l'école ; moi, j'ai appris sur le tas.", "당연히 닮았지. 더는 아무것도 믿지 않으려는 사람들을 말하게 하는 방법이 그거니까. 넌 학교에서 배웠고, 난 현장에서 몸으로 배웠어."),
 (None, "Au loin, une moto monte lentement la rue du Suquet, phare allumé. Véra suit la lumière des yeux, puis lâche le bras d'Étienne.", "멀리서 오토바이 한 대가 전조등을 켠 채 쉬케 거리를 천천히 올라온다. 베라는 눈으로 불빛을 좇다가 에티엔의 팔을 놓는다."),
 (V, "Je dois redescendre avant que cette moto ne devienne un problème. Ne me suis pas, et ne demande pas non plus à ton technicien de me suivre.", "저 오토바이가 문제가 되기 전에 내려가야겠어. 따라오지 마. 네 기술자한테 따라오라고 시키지도 말고."),
@@ -190,7 +190,7 @@ VOCAB = [
 ("B1","jouer aux devinettes","수수께끼 놀이를 하다, 빙빙 돌려 말하게 하다","« au lieu de me laisser jouer aux devinettes » 답을 숨기고 맞혀 보라고 하는 상황에 대한 불만"),
 ("B2","apprendre sur le tas","현장에서 몸으로 배우다","« Toi, on t'a formé à l'école ; moi, j'ai appris sur le tas. » 정식 교육이 아닌 실전 경험으로 익힌다는 뜻"),
 ("B1","jouer les héros","영웅 놀이를 하다, 객기를 부리다","« tu ne montes surtout pas jouer les héros » jouer les + 복수 명사 = ~인 척하다(jouer les innocents 등)"),
-("B2","radin, radine","인색한, 짠돌이","« pour un milliardaire, il est drôlement radin en ponctuation » 구어. 뤼카식 과장 유머"),
+("B2","radin, radine","인색한, 짠돌이","« pour un milliardaire, je trouve qu'il est drôlement radin en ponctuation » 구어. 뤼카식 과장 유머"),
 ("B2","se hâter lentement","천천히 서두르다","« quelqu'un qui me recommande toujours de me hâter lentement » 알리에가 즐겨 쓰는 라틴어 « Festina lente »의 프랑스어 번역"),
 ("B2","traquer","집요하게 추적하다, 쫓다","« il traque les incohérences comme un correcteur d'épreuves » 원래 사냥 용어. un correcteur d'épreuves = 교정자"),
 ("JARGON","une vedette","(경찰·세관 등의) 쾌속정, 소형 고속정","« tu as couru jusqu'à ta vedette » 영화 '스타'와 같은 단어. 해양 문맥에서는 소형 모터보트"),
@@ -203,9 +203,9 @@ GRAM = [
 ("B2","대과거(plus-que-parfait): 과거 기준점보다 앞선 일",
  "엇갈리는 진술에서는 사건의 순서가 핵심이다. « j'avais copié les quarante noms moi-même, la veille au soir » (USB를 건네기 전날 이미 복사해 둠), « alors que j'avais annoncé le jeudi à Paris », « Je n'y avais jamais repensé avant ce soir », « quelqu'un, chez nous, l'avait recrutée sous mon nez ». 복합과거로 서술된 과거 장면(« je l'ai glissée dans ta poche »)보다 더 앞선 일을 나타낸다. 반과거(« nous vivions ensemble », « j'écrivais… un rapport »)는 그 시기의 배경·반복을 그린다."),
 ("C1","조건법: 확인되지 않은 정보와 가정의 인물",
- "« une femme qui m'aurait donné une clé vide et qui chercherait… quelqu'un d'autre à accuser » 사실인지 모르는 가상의 인물을 조건법으로 묘사한다. 베라가 그대로 받아친다: « cette femme qui t'aurait donné une clé vide, pourquoi serait-elle revenue ? » 또 « aucun d'entre eux n'aurait tiré sans son ordre » (조건법 과거 = 일어나지 않았을 일에 대한 확신), « Ça voudrait dire que quelqu'un l'avait recrutée » (조건법 = 판단 유보)."),
+ "« une femme qui m'aurait donné une clé vide et qui chercherait… quelqu'un d'autre à accuser » 사실인지 모르는 가상의 인물을 조건법으로 묘사한다. 베라가 그대로 받아친다: « cette femme qui t'aurait donné une clé vide, d'après toi, pourquoi serait-elle revenue te voir… ? » 또 « aucun d'entre eux n'aurait tiré sans son ordre » (조건법 과거 = 일어나지 않았을 일에 대한 확신), « Ça voudrait dire que quelqu'un, chez nous, l'avait recrutée » (조건법 = 판단 유보)."),
 ("B2","si + 반과거 → 조건법 현재 (현재 사실의 반대)",
- "« Si tu voulais vraiment la réponse, tu l'aurais déjà, et tu ne viendrais pas me la demander. » 지금 사실과 반대되는 가정. 주절의 avoir déjà(조건법 현재)는 '이미 갖고 있을 것'. 비교: « Alors dis-moi si la réponse me ferait du bien ou du mal » (조건 없이 쓰인 조건법 = 가정된 결과)."),
+ "« Si tu voulais vraiment la réponse, Étienne, tu l'aurais déjà, et tu ne viendrais pas me la demander. » 지금 사실과 반대되는 가정. 주절의 avoir déjà(조건법 현재)는 '이미 갖고 있을 것'. 비교: « Alors dis-moi au moins si la réponse me ferait du bien ou du mal » (조건 없이 쓰인 조건법 = 가정된 결과)."),
 ("C1","유일·최상급 뒤의 접속법",
  "le seul, l'unique, le premier, 최상급 뒤의 관계절은 접속법을 쓴다. « la seule personne au monde à qui ce fiasco ait rapporté quelque chose ». 사실 확인일 때는 직설법도 가능하지만(« c'était la seule partie de la carte que le feu avait épargnée »), 접속법은 '유일하다'는 판단을 강조한다."),
 ("B2","soit… soit… : 양자택일",
@@ -215,19 +215,19 @@ GRAM = [
 ("B2","대명동사의 수동적 용법: 일반적 사실",
  "« un papier se déchire aussi facilement qu'il se signe », « un micropoint, ça se fabrique encore aujourd'hui », « un vieux timbre, ça se décolle et ça se recolle », « les dettes se paient ». 행위자 없이 '~은 ~되는 법이다'라는 일반 진술을 만든다."),
 ("B1","ne… que : 제한 ('~밖에 없다')",
- "« Ne fais confiance qu'à Paul » (폴만 믿어라), « il n'y a eu que ma poche », « une colline dont on ne peut redescendre que par trois rues », « une maison dont les portes ne s'ouvraient que de l'extérieur », « il n'a toujours qu'un titre de séjour ». que는 제한하려는 말 바로 앞에 둔다."),
+ "« Ne fais confiance qu'à Paul » (폴만 믿어라), « il n'y a eu que ma poche », « une maison très confortable dont les portes ne s'ouvraient que de l'extérieur », « il n'a toujours qu'un titre de séjour ». que는 제한하려는 말 바로 앞에 둔다."),
 ]
 
 CULTURE = [
 ("르 쉬케(Le Suquet): 칸의 언덕 위 구시가지",
- "화려한 크루아제트 서쪽, 구항(Vieux-Port) 뒤로 솟은 작은 언덕이 칸의 발상지 르 쉬케다. 중세에 레랭 섬의 수도사들이 이 일대를 다스리며 성채와 감시탑을 세웠고, 지금도 네모난 쉬케 탑(tour du Suquet)이 꼭대기의 카스트르 광장(place de la Castre)을 내려다본다. 옛 성채 건물은 세계 각지의 민속 유물을 모은 박물관(옛 카스트르 박물관, 현재 Musée des Explorations du Monde)이 되었고, 바로 옆 노트르담 데스페랑스(Notre-Dame-d'Espérance) 성당 앞마당은 칸 만과 팔레 데 페스티발이 한눈에 보이는 전망대다. 여름에는 이 앞마당에서 클래식 음악제 « Les Nuits musicales du Suquet »가 열린다. 가파른 생탕투안 거리(rue Saint-Antoine)와 쉬케 거리에는 식당이 늘어서 있지만, 밤이 깊으면 미로 같은 골목과 계단만 남는다. 영화제의 소음에서 몇 분 거리에 있는 '조용한 칸'이라 비밀 접선 장소로 제격이다."),
+ "화려한 크루아제트 서쪽, 구항(Vieux-Port) 뒤로 솟은 작은 언덕이 칸의 발상지 르 쉬케다. 중세에 레랭 섬의 수도사들이 이 일대를 다스리며 성채와 감시탑을 세웠고, 지금도 네모난 쉬케 탑(tour du Suquet)이 꼭대기의 카스트르 광장(place de la Castre)을 내려다본다. 옛 성채 건물은 세계 각지의 민속 유물을 모은 박물관(옛 카스트르 박물관, 현재 Musée des Explorations du Monde)이 되었고, 바로 옆 노트르담 데스페랑스(Notre-Dame-d'Espérance) 성당 앞마당은 칸 만과 팔레 데 페스티벌이 한눈에 보이는 전망대다. 여름에는 이 앞마당에서 클래식 음악제 « Les Nuits musicales du Suquet »가 열린다. 가파른 생탕투안 거리(rue Saint-Antoine)와 쉬케 거리에는 식당이 늘어서 있지만, 밤이 깊으면 미로 같은 골목과 계단만 남는다. 영화제의 소음에서 몇 분 거리에 있는 '조용한 칸'이라 비밀 접선 장소로 제격이다."),
 ("마이크로닷(micropoint): 우표 밑의 첩보",
  "마이크로닷은 문서 한 장을 사진으로 극도로 축소해 마침표나 핀 머리만 한 점으로 만든 것이다. 19세기에 개발된 미세 사진술에서 출발했으며, 1870~1871년 파리 포위전 때 사진가 르네 다그롱(René Dagron)이 마이크로필름 메시지를 전서구에 실어 포위망 밖과 연락한 일이 그 원조 격으로 꼽힌다. 이후 20세기의 세계대전과 냉전기 첩보전에서 편지의 마침표, 우표 밑, 봉투 접착부 등에 숨기는 고전 기법으로 널리 쓰였다. 현미경이나 확대 장비가 있어야만 읽을 수 있어 검문을 피하기 쉬웠다. 오늘날엔 디지털 암호화에 밀려났지만, 바로 그래서 아무도 찾지 않는다는 역설적 장점이 있다. 다만 지금도 사진 장비로 재현할 수 있어 진위 판정이 어렵다는 점이 32화의 모호함을 만든다."),
 ]
 
 META = dict(part=3, ep=32,
  part_label="제3부 칸의 계단 · Les Marches de Cannes",
- title_fr="Jour 7 : Véra", title_ko="7일째: 베라",
+ title_fr="Jour 7 : Véra", title_ko="일곱째 날: 베라",
  place="칸 르 쉬케 구시가지: 생탕투안 거리 → 쉬케 탑 아래 카스트르 광장 → 노트르담 데스페랑스 성당 앞마당 → 호텔 리비에라 팔라스 412호 · 2027년 5월 18일(화) 22:35~01:20",
  chars="Étienne Lacroix (에티엔, 47세, DGSE 공작관, 위장명 마르크 오브리) · Véra Samarine (베라, 바르스크 제9국 고위 공작원, 티무르의 연락선) · Lucas Ferrier (뤼카, DGSE 기술 담당, '제작 보조'로 위장) · Bertrand Hallier (알리에, DGSE 정보총국 부국장, 전화)",
  situation="티무르의 암호 문자('음악은 오늘 밤 오래된 탑 아래에서 리허설')에 따라 에티엔은 쉬케 언덕 꼭대기에서 마르세유 컨테이너 터미널 이후 처음으로 베라와 마주한다. 그녀는 이어피스를 빼게 하고, 그날 밤에 대해 정반대의 이야기를 들려준다. USB는 가득 차 있었고, 첫 총성은 크레인 쪽 위에서 났으며, 자신은 도망친 게 아니라 끌려갔다는 것. 미하일의 아버지 문제는 또다시 비켜 가고, 그녀는 2006년의 반쯤 탄 엽서 우표 밑을 보라는 말만 남기고 사라진다. 뤼카가 현미경으로 판독한 마이크로닷에는 '요원 카느비에르 — 2006년 11월 3일 포섭 — 담당관: M. — 폴만 믿어라'라고 적혀 있다. 진짜인지 위조인지는 알 수 없다. 새벽 1시 14분 알리에가 전화로 '옛날이야기'를 경계하라고 말한다",

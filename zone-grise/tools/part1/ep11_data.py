@@ -202,8 +202,8 @@ GRAM = [
  "« C'est toi qui as voulu un port » (qui 뒤 동사는 선행사 toi에 맞춰 as), « c'est elle qui tire les ficelles », « Ce qui m'a perdu à l'époque, c'est une femme qui mentait mieux que moi. » 대화에서 말하고 싶은 요소를 앞으로 끌어내 대비·반박을 만든다."),
 ("B2","소유대명사: le mien, les vôtres, l'un des nôtres",
  "« Si c'étaient les miens » (= mes hommes), « c'est l'un des vôtres » (= un de vos gens), « l'un des nôtres ». 소유대명사는 앞 명사의 성·수를 따른다. 특히 les nôtres / les vôtres는 '우리 편 / 너희 편 사람들'이라는 뜻으로 자주 쓰여, 베라의 속삭임이 '에티엔 개인'이 아닌 '프랑스 정보기관 쪽'을 가리킨다는 점이 핵심이다. 대명사 nôtre/vôtre에는 악상(^)이 붙는다."),
-("C1","미래완료(futur antérieur)와 시간절의 미래",
- "« où est-ce que tu dormiras, une fois que ton Bureau aura compris ce que tu as fait ? », « je t'engueulerai demain, quand tu seras recousu », « dès qu'on sera rentrés ». 프랑스어는 미래를 가리키는 quand, dès que, une fois que 뒤에 현재가 아니라 미래(또는 미래완료)를 쓴다. 미래완료는 다른 미래 사건보다 먼저 완료될 일을 나타낸다."),
+("C1","전미래(futur antérieur)와 시간절의 미래",
+ "« où est-ce que tu dormiras, une fois que ton Bureau aura compris ce que tu as fait ? », « je t'engueulerai demain, quand tu seras recousu », « dès qu'on sera rentrés ». 프랑스어는 미래를 가리키는 quand, dès que, une fois que 뒤에 현재가 아니라 미래(또는 전미래)를 쓴다. 전미래는 다른 미래 사건보다 먼저 완료될 일을 나타낸다."),
 ("B2","의문문의 세 가지 층위: 억양, est-ce que, 도치",
  "« Tu es allé le voir ? »(억양), « est-ce que tu vois Véra ? »(est-ce que), « comment ces types ont-ils pu nous trouver ? »(복합 도치). 명사 주어가 있을 때 도치하려면 대명사를 덧붙여 ces types … ont-ils 형태가 된다. 긴박한 장면에서도 뤼카가 도치를 쓰는 것은 놀라움과 강한 의문을 드러내는 효과가 있다."),
 ]
@@ -219,7 +219,7 @@ META = dict(part=1, ep=11, part_label="제1부 마지막 접선 · Le Dernier Re
  place="마르세유 그랑포르 마리팀, 모레피안 컨테이너 터미널 · 2026년 10월 27일(화) 22시 50분~23시 55분",
  chars="Étienne Lacroix (에티엔, 46세, DGSE 공작관) · Véra Samarine (베라, 44세, 바르스크 제9국 공작원) · Lucas Ferrier (뤼카, 29세, DGSE 기술 요원) · Karim Mesbah (카림, 38세, OFAST 수사관) · Sofia, Sami (카림 팀 수사관) · Garde (바르스크 측 경호원)",
  situation="파리에는 목요일 졸리에트라고 거짓 보고하고 비공식으로 진행한 명단 인수. 그런데 바르스크 측 차량이 들이닥치고, 베라는 USB와 수수께끼의 한마디를 남긴 채 총격 속에 사라진다.",
- focus="무전 교신 표현(Bien reçu, être en position), 접속법을 부르는 접속사, si + 반과거 가정, 소유대명사(l'un des vôtres), 시간절의 미래·미래완료",
+ focus="무전 교신 표현(Bien reçu, être en position), 접속법을 부르는 접속사, si + 반과거 가정, 소유대명사(l'un des vôtres), 시간절의 미래·전미래",
  jargon="mode sous-marin, les tuyaux, planque / planqué, voiture banalisée, se mettre à couvert, compte rendu, la Boîte; 마르세유 방언 dégun, fada",
  levelmix="B1 40% / B2 40% / C1 15% / 은어 5% 목표",
  next="제12화 « Jamais à Paris » : 파리 DGSE 감찰실. 르무안 감찰관의 격식 심문이 시작되고, 에티엔은 손에 쥔 USB의 진실과 마주한다.")

@@ -3,7 +3,7 @@
 E, T, S, LU, H = "Étienne", "Timour", "Sedov", "Lucas", "Hallier"
 VE, P, J = "Vernier", "Pastor", "Journaliste"
 D = [
-(None, "— Scène 1 : Cannes, Hôtel Riviera Palace, chambre 412. Lundi 17 mai 2027, 8 h 40 —", "— 장면 1: 칸, 리비에라 팰리스 호텔 412호. 2027년 5월 17일 월요일 오전 8시 40분 —"),
+(None, "— Scène 1 : Cannes, Hôtel Riviera Palace, chambre 412. Lundi 17 mai 2027, 8 h 40 —", "— 장면 1: 칸, 리비에라 팔라스 호텔 412호. 2027년 5월 17일 월요일 오전 8시 40분 —"),
 (None, "Étienne, rasé de près, noue une cravate sombre devant le miroir. Sur le bureau, à côté d'un carton marqué « Aubry & Fils — standard », Lucas branche un vieux téléphone fixe sur un boîtier hérissé de câbles. Le téléphone chiffré se met à vibrer.", "말끔히 면도한 에티엔이 거울 앞에서 짙은 색 넥타이를 맨다. 책상 위, « Aubry & Fils — 대표 전화 »라고 적힌 상자 옆에서 뤼카가 낡은 유선 전화기를 케이블이 잔뜩 꽂힌 단말기에 연결하고 있다. 암호화 전화기가 진동하기 시작한다."),
 (LU, "Tu remets une cravate, alors qu'Hélène t'a expliqué mercredi qu'à Cannes un producteur en cravate avant dix-neuf heures ressemble à un huissier venu saisir les meubles.", "넥타이를 또 매네. 수요일에 엘렌이 그랬잖아, 칸에서 저녁 일곱 시 전에 넥타이 맨 제작자는 가구 압류하러 온 집행관처럼 보인다고."),
 (E, "Justement, je vais voir ce matin des gens dont le métier consiste à saisir des meubles, et je préfère qu'ils me prennent pour un collègue plutôt que pour un client.", "바로 그거야. 오늘 아침에 만날 사람들이 가구 압류하는 게 직업이거든. 고객으로 보이느니 동료로 보이는 게 나아."),
@@ -29,7 +29,7 @@ D = [
 
 (None, "— Scène 2 : même chambre, 9 h 15 —", "— 장면 2: 같은 방, 오전 9시 15분 —"),
 (None, "Le vieux téléphone sonne. Lucas s'éclaircit la gorge et décroche d'une voix soudain très professionnelle.", "낡은 전화기가 울린다. 뤼카가 목을 가다듬고 갑자기 아주 사무적인 목소리로 수화기를 든다."),
-(LU, "Aubry et Fils Productions, bonjour ; je vous passe monsieur Aubry, qui sort justement d'une conférence avec nos partenaires suisses.", "오브리 앤 피스 프로덕션입니다, 안녕하세요. 오브리 대표님 바꿔 드리겠습니다. 마침 스위스 파트너들과의 회의를 막 마치셨거든요."),
+(LU, "Aubry et Fils Productions, bonjour ; je vous passe monsieur Aubry, qui sort justement d'une conférence avec nos partenaires suisses.", "오브리 에 피스 프로덕션입니다, 안녕하세요. 오브리 대표님 바꿔 드리겠습니다. 마침 스위스 파트너들과의 회의를 막 마치셨거든요."),
 (J, "Bonjour, monsieur Aubry, c'est Clémence Vautrin, de CinéVerso ; je vous avais dit que j'appellerais lundi, et je constate avec plaisir que votre société a désormais un standard.", "안녕하세요, 오브리 씨. 시네베르소의 클레망스 보트랭이에요. 월요일에 전화하겠다고 했었죠. 회사에 이제 대표 전화가 생겼다니 반갑네요."),
 (E, "Elle en a toujours eu un, madame, mais il est vrai qu'entre deux films il ne sonne pas beaucoup, ce qui donne parfois l'impression qu'il n'existe pas.", "늘 있었습니다. 다만 영화와 영화 사이에는 별로 울리지 않아서, 가끔은 없는 것처럼 보이기도 하죠."),
 (J, "J'ai consulté le registre du commerce : votre société a été immatriculée à Lyon en 2009, mise en sommeil pendant quatre ans, puis réveillée en janvier dernier, juste à temps pour le festival.", "상업 등기부를 찾아봤어요. 회사가 2009년에 리옹에서 등록됐다가 4년 동안 휴면 상태였고, 올해 1월에 다시 깨어났더군요. 영화제에 딱 맞춰서요."),
@@ -84,7 +84,7 @@ D = [
 (VE, "Vous connaissiez donc bien monsieur Strelnikov, ce qui m'intéresse, car son nom a été inscrit sur la liste européenne en février 2026, notamment pour avoir financé des campagnes de désinformation.", "그럼 스트렐니코프 씨를 잘 아셨군요. 흥미롭네요. 그 사람 이름은 2026년 2월에 유럽 제재 명단에 올랐거든요. 무엇보다 허위정보 캠페인에 돈을 댄 혐의로요."),
 (T, "À Varsk, tout le monde connaît Oleg, comme on connaît la météo ; il a fait fortune dans l'acier, puis dans les médias, et il a toujours préféré les gens qui obéissent à ceux qui pensent.", "바르스크에선 다들 올레크를 압니다. 날씨를 알듯이요. 철강으로 돈을 벌고 그다음엔 언론으로 벌었죠. 그리고 늘 생각하는 사람보다 복종하는 사람을 더 좋아했습니다."),
 (VE, "Je vous pose donc la question franchement, monsieur Belkassov : savez-vous que votre propre nom, ainsi que celui de Nexum, est examiné à Bruxelles en vue du prochain paquet de sanctions ?", "그럼 솔직하게 여쭙겠습니다, 벨카소프 씨. 당신 이름과 넥섬이 다음 제재 패키지에 들어갈지 브뤼셀에서 검토되고 있다는 걸 아십니까?"),
-(T, "Je le sais depuis mars, et c'est l'une des raisons pour lesquelles je suis assis ici plutôt qu'à Genève, car je préfère être saisi par la France que confisqué par Varsk.", "3월부터 알고 있었습니다. 제가 제네바가 아니라 여기 앉아 있는 이유 중 하나죠. 바르스크에 몰수당하느니 프랑스에 압류당하는 편이 낫거든요."),
+(T, "Je le sais depuis mars, et c'est l'une des raisons pour lesquelles je suis assis ici plutôt qu'à Genève, car je préfère être saisi par la France plutôt que confisqué par Varsk.", "3월부터 알고 있었습니다. 제가 제네바가 아니라 여기 앉아 있는 이유 중 하나죠. 바르스크에 몰수당하느니 프랑스에 압류당하는 편이 낫거든요."),
 (E, "Si je peux traduire en langage de producteur, monsieur Belkassov voudrait tourner son film avant que les banques ne lui ferment le robinet, et il sait que le compte à rebours a commencé.", "제작자 말로 옮겨 보자면, 벨카소프 씨는 은행들이 돈줄을 잠그기 전에 영화를 찍고 싶은 겁니다. 카운트다운이 시작됐다는 걸 알고 있고요."),
 (VE, "Alors soyons précis : tant que vous n'êtes pas inscrit sur la liste, vous êtes libre de déplacer votre argent, mais dès que vous le serez, tous vos avoirs dans l'Union seront gelés le jour même.", "그럼 정확하게 말씀드리죠. 명단에 오르지 않은 동안은 돈을 자유롭게 옮기실 수 있습니다. 하지만 오르는 순간, 유럽연합 안의 모든 자산이 그날로 동결됩니다."),
 (T, "Et si je suis inscrit après avoir rejoint la France et vous avoir donné ce que j'apporte, la France me gèlera-t-elle aussi, comme elle a gelé ce bateau ?", "그럼 제가 프랑스로 건너가서 가져온 걸 다 넘긴 뒤에 명단에 오른다면요? 프랑스는 이 배를 동결했듯이 저도 동결할 겁니까?"),
@@ -118,7 +118,7 @@ D = [
 (None, "Pastor, près de la porte, tousse discrètement.", "문 옆의 파스토르가 조심스럽게 헛기침을 한다."),
 (P, "Pardon de me mêler de ça, mais monsieur Strelnikov m'envoie chaque Noël une carte pour savoir si ses moteurs tournent, et je vous assure qu'il ne dort pas mieux.", "끼어들어 죄송합니다만, 스트렐니코프 씨는 크리스마스마다 엔진이 잘 돌아가는지 묻는 카드를 보내요. 장담하는데 그 사람도 잠을 더 잘 자진 못해요."),
 (T, "Je vous crois volontiers, monsieur, et c'est bien pour cela que je préfère des barreaux que j'aurai dorés moi-même à un bateau qu'on me gardera par charité.", "기꺼이 믿습니다. 바로 그래서 저는 남이 동정으로 지켜 주는 배보다 제가 직접 금칠한 창살이 낫습니다."),
-(P, "Je ne juge personne, mais vu du quai, c'est curieux : je garde le bateau d'un homme qui n'a trahi personne, et vous aidez un homme qui quitte son pays à garder son argent.", "저는 누구도 판단하지 않습니다만, 부두에서 보면 묘하다는 건 인정하시죠. 저는 아무도 배신하지 않은 사람의 배를 지키고 있고, 여러분은 자기 나라를 떠나는 사람이 돈을 지키게 도와주려는 거니까요."),
+(P, "Je ne juge personne, mais vu du quai, c'est curieux : je garde le bateau d'un homme qui n'a trahi personne, et vous aidez un homme qui quitte son pays à garder son argent.", "저는 누구도 판단하지 않습니다만, 부두에서 보면 묘하긴 합니다. 저는 아무도 배신하지 않은 사람의 배를 지키고 있고, 여러분은 자기 나라를 떠나는 사람이 돈을 지키게 도와주려는 거니까요."),
 (T, "Vu du quai, tout est curieux, monsieur Pastor ; mais vu de Varsk, Oleg n'a trahi personne pour la simple raison qu'il n'a jamais eu de conscience à trahir.", "부두에서 보면 모든 게 묘하지요, 파스토르 씨. 하지만 바르스크에서 보면 올레크가 아무도 배신하지 않은 건, 배신할 양심이 애초에 없었기 때문입니다."),
 (VE, "Revenons aux chiffres, si vous le permettez : en dehors de ces onze millions, Nexum Research détient environ quatre-vingt-cinq millions de trésorerie et quarante-deux brevets, dont certains intéresseront nos armées autant que mon ministère.", "괜찮으시다면 숫자로 돌아가죠. 그 1,100만 유로 말고, 넥섬 리서치는 현금성 자산 약 8,500만 유로와 특허 42건을 갖고 있어요. 그중 몇몇은 재무부만큼이나 우리 군도 관심을 가질 거고요."),
 (T, "Les brevets seront cédés à qui vous voudrez, mais je vous préviens que Nexum, la maison mère, sera nationalisée par Varsk dans les vingt-quatre heures qui suivront mon départ, et que mes parts n'y vaudront plus rien.", "특허는 원하시는 누구에게든 넘기겠습니다. 다만 미리 말씀드리면, 모회사 넥섬은 제가 떠나고 24시간 안에 바르스크에 국유화될 겁니다. 거기 있는 제 지분은 휴지 조각이 되겠죠."),
@@ -135,7 +135,7 @@ D = [
 (VE, "Je ne connais pas cette dame, mais si vous comptez lui faire parvenir de l'argent, sachez qu'aucun virement vers une banque de Varsk n'est autorisé depuis le paquet de l'automne 2025.", "그분은 모르지만, 혹시 돈을 보내실 생각이라면 알아 두세요. 2025년 가을 제재 패키지 이후로 바르스크 은행으로는 어떤 송금도 허용되지 않아요."),
 (T, "Je ne compte rien lui envoyer, madame, car on lui a pris son passeport, pas son compte en banque, et ce qu'elle a perdu ne se rembourse pas par virement.", "아무것도 보낼 생각 없습니다, 부인. 그분이 빼앗긴 건 은행 계좌가 아니라 여권이니까요. 그분이 잃은 건 송금으로 갚을 수 있는 게 아닙니다."),
 (E, "Madame Vernier, vous gardez dans ce port le bateau d'un ami du régime, et je me demande si l'Aurora ne vaudrait pas davantage, aux yeux de Varsk, que le passeport d'une couturière de soixante et onze ans.", "베르니에 부인, 이 항구에 정권 측근의 배를 붙잡아 두고 계시잖습니까. 바르스크 입장에서는 오로라호가 일흔한 살 재봉사의 여권보다 더 값지지 않을까 하는 생각이 드는군요."),
-(VE, "Je vous arrête tout de suite : un bien gelé n'est pas une monnaie d'échange, c'est l'application du droit, et si nous commencions à troquer des yachts contre des otages, nous ne vaudrions pas mieux que ceux que nous sanctionnons.", "당장 멈추세요. 동결 자산은 협상 카드가 아니라 법의 집행이에요. 요트를 인질과 맞바꾸기 시작하면, 우리도 우리가 제재하는 자들보다 나을 게 없어요."),
+(VE, "Je vous arrête tout de suite : un bien gelé n'est pas une monnaie d'échange, c'est l'application du droit, et si nous commencions à troquer des yachts contre des otages, nous ne vaudrions pas mieux que ceux que nous sanctionnons.", "거기서 말씀을 끊어야겠네요. 동결 자산은 협상 카드가 아니라 법의 집행이에요. 요트를 인질과 맞바꾸기 시작하면, 우리도 우리가 제재하는 자들보다 나을 게 없어요."),
 (E, "Je ne parlais pas de troc, mais de levier, et je sais très bien que la frontière entre les deux est aussi mince que celle qui sépare les sanctions de la défection.", "맞교환이 아니라 지렛대 얘기를 한 겁니다. 그 둘 사이의 경계가 제재와 망명을 가르는 경계만큼 얇다는 건 저도 잘 압니다."),
 (VE, "Elle est mince, mais elle existe, et mon travail consiste justement à la tracer à l'encre plutôt qu'au crayon ; je vous laisse le crayon, monsieur Aubry, puisque c'est votre métier et non le mien.", "얇지만 분명히 있어요. 그리고 제 일은 바로 그 선을 연필이 아니라 잉크로 긋는 거예요. 연필은 당신께 맡기죠, 오브리 씨. 그건 당신 일이지 제 일이 아니니까요."),
 (T, "Vous êtes très éloquents tous les deux, mais pendant que vous discutez de frontières, ma belle-mère attend un médecin qui ne vient plus ; moi, je n'ai pas de principes, seulement une famille.", "두 분 다 말씀을 참 잘하시는군요. 하지만 두 분이 경계를 논하는 동안 제 장모는 더는 오지 않는 의사를 기다리고 있습니다. 저한테는 원칙 같은 건 없습니다. 가족이 있을 뿐이죠."),
@@ -202,16 +202,16 @@ VOCAB = [
 ("C1","un abandon volontaire / irrévocable","자발적 포기 / 철회할 수 없는","« un abandon volontaire, à condition qu'il soit irrévocable » révoquer = 철회하다. placer sous séquestre = 공탁하다, 제3자 보관에 맡기다"),
 ("JARGON","Bercy / le Trésor","재무부(의 환유) / 재무총국","« à Bercy on renifle chaque billet » 파리 12구 베르시에 경제재무부 청사가 있어 부처 전체를 Bercy라 부른다. la direction générale du Trésor가 제재 업무를 맡는다"),
 ("JARGON","Tracfin","트라크팽(프랑스 금융정보분석원)","« validé par Tracfin » 재무부 산하의 자금세탁·테러자금 감시 기관. 은행의 의심 거래 신고를 받는다"),
-("JARGON","sous scellés / franchir les scellés","봉인된 / 봉인선을 넘다","« un navire sous scellés », « seules les personnes convoquées peuvent franchir les scellés » 수사·세관이 붙인 공식 봉인. 무단 훼손은 범죄"),
+("JARGON","sous scellés / franchir les scellés","봉인된 / 봉인선을 넘다","« un navire sous scellés », « seules les personnes convoquées… peuvent franchir les scellés » 수사·세관이 붙인 공식 봉인. 무단 훼손은 범죄"),
 ]
 
 GRAM = [
 ("B2","수동태(être + 과거분사)의 시제와 일치",
- "« l'Aurora n'a pas été saisi, il a été gelé »(복합과거), « tous vos avoirs seront gelés le jour même »(단순미래), « son nom a été inscrit sur la liste »(복합과거), « le bateau sera vendu aux enchères »(미래). 시제는 être가 맡고, 과거분사는 주어와 성·수 일치한다(avoirs → gelés, la piscine → « a été vidée »). 배 이름은 보통 남성 취급하므로 l'Aurora → saisi, gelé."),
+ "« l'Aurora n'a pas été saisi, il a été gelé »(복합과거), « tous vos avoirs dans l'Union seront gelés le jour même »(단순미래), « son nom a été inscrit sur la liste »(복합과거), « le bateau sera vendu aux enchères »(미래). 시제는 être가 맡고, 과거분사는 주어와 성·수 일치한다(avoirs → gelés, la piscine → « a été vidée »). 배 이름은 보통 남성 취급하므로 l'Aurora → saisi, gelé."),
 ("B2","동작주: par와 de",
- "행위자는 보통 par로 나타낸다: « validé par Tracfin », « sera vendu aux enchères par l'Agrasc », « être saisi par la France que confisqué par Varsk ». 감정·상태·지속을 나타내는 동사는 de를 쓰기도 한다: 지문의 « Les canapés sont recouverts de housses blanches »(상태), être aimé de tous(감정). 행위자가 뻔하거나 감추고 싶으면 아예 생략한다: « l'équipage a été renvoyé »(누가 내보냈는지 말하지 않음)."),
+ "행위자는 보통 par로 나타낸다: « validé par Tracfin », « sera vendu aux enchères par l'Agrasc », « être saisi par la France plutôt que confisqué par Varsk ». 감정·상태·지속을 나타내는 동사는 de를 쓰기도 한다: 지문의 « Les canapés sont recouverts de housses blanches »(상태), être aimé de tous(감정). 행위자가 뻔하거나 감추고 싶으면 아예 생략한다: « quant à l'équipage, il a été renvoyé »(누가 내보냈는지 말하지 않음)."),
 ("B2","대명동사 수동(se + 동사): 일반적 규칙과 성질",
- "« une radiation se demande, s'instruit et se justifie », « ce qu'elle a perdu ne se rembourse pas par virement ». 사물 주어 + 대명동사는 '~되는 법이다, ~될 수 있다'는 일반적·습관적 수동을 나타낸다. 행위자는 쓰지 않는다. « la question se réglera d'elle-même »(저절로 해결될 것)도 같은 원리."),
+ "« une radiation se demande, s'instruit et se justifie », « ce qu'elle a perdu ne se rembourse pas par virement ». 사물 주어 + 대명동사는 '~되는 법이다, ~될 수 있다'는 일반적·습관적 수동을 나타낸다. 행위자는 쓰지 않는다. « la question des sanctions contre Nexum se réglera d'elle-même »(저절로 해결될 것)도 같은 원리."),
 ("B2","수동 대신 on: 구어와 일반론",
  "« on ne confisque pas l'argent d'un homme sur sa simple demande », « on lui a pris son passeport ». 프랑스어는 영어보다 수동태를 덜 쓰고, 행위자가 불특정할 때 on + 능동을 선호한다. 특히 간접목적어(lui)가 있는 문장은 수동태로 바꿀 수 없으므로(×elle a été prise son passeport) on 구문이나 « se voir + 부정법 »을 쓴다: « le propriétaire s'est vu interdire de toucher à son argent »(주인은 자기 돈에 손대는 것을 금지당했다). 이때 vu는 일치하지 않는다."),
 ("C1","sous réserve que / à condition que + 접속법, sous réserve de + 명사",
@@ -219,7 +219,7 @@ GRAM = [
 ("C1","절대 분사 구문: une fois + 과거분사",
  "« une fois retranchés ces onze millions »(그 1,100만 유로를 떼어 낸 뒤에). 과거분사가 앞으로 나오고 그 의미상 주어(ces onze millions)가 뒤따르며, 분사는 그 명사와 일치한다. 행정·법률 문체에서 시간·조건을 간결하게 표현한다. « réalisé avant toute inscription », « validé par Tracfin »처럼 명사 뒤 분사로 수동 의미를 압축하기도 한다."),
 ("C1","il est exclu que + 접속법 / avant que (ne) + 접속법",
- "« une note qui commencera par « il est exclu que » »: il est exclu que, il est hors de question que 뒤에는 접속법. « avant que votre nom ne soit inscrit », « avant que les banques ne lui ferment le robinet »: avant que 뒤에도 접속법이며, 격식체에서는 의미 없는 ne(ne explétif)를 붙인다. 부정의 뜻이 아니다."),
+ "베르니에가 말한 보고서 첫머리 « il est exclu que »: il est exclu que, il est hors de question que 뒤에는 접속법. « avant que votre nom ne soit inscrit », « avant que les banques ne lui ferment le robinet »: avant que 뒤에도 접속법이며, 격식체에서는 의미 없는 ne(ne explétif)를 붙인다. 부정의 뜻이 아니다."),
 ]
 
 CULTURE = [
@@ -229,8 +229,8 @@ CULTURE = [
  "« Bercy »는 파리 12구 센강변에 있는 경제재무부 청사가 있는 동네 이름으로, 부처 전체를 가리키는 환유다(외무부는 « le Quai d'Orsay », 내무부는 « la place Beauvau »). 재무부 산하 트라크팽(Tracfin)은 은행·공증인·카지노 등이 신고한 의심 거래를 분석하는 금융정보기관이다. 프랑스 세관(Douane)은 재무부 소속이지만 무장한 감시대(brigades de surveillance)와 해안경비 선박을 갖춘 '제복 입은 행정기관'으로, 제재 위반(관세법 459조)도 단속한다. 공무원 엘리트 양성소였던 국립행정학교(ENA, 2022년 INSP로 개편)는 지금도 '고위 관료'의 대명사로 쓰인다."),
 ]
 
-META = dict(part=3, ep=31, part_label="제3부 칸의 계단 · Les Marches de Cannes", title_fr="Jour 6 : Saisie", title_ko="6일째: 압류",
- place="칸 리비에라 팰리스 호텔 412호 → 구항 막스 로뵈프 부두, 동결 요트 « 오로라 »호 살롱 · 2027년 5월 17일(월) 08:40~12:40",
+META = dict(part=3, ep=31, part_label="제3부 칸의 계단 · Les Marches de Cannes", title_fr="Jour 6 : Saisie", title_ko="여섯째 날: 압류",
+ place="칸 리비에라 팔라스 호텔 412호 → 구항 막스 로뵈프 부두, 동결 요트 « 오로라 »호 살롱 · 2027년 5월 17일(월) 08:40~12:40",
  chars="Étienne Lacroix (에티엔, 47세, DGSE 공작관, 위장명 마르크 오브리) · Timour Belkassov (티무르, 39세, « Nexum » 창업자) · Mathilde Vernier (마틸드 베르니에, 50대, 재무부 재무총국 부국장) · Jean-Marc Pastor (장마르크 파스토르, 50대, 칸 세관 감시대 수석 조사관, 니스 출신) · Arkadi Sedov (세도프, 50세, 경호실장·제9국 감시자) · Lucas Ferrier (뤼카, 기술 요원, '제작 보조'로 위장) · Bertrand Hallier (알리에, 정보총국 부국장, 전화) · Clémence Vautrin (클레망스 보트랭, 시네베르소 기자, 전화)",
  situation="알리에는 에티엔이 보고서에 적은 알리나의 어머니 류드밀라 자루비나의 이름을 외무부에 넘겼지만 '방법이 없다'는 답만 받았다. 재무부가 보낸 베르니에와 세관원 파스토르는 제재로 동결된 올레크 스트렐니코프의 요트 오로라호에서 티무르를 맞는다. 세도프는 부두에 묶이고, 살롱에서는 제재와 망명의 논리 충돌, 넥섬 리서치의 1,100만 유로(바르스크 국가 자금, ÉCHO의 '번역 엔진' 대금), 자발적 포기와 신탁 방안이 오간다. 헤어질 때 세도프는 '우리는 배 대신 어머니들을 붙잡아 둔다'고 말한다",
  focus="수동태와 법률·경제 어휘: être + 과거분사의 시제·일치, par/de 동작주, 대명동사 수동, on과 se voir + 부정법, sous réserve que / à condition que + 접속법, 절대 분사 구문(une fois retranchés…), il est exclu que / avant que (ne) + 접속법",
