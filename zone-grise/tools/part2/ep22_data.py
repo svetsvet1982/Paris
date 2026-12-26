@@ -166,7 +166,7 @@ VOCAB = [
 ("B1","faire court","짧게 말하다, 요점만 말하다","« fais court, parce que ce téléphone a l'autonomie d'un vieux grille-pain » court는 부사처럼 쓰여 형태가 변하지 않는다"),
 ("B1","passer inaperçu","눈에 띄지 않다","« si tu veux qu'on passe inaperçus » 주어에 성·수 일치(inaperçus, inaperçue)"),
 ("B1","faire les cent pas","(초조하게) 왔다 갔다 하다","« Inès fait les cent pas entre la table et la fenêtre » 기다림·불안의 전형적 표현"),
-("B2","clocher","이상하다, 어딘가 안 맞다","« ils ne verront jamais ce qui cloche » 구어. Il y a quelque chose qui cloche = 뭔가 이상하다"),
+("B2","clocher","이상하다, 어딘가 안 맞다","« ne verront jamais ce qui cloche » 구어. Il y a quelque chose qui cloche = 뭔가 이상하다"),
 ("B2","faire l'avocat du diable","일부러 반대 입장에서 따지다","« Tu fais l'avocat du diable, très bien » 원래 가톨릭 시성 절차에서 반론을 맡던 역할"),
 ("B2","sortir qqch de son chapeau","(마술처럼) 불쑥 꺼내다","« l'association que Krylenko a sortie de son chapeau » 과거분사 sortie는 앞의 목적어 l'association에 일치"),
 ("B2","un démenti","공식 부인, 반박","« un démenti ne court jamais aussi vite qu'une rumeur » 동사 démentir = 부인하다"),

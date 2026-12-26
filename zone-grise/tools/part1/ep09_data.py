@@ -303,7 +303,7 @@ VOCAB = [
 ("B1","valoir le déplacement","일부러 갈 만한 가치가 있다","« quelque chose qui vaut le déplacement » 관광 안내서에서도 자주 쓰는 표현."),
 ("B1","s'y connaître en qqch","~을 잘 알다, ~에 밝다","« Je m'y connais plutôt bien en sociétés écrans. » 부정형 « je n'y connais rien »(전혀 모른다)도 자주 쓴다."),
 ("B2","se mettre qqn à dos","~을 적으로 돌리다","« sans te mettre ta hiérarchie à dos » (윗선과 척지지 않고)"),
-("B2","de vive voix","직접 말로, 육성으로","글이 아닌 말로. « Est-ce que tu lui as déjà parlé de vive voix ? »"),
+("B2","de vive voix","직접 말로, 육성으로","글이 아닌 말로. « Est-ce que tu lui as déjà parlé de vive voix »"),
 ("C1","pas un mot de travers","말 한마디 어긋남 없이","de travers = 비뚤게, 잘못. « pas un mot de travers, un ton calme, des phrases de notaire »"),
 ("C1","l'accent pointu","(남부 사람이 말하는) 파리·북부 억양","남프랑스에서 북쪽 사람의 '날카로운' 억양을 놀리듯 부르는 말. « cet accent pointu, comme on dit chez nous »"),
 ("B1","du jour au lendemain","하루아침에, 갑자기","« Mistral Jobs a disparu du jour au lendemain. »"),
@@ -331,7 +331,7 @@ GRAM = [
 ("B2","comme si + 반과거",
  "'마치 ~인 것처럼'. comme si 뒤에는 조건법이 아니라 반과거(또는 대과거)를 쓴다. « comme s'il la connaissait personnellement »"),
 ("C1","비교 구문의 허사 ne (ne explétif)",
- "« Quelqu'un les lit visiblement plus vite que je ne les écris. » 우등·열등 비교의 que절에 들어가는 ne는 부정의 뜻이 없다. 격식체·문어체에서 쓰며 구어에선 생략하기도 한다."),
+ "« quelqu'un, à Paris, les lit visiblement plus vite que je ne les écris » 우등·열등 비교의 que절에 들어가는 ne는 부정의 뜻이 없다. 격식체·문어체에서 쓰며 구어에선 생략하기도 한다."),
 ("B2","강조 구문 c'est ... qui / ce qui ..., c'est ...",
  "« C'est lui qui m'a demandé de tout supprimer. » / « C'est justement ça qui m'a surpris. » / « c'est moi que tu appelles » 강조할 요소를 c'est와 qui(주어)·que(목적어) 사이에 둔다. 주어 강조 시 동사는 강조된 요소에 일치한다(c'est moi qui choisis)."),
 ]

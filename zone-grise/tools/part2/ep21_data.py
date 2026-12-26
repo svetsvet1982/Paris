@@ -170,7 +170,7 @@ D = [
 ]
 
 VOCAB = [
-("JARGON","une traboule / trabouler","트라불(건물과 안뜰을 관통하는 리옹의 통로) / 트라불로 지나가다","« Elle traverse quatre immeubles et deux cours avant de déboucher rue du Bœuf. » 라틴어 trans-ambulare(가로질러 걷다)에서 왔다는 설이 유력. trabouler는 리옹 사람들만 쓰는 동사"),
+("JARGON","une traboule / trabouler","트라불(건물과 안뜰을 관통하는 리옹의 통로) / 트라불로 지나가다","« Elle traverse quatre immeubles et deux cours avant de déboucher rue du Bœuf » 라틴어 trans-ambulare(가로질러 걷다)에서 왔다는 설이 유력. trabouler는 리옹 사람들만 쓰는 동사"),
 ("JARGON","semer qqn","(미행자를) 따돌리다","« Maintenant qu'on a semé ton bonnet noir… » 원래 '씨를 뿌리다'. semer une filature = 미행을 떼어 내다"),
 ("JARGON","une voiture banalisée","(경찰·정보기관의) 위장 차량, 무표지 차량","« est descendu d'une voiture banalisée » banaliser = 평범하게 만들다"),
 ("JARGON","une cage de Faraday","패러데이 상자(전파 차단 장치)","« Un paquet de chips en guise de cage de Faraday » 휴대폰 신호를 막는 금속 차폐물"),

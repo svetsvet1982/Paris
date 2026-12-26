@@ -352,7 +352,7 @@ GRAM = [
 ("B1","제한의 ne … que 와 soit … soit",
  "« je ne le dirai qu'une fois » (딱 한 번만), « On n'a qu'un seul Paul Ferrand en stock », « tu ne parles que si c'est vraiment important ». ne … que는 부정이 아니라 '~만'이다. « soit c'est une sainte, soit c'est un piège »는 '~이거나 아니면 ~이다'의 양자택일."),
 ("B2","중성 대명사 le·en과 강조 구문",
- "« ne me le dis pas, même si c'est vrai » (le = 앞 문장 내용 전체: que je ne te déteste pas) « Parlons-en » (en = de 2006) « ce que tu en ferais » (en = de ce que tu sais). 또 « Ta tête, je la connais déjà », « Ce que j'ai à te dire, je ne le dirai qu'une fois »처럼 목적어를 앞으로 빼고 대명사로 다시 받는 전위(dislocation)는 구어의 핵심 강조법이다."),
+ "« ne me le dis pas, même si c'est vrai » (le = 앞 문장 내용 전체: que je ne te déteste pas) « parlons-en » (en = de 2006) « ce que tu en ferais » (en = de ce que tu sais). 또 « Ta tête, je la connais déjà », « Ce que j'ai à te dire, je ne le dirai qu'une fois »처럼 목적어를 앞으로 빼고 대명사로 다시 받는 전위(dislocation)는 구어의 핵심 강조법이다."),
 ]
 
 CULTURE = [

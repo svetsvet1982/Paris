@@ -218,4 +218,4 @@ META = dict(part=1, ep=10, part_label="제1부 마지막 접선 · Le Dernier Re
  focus="날짜·기간 계산 표현(remonter de, tomber à, d'avance), 조건법 과거(추측·후회), 간접화법, ne…ni…ni, 대명동사 수동, 감정 고백과 부녀 통화의 구어",
  jargon="la cible(감시 대상), en mode sous-marin(비공식 잠수 활동), micro ouvert / oreillette, une passoire(새는 조직), [MESSAGE CHIFFRÉ]",
  levelmix="B1 40% / B2 40% / C1 15% / 은어 5% 목표",
- next="제11화 « La liste » : 화요일 밤 그랑포르 컨테이너 터미널. 명단 인수 현장에 바르스크 경호원들이 나타나고, 베라는 USB를 건네며 속삭인다. « 명단의 마지막 이름은… 네 쪽 사람이야. »")
+ next="제11화 « La liste » : 화요일 밤 그랑포르 컨테이너 터미널. 명단 인수 현장에 바르스크 경호원들이 나타나고, 베라는 USB를 건네며 속삭인다. « 명단의 마지막 이름은… 너희 쪽 사람이야. »")
