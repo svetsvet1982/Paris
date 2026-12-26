@@ -2,7 +2,7 @@
 # (speaker, french, korean); speaker None => stage direction (not a turn)
 E, V, LU, P = "Étienne", "Véra", "Lucas", "Patron"
 D = [
-(None, "— Scène 1 : Vallon des Auffes, dans la camionnette de Lucas, mercredi 21 octobre, 20 h 05 —", "— 1장: 발롱 데 조프, 뤼카의 승합차 안, 10월 21일 수요일 오후 8시 5분 —"),
+(None, "— Scène 1 : Vallon des Auffes, dans la camionnette de Lucas, mercredi 21 octobre, 20 h 05 —", "— 장면 1: 발롱 데 조프, 뤼카의 승합차 안, 10월 21일 수요일 오후 8시 5분 —"),
 (None, "La camionnette est garée au-dessus du petit port de pêcheurs. Lucas, casque sur les oreilles, règle un récepteur posé sur ses genoux. Étienne ajuste le col de sa veste.", "승합차는 작은 어항 위쪽에 세워져 있다. 뤼카는 헤드폰을 쓴 채 무릎 위에 올린 수신기를 조정한다. 에티엔은 재킷 깃을 매만진다."),
 (LU, "Chef, approche un peu, il faut que je vérifie le micro du bouton avant que tu partes, sinon on va encore enregistrer le bruit des mouettes comme samedi.", "팀장님, 좀 가까이 와 봐. 가기 전에 단추 마이크 확인해야 돼. 안 그러면 토요일처럼 또 갈매기 소리만 녹음한다고."),
 (E, "Arrête de m'appeler chef, Lucas, on dirait que tu parles à un cuisinier, et ce soir le seul cuisinier qui compte, c'est celui de Chez Titin.", "팀장님이라고 좀 부르지 마, 뤼카. 'chef'라고 하니까 꼭 요리사한테 말하는 것 같잖아. 그리고 오늘 밤 중요한 요리사는 셰 티탱의 요리사 한 명뿐이야."),
@@ -20,7 +20,7 @@ D = [
 (E, "Bah, elle a toujours eu le sens du rythme. Allez, je descends à pied par la corniche, ça me laissera le temps de ne pas fumer.", "뭐, 그 사람은 원래 리듬 감각이 있었어. 자, 해안도로로 걸어 내려갈게. 담배 안 피울 시간은 충분하겠지."),
 (None, "Étienne referme la portière. La nuit est tombée sur les îles du Frioul et le vent retombe sur les petites maisons de pêcheurs du vallon.", "에티엔이 차 문을 닫는다. 프리울 섬 위로 밤이 내려앉았고, 계곡의 작은 어부 집들 위로 바람이 잦아든다."),
 
-(None, "— Scène 2 : Chez Titin, anse de Malmousque, 20 h 30 —", "— 2장: 셰 티탱, 말무스크 만, 오후 8시 30분 —"),
+(None, "— Scène 2 : Chez Titin, anse de Malmousque, 20 h 30 —", "— 장면 2: 셰 티탱, 말무스크 만, 오후 8시 30분 —"),
 (None, "Une salle basse aux murs blancs, des filets accrochés au plafond, six tables seulement. Par la fenêtre, on devine les rochers et la mer, déjà noire. Le patron, la soixantaine, essuie des verres.", "흰 벽의 천장 낮은 홀, 천장에 매달린 그물, 테이블은 겨우 여섯 개. 창밖으로 바위와 이미 검게 물든 바다가 어렴풋이 보인다. 예순 살쯤 된 주인이 잔을 닦고 있다."),
 (P, "Bonsoir, monsieur, vous avez réservé ? Attendez... je connais cette tête, moi, vous veniez ici avec une jeune femme brune, il y a bien longtemps.", "안녕하세요, 손님, 예약하셨어요? 잠깐만요... 이 얼굴 아는데. 아주 오래전에 갈색 머리 젊은 아가씨랑 여기 오시던 분이잖아요."),
 (E, "Il y a vingt ans, oui, et c'était encore votre père qui était derrière les fourneaux. Vous avez une sacrée mémoire, Jeannot.", "네, 20년 전이요. 그땐 아직 아버님이 주방에 계셨죠. 기억력 대단하시네요, 자노."),
@@ -136,7 +136,7 @@ D = [
 (E, "Jamais à Paris, Véra. Enfin, c'est ce que je disais à l'époque, et j'avais déjà tort.", "파리엔 절대 안 와, 베라. 뭐, 그때 내가 그렇게 말했었지. 그때도 이미 틀린 말이었지만."),
 (None, "Elle salue le patron d'un signe de la main et sort dans la nuit. Étienne reste seul devant le plat de poissons à moitié vide et l'oreillette posée près de son verre.", "그녀는 주인에게 손짓으로 인사하고 밤 속으로 나간다. 에티엔은 반쯤 빈 생선 접시와 잔 옆에 놓인 이어피스 앞에 혼자 남는다."),
 
-(None, "— Scène 3 : Chez Titin, puis la corniche, 22 h 15 —", "— 3장: 셰 티탱, 이어서 해안도로, 오후 10시 15분 —"),
+(None, "— Scène 3 : Chez Titin, puis la corniche, 22 h 15 —", "— 장면 3: 셰 티탱, 이어서 해안도로, 오후 10시 15분 —"),
 (P, "La dame a déjà réglé l'addition, monsieur Ferrand, pour vous deux et en liquide, comme la dernière fois.", "그 부인이 이미 계산하셨어요, 페랑 씨. 두 분 몫을 현금으로요. 지난번처럼요."),
 (E, "Comme la dernière fois ? Qu'est-ce que vous voulez dire, Jeannot, vous parlez de 2006 ?", "지난번처럼이라니요? 무슨 말씀이세요, 자노? 2006년 얘기예요?"),
 (P, "Mais non, je parle de lundi midi ! Elle est venue déjeuner seule, elle a choisi votre table et elle m'a demandé s'il y avait toujours une sortie par la cuisine.", "아니요, 월요일 점심 얘기예요! 혼자 점심 드시러 와서 이 테이블을 미리 골라 두고, 주방 쪽 출구가 아직도 있냐고 물어보셨어요."),

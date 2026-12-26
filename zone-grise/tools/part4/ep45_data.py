@@ -2,7 +2,7 @@
 # (speaker, french, korean); speaker None => stage direction (not a turn)
 E, LU, LE, A, V, JM, HN, P, R = "Étienne", "Lucas", "Léonie", "Anne", "Véra", "Jean-Marie", "Hnawia", "Pilote", "Rose"
 D = [
-(None, "— Scène 1 : Station d'atterrissement du câble Kanéka, côte ouest de Nouméa, jeudi 7 octobre 2027, 22 h 48 —", "— 1장: 누메아 서쪽 해안, 카네카 케이블 육양국, 2027년 10월 7일(목), 22시 48분 —"),
+(None, "— Scène 1 : Station d'atterrissement du câble Kanéka, côte ouest de Nouméa, jeudi 7 octobre 2027, 22 h 48 —", "— 장면 1: 누메아 서쪽 해안, 카네카 케이블 육양국, 2027년 10월 7일(목), 22시 48분 —"),
 (None, "Un bâtiment bas en béton, entouré d'un grillage, au bout d'une presqu'île. Dehors, l'alizé couche les herbes sèches et la Croix du Sud brille au-dessus du lagon. Dedans, les baies de serveurs ronronnent sous une climatisation glaciale. Sur un grand écran, la visioconférence avec Brest s'ouvre enfin.", "곶 끝, 철망에 둘러싸인 나지막한 콘크리트 건물. 밖에서는 무역풍이 마른 풀을 눕히고, 석호 위로 남십자성이 빛난다. 안에서는 얼음장 같은 냉방 속에 서버 랙들이 웅웅거린다. 큰 화면에 브레스트와의 화상회의 창이 마침내 열린다."),
 (LU, "Je te préviens que si cette clim continue à souffler comme ça, je vais finir en glaçon avant que les Varskiens aient touché à quoi que ce soit, et c'est toi qui expliqueras ça à ma mère.", "미리 말해 두는데, 에어컨이 계속 이렇게 불어 대면 바르스크 놈들이 뭘 건드리기도 전에 내가 얼음덩어리가 될 거야. 그럼 우리 엄마한테 설명하는 건 네 몫이다."),
 (E, "Tu te plaindras à Toulouse quand on aura fini ; pour l'instant, dis-moi plutôt si Brest est en ligne, parce que je n'ai pas fait vingt-deux heures d'avion pour regarder un écran noir.", "투덜대는 건 다 끝나고 툴루즈 가서 해. 지금은 브레스트가 연결됐는지나 말해 줘. 까만 화면 보려고 비행기를 스물두 시간이나 탄 건 아니니까."),
@@ -28,7 +28,7 @@ D = [
 (LU, "Bon, je crois que le vrai spectacle vient de commencer.", "좋아, 진짜 쇼는 이제 막 시작된 것 같네."),
 (E, "Alors il nous reste au moins une chose qui ne dépend d'aucun satellite : la vieille montre de mon père, que j'ai laissée à l'heure de Paris et qui retarde de quatre minutes depuis bien avant qu'on invente tout ça.", "그럼 적어도 위성에 기대지 않는 게 하나는 남았네요. 우리 아버지의 낡은 손목시계요. 파리 시각에 맞춰 둔 채로, 이런 것들이 발명되기 훨씬 전부터 4분 늦게 가는 시계죠."),
 
-(None, "— Scène 2 : Station, salle technique, 23 h 14 (heure vraie) —", "— 2장: 육양국 기술실, 23시 14분(실제 시각) —"),
+(None, "— Scène 2 : Station, salle technique, 23 h 14 (heure vraie) —", "— 장면 2: 육양국 기술실, 23시 14분(실제 시각) —"),
 (A, "Je vais vous donner un top sur l'heure universelle que nous recevons ici, à Brest, par une liaison qui ne passe pas par vos satellites. Préparez votre montre, et dites-moi exactement ce qu'elle indique au moment où je parlerai.", "여기 브레스트에서 당신들 위성을 거치지 않는 회선으로 받는 세계시로 시보를 드릴게요. 시계 준비하시고, 제가 말하는 순간 시계가 정확히 몇 시를 가리키는지 알려 주세요."),
 (E, "Je suis prêt, commandant, et je vous avoue que je n'ai jamais regardé cette trotteuse avec autant d'attention, même le jour de l'enterrement de mon père.", "준비됐습니다, 중령님. 솔직히 이 초침을 이렇게 뚫어지게 본 건 처음입니다. 아버지 장례식 날에도 이러진 않았어요."),
 (A, "Dans cinq secondes, il sera douze heures quinze UTC, c'est-à-dire quatorze heures quinze à Brest et vingt-trois heures quinze chez vous. Top, maintenant.", "5초 뒤면 UTC 12시 15분, 브레스트 14시 15분, 그쪽 시각으로 23시 15분입니다. 시보, 지금."),
@@ -48,7 +48,7 @@ D = [
 (R, "Si ça peut vous aider, il y a une vieille horloge à quartz dans l'armoire électrique, qui ne se synchronise sur rien, mais je crois que personne ne l'a remise à l'heure depuis des années.", "도움이 될지 모르겠지만, 배전반 안에 아무것과도 동기화되지 않는 낡은 쿼츠 시계가 하나 있어요. 근데 몇 년째 아무도 시간을 안 맞춘 것 같아요."),
 (E, "Merci, Rose, mais une horloge dont personne ne connaît le défaut ne vaut rien ce soir ; la mienne, au moins, je sais exactement de combien elle ment.", "고마워요, 로즈. 하지만 아무도 결점을 모르는 시계는 오늘 밤 쓸모가 없어요. 적어도 내 시계는 얼마나 거짓말하는지 정확히 알거든요."),
 (E, "Lucas, je pars avec la gendarmerie maritime sur le semi-rigide : je serai plus près du « Marlin Bay » que le patrouilleur, et je pourrai lui donner l'heure à voix haute, puisque c'est la seule qui soit juste.", "뤼카, 난 해양헌병대 고무보트 타고 나갈게. 초계함보다 말린 베이에 더 가까이 있을 수 있고, 맞는 시각은 이것뿐이니까 내가 소리 내서 불러 줄 수 있어."),
-(LU, "Chef, tu vas te mettre en plein milieu d'un lagon, la nuit, sans arme et sans GPS, avec pour tout équipement une radio et la montre de ton père ; je trouve le plan un peu léger.", "셰프, 밤에 석호 한복판에 총도 GPS도 없이, 장비라곤 무전기랑 아버지 시계뿐인 채로 들어가겠다는 거잖아. 계획이 좀 허술한 것 같은데."),
+(LU, "Chef, tu vas te mettre en plein milieu d'un lagon, la nuit, sans arme et sans GPS, avec pour tout équipement une radio et la montre de ton père ; je trouve le plan un peu léger.", "팀장님, 밤에 석호 한복판에 총도 GPS도 없이, 장비라곤 무전기랑 아버지 시계뿐인 채로 들어가겠다는 거잖아. 계획이 좀 허술한 것 같은데."),
 (E, "Il est léger, mais il est clair. Toi, tu restes ici avec Rose et madame Wakaïe, tu gardes la ligne avec Brest et tu me préviens dès que la courbe d'ÉCHO fait quelque chose d'inattendu.", "허술하지만 명확하잖아. 넌 여기 로즈랑 와카이에 씨랑 남아서 브레스트 회선을 지키고, ÉCHO 곡선이 예상 밖의 움직임을 보이면 바로 알려 줘."),
 (LE, "Je ne suis pas venue pour être gardée, monsieur Lacroix ; je suis venue pour que mon oncle puisse parler à minuit, et si vous ratez votre bateau, je veux être la première à le savoir.", "저는 보호받으려고 온 게 아니에요, 라크루아 씨. 자정에 큰아버지가 말씀하실 수 있게 하려고 온 거죠. 당신이 그 배를 놓치면 제가 제일 먼저 알고 싶어요."),
 (E, "Vous le saurez avant Paris, je vous le promets, et ce n'est pas une promesse que je fais à beaucoup de monde.", "파리보다 먼저 알게 되실 겁니다. 약속하죠. 제가 아무한테나 하는 약속은 아닙니다."),
@@ -56,7 +56,7 @@ D = [
 (E, "Je n'ai pas l'intention de vous appeler toutes les trente secondes, commandant ; j'ai cru comprendre qu'à Brest, on n'aimait pas beaucoup les gens qui parlent pour ne rien dire.", "30초마다 전화할 생각은 없습니다, 중령님. 브레스트에선 쓸데없이 말 많은 사람을 별로 안 좋아한다고 알아들었거든요."),
 (A, "À Brest, on aime encore moins ceux qui parlent de la mer sans l'avoir jamais prise en pleine figure. Mettez un gilet, et ne tombez pas à l'eau avec la montre.", "브레스트에선 바다를 정면으로 한 번도 맞아 보지 않고 바다 얘기를 하는 사람을 더 싫어하죠. 구명조끼 입으시고, 시계 찬 채로 물에 빠지지 마세요."),
 
-(None, "— Scène 3 : Lagon sud, à bord d'un semi-rigide de la gendarmerie maritime, 23 h 31 (heure vraie) —", "— 3장: 남쪽 석호, 해양헌병대 고속 고무보트 위, 23시 31분(실제 시각) —"),
+(None, "— Scène 3 : Lagon sud, à bord d'un semi-rigide de la gendarmerie maritime, 23 h 31 (heure vraie) —", "— 장면 3: 남쪽 석호, 해양헌병대 고속 고무보트 위, 23시 31분(실제 시각) —"),
 (None, "Le bateau file sans feux sur une eau noire et lisse. Au loin, le phare Amédée balaie l'horizon. Le pilote, un gendarme d'une cinquantaine d'années né à Bourail, garde un œil sur le radar et l'autre sur les étoiles.", "보트가 불을 끈 채 검고 잔잔한 물 위를 미끄러진다. 멀리서 아메데 등대가 수평선을 쓸고 지나간다. 부라이에서 태어난 쉰 살 남짓한 헌병 조종사가 한 눈은 레이더에, 다른 한 눈은 별에 두고 있다."),
 (P, "Ça fait trente ans que je navigue dans ce lagon et je n'ai jamais eu autant besoin de la Croix du Sud ; mon écran dit qu'on roule sur la route de Païta.", "이 석호에서 30년을 배를 몰았는데, 남십자성이 이렇게 필요했던 적은 처음이네요. 제 화면은 우리가 파이타 가는 도로 위를 달리고 있다고 하거든요."),
 (E, "Fiez-vous aux étoiles et à votre mémoire, alors, parce que j'ai l'impression que ce soir, tout ce qui a été inventé après mille neuf cent soixante va nous mentir.", "그럼 별이랑 당신 기억을 믿으세요. 오늘 밤엔 1960년 이후에 발명된 건 전부 우리한테 거짓말을 할 것 같으니까요."),
@@ -123,7 +123,7 @@ D = [
 (HN, "Lacroix, ici l'Amédée : l'équipage compte huit hommes, aucun ne parle français, et tous jurent qu'on les a recrutés il y a un mois, dans trois ports différents du Pacifique, pour une campagne de pêche.", "라크루아, 여기는 아메데. 선원은 여덟 명이고 프랑스어 하는 사람은 없습니다. 다들 한 달 전에 태평양의 서로 다른 항구 세 곳에서 조업 일로 고용됐다고 맹세하네요."),
 (E, "Traitez-les correctement, lieutenant ; ce sont sans doute des gens qu'on a payés pour ne pas poser de questions, comme les gamins qu'on recrutait à Marseille sur Telegram.", "정중하게 대해 주십시오, 대위. 아마 질문하지 말라고 돈 받은 사람들일 겁니다. 마르세유에서 텔레그램으로 모집하던 애들처럼요."),
 
-(None, "— Scène 4 : Station, salle technique, 23 h 58 (heure vraie) —", "— 4장: 육양국 기술실, 23시 58분(실제 시각) —"),
+(None, "— Scène 4 : Station, salle technique, 23 h 58 (heure vraie) —", "— 장면 4: 육양국 기술실, 23시 58분(실제 시각) —"),
 (R, "Le leurrage s'est arrêté il y a cinq minutes, toutes nos horloges sont revenues à l'heure, et le câble n'a pas eu la moindre baisse de signal de toute la soirée.", "기만 신호는 5분 전에 멈췄어요. 우리 시계들도 전부 제 시각으로 돌아왔고, 케이블은 오늘 저녁 내내 신호가 조금도 떨어지지 않았어요."),
 (LU, "Brest est de retour, et la commandante n'a même pas eu le temps de finir son sandwich, ce qui, à mon avis, mérite une médaille à part entière.", "브레스트도 돌아왔어. 중령님은 샌드위치 다 먹을 시간도 없었대. 내 생각엔 그것만으로도 훈장감이야."),
 (A, "Je l'ai fini pendant que vous étiez coupés, monsieur Ferrier, et je vous assure que c'étaient les vingt minutes les plus longues de ma carrière, sandwich compris.", "당신들이 끊겨 있는 동안 다 먹었어요, 페리에 씨. 장담하는데 샌드위치까지 포함해서 제 경력에서 가장 긴 20분이었어요."),
@@ -142,7 +142,7 @@ D = [
 (E, "Lucas, je l'ai entendu depuis le bateau, en direct sur « Le Banian », et le pilote a coupé le moteur au milieu du lagon pour l'écouter jusqu'au bout.", "뤼카, 배에서 « Le Banian » 생방송으로 다 들었어. 조종사가 석호 한가운데서 엔진을 끄고 끝까지 들었다."),
 (LE, "Dites à votre pilote que c'est sans doute la chose la plus juste qu'on ait faite sur votre bateau cette nuit, et que tonton l'aurait remercié.", "조종사분께 전해 주세요. 아마 오늘 밤 그 배 위에서 한 일 중에 그게 제일 옳은 일이었을 거라고요. 삼촌도 고마워하셨을 거예요."),
 
-(None, "— Scène 5 : Plage de la station, 1 h 05 —", "— 5장: 육양국 앞 해변, 1시 5분 —"),
+(None, "— Scène 5 : Plage de la station, 1 h 05 —", "— 장면 5: 육양국 앞 해변, 1시 5분 —"),
 (None, "Le semi-rigide s'échoue doucement sur le sable. Étienne saute dans l'eau jusqu'aux genoux. Léonie l'attend au bout de la plage, les bras croisés, une lampe frontale éteinte à la main.", "고무보트가 모래 위에 사뿐히 얹힌다. 에티엔이 무릎까지 오는 물로 뛰어내린다. 레오니가 해변 끝에서 팔짱을 낀 채, 꺼진 헤드램프를 손에 들고 그를 기다리고 있다."),
 (LE, "Vous m'aviez promis que je le saurais avant Paris, et vous avez tenu parole ; je ne vais pas vous remercier pour autant, mais je tenais à vous le dire.", "파리보다 먼저 알게 해 주겠다고 약속하셨고, 약속을 지키셨네요. 그렇다고 고맙다고 하진 않겠지만, 그 말은 꼭 하고 싶었어요."),
 (E, "Je n'attendais pas de remerciements. Votre oncle a fait plus cette nuit avec dix minutes de parole que nous avec un patrouilleur et une équipe de visite.", "감사 인사는 기대하지 않았습니다. 오늘 밤 당신 큰아버지는 10분 말씀으로, 우리가 초계함 한 척과 검문조를 갖고 한 것보다 더 많은 걸 해내셨어요."),
@@ -156,7 +156,7 @@ D = [
 (None, "Sur la tablette, une photo de la table à cartes : la carte marine du lagon, le tracé du câble en rouge, barré d'un trait de crayon. Dans la marge, quelques mots écrits à la main.", "태블릿에 해도대 사진이 떠 있다. 석호 해도 위에 빨간색으로 그은 케이블 경로가 연필 선으로 지워져 있다. 여백에 손으로 쓴 몇 마디가 보인다."),
 (LU, "C'est écrit en français, et c'est adressé à quelqu'un qui n'est pas sur le bateau : « Paul, tu me dois quatre minutes. Ne les rends à personne d'autre. — V. »", "프랑스어로 쓰여 있고, 배에 없는 누군가 앞으로 남긴 거야. '폴, 넌 나한테 4분을 빚졌어. 다른 누구에게도 갚지 마. — V.'"),
 (E, "Tu effaces la marge avant de transmettre la photo à qui que ce soit, et tu gardes l'original sur ta clé hors ligne, avec le reste de ce qu'on ne montre pas encore à Paris.", "누구한테 사진을 넘기든 그 전에 여백은 지워. 원본은 아직 파리에 보여 주지 않는 다른 것들이랑 같이 네 오프라인 USB에 보관하고."),
-(LU, "Je m'en doutais, chef. Et je suppose que tu ne vas pas non plus me dire pourquoi la commandante de Varsk connaît le retard exact de la montre de ton père.", "그럴 줄 알았어, 셰프. 그리고 바르스크 지휘관이 왜 네 아버지 시계가 정확히 얼마나 늦는지 아는지도 말 안 해 주겠지."),
+(LU, "Je m'en doutais, chef. Et je suppose que tu ne vas pas non plus me dire pourquoi la commandante de Varsk connaît le retard exact de la montre de ton père.", "그럴 줄 알았어, 팀장님. 그리고 바르스크 지휘관이 왜 네 아버지 시계가 정확히 얼마나 늦는지 아는지도 말 안 해 주겠지."),
 (E, "Elle l'a remarqué il y a vingt ans, dans une cuisine du Panier, un matin où j'étais arrivé en retard au petit déjeuner et où j'avais accusé la montre.", "20년 전에 알아챘어. 파니에의 어느 부엌에서. 내가 아침 식사에 늦고는 시계 탓을 했던 날 아침에."),
 (A, "Monsieur Lacroix, je dois rédiger un compte rendu pour l'état-major dans l'heure qui vient. Puis-je y écrire que la source de l'horaire corrigé est « une écoute opportune » ?", "라크루아 씨, 한 시간 안에 참모부에 보고서를 써야 해요. 수정된 시각의 출처를 '시의적절한 감청'이라고 써도 될까요?"),
 (E, "Écrivez ce qui vous paraît le plus honnête, commandant, mais je vous demande de ne pas mentionner de nom, parce que cette nuit, une personne a pris un risque dont elle seule connaît le prix.", "가장 정직하다 싶은 대로 쓰십시오, 중령님. 다만 이름은 적지 말아 주셨으면 합니다. 오늘 밤 한 사람이 위험을 무릅썼고, 그 대가는 그 사람만 알거든요."),

@@ -66,8 +66,8 @@ D = [
 
 (None, "— Scène 3 : parking du boulevard Mortier, 19 h 15 —", "— 장면 3: 모르티에 대로 주차장, 오후 7시 15분 —"),
 (None, "Lucas attend, adossé à une vieille Clio de service, un sac de matériel à ses pieds. Il tend à Étienne une petite boîte en carton.", "뤼카가 낡은 업무용 클리오에 기대어 기다리고 있다. 발치에는 장비 가방이 놓여 있다. 그가 에티엔에게 작은 종이 상자를 내민다."),
-(LU, "Tiens, chef, voilà tes cartes de visite, imprimées hier soir, avec un logo que j'ai dessiné moi-même et que je trouve franchement ouf.", "자, 셰프, 명함이야. 어젯밤에 찍었고, 로고는 내가 직접 그렸는데 솔직히 끝내주는 것 같아."),
-(E, "« Aubry & Fils Productions, Lyon. » On dirait l'enseigne d'une boucherie de quartier, Lucas, et tu viens encore de m'appeler chef.", "'오브리 앤드 피스 프로덕션, 리옹.' 동네 정육점 간판 같잖아, 뤼카. 그리고 너 또 셰프라고 불렀어."),
+(LU, "Tiens, chef, voilà tes cartes de visite, imprimées hier soir, avec un logo que j'ai dessiné moi-même et que je trouve franchement ouf.", "자, 팀장님, 명함이야. 어젯밤에 찍었고, 로고는 내가 직접 그렸는데 솔직히 끝내주는 것 같아."),
+(E, "« Aubry & Fils Productions, Lyon. » On dirait l'enseigne d'une boucherie de quartier, Lucas, et tu viens encore de m'appeler chef.", "'오브리 앤드 피스 프로덕션, 리옹.' 동네 정육점 간판 같잖아, 뤼카. 그리고 너 또 팀장님이라고 불렀어."),
 (LU, "C'est le stress, ça me reprend chaque fois que je sors de chez Hallier. Le site internet est en ligne depuis ce matin, avec deux courts métrages, un documentaire sur les canuts de la Croix-Rousse et la biographie de ton père, qui tournait des films d'entreprise dans la vallée de la chimie et qui est mort il y a huit ans.", "스트레스 때문이야. 알리에 방에서 나올 때마다 도져. 웹사이트는 오늘 아침부터 열려 있어. 단편 두 편, 크루아루스 견직공에 관한 다큐 한 편, 그리고 네 아버지 약력. 화학 계곡에서 기업 홍보 영화를 찍다가 8년 전에 돌아가신 분이지."),
 (E, "Et si quelqu'un appelle le numéro de la société, qui va lui répondre, à part un répondeur enregistré avec ta voix d'adolescent ?", "그럼 누가 회사 번호로 전화하면 누가 받는데? 네 사춘기 목소리로 녹음한 자동응답기 말고."),
 (LU, "Une vraie secrétaire, à Villeurbanne, qui travaille pour la maison depuis quinze ans et qui sait dire « Monsieur Aubry est en rendez-vous » sur douze tons différents.", "진짜 비서. 빌뢰르반에 있는데 15년째 우리 쪽 일을 하고, '오브리 씨는 지금 미팅 중이십니다'를 열두 가지 톤으로 말할 줄 알아."),
@@ -128,7 +128,7 @@ D = [
 (LU, "Petite question, madame Marceau, sans vouloir vous vexer : en dehors de nous trois, qui sait dans quel hôtel vous avez réservé pour Marc Aubry ?", "마르소 여사님, 작은 질문 하나만요. 기분 나쁘게 듣지 마시고요. 우리 셋 말고, 마르크 오브리 이름으로 어느 호텔을 잡았는지 누가 알아요?"),
 (HE, "Mon assistante, qui a mis la chambre à son nom la semaine dernière, la direction de l'hôtel, qui me connaît depuis trente ans, et Bertrand, évidemment, puisque c'est lui qui paie.", "내 조수. 지난주에 방을 그 이름으로 바꿔 놨으니까. 나를 30년째 아는 호텔 경영진. 그리고 당연히 베르트랑. 돈 내는 사람이 그 사람이니까."),
 (E, "Sans compter l'avocat genevois, à qui on a donné le nom de Marc Aubry jeudi dernier, pour que son client sache sous quel visage il doit me chercher.", "제네바 변호사도 빼면 안 되지. 자기 의뢰인이 어떤 얼굴로 나를 찾아야 할지 알도록 지난 목요일에 마르크 오브리라는 이름을 넘겼으니까."),
-(LU, "Ça commence à faire beaucoup de monde pour un seul secret, chef, surtout dans un festival où chaque personne a un téléphone qui filme.", "비밀 하나치고는 아는 사람이 꽤 많아지는데, 셰프. 특히 다들 촬영되는 휴대폰을 들고 다니는 영화제에서."),
+(LU, "Ça commence à faire beaucoup de monde pour un seul secret, chef, surtout dans un festival où chaque personne a un téléphone qui filme.", "비밀 하나치고는 아는 사람이 꽤 많아지는데, 팀장님. 특히 다들 촬영되는 휴대폰을 들고 다니는 영화제에서."),
 (HE, "Mon garçon, à Cannes, il n'y a pas de secrets, il n'y a que des exclusivités qu'on n'a pas encore vendues. Allez, filez tous les deux, vous partez à l'aube et j'ai trois avant-premières à rater ce soir.", "얘야, 칸에는 비밀이 없어. 아직 안 팔린 단독 기사가 있을 뿐이지. 자, 둘 다 가 봐. 너흰 새벽에 떠나고, 난 오늘 밤 빠질 시사회가 세 개나 있거든."),
 
 (None, "— Scène 5 : autoroute A8, à la sortie de l'Esterel. Mardi 11 mai, 15 h 10 —", "— 장면 5: A8 고속도로, 에스테렐 산지를 벗어나는 지점. 5월 11일 화요일 오후 3시 10분 —"),
@@ -166,7 +166,7 @@ D = [
 (LU, "Tu vas le dire à Hallier, pour la carte ? Il t'appelle demain matin, et il va forcément te demander si tout s'est bien passé à l'arrivée.", "엽서 얘기 알리에한테 할 거야? 내일 아침에 전화한다며. 도착은 별일 없었는지 분명히 물어볼 텐데."),
 (None, "Étienne retourne la vieille carte. Son pouce s'attarde un instant sur le timbre jauni, resté intact malgré la brûlure, puis il range les deux cartes dans la poche intérieure de sa veste.", "에티엔이 옛 엽서를 뒤집는다. 불에 그을렸는데도 멀쩡히 남은 누렇게 바랜 우표 위에 엄지가 잠시 머문다. 그러고는 두 엽서를 재킷 안주머니에 넣는다."),
 (E, "Je lui dirai que la mer est belle, que l'hôtel est hors de prix et que Marc Aubry a hâte de rencontrer son investisseur. Pour le reste, on verra demain, quand les marches seront éclairées.", "바다는 아름답고, 호텔은 터무니없이 비싸고, 마르크 오브리는 투자자를 빨리 만나고 싶어 한다고 말할 거야. 나머지는 내일, 계단에 불이 켜지면 생각하자."),
-(LU, "Et s'il te pose la question avant que tu aies décidé, chef, qu'est-ce que tu lui répondras ?", "그런데 네가 정하기도 전에 그 사람이 먼저 물어보면, 셰프, 뭐라고 대답할 건데?"),
+(LU, "Et s'il te pose la question avant que tu aies décidé, chef, qu'est-ce que tu lui répondras ?", "그런데 네가 정하기도 전에 그 사람이 먼저 물어보면, 팀장님, 뭐라고 대답할 건데?"),
 (E, "Je répondrai ce qu'un producteur répond toujours, mon vieux : que le film n'est pas encore monté, et que la fin peut encore changer.", "제작자들이 늘 하는 대답을 하겠지, 친구. 영화는 아직 편집 전이고, 결말은 아직 바뀔 수 있다고."),
 (None, "Dehors, sur la Croisette, les ouvriers déroulent le tapis rouge au pied du Palais. Le festival commence demain.", "밖에선 크루아제트의 인부들이 팔레 앞 계단 아래로 레드카펫을 펼치고 있다. 영화제는 내일 시작된다."),
 ]

@@ -3,7 +3,7 @@
 E, H, LU, K = "Étienne", "Hallier", "Lucas", "Karim"
 N, F = "Nadia", "Orsoni"
 D = [
-(None, "— Scène 1 : Le Panier, rue du Panier, dimanche 18 octobre, 10 h 05 —", "— 1장: 르 파니에, 파니에 거리, 10월 18일 일요일, 오전 10시 5분 —"),
+(None, "— Scène 1 : Le Panier, rue du Panier, dimanche 18 octobre, 10 h 05 —", "— 장면 1: 르 파니에, 파니에 거리, 10월 18일 일요일, 오전 10시 5분 —"),
 (None, "Le vieux quartier s'éveille lentement. Étienne, seul en apparence, remonte la rue en pente, une oreillette discrète dans l'oreille. Il s'arrête devant un immeuble ocre aux volets bleus.", "오래된 동네가 천천히 깨어난다. 겉보기엔 혼자인 에티엔이 귀에 작은 이어피스를 꽂은 채 비탈길을 올라간다. 그는 파란 덧창이 달린 황토색 건물 앞에 멈춰 선다."),
 (LU, "Chef, je te reçois cinq sur cinq, et Ombre 1 et Ombre 2 sont en place à trente mètres derrière toi, donc tu peux te promener tranquille.", "팀장님, 감도 아주 좋아. 그림자 1, 그림자 2는 네 뒤 30미터에 자리 잡았으니까 마음 놓고 산책해도 돼."),
 (E, "Arrête de m'appeler chef, Lucas, on dirait que je dirige une cantine scolaire, et dis aux Ombres de garder leurs distances, je ne veux pas de procession derrière moi.", "팀장님이라고 부르지 좀 마, 뤼카. 'chef'라고 하니까 무슨 학교 급식실 주방장 같잖아. 그리고 그림자들한테 거리 유지하라고 해. 내 뒤로 행렬이 줄줄이 따라오는 건 싫으니까."),
@@ -20,7 +20,7 @@ D = [
 (LU, "C'est fait, je passe en mode sous-marin, mais toi, tu fais quoi, tu ne vas quand même pas aller te jeter dans la gueule du loup ?", "끊었어, 나는 잠수 모드로 들어간다. 근데 넌 어쩔 건데, 설마 제 발로 호랑이 굴에 들어가려는 건 아니지?"),
 (E, "Bah si, justement, parce que deux agents menottés au milieu du Panier, c'est un problème, mais deux agents qui parlent, c'en est un bien pire.", "응, 바로 그거야. 파니에 한복판에서 요원 둘이 수갑 찬 것도 문제지만, 요원 둘이 입을 여는 건 훨씬 더 큰 문제거든."),
 
-(None, "— Scène 2 : Place de Lenche, 10 h 12 —", "— 2장: 렌슈 광장, 오전 10시 12분 —"),
+(None, "— Scène 2 : Place de Lenche, 10 h 12 —", "— 장면 2: 렌슈 광장, 오전 10시 12분 —"),
 (None, "Nadia et Julien sont plaqués contre le mur d'un café fermé. Un homme approchant la quarantaine, barbe courte, blouson de cuir et brassard « Police », les fouille avec méthode.", "나디아와 쥘리앵이 문 닫은 카페 벽에 밀어붙여져 있다. 짧은 수염에 가죽 점퍼를 입고 팔에 « Police » 완장을 찬 30대 후반 남자가 그들을 꼼꼼하게 몸수색한다."),
 (K, "Alors, les artistes, on fait du repérage le dimanche matin ? Vous croyez que je vous ai pas vus tourner autour du bar de Momo depuis une heure ?", "자, 예술가 양반들, 일요일 아침부터 사전 답사 중이신가? 한 시간째 모모네 바 주변을 맴도는 걸 내가 못 본 줄 알았어?"),
 (N, "Je vous assure que vous faites erreur, monsieur, nous sommes de simples touristes, nous sommes arrivés de Lyon hier soir.", "정말 오해하신 거예요. 저희는 그냥 관광객이에요. 어젯밤에 리옹에서 왔다고요."),
@@ -37,7 +37,7 @@ D = [
 (F, "Je les embarque dans la voiture, Karim, et on laisse Momo tranquille pour aujourd'hui, parce que de toute façon le deal est grillé avec ce cirque.", "이 사람들 차에 태울게, 카림. 모모는 오늘은 그냥 두자. 어차피 이 난리 때문에 거래는 물 건너갔어."),
 (K, "Ouais, on a perdu trois semaines de boulot à cause de vos touristes, alors j'espère que votre explication sera vraiment, vraiment bonne.", "그래, 당신네 관광객들 때문에 3주 동안 한 일이 날아갔어. 그러니 설명이 정말, 정말 그럴듯하길 바랍니다."),
 
-(None, "— Scène 3 : Hôtel de police de l'Évêché, 11 h 30 —", "— 3장: 에벡세 경찰청사, 오전 11시 30분 —"),
+(None, "— Scène 3 : Hôtel de police de l'Évêché, 11 h 30 —", "— 장면 3: 에벡세 경찰청사, 오전 11시 30분 —"),
 (None, "Un bureau étroit au deuxième étage. Un ventilateur en panne, des dossiers empilés, un fanion de l'OM au mur. Par la fenêtre, on aperçoit les coupoles de la cathédrale de la Major.", "3층의 비좁은 사무실. 고장 난 선풍기, 쌓인 서류철, 벽에 걸린 OM 깃발. 창밖으로 라 마조르 대성당의 돔들이 보인다."),
 (K, "Asseyez-vous, monsieur... comment, déjà ? Vous ne m'avez pas donné votre nom dans la voiture, et sur vous il n'y a ni carte d'identité ni permis.", "앉으세요, 선생... 성함이 뭐였더라? 차 안에서 이름을 안 알려 주셨죠. 몸에는 신분증도 면허증도 없고요."),
 (E, "Appelez-moi Paul, ce sera plus simple pour tout le monde, et je suis sûr que vous avez déjà compris que ce n'est pas mon vrai prénom.", "폴이라고 부르세요. 그게 모두에게 편할 겁니다. 진짜 이름이 아니라는 건 이미 눈치채셨을 테고요."),
@@ -85,7 +85,7 @@ D = [
 (K, "Et la petite caméra de votre ami à lunettes, je la garde quelques heures, juste le temps de vérifier qu'elle n'a filmé que vous, et pas mes collègues.", "그리고 안경 쓴 친구의 그 작은 카메라는 몇 시간 내가 갖고 있겠소. 우리 동료들 말고 당신만 찍혔는지 확인할 동안만."),
 (E, "Gardez-la si ça vous rassure, mais je vous préviens que vous n'y trouverez que mon dos, des façades ocre et une quantité impressionnante de pigeons.", "그게 마음이 놓이신다면 갖고 계세요. 미리 말씀드리지만 거기엔 제 뒷모습이랑 황토색 건물 벽, 엄청난 수의 비둘기밖에 없을 겁니다."),
 
-(None, "— Scène 4 : Évêché, le couloir de la machine à café, 12 h 15 —", "— 4장: 에벡세, 커피 자판기가 있는 복도, 낮 12시 15분 —"),
+(None, "— Scène 4 : Évêché, le couloir de la machine à café, 12 h 15 —", "— 장면 4: 에벡세, 커피 자판기가 있는 복도, 낮 12시 15분 —"),
 (K, "Je vais vous dire pourquoi je n'ai pas aimé vos touristes, Paul, et ce n'est pas seulement à cause du deal : depuis quelques mois, le quartier est plein de gens bizarres.", "내가 왜 당신네 관광객들이 마음에 안 들었는지 말해 주지, 폴. 거래 때문만은 아니야. 몇 달 전부터 이 동네에 이상한 사람들이 득실거리거든."),
 (E, "Des gens bizarres, c'est-à-dire ? Des touristes encore plus maladroits que les miens, ou des gens qui ne viennent pas vraiment pour la bouillabaisse ?", "이상한 사람들이라뇨? 우리 쪽보다 더 서툰 관광객들 말입니까, 아니면 부야베스 먹으러 온 게 아닌 사람들 말입니까?"),
 (K, "Des minots, surtout, des gamins de quinze, seize ans qui, d'habitude, font le guet pour les réseaux et qui, d'un coup, se mettent à prendre des photos du port.", "주로 꼬맹이들이오. 평소엔 조직 망이나 보던 열다섯, 열여섯 살짜리들이 갑자기 항구 사진을 찍기 시작한 거지."),
@@ -112,7 +112,7 @@ D = [
 (E, "Je vous accorde ce point, et je vous promets de ne jamais dire du mal de l'OM devant vous, ce qui est déjà un énorme sacrifice pour un supporter du PSG.", "그 점은 인정하죠. 그리고 경감님 앞에서 OM 욕은 절대 안 하겠다고 약속드립니다. PSG 팬한테는 그것만 해도 엄청난 희생이에요."),
 (K, "Oh, alors là, vous venez de tout perdre ! Un espion, parisien, et supporter du PSG... Ma mère avait raison, il faut se méfier des hommes tristes.", "아이고, 방금 다 잃으셨네! 스파이에, 파리 사람에, PSG 팬이라니... 우리 어머니 말씀이 맞았어. 슬픈 남자는 조심해야 한다니까."),
 
-(None, "— Scène 5 : Parvis de la cathédrale de la Major, 13 h 00 —", "— 5장: 라 마조르 대성당 앞 광장, 오후 1시 —"),
+(None, "— Scène 5 : Parvis de la cathédrale de la Major, 13 h 00 —", "— 장면 5: 라 마조르 대성당 앞 광장, 오후 1시 —"),
 (None, "Le soleil tape fort pour un mois d'octobre. Lucas attend près d'une voiture de location. Nadia et Julien sortent de l'Évêché, l'air vexé.", "10월치고는 햇볕이 따갑다. 뤼카가 렌터카 옆에서 기다리고 있다. 나디아와 쥘리앵이 언짢은 얼굴로 에벡세에서 나온다."),
 (LU, "Con, vous m'avez fait une de ces peurs ! J'ai cru qu'on allait passer la journée à expliquer à la police pourquoi on avait des caméras grosses comme un bouton.", "와, 진짜 간 떨어지는 줄 알았네! 단추만 한 카메라를 왜 갖고 있는지 경찰한테 설명하느라 하루를 다 보내는 줄 알았다고."),
 (N, "Ils ont été corrects, finalement, mais le capitaine nous a regardés comme si on avait vendu de la drogue à sa petite sœur, c'était très désagréable.", "결국엔 점잖게 대해 줬어요. 그래도 그 경감이 우리를 무슨 자기 여동생한테 마약 판 사람들 보듯이 쳐다봐서 정말 불쾌했어요."),

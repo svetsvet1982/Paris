@@ -2,7 +2,7 @@
 # (speaker, french, korean); speaker None => stage direction (not a turn)
 E, V, LU, H = "Étienne", "Véra", "Lucas", "Hallier"
 D = [
-(None, "— Scène 1 : Le Suquet, rue Saint-Antoine, 22 h 35 —", "— 1장: 르 쉬케, 생탕투안 거리, 22시 35분 —"),
+(None, "— Scène 1 : Le Suquet, rue Saint-Antoine, 22 h 35 —", "— 장면 1: 르 쉬케, 생탕투안 거리, 22시 35분 —"),
 (None, "La ruelle pavée grimpe en escaliers entre les façades ocre. Les dernières terrasses rangent leurs chaises. Tout en bas, la musique d'une fête monte de la Croisette, et le Palais des Festivals brille comme un paquebot à quai.", "포석 깔린 골목이 황토색 건물 사이로 계단을 이루며 올라간다. 마지막 테라스들이 의자를 정리하고 있다. 저 아래 크루아제트에서 파티 음악이 올라오고, 팔레 데 페스티발은 부두에 댄 여객선처럼 반짝인다."),
 (LU, "Je te préviens que si ces escaliers continuent comme ça, j'arriverai là-haut avant toi, mais en pièces détachées, et tu devras me redescendre à l'hôtel sur ton dos.", "미리 말해 두는데, 이 계단이 계속 이런 식이면 나 너보다 먼저 꼭대기에 도착할 거야. 다만 부품 단위로 분해된 채로. 그럼 날 업고 호텔까지 내려가야 할걸."),
 (E, "C'est toi qui as tenu à porter tout le matériel dans ton sac à dos, alors arrête de te plaindre et dis-moi plutôt si quelqu'un monte derrière nous.", "장비 전부 네 배낭에 넣어 메겠다고 고집한 건 너잖아. 그러니까 투덜대지 말고, 우리 뒤로 누가 올라오는지나 말해 봐."),
@@ -14,12 +14,12 @@ D = [
 (E, "C'est possible, mais ce n'est pas son style : quand Sedov veut me voir, il me l'écrit lui-même en citant Melville, et il signe de ses initiales.", "그럴 수도 있지만 그 사람 스타일이 아니야. 세도프는 날 보고 싶으면 직접 멜빌을 인용해서 쓰고, 이니셜로 서명해."),
 (LU, "Et Hallier, dans tout ça ? Tu lui as envoyé le plan pour demain matin à vingt heures pile, mais tu ne lui as pas dit un mot de ce rendez-vous, si j'ai bien suivi.", "그럼 알리에는? 내일 아침 계획은 저녁 8시 정각에 보냈으면서, 이 약속에 대해서는 한마디도 안 했잖아. 내가 제대로 이해했다면."),
 (E, "Hallier sait tout ce qu'il doit savoir sur le départ d'Antibes, et il est le seul à Paris à le savoir ; ce que je fais ce soir, en revanche, ne le regarde pas.", "알리에는 앙티브 출발에 대해 알아야 할 건 전부 알아. 파리에서 그걸 아는 사람은 그분 하나뿐이고. 하지만 오늘 밤 내가 뭘 하는지는 그분이 상관할 일이 아니야."),
-(LU, "Donc, si je résume, tu confies à Paris notre seul vrai secret, et tu lui caches une promenade nocturne avec ton ex ; je ne suis pas sûr de suivre ta logique, chef.", "그러니까 정리하면, 우리의 유일한 진짜 비밀은 파리에 털어놓고, 전 애인이랑 하는 밤 산책은 숨긴다는 거네. 네 논리를 잘 못 따라가겠어, 셰프."),
+(LU, "Donc, si je résume, tu confies à Paris notre seul vrai secret, et tu lui caches une promenade nocturne avec ton ex ; je ne suis pas sûr de suivre ta logique, chef.", "그러니까 정리하면, 우리의 유일한 진짜 비밀은 파리에 털어놓고, 전 애인이랑 하는 밤 산책은 숨긴다는 거네. 네 논리를 잘 못 따라가겠어, 팀장님."),
 (E, "Ma logique, c'est que Belkassov ne peut pas partir sans Paris, alors que Véra, elle, n'a jamais eu besoin de Paris pour apparaître ou pour disparaître.", "내 논리는 이거야. 벨카소프는 파리 없이는 떠날 수 없지만, 베라는 나타나든 사라지든 파리가 필요했던 적이 한 번도 없다는 거."),
 (LU, "Bon, je m'installe au café en bas des marches de l'église, je t'ai dans l'oreille, et si tu tousses deux fois dans ton poing, je considère que tout va bien.", "좋아, 난 성당 계단 아래 카페에 자리 잡을게. 네 목소리는 귀에 들어오고 있고, 네가 주먹에 대고 기침 두 번 하면 다 괜찮은 걸로 알게."),
 (E, "Et si je tousse trois fois, tu ne montes surtout pas jouer les héros : tu appelles Hélène, tu rentres à l'hôtel et tu brûles toutes mes notes.", "그리고 내가 세 번 기침하면 절대 영웅 놀이 하러 올라오지 마. 엘렌한테 전화하고, 호텔로 돌아가서 내 메모를 전부 태워."),
 
-(None, "— Scène 2 : Place de la Castre, au pied de la tour du Suquet, 23 h 02 —", "— 2장: 쉬케 탑 아래 카스트르 광장, 23시 2분 —"),
+(None, "— Scène 2 : Place de la Castre, au pied de la tour du Suquet, 23 h 02 —", "— 장면 2: 쉬케 탑 아래 카스트르 광장, 23시 2분 —"),
 (None, "La petite place au sommet de la colline est presque vide. La tour carrée se découpe sur le ciel. Une femme en imperméable clair est accoudée au parapet, le dos tourné, face à la baie.", "언덕 꼭대기의 작은 광장은 거의 비어 있다. 네모난 탑이 하늘을 배경으로 윤곽을 드러낸다. 밝은색 트렌치코트를 입은 여자가 등을 돌린 채 난간에 팔꿈치를 괴고 만을 바라보고 있다."),
 (V, "Il pleut sur la Croisette, ce soir, tu ne trouves pas ? Pourtant, d'après la carte qu'on t'a envoyée, ça ne devrait jamais arriver.", "오늘 밤 크루아제트에 비가 오네, 그렇지 않아? 그런데 누가 너한테 보낸 엽서에 따르면, 그런 일은 절대 없어야 하는데."),
 (E, "Jamais à Paris, et jamais à Cannes non plus, paraît-il, mais je constate que tu sais déjà ce qu'il y avait sur cette carte, ce qui répond peut-être à ma première question.", "파리엔 절대 안 오지. 칸에도 절대 안 온다더라. 그런데 그 엽서에 뭐가 적혀 있었는지 네가 벌써 안다는 걸 보니, 내 첫 번째 질문에 대한 답이 된 것 같은데."),
@@ -31,7 +31,7 @@ D = [
 (V, "Six mois et vingt et un jours, si on compte depuis le quai numéro sept. Toi, tu as perdu ton bureau et tu as gagné un nouveau nom : Marc Aubry, producteur, ça te va mieux que je ne l'aurais cru.", "7번 부두부터 세면 여섯 달하고 21일이야. 넌 사무실을 잃고 새 이름을 얻었지. 제작자 마르크 오브리라, 생각보다 잘 어울리네."),
 (E, "Avant de parler de cinéma, tu vas me laisser te poser une question simple, et pour une fois, tu vas essayer d'y répondre sans m'en renvoyer une autre.", "영화 얘기 하기 전에 간단한 질문 하나 할게. 그리고 이번만큼은 다른 질문으로 되받아치지 말고 대답해 봐."),
 (V, "D'abord, tu vas enlever ce qui grésille derrière ton oreille, parce que ton technicien respire trop fort et que je n'aime pas parler devant un public que je ne vois pas.", "그 전에 네 귀 뒤에서 지직거리는 것부터 빼. 네 기술자 숨소리가 너무 크고, 난 보이지도 않는 관객 앞에서 말하는 거 싫어하거든."),
-(LU, "(dans l'oreillette) Soit elle a l'ouïe d'une chauve-souris, soit c'est moi qui respire comme un phoque ; dans les deux cas, chef, ne l'enlève pas, je t'en supplie.", "(이어피스로) 저 여자 귀가 박쥐만큼 밝거나, 내가 물개처럼 숨을 쉬거나 둘 중 하나네. 어느 쪽이든, 셰프, 제발 빼지 마."),
+(LU, "(dans l'oreillette) Soit elle a l'ouïe d'une chauve-souris, soit c'est moi qui respire comme un phoque ; dans les deux cas, chef, ne l'enlève pas, je t'en supplie.", "(이어피스로) 저 여자 귀가 박쥐만큼 밝거나, 내가 물개처럼 숨을 쉬거나 둘 중 하나네. 어느 쪽이든, 팀장님, 제발 빼지 마."),
 (E, "Désolé, Lucas, mais on connaît la chanson : elle m'a déjà fait le coup à Marseille, deux fois, et les deux fois, c'est elle qui a gagné.", "미안해, 뤼카. 이 노래 우리 다 알잖아. 마르세유에서도 두 번이나 이 수를 썼고, 두 번 다 이긴 건 저 사람이었어."),
 (None, "Étienne décroche l'oreillette, retire la boucle de son cou, éteint le boîtier et range le tout dans sa poche. Véra attend qu'il ait fini, sans le quitter des yeux.", "에티엔이 이어피스를 떼고, 목에 건 루프를 벗고, 송수신기를 끈 다음 전부 주머니에 넣는다. 베라는 그가 다 마칠 때까지 눈을 떼지 않고 기다린다."),
 (V, "Merci. Maintenant, nous sommes seuls, autant qu'on peut l'être sur une place où passent des touristes, des chats et peut-être un homme d'Arkadi.", "고마워. 이제 우리 둘뿐이야. 관광객이랑 고양이들, 어쩌면 아르카디의 부하도 지나다니는 광장에서 둘뿐일 수 있는 만큼은."),
@@ -67,7 +67,7 @@ D = [
 (E, "Tu sais ce que je pense, quand tu me sers des phrases pareilles ? Je pense que tu me tends exactement l'appât dont je rêve depuis six mois.", "네가 그런 문장을 내밀 때 내가 무슨 생각 하는지 알아? 여섯 달째 내가 꿈꾸던 바로 그 미끼를 네가 던져 주고 있다는 생각."),
 (V, "Alors ne mords pas, Paul. Mais ne fais pas semblant de ne pas avoir faim, parce que ça ne t'a jamais réussi.", "그럼 물지 마, 폴. 하지만 배고프지 않은 척은 하지 마. 그게 너한테 통한 적은 한 번도 없으니까."),
 
-(None, "— Scène 3 : Parvis de Notre-Dame-d'Espérance, 23 h 31 —", "— 3장: 노트르담 데스페랑스 성당 앞마당, 23시 31분 —"),
+(None, "— Scène 3 : Parvis de Notre-Dame-d'Espérance, 23 h 31 —", "— 장면 3: 노트르담 데스페랑스 성당 앞마당, 23시 31분 —"),
 (None, "Des voix montent de la rue. Véra glisse son bras sous celui d'Étienne et l'entraîne vers le parvis de l'église, comme un couple de touristes qui chercherait la plus belle vue sur la baie.", "골목에서 목소리들이 올라온다. 베라가 에티엔의 팔에 팔짱을 끼고 그를 성당 앞마당 쪽으로 이끈다. 만이 가장 잘 보이는 자리를 찾는 관광객 커플처럼."),
 (None, "Deux jeunes gens passent en riant sans leur accorder un regard et disparaissent dans la descente. Véra ne retire pas son bras tout de suite.", "청년 둘이 웃으며 두 사람에게 눈길 한 번 주지 않고 지나가 내리막길로 사라진다. 베라는 곧바로 팔을 빼지 않는다."),
 (E, "Comment va Micha ? Tu n'es pas obligée de me répondre, mais il y a six mois, je t'ai apporté une promesse pour lui, et je n'ai pas réussi à la tenir.", "미샤는 어떻게 지내? 대답 안 해도 돼. 하지만 여섯 달 전에 난 그 애를 위한 약속을 들고 갔는데, 그걸 지키지 못했어."),
@@ -124,7 +124,7 @@ D = [
 (E, "Lucas, tu m'entends ? Je remets l'oreillette, je redescends, et prépare ton microscope, parce que je crois qu'on va passer une partie de la nuit à décoller un timbre.", "뤼카, 들려? 이어피스 다시 꼈고 지금 내려가. 현미경 준비해 둬. 아무래도 오늘 밤 한참 동안 우표를 떼야 할 것 같아."),
 (LU, "(dans l'oreillette) Enfin ! J'ai cru que tu avais été enlevé par une ex-espionne et un livreur de pizzas. Un timbre, tu dis ? Con, j'espère que ce n'est pas un truc de philatéliste.", "(이어피스로) 드디어! 전직 스파이랑 피자 배달원한테 납치된 줄 알았잖아. 우표라고? 젠장, 우표 수집가 같은 얘기만 아니길 바란다."),
 
-(None, "— Scène 4 : Hôtel Riviera Palace, chambre 412, 0 h 48 —", "— 4장: 호텔 리비에라 팔라스 412호, 0시 48분 —"),
+(None, "— Scène 4 : Hôtel Riviera Palace, chambre 412, 0 h 48 —", "— 장면 4: 호텔 리비에라 팔라스 412호, 0시 48분 —"),
 (None, "Sur le bureau, sous une lampe articulée, Lucas a installé un microscope numérique relié à un ordinateur portable déconnecté de tout réseau. La bouilloire de la chambre fume encore.", "책상 위, 관절 스탠드 아래에 뤼카가 디지털 현미경을 설치해 두었다. 현미경은 모든 네트워크에서 차단된 노트북에 연결돼 있다. 객실 전기 주전자에서는 아직 김이 오른다."),
 (LU, "Je décolle à la vapeur, millimètre par millimètre, parce que si j'arrache ce timbre, on perd peut-être la seule preuve de ton passé, et tu ne me le pardonneras jamais.", "증기로 1밀리미터씩 떼고 있어. 이 우표를 확 뜯어 버리면 네 과거의 유일한 증거를 잃을지도 모르고, 그럼 넌 날 절대 용서 안 할 테니까."),
 (E, "Pendant que tu joues au chirurgien, écoute sa version : elle jure que la clé était pleine, que le premier coup de feu est venu d'en haut, des grues, et qu'elle n'a pas fui, mais qu'on l'a embarquée de force sur la vedette.", "네가 외과 의사 놀이 하는 동안 그 여자 버전을 들어 봐. USB는 꽉 차 있었고, 첫 발은 위에서, 크레인 쪽에서 날아왔고, 자기는 도망친 게 아니라 억지로 쾌속정에 실려 갔다고 맹세하더라."),
@@ -149,7 +149,7 @@ D = [
 (E, "L'officier traitant de Paul Ferrand, c'était Hallier, oui, mais rien ne dit que celui de Véra était le même homme, ni même qu'il travaillait dans le même service.", "폴 페랑의 담당관은 알리에였어, 맞아. 하지만 베라의 담당관이 같은 사람이었다는 근거는 없어. 같은 부서에서 일했다는 근거조차 없고."),
 (LU, "M, ça peut être n'importe quoi : Marseille, Mortier, un nom de code, une initiale, ou simplement une lettre qu'on a choisie pour qu'on se pose exactement la question qu'on se pose.", "M이야 뭐든 될 수 있지. 마르세유, 모르티에, 암호명, 이니셜, 아니면 우리가 지금 딱 이 질문을 하게 만들려고 골라 놓은 글자일 수도 있고."),
 (E, "(à voix basse) Ou alors c'est un M comme Mentor, et je n'arrive pas à me sortir ça de la tête.", "(낮은 목소리로) 아니면 멘토의 M이거나. 그 생각이 머리에서 떠나질 않아."),
-(LU, "Ne commence pas, chef. Le Mentor de Lyon écrivait à Kasper l'an dernier, alors qu'ici, on parle d'un bout de carton de 2006, et vingt ans, c'est long, même pour un fantôme.", "시작하지 마, 셰프. 리옹의 멘토는 작년에 카스페르한테 글을 보냈어. 그런데 지금 우리가 보는 건 2006년 판지 쪼가리야. 20년이면 길어. 유령한테도."),
+(LU, "Ne commence pas, chef. Le Mentor de Lyon écrivait à Kasper l'an dernier, alors qu'ici, on parle d'un bout de carton de 2006, et vingt ans, c'est long, même pour un fantôme.", "시작하지 마, 팀장님. 리옹의 멘토는 작년에 카스페르한테 글을 보냈어. 그런데 지금 우리가 보는 건 2006년 판지 쪼가리야. 20년이면 길어. 유령한테도."),
 (E, "Les fantômes ont tout leur temps, Lucas, c'est même leur seul avantage sur nous. Est-ce que tu peux me dire, au moins, si ce point date vraiment de 2006 ?", "유령은 시간이 남아돌아, 뤼카. 그게 우리보다 나은 유일한 점이지. 적어도 이 점이 정말 2006년 것인지는 말해 줄 수 있어?"),
 (LU, "Honnêtement, non : un micropoint, ça se fabrique encore aujourd'hui avec un bon labo photo, et un vieux timbre, ça se décolle et ça se recolle. Je ne peux pas te jurer qu'il n'a pas été posé hier.", "솔직히 못 해. 마이크로닷은 지금도 괜찮은 사진 현상소만 있으면 만들 수 있고, 오래된 우표도 떼었다 다시 붙일 수 있어. 어제 붙인 게 아니라고 장담 못 해."),
 (E, "Alors on n'envoie rien à aucun labo pour l'instant, ni à celui de la Boîte ni ailleurs : tu prends trois photos, tu les mets sur ta clé chiffrée, et tu recolles ce timbre exactement comme il était.", "그럼 당분간 어느 분석소에도 안 보내. 본부든 어디든. 사진 세 장 찍어서 네 암호화 USB에 넣고, 우표는 원래 있던 그대로 다시 붙여."),

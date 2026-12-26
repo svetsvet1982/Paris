@@ -162,7 +162,7 @@ D = [
 (None, "Il range son téléphone, sort de la poche intérieure de sa veste le petit carnet noir de la rue des Pyrénées et l'ouvre à la page du 2 novembre. Sur la première ligne, son propre nom. Il le barre d'un trait net.", "그는 휴대폰을 넣고 재킷 안주머니에서 피레네 거리의 작은 검은 수첩을 꺼내 11월 2일 페이지를 편다. 첫 줄에는 자기 이름이 있다. 그는 그 이름에 깔끔하게 줄을 긋는다."),
 (None, "La deuxième ligne, celle qu'il a mis si longtemps à écrire, il la regarde sans vraiment la lire, comme on évite le regard de quelqu'un qu'on aime. Puis il débouche le stylo rouge d'Inès et écrit juste en dessous, en lettres rouges sur le papier blanc : « Le Mentor ? »", "그토록 오래 망설이다 적었던 두 번째 줄은, 사랑하는 사람의 눈길을 피하듯 제대로 읽지 않은 채 바라만 본다. 그러고는 이네스의 빨간 펜 뚜껑을 열어 바로 그 아래, 흰 종이 위에 붉은 글씨로 적는다. '멘토?'"),
 (E, "(à voix basse) Alea jacta est, disait-il… Non, mon vieux, rien n'est encore jeté, et cette fois, c'est moi qui choisirai le moment de lancer les dés.", "(낮은 목소리로) 알레아 약타 에스트라고 했지… 아니야, 이 친구야. 아직 아무것도 던져지지 않았어. 이번엔 주사위를 던질 때를 내가 정할 거야."),
-(None, "Il referme le carnet. Le TGV s'enfonce dans la nuit en direction de Paris. Au poignet d'Étienne, la vieille montre de René continue de retarder, obstinément, de quatre minutes par jour.", "그는 수첩을 덮는다. TGV가 파리를 향해 어둠 속으로 파고든다. 에티엔의 손목에서 르네의 낡은 시계는 고집스럽게도 하루 4분씩 계속 늦게 간다."),
+(None, "Il referme le carnet. Le TGV s'enfonce dans la nuit en direction de Paris. Au poignet d'Étienne, la vieille montre de René continue de retarder, obstinément, de quatre minutes.", "그는 수첩을 덮는다. TGV가 파리를 향해 어둠 속으로 파고든다. 에티엔의 손목에서 르네의 낡은 시계는 고집스럽게도 늘 4분씩 계속 늦게 간다."),
 (None, "— Fin de la deuxième partie —", "— 제2부 끝 —"),
 ]
 

@@ -2,7 +2,7 @@
 # (speaker, french, korean); speaker None => stage direction (not a turn)
 E, K, EN, AV, C = "Étienne", "Karim", "Enzo", "Avocate", "Céline"
 D = [
-(None, "— Scène 1 : Cité du Grand-Pin, quartiers nord de Marseille, lundi 19 octobre, 6 h 45 —", "— 1장: 마르세유 북부 지구 그랑팽 단지, 10월 19일 월요일, 오전 6시 45분 —"),
+(None, "— Scène 1 : Cité du Grand-Pin, quartiers nord de Marseille, lundi 19 octobre, 6 h 45 —", "— 장면 1: 마르세유 북부 지구 그랑팽 단지, 10월 19일 월요일, 오전 6시 45분 —"),
 (None, "Il fait encore nuit sur les tours. Une voiture banalisée est garée au pied du bâtiment C, moteur coupé. Karim boit un café dans un gobelet en carton ; Étienne regarde les fenêtres encore éteintes.", "고층 아파트 위로 아직 어둠이 깔려 있다. 표시 없는 경찰차 한 대가 C동 앞에 시동을 끈 채 서 있다. 카림은 종이컵에 든 커피를 마시고, 에티엔은 아직 불이 꺼진 창문들을 올려다본다."),
 (K, "Mes gars ont dû le cueillir cette nuit, plus tôt que prévu, mais je t'ai quand même fait venir ici avant l'Évêché parce que je voulais que tu voies l'endroit de tes propres yeux, et pas sur une carte dans un bureau parisien.", "우리 애들이 예정보다 일찍, 간밤에 그 녀석을 잡아들였어. 그래도 에벡세로 가기 전에 여기로 오라고 한 건, 파리 사무실에서 지도로 보는 게 아니라 이곳을 네 눈으로 직접 보길 바랐기 때문이야."),
 (E, "C'est gentil de penser à mon éducation, mais à sept heures moins le quart, j'aurais préféré que tu m'expliques tout ça au téléphone avec un croissant.", "내 교육까지 챙겨 줘서 고맙긴 한데, 아침 7시 15분 전이면 그냥 크루아상 하나 먹으면서 전화로 설명 듣는 게 나았을 거야."),
@@ -22,7 +22,7 @@ D = [
 (K, "Pas encore, l'extraction du téléphone est en cours au labo, mais je me suis dit que tu voudrais entendre ce gamin avant tout le monde.", "아직. 휴대폰 데이터 추출은 지금 감식반에서 하고 있어. 그래도 네가 다른 누구보다 먼저 그 애 얘길 듣고 싶어 할 것 같더라고."),
 (E, "Tu as eu raison, allons-y tout de suite, avant que je change d'avis sur ta manière de réveiller les gens.", "잘했어. 당장 가자. 사람 깨우는 네 방식에 대해 내 생각이 바뀌기 전에."),
 
-(None, "— Scène 2 : Hôtel de police de l'Évêché, salle d'audition des mineurs, 9 h 10 —", "— 2장: 에벡세 경찰청, 미성년자 조사실, 오전 9시 10분 —"),
+(None, "— Scène 2 : Hôtel de police de l'Évêché, salle d'audition des mineurs, 9 h 10 —", "— 장면 2: 에벡세 경찰청, 미성년자 조사실, 오전 9시 10분 —"),
 (None, "Une petite pièce sans fenêtre. Une caméra filme l'audition, comme la loi l'exige pour les mineurs. Enzo, capuche sur la tête, est affalé sur sa chaise. À côté de lui, son avocate commise d'office, Maître Rinaldi, feuillette le dossier.", "창문 없는 작은 방. 미성년자 조사는 법에 따라 카메라로 녹화된다. 엔조는 후드를 뒤집어쓴 채 의자에 축 늘어져 있다. 그 옆에서 국선 변호인 리날디 변호사가 서류를 넘긴다."),
 (AV, "Avant de commencer, je voudrais savoir qui est ce monsieur, parce qu'il ne figure nulle part dans la procédure qu'on m'a communiquée.", "시작하기 전에 이분이 누구신지 알고 싶습니다. 제가 받은 수사 서류 어디에도 이분 이름이 없거든요."),
 (K, "C'est un collègue de Paris qui travaille sur les escroqueries en ligne ; il assiste à l'audition en observateur et il ne posera que quelques questions, maître.", "온라인 사기를 담당하는 파리 쪽 동료입니다. 참관인으로 조사에 참석하고, 질문은 몇 가지만 할 겁니다, 변호사님."),
@@ -76,7 +76,7 @@ D = [
 (AV, "Capitaine, je vous propose une pause de quinze minutes : mon client est mineur, il n'a rien mangé depuis hier soir, et sa mère vient d'arriver.", "경감님, 15분 휴식을 제안합니다. 제 의뢰인은 미성년자이고, 어젯밤부터 아무것도 먹지 못했으며, 어머니가 방금 도착하셨습니다."),
 (K, "D'accord pour la pause, maître. On reprend à dix heures et demie, et je fais monter un sandwich pour lui en attendant.", "휴식 좋습니다, 변호사님. 10시 반에 다시 시작하죠. 그동안 이 친구 먹을 샌드위치를 올려 보내겠습니다."),
 
-(None, "— Scène 3 : Couloir du deuxième étage, 10 h 05 —", "— 3장: 3층 복도, 오전 10시 5분 —"),
+(None, "— Scène 3 : Couloir du deuxième étage, 10 h 05 —", "— 장면 3: 3층 복도, 오전 10시 5분 —"),
 (None, "Sur un banc, une femme d'une quarantaine d'années attend, une blouse d'aide-soignante qui dépasse sous sa veste. Elle se lève dès qu'elle voit Karim.", "벤치에서 마흔 살쯤 된 여자가 기다리고 있다. 재킷 아래로 간호조무사 가운이 삐져나와 있다. 카림을 보자마자 그녀가 일어선다."),
 (C, "C'est vous qui avez arrêté mon fils ? On m'a appelée à quatre heures du matin, en pleine garde à l'hôpital, et personne n'a voulu me dire ce qu'il avait fait.", "당신이 우리 아들을 체포했어요? 병원에서 야간 근무 중인데 새벽 4시에 전화가 왔어요. 그런데 아무도 걔가 뭘 했는지 말해 주지 않더군요."),
 (K, "Bonjour, madame Morel. Enzo va bien, il est avec son avocate, et vous pourrez le voir quelques minutes pendant la pause, je vous le promets.", "안녕하세요, 모렐 부인. 엔조는 괜찮습니다. 변호사와 함께 있고, 휴식 시간에 몇 분 동안 만나실 수 있을 겁니다. 약속드려요."),
@@ -101,7 +101,7 @@ D = [
 (K, "Le labo vient de terminer l'extraction, et je pense que tu ferais mieux de poser les prochaines questions toi-même, collègue de Paris.", "감식반이 방금 추출을 끝냈어. 다음 질문들은 네가 직접 하는 게 좋겠다, 파리에서 온 동료 양반."),
 (E, "À la tête que tu fais, je devine que ce n'est pas une bonne nouvelle pour moi.", "네 표정을 보니 나한텐 좋은 소식이 아닌 것 같네."),
 
-(None, "— Scène 4 : Salle d'audition des mineurs, 10 h 35 —", "— 4장: 미성년자 조사실, 오전 10시 35분 —"),
+(None, "— Scène 4 : Salle d'audition des mineurs, 10 h 35 —", "— 장면 4: 미성년자 조사실, 오전 10시 35분 —"),
 (None, "Enzo a mangé la moitié de son sandwich. Il a les yeux rouges. Karim pose une tablette retournée sur la table.", "엔조는 샌드위치를 반쯤 먹었다. 눈이 빨갛다. 카림이 뒤집어 놓은 태블릿을 탁자에 내려놓는다."),
 (EN, "Ma mère pleurait dans le couloir ; vous étiez obligés de la faire venir, sérieux ? Elle sort de sa garde, elle a même pas dormi.", "엄마가 복도에서 울고 있었어요. 진짜 꼭 엄마를 불러야 했어요? 야간 근무 끝나고 바로 온 거라 잠도 못 잤다고요."),
 (K, "La loi nous oblige à prévenir tes parents, Enzo, et franchement, je crois qu'elle avait le droit de savoir où tu passais tes nuits.", "법적으로 부모님께 알려야 해, 엔조. 그리고 솔직히 네가 밤마다 어디 있는지 알 권리가 어머니한테 있다고 생각해."),
@@ -149,7 +149,7 @@ D = [
 (EN, "Et vous, monsieur, vous êtes vraiment des escroqueries en ligne ? Parce que vous regardez cette photo comme si c'était celle de votre propre mariage.", "근데 아저씨, 진짜 온라인 사기 담당 맞아요? 그 사진을 무슨 자기 결혼식 사진 보듯이 보고 있잖아요."),
 (E, "Disons que je m'intéresse beaucoup aux gens qui photographient les autres sans leur permission, et encore plus à ceux qui commandent ces photos.", "남의 사진을 허락 없이 찍는 사람들한테 관심이 많다고 해 두지. 그 사진을 주문하는 사람들한텐 더 많고."),
 
-(None, "— Scène 5 : Parking de l'Évêché, 11 h 30 —", "— 5장: 에벡세 주차장, 오전 11시 30분 —"),
+(None, "— Scène 5 : Parking de l'Évêché, 11 h 30 —", "— 장면 5: 에벡세 주차장, 오전 11시 30분 —"),
 (None, "Le soleil tape déjà sur les voitures. Juste à côté, la cathédrale de la Major brille au-dessus du port. Karim allume une cigarette ; Étienne regarde le paquet un peu trop longtemps.", "벌써 햇볕이 자동차들 위로 쏟아진다. 바로 옆에서는 라 마조르 대성당이 항구 위로 빛난다. 카림이 담배에 불을 붙이고, 에티엔은 담뱃갑을 조금 너무 오래 바라본다."),
 (K, "Bon, maintenant que le petit est retourné en cellule, tu vas me dire qui est la dame du ferry, ou est-ce que je dois deviner tout seul comme un fada ?", "자, 꼬마도 유치장으로 돌아갔으니 이제 페리의 그 여자가 누군지 말해 줄래? 아니면 내가 바보처럼 혼자 맞혀야 해?"),
 (E, "Elle s'appelle Véra, c'est une très vieille histoire, et pour l'instant, c'est tout ce que je peux te dire sans être obligé de te mentir.", "이름은 베라야. 아주 오래된 이야기고, 지금으로선 너한테 거짓말하지 않고 말할 수 있는 건 그게 전부야."),

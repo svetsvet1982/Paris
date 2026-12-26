@@ -3,7 +3,7 @@
 E, V, LU, P = "Étienne", "Véra", "Lucas", "Pilote"
 D = [
 (None, "— Scène 1 : Quai du Port, devant l'hôtel de ville, samedi 17 octobre, 11 h 22 —",
- "— 1장: 케 뒤 포르, 시청 앞, 10월 17일 토요일 오전 11시 22분 —"),
+ "— 장면 1: 케 뒤 포르, 시청 앞, 10월 17일 토요일 오전 11시 22분 —"),
 (None, "Grand soleil sur le Vieux-Port. Le marché aux poissons du quai des Belges se termine et les touristes envahissent les quais. Étienne attend près de l'embarcadère du ferry-boat, une oreillette presque invisible dans l'oreille droite. Lucas est assis à la terrasse d'un café, cinquante mètres plus loin, une casquette sur la tête.",
  "구항 위로 햇살이 쨍하다. 케 데 벨주의 생선 시장이 파장하고 관광객들이 부두로 몰려든다. 에티엔은 오른쪽 귀에 거의 보이지 않는 이어피스를 꽂고 페리보트 선착장 근처에서 기다린다. 뤼카는 50미터 떨어진 카페 테라스에 모자를 쓰고 앉아 있다."),
 (LU, "Chef, test micro, tu m'entends bien ? Si tu m'entends, gratte-toi le sourcil gauche, comme un mec qui réfléchit au sens de sa vie.",
@@ -36,7 +36,7 @@ D = [
  "폴 페랑은 20년 전에 죽어서 묻혔어, 뤼카. 그런데 누군가 그 사람을 되살리기로 마음먹은 모양이야."),
 
 (None, "— Scène 2 : À bord du ferry-boat, entre l'hôtel de ville et la place aux Huiles, 11 h 40 —",
- "— 2장: 페리보트 선상, 시청과 플라스 오 쥘 사이, 오전 11시 40분 —"),
+ "— 장면 2: 페리보트 선상, 시청과 플라스 오 쥘 사이, 오전 11시 40분 —"),
 (None, "Le petit bateau électrique, ouvert sur les côtés, accoste en douceur. Étienne monte avec une dizaine de passagers. Au fond, sur le banc, une femme en imperméable beige, des lunettes de soleil sur le nez, regarde l'eau.",
  "옆이 트인 작은 전기 배가 부드럽게 접안한다. 에티엔은 승객 열 명 남짓과 함께 오른다. 안쪽 벤치에 베이지색 트렌치코트를 입고 선글라스를 쓴 여자가 물을 바라보고 있다."),
 (P, "Bonjour à tous, installez-vous où vous voulez ! La traversée ne dure que quelques minutes, alors ne vous perdez pas en route.",
@@ -105,7 +105,7 @@ D = [
  "안 내려. 이 배 위에선 누가 다가와도 멀리서부터 다 보여. 그리고 여기가 구항에서 내가 아직 숨을 쉴 수 있는 유일한 곳이야."),
 
 (None, "— Scène 3 : Deuxième traversée, vers l'hôtel de ville, 11 h 47 —",
- "— 3장: 두 번째 횡단, 시청 방향, 오전 11시 47분 —"),
+ "— 장면 3: 두 번째 횡단, 시청 방향, 오전 11시 47분 —"),
 (None, "Les passagers ont changé. Il ne reste à bord qu'un vieil homme qui lit La Provence et un couple d'étudiants qui se prennent en photo.",
  "승객들이 바뀌었다. 배에는 『라 프로방스』 신문을 읽는 노인 한 명과 서로 사진을 찍어 주는 대학생 커플만 남아 있다."),
 (E, "Bon. Ton message est arrivé à Istanbul, adressé à un homme qui n'existe plus, et me voilà sur un bateau de poche. Qu'est-ce que tu veux exactement, Véra ?",
@@ -206,15 +206,15 @@ D = [
  "우리 일에선 계약이란 게 다 이상해. 너를 네 기관에 묶어 둔 그 계약은 정말 더 단순한 것 같아?"),
 
 (None, "— Scène 4 : Quatrième traversée, 11 h 56 —",
- "— 4장: 네 번째 횡단, 오전 11시 56분 —"),
+ "— 장면 4: 네 번째 횡단, 오전 11시 56분 —"),
 (None, "Le ferry quitte à nouveau la place aux Huiles. Véra sort de son sac une carte postale neuve de Notre-Dame de la Garde et la pose sur le banc, entre eux.",
  "페리가 다시 플라스 오 쥘을 떠난다. 베라가 가방에서 노트르담 드 라 가르드가 그려진 새 엽서를 꺼내 둘 사이 벤치 위에 놓는다."),
 (E, "Encore une carte de la Bonne Mère. Cette fois, au moins, elle n'est pas brûlée, c'est déjà un progrès.",
  "또 본 메르 엽서네. 이번엔 적어도 타지는 않았군. 그것만 해도 발전이야."),
 (V, "Retourne-la. Il y a trois noms au dos, écrits à la main, avec une ville et une fonction pour chacun. Considère ça comme un échantillon gratuit.",
  "뒤집어 봐. 뒷면에 이름 세 개를 손으로 써 놨어. 각각 도시랑 직책도 같이. 무료 샘플이라고 생각해."),
-(E, "(il lit à voix basse) Anton Velikov, attaché culturel à Vienne ; Sabine Rocher, consultante en cybersécurité à Lyon ; Dimitri Orlan, transitaire au port d'Anvers. Et je vérifie ça comment, au juste ?",
- "(낮은 목소리로 읽는다) 안톤 벨리코프, 빈 주재 문화 담당관. 사빈 로셰, 리옹의 사이버보안 컨설턴트. 드미트리 오를란, 안트베르펜항 운송 주선업자. 그런데 이걸 정확히 어떻게 확인하라는 거야?"),
+(E, "(il lit à voix basse) Anton Velikov, attaché culturel à Vienne ; Corinne Rocher, consultante en cybersécurité à Lyon ; Dimitri Orlan, transitaire au port d'Anvers. Et je vérifie ça comment, au juste ?",
+ "(낮은 목소리로 읽는다) 안톤 벨리코프, 빈 주재 문화 담당관. 코린 로셰, 리옹의 사이버보안 컨설턴트. 드미트리 오를란, 안트베르펜항 운송 주선업자. 그런데 이걸 정확히 어떻게 확인하라는 거야?"),
 (V, "Comme tu vérifies tout, j'imagine : en surveillant, en écoutant et en attendant qu'ils fassent une erreur. Rocher, par exemple, déjeune tous les mardis avec un fonctionnaire de la préfecture du Rhône.",
  "네가 늘 확인하는 방식대로겠지. 감시하고, 엿듣고, 실수할 때까지 기다리고. 예를 들어 로셰는 매주 화요일 론 도청 공무원 한 명과 점심을 먹어."),
 (E, "Une Française, en plus. Comment est-ce que je peux être sûr que tu ne me donnes pas trois noms sans importance, ou pire, trois personnes dont ton service veut se débarrasser ?",
@@ -275,7 +275,7 @@ D = [
  "네 선장 말이 맞네. 부두를 좀 걸을래, 아니면 늘 그렇듯 사람들 속으로 사라질 계획이야?"),
 
 (None, "— Scène 5 : Quai du Port, 12 h 05 —",
- "— 5장: 케 뒤 포르, 정오 12시 05분 —"),
+ "— 장면 5: 케 뒤 포르, 정오 12시 05분 —"),
 (None, "Ils descendent ensemble. La foule du samedi se presse devant les terrasses. Étienne remet discrètement son oreillette en faisant semblant de se recoiffer.",
  "둘은 함께 내린다. 토요일 인파가 테라스 앞으로 몰려 있다. 에티엔은 머리를 매만지는 척하며 슬쩍 이어피스를 다시 낀다."),
 (LU, "Chef, enfin ! Tu m'as fait flipper, je n'avais plus rien depuis vingt minutes. Le gamin au téléphone vient de partir vers la Canebière, presque en courant.",

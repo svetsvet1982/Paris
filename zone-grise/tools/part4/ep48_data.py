@@ -2,10 +2,10 @@
 # (speaker, french, korean); speaker None => stage direction (not a turn)
 E, V, M, LU, R, C = "Étienne", "Véra", "Mikhaïl", "Lucas", "Roux", "Chloé"
 D = [
-(None, "— Scène 1 : Paris, parvis de Notre-Dame. Samedi 16 octobre 2027, 9 h 50 —", "— 1장: 파리, 노트르담 앞 광장. 2027년 10월 16일 토요일, 9시 50분 —"),
+(None, "— Scène 1 : Paris, parvis de Notre-Dame. Samedi 16 octobre 2027, 9 h 50 —", "— 장면 1: 파리, 노트르담 앞 광장. 2027년 10월 16일 토요일, 9시 50분 —"),
 (None, "La façade restaurée brille au soleil, d'un blanc presque neuf. Une longue file de visiteurs serpente devant le portail. Étienne est assis sur un banc de pierre, non loin de la petite étoile de bronze du point zéro. Lucas arrive avec deux gobelets de café.", "복원된 정면이 햇빛 아래 거의 새것 같은 흰빛으로 반짝인다. 방문객들의 긴 줄이 정문 앞에서 구불구불 이어진다. 에티엔은 '포앵 제로'의 작은 청동 별에서 멀지 않은 돌 벤치에 앉아 있다. 뤼카가 종이컵 커피 두 잔을 들고 온다."),
-(LU, "Je t'ai pris un café serré, chef, pardon, Étienne, parce que tu as la tête de quelqu'un qui n'a pas dormi depuis mardi, et je sais de quoi je parle.", "진한 커피로 사 왔어, 치프, 아 미안, 에티엔. 너 화요일부터 한숨도 못 잔 사람 얼굴이거든. 나도 그게 어떤 건지 잘 알아."),
-(E, "Tu peux m'appeler chef aujourd'hui, si ça te fait plaisir, parce que c'est sans doute la dernière fois que j'ai une équipe à diriger, même officieuse.", "오늘은 치프라고 불러도 돼, 그게 좋다면. 비공식이긴 해도 내가 팀을 이끄는 건 아마 이번이 마지막일 테니까."),
+(LU, "Je t'ai pris un café serré, chef, pardon, Étienne, parce que tu as la tête de quelqu'un qui n'a pas dormi depuis mardi, et je sais de quoi je parle.", "진한 커피로 사 왔어, 팀장님, 아 미안, 에티엔. 너 화요일부터 한숨도 못 잔 사람 얼굴이거든. 나도 그게 어떤 건지 잘 알아."),
+(E, "Tu peux m'appeler chef aujourd'hui, si ça te fait plaisir, parce que c'est sans doute la dernière fois que j'ai une équipe à diriger, même officieuse.", "오늘은 팀장님이라고 불러도 돼, 그게 좋다면. 비공식이긴 해도 내가 팀을 이끄는 건 아마 이번이 마지막일 테니까."),
 (LU, "Arrête de jouer les retraités, tu as quarante-sept ans et la Boîte vient de te rendre ton badge, ce qui, entre nous, est le timing le plus ouf de toute ma carrière.", "은퇴한 사람 흉내 그만 내. 너 마흔일곱이고, 회사가 방금 출입증을 돌려줬잖아. 우리끼리 얘기지만, 내 경력 통틀어 이렇게 기막힌 타이밍은 처음이야."),
 (E, "Il s'est rendu jeudi soir, et ce matin à sept heures, après deux nuits d'auditions à Levallois, il a relu et signé son dernier procès-verbal, d'après le texto que Garnier m'a envoyé sans un mot de commentaire.", "목요일 밤에 자수했고, 르발루아에서 이틀 밤 조사를 받은 끝에 오늘 아침 7시에 마지막 조서를 다시 읽고 서명했대. 가르니에가 아무 코멘트 없이 문자로 알려 줬어."),
 (LU, "Il a vraiment signé, alors, sans négocier une virgule de plus et sans exiger une dernière fois de te parler au téléphone ?", "그럼 진짜 서명했단 말이야? 쉼표 하나 더 흥정하지 않고, 마지막으로 너랑 통화하게 해 달라고 요구하지도 않고?"),
@@ -25,7 +25,7 @@ D = [
 (LU, "Les voilà, à l'heure pile, et je te jure que le gamin a ta tête quand il fronce les sourcils, même si je sais que tu détestes que je dise ça.", "왔다, 정각에. 맹세하는데 저 녀석 눈살 찌푸릴 때 네 얼굴이야. 내가 그 말 하는 거 너 싫어하는 건 알지만."),
 (E, "Tu le dis quand même, comme d'habitude. Va nous attendre à la voiture, quai de Montebello, et garde ton téléphone allumé au cas où la DGSI changerait d'avis.", "그래도 하는구나, 늘 그렇듯. 몽트벨로 강변 차에 가서 기다려. DGSI가 마음을 바꿀지 모르니까 전화기는 켜 두고."),
 
-(None, "— Scène 2 : Le point zéro des routes de France, 10 h 02 —", "— 2장: 프랑스 도로 원점 '포앵 제로', 10시 2분 —"),
+(None, "— Scène 2 : Le point zéro des routes de France, 10 h 02 —", "— 장면 2: 프랑스 도로 원점 '포앵 제로', 10시 2분 —"),
 (None, "Micha s'accroupit au-dessus de l'étoile de bronze et en suit le contour du doigt. Véra reste un pas en arrière, les mains dans les poches.", "미샤가 청동 별 위에 쪼그려 앉아 손가락으로 윤곽을 따라 그린다. 베라는 주머니에 손을 넣은 채 한 걸음 뒤에 서 있다."),
 (M, "Bonjour, Paul, ou plutôt Étienne, puisque ma mère m'a enfin dit votre vrai prénom, même si pour moi vous resterez toujours le monsieur qui commandait un petit noir en parlant de son médecin.", "안녕하세요, 폴. 아니, 에티엔이라고 해야겠네요. 엄마가 드디어 진짜 이름을 알려 줬거든요. 그래도 저한테 당신은 언제까지나 의사 얘기를 하면서 에스프레소를 주문하던 그 아저씨일 거예요."),
 (E, "Bonjour, Micha. Tu peux m'appeler comme tu veux, j'ai eu tellement de noms ces dernières années que je finirai par répondre à n'importe lequel.", "안녕, 미샤. 편한 대로 불러. 요 몇 년 이름이 하도 많아서 결국 아무 이름에나 대답하게 될 거야."),
@@ -45,7 +45,7 @@ D = [
 (E, "Je ne sais pas si tu parles de la cathédrale ou de nous, mais je te connais assez pour savoir que tu ne me le diras pas.", "성당 얘긴지 우리 얘긴지 모르겠어. 하지만 네가 그걸 말해 주지 않으리란 것쯤은 알 만큼 널 알아."),
 (V, "Est-ce que je t'ai déjà dit une seule phrase qui n'avait qu'un sens, en vingt et un ans ? Ce serait dommage de commencer le jour de mon départ.", "21년 동안 내가 뜻이 하나뿐인 문장을 한 번이라도 말한 적 있어? 떠나는 날 새삼 시작하면 아깝잖아."),
 
-(None, "— Scène 3 : Square Jean-XXIII, derrière le chevet, 10 h 20 —", "— 3장: 성당 후진 뒤편 장23세 공원, 10시 20분 —"),
+(None, "— Scène 3 : Square Jean-XXIII, derrière le chevet, 10 h 20 —", "— 장면 3: 성당 후진 뒤편 장23세 공원, 10시 20분 —"),
 (None, "Ils ont contourné la cathédrale par le flanc sud. Sous les marronniers, un banc fait face aux arcs-boutants. Véra jette un dernier regard vers la grille du square avant de s'asseoir.", "두 사람은 남쪽 측면을 돌아 성당 뒤로 왔다. 마로니에 나무 아래 벤치 하나가 버팀도리(플라잉 버트레스)를 마주하고 있다. 베라는 앉기 전에 공원 철문 쪽을 마지막으로 한 번 훑어본다."),
 (V, "Personne ne nous suit, j'ai vérifié deux fois depuis le pont au Double, ce qui prouve que ta commandante tient ses promesses, ou alors qu'elle emploie des fantômes.", "아무도 우리를 안 따라와. 두블 다리에서부터 두 번이나 확인했어. 네 소령이 약속을 지킨다는 증거거나, 유령을 부린다는 증거겠지."),
 (E, "Ce n'est pas ma commandante, c'est Sabine Roux, et elle n'a rien contre toi qui tienne devant un juge, alors elle n'a aucune raison de mettre des fantômes derrière une femme libre.", "내 소령 아니야, 사빈 루지. 그리고 판사 앞에서 통할 만한 건 너에 대해 하나도 없어. 그러니 자유로운 여자 뒤에 유령을 붙일 이유도 없고."),
@@ -89,7 +89,7 @@ D = [
 (E, "Parce que je viens de comprendre que je ne te demande plus de preuves, seulement une réponse, et que tu viens encore une fois de me répondre par une question.", "이제 너한테 증거가 아니라 대답만 원한다는 걸 방금 깨달았으니까. 그리고 넌 또 한 번 질문으로 대답했고."),
 (V, "Alors tu as déjà ta réponse, ou du moins celle que tu es capable de supporter. Allons-y, ton petit technicien doit compter les minutes sur le quai.", "그럼 넌 이미 답을 가진 거야. 적어도 네가 감당할 수 있는 답은. 가자, 네 꼬마 기술자가 강변에서 분 단위로 세고 있겠다."),
 
-(None, "— Scène 4 : Autoroute A6, direction Orly, 11 h 55 —", "— 4장: A6 고속도로, 오를리 방향, 11시 55분 —"),
+(None, "— Scène 4 : Autoroute A6, direction Orly, 11 h 55 —", "— 장면 4: A6 고속도로, 오를리 방향, 11시 55분 —"),
 (None, "Lucas conduit une Peugeot grise de service. Véra est assise à l'avant, Micha et Étienne à l'arrière. Au sud, des nuages s'amoncellent au-dessus de Rungis.", "뤼카가 회색 업무용 푸조를 몬다. 베라는 조수석에, 미샤와 에티엔은 뒷좌석에 앉아 있다. 남쪽 룅지스 위로 구름이 쌓이고 있다."),
 (LU, "On a pris l'A6 par la porte d'Italie, on fera un petit détour de sécurité par Rungis, et normalement on sera au terminal 4 à midi quarante, si le périph a été d'accord.", "포르트 디탈리로 A6 탔고, 룅지스 쪽으로 보안상 살짝 돌아갈 거야. 순환도로가 협조해 준 덕에 원래대로면 12시 40분에 4터미널 도착이야."),
 (V, "Votre périphérique n'est jamais d'accord, Lucas, c'est la seule institution française qui ne se laisse ni acheter ni convaincre.", "당신네 순환도로는 절대 협조 안 해요, 뤼카. 돈으로도 설득으로도 안 넘어가는 유일한 프랑스 기관이죠."),
@@ -116,7 +116,7 @@ D = [
 (E, "Ton application doit être en panne, Lucas, puisque tout le monde sait qu'il ne pleut jamais à Paris, et encore moins quand on a besoin d'un peu de soleil.", "네 앱 고장 났나 보다, 뤼카. 파리엔 절대 비가 안 온다는 거 다들 알잖아. 햇빛이 좀 필요할 때는 더더욱."),
 (V, "Tu continues à le dire, même aujourd'hui ? Tu es vraiment le dernier homme de France à croire à ses propres mensonges.", "오늘까지도 그 말을 해? 넌 정말 자기 거짓말을 믿는 프랑스 최후의 남자야."),
 
-(None, "— Scène 5 : Aéroport d'Orly, terminal 4, hall des départs, 12 h 45 —", "— 5장: 오를리 공항 4터미널 출국장, 12시 45분 —"),
+(None, "— Scène 5 : Aéroport d'Orly, terminal 4, hall des départs, 12 h 45 —", "— 장면 5: 오를리 공항 4터미널 출국장, 12시 45분 —"),
 (None, "Un grand hall vitré, des écrans de départs, des familles chargées de valises. Véra s'arrête un instant au milieu de la foule et regarde les avions derrière les baies.", "넓은 유리 홀, 출발 안내 화면, 짐을 잔뜩 든 가족들. 베라가 인파 한가운데서 잠시 멈춰 유리창 너머 비행기들을 바라본다."),
 (V, "Ma mère chantait « Dimanche à Orly » en faisant la vaisselle, à l'Estaque, et je me demande ce qu'elle penserait de me voir partir d'ici un samedi, escortée par un espion de la DGSE et son technicien.", "엄마가 에스타크에서 설거지하면서 「일요일엔 오를리에」를 부르곤 했어. 내가 토요일에 DGSE 스파이와 그 기술자의 배웅을 받으며 여기서 떠나는 걸 보면 엄마가 뭐라고 할까."),
 (E, "Elle dirait sans doute que Bécaud avait raison sur un point, puisqu'on vient toujours à Orly pour regarder partir ce qu'on ne peut pas retenir.", "아마 베코 말이 한 가지는 맞았다고 하시겠지. 붙잡을 수 없는 걸 떠나보는 걸 보러 사람들은 늘 오를리에 오니까."),
@@ -144,7 +144,7 @@ D = [
 (E, "Pour une fois, ta mère dit la vérité, et je te souhaite bien du courage, parce qu'elle va te poser trois cents questions sur Varsk avant le dessert.", "이번만은 네 엄마 말이 사실이야. 행운을 빈다. 디저트 나오기 전에 바르스크에 대해 질문을 삼백 개는 퍼부을 테니까."),
 (None, "Micha lui serre la main, hésite, puis le prend brièvement dans ses bras, maladroitement, avant de rejoindre sa mère.", "미샤가 악수를 하고 머뭇거리다가, 어색하게 잠깐 그를 끌어안고는 엄마에게 돌아간다."),
 
-(None, "— Scène 6 : Devant le contrôle de la police aux frontières, 13 h 25 —", "— 6장: 국경경찰 검색대 앞, 13시 25분 —"),
+(None, "— Scène 6 : Devant le contrôle de la police aux frontières, 13 h 25 —", "— 장면 6: 국경경찰 검색대 앞, 13시 25분 —"),
 (None, "Véra attend près des portiques, son sac sur l'épaule. Sur les grandes vitres, les premières gouttes commencent à tracer des lignes obliques.", "베라가 가방을 어깨에 메고 검색대 근처에서 기다린다. 큰 유리창 위로 첫 빗방울들이 비스듬한 선을 긋기 시작한다."),
 (V, "Tu as fait pleurer mon fils, Étienne, ou c'est la climatisation de cet aéroport qui lui fait toujours cet effet-là ?", "내 아들을 울린 거야, 에티엔? 아니면 이 공항 에어컨이 늘 그런 효과를 내는 거야?"),
 (E, "Il m'a offert son Tocqueville, avec une dédicace, et je crois que c'est le plus beau cadeau qu'on m'ait fait depuis la montre de mon père.", "자기 토크빌을 줬어, 헌사까지 써서. 아버지 시계 이후로 내가 받은 가장 아름다운 선물인 것 같아."),
@@ -164,7 +164,7 @@ D = [
 (None, "Véra sourit, de ce sourire qu'il n'a jamais su lire. Elle pose une main sur sa joue, une seconde, puis passe le portique sans se retourner. Micha, lui, se retourne et lève la main.", "베라가 미소 짓는다. 그가 한 번도 읽어 내지 못한 그 미소. 그녀는 그의 뺨에 1초쯤 손을 얹었다가, 뒤돌아보지 않고 검색대를 통과한다. 미샤는 뒤돌아 손을 든다."),
 (None, "Étienne reste longtemps devant la vitre. Sur l'écran des départs, il n'a pas voulu lire la destination.", "에티엔은 오래도록 유리창 앞에 서 있다. 출발 안내 화면의 목적지는 끝내 읽지 않았다."),
 
-(None, "— Scène 7 : Sous l'auvent du terminal 4, 14 h 10 —", "— 7장: 4터미널 차양 아래, 14시 10분 —"),
+(None, "— Scène 7 : Sous l'auvent du terminal 4, 14 h 10 —", "— 장면 7: 4터미널 차양 아래, 14시 10분 —"),
 (None, "Lucas arrive en courant sous la pluie, un parapluie noir à la main et son téléphone dans l'autre.", "뤼카가 한 손엔 검은 우산을, 다른 손엔 휴대폰을 들고 빗속을 뛰어온다."),
 (LU, "Je t'ai apporté un parapluie, parce que ton mensonge préféré vient de prendre l'eau et que je ne voudrais pas que tu attrapes la crève le jour de ta victoire.", "우산 가져왔어. 네가 제일 좋아하는 거짓말이 방금 물에 잠겼고, 승리의 날에 독감 걸리는 건 원치 않거든."),
 (E, "Ce n'est pas une victoire, Lucas, c'est un départ, et dans notre métier, on apprend très tard à ne pas confondre les deux.", "승리가 아니야, 뤼카. 떠남이지. 우리 일에선 그 둘을 헷갈리지 않는 법을 아주 늦게야 배워."),
@@ -172,7 +172,7 @@ D = [
 (E, "Vas-y, je suis trop fatigué pour être surpris, et trop mouillé pour faire semblant de ne pas l'être.", "말해 봐. 놀라기엔 너무 피곤하고, 안 놀란 척하기엔 너무 젖었어."),
 (LU, "L'équipe de Fabre a décrypté cette nuit un message du Bureau 9 à ses postes en Europe, envoyé jeudi à 22 h 04, qui dit en gros que « le Mentor est tombé » et qu'il faut fermer tous les canaux.", "파브르 팀이 간밤에 제9국이 유럽 거점들에 보낸 메시지를 해독했어. 목요일 22시 4분 발신인데, 요약하면 '멘토가 무너졌다, 모든 채널을 닫아라'래."),
 (E, "À 22 h 04, c'est-à-dire quelques minutes après que Hallier est monté dans la voiture de Roux, alors que l'information devait rester verrouillée à Levallois jusqu'à lundi.", "22시 4분이면 알리에가 루의 차에 탄 지 몇 분 뒤잖아. 그 정보는 월요일까지 르발루아에 봉인돼 있어야 했는데."),
-(LU, "Quelques minutes, chef. En dehors de l'équipe de Roux, on était deux à le savoir, toi et moi, plus une femme qui avait traversé la passerelle un quart d'heure plus tôt et qui vient de passer le contrôle avec un grand sourire.", "몇 분이야, 치프. 루의 팀 말고 그걸 아는 사람은 둘뿐이었어. 너랑 나. 그리고 15분 전에 철제 다리를 건너갔다가 방금 활짝 웃으며 검색대를 통과한 여자 한 명."),
+(LU, "Quelques minutes, chef. En dehors de l'équipe de Roux, on était deux à le savoir, toi et moi, plus une femme qui avait traversé la passerelle un quart d'heure plus tôt et qui vient de passer le contrôle avec un grand sourire.", "몇 분이야, 팀장님. 루의 팀 말고 그걸 아는 사람은 둘뿐이었어. 너랑 나. 그리고 15분 전에 철제 다리를 건너갔다가 방금 활짝 웃으며 검색대를 통과한 여자 한 명."),
 (E, "Ou bien quelqu'un à Levallois, ou Hallier lui-même, qui aurait trouvé le moyen d'envoyer un dernier signal avant de monter dans la voiture, avec son élégance habituelle.", "아니면 르발루아의 누군가거나, 알리에 본인일 수도 있지. 차에 타기 전에 늘 그렇듯 우아하게 마지막 신호를 보낼 방법을 찾아냈을지도 모르고."),
 (LU, "Tu y crois vraiment, ou tu choisis la version qui te fait le moins souffrir, comme elle dit toujours ?", "진짜 그렇게 믿어? 아니면 그녀가 늘 말하듯, 너를 가장 덜 아프게 하는 버전을 고르는 거야?"),
 (E, "Je crois qu'une femme qui fait trois copies d'une liste prend toujours deux assurances plutôt qu'une, et que je n'ai pas envie de savoir laquelle elle a payée en premier.", "리스트를 세 부나 만드는 여자라면 늘 보험을 하나가 아니라 둘 들어 둔다고 생각해. 그리고 어느 쪽 보험료를 먼저 냈는지는 알고 싶지 않아."),

@@ -3,7 +3,7 @@
 E, C, LU, H, T = "Étienne", "Chloé", "Lucas", "Hallier", "Mme Tran"
 D = [
 (None, "— Scène 1 : Belleville, restaurant vietnamien « Le Jardin de Hué », mardi 13 octobre, 20 h 35 —",
- "— 1장: 벨빌, 베트남 식당 '르 자르댕 드 위에', 10월 13일 화요일 저녁 8시 35분 —"),
+ "— 장면 1: 벨빌, 베트남 식당 '르 자르댕 드 위에', 10월 13일 화요일 저녁 8시 35분 —"),
 (None, "Une petite salle bruyante en bas de la rue de Belleville. Chloé, seize ans, est assise seule près de la vitrine, son téléphone à la main. Devant elle, un thé au jasmin a refroidi. La patronne s'approche pour la troisième fois.",
  "벨빌 거리 아래쪽의 작고 시끌벅적한 식당. 열여섯 살 클로에가 휴대폰을 손에 든 채 창가에 혼자 앉아 있다. 앞에 놓인 자스민차는 이미 식었다. 주인 아주머니가 세 번째로 다가온다."),
 (T, "Tu veux toujours attendre ton père, ma grande, ou je t'apporte au moins quelques nems pour patienter ?",
@@ -146,7 +146,7 @@ D = [
  "잠시 후, 벨빌 거리 인도에서 에티엔은 클로에가 탄 버스가 떠나는 것을 바라본다. 휴대폰이 진동한다. 알리에의 메시지다. « 내일 잘 다녀오게, 이 사람아. 묵을 곳을 알려 주게. » 그는 메시지를 두 번 읽고 휴대폰을 주머니에 넣는다."),
 
 (None, "— Scène 2 : Gare de Lyon, hall 1, mercredi 14 octobre, 7 h 23 —",
- "— 2장: 리옹역 1번 홀, 10월 14일 수요일 오전 7시 23분 —"),
+ "— 장면 2: 리옹역 1번 홀, 10월 14일 수요일 오전 7시 23분 —"),
 (None, "Sous le grand tableau des départs, Lucas, un sac à dos sur l'épaule, tient deux gobelets de café en carton.",
  "커다란 출발 안내판 아래, 배낭을 한쪽 어깨에 멘 뤼카가 종이컵 커피 두 잔을 들고 서 있다."),
 (LU, "Salut, chef ! Je vous ai pris un café allongé et un croissant, parce que le timing est ouf : notre TGV part dans quatorze minutes, voie K.",
@@ -177,7 +177,7 @@ D = [
  "두 사람은 플랫폼을 뛰다시피 걸어 올라가, 출발 신호음이 울리는 순간 14호차에 오른다."),
 
 (None, "— Scène 3 : TGV pour Marseille, voiture 14, quelque part en Bourgogne, 8 h 25 —",
- "— 3장: 마르세유행 TGV 14호차, 부르고뉴 어딘가, 오전 8시 25분 —"),
+ "— 장면 3: 마르세유행 TGV 14호차, 부르고뉴 어딘가, 오전 8시 25분 —"),
 (None, "Le wagon est presque vide. Lucas tourne la tablette vers Étienne. À l'écran, une photo prise au téléobjectif : une femme aux cheveux courts traverse une place de Vienne.",
  "객차는 거의 비어 있다. 뤼카가 태블릿을 에티엔 쪽으로 돌린다. 화면에는 망원렌즈로 찍은 사진 한 장. 짧은 머리의 여자가 빈의 한 광장을 가로지르고 있다."),
 (LU, "Bon, je vous lis la fiche, et vous m'arrêtez si je dis une bêtise : Véra Samarine, née en février 1982, ressortissante de la Fédération de Varsk, mère française originaire de L'Estaque, décédée en 2023.",
@@ -302,7 +302,7 @@ D = [
  "나도 그래, 뤼카. 그러니까 우리가 어디에 발을 들이는지 시간을 들여 잘 살펴보자는 거야."),
 
 (None, "— Scène 4 : Gare Saint-Charles, en haut de l'escalier monumental, 11 h 12 —",
- "— 4장: 생샤를 역, 대계단 꼭대기, 오전 11시 12분 —"),
+ "— 장면 4: 생샤를 역, 대계단 꼭대기, 오전 11시 12분 —"),
 (None, "Le soleil frappe la pierre blanche. En bas, le boulevard d'Athènes descend vers la ville et, sur sa colline, Notre-Dame de la Garde brille au-dessus des toits.",
  "햇빛이 하얀 돌계단을 내리쬔다. 아래로는 아텐 대로가 시내를 향해 내려가고, 언덕 위의 노트르담 드 라 가르드가 지붕들 위로 반짝인다."),
 (LU, "Oh con, il fait au moins vingt-quatre degrés en plein mois d'octobre ; c'est quoi, ce soleil de malade ?",

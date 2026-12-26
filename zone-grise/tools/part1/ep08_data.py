@@ -2,7 +2,7 @@
 # (speaker, french, korean); speaker None => stage direction (not a turn)
 E, LU, H, K, S = "Étienne", "Lucas", "Hallier", "Karim", "Serveur"
 D = [
-(None, "— Scène 1 : Gare Saint-Charles, le grand escalier, 6 h 45 —", "— 1장: 생샤를 역 대계단, 오전 6시 45분 —"),
+(None, "— Scène 1 : Gare Saint-Charles, le grand escalier, 6 h 45 —", "— 장면 1: 생샤를 역 대계단, 오전 6시 45분 —"),
 (None, "Jeudi 22 octobre. Il fait encore nuit sur Marseille. Étienne, assis sur une marche du grand escalier de la gare, n'a presque pas dormi. Son téléphone vibre : c'est Karim.", "10월 22일 목요일. 마르세유는 아직 어둡다. 역 대계단에 앉아 있는 에티엔은 거의 한숨도 자지 못했다. 전화가 울린다. 카림이다."),
 (E, "Karim, tu sais quelle heure il est, ou bien les flics de l'OFAST ne dorment jamais, à Marseille ?", "카림, 지금 몇 시인지 알아? 아니면 마르세유 OFAST 경찰들은 잠을 아예 안 자나?"),
 (K, "Oh, à six heures, moi, j'ai déjà fait une perquisition et bu trois cafés, alors ne viens pas me parler d'horaires, le Parisien.", "어이, 난 여섯 시에 벌써 압수수색 한 건 하고 커피 세 잔 마셨거든. 그러니까 시간 얘기는 꺼내지도 마, 파리 양반."),
@@ -18,7 +18,7 @@ D = [
 (K, "Tranquille. Mais fais attention, Paul : à Marseille, quand une info circule trop vite, c'est qu'elle a des jambes, et souvent des jambes qui viennent de loin.", "걱정 마. 근데 조심해, 폴. 마르세유에선 정보가 너무 빨리 돌면 그건 다리가 달렸다는 뜻이야. 그것도 대개 멀리서 온 다리지."),
 (None, "Étienne raccroche et regarde la vieille montre de son père. Sept heures moins dix. En bas de l'escalier, la ville commence à klaxonner.", "에티엔은 전화를 끊고 아버지의 낡은 시계를 본다. 7시 10분 전. 계단 아래에서 도시가 경적을 울리기 시작한다."),
 
-(None, "— Scène 2 : Le café du hall, sous la verrière, 7 h 20 —", "— 2장: 유리 지붕 아래 역사 안 카페, 오전 7시 20분 —"),
+(None, "— Scène 2 : Le café du hall, sous la verrière, 7 h 20 —", "— 장면 2: 유리 지붕 아래 역사 안 카페, 오전 7시 20분 —"),
 (None, "Le café est encore à moitié vide. Étienne a choisi une table au fond, dos au mur, d'où il voit à la fois les quais et l'entrée. Lucas arrive avec deux croissants et un ordinateur sous le bras.", "카페는 아직 절반쯤 비어 있다. 에티엔은 벽을 등지고 플랫폼과 입구가 한눈에 보이는 안쪽 자리를 골랐다. 뤼카가 크루아상 두 개와 노트북을 옆구리에 끼고 들어온다."),
 (LU, "Salut chef, je t'ai pris un croissant, parce que tu as la tête d'un type qui n'a rien mangé depuis hier, et franchement, ça se voit de loin.", "안녕, 팀장님. 크루아상 하나 사 왔어. 어제부터 아무것도 안 먹은 사람 얼굴이거든. 솔직히 멀리서도 티 나."),
 (E, "Arrête de m'appeler chef, Lucas, et assieds-toi plutôt de ce côté-ci, que je puisse garder un œil sur l'entrée pendant qu'on parle.", "팀장님이라고 좀 부르지 마, 뤼카. 그리고 이쪽에 앉아. 얘기하는 동안 입구를 계속 볼 수 있게."),
@@ -86,7 +86,7 @@ D = [
 (LU, "Tiens, quand on parle du loup… Tu le prends ici, ou tu préfères sortir pour avoir un peu de tranquillité ?", "호랑이도 제 말 하면 온다더니… 여기서 받을 거야, 아니면 조용히 받게 나갈래?"),
 (E, "Je sors. Pendant ce temps, toi, tu réfléchis à ma proposition, et tu ne touches surtout pas à mon croissant.", "나갈게. 그동안 넌 내 제안을 생각해 봐. 그리고 내 크루아상엔 절대 손대지 마."),
 
-(None, "— Scène 3 : L'esplanade de la gare, en haut de l'escalier, 8 h 05 —", "— 3장: 역 앞 광장, 계단 꼭대기, 오전 8시 5분 —"),
+(None, "— Scène 3 : L'esplanade de la gare, en haut de l'escalier, 8 h 05 —", "— 장면 3: 역 앞 광장, 계단 꼭대기, 오전 8시 5분 —"),
 (None, "Étienne s'éloigne jusqu'à la balustrade qui domine le boulevard d'Athènes. En contrebas, la ville s'éveille dans une lumière dorée. Il décroche et change de voix, comme on change de veste.", "에티엔은 아테네 대로가 내려다보이는 난간까지 걸어간다. 아래쪽에서 도시가 금빛 햇살 속에 깨어난다. 그는 전화를 받으며 옷을 갈아입듯 목소리를 바꾼다."),
 (H, "(au téléphone) Mon petit, je ne te réveille pas, j'espère ? Je me suis dit qu'après une soirée pareille, tu aurais besoin d'entendre une voix amie avant d'affronter la journée.", "(전화로) 이보게, 깨운 건 아니겠지? 그런 밤을 보냈으니 하루를 시작하기 전에 친한 사람 목소리가 필요하겠다 싶었네."),
 (E, "Vous ne me réveillez pas, monsieur, je suis debout depuis cinq heures. J'imagine que vous avez déjà lu le compte rendu que je vous ai envoyé cette nuit.", "깨우신 거 아닙니다, 부국장님. 다섯 시부터 일어나 있었습니다. 간밤에 보내 드린 보고서는 벌써 읽으셨겠지요."),
@@ -129,7 +129,7 @@ D = [
 (None, "La communication s'interrompt. Étienne garde un long moment le téléphone contre son oreille, comme si la voix allait revenir.", "통화가 끊긴다. 에티엔은 그 목소리가 다시 들려오기라도 할 것처럼 한참 동안 전화기를 귀에 대고 있다."),
 (E, "(à lui-même) Pardonnez-moi, monsieur, mais ce n'est pas à vous que je mens, c'est à la ligne, et à tous ceux qui l'écoutent peut-être.", "(혼잣말로) 용서하십시오, 부국장님. 제가 거짓말하는 상대는 부국장님이 아니라 이 회선입니다. 어쩌면 이 회선을 듣고 있을 모든 사람들이고요."),
 
-(None, "— Scène 4 : Le café du hall, puis le quai F, 8 h 40 —", "— 4장: 역사 안 카페, 이어서 F 플랫폼, 오전 8시 40분 —"),
+(None, "— Scène 4 : Le café du hall, puis le quai F, 8 h 40 —", "— 장면 4: 역사 안 카페, 이어서 F 플랫폼, 오전 8시 40분 —"),
 (None, "Étienne revient s'asseoir. Son croissant a disparu. Lucas, l'air innocent, s'essuie les doigts sur la serviette où sont écrits les quatre noms.", "에티엔이 돌아와 앉는다. 크루아상이 사라졌다. 뤼카가 시치미를 떼고 네 이름이 적힌 냅킨에 손가락을 닦는다."),
 (E, "Je t'avais demandé une seule chose, une seule, et tu as trouvé le moyen de la rater en moins d'une heure.", "딱 하나만 부탁했는데, 그 하나를 한 시간도 안 돼서 망치는 재주가 있구나."),
 (LU, "J'ai eu une grosse réflexion, chef, et la réflexion, ça creuse. Alors, il t'a demandé où avait lieu le prochain rendez-vous ? Vu ta tête, je parie que oui.", "생각을 아주 깊이 했거든, 팀장님. 생각하면 배가 고파져. 그래서, 다음 접선 장소 물어봤어? 표정 보니까 물어본 것 같은데."),

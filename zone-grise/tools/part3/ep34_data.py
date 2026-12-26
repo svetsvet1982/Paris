@@ -163,7 +163,7 @@ D = [
 (HE, "Alors écris aussi que, d'ici dimanche soir, tout le monde aura les yeux tournés vers lundi, et que samedi, personne ne regardera la porte de derrière du Palais.", "그럼 이것도 적어. 일요일 저녁까지 모두의 눈이 월요일로 쏠려 있을 거고, 토요일엔 아무도 팔레 뒷문을 쳐다보지 않을 거라고."),
 (E, "Samedi soir, quand on annoncera la Palme d'or, nous serons déjà sortis, et lundi matin, l'avion de l'État n'aura attendu personne.", "토요일 밤 황금종려상이 발표될 때 우린 이미 빠져나가 있을 거야. 그리고 월요일 아침, 정부 전용기는 아무도 기다리지 않은 셈이 되겠지."),
 (HE, "C'est le plus beau mensonge du festival, mon chéri, et le plus triste aussi, parce qu'il est destiné à l'homme qui t'a appris à mentir.", "이번 영화제 최고의 거짓말이야, 자기야. 그리고 가장 슬픈 거짓말이기도 하지. 너한테 거짓말하는 법을 가르쳐 준 사람을 위해 쓴 거니까."),
-(None, "Étienne ne répond pas. Il regarde la montre de son père, qui retarde de quatre minutes, et pour la première fois depuis des années, il a envie de la remettre à l'heure.", "에티엔은 대답하지 않는다. 하루 4분씩 늦는 아버지의 시계를 내려다본다. 그리고 몇 년 만에 처음으로, 시계를 제시간에 맞추고 싶어진다."),
+(None, "Étienne ne répond pas. Il regarde la montre de son père, qui retarde de quatre minutes, et pour la première fois depuis des années, il a envie de la remettre à l'heure.", "에티엔은 대답하지 않는다. 늘 4분씩 늦는 아버지의 시계를 내려다본다. 그리고 몇 년 만에 처음으로, 시계를 제시간에 맞추고 싶어진다."),
 ]
 
 VOCAB = [

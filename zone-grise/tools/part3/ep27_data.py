@@ -152,7 +152,7 @@ D = [
 (S, "Si vous le saviez déjà, monsieur Aubry, ce ne serait plus un conseil, ce serait une confidence, et je ne fais jamais de confidences avant la fin de la partie.", "이미 아신다면, 오브리 씨, 그건 조언이 아니라 속내 고백이 되겠지요. 그리고 저는 판이 끝나기 전엔 절대 속내를 털어놓지 않습니다."),
 (None, "Étienne pose le pied sur l'annexe. Sedov le retient par l'avant-bras pour l'aider à garder l'équilibre, et ses yeux tombent une nouvelle fois sur la montre.", "에티엔이 보트에 발을 내딛는다. 세도프가 균형을 잡도록 그의 팔뚝을 붙잡아 주는데, 그의 눈길이 다시 한번 시계에 떨어진다."),
 (S, "Au fait, votre montre retarde de quelques minutes, je l'ai remarqué tout à l'heure ; un homme de cinéma devrait pourtant savoir que tout est une question de timing.", "그런데 시계가 몇 분 늦더군요. 아까 봤습니다. 영화하시는 분이라면 모든 게 타이밍이라는 걸 아실 텐데요."),
-(E, "Elle perd quatre minutes par jour depuis trente ans, et je ne l'ai jamais fait réparer, parce que je me suis habitué à vivre un peu en retard sur les autres.", "삼십 년째 하루에 4분씩 늦습니다. 한 번도 고치지 않았어요. 남들보다 조금 늦게 사는 데 익숙해졌거든요."),
+(E, "Elle retarde de quatre minutes depuis trente ans, et je ne l'ai jamais fait réparer, parce que je me suis habitué à vivre un peu en retard sur les autres.", "삼십 년째 4분 늦게 갑니다. 한 번도 고치지 않았어요. 남들보다 조금 늦게 사는 데 익숙해졌거든요."),
 (S, "C'est une habitude dangereuse, monsieur Aubry, surtout pour quelqu'un qui doit se trouver au bon endroit au bon moment. Je vous attendrai demain à neuf heures, au port de Cannes.", "위험한 습관입니다, 오브리 씨. 특히 제때 제자리에 있어야 하는 사람한테는요. 내일 아침 아홉 시, 칸 항구에서 기다리겠습니다."),
 
 (None, "— Scène 6 : Antibes, port Vauban, 15 h 45 —", "— 장면 6: 앙티브, 보방 항구, 오후 3시 45분 —"),
